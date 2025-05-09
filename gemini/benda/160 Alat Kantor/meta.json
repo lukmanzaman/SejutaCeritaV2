@@ -1,0 +1,2882 @@
+{
+  "name": "160 Alat Kantor",
+  "path": "gemini/benda/160 Alat Kantor",
+  "files": [
+    {
+      "name": "alat_kantor_CSS_di_html.md",
+      "title": "Misteri Perforator Paralel Semesta",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.138312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_DLC_(Downloadable_Content).md",
+      "title": "Efisiensi Jepretan Pascaunduh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.139756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_GPU_terbaru.md",
+      "title": "Mesin Penjepit Kertas Meramal Cuaca Birokrasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.139756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_Highlighter_warna-warni.md",
+      "title": "Sorotan Neon Menuju Kegilaan Birokrasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.141044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_Mesin_Babbage.md",
+      "title": "Mesin Pengatur Kertas Yang Agak Berlebihan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.141044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_abakus_sempoa.md",
+      "title": "Riwayat Manik Manik Penghitung Nasib",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.142047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_abominable_snowman.md",
+      "title": "Stapler Salju Abadi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.142047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_acara_sains_populer_di_tv.md",
+      "title": "Fotokopi Paralel dan Misteri Kopi Dingin",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.142047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_acara_tv_jadul.md",
+      "title": "Insiden Kertas Karbon Berdendang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.143285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_adonan_semen.md",
+      "title": "Stapler Terakhir di Departemen Akuntansi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.143285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_agenda_kerja.md",
+      "title": "Stapler Pembawa Petaka Di Senin Pagi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.144529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_air_kelapa.md",
+      "title": "Operasi Senyap Penjepit Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.144529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_air_putih.md",
+      "title": "Kronik Kubikel Kering dan Krisis Kelembapan Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.145932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_alat_dapur.md",
+      "title": "Konspirasi Jepretan dan Desisan Bertekanan Tinggi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.145932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_alat_medis.md",
+      "title": "Kekacauan Stapler dan Stetoskop Skizofrenia",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.147027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_alat_olahraga.md",
+      "title": "Senam Pagi Dengan Mesin Fotokopi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.147027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_alat_pembuka_kaleng.md",
+      "title": "Regulasi Peralatan Tulis Menulis Dan Benda Tajam Beresiko Rendah",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.147964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_alat_peraga.md",
+      "title": "Saga Penjepret Merah Delima dan Proyektor Kiamat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.147964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_alat_sekolah.md",
+      "title": "Pertempuran Stapler Antar Kubikel",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.147964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_aliran_minimalis.md",
+      "title": "Elegi untuk Stapler yang Terlunya Sempurna",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.149362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_amuba.md",
+      "title": "Stapler Stapler Di Dinding Siapa Paling Rapi Kini",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.149362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_anak_magang.md",
+      "title": "Departemen Kehilangan Benda Lancip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.149362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_angin_sepoi-sepoi.md",
+      "title": "Revolusi Senyap Penjepit Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.150699+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_angka_keberuntungan.md",
+      "title": "Numerologi Penjepret Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.150699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_angka_sial.md",
+      "title": "Tragedi Penjepret Ketujuh Belas di Ruang Rapat Melati",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.151700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_animatronik.md",
+      "title": "Stempel Otomatis Penjaga Rahasia",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.151700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_antrian_panjang.md",
+      "title": "Ekspedisi Menuju Mesin Fotokopi Legendaris",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.152491+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_api_unggun.md",
+      "title": "Agenda Pembakaran Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.152491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_aromaterapi.md",
+      "title": "Aroma Perkantoran Membawa Petaka",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.153808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_asap_tebal.md",
+      "title": "Memo Kiamat Mini dari Mesin Fotokopi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.153808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_aspirin.md",
+      "title": "Pemberontakan Stapler Berduri Lima",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.154847+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_atap_genteng.md",
+      "title": "Invasi Stapler Dari Langit Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.154847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_baca_pidato.md",
+      "title": "Podium Itu Punya Perasaan Rupanya",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.155922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bahasa_buatan.md",
+      "title": "Proyeksi Sinkronisasi Stapler Sentient",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.155922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_bahasa_hewan.md",
+      "title": "Insiden Stapler Menggonggong",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.156758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bahasa_non-verbal.md",
+      "title": "Konspirasi Stapler dan Misteri Kedipan Mata",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.156758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_baju_selam.md",
+      "title": "Insentif Amfibi Korporat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.157760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_baking_soda.md",
+      "title": "Misteri Bubuk Putih di Divisi Akuntansi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.157760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_balai_kota.md",
+      "title": "Invasi Klip Kertas di Lantai Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.157760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_balapan_karung.md",
+      "title": "Lompatan Karir Divisi Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.159028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_balon_udara_mainan.md",
+      "title": "Audit Udara Panas di Departemen Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.159028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bambu.md",
+      "title": "Lemari Arsip Yang Terlalu Zen",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.161194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_banana_split.md",
+      "title": "Insiden Stapler dan Kudapan Tiga Rasa",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.173189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bandara.md",
+      "title": "Stapler Melintasi Batas Kewajaran",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.174224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bantal_leher.md",
+      "title": "Konspirasi Stapler Tengah Malam",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.175304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_barang_KW_imitasi.md",
+      "title": "Konspirasi Kertas Karbon",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.175304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_barang_dari_kayu.md",
+      "title": "Misteri Stapler Mahoni Malapetaka",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.176321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_barang_sekali_pakai.md",
+      "title": "Kiamat Kecil Di Meja Nomor Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.176321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_baterai.md",
+      "title": "Misteri Baterai AA Minus Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.177348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_batu_permata.md",
+      "title": "Batu Di Tengah Tumpukan Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.177348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_batu_sungai.md",
+      "title": "Prosedur Pelicinan Partikel Padat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.178411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bayam.md",
+      "title": "Kegemparan Hijau Di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.178411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_belajar_sistem_flashcard.md",
+      "title": "Pertarungan Sengit Melawan Klip Kertas dan Amnesia Selektif",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.179594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_bengkel_servis_perbaikan.md",
+      "title": "Stapler Pun Kena Mental",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.179594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_benih.md",
+      "title": "Bencana Botani di Bilik Birokrasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.180596+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_kantor_bilangan_tak_berhingga.md",
+      "title": "Jepitan Abadi Departemen C7",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.180596+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_bintang_laut.md",
+      "title": "Operasi Bintang Kejutan di Bilik Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.181702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bis_kota.md",
+      "title": "Perjalanan Dinas Stapler Merah",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.181702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_blender_dapur.md",
+      "title": "Mesin Fotokopi Aroma Mangga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.182741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bola_kristal.md",
+      "title": "Ramalan Stapler yang Sedikit Melenceng",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.182741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bonsai.md",
+      "title": "Tragedi Pembolong Kertas Tujuh Lubang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.183743+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_bor_tanah.md",
+      "title": "Prosedur Operasional Standar Pengeboran Lantai",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.183743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_botol_susu_bayi.md",
+      "title": "Benda Tumpul yang Mengguncang Korporasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.184516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_branding_produk.md",
+      "title": "Mesin Jilid Pembawa Berkah Atau Sekedar Plastik Biasa",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.184516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_buah_apukat.md",
+      "title": "Anomali Stapler Alpukat Rabu Pagi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.184516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_bubur_(konteks__makanan).md",
+      "title": "Dilema Digestif Departemen Duplikasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.185706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_buket_bunga.md",
+      "title": "Aroma Arsip Lembap",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.185706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_buku_bergambar.md",
+      "title": "Misteri Penjepit Kertas dan Kelinci Berjaket",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.186865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_buku_pelajaran_bahasa_inggris.md",
+      "title": "Stapler Yang Berfilsafat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.186865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_buku_tahunan.md",
+      "title": "Buku Kenangan Korporat yang Nyaris Normal",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.186865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_buku_teka-teki_silang.md",
+      "title": "Misteri Stapler Merah Jambu dan Teka Teki Silang Kiamat Kantor",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.188293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_buku_tulis.md",
+      "title": "Kegemparan Penjepret Kertas Ilahi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.188293+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_bumper_cars.md",
+      "title": "Perang Kertas di Arena Senggol",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.189294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bunga_bangkai.md",
+      "title": "Memo Mengenai Mekarnya Malapetaka",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.189294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_bunga_matahari.md",
+      "title": "Birokrasi Kelopak Kuning",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.189294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_burung_dodo.md",
+      "title": "Burung Punah Di Ruang Fotokopi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.190591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_cacing_tanah.md",
+      "title": "Konsultan Terbaik Kami Merayap",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.190591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_cahaya_bulan.md",
+      "title": "Insiden Stapler di Bawah Sinar Rembulan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.190591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_capybara.md",
+      "title": "Prosedur Operasional Standar Hewan Pengerat Raksasa",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.192203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_cat_air.md",
+      "title": "Krisis Kertas Warna Air",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.192203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_caviar.md",
+      "title": "Kode Hitam Bulat Berkilau",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.193214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_cawan_mangkok.md",
+      "title": "Insiden Serbuk Teh dan Penjepit Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.193214+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_celengan.md",
+      "title": "Kronik Klip Kertas dan Kepunahan Dana Kantor",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.194205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_cengkeh.md",
+      "title": "Perkara Aroma Menyengat di Antara Lantai",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.194205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_centaur.md",
+      "title": "Kuku Kuda di Ruang Rapat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.195207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_cerita_versi_revisionis.md",
+      "title": "Riwayat Rahasia Penindih Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.195207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_cheat_game.md",
+      "title": "Kertas Kusut dan Kode Konami",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.195207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_cryptozoology.md",
+      "title": "Misteri Stapler Penghisap Jiwa",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.196532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_cumi-cumi.md",
+      "title": "Misteri Tentakel di Meja Kerja Nomor Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.196532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_dadu.md",
+      "title": "Prosedur Pengambilan Keputusan Enam Sisi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.197534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Manifesto Metabolik Mesin Fotokopi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.197956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Lumuran Stabilo di Biskuit Jam Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.197956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_dasar_palung_mariana.md",
+      "title": "Ekspedisi Penjepit Kertas Terakhir",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.198959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_daun_kering.md",
+      "title": "Manual Operasional Krisis Foliasi Tingkat Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.198959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_debu.md",
+      "title": "Perang Staples dan Konspirasi Partikel",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.198959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_deja_vu.md",
+      "title": "Laporan Insiden Stapler Temporal Nomor Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.200298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_dendeng.md",
+      "title": "Fenomena Daging Kering di Divisi Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.200298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_di_atas_meja_makan.md",
+      "title": "Serangan Fajar Divisi Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.201301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_diet_keto.md",
+      "title": "Mesin Penjepret Anti Karbohidrat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.201659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_diet_paleo.md",
+      "title": "Efisiensi Zaman Batu Di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.202652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_dispenser.md",
+      "title": "Mesin Air Minum Memulai Segalanya",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.202652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_dodecahedron.md",
+      "title": "Misteri Poligon Berkilau di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.203654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_dramatic_entrance.md",
+      "title": "Kertas Hancur Pintu Terbuka",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.204108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_dramatic_exit.md",
+      "title": "Kiamat Kecil Di Lantai Tujuh Belas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.204108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_dungeon_gelap.md",
+      "title": "Memo dari Neraka Korporat Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.205111+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Klip Kertas dan Konspirasi Toner",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.205111+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_efek_placebo.md",
+      "title": "Stapler Penyelamat Jiwa Raga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.205111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_ekspresi_wajah.md",
+      "title": "Perkara Stapler Ungu dan Senyum Korporat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.206485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_emoji_dan_atau_emoticon.md",
+      "title": "Memo Pening Kepala Klip Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.206485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_ending_alternatif.md",
+      "title": "Mesin Fotokopi Pemakan Stapler",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.207779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_es_campur.md",
+      "title": "Kronik Kekacauan Kertas Karbon dan Kelapa Muda",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.207779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Magenta di Meja Nomor Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.207779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_fotokopi.md",
+      "title": "Sumpah Serapah Mesin Pengganda",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.209187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gado-gado.md",
+      "title": "Monotonitas Mesin Fotokopi dan Misteri Bumbu Kacang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.209187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_game_RPG.md",
+      "title": "Ekspedisi Kertas HVS Tingkat Epik",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.209187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_ganggang.md",
+      "title": "Invasi Hijau di Divisi Pembukuan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.210543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gantungan_baju.md",
+      "title": "Misteri Stapler Merah Jambu dan Hanger Pemberontak",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.210543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gayung_air.md",
+      "title": "Saga Sendok Air Merah Muda di Ranah Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.211594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_genangan.md",
+      "title": "Fenomena Cairan Koreksi Kolosal",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.212157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gergaji.md",
+      "title": "Misteri Stapler Bermata Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.212157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gorong-gorong_kota.md",
+      "title": "Ekspedisi Subterranean Stapler Suci",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.213160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_grafika_komputer.md",
+      "title": "Stapler Sang Penyelamat Poligon",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.213160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gramafon.md",
+      "title": "Ritme Aneh Mesin Penjepret Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.213160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_green_energy.md",
+      "title": "Memo Hijau dari Koloni Jamur",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.214649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gula_pasir.md",
+      "title": "Misteri Manis Stapler Bengkok",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.214649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gulai_kambing.md",
+      "title": "Tragedi Perforator Berempah Pekat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.215649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_gurita.md",
+      "title": "Insiden Cefalopoda Di Lantai Empat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.216051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_hadiah_promo.md",
+      "title": "Kekacauan Beraroma Feromon di Lantai Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.216051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_halloween.md",
+      "title": "Agenda Ganjil Divisi Peralatan Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.217052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_handuk_mandi.md",
+      "title": "Kronik Kapas Kantor dan Konspirasi Kertas Karbon",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.217052+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_happily_ever_after.md",
+      "title": "Ode untuk Stapler yang Dicintai",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.217052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_hiasan_dinding.md",
+      "title": "Perihal Klip Kertas dan Lanskap Statis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.218430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_hidroponik.md",
+      "title": "Di Balik Hijau Kubikel",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.218430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_higienitas.md",
+      "title": "Kepanikan Klip Kertas Kotor",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.218430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_hitungan_1+1=2.md",
+      "title": "Masalah Fundamental Departemen Kalkulasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.219831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_idle_game.md",
+      "title": "Stres Kerja Tanpa Jeda",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.219831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_igloo.md",
+      "title": "Eskalasi Esensial Ergonomis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.220833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_ikan_bandeng.md",
+      "title": "Birokrasi Bau Amis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.220833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_ikan_kepala.md",
+      "title": "Senandung Amis Birokrasi Pagi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.220833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_ilalang_(alang-alang).md",
+      "title": "Sindrom Stapler Merambat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.222136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_info_genetik_DNA.md",
+      "title": "Mesin Fotokopi Keturunan Langsung",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.222136+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_interpretive_dance.md",
+      "title": "Tarian Stapler Menuju Pencerahan Korporat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.223138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Klip Kertas Bengkok",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.223138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_irigasi.md",
+      "title": "Stapler Penyelamat Kekeringan Batin",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.224169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jadwal_mendadak.md",
+      "title": "Kepanikan Tingkat Stapler di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.225177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jagung.md",
+      "title": "Misteri Manis di Meja Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.225177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_jahe.md",
+      "title": "Kegemparan Rimpang di Divisi Akuntansi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.226205+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_jajanan_pasar.md",
+      "title": "Operasi Penjepret Hijau Manis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.226205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jaket.md",
+      "title": "Benda Pusaka Departemen Logistik",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.227238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jaket_hujan.md",
+      "title": "Prosedur Operasional Standar Presipitasi Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.227238+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_kantor_jam_pasir.md",
+      "title": "Kronik Pasir Pengukur Produktivitas Semu",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.228261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jamu_tradisional.md",
+      "title": "Kegaduhan Kertas Beraroma Temulawak",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.228261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jamur.md",
+      "title": "Fenomena Filamen Fungi di Filing Kabinet",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.228261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jamur_truffle.md",
+      "title": "Kekacauan Beraroma di Divisi Pembukuan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.229295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_jaring_laba-laba.md",
+      "title": "Efisiensi Filamen di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.229980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jaringan_server.md",
+      "title": "Misteri Di Balik Mesin Faks Yang Bersin",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.229980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jebakan_perangkap.md",
+      "title": "Prosedur Operasional Standar Penjepit Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.230982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_jepit_rambut.md",
+      "title": "Konspirasi Jepit Rambut di Lantai Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.230982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_jimat_keberuntungan.md",
+      "title": "Mesin Fotokopi Pembawa Hoki Yang Sedikit Rewel",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.230982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_jump_scare.md",
+      "title": "Kiamat Kecil Di Bilik Fotokopi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.232300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kaca_pembesar.md",
+      "title": "Misteri Lensa Hilang Divisi Kliping",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.232300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_kafein.md",
+      "title": "Sindrom Senin Pagi Permanen",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.233302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kain_lap.md",
+      "title": "Operasi Lap Suci di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.233664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kain_sutra.md",
+      "title": "Kepanikan Stapler Berbalut Sutra",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.234202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_kaldu.md",
+      "title": "Aroma Stapler di Pagi Hari",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.234202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_kalender_meja.md",
+      "title": "Insiden Pelik Stapler dan Anomali Almanak",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.235204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kamera_film.md",
+      "title": "Misteri Jepretan Perforator Melayang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.235204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kamera_pinhole.md",
+      "title": "Misteri Stapler Kiri yang Hilang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.235204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kamera_polaroid.md",
+      "title": "Misteri Stapler Berwarna Fuchsia",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.236604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kaos_sablon.md",
+      "title": "Misteri Stapler Merah Delima",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.236604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kapak_batu.md",
+      "title": "Prosedur Paleo-Korporat yang Sedikit Lancip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.236604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kapsul_obat.md",
+      "title": "Senin Pagi Berwarna Hijau Neon",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.237987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kapur_barus_(camphor).md",
+      "title": "Aroma Abadi Pengarsipan Ganda",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.237987+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_karaoke.md",
+      "title": "Mesin Fotokopi Bernada Sumbang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.238990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_karat_logam.md",
+      "title": "Operasi Penjepitan Merah Tua",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.238990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_karet_gelang.md",
+      "title": "Protokol Pengikat Segalanya",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.238990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kari_ayam.md",
+      "title": "Tragedi Klip Kertas dan Kuah Kari",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.240481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_kartu_koleksi.md",
+      "title": "Fenomena Filateli Furnitur Fungsional",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.240481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kartu_remi.md",
+      "title": "Manual Pengoperasian Kekacauan Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.240481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_karung_goni.md",
+      "title": "Kertas Mempertanyakan Takdir Karungnya",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.241892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kastil_kuno.md",
+      "title": "Perangko Kerajaan yang Terselip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.241892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kata-kata_motivasi.md",
+      "title": "Operasi Penjepit Kertas Ungu",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.242895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kayu_bakar.md",
+      "title": "Polemik Termodinamika Stapler dan Serat Kayu",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.243351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_keamanan_siber.md",
+      "title": "Operasi Hentakan Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.243351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kecepatan_download.md",
+      "title": "Orde Baru Kecepatan Internet",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.244353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kedelai.md",
+      "title": "Manifesto Mesin Fotokopi Berbasis Nabati",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.244353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_kelinci.md",
+      "title": "Memo Antar Spesies Divisi Logistik",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.244353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kembang_api.md",
+      "title": "Protokol Penyalaan Stapler",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.245771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kenaikan_pangkat.md",
+      "title": "Konspirasi Klip Kertas dan Tangga Korporat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.245771+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kepunahan_dinosaurus.md",
+      "title": "Perkara Klip Kertas Raksasa",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.246775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_keramik_antik.md",
+      "title": "Vas Bunga Penyebab Kegaduhan Statistik",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.246775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_keran_air.md",
+      "title": "Ketika Air Menjadi Terlalu Pribadi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.248938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kerang_mutiara.md",
+      "title": "Operasi Kerang di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.248938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kerja_part_time.md",
+      "title": "Riwayat Ringkas Sang Penjepret Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.249949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kertas_karbon.md",
+      "title": "Misteri Noda Biru Abadi Departemen Pembukuan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.251377+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_keyboard_komputer.md",
+      "title": "Kekacauan Ergonomis di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.251377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kincir_angin.md",
+      "title": "Manifesto Baling-Baling Meja Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.252380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kloning_makhluk.md",
+      "title": "Mesin Salin Jiwa dan Malapetaka Stapler",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.252380+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_klub_debat.md",
+      "title": "Pertarungan Pamungkas Perekat Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.252380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_kolam_renang.md",
+      "title": "Prosedur Penyelamatan Stapler Tenggelam",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.253718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kolong_tempat_tidur.md",
+      "title": "Birokrasi Benda Kanselari Di Bawah Ranjang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.253718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_komik_jepang_(manga).md",
+      "title": "Stapler Samurai Mengamuk Lagi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.254989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_koper.md",
+      "title": "Ekspedisi Stapler yang Hilang ke Sektor 7G",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.255384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kota_pintar_(smart_city).md",
+      "title": "Jepretan Logika Sang Metropolis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.255384+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kotak_kardus.md",
+      "title": "Pemberontakan Sunyi di Departemen Arsip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.256395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_kotak_pensil.md",
+      "title": "Perang Dingin Alat Tulis di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.256395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kristal_salju.md",
+      "title": "Misteri Heksagonal Penjepit Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.257423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kuburan_kapal.md",
+      "title": "Penjepit Kertas Menuju Peristirahatan Akhir",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.257423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kuda_nil.md",
+      "title": "Mamalia Masuk Meja Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.258425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kue_macaron.md",
+      "title": "Insiden Makaron Magenta Di Departemen Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.258425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kue_mochi.md",
+      "title": "Operasi Stapler Rasa Kenyal",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.258425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kunci_inggris.md",
+      "title": "Stapler Pemberontak Di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.259800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kupon_diskon.md",
+      "title": "Penjepit Kertas Kiamat Kecil",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.259800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_kupu-kupu.md",
+      "title": "Prosedur Standar Pengarsipan Lepidoptera",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.260802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_kursi_beroda.md",
+      "title": "Rotasi Takhta Roda Lima",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.261341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_label_harga.md",
+      "title": "Pertarungan Label Departemen Kertas Kusut",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.261341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_labirin.md",
+      "title": "Penjepit Kertas Membuka Jalan Keluar",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.262343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lada_hitam.md",
+      "title": "Protokol Bersin Partikel Hitam",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.262343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lagu_anak-anak.md",
+      "title": "Simfoni Jepretan dan Misteri Tut Tut Tut",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.262343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lagu_jadul.md",
+      "title": "Nada Sumbang Birokrasi Abadi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.263708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lagu_pengantar_tidur.md",
+      "title": "Harmoni Hektar Hektik",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.263708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lampion.md",
+      "title": "Kegemparan Kertas Menyala di Koridor Ketujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.263708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lampu_petromax.md",
+      "title": "Cahaya Purba di Era Digital yang Rewel",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.265065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lampu_sorot.md",
+      "title": "Stapler Pun Membeku Di Bawah Sinar Terang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.265065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lampu_tidur.md",
+      "title": "Insiden Pencahayaan Nokturnal di Koridor Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.266067+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_latihan_kebugaran.md",
+      "title": "Pedal Akuntansi dan Printer Protein",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.266067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_layang-layang.md",
+      "title": "Prosedur Operasional Standar Penerbangan Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.266892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_layout_dark_mode.md",
+      "title": "Komite Penyesuaian Kontras Layar Memutuskan Nasib Dunia Perkantoran",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.267455+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_lemak_nabati.md",
+      "title": "Misteri Margarin Mengkilap",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.267455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_lilin_ulang_tahun.md",
+      "title": "Insiden Lilin Di Departemen Stapler",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.267455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_loket.md",
+      "title": "Prosedur Evakuasi Melalui Lubang Pelubang Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.268714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_mahkota.md",
+      "title": "Hierarki Penjepit Kertas Kerajaan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.268714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_main_hujan.md",
+      "title": "Ritual Hujan Pendingin Stapler",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.269916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_majalah_fesyen.md",
+      "title": "Stapler Merah Jambu Merajai Catwalk",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.269916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_makanan_impor.md",
+      "title": "Pergulatan Alat Tulis Demi Keju Asing",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.270918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_makanan_manis.md",
+      "title": "Intrik Glasir Gula di Departemen Kertas HVS",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.272252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_makanan_mentah.md",
+      "title": "Stapler Salmon Menggugat Dunia",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.272252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_manisan.md",
+      "title": "Stapler Rasa Gula Kapas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.273255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_map_folder.md",
+      "title": "Perjalanan Spiritual Sebuah Amplop Coklat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.273703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_maskot_hewan.md",
+      "title": "Nasib Seekor Tapir di Departemen Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.273703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_mata_kucing.md",
+      "title": "Konspirasi Hening di Ruang Arsip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.274716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_medali.md",
+      "title": "Stapler Pemenang Olimpiade Arsip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.274716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_medusa.md",
+      "title": "Memo Internal Perihal Kekakuan Staf",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.275662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_meja_bundar_ksatria.md",
+      "title": "Pertemuan Agung Alat Tulis yang Menggelikan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.275662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_menanam_padi.md",
+      "title": "Dekrit Lumpur Korporat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.276664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_mengukus_(steaming).md",
+      "title": "Misteri Stapler Berasap di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.276664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_mentega.md",
+      "title": "Stapler Tercinta Mengapa Kau Berlumur Mentega",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.276664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_meriam.md",
+      "title": "Efisiensi Pelontar Kertas Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.278004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_mesin_diesel.md",
+      "title": "Mesin Penyeduh Kopi Paling Efisien Se-Jabodetabek",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.278004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_mesin_jet.md",
+      "title": "Stapler Terbang Menuju Senja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.279006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_mesin_tik.md",
+      "title": "Mesin Ketik Penentu Nasib Birokrasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.279482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_meteor_jatuh.md",
+      "title": "Bencana Kosmik di Ruang Fotokopi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.279482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_metode_modern_pesugihan_instan.md",
+      "title": "Stapler Pembuka Portal Rezeki",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.280484+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_kantor_mikrotransaksi.md",
+      "title": "Penjepret Kertas Berlangganan Mingguan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.280484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_minotaur.md",
+      "title": "Labirin Kertas Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.280484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_minyak_goreng.md",
+      "title": "Misteri Viskositas Stapler Omega",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.281843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_mixer_kue.md",
+      "title": "Pengaduk Nasib Korporat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.281843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_monopoli.md",
+      "title": "Algoritma Penjatahan Karet Penghapus",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.281843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_monumen.md",
+      "title": "Monumen Klip Kertas dan Kutukan Formulir P-38b",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.283234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_museum.md",
+      "title": "Pelarian Alat Tulis Dari Rutinitas Mematikan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.283234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Insiden Fauna Lantai Tiga Belas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.284236+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_nail_art.md",
+      "title": "Kilauan Kuteks Mengalahkan Kertas Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.284236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_nama_produk.md",
+      "title": "Perihal Penjepit Kertas dan Semesta yang Sedikit Miring",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.284236+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_neanderthal.md",
+      "title": "Memo Mammoth Untuk Senin Pagi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.285585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_night_market.md",
+      "title": "Stapler Paling Penting Sejagat Raya",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.286887+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_nonton_maraton_(binge_watching).md",
+      "title": "Konspirasi Klip Kertas dan Akhir Musim yang Mengejutkan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.287893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_oksigen.md",
+      "title": "Prosedur Pernapasan Perkantoran Paripurna",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.289018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_pabrik.md",
+      "title": "Epifani Penjepit Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.290092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pameran_budaya.md",
+      "title": "Stapler Menari Di Atas Borobudur Miniatur",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.291156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_panci_presto.md",
+      "title": "Insiden Tekanan Tinggi di Lantai Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.293181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_pandangan_alternatif.md",
+      "title": "Kronik Pembebasan Klip Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.293181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_panel_kontrol.md",
+      "title": "Ode untuk Stapler yang Hilang Arah",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.294244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_papan_tulis.md",
+      "title": "Anomali Spidol Permanen di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.294244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_paradoks.md",
+      "title": "Mesin Fotokopi Penyedot Eksistensi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.298774+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_partikel_subatomik.md",
+      "title": "Fluktuasi Fatal di Ruang Fotokopi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.299829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pasar_malam.md",
+      "title": "Riuh Rendah Klip Kertas Raksasa",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.300864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pasar_ternak.md",
+      "title": "Hari Penimbangan Alat Tulis Nasional",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.300864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pasir_hisap.md",
+      "title": "Misteri Lengket di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.311301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_patung_manusia_salju.md",
+      "title": "Monumen Kertas Beku di Koridor Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.313535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_payung.md",
+      "title": "Episentrum Penjepit Kertas Orbital",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.313535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pejabat_penting.md",
+      "title": "Odisei Sebuah Klip Kertas Resmi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.314543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pelapisan_krom.md",
+      "title": "Kilau Logam Mengguncang Birokrasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.315557+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_pelet_makanan_ternak.md",
+      "title": "Revolusi Pelet Stapler Korporat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.316628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_pembajakan_(konteks_pertanian).md",
+      "title": "Stapler Pembelah Bumi Permai",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.316628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_pemotong_kuku.md",
+      "title": "Kisah Pelik Pemotong Kuku Divisi Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.317670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_penanda_buku.md",
+      "title": "Perkara Penanda Halaman dan Stapler Pusaka",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.318820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_penghapus_papan_tulis.md",
+      "title": "Protokol Debu Papan Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.319857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_penimbunan_(hoarding_disorder).md",
+      "title": "Invasi Senyap Pasukan Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.319857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_penjilidan.md",
+      "title": "Prosedur Pengikatan Dokumen Permanen",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.320861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_pepaya.md",
+      "title": "Konspirasi Alat Tulis Matang di Pohon",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.326539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_percetakan.md",
+      "title": "Kronik Kertas Kusut Cetakan Kilat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.327708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_perhiasan_imitasi.md",
+      "title": "Misteri Klip Kertas Berkilau",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.328707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_permainan_bekel.md",
+      "title": "Protokol Pentalan Kelima",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.328707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_permainan_roguelike.md",
+      "title": "Manual Bertahan Hidup Divisi Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.328707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_perpustakaan.md",
+      "title": "Misteri Origami Logam di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.330178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_persediaan.md",
+      "title": "Konspirasi Klip Kertas Magenta",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.330178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_piala_kemenangan.md",
+      "title": "Trofi Stapler Mengubah Segalanya Mungkin Tidak",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.331180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Birokrasi Penjepit Kertas Adalah Koentji",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.331180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pintu_keluar.md",
+      "title": "Mesin Penjepit Kertas Penentu Nasib",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.332194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pipa_pvc.md",
+      "title": "Balada Pipa dan Pembolong Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.332194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pipa_rokok.md",
+      "title": "Misteri Pipa Pemersatu Stapler",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.333197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_piramid.md",
+      "title": "Geometri Produktivitas Ganjil",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.333197+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_plat_nomer_kendaraan.md",
+      "title": "Operasi Stapler Karatan dan Misteri Angka Belakang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.334320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_plot_twist.md",
+      "title": "Insiden Mesin Serut Dokumen Berwarna Ungu",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.334320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pojok_terpencil_kota.md",
+      "title": "Mesin Jilid Penyambung Peradaban Filateli",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.335323+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_kantor_pompa_vakum.md",
+      "title": "Kronik Kekacauan Penjepit Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.336226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_popcorn.md",
+      "title": "Operasi Penjepit Kertas Berondong",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.336226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_powerbank.md",
+      "title": "Energi Cadangan Untuk Jiwa yang Lelah",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.337229+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_prasasti.md",
+      "title": "Balada Batu Bertinta dan Birokrasi Absurd",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.337229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_printer_dot_matrix.md",
+      "title": "Mesin Cetak Zaman Batu Menuju Ketidakpastian",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.337229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_proposal_bisnis.md",
+      "title": "Stapler Itu Ternyata Senjata Proposal Pembunuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.338600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_prosotan.md",
+      "title": "Luncur Cepat Hemat Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.338600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_proyektor_presentasi.md",
+      "title": "Anatomi Kepanikan Sebuah Proyektor Kantor",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.339863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_pulau_terpencil.md",
+      "title": "Ekspedisi Map Jepit Menuju Entah Berantah",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.340727+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_pusat_oleh-oleh_khas.md",
+      "title": "Stapler Peradaban Hilang Kinyis Kinyis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.340727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_ramalan_bintang.md",
+      "title": "Konstelasi Klip Kertas Kosmik",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.341729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_rapat_rutin.md",
+      "title": "Prosedur Pengadaan Udara Segar",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.341729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_rautan_pensil.md",
+      "title": "Misteri Mesin Serut Pensil Koridor Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.341729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Agenda Rahasia Divisi Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.343088+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_rice_cooker.md",
+      "title": "Misteri Panci Ajaib Divisi Tujuh Belas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.343088+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_roller_coaster.md",
+      "title": "Proyeksi Adrenalin Kertas Karbon",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.344091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_rolling_pin_kayu.md",
+      "title": "Departemen Pengadaan Benda Tumpul Beroda",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.345056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_ruang_guru.md",
+      "title": "Misteri Stapler Merah Jambu Pembawa Petaka",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.345056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_ruang_istirahat.md",
+      "title": "Anomali Mesin Kopi dan Pemberontakan Klip Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.346059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_rumput.md",
+      "title": "Rumput Tetangga Selalu Lebih Rapi Terstapler",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.346059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_sabuk_pengaman.md",
+      "title": "Prosedur Evakuasi Kursi Berstandar Internasional",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.346059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_sabun_cuci_tangan.md",
+      "title": "Misteri Buih Lavender di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.347486+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_saham.md",
+      "title": "Penjepit Kertas Pemicu Kepanikan Bursa",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.347486+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_salon_kecantikan.md",
+      "title": "Kutikula Ketikan Kesepuluh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.348489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_saluran_got.md",
+      "title": "Operasi Penyelamatan Beige Tujuh XG",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.349315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_santan_kelapa.md",
+      "title": "Regulasi Stapler dan Aroma Tropis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.349315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_saos_tomat.md",
+      "title": "Kegemparan Botol Merah di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.350317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_saripati.md",
+      "title": "Hari Paling Produktif Sedunia",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.350317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_scrabble.md",
+      "title": "Rapsodi Stapler Di Atas Papan Kata",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.350317+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_script_otomatis.md",
+      "title": "Ode Mesin Ketik dan Algoritma yang Merajuk",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.351738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_seafood.md",
+      "title": "Lobster Merah Jambu di Laci Arsip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.351738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Revolusi Kertas Karbon Tingkat Lanjut",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.352740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_sebatang_bambu.md",
+      "title": "Bambu Penyeimbang Alur Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.353350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_sekolah_hewan_peliharaan.md",
+      "title": "Stapler Sebagai Tolok Ukur Peradaban Hewani",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.353350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_seledri.md",
+      "title": "Krisis Krenyes di Meja Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.354352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_semir_sepatu.md",
+      "title": "Misteri Kilap Sepatu dan Kekacauan Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.354352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_semprotan_serangga.md",
+      "title": "Invasi Stapler Beraroma Karbon",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.354352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Mesin Fotokopi Peramal Nasib Kantor",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.355699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_serat_optik.md",
+      "title": "Balada Kabel Pelangi dan Pemilah Isi Staples",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.355699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_serbet_meja.md",
+      "title": "Konspirasi Serbet Rasa Rendang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.356702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_seruling.md",
+      "title": "Sonata Stapler Sumbang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.357249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_servis_online_berbayar.md",
+      "title": "Misteri Stapler Pembangkang dan Langganan Digital",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.357249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_shower_gel.md",
+      "title": "Misteri Dispenser Sabun Yang Terlalu Wangi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.358251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Epik Penjepit Kertas Magenta",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.358251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_sinar_matahari.md",
+      "title": "Misteri Optik Meja Kerja Sepuluh Pagi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.359086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_singgasana.md",
+      "title": "Takhta Kertas HVS Sang Manajer",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.359086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_sistem_gacha.md",
+      "title": "Pergulatan Suci Mendapatkan Klip Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.360088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_sistem_penanggalan.md",
+      "title": "Perkara Selasa Ketiga dan Penjepit Kertas Biru",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.360088+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_skuter.md",
+      "title": "Prosedur Standar Pengoperasian Klip Kertas Bergerak",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.360088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_sol_sepatu.md",
+      "title": "Revolusi Alas Kaki Perkantoran",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.361419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_sop_ayam.md",
+      "title": "Formulir F4 Rasa Kaldu",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.361419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_sop_buntut.md",
+      "title": "Buntut Birokrasi Berkuah Sedap",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.361419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_spesimen_yang_diawetkan.md",
+      "title": "Hilangnya Kumbang Giok dan Konspirasi Penjepit Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.362421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_spons_cuci_piring.md",
+      "title": "Memo Lembap Misteri Lembap",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.362421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perangkat Efisiensi Pegawai Unggul",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.363741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_stasiun_kereta_api.md",
+      "title": "Insiden Stapler di Jalur Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.363741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_stempel.md",
+      "title": "Cap Merah Penentu Nasib Semesta Kantor",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.363741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_stiker_di_medsos.md",
+      "title": "Kudeta Kertas Kuning Melawan Jempol Digital",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.365204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_suara_pengumuman.md",
+      "title": "Misteri Emosi Penjepit Kertas Nomor Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.365204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_sumur_tua.md",
+      "title": "Sumur Keramat Pengarsipan Cepat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.366290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_superfood.md",
+      "title": "Stapler Berbisik dan Quinoa Berpendar",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.366290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_surat_jalan_logistik.md",
+      "title": "Stapler Penyebab Kekacauan Antar Departemen",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.367291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_sushi_sashimi.md",
+      "title": "Misteri Hilangnya Penjepret Kertas Keramat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.367291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_t-rex.md",
+      "title": "Hari Rabu yang Agak Raksasa",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.368096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_taksi.md",
+      "title": "Stapler Keramat dan Taksi Arah Antah Berantah",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.368096+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_tali_jemuran.md",
+      "title": "Hari Ketika Stapler Berayun",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.369099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tali_rafia.md",
+      "title": "Anomali Rafia Divisi Keuangan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.369099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tali_untuk_loncat_tali.md",
+      "title": "Arsip Lompatan Kuantum Perkantoran",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.369099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_taman_bermain.md",
+      "title": "Pergulatan Ergonomis di Zona Rekreasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.370569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_taman_kota.md",
+      "title": "Manifesto Pensil 2B di Hamparan Tulip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.370569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_taman_safari.md",
+      "title": "Perihal Penjepit Kertas dan Migrasi Gnu Tahunan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.371571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tanda_seru.md",
+      "title": "Prahara Titik Penting Terakhir",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.372674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tanda_tanya.md",
+      "title": "Stakhanovisme Stapler dan Krisis Interogatif",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.372674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_tanduk_rusa.md",
+      "title": "Prosedur Operasional Standar Untuk Tanduk yang Tersesat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.373676+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_kantor_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Kurang Ajar Itu",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.373676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_taplak_meja.md",
+      "title": "Misteri Motif Kain Penutup Meja Makan Siang",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.373676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_teko_minuman.md",
+      "title": "Mesin Seduh Pencabut Kewarasan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.375039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_telepon_umum_jadul.md",
+      "title": "Telepon Umum Pengusik Ketenangan Birokrasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.375039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_teleskop.md",
+      "title": "Insiden Optik di Divisi Pemrosesan Angka",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.376041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_telur_(hasil_unggas_piaraan).md",
+      "title": "Dilema Oval Di Departemen Arsip",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.376471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tepung_tapioka.md",
+      "title": "Misteri Stapler yang Lenyap dan Konspirasi Kanji",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.376471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tepung_terigu.md",
+      "title": "Operasi Rahasia Adonan Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.377473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_termometer.md",
+      "title": "Kisah Temperatur Stapler yang Kelewat Ambisius",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.377473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_termos.md",
+      "title": "Hari Ketika Kopi Mengubah Segalanya",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.377473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_terowongan.md",
+      "title": "Prosedur Evakuasi Jalur Tikus Korporat",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.378766+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_terumbu_karang.md",
+      "title": "Regulasi Terumbu Meja Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.378766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tikar_anyaman.md",
+      "title": "Permadani Penyebab Kegelisahan Alat Tulis",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.380377+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_tiket_konser.md",
+      "title": "Stapler Sakral dan Simfoni yang Sirna",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.380881+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_tirai_jendela.md",
+      "title": "Konspirasi Tirai dan Pembolong Kertas",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.381883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tisu_toilet.md",
+      "title": "Insiden Serat Selulosa dan Logam Jepit di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.381883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_topi_fedora.md",
+      "title": "Misteri Stapler Biru dan Fedora Kelabu",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.382952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_travel_murah.md",
+      "title": "Stapler Penjelajah Anggaran Rendah",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.382952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_tutup_botol.md",
+      "title": "Pergolakan Plastik Ungu di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.383958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_uang_mainan.md",
+      "title": "Riwayat Fiskal Stapler Nomor Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.383958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_ubin_lantai.md",
+      "title": "Departemen Perkeramikan dan Alat Tulis Berjalan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.384967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_ukuran_spasi.md",
+      "title": "Anomali Paragraf Ketujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.385444+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_ulat_bulu.md",
+      "title": "Kiamat Kecil di Meja Nomor Tiga",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.385444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_video_VHS.md",
+      "title": "Harmoni Hentakan Jepretan di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.386446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor_visual_novel.md",
+      "title": "Romansa Stapler yang Tidak Pernah Diminta",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.386446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_voucher_belanja.md",
+      "title": "Kupon Kertas Pemecah Semangat Kerja",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.387357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_wahana_rumah_hantu.md",
+      "title": "Efisiensi Teror Di Lorong Formulir",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.387357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_wajan_penggorengan.md",
+      "title": "Prosedur Penggorengan Memorandum Internal Mendesak",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.388360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_waterpark.md",
+      "title": "Perihal Perosotan Proyeksi Pendapatan",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.388360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor_writer_s_block.md",
+      "title": "Entitas Alat Tulis Pembasmi Inspirasi",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.388360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor_zat_besi.md",
+      "title": "Logam Berat di Lantai Tujuh",
+      "path": "gemini/benda/160 Alat Kantor/alat_kantor_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.389733+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 410,
+  "readingTimeMinutes": 2063,
+  "totalFileCount": 410,
+  "totalReadingTimeMinutes": 2063,
+  "lastUpdated": "2025-05-09T03:34:08.695446+00:00"
+}

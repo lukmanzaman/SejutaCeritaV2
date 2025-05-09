@@ -1,0 +1,3029 @@
+{
+  "name": "158 Alat Rumah Tangga",
+  "path": "gemini/benda/158 Alat Rumah Tangga",
+  "files": [
+    {
+      "name": "alat_rumah_tangga_CSS_di_html.md",
+      "title": "Kasus Properti Kolong Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.585654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_DLC_(Downloadable_Content).md",
+      "title": "Pelanggan Prioritas Rendah Atau Sekadar Teko Malas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.585654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_GPU_terbaru.md",
+      "title": "Kartu Grafis Penyebab Kegaduhan Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.587097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_Highlighter_warna-warni.md",
+      "title": "Spektrum Emosi Perabot Dapur Pak Barnaby",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.588399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_Mesin_Babbage.md",
+      "title": "Roti Gosong Perhitungan Diferensial",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.588399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_TV_hitam_putih.md",
+      "title": "Ode untuk Sebuah Kotak Monokrom",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.588399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_abakus_sempoa.md",
+      "title": "Mesin Hitung Pembersih Debu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.588399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_abominable_snowman.md",
+      "title": "Dilema Debu dan Makhluk Berbulu dari Antah Berantah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.590333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_acara_17_agustusan.md",
+      "title": "Hari Raya Alat Berdengung di Griyo Asri",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.590333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_acara_sains_populer_di_tv.md",
+      "title": "Pembersih Karpet Yang Agak Terlalu Antusias",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.591335+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_rumah_tangga_acara_tv_jadul.md",
+      "title": "Frekuensi Kopi Pagi Hari",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.591335+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_adonan_semen.md",
+      "title": "Saga Sendok Semen dan Blender yang Berbisik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.592324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_air_kelapa.md",
+      "title": "Manual Blender yang Terlalu Banyak Berpikir",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.592324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_air_putih.md",
+      "title": "Kiamat Kecil di Dapur Pak Broto",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.593327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_alat_dapur.md",
+      "title": "Perang Dingin Dengan Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.593327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_alat_kantor.md",
+      "title": "Konspirasi Pemanggang Roti dan Kursi Ergonomis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.593327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_alat_medis.md",
+      "title": "Manual Setrika Bagi Pengguna yang Bingung Secara Medis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.594613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_alat_olahraga.md",
+      "title": "Perjuangan Keras Setrika Panas Di Atas Sepeda Statis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.594613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_alat_pel.md",
+      "title": "Lantai Licin Menuju Kegilaan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.595615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_alat_pembuka_botol.md",
+      "title": "Perang Dingin Di Laci Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.596102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_alat_pembuka_kaleng.md",
+      "title": "Operasi Pembebasan Sarden Skala Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.596102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_alat_peraga.md",
+      "title": "Debu di Paru Paru Plastik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.597105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_alat_sekolah.md",
+      "title": "Perang Dingin Perabotan Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.597105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_aliran_minimalis.md",
+      "title": "Riwayat Sendok Garpu yang Terlalu Berarti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.597105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_amuba.md",
+      "title": "Operasi Pembersihan Mikroba Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.598586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_anak_magang.md",
+      "title": "Prosedur Standar Operasional Blender Emosional",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.598586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_angin_sepoi-sepoi.md",
+      "title": "Fenomena Roti Bakar Bermotif Aneh",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.599588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_angka_keberuntungan.md",
+      "title": "Angka Ganjil Perabot Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.599588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_animatronik.md",
+      "title": "Konspirasi Pembuat Wafel dan Sekutunya",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.600850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_antrian_panjang.md",
+      "title": "Perkara Kalibrasi Ketel Uap",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.600850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_apokalips_zombie.md",
+      "title": "Blender Terakhir di Bumi Bagian Sini",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.601850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_aromaterapi.md",
+      "title": "Perang Dingin Aroma Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.601850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_asap_tebal.md",
+      "title": "Pagi Berkabut Di Ruang Makan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.601850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_asinan_acar.md",
+      "title": "Perburuan Stoples Keramat di Dapur Neraka",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.603229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_aspirin.md",
+      "title": "Pil Pusing Pengisap Debu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.603229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_babi_hutan.md",
+      "title": "Pemberontakan Pengering Rambut Melawan Invasi Moncong",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.603229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_baca_pidato.md",
+      "title": "Pemanggang Roti Berpidato di Pagi Hari",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.604659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_bahasa_hewan.md",
+      "title": "Manual Operasi Rumah Tangga Menurut Seekor Kucing",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.604659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_bahasa_non-verbal.md",
+      "title": "Sandi Morse Mesin Cuci dan Konspirasi Peralatan Lainnya",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.605661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_baju_selam.md",
+      "title": "Operasi Pembersihan Laut Dalam Ruang Tamu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.605661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_balai_kota.md",
+      "title": "Perang Dingin Pemanggang Roti Melawan Birokrasi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.605661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_balapan_karung.md",
+      "title": "Lomba Melompat Goni Divisi Perkakas Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.607135+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_balon_udara_mainan.md",
+      "title": "Konspirasi Pemanggang Roti Melawan Gravitasi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.607135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_bambu.md",
+      "title": "Perang Dingin Dapur Bambu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.607135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_banana_split.md",
+      "title": "Konspirasi Pencuci Piring dan Pencuci Mulut",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.608605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_bandara.md",
+      "title": "Pergolakan Perabot Di Gerbang Udara",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.608605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_bangku_sekolah.md",
+      "title": "Manifesto Mesin Pengocok Telur di Ruang Kelas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.609608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_bantal_leher.md",
+      "title": "Leher Bahagia Rumah Berantakan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.609608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_barang_KW_imitasi.md",
+      "title": "Perabotan Rumah Tangga Menentang Takdirnya Sendiri",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.610641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_barang_dari_kayu.md",
+      "title": "Revolusi Sendok Garpu Kayu Melawan Penggorengan Teflon",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.610641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_barang_sekali_pakai.md",
+      "title": "Saga Perangkat Sekali Pakai Pinggiran Kota",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.610641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_baterai.md",
+      "title": "Konspirasi Voltase Rendah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.611998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_batu_karang.md",
+      "title": "Keajaiban Kalsium Karbonat Di Dapur Anda",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.611998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_batu_permata.md",
+      "title": "Riwayat Sendu Batu Akik dan Pengisap Debu Durjana",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.613000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_batu_sungai.md",
+      "title": "Riwayat Batu Sungai Multifungsi Barnabas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.613000+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_bayam.md",
+      "title": "Pemberontakan Pagi Beraroma Besi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.614432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_bengkel_servis_perbaikan.md",
+      "title": "Servis Elektronik Yang Sedikit Keluar Jalur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.614432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_benih.md",
+      "title": "Evolusi Dapur Yang Tak Direncanakan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.615551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_berburu.md",
+      "title": "Perburuan Agung di Lorong Tiga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.615551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_beton.md",
+      "title": "Mesin Cuci Pengguncang Fondasi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.615551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_bilangan_tak_berhingga.md",
+      "title": "Perang Salib Melawan Partikel Sub-Atomik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.616930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_bintang_laut.md",
+      "title": "Manual Perawatan Echinodermata dan Elektronik Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.616930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_bis_kota.md",
+      "title": "Roti Panggang Pergi Tamasya",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.617934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_blender_dapur.md",
+      "title": "Riwayat Singkat Pemusnah Buah Berkecepatan Tinggi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.617934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_bola_kristal.md",
+      "title": "Peramal Penyedot Debu Bermasalah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.619194+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_bonsai.md",
+      "title": "Balada Pemanggang Roti dan Pohon Cemara Miniatur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.619194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_bor_tanah.md",
+      "title": "Manual Penggunaan Bor Bumi Skala Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.620196+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_botol_susu_bayi.md",
+      "title": "Insiden Pelik Dot Penghisap Jiwa",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.620844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_branding_produk.md",
+      "title": "Revolusi Sendok Teh Dimulai Sekarang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.621429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_buah_apukat.md",
+      "title": "Misteri Pemanggang Roti Dan Tragedi Guacamole",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.621429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_bubur_(konteks__makanan).md",
+      "title": "Drama Semangkuk Bubur dan Aspirasi Blender",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.622431+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_buket_bunga.md",
+      "title": "Perang Dingin Di Dapur Tuan Pringgodani",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.622431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_buku_bergambar.md",
+      "title": "Manual Operasi Pembuat Kopi yang Terlalu Puitis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.622431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_buku_mewarnai.md",
+      "title": "Manual Perawatan Jiwa Dengan Krayon",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.623853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_buku_pelajaran_bahasa_inggris.md",
+      "title": "Konspirasi Dapur Beraksen Ratu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.623853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_buku_tahunan.md",
+      "title": "Nostalgia Elektronik dan Debu Masa Lalu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.624781+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_buku_teka-teki_silang.md",
+      "title": "Hari Ketika Kulkas Berbisik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.624781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_buku_tulis.md",
+      "title": "Manual Pemeliharaan Jiwa Perangkat Keras",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.625783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_bumper_cars.md",
+      "title": "Perang Dingin Di Atas Roda Kastor",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.625783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_bunga_bangkai.md",
+      "title": "Aroma Teknologi Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.626610+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_bunga_matahari.md",
+      "title": "Simfoni Toaster Untuk Sang Surya Mini",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.626610+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_bungkus_dari_daun_pisang.md",
+      "title": "Konspirasi Perangkat Dapur Berbungkus Hijau",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.626610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_burung_dodo.md",
+      "title": "Fauna Eksotis dan Filsafat Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.628027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_cahaya_bulan.md",
+      "title": "Pengorbanan Blender Demi Sinar Rembulan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.628027+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_cat_air.md",
+      "title": "Misteri Kroma Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.629029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_caviar.md",
+      "title": "Riwayat Getar Blender dan Telur Ikan Mahal",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.629029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_cawan_mangkok.md",
+      "title": "Elegi Porselen Retak di Unit Tujuh Belas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.629029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_celengan.md",
+      "title": "Konspirasi Penyedot Debu Tapir Keramik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.630462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_cengkeh.md",
+      "title": "Kisah Aroma Ganjil dan Ambisi Perangkat Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.630462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_cerita_versi_revisionis.md",
+      "title": "Roti Panggang Mengoreksi Dirinya Sendiri",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.631424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_challenge_yg_viral.md",
+      "title": "Kegaduhan Kabel Dan Ketel Listrik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.632487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_cheat_game.md",
+      "title": "Kudeta Dapur Beraroma Alpukat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.632487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_cosplay.md",
+      "title": "Keajaiban Saringan Teh Antargalaksi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.633537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_cryptozoology.md",
+      "title": "Misteri Penghuni Mesin Pengering",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.633537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_cumi-cumi.md",
+      "title": "Blender Berbisik Cumi Melirik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.634468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_dadu.md",
+      "title": "Roti Panggang Penentu Nasib",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.634468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_daerah_kutub.md",
+      "title": "Krisis Pemanggang Di Negeri Es",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.635470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Revolusi Rendah Garam di Rak Piring",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.635470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Roti Gosong Rasa Penyesalan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.635470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_dasar_palung_mariana.md",
+      "title": "Perihal Pemanggang Roti di Zona Hadal",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.636773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_daun_kering.md",
+      "title": "Perang Dingin Peralatan Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.636773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_deja_vu.md",
+      "title": "Pemanggang Roti Hari Kemarin",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.637775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_di_atas_meja_makan.md",
+      "title": "Insiden Meja Dapur Dan Konspirasi Pemanggang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.638252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_diet_keto.md",
+      "title": "Operasi Penyelamatan Alpukat dari Cengkeraman Silikon",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.638252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_diet_paleo.md",
+      "title": "Blender Prasejarah Mengguncang Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.639254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_dispenser.md",
+      "title": "Mesin Penyejuk Dahaga Berjiwa Rumit",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.639688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_dodecahedron.md",
+      "title": "Geometri Penggorengan yang Meresahkan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.639688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_dramatic_exit.md",
+      "title": "Pelarian Agung Panci Presto",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.640690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_dungeon_gelap.md",
+      "title": "Riwayat Singkat Mesin Cuci di Lorong Kegelapan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.640690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_durian.md",
+      "title": "Operasi Penghalusan Buah Berduri",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.641689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_efek_placebo.md",
+      "title": "Harmoni Rumah Tangga Berkat Kekuatan Pikiran (dan Sedikit Listrik)",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.642574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_ekspresi_wajah.md",
+      "title": "Perang Dingin Di Dapur Tuan Wicaksono",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.642574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_emas_sepuhan.md",
+      "title": "Kilau Palsu Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.643577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_emoji_dan_atau_emoticon.md",
+      "title": "Manual Perasaan Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.643577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_ending_alternatif.md",
+      "title": "Operasi Optimalisasi Rumah Tangga Yang Agak Kebablasan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.644485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_flash_disk.md",
+      "title": "Perang Dingin Dapur Tanpa Es",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.644485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_font_pairing.md",
+      "title": "Fontastropi di Rak Piring",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.644485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_food_court.md",
+      "title": "Mesin Penggiling Merica dan Malapetaka Makan Siang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.645693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_foto_orang_penting_di_dinding.md",
+      "title": "Konspirasi Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.647041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_fotokopi.md",
+      "title": "Operasi Senyap Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.647041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_gado-gado.md",
+      "title": "Blender Keroncong Penyelamat Jiwa",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.647041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_game_bajakan.md",
+      "title": "Krisis Roti Panggang Dan Konspirasi Perangkat Lunak",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.649222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_game_open_world.md",
+      "title": "Petualangan Epik Mencairkan Bunga Es",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.649997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_ganggang.md",
+      "title": "Insiden Kenop Pemanggang Roti Hari Selasa",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.649997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_gantungan_baju.md",
+      "title": "Fenomena Filamen Pembengkok Pakaian",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.651001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_garansi.md",
+      "title": "Dilema Pemanggang dan Regulasi Partikel Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.651999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_gaya_dramatis.md",
+      "title": "Ode Untuk Sebuah Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.652575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_genangan.md",
+      "title": "Genangan Ganjil di Bawah Pendingin Pintar",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.652575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_gergaji.md",
+      "title": "Kegaduhan Ergonomis di Lorong Tujuh",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.653596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_gorong-gorong_kota.md",
+      "title": "Logika Licin Lorong Lembap",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.653596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_grafika_komputer.md",
+      "title": "TekaTeki Teko Teh Termodinamis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.655317+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_gramafon.md",
+      "title": "Serenada Mesin Pembuat Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.655317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_green_energy.md",
+      "title": "Pemanggang Roti Yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.656012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_gula_pasir.md",
+      "title": "Operasi Penggantian Garam Kosmik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.656012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_gulai_kambing.md",
+      "title": "Tragedi Termodinamika Daging Domba",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.662336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_gurita.md",
+      "title": "Periuk Penjerat Kraken Kecil",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.663338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_hadiah_promo.md",
+      "title": "Manual Pengoperasian Takdir Ruang Tamu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.663338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_halloween.md",
+      "title": "Debu Kosmik Di Malam Keramat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.674119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_happily_ever_after.md",
+      "title": "Persekongkolan Perabot Rumah Remeh",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.676208+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_higienitas.md",
+      "title": "Ode Untuk Lap Pel Yang Terlupakan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.676208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_hitungan_1+1=2.md",
+      "title": "Perang Dingin Di Dapur Atas Nama Angka Dua",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.677349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_hompimpa.md",
+      "title": "Nasib Ditentukan Putih Atau Hitam Di Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.677349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_igloo.md",
+      "title": "Dingin Tak Terduga di Halaman Nyonya Periwinkle",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.681392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_ikan_bandeng.md",
+      "title": "Revolusi Dapur Akibat Seekor Bandeng",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.682397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_ikan_sidat.md",
+      "title": "Kegemparan Elektrik Fauna Licin",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.683395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_ilalang_(alang-alang).md",
+      "title": "Rumput Liar Penguasa Perabot",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.683395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_info_genetik_DNA.md",
+      "title": "Kode Roti Bakar Warisan Leluhur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.684797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_interpretive_dance.md",
+      "title": "Ekspresi Kinetik Peralatan Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.684797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Regulasi Perabotan Rumah Tangga Nasional",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.684797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_irigasi.md",
+      "title": "Revolusi Hidrologi Halaman Belakang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.685799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jadwal_mendadak.md",
+      "title": "Pagi yang Remah di Kompleks Bunga Indah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.686860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jagung.md",
+      "title": "Elegi Mesin Berondong Jagung",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.686860+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_jahe.md",
+      "title": "Perang Dingin Dapur dan Akar Wangi Pemberontak",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.687862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_jajanan_pasar.md",
+      "title": "Pemanggang Roti Mengincar Kue Lapis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.689067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jaket.md",
+      "title": "Perang Dingin Di Dapur Barnaby",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.689509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_jaket_hujan.md",
+      "title": "Konspirasi Pemanggang Roti Di Hari Selasa",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.689509+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_jam_pasir.md",
+      "title": "Kegaduhan Butiran Waktu Di Lorong Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.690511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jam_saku.md",
+      "title": "Sinkronisitas Mematikan Mesin Cuci",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.690511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_jamu_tradisional.md",
+      "title": "Revolusi Blender Beraroma Kencur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.690511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_jamur.md",
+      "title": "Apartemen Aroma Ambiguitas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.691877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_jamur_truffle.md",
+      "title": "Ode untuk Umbi di Mesin Cuci",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.691877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jaring_laba-laba.md",
+      "title": "Perang Salib Melawan Filamen Sutra",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.692879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jaring_nelayan.md",
+      "title": "Riwayat Riuh Rendah Perkakas Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.692879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jaringan_server.md",
+      "title": "Konektivitas Kritis Perangkat Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.721793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jebakan_perangkap.md",
+      "title": "Opera Sabun Sebuah Pemanggang Roti dan Filsuf Berkumis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.723091+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "alat_rumah_tangga_jembatan_gantung.md",
+      "title": "Epik Penghisap Debu Penyelamat Jurang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.724156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jepit_rambut.md",
+      "title": "Keajaiban Di Ujung Sapu Ijuk",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.725857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jepitan_baju.md",
+      "title": "Kode Etik Pengait Pakaian Kompleks Permai",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.743149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jimat_keberuntungan.md",
+      "title": "Pemanggang Roti Penentu Nasib",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.743149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_jump_scare.md",
+      "title": "Rumah Ini Menginginkan Jantungku",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.744155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kaca_pembesar.md",
+      "title": "Kronik Kebersihan Skala Nano",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.748103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kafein.md",
+      "title": "Persekongkolan Perkakas Pagi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.749224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kain_lap.md",
+      "title": "Misteri Lap Dapur Penyebab Kekacauan Kontinental",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.750241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kaktus.md",
+      "title": "Persekutuan Rahasia Pemanggang Roti dan Duri Gurun",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.750241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kaldu.md",
+      "title": "Hidup Ini Terkadang Seperti Saringan Berkarat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.752418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kalender_meja.md",
+      "title": "Kronik Keteraturan Kosmik Pak Buntoro",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.752418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_kalkun.md",
+      "title": "Perang Perabot Dan Pesta Unggas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.753523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_kamera_film.md",
+      "title": "Misteri Mesin Cuci Menggerutu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.753523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kamera_pinhole.md",
+      "title": "Manual Pengoperasian Perangkat Dapur Pemberontak",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.754596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kapsul_obat.md",
+      "title": "Blender Berbisik Ungu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.755669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kapur.md",
+      "title": "Jangan Pernah Menggosok Kapur Dengan Lumut Bulan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.755669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kapur_barus_(camphor).md",
+      "title": "Perang Dingin Di Dalam Lemari Pakaian",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.756690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_karat_logam.md",
+      "title": "Konspirasi Kecokelatan di Laci Perkakas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.757706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_karet_gelang.md",
+      "title": "Keajaiban Elastisitas Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.757706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kari_ayam.md",
+      "title": "Kiamat Kecil Di Dapur Pak Broto",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.759235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_karnaval.md",
+      "title": "Pesta Porak Poranda Para Perkakas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.785449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kartu_koleksi.md",
+      "title": "Piring Terbang di Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.790605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kartu_remi.md",
+      "title": "Nasib Di Tangan Setrika",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.791987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_karung_goni.md",
+      "title": "Saga Goni dan Pemukul Lalat yang Terlupakan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.791987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kastil_kuno.md",
+      "title": "Manual Instruksi Teko Moldova",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.793543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kata-kata_motivasi.md",
+      "title": "Filosofi Pemanggang Roti Di Pagi Hari",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.794548+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "alat_rumah_tangga_kayu_bakar.md",
+      "title": "Perapian Portabel Untuk Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.794548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_keamanan_siber.md",
+      "title": "Serangan Roti Gosong Siber",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.794548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kebun_buah.md",
+      "title": "Konspirasi Krom dan Krisis Kompos",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.796190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kecap_manis.md",
+      "title": "Perangkat Keras Berlumur Manis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.796190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kecepatan_download.md",
+      "title": "Mesin Cuci Pencuri Megabit",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.797192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kedelai.md",
+      "title": "Konspirasi Kacang di Balik Mesin Cuci",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.797192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kelinci.md",
+      "title": "Invasi Elektrik Berbulu di Komplek Cemara",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.798292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kenaikan_gaji.md",
+      "title": "Alarm Pagi dan Dilema Upah Minimum Semesta",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.798292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kenaikan_pangkat.md",
+      "title": "Mesin Pemanggang Roti Penentu Nasib",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.799294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kepunahan_dinosaurus.md",
+      "title": "Kiamat Kecil di Rak Piring",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.799926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_keramba_ikan.md",
+      "title": "Alat Masak dan Petualangan Air Tawar",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.801215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_keran_air.md",
+      "title": "Keran Itu Bernyanyi Lagi Malam Ini",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.801215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kerang_mutiara.md",
+      "title": "Konspirasi Pemanggang Roti Kerang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.802434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kerja_part_time.md",
+      "title": "Pedoman Merawat Toaster Melankolis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.802434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kertas_karbon.md",
+      "title": "Kekacauan Sinkronisasi Perangkat Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.803467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_keyboard_komputer.md",
+      "title": "Kekacauan Kopi Pagi dan Konspirasi Krom",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.803467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kloning_makhluk.md",
+      "title": "Drama Dapur Tingkat Molekuler",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.804469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_klub_debat.md",
+      "title": "Argumen Sepanas Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.804469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kolam_hias.md",
+      "title": "Operasi Senyap Kolam Koi Kosmik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.804469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kolam_renang.md",
+      "title": "Kegelisahan Sebuah Pemanggang Roti di Tepi Kolam",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.805889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_komik_jepang_(manga).md",
+      "title": "Sindrom Perabotan Berjiwa Komik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.805889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kompor.md",
+      "title": "Api Unggun di Dapur Nomor Lima",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.806891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_koper.md",
+      "title": "Koper Magenta dan Konspirasi Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.807261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kota_obat.md",
+      "title": "Perangkat Penyeduh Teh Mengalami Komplikasi Medis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.807261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kota_pintar_(smart_city).md",
+      "title": "Tragedi Roti Gosong di Kota Paling Cerdas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.808264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_kotak_pensil.md",
+      "title": "Sindrom Kotak Pensil Pengganggu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.808778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_kristal_salju.md",
+      "title": "Roti Panggang Simetri Sempurna",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.808778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kuburan_kapal.md",
+      "title": "Riwayat Penghangat Roti Di Tepi Laut",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.809893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_kubus_rubik.md",
+      "title": "Perangkat Keras Kepala dan Teka-Teki Berwarna",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.809893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kuda_nil.md",
+      "title": "Saga Pemanggang Roti dan Kuda Nil Kompleks",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.810895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kue_mochi.md",
+      "title": "Mesin Penghalus Kenangan dan Kudapan Kenyal",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.811661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kunci_inggris.md",
+      "title": "Konspirasi Kaus Kaki dan Kunci Inggris Kakek",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.811661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_kupon_diskon.md",
+      "title": "Perburuan Pelumat Kuantum Bermodal Kertas Potongan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.812664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_kupu-kupu.md",
+      "title": "Setrika Pembawa Kepak Sayap",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.812664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kursi_beroda.md",
+      "title": "Manuver Kursi Tujuh Bravo",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.813574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_kursi_goyang.md",
+      "title": "Goyangan Menggetarkan Semesta Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.813574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_label_harga.md",
+      "title": "Revolusi Stiker di Rak Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.813574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lada_hitam.md",
+      "title": "Insiden Merica Mengguncang Semesta Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.814899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lagu_anak-anak.md",
+      "title": "Toaster Mengirim Pesan Rahasia",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.814899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lagu_jadul.md",
+      "title": "Simfoni Sumbang Penyedot Debu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.816100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lagu_pengantar_tidur.md",
+      "title": "Harmoni Pembersih Karpet",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.816100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lampion.md",
+      "title": "Perhelatan Perkakas Penuh Warna",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.816100+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_lampu_petromax.md",
+      "title": "Riwayat Rumit Sebuah Sumber Cahaya",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.818102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lampu_sorot.md",
+      "title": "Lampu Yang Menilai Perabotan Anda",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.818102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lampu_tidur.md",
+      "title": "Kegelisahan Blender di Bawah Sinar Remang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.819105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_latihan_kebugaran.md",
+      "title": "Rutinitas Pagi yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.819105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_layang-layang.md",
+      "title": "Operasi Penyelamatan Benang Keramat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.819105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_layout_dark_mode.md",
+      "title": "Revolusi Redup di Dapur Budi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.820506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lemak_nabati.md",
+      "title": "Perang Dingin Mentega dan Mesin Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.820506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_lemari_laci.md",
+      "title": "Nasib Nahas Laci Nomor Empat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.821509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_lilin_ulang_tahun.md",
+      "title": "Kegemparan Perkakas di Ulang Tahun Senyap",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.822272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_loket.md",
+      "title": "Birokrasi Roti Panggang dan Konspirasi Ketel Air",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.822272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_mahkota.md",
+      "title": "Misteri Mahkota di Balik Mesin Cuci",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.823274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_mahluk_mitologi.md",
+      "title": "Operasi Sapu Jagat Ultra Higienis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.823274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_main_hujan.md",
+      "title": "Operasi Pengeringan Kolosal Kompleks Perumahan Anyelir",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.823274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_majalah_fesyen.md",
+      "title": "Perang Dingin Pengering Rambut",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.824673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_makanan_beku.md",
+      "title": "Operasi Beku di Sektor Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.825226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_makanan_impor.md",
+      "title": "Kulkas yang Mengenal Dirimu Lebih Baik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.825226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_makanan_manis.md",
+      "title": "Mesin Pembuat Manisan Merajuk Massal",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.826432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_makanan_mentah.md",
+      "title": "Hidangan Mentah Butuh Sentuhan Hangat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.826432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_manisan.md",
+      "title": "Balada Beruang Kenyal yang Hilang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.827435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_marmer.md",
+      "title": "Marmer Pembawa Malapetaka Toaster",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.827435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_masker_wajah.md",
+      "title": "Pembersih Vakum Penghisap Martabat dan Revolusi Kecantikan Lumpur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.827435+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_maskot_hewan.md",
+      "title": "Bekicot Itu Ternyata Punya Agenda",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.828911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_mata_kucing.md",
+      "title": "Debu Malam Hari dan Refleksi Aneh",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.828911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_medusa.md",
+      "title": "Misteri Penggilap Batu Perkakas Rumah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.829913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_meja_bundar_ksatria.md",
+      "title": "Konferensi Perangkat Dapur Mendesak",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.830475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_meme_lucu.md",
+      "title": "Frekuensi Aneh Pengocok Kapibara",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.830475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_menanam_padi.md",
+      "title": "Operasi Senyap Penggembur Tanah 3000",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.831477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_mengukus_(steaming).md",
+      "title": "Kudeta Dapur Beruap",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.831477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_mentega.md",
+      "title": "Kekacauan Kuning Lembut Bermula",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.831477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_meriam.md",
+      "title": "Operasi Pembersihan Halaman Skala Besar",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.832909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_mesin_diesel.md",
+      "title": "Rutinitas Pagi Hari Yang Sedikit Bergetar",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.833963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_mesin_jet.md",
+      "title": "Revolusi Dapur Supra Sonik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.833963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_mesin_tik.md",
+      "title": "Ketukan Ganjil Mesin Tik Tua Pak Broto",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.834808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_mesin_uap.md",
+      "title": "Revolusi Dapur Berasap Pak Broto",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.834808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_meteor_jatuh.md",
+      "title": "Peralatan Rumah Tangga Memutuskan Berpikir Sendiri",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.835810+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_metode_modern_pesugihan_instan.md",
+      "title": "Penyedot Harta Karun Pemanggang Harapan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.835810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_mikrotransaksi.md",
+      "title": "Pagi Berbayar Barnaby",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.836872+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_rumah_tangga_minotaur.md",
+      "title": "Garansi Setengah Banteng Setengah Alat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.836872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_minuman_kaleng.md",
+      "title": "Blender Berbisik Rencana Jahat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.837967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_minyak_goreng.md",
+      "title": "Revolusi Renyah Yang Tak Kunjung Tiba",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.837967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_monopoli.md",
+      "title": "Strategi Akuisisi Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.838816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_museum.md",
+      "title": "Museum Kegagalan Gemilang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.838816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Invasi Reptil di Departemen Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.839818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_nail_art.md",
+      "title": "Revolusi Kuteks di Rak Piring",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.839818+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_rumah_tangga_nama_produk.md",
+      "title": "Perangkat Penyedot Segala Masalah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.840755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_neanderthal.md",
+      "title": "Peradaban Sendok Garpu Batu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.840755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_night_market.md",
+      "title": "Balada Penanak Nasi Biduanita",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.841970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_nitrogen_cair.md",
+      "title": "Insiden Pembekuan Spontan Dapur Nomor Tujuh",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.841970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_nonton_maraton_(binge_watching).md",
+      "title": "Revolusi Sofa dan Konspirasi Blender",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.842973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_oksigen.md",
+      "title": "Ketika Perabot Mulai Mengatur Nafas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.842973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_oli_mesin.md",
+      "title": "Sindrom Pelumas Berlebih Pada Perabot Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.844020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_oven_(utk_makanan).md",
+      "title": "Kisah Pembakaran Waktu Di Dapur Minimalis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.844020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pabrik.md",
+      "title": "Ode Kemerdekaan Elektronik di Penghujung Kabel",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.845053+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "alat_rumah_tangga_pameran_budaya.md",
+      "title": "Festival Blender Berputar Atau Sesuatu Yang Mirip",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.845053+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_pandangan_alternatif.md",
+      "title": "Persekongkolan Benda Benda Berdengung",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.846055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_panel_kontrol.md",
+      "title": "Panel Pengatur Nasib Sarapan Pagi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.846055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_papan_tulis.md",
+      "title": "Elegi Mesin Kopi dan Catatan Kapur Misterius",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.847493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_paradoks.md",
+      "title": "Elemen Pemanas Yang Berpikir Terlalu Keras",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.847493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_partikel_subatomik.md",
+      "title": "Mesin Penghisap Kaus Kaki Kuantum",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.847493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pasar_malam.md",
+      "title": "Penggilas Adonan Pembawa Petaka",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.848819+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_pasar_ternak.md",
+      "title": "Ekspedisi Blender Tujuh Belas Kecepatan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.849701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pasir_hisap.md",
+      "title": "Ketika Pemanggang Roti Menantang Maut",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.849701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_patung_manusia_salju.md",
+      "title": "Insiden Pendingin Udara dan Pria Salju Statis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.850703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kompetisi Perabot Rumah Paling Absurd di Jalan Melati",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.850703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pejabat_penting.md",
+      "title": "Putaran Nasib Mesin Penggiling Buah Menteri",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.850703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pelapisan_krom.md",
+      "title": "Kilau Abadi Perabotan Fana",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.852108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_pelet_makanan_ternak.md",
+      "title": "Ketika Pemanggang Roti Bersekongkol Dengan Unggas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.852108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pembajakan_(konteks_pertanian).md",
+      "title": "Mesin Roti Lapis Penyelamat Panen",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.853110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pemotong_kuku.md",
+      "title": "Pertarungan Epik Melawan Peralatan Elektronik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.853562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_penanda_buku.md",
+      "title": "Perang Dingin di Rak Buku Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.853562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_penghapus_karet.md",
+      "title": "Anomali Elastis di Lorong Tiga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.854564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_penghapus_papan_tulis.md",
+      "title": "Rutinitas Rumah Tangga Tingkat Lanjut",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.854564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_penimbunan_(hoarding_disorder).md",
+      "title": "Kiamat Kecil di Dapur Pak Bejo",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.854564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_penjilidan.md",
+      "title": "Balada Mesin Pembuat Kopi dan Lem Pelana Kuda",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.855933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_penumbuh_rambut.md",
+      "title": "Kepala Berkilau Alat Bersinar",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.855933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_penyeberangan_jalan.md",
+      "title": "Balada Seutas Kabel dan Zebra Cross Absurd",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.857260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pepaya.md",
+      "title": "Revolusi Dapur Yang Agak Lengket",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.857680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_percetakan.md",
+      "title": "Konspirasi Tinta dan Remah Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.857680+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_rumah_tangga_pergerakan_saham.md",
+      "title": "Nilai Intrinsik Sebuah Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.858682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_perhiasan_imitasi.md",
+      "title": "Kilau Palsu dan Bencana Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.858682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_permainan_roguelike.md",
+      "title": "Apartemen Dengan Tingkat Kesulitan Dinamis",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.859616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_permainan_tebak_kata.md",
+      "title": "Mesin Dapur Berbisik Teka Teki",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.859616+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_perpustakaan.md",
+      "title": "Ensiklopedia Senyap Perabot Rumah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.860618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_persediaan.md",
+      "title": "Perang Pembungkus Plastik di Lorong Tujuh",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.860618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_piala_kemenangan.md",
+      "title": "Kejuaraan Kilau Logam Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.860618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Pemanggang Roti Yang Tahu Terlalu Banyak",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.861975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_pintu_keluar.md",
+      "title": "Protokol Pintu Keluar Elektrik Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.861975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pipa_pvc.md",
+      "title": "Problematika Perpipaan Pararel Paling Pening",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.862977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pipa_rokok.md",
+      "title": "Pipa Keramat Pengatur Perabotan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.862977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_piramid.md",
+      "title": "Keagungan Segitiga di Atas Meja Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.862977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_plat_nomer_kendaraan.md",
+      "title": "Elegi Pagi Untuk Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.864405+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_plot_twist.md",
+      "title": "Enigma Elektrik Pembasmi Sendok Garpu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.864405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pohon_sakura.md",
+      "title": "Kegaduhan Merah Jambu di Dapur Barry",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.864405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_pojok_terpencil_kota.md",
+      "title": "Debu Berat di Ujung Aspal",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.865904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pompa_vakum.md",
+      "title": "Mesin Penyedot Keheningan Revolusioner",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.865904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_popcorn.md",
+      "title": "Ledakan Jagung Berondong Yang Sedikit Berlebihan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.866906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_powerbank.md",
+      "title": "Ketika Blender Mencoba Menjadi Tuhan Kecil",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.867313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_prasasti.md",
+      "title": "Batu Bersulang Roti Gosong",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.867313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_proposal_bisnis.md",
+      "title": "Mesin Penyedot Jiwa Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.868315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_prosotan.md",
+      "title": "Manual Pengoperasian Malapetaka Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.868315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_proyektor_presentasi.md",
+      "title": "Operasi Kilau Layar Berakhir Samar",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.869267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_pulau_terpencil.md",
+      "title": "Kepulauan Perkakas Yang Aneh",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.869267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_raja_midas.md",
+      "title": "Kegemilangan Sementara Pemanggang Roti Pak Broto",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.870269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_ramalan_bintang.md",
+      "title": "Prediksi Panggang Pagi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.870269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_rapat_rutin.md",
+      "title": "Rapat Komite Peralatan Dapur Mendesak",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.870269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_rautan_pensil.md",
+      "title": "Ode Untuk Grafit yang Enggan Meruncing",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.871680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_rice_cooker.md",
+      "title": "Mesin Penanak Nasi Yang Mungkin Terlalu Cerdas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.871680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_roda_keberuntungan.md",
+      "title": "Rotasi Perkakas Rumah Pak Bambang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.873293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_roller_coaster.md",
+      "title": "Perangkat Keras Pengguncang Jiwa",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.874079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_rolling_pin_kayu.md",
+      "title": "Gulungan Kayu Penentu Nasib Lingkungan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.874079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_ruang_guru.md",
+      "title": "Misteri Mesin Pemanggang Roti Pemberontak",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.875081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_ruang_istirahat.md",
+      "title": "Revolusi Blender di Pojok Kenyamanan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.875081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_rumah_kaca.md",
+      "title": "Rumah Kaca Tempat Pemanggang Roti Bermeditasi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.876105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_rumput.md",
+      "title": "Konspirasi Hijau di Garasi Pak RT",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.876105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sabuk_pengaman.md",
+      "title": "Anomali Pengikat Perabotan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.876105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_salon_kecantikan.md",
+      "title": "Operasi Estetika Bor Listrik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.877105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_saluran_got.md",
+      "title": "Kegemparan Roti Panggang dan Misteri Gorong Gorong Basah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.877863+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_rumah_tangga_santan_kelapa.md",
+      "title": "Operasi Senyap di Lorong Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.877863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_saos_tomat.md",
+      "title": "Insiden Merah di Rak Paling Atas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.878865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_saripati.md",
+      "title": "Manual Pengoperasian Emosi Kulkas",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.878865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_scrabble.md",
+      "title": "Zyzzyva di Tabung Pengering",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.878865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_script_otomatis.md",
+      "title": "Protokol Hidung Tersumbat Level Omega",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.880250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Roti Gosong Itu Opsi Berbayar",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.880250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sebatang_bambu.md",
+      "title": "Revolusi Rumah Tangga yang Sedikit Miring",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.881252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_seledri.md",
+      "title": "Konspirasi Krispi di Laci Pendingin",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.881692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_semir_sepatu.md",
+      "title": "Perang Dingin di Rak Sepatu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.881692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_semprotan_serangga.md",
+      "title": "Simfoni Debu dan Desinfektan di Lorong Tiga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.882694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_serat_optik.md",
+      "title": "Revolusi Senyap Perangkat Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.882694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_serbuk_gergaji.md",
+      "title": "Debu Kayu Melanda Mesin Penyedot",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.883695+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_seruling.md",
+      "title": "Orkestra Perabot Dapur Sumbang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.883695+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_shower_gel.md",
+      "title": "Kulkas Menuntut Aroma Kesegaran Abadi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.884819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Remah Roti Di Bawah Arasy Sofa",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.884819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sinar_matahari.md",
+      "title": "Hari Ketika Mentari Malu Masuk Rumah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.886290+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_singgasana.md",
+      "title": "Tahta Keramik Penakluk Saluran Air",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.886859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_sisa_makanan.md",
+      "title": "Saga Sampah Cerdas dan Santapan Semalam",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.886859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sistem_gacha.md",
+      "title": "Kebutuhan Primer Tingkat Kelangkaan Langka",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.887861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sistem_operasi_komputer.md",
+      "title": "Sarapan Pagi Membutuhkan Pembaruan Sistem",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.887861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_skuter.md",
+      "title": "Kisah Rumit Pemanggang Roti dan Roda Dua",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.887861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_slow_cooking.md",
+      "title": "Mesin Penunda Santapan Siang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.889263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sol_sepatu.md",
+      "title": "Perabotan Rumah Yang Mencari Kebebasan Finansial",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.889263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sop_ayam.md",
+      "title": "Panci Pusaka Pencipta Sup Perkara",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.889263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_spesimen_yang_diawetkan.md",
+      "title": "Konspirasi Pemanggang Roti Pagi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.890651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Roti Panggang Menolak Bekerja Sama Pagi Ini",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.890651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Insiden Penjepit yang Mengguncang Peradaban Laci",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.891654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_stasiun_kereta_api.md",
+      "title": "Peraturan Ganjil Peron Tiga Seperempat Minus Seperdelapan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.892076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_stiker_di_medsos.md",
+      "title": "Perangkat Keras Berperasaan Lembut",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.892076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_stop_kontak_listrik.md",
+      "title": "Pemberontakan Pasif Dua Lubang Persegi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.893078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_suara_pengumuman.md",
+      "title": "Instruksi Pemeliharaan Jiwa Unit Tujuh Be",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.893078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sumur_tua.md",
+      "title": "Perang Perabot Di Sumur Purba",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.893078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_superfood.md",
+      "title": "Manual Halaman 347",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.894534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_surat_jalan_logistik.md",
+      "title": "Misteri Tak Terpecahkan Pengiriman Blender Kuantum",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.894534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_sushi_sashimi.md",
+      "title": "Perkara Belut Listrik dan Pemanggang Roti Sentimental",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.895536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_t-rex.md",
+      "title": "Hari Binatu yang Sedikit Rumit",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.895981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_taksi.md",
+      "title": "Lemari Es Melankolis dan Argo yang Meragukan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.895981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tali_jemuran.md",
+      "title": "Balada Benang Kusut dan Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.896982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_tali_rafia.md",
+      "title": "Kekacauan Domestik Akibat Serat Plastik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.896982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tali_tambang.md",
+      "title": "Hari Ketika Serat Sintetis Menginvasi Kehidupan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.896982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Logika Perabotan Rumah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.898350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_taman_kota.md",
+      "title": "Logika Pemanggang Roti di Ruang Publik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.898350+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_taman_safari.md",
+      "title": "Safari Perabot Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.899352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_tanda_seru.md",
+      "title": "Kegemparan Elektrik Di Pinggiran Kota",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.899792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tanda_tanya.md",
+      "title": "Pertanyaan Permanen Perangkat Pagi",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.899792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_tanduk_rusa.md",
+      "title": "Kronik Tanduk Mini dari Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.900794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tanggal_merah_di_kalender.md",
+      "title": "Konspirasi Kalender Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.900794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_taplak_meja.md",
+      "title": "Pertempuran Tak Terlihat di Atas Meja Makan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.901778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_teknik_sampling.md",
+      "title": "Survei Sarapan Statistik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.901778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_teko_minuman.md",
+      "title": "Kisruh Logam Dingin di Ruang Makan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.902780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_telenan_(alas_memotong).md",
+      "title": "Anomali Alas Potong Mahogani",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.902780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_telepon_umum_jadul.md",
+      "title": "Manual Pengoperasian Blender Antarwaktu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.902780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_teleskop.md",
+      "title": "Konspirasi Krom di Sudut Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.904140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_telur_(hasil_unggas_piaraan).md",
+      "title": "Revolusi Omelet di Pinggir Kali",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.904140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_tenaga_surya.md",
+      "title": "Dilema Termodinamika Dapur Pak Baroto",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.905143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tepung_terigu.md",
+      "title": "Dapur Berbisik Tepung Menari",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.905529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_termometer.md",
+      "title": "Harmoni Panas Dingin Perabot",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.905529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_termos.md",
+      "title": "Insiden Termos Berwarna Jingga Menyala",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.906531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_terowongan.md",
+      "title": "Lubang Pembuangan Menuju Ruang Tamu Sebelah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.906531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_terumbu_karang.md",
+      "title": "Mesin Cuci Menggagas Lautan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.906531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_tikar_anyaman.md",
+      "title": "Distorsi Anyaman di Sektor Perumahan Empat",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.907964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tiket_konser.md",
+      "title": "Pergulatan Pagi Hari Melawan Logika Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.907964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tirai_jendela.md",
+      "title": "Opera Sabun Rumah Tangga Bambang Prakoso",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.907964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tisu_toilet.md",
+      "title": "Misteri Gulungan Terakhir Yang Lembut",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.909400+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_topi_fedora.md",
+      "title": "Manifesto Fedora di Atas Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.909400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_topi_timah.md",
+      "title": "Ketika Sendok Garpu Memutuskan Berdansa Waltz",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.910634+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "alat_rumah_tangga_tornado.md",
+      "title": "Badai Benda Dapur Berputar",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.910634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_travel_murah.md",
+      "title": "Ekspedisi Ekonomis Elektrik",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.911572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_tupai.md",
+      "title": "Kekacauan Rumah Tangga Gegara Biji Kenari",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.911572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_tutup_botol.md",
+      "title": "Revolusi Senyap di Dapur Tuan Prakoso",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.912575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_uang_mainan.md",
+      "title": "Mesin Cuci Pencetak Kebahagiaan Fana",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.912575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_rumah_tangga_ubin_lantai.md",
+      "title": "Pertempuran Sunyi di Arena Keramik Mengkilap",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.913701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_ukuran_spasi.md",
+      "title": "Saga Penataan Perangkat Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.913701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_ulat_bulu.md",
+      "title": "Operasi Pembersihan Berbulu Di Sektor Dapur",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.914702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_video_VHS.md",
+      "title": "Revolusi Pemanggang Roti dan Kaset Yoga yang Hilang",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.914702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_visual_novel.md",
+      "title": "Rutinitas Romansa Pemanggang Roti",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.915576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_wahana_rumah_hantu.md",
+      "title": "Manual Pemeliharaan Ketakutan Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.915576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_wajan_penggorengan.md",
+      "title": "Wajan Yang Membuat Telur Dadar Terlalu Sopan",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.916578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_waterpark.md",
+      "title": "Operasi Pembersihan Total Zona Basah",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.916578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_rumah_tangga_writer_s_block.md",
+      "title": "Ketika Blender Berbisik Tentang Batas Waktu",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.916578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_rumah_tangga_zat_besi.md",
+      "title": "Perkara Ferum di Panci Ketiga dari Kiri",
+      "path": "gemini/benda/158 Alat Rumah Tangga/alat_rumah_tangga_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.917986+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 431,
+  "readingTimeMinutes": 2162,
+  "totalFileCount": 431,
+  "totalReadingTimeMinutes": 2162,
+  "lastUpdated": "2025-05-09T03:34:07.667071+00:00"
+}

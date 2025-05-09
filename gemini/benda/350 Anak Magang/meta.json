@@ -1,0 +1,2952 @@
+{
+  "name": "350 Anak Magang",
+  "path": "gemini/benda/350 Anak Magang",
+  "files": [
+    {
+      "name": "anak_magang_CSS_di_html.md",
+      "title": "Kode Penata Gaya Penentu Nasib Karyawan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.630867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_DLC_(Downloadable_Content).md",
+      "title": "Operasi Pemulihan Konten Tak Sengaja",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.630867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_GPU_terbaru.md",
+      "title": "Kegemparan Piksel Di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.632710+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_Highlighter_warna-warni.md",
+      "title": "Spektrum Semangat Kerja yang Menyilaukan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.633288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_Mesin_Babbage.md",
+      "title": "Nasib Seorang Pemutar Engkol Profesional",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.633288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_TV_hitam_putih.md",
+      "title": "Prosedur Standar Pengoperasian Benda Berdebu di Sudut Ruangan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.634291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_abakus_sempoa.md",
+      "title": "Mesin Hitung Zaman Batu Mengguncang Startup Digital",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.634291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_abominable_snowman.md",
+      "title": "Lowongan Kerja Bulu Tebal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.634291+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_acara_tv_jadul.md",
+      "title": "Frekuensi yang Terlupakan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.635539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_adonan_semen.md",
+      "title": "Proyek Monolitik Si Bocah Polos",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.635539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_agenda_kerja.md",
+      "title": "Stapler Bulan Purnama dan Agenda Lainnya",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.635539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_air_kelapa.md",
+      "title": "Hidrasi Hierarkis Holistik",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.636990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_air_putih.md",
+      "title": "Hidrasi Fundamental Atau Sekadar Dahaga Biasa Saja",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.637585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_alat_kantor.md",
+      "title": "Balada Kertas HVS dan Penjepit Kertas yang Melankolis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.638589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_alat_medis.md",
+      "title": "Mesin Peramal Usus Berbunyi Lagi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.638589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_alat_olahraga.md",
+      "title": "Mesin Pelari Pikiran Yang Tersandung Logika",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.639974+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_alat_pel.md",
+      "title": "Ode Untuk Sehelai Benang Pel",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.639974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_alat_pembuka_botol.md",
+      "title": "Artefak Krusial Hari Senin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.640976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_alat_pembuka_kaleng.md",
+      "title": "Operasi Kaleng Sarden Tingkat Lanjut",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.640976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_alat_peraga.md",
+      "title": "Rotasi Kertas Warna Warni Membawa Petaka",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.640976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_alat_sekolah.md",
+      "title": "Proyek Pensil Patah Hati",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.642428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_aliran_minimalis.md",
+      "title": "Riwayat Singkat Ruang Hampa dan Secangkir Angan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.642428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_amuba.md",
+      "title": "Organisme Kantor Satu Sel",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.642428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_angin_sepoi-sepoi.md",
+      "title": "Institut Optimalisasi Hembusan Ringan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.643773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_angka_keberuntungan.md",
+      "title": "Cobaan Numerik Sang Calon Profesional",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.643773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_angka_sial.md",
+      "title": "Kiamat Kecil di Bilik Empat Puluh Tujuh B",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.643773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_animatronik.md",
+      "title": "Prosedur Operasional Robot Karatan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.644776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_antrian_panjang.md",
+      "title": "Stempel Sebelum Kiamat Kecil",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.644776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_api_unggun.md",
+      "title": "Manual Membakar Kayu Demi Karir",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.646037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_apokalips_zombie.md",
+      "title": "Memo Internal Terakhir Sebelum Kopi Pagi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.646037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_aromaterapi.md",
+      "title": "Operasi Penyegaran Aroma Jiwa Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.646037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_asap_tebal.md",
+      "title": "Invasi Kabut Aroma Kopi di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.647813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_asinan_acar.md",
+      "title": "Pergulatan Asam di Koridor Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.647813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_aspirin.md",
+      "title": "Tablet Sakti Penghilang Nalar Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.647813+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_atap_genteng.md",
+      "title": "Protokol Pengamatan Unggas Atap",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.648815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_baca_pidato.md",
+      "title": "Keagungan Sementara Sang Pembawa Kertas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.649414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_bahasa_buatan.md",
+      "title": "Manual Pengguna Bahasa Yang Seharusnya Tidak Pernah Ada",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.649414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_bahasa_hewan.md",
+      "title": "Direktorat Jenderal Fauna Verbal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.650559+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_bahasa_non-verbal.md",
+      "title": "Manual Mengernyit untuk Pemula Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.650559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_baju_selam.md",
+      "title": "Prosedur Operasional Basah Kuyup",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.651583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_baking_soda.md",
+      "title": "Operasi Pengukur Natrium Bikarbonat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.651583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_balai_kota.md",
+      "title": "Birokrasi Aroma Kopi Hangus",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.652689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_balapan_karung.md",
+      "title": "Karung Bukan Sembarang Pembungkus Kentang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.652689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_balon_udara_mainan.md",
+      "title": "Operasi Plastik Miniatur Terbang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.653924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_banana_split.md",
+      "title": "Protokol Pencuci Mulut Penyelamat Perusahaan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.653924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_bandara.md",
+      "title": "Terminal Tiga Setengah Tempat Ragu Bersemayam",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.654936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_bangku_sekolah.md",
+      "title": "Prosedur Pemindahan Mobiler Tetap Bergerak",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.654936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_bantal_leher.md",
+      "title": "Leher Kaku Dunia Kerja",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.655959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_barang_KW_imitasi.md",
+      "title": "Memo Internal Tentang Keotentikan Perasaan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.655959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_barang_dari_kayu.md",
+      "title": "Protokol Amplas Tingkat Lanjut",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.655959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_barang_sekali_pakai.md",
+      "title": "Rekrutmen Sekali Pakai Saja Cukup",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.657021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_baterai.md",
+      "title": "Manual Pengisian Ulang Antusiasme Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.657021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_batu_karang.md",
+      "title": "Prosedur Operasional Standar Batu Pantai",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.658047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_batu_sungai.md",
+      "title": "Manual Pemeliharaan Kerikil Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.658047+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "anak_magang_bayam.md",
+      "title": "Kisah Daun Hijau Penentu Nasib Perusahaan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.659074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_belajar_sistem_flashcard.md",
+      "title": "Kartu Kecil Penyebab Keruwetan Kolosal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.659074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_benih.md",
+      "title": "Riwayat Singkat Penabur Prosedur",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.660102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_berburu.md",
+      "title": "Panduan Lapangan Anak Magang untuk Menangkap Ketiadaan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.660102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_beton.md",
+      "title": "Pergumulan Semen Sang Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.660102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_bilangan_tak_berhingga.md",
+      "title": "Lowongan Kerja Di Antara Nol dan Satu",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.661807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_bintang_laut.md",
+      "title": "Operasi Bintang Kejora Di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.662434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_bis_kota.md",
+      "title": "Halte Berikutnya Adalah Entah Mana",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.662434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_blender_dapur.md",
+      "title": "Protokol Penghalusan Buah Tingkat Lanjut",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.663436+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_bola_kristal.md",
+      "title": "Divisi Prediksi Kopi Tumpah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.663436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_bonsai.md",
+      "title": "Ketika Ranting Berbisik Polka",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.664475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_bor_tanah.md",
+      "title": "Mesin Penggali Makna Kehidupan Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.664475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_botol_susu_bayi.md",
+      "title": "Departemen Aliran Pasti",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.665477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_branding_produk.md",
+      "title": "Hari Ketika Sendok Melengkung",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.665851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_brownies_coklat.md",
+      "title": "Kronik Kudapan Kantor Krisis Identitas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.666853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_buah_apukat.md",
+      "title": "Saga Alpukat Anak Magang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.666853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_bubur_(konteks__makanan).md",
+      "title": "Yang Menakjubkan Tentang Semangkuk Benda Lembek Pagi Hari",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.668015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_buket_bunga.md",
+      "title": "Misi Florikultura Antar Divisi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.669022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_buku_bergambar.md",
+      "title": "Prosedur Standar Operasional Untuk Menggambar Bebek",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.670034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_buku_mewarnai.md",
+      "title": "Prosedur Pewarnaan Pola Pikir Perusahaan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.671059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_buku_pelajaran_bahasa_inggris.md",
+      "title": "Prosedur Operasional Standar Untuk Kekacauan Linguistik",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.671059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_buku_teka-teki_silang.md",
+      "title": "Enigma Pensil Dua Beta",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.672068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_buku_tulis.md",
+      "title": "Manual Manajemen Margarin dan Makhluk Magang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.673078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_bumper_cars.md",
+      "title": "Operasi Senggol Sinkronisasi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.673078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_bunga_matahari.md",
+      "title": "Rotasi Kelopak Menentukan Nasib Perusahaan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.674094+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_bungkus_dari_daun_pisang.md",
+      "title": "Opera Sabun Daun Pisang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.674594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_burung_dodo.md",
+      "title": "Kegemparan Unggas Prasejarah di Lantai Lima",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.674594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_cacing_tanah.md",
+      "title": "Prosedur Operasional Standar Pergerakan Tanah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.675606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_cahaya_bulan.md",
+      "title": "Manifestasi Malam Susu di Meja Kerja",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.675606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_cara_baru_pengawetan_makanan.md",
+      "title": "Manual Pelatihan Pelestarian Aroma Masa Depan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.676629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_cat_air.md",
+      "title": "Kelembapan Absolut Palet Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.676629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_caviar.md",
+      "title": "Telur Ikan Elit dan Pemuda Penuh Semangat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.677655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_cawan_mangkok.md",
+      "title": "Riwayat Singkat Cawan dan Anak Baru yang Tersesat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.677655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_celengan.md",
+      "title": "Misteri Koin Terakhir Di Meja Nomor Empat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.677655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_cengkeh.md",
+      "title": "Manual Definitif Pemilahan Rempah Kering",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.678689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_centaur.md",
+      "title": "Mengenal Atasan Separuh Kuda Anda",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.678689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_cerita_versi_revisionis.md",
+      "title": "Memoar Keliru Seorang Pesuruh Kertas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.679716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_challenge_yg_viral.md",
+      "title": "Riwayat Sendok Garpu Hidung Satu Kaki",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.680353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_cheat_game.md",
+      "title": "Prosedur Standar Operasional Curang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.680353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_cosplay.md",
+      "title": "Kostum Kantor Hari Kamis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.681355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_cryptozoology.md",
+      "title": "Memoar Magang Mencari Meong Bersayap",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.681355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_cumi-cumi.md",
+      "title": "Magang Maut Melatih Moluska",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.681355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_daerah_kutub.md",
+      "title": "Operasi Bongkar Muat Penguin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.682691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Misteri Komposisi Keripik Kentang Rasa Curiga",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.683843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Hari Pertama Menuju Entah Kemana",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.683843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_dasar_palung_mariana.md",
+      "title": "Magang Basah Kuyup Paling Bergengsi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.684772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_debu.md",
+      "title": "Operasi Senyap Zarah Mikroskopis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.684772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_deja_vu.md",
+      "title": "Memo Internal Tentang Pengulangan Hari Kemarin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.685805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_dendeng.md",
+      "title": "Operasi Penyelamatan Sepotong Daging Kering",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.685805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_di_atas_meja_makan.md",
+      "title": "Posisi Strategis Tenaga Kerja Muda",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.685805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_diet_keto.md",
+      "title": "Mentega Adalah Sahabat Karirmu Nak",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.686843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_dodecahedron.md",
+      "title": "Geometri Lembur Tak Terduga",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.686843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_dramatic_entrance.md",
+      "title": "Pemuda Itu Jatuh Dari Langit Langit",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.687877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_dramatic_exit.md",
+      "title": "Simfoni Terakhir di Departemen Fotokopi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.688529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_dungeon_gelap.md",
+      "title": "Catatan Harian Petualangan Kertas Karbon",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.688529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_durian.md",
+      "title": "Aroma Revolusi yang Agak Aneh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.689530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Telur Emas Di Lorong Fotokopi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.689530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_efek_placebo.md",
+      "title": "Eliksir Semangat Pengganti Kopi Pahit",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.690397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_ekspresi_wajah.md",
+      "title": "Mimik Muka Membawa Petaka Birokrasi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.690397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_emas_sepuhan.md",
+      "title": "Kilauan yang Agak Meragukan di Meja Nomor Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.690397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_emoji_dan_atau_emoticon.md",
+      "title": "Misteri Kedipan Digital di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.691880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_ending_alternatif.md",
+      "title": "Operasi Termos Ungu di Departemen Kiamat Kertas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.691880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_es_campur.md",
+      "title": "Analisis Kelayakan Sirup Frambos",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.691880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_flash_disk.md",
+      "title": "Insiden Jingga di Meja Nomor Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.693269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_font_pairing.md",
+      "title": "Tipografi Tingkat Tinggi Hari Selasa",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.693269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_food_court.md",
+      "title": "Manual Pelipatan Serbet Dan Misteri Sendok Garpu",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.694160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_foto_orang_penting_di_dinding.md",
+      "title": "Potret Yang Mengawasi Mesin Fotokopi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.694160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gado-gado.md",
+      "title": "Operasi Saus Kacang Takdir",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.695128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_game_RPG.md",
+      "title": "Misi Penyelamatan Mesin Kopi Level Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.695128+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_game_bajakan.md",
+      "title": "Protokol Pemusnahan Perangkat Lunak Liar",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.696140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_game_open_world.md",
+      "title": "Departemen Simulasi Realitas Alternatif Tak Terduga",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.696140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_ganggang.md",
+      "title": "Laporan Akhir Lumut Galaksi Lokal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.697274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gantungan_baju.md",
+      "title": "Proyeksi Logam Melengkung Departemen Sumber Daya",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.697274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_garansi.md",
+      "title": "Prosedur Standar Operasional Ketidakpastian",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.697274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_gaya_dramatis.md",
+      "title": "Epik Selembar Map Lusuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.698677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gayung_air.md",
+      "title": "Gayung Keramat Penentu Nasib Karir",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.698677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gergaji.md",
+      "title": "Panduan Pemula Menggergaji Realitas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.700027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gorong-gorong_kota.md",
+      "title": "Terowongan Aspirasi dan Aroma Ketidakpastian",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.700027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_grafika_komputer.md",
+      "title": "Algoritma Hari Senin Pagi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.701043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gramafon.md",
+      "title": "Mesin Musik Penghilang Akal Sehat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.701043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_green_energy.md",
+      "title": "Energi Terbarukan yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.702044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gula_pasir.md",
+      "title": "Manisnya Malapetaka Skala Dapur",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.702607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gulai_kambing.md",
+      "title": "Nasib Perut Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.702607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_gurita.md",
+      "title": "Panduan Praktis Interaksi Produktif Lintas Filum",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.703822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_hadiah_promo.md",
+      "title": "Birokrasi Kopi dan Konspirasi Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.703822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_halloween.md",
+      "title": "Agenda Tersembunyi di Pesta Topeng Perkantoran",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.705041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_handuk_mandi.md",
+      "title": "Serat Kapas Pembawa Petaka",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.705041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_happily_ever_after.md",
+      "title": "Manual Bertahan Hidup di Kantor yang Kemungkinan Besar Mencoba Menelanmu",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.706047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_hiasan_dinding.md",
+      "title": "Simfoni Paku dan Ambisi di Dinding Ketujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.706047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_higienitas.md",
+      "title": "Protokol Pembersihan Tingkat Keempat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.706887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_hitungan_1+1=2.md",
+      "title": "Membuktikan Eksistensi Angka Dengan Kopi Tumpah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.706887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_igloo.md",
+      "title": "Es Balok Diantar Sampai Pintu",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.707889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_ikan_bandeng.md",
+      "title": "Laporan Kelembapan Sirip Ikan Periode Fiskal Ini",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.707889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_ikan_kepala.md",
+      "title": "Kepala Ikan Penyelamat Jam Istirahat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.708694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_ikan_sidat.md",
+      "title": "Proyeksi Lendir Produktif Koridor Tiga",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.708694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_ilalang_(alang-alang).md",
+      "title": "Laporan Akhir Divisi Gulma Strategis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.708694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_info_genetik_DNA.md",
+      "title": "Genetika Gelas Kopi Pak Jarwo",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.710049+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_interpretive_dance.md",
+      "title": "Balada Lembur Sang Penari Data",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.710049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Nasib Malang Penyortir Barang Hilang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.710049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_irigasi.md",
+      "title": "Manual Pemeliharaan Misteri Perairan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.711506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jadwal_mendadak.md",
+      "title": "Kronik Kiamat Kecil di Meja Nomor Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.711506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jagung.md",
+      "title": "Operasi Tongkol Emas Membingungkan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.712387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jaket.md",
+      "title": "Episode Ganjil Pemuda Berkancing Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.712387+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_jaket_hujan.md",
+      "title": "Petualangan Lembab Seorang Pegawai Sementara",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.713390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_jam_pasir.md",
+      "title": "Regulasi Aliran Pasir Temporal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.713390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jam_saku.md",
+      "title": "Jam Saku Penentu Nasib Kopi Susu",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.713390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jamu_tradisional.md",
+      "title": "Ramuan Ajaib Penghilang Senin Pagi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.714708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jamur_truffle.md",
+      "title": "Pelatihan Tingkat Umbi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.714708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jaring_laba-laba.md",
+      "title": "Laporan Kemajuan Delapan Kaki",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.716057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jaring_nelayan.md",
+      "title": "Strategi Jala Demi Secangkir Kopi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.724600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_jaringan_server.md",
+      "title": "Epik Perburuan Bit Tersesat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.725630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jebakan_perangkap.md",
+      "title": "Entah Kertas Atau Nyawa",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.726665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_jembatan_gantung.md",
+      "title": "Manual Magang Mengatasi Monyet",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.726665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jepit_rambut.md",
+      "title": "Konspirasi Jepit Rambut Merah Jambu",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.735760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jepitan_baju.md",
+      "title": "Birokrasi Penjepit Universal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.736766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jimat_keberuntungan.md",
+      "title": "Nasib di Ujung Penghapus",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.737763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_jump_scare.md",
+      "title": "Manual Pengelakan Terkejut Tingkat Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.737763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kaca_pembesar.md",
+      "title": "Manual Inspeksi Getaran Titik Koma",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.739701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kain_lap.md",
+      "title": "Manual Perawatan Debu yang Diidamkan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.740258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kain_sutra.md",
+      "title": "Lembar Benang Paling Rewel di Departemen Arsip",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.740258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kaktus.md",
+      "title": "Protokol Duri Divisi Sumber Daya Vegetal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.741261+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_kalender_meja.md",
+      "title": "Jadwal Kopi Tumpah dan Stapler Macet",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.744697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kalkun.md",
+      "title": "Memorandum Perdana Sang Pengelola Fauna Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.746522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_kamera_film.md",
+      "title": "Gulungan Nasib Sang Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.746522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kamera_polaroid.md",
+      "title": "Manifestasi Spontanitas Berwarna Sepia",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.746522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kaos_sablon.md",
+      "title": "Manifesto Mesin Cetak Mimpi Basah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.749277+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_kapak_batu.md",
+      "title": "Perihal Kapak dan Kopi Pagi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.749277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kapsul_obat.md",
+      "title": "Manual Prosedur Pil Ajaib",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.750280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kapur.md",
+      "title": "Epik Minor Batu Tulis di Sektor Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.750280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kapur_barus_(camphor).md",
+      "title": "Aroma Kerja Keras Aroma Kapur Barus",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.754496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_karaoke.md",
+      "title": "Frekuensi Vokal Penentu Loyalitas Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.755501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_karat_logam.md",
+      "title": "Memo Mengenai Oksidasi Spontan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.756501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kari_ayam.md",
+      "title": "Memo Aroma Santan yang Hilang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.756501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_karnaval.md",
+      "title": "Formulir Persetujuan Ketiga untuk Wahana Berputar",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.758471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_kartu_kredit.md",
+      "title": "Riwayat Gesek Plastik Pembawa Petaka",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.758471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_kartu_remi.md",
+      "title": "Prosedur Operasional Standar Dek Remi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.759505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_karung_goni.md",
+      "title": "Prosedur Goni Standar Operasional",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.759505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kastil_kuno.md",
+      "title": "Petualangan Sendok Teh di Kastil Salah Alamat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.759505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kebun_buah.md",
+      "title": "Pupuk Ajaib dan Nasib Anak Magang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.760850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kecap_manis.md",
+      "title": "Insiden Sirup Hitam Legendaris",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.761899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_kecepatan_download.md",
+      "title": "Fluktuasi Fiber Optik Akibat Faktor Astrologi Kucing",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.761899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_kedelai.md",
+      "title": "Riwayat Kacang Polong Yang Lumayan Cerewet",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.767527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kelinci.md",
+      "title": "Proyeksi Karir Lompat Jauh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.769004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kemenyan.md",
+      "title": "Risalah Pembakaran Material Aromatik Strategis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.769004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kepadatan_penduduk.md",
+      "title": "Memo yang Menempuh Perjalanan Tiga Jam Lima Meter",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.770057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_kepunahan_dinosaurus.md",
+      "title": "Prosedur Operasional Standar Kepunahan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.771329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_keramba_ikan.md",
+      "title": "Prosedur Operasional Standar Sirip Lele",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.771329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_keramik_antik.md",
+      "title": "Potongan Pecahan Tak Terduga di Lantai Empat Setengah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.772037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_keran_air.md",
+      "title": "Hidrasi Humaniora dan Halusinasi Hidrolik",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.772037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kerja_part_time.md",
+      "title": "Operasi Penjepit Kertas Tujuh Derajat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.773474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_kertas_kado.md",
+      "title": "Inisiatif Pembungkusan Strategis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.773474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_keyboard_komputer.md",
+      "title": "Hari Pertama yang Agak Ganjil",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.774477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kincir_angin.md",
+      "title": "Memoar Seorang Pengamat Baling Baling Absurd",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.774477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kloning_makhluk.md",
+      "title": "Proyek Kopi Pagi Direktur",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.774477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kolam_hias.md",
+      "title": "Balada Pelet Ikan Warna Pelangi dan Birokrasi Basah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.775776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kolam_renang.md",
+      "title": "Catatan Kaki Di Dasar Kolam",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.775776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kolong_tempat_tidur.md",
+      "title": "Optimalisasi Ruang Kerja Sub-Optimal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.776778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_komik_jepang_(manga).md",
+      "title": "Kisah Fotokopi dan Naga Berekor Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.777450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_kompor.md",
+      "title": "Manual Pengoperasian Entitas Penghasil Panas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.777450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_koper.md",
+      "title": "Nasib Koper di Persimpangan Takdir yang Agak Licin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.778469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kota_obat.md",
+      "title": "Intern Terjebak Regulasi Antiseptik",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.778469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_kota_pintar_(smart_city).md",
+      "title": "Manual Operasional Minoritas Magang Metropolis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.779529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kotak_kardus.md",
+      "title": "Pergulatan Eksistensial Kardus Nomor Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.779529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kotak_pensil.md",
+      "title": "Prosedur Operasional Standar Benda Tulis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.780531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kristal_salju.md",
+      "title": "Insiden Kristal Opini di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.780531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kuburan_kapal.md",
+      "title": "Riwayat Lembab Seorang Staf Temporer",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.780531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kubus_rubik.md",
+      "title": "Simfoni Enam Warna Pekerja Magang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.781831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_kuda_nil.md",
+      "title": "Senyum Hipopotamus Bukan Urusan Sepele",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.781831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kue_mochi.md",
+      "title": "Protokol Pengantaran Penganan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.782833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kunci_inggris.md",
+      "title": "Operasi Perbautan Sub-Optimal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.783246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kupon_diskon.md",
+      "title": "Kupon Kosmik Koridor Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.783246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kupu-kupu.md",
+      "title": "Kepakan Sayap di Tengah Tumpukan Kertas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.784248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_kursi_beroda.md",
+      "title": "Kiamat Skala Perkantoran Roda Empat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.784248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_label_harga.md",
+      "title": "Insiden Pistol Perekat Harga",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.784248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_labirin.md",
+      "title": "Perjalanan Menuju Mesin Kopi Departemen Akuntansi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.785600+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_lagu_anak-anak.md",
+      "title": "Balada Bisu Si Penggubah Melodi Minor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.785600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_lagu_jadul.md",
+      "title": "Ritme Kertas Karbon dan Jiwa Muda Usang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.786602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_lagu_pengantar_tidur.md",
+      "title": "Balada Tidur Siang Divisi Absurd",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.787015+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_lampion.md",
+      "title": "Prosedur Pelepasan Lampion Yang Sebenarnya Cukup Rumit",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.787610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_lampu_petromax.md",
+      "title": "Pijar Asa di Ujung Tanduk Karir",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.787610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_lampu_sorot.md",
+      "title": "Operasi Pendar Cahaya Yang Agak Serampangan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.788613+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_lampu_tidur.md",
+      "title": "Tidur Nyenyak Tanggung Jawab Perusahaan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.789139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_layang-layang.md",
+      "title": "Operasi Benang Kusut Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.789139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_layout_dark_mode.md",
+      "title": "Terang Yang Tertukar Gelap",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.789139+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_lemari_laci.md",
+      "title": "Kabinet Kearsipan Kiamat Skala Kecil",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.789139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_lilin_ulang_tahun.md",
+      "title": "Petaka Nyala Tak Terpadamkan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.790605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_loket.md",
+      "title": "Prosedur Standar Operasional Absurditas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.790605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_lumpur.md",
+      "title": "Lumpur Bukanlah Karir Impian",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.792058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_mahkota.md",
+      "title": "Mahkota dan Formulir Tiga Rangkap",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.792058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_mahluk_mitologi.md",
+      "title": "Rekrutmen Spesies Minoritas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.793542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_main_hujan.md",
+      "title": "Manual Operasional Curah Hujan Tinggi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.793542+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_majalah_fesyen.md",
+      "title": "Nasib Malang Di Lantai Mode",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.794545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_makanan_beku.md",
+      "title": "Kudapan Dingin Petaka Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.794545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_makanan_impor.md",
+      "title": "Formulir Tujuh Rasa Aneh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.794545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_makanan_manis.md",
+      "title": "Konspirasi Gula di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.796044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_makanan_mentah.md",
+      "title": "Panduan Praktis Mengunyah Tanpa Memasak",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.796044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_map_folder.md",
+      "title": "Perihal Pentingnya Sebuah Map Berwarna Agak Coklat Muda",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.797046+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_marmer.md",
+      "title": "Epik Pemolesan Batu Agung",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.797720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_masker_wajah.md",
+      "title": "Kelembapan yang Meresahkan di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.797720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_maskot_hewan.md",
+      "title": "Nasib Seekor Pengerat Berkantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.798723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_medali.md",
+      "title": "Prestasi Tertinggi Divisi Penomoran Halaman",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.798723+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_medusa.md",
+      "title": "Riwayat Kaku Karyawan Teladan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.799628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_mentega.md",
+      "title": "Mentega Bukan Sekadar Olesan Roti Saja Ternyata",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.799628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_mercusuar.md",
+      "title": "Lampu Petunjuk Arah Atau Sekadar Pajangan Tinggi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.799628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_meriam.md",
+      "title": "Prosedur Operasional Standar Artileri Perkantoran",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.801051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_mesin_diesel.md",
+      "title": "Pergulatan Batin Sebuah Baut Longgar",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.801051+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_mesin_jet.md",
+      "title": "Manual Pengoperasian Ketidakjelasan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.801051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_mesin_tik.md",
+      "title": "Mesin Pengetik Pengabul Kekacauan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.802492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_mesin_uap.md",
+      "title": "Pelatihan Intensif Perunggu Berkilap",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.802492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_meteor_jatuh.md",
+      "title": "Manual Penanganan Benda Asing Divisi Tiga",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.803331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_metode_modern_pesugihan_instan.md",
+      "title": "Aplikasi Penambah Saldo Gaib",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.803331+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "anak_magang_mikrotransaksi.md",
+      "title": "Laporan Akhir Magang Tentang Keseimbangan Semesta",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.804333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_minotaur.md",
+      "title": "Tanduk Di Tumpukan Berkas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.804333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_minuman_kaleng.md",
+      "title": "Proyek Pendingin Tujuh Belas Kaleng",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.805359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_minyak_goreng.md",
+      "title": "Simfoni Desisan Dalam Botol Kaca",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.805359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_mixer_kue.md",
+      "title": "Adonan Tanpa Harapan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.805359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_monopoli.md",
+      "title": "Manual Operasional Standar Ketidaknyamanan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.806497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_monumen.md",
+      "title": "Logam Dingin dan Ambisi Setengah Matang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.806497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_museum.md",
+      "title": "Debu Abadi dan Bencana Fotokopi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.807768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Laporan Mingguan Divisi Pengarsipan Reptilia Tak Lazim",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.809015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_nama_produk.md",
+      "title": "Pergulatan Semantik Seorang Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.809015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_neanderthal.md",
+      "title": "Manusia Purba Tak Pernah Minta Slip Gaji",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.810260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_night_market.md",
+      "title": "Kegemilangan Sementara di Antara Wajan dan Wahana",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.810260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_nitrogen_cair.md",
+      "title": "Prosedur Pendinginan Standar Hari Senin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.811263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_nonton_maraton_(binge_watching).md",
+      "title": "Fenomena Kafein Kantoran Kuantum",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.811263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_oksigen.md",
+      "title": "Respirasi Terbatas Demi Produktivitas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.812708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_oli_mesin.md",
+      "title": "Kronik Fluida dan Kebingungan Temporer",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.812708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_oven_(utk_makanan).md",
+      "title": "Program Orientasi Panas Dingin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.813709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_pabrik.md",
+      "title": "Roda Gigi Berputar ke Arah Salah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.813709+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_pameran_budaya.md",
+      "title": "Pameran Kebudayaan yang Agak Licin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.813709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_panci_presto.md",
+      "title": "Manual Presto Yang Hilang Akal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.814993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_pandangan_alternatif.md",
+      "title": "Hari Pertama Mengurutkan Kewarasan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.814993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_papan_tulis.md",
+      "title": "Manual Pembersihan Universal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.815995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_paradoks.md",
+      "title": "Prosedur Operasional Standar Ketidakpastian",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.816411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_partikel_subatomik.md",
+      "title": "Kopi Pagi Hari dan Ketidakpastian Kuantum",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.816411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pasar_malam.md",
+      "title": "Rotasi Nasib di Komidi Putar",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.817413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pasar_ternak.md",
+      "title": "Operasi Unggas Hari Kiamat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.817413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_pasir_hisap.md",
+      "title": "Formulir F-37B dan Misteri Lumpur Lengket",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.818290+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_patung_manusia_salju.md",
+      "title": "Magang Dingin Di Ambang Kewarasan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.818290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Lembaran Kredit Menuju Puncak Karir",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.819292+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_pelet_makanan_ternak.md",
+      "title": "Cinta Unggas Tingkat Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.819292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pembajakan_(konteks_pertanian).md",
+      "title": "Kronik Kebun Singkong Kuantum dan Kepanikan Anak Magang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.819292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_penanda_buku.md",
+      "title": "Intern Tak Sengaja dan Artefak Pembatas Halaman",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.820640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_penghapus_karet.md",
+      "title": "Manual Operasional Penghapus yang Sebaiknya Dibaca",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.820640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_penghapus_papan_tulis.md",
+      "title": "Babad Penghapus Keramat Kantor Cabang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.821643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_penimbunan_(hoarding_disorder).md",
+      "title": "Riwayat Tumpukan Tak Terpermanai",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.822129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_penumbuh_rambut.md",
+      "title": "Petaka Folikel Di Lantai Tiga",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.822129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_penyeberangan_jalan.md",
+      "title": "Garis Putih Nasib Fana",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.823131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_percetakan.md",
+      "title": "Kertas Kusut dan Konspirasi Kafein",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.823131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_pergerakan_saham.md",
+      "title": "Sandal Jepit Penentu Indeks Harga Saham Gabungan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.824132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_perhiasan_imitasi.md",
+      "title": "Kilau Palsu Nasib Mujur",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.824132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_permainan_bekel.md",
+      "title": "Saga Bekel di Divisi Pelicin Roda Birokrasi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.825307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_permainan_tebak_kata.md",
+      "title": "Agus Dan Teka Teki Leksikal Nasional",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.826360+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "anak_magang_persediaan.md",
+      "title": "Odisi Penjepit Kertas Terakhir",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.826913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_piala_kemenangan.md",
+      "title": "Trofi Usang Pengungkap Utang Kopi Empat Dekade",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.826913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Departemen Kegentingan Kromatik Kota Kita",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.827915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pipa_pvc.md",
+      "title": "Odisei Plastik Pemuda Harapan Bangsa",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.827915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pipa_rokok.md",
+      "title": "Memoar Singkat Tentang Asap dan Ambisi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.827915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_plat_nomer_kendaraan.md",
+      "title": "Kode Rahasia Plat Nomor dan Teori Konspirasi Stabilo",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.829346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_plot_twist.md",
+      "title": "Manual Pengoperasian Mug Kopi Demi Kestabilan Universal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.829346+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_pohon_sakura.md",
+      "title": "Operasi Kembang Kertas Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.830348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pompa_vakum.md",
+      "title": "Pusaran Kehampaan di Lantai Mezanin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.830916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_popcorn.md",
+      "title": "Krisis Jagung Berondong Di Lantai Tujuh Belas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.830916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_powerbank.md",
+      "title": "Kapasitas Tak Terhingga Seorang Pesuruh Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.831918+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_proposal_bisnis.md",
+      "title": "Strategi Menguasai Pasar Alas Kaki Unggas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.831918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_prosotan.md",
+      "title": "Peraturan Perosotan Kantor Nomor Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.831918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_proyektor_presentasi.md",
+      "title": "Proyektor Pembawa Petaka Presentasi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.833281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_pulau_terpencil.md",
+      "title": "Kronik Kepiting dan Ketidakpastian Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.833281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_pusat_oleh-oleh_khas.md",
+      "title": "Riwayat Getuk Lindri Yang Terlupakan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.833281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_raja_midas.md",
+      "title": "Sentuhan Emas Jam Lembur",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.834687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_rak_buku.md",
+      "title": "Manual Pelipatan Realitas Untuk Petugas Arsip Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.834687+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_ramalan_bintang.md",
+      "title": "Horoskop Hari Ini Mungkin Mengandung Kacang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.835690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_rapat_rutin.md",
+      "title": "Rapat Mencapai Titik Didih Biskuit",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.835690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Proyek Fauna Fantastis Nusantara Jaya",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.836579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_roller_coaster.md",
+      "title": "Manuver Vertikal di Hari Senin",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.836579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_rolling_pin_kayu.md",
+      "title": "Petaka Magang dan Alat Penggilas Bersejarah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.837581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_ruang_guru.md",
+      "title": "Prosedur Operasional Standar Ruang Guru Antah Berantah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.837581+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_ruang_istirahat.md",
+      "title": "Manual Operasional Area Rekreasi Internal dan Tragedi Biskuit Terlarang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.837581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_rumah_kaca.md",
+      "title": "Hijau yang Terlalu Antusias",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.838898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_sabuk_pengaman.md",
+      "title": "Kursi Kantor Juga Butuh Cinta",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.838898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_sabun_cuci_tangan.md",
+      "title": "Operasi Buih Pembawa Petaka",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.839901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_saham.md",
+      "title": "Dividen dari Kebingungan Kronis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.840660+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_salon_kecantikan.md",
+      "title": "Budi dan Teori Relativitas Gaya Rambut",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.840660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_santan_kelapa.md",
+      "title": "Memo Internal Tentang Kelancaran Peras Santan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.841662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_saos_tomat.md",
+      "title": "Kemelut Merah di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.841662+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_saripati.md",
+      "title": "Esensi Murni Rutinitas Pagi Hari",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.841662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_scrabble.md",
+      "title": "Panduan Sintaksis Perkantoran Level Absurd",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.843035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_seafood.md",
+      "title": "Kepiting Konselor dan Krisis Karir Krustasea",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.843035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Musiman Menuju Entah Berantah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.844037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_sebatang_bambu.md",
+      "title": "Batang Nasib Di Sudut Lobi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.844560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_seledri.md",
+      "title": "Renungan Renyah di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.844560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_semprotan_serangga.md",
+      "title": "Invasi Skala Mikro di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.845563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kronik Lembam Logam Pemangsa Lelah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.845563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_serat_optik.md",
+      "title": "Simfoni Serat Kusut Sang Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.845563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_serbet_meja.md",
+      "title": "Lipatan Takdir di Atas Meja Mahoni",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.846899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_serbuk_gergaji.md",
+      "title": "Riwayat Singkat Departemen Pengarsipan Abu",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.846899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_seruling.md",
+      "title": "Melodi Absurd dari Mesin Fotokopi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.847901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_servis_online_berbayar.md",
+      "title": "Algoritma Air Mata Buatan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.848318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_shower_gel.md",
+      "title": "Ritual Pemurnian Cairan Ungu Kemerlip",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.848318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Formulir Legendaris Zaman Ini",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.849320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_singgasana.md",
+      "title": "Prosedur Tetap Pendudukan Kursi Agung",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.849320+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_sisa_makanan.md",
+      "title": "Pergulatan Batin di Departemen Sisa",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.850250+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_sistem_gacha.md",
+      "title": "Mesin Nasib Harian Divisi Pemula",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.850250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_sistem_operasi_komputer.md",
+      "title": "Entitas Digital Pemakan Waktu Lembur",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.851253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_sistem_penanggalan.md",
+      "title": "Jadwal Hari Kiamat Kecil di Ruang Fotokopi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.851253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_skuter.md",
+      "title": "Episentrum Kegagalan Roda Dua",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.851253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_slow_cooking.md",
+      "title": "Operasi Panci Lambat di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.852713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_sol_sepatu.md",
+      "title": "Risalah Alas Kaki Resonansi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.852713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_sop_buntut.md",
+      "title": "Misteri Kaldu Divisi Solusi Absolut",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.853715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_spesimen_yang_diawetkan.md",
+      "title": "Balada Anak Magang dan Reptil Acar",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.853715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_spons_cuci_piring.md",
+      "title": "Hari Pertama yang Berbusa",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.853715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Energi Karyawan Bukan Lagi Konsep Abstrak",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.855142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Kiamat Miniatur di Meja Nomor Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.855142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_stasiun_kereta_api.md",
+      "title": "Rel Kereta Menuju Entah Berantah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.856142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_stempel.md",
+      "title": "Cap Merah Pembawa Petaka",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.856142+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_stiker_anak-anak.md",
+      "title": "Kisah Stiker dan Keputusasaan Birokratis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.857205+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_stiker_di_medsos.md",
+      "title": "Fenomena Stiker Kapibara Divisi Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.858218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_stop_kontak_listrik.md",
+      "title": "Insiden Lumrah di Lorong Kelistrikan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.858783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_suara_pengumuman.md",
+      "title": "Protokol Penyeduh Kopi Orbital",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.858783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_sumur_tua.md",
+      "title": "Petualangan Kertas Pemberat Legendaris",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.859818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_superfood.md",
+      "title": "Keajaiban Bubuk Atau Kesialan Kronis",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.859818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_sushi_sashimi.md",
+      "title": "Perihal Nasib Magang dan Ikan Mentah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.860833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_t-rex.md",
+      "title": "Panduan Singkat Menghadapi Fauna Pra-Sejarah di Tempat Fotokopi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.860833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_taksi.md",
+      "title": "Perjalanan Menuju Entah Berantah Profesional",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.860833+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_tali_jemuran.md",
+      "title": "Operasi Pengait Kertas Lintas Udara",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.861857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_tali_rafia.md",
+      "title": "Riwayat Kusut Seutas Benang Plastik",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.862655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_tali_tambang.md",
+      "title": "Manual Pemeliharaan Serat Esensial",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.862655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum Sebelum Makan Siang",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.863657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_taman_bermain.md",
+      "title": "Manual Magang Menuju Makna Mainan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.863657+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_taman_kota.md",
+      "title": "Manual Pengoperasian Kehidupan Magang di Kebun Raya Absurditas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.864506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_taman_safari.md",
+      "title": "Binatang Liar Atau Birokrasi Yang Lebih Liar",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.864506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_tanda_seru.md",
+      "title": "Perkara Tanda Baca di Hari Selasa",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.864506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_tanda_tanya.md",
+      "title": "Fenomena Tipografi Mengambang di Lantai Tujuh",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.865860+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "anak_magang_tanduk_rusa.md",
+      "title": "Misteri Ornamen Kursi Putar Budi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.866487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_tanggal_merah_di_kalender.md",
+      "title": "Merah Bukan Berarti Berhenti Bekerja Kawan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.866487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_taplak_meja.md",
+      "title": "Linen Pembawa Malapetaka Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.867552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_teknik_sampling.md",
+      "title": "Partikel Pilihan dalam Kekacauan Terstruktur",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.867552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_teko_minuman.md",
+      "title": "Teko Pemberi Ketenangan Jiwa Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.868517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_telenan_(alas_memotong).md",
+      "title": "Manual Pengadaan Alas Potong Esensial",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.868517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_telepon_umum_jadul.md",
+      "title": "Saluran Vital Nan Usang di Sudut Ruangan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.868517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_teleskop.md",
+      "title": "Pengamat Pola Keramik Berdedikasi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.869864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_telur_(hasil_unggas_piaraan).md",
+      "title": "Manifesto Unggas di Menara Gading",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.869864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_tenaga_surya.md",
+      "title": "Catatan Harian Energi Rendah Seorang Peserta Pelatihan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.870888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_tepung_tapioka.md",
+      "title": "Ekspedisi Aneh Seorang Pemula Putih",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.870888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_tepung_terigu.md",
+      "title": "Riwayat Singkat Tepung yang Mengguncang Kestabilan Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.871891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_termometer.md",
+      "title": "Manual Pengkondisian Udara Bagi Pemula yang Bingung",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.871891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_termos.md",
+      "title": "Saga Termos Penyebab Kekacauan Global Skala Kantor",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.873014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_terowongan.md",
+      "title": "Memo Ungu dan Gema Koridor Bawah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.873014+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_terumbu_karang.md",
+      "title": "Logbook Lembaga Penelitian Paling Lembap",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.874016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_tikar_anyaman.md",
+      "title": "Alas Duduk Penentu Nasib Perusahaan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.874016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_tiket_konser.md",
+      "title": "Fenomena Kertas Berharga di Jam Kerja Normal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.874016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_timbangan_badan.md",
+      "title": "Neraka Skala Ukur di Ruang Arsip",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.875433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_tirai_jendela.md",
+      "title": "Operasi Optimalisasi Gorden Vertikal",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.875433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_topi_fedora.md",
+      "title": "Aksesori Kepala Penyebab Kekacauan Birokrasi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.876494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_topi_timah.md",
+      "title": "Manual Keselamatan Aluminium Foil",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.876494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_tornado.md",
+      "title": "Manual Keselamatan Pusaran Udara",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.877496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_travel_murah.md",
+      "title": "Manual Bertahan Hidup di Perjalanan Hemat yang Mencurigakan",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.877496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_tupai.md",
+      "title": "Proyek Kacang Departemen Fauna Urban",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.878376+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "anak_magang_tutup_botol.md",
+      "title": "Nasib Malang Penyegel Minuman Karbonasi",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.878376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang_uang_mainan.md",
+      "title": "Valuta Asing Palsu Divisi Kertas",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.878376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_ubin_lantai.md",
+      "title": "Pergeseran Minor di Sektor Tujuh Ge",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.879437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_ukuran_spasi.md",
+      "title": "Jarak Antar Kata Pembawa Bencana",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.879437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "anak_magang_ulat_bulu.md",
+      "title": "Krisis Kepompong Korporat",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.880727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_voucher_belanja.md",
+      "title": "Kupon Pembuka Pintu Realita",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.880727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_wajan_penggorengan.md",
+      "title": "Benda Dapur Pembuat Bingung",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.881730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang_zat_besi.md",
+      "title": "Prosedur Besi dan Kopi Tumpah",
+      "path": "gemini/benda/350 Anak Magang/anak_magang_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.882252+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 420,
+  "readingTimeMinutes": 2186,
+  "totalFileCount": 420,
+  "totalReadingTimeMinutes": 2186,
+  "lastUpdated": "2025-05-09T03:37:40.776003+00:00"
+}

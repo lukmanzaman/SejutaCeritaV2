@@ -1,0 +1,3015 @@
+{
+  "name": "358 Tirai Jendela",
+  "path": "gemini/benda/358 Tirai Jendela",
+  "files": [
+    {
+      "name": "tirai_jendela_DLC_(Downloadable_Content).md",
+      "title": "Paket Ekspansi Privasi Pribadi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.526819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_GPU_terbaru.md",
+      "title": "Fenomena Gorden Fotorealistis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.526819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_Mesin_Babbage.md",
+      "title": "Ketika Logam Berat Mengatur Cahaya Pagi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.528184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_TV_hitam_putih.md",
+      "title": "Misteri Visual Statis dan Gorden Bunga Matahari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.528184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_abakus_sempoa.md",
+      "title": "Algoritma Gorden dan Kekacauan Manik-Manik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.529185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_acara_sains_populer_di_tv.md",
+      "title": "Misteri Optik Rumah Tangga",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.529572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_acara_tv_jadul.md",
+      "title": "Fenomena Tekstil Jendela Zaman Baheula",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.529572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_adonan_semen.md",
+      "title": "Kegagalan Tekstil Fundamental dan Seni Beton Campur Aduk",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.530574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_agenda_kerja.md",
+      "title": "Nasib Tergantung Pada Seutas Tali Tirai",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.530574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_air_kelapa.md",
+      "title": "Misteri Kelapa di Balik Gorden Blacu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.530574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_air_putih.md",
+      "title": "Drama Hidrasi Gorden Biru Langit",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.531837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_alat_dapur.md",
+      "title": "Misteri Dapur Berbisik dan Gorden Bergoyang",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.532933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_alat_olahraga.md",
+      "title": "Gorden Gladiator Gedung Kebugaran",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.532933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_alat_pel.md",
+      "title": "Misteri Lipatan Gorden yang Mengganggu Keseimbangan Semesta",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.533939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_alat_pembuka_botol.md",
+      "title": "Anomali Kain Pembatas Cahaya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.533939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_alat_pembuka_kaleng.md",
+      "title": "Komplikasi Gorden dan Logam Pembuka",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.535115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_alat_rumah_tangga.md",
+      "title": "Misteri Roti Gosong dan Konspirasi Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.535954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_alat_sekolah.md",
+      "title": "Teka Teki Tirai Merah Muda dan Ambisi Sebuah Penghapus",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.535954+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_anak_magang.md",
+      "title": "Operasi Penyesuaian Pencahayaan Ruang Rapat Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.536979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_angin_sepoi-sepoi.md",
+      "title": "Kegelisahan Gorden di Hari Rabu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.536979+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_angka_keberuntungan.md",
+      "title": "Panduan Praktis Gorden Demi Kesejahteraan Semu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.537979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_angka_sial.md",
+      "title": "Gorden Ganjil Penghilang Akal Sehat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.538438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_animatronik.md",
+      "title": "Kisruh Gorden Otomatis dan Seekor Biang Keladi Berbulu Sintetis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.538438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_antrian_panjang.md",
+      "title": "Prosedur Standar Pembukaan Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.538438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_api_unggun.md",
+      "title": "Manual Darurat Penutup Cahaya Liar",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.539440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_apokalips_zombie.md",
+      "title": "Manual Pengoperasian Tirai di Hari Kehancuran",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.539440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_aromaterapi.md",
+      "title": "Misteri Aroma Gorden yang Bergeser",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.540684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_asap_tebal.md",
+      "title": "Kepulan Kelabu dan Gorden Berperasaan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.540684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_aspirin.md",
+      "title": "Operasi Penyelamatan Jendela Bengong",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.541686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_atap_genteng.md",
+      "title": "Opera Sabotase Gorden Genting",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.542068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_babi_hutan.md",
+      "title": "Gulungan Beludru dan Desahan Liar",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.542620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_baca_pidato.md",
+      "title": "Insiden Tekstil di Podium Kehormatan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.542620+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_bahasa_buatan.md",
+      "title": "Kegagalan Fatal Tirai Sintetis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.543622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_bahasa_hewan.md",
+      "title": "Insiden Fauna Gorden di Flat Nomor Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.544058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_bahasa_non-verbal.md",
+      "title": "Gorden Berbisik di Lorong Kesalahpahaman",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.544058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_baju_selam.md",
+      "title": "Operasi Basah di Lantai Empat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.545060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_baking_soda.md",
+      "title": "Kekacauan Gorden dan Konspirasi Natrium Bikarbonat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.545060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_balai_kota.md",
+      "title": "Prosedur Standar Operasional Tirai Fuchsia",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.545060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_balapan_karung.md",
+      "title": "Regulasi Gorden Menuju Garis Finis Goni",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.546477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_balon_udara_mainan.md",
+      "title": "Gorden Melawan Angkasa Miniatur",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.546477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_bandara.md",
+      "title": "Insiden Gorden Gerbang Tiga Belas",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.546477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_bantal_leher.md",
+      "title": "Kegentingan Tekstil di Apartemen Lantai Empat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.547883+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_barang_KW_imitasi.md",
+      "title": "Epifani Gorden Bunga Matahari yang Mencurigakan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.547883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_barang_dari_kayu.md",
+      "title": "Konspirasi Serat Kayu dan Misteri Gorden Kusut",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.548893+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tirai_jendela_barang_sekali_pakai.md",
+      "title": "Misteri Lipatan Gorden Mingguan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.548893+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "tirai_jendela_baterai.md",
+      "title": "Dilema Tekstil dan Terminal Positif",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.549978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_batu_permata.md",
+      "title": "Misteri Dibalik Kain Penutup Pandangan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.549978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_batu_sungai.md",
+      "title": "Batu Pemberat Takdir Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.550992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_bayam.md",
+      "title": "Rahasia Lipatan Kain dan Daun Hijau Keriting",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.550992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_belajar_sistem_flashcard.md",
+      "title": "Tirai Adalah Kata Empat Huruf Lainnya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.552155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_bengkel_servis_perbaikan.md",
+      "title": "Gulungan Kegelisahan di Sudut Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.552155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_benih.md",
+      "title": "Drama Dibalik Gorden Katun Polos",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.553158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_berburu.md",
+      "title": "Perburuan Agung Gorden Kembang Sepatu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.553158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_beton.md",
+      "title": "Operasi Keheningan Visual Total",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.553972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_bintang_laut.md",
+      "title": "Diplomasi Duri di Balik Jendela Kamar Tidur",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.553972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_bis_kota.md",
+      "title": "Pergulatan Rona Pudar di Rute Empat Puluh Dua",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.553972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_bola_kristal.md",
+      "title": "Prediksi Gorden dan Nasib yang Kusut",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.554996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_bonsai.md",
+      "title": "Drama Klorofil dan Kain Sintetis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.555798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_bor_tanah.md",
+      "title": "Gegara Gorden Geologi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.555798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_branding_produk.md",
+      "title": "Riwayat Singkat Tirai Pemikat Jiwa",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.557034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_brownies_coklat.md",
+      "title": "Kisruh Gorden dan Kudapan Berkafein",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.557034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_buah_apukat.md",
+      "title": "Tirai Tak Bernoda Versus Alpukat Anomali",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.558011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_buket_bunga.md",
+      "title": "Petaka Polkadot dan Petunia",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.558011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_buku_bergambar.md",
+      "title": "Manual Ilustrasi Melawan Invasi Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.559001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_buku_mewarnai.md",
+      "title": "Konspirasi Kapas dan Krayon",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.559001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kudeta Gorden dan Pelajaran Verbal yang Membingungkan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.560034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_buku_tahunan.md",
+      "title": "Misteri Lipatan Gorden Memori Sekolah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.560034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_buku_teka-teki_silang.md",
+      "title": "Misteri Gorden dan Teka Teki Penghilang Kaus Kaki",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.561053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_buku_tulis.md",
+      "title": "Catatan Pinggir Jendela Pemerintahan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.561053+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_bunga_bangkai.md",
+      "title": "Misteri Gorden Beraroma Kematian",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.561053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_bunga_matahari.md",
+      "title": "Proyeksi Cahaya Pada Pelapis Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.562078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_burung_dodo.md",
+      "title": "Tirai Itu Menyimpan Rahasia Gemuk",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.562078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_cahaya_bulan.md",
+      "title": "Regulasi Gorden Kala Rembulan Tiba",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.563102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_capybara.md",
+      "title": "Misteri Pengerat Stoik dan Gorden Gelisah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.563102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_cara_baru_pengawetan_makanan.md",
+      "title": "Gorden Pembeku Waktu Kemerahan Senja",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.564199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_cat_air.md",
+      "title": "Harmoni Visual Kompleks Perumahan Asteroid Jatuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.564199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_caviar.md",
+      "title": "Misteri Telur Ikan di Jendela Tuan Flutterwing",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.565283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_cawan_mangkok.md",
+      "title": "Tirai Takdir dan Mangkok Mujizat Pak Agus",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.565775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_celengan.md",
+      "title": "Misteri Gorden Bergelombang dan Babi Porselen",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.565775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_cengkeh.md",
+      "title": "Simfoni Lipatan dan Aroma Membingungkan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.566777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_centaur.md",
+      "title": "Drama Empat Kaki di Balik Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.566777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_cerita_versi_revisionis.md",
+      "title": "Departemen Tirai Revisi Sejarah Lokal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.566777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_challenge_yg_viral.md",
+      "title": "Gulungan Gorden Global Geger",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.568070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_cheat_game.md",
+      "title": "Manual Pengoperasian Gorden Kehidupan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.568070+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_cosplay.md",
+      "title": "Gulungan Takdir Batik Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.569072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_cryptozoology.md",
+      "title": "Fenomena Tekstil di Pinggir Kota",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.569479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_cumi-cumi.md",
+      "title": "Drama Delapan Tentakel Di Balik Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.569479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_dadu.md",
+      "title": "Drama Gulung yang Tak Berangka",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.570481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Tirai yang Terlalu Jujur dan Misteri Biskuit",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.570481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_dasar_palung_mariana.md",
+      "title": "Gorden Biru Laut dan Problem Tekanan Rendah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.571414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_daun_kering.md",
+      "title": "Konspirasi Tekstil Melawan Fotosintesis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.572055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_debu.md",
+      "title": "Opera Sabun Partikel Mikroskopis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.572055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_dendeng.md",
+      "title": "Konspirasi Gorden Oranye dan Dendeng Kosmik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.573077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_di_atas_meja_makan.md",
+      "title": "Misteri Kain Penutup Pagi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.573695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_diet_keto.md",
+      "title": "Tirai Anti-Lemak dan Konspirasi Karbohidrat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.573695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_diet_paleo.md",
+      "title": "Evolusi Gorden Menuju Kepunahan Lemak",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.574697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_dispenser.md",
+      "title": "Misteri Noda dan Guratan Galon",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.574697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_dodecahedron.md",
+      "title": "Misteri Dua Belas Sisi di Balik Kain Berkepala Kuning",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.575527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_dramatic_entrance.md",
+      "title": "Gorden Pembawa Petaka Regulasi Tujuh Belas C",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.575527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_dramatic_exit.md",
+      "title": "Drama Beludru Berat Di Lantai Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.576529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_dungeon_gelap.md",
+      "title": "Elegi Gorden Bermotif Aster di Sel Nomor Empat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.576529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_durian.md",
+      "title": "Insiden Tekstil Berduri di Rungkut Megah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.576529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Motif Gorden Kamar Sebelah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.577811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_efek_placebo.md",
+      "title": "Gorden Penyembuh Jiwa Raga dan Dompet Kosong",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.577811+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_ekspresi_wajah.md",
+      "title": "Fenomena Gorden Bunga Matahari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.578814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_emas_sepuhan.md",
+      "title": "Kisah Kemilau Tirai Yang Hampir Biasa Saja",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.579648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_emoji_dan_atau_emoticon.md",
+      "title": "Dekrit Tirai Berwajah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.579648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_ending_alternatif.md",
+      "title": "Gorden Pembuka Tabir Kemungkinan Lain",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.580722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_es_campur.md",
+      "title": "Kode Rahasia Manisan Beku Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.580722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_flash_disk.md",
+      "title": "Dekrit Tirai dan Dilema Kilat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.581767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_font_pairing.md",
+      "title": "Gorden Berkonspirasi Tipografi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.581767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_foto_orang_penting_di_dinding.md",
+      "title": "Insiden Fotogenik di Ruang Rapat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.581767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_gado-gado.md",
+      "title": "Elegi Gorden dan Sambal Kacang",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.582780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_game_bajakan.md",
+      "title": "Operasi Gorden Mengepul",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.583796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_game_open_world.md",
+      "title": "Piksel Tirai dan Nasib Pengembang Perangkat Lunak",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.583796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_ganggang.md",
+      "title": "Konspirasi Hijau di Balik Gorden Krem",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.584817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_gantungan_baju.md",
+      "title": "Manual Lipatan Tirai dan Dilema Gantungan Plastik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.584817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_garansi.md",
+      "title": "Garansi Pemandangan Abadi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.585841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_gaya_dramatis.md",
+      "title": "Tragedi Gorden Warna Lembayung Senja",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.586884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_gayung_air.md",
+      "title": "Rutinitas Pagi Yang Sedikit Melenceng",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.586884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_gergaji.md",
+      "title": "Manual Pemotongan Jendela Untuk Pemula",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.587914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_gorong-gorong_kota.md",
+      "title": "Balada Gorden Berirama dan Saluran Air Misterius",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.587914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_grafika_komputer.md",
+      "title": "Balada Tirai Gagal Render dan Piksel Pemberontak",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.588939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_gramafon.md",
+      "title": "Tirai Yang Mengusik Jiwa Dan Piringan Hitam Yang Menjawabnya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.588939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_green_energy.md",
+      "title": "Misteri Efisiensi Gorden Nasional",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.589963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_gula_pasir.md",
+      "title": "Konspirasi Kristal dan Tekstil Vertikal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.589963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_gurita.md",
+      "title": "Tirai Melambai Gurita Mengintai",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.590988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_hadiah_promo.md",
+      "title": "Gorden Abadi Untuk Pemenang Fana",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.590988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_halloween.md",
+      "title": "Konspirasi Kain Penutup Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.592019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_handuk_mandi.md",
+      "title": "Gorden Menari di Ujung Dunia Mandi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.592612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_happily_ever_after.md",
+      "title": "Kode Rahasia Gorden Kebahagiaan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.592612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_hidroponik.md",
+      "title": "Riwayat Gorden dan Selada Antariksa Lokal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.593615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_higienitas.md",
+      "title": "Gorden Pembawa Petaka Mikroskopis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.593615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_hitungan_1+1=2.md",
+      "title": "Operasi Gorden Gemetar",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.593615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_hompimpa.md",
+      "title": "Dekrit Gorden Dan Seni Mengadu Jari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.594917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_idle_game.md",
+      "title": "Ketenangan Vertikal dan Progres Digital",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.594917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_igloo.md",
+      "title": "Proyek Arktik di Pekarangan Tropis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.595919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_ikan_bandeng.md",
+      "title": "Keajaiban Sisik Perak di Balik Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.596398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_ikan_kepala.md",
+      "title": "Inspeksi Gorden Beraroma Samudera",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.596398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_ikan_sidat.md",
+      "title": "Operasi Senyap di Departemen Kain Gantung",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.597399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_ilalang_(alang-alang).md",
+      "title": "Simfoni Sunyi Serat Sintetis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.597399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_interpretive_dance.md",
+      "title": "Simfoni Katun dan Keputusasaan Vertikal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.611614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Gorden Kosmik dan Daftar Pikiran Pribadi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.612617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_irigasi.md",
+      "title": "Pertarungan Hidrologi Gorden Kompleks Melati",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.612617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jadwal_mendadak.md",
+      "title": "Dekrit Tirai Pukul Dua Lewat Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.613648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jagung.md",
+      "title": "Kegemparan Gorden Beraroma Biji Emas",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.614505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jahe.md",
+      "title": "Gorden Beraroma Rimpang",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.614505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_jajanan_pasar.md",
+      "title": "Anomali Floral dan Fermentasi Tepung",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.615508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_jaket.md",
+      "title": "Kisah Tirai yang Berkerut dan Jaket Penuh Kejutan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.615508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_jaket_hujan.md",
+      "title": "Kisruh Gorden Krem Kebirokrasian",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.615508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jam_pasir.md",
+      "title": "Manual Pengoperasian Emosi Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.616819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_jam_saku.md",
+      "title": "Harmoni Presisi Gorden Kakek",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.616819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jamu_tradisional.md",
+      "title": "Tirai Penyembuh Keajaiban Kecamatan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.617821+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_jamur_truffle.md",
+      "title": "Senandung Miselium di Balik Kerai",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.618418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_jaring_nelayan.md",
+      "title": "Kudeta Kain di Kala Fajar",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.618418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jaringan_server.md",
+      "title": "Operasi Opacity Optimal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.619421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jebakan_perangkap.md",
+      "title": "Kegemparan Gorden Ungu Terong",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.619421+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_jembatan_gantung.md",
+      "title": "Tirai Membawa Berita Jembatan Mencari Makna",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.619421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jepit_rambut.md",
+      "title": "Insiden Gorden Berwarna Salah dan Jepitan Keramat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.620767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_jepitan_baju.md",
+      "title": "Misteri Lipatan Kain Pagi Hari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.620767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jimat_keberuntungan.md",
+      "title": "Insiden Gorden Bermotif Geometri Ganjil",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.621770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_jump_scare.md",
+      "title": "Insiden Gorden Mengejutkan di Distrik Tenang",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.622251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kaca_pembesar.md",
+      "title": "Kode Rahasia Kain Kusam",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.622251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kafein.md",
+      "title": "Konspirasi Gorden Kopi Pagi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.623252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kain_lap.md",
+      "title": "Misteri Motif Tujuh Be Kromatika",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.623252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kain_sutra.md",
+      "title": "Misteri Lipatan Kehidupan yang Tergantung",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.624087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kaktus.md",
+      "title": "Manual Operasional Kehidupan Apartemen Nomor Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.624087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kaldu.md",
+      "title": "Dilema Dinding Dapur Dan Drama Tirai",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.625089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kalender_meja.md",
+      "title": "Misteri Gorden Melambai dan Hari yang Enggan Berlalu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.625089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kalkun.md",
+      "title": "Tirai dan Unggas Penyebab Migrain",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.625089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kamera_film.md",
+      "title": "Gulungan Penghalang Cahaya Berharga",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.626372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kamera_pinhole.md",
+      "title": "Misteri Bunga Matahari di Dinding Sebelah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.626372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kamera_polaroid.md",
+      "title": "Konspirasi Optik Kamar Seberang",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.627621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kaos_sablon.md",
+      "title": "Misteri Tekstil Tingkat Kelurahan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.628537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kapak_batu.md",
+      "title": "Panduan Pemasangan Privasi Zaman Kapak",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.628537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kapsul_obat.md",
+      "title": "Konspirasi Gorden dan Pil Biru Pembuka Mata",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.629540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kapur.md",
+      "title": "Tirai Kapur Pencabut Akal Sehat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.630539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kapur_barus_(camphor).md",
+      "title": "Aroma Aneh di Balik Gorden Bermotif",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.631725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_karat_logam.md",
+      "title": "Opera Sabun Rel Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.631725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_karet_gelang.md",
+      "title": "Insiden Elastisitas Fasad Anterior",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.632727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kari_ayam.md",
+      "title": "Konspirasi Aroma dan Lipatan Kain",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.632727+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_karnaval.md",
+      "title": "Kisruh Gorden Kembang Matahari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.633775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kartu_koleksi.md",
+      "title": "Tirai Itu Berbisik Pola Paisley",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.633775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kartu_kredit.md",
+      "title": "Gorden Pembawa Petaka Finansial",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.633775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kartu_remi.md",
+      "title": "Fenomena Optik Gorden dan Seni Meramal Nasib Kartu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.634775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kata-kata_motivasi.md",
+      "title": "Gorden Pembawa Semangat Atau Sakit Kepala",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.635579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kayu_bakar.md",
+      "title": "Misteri Gulungan Gorden dan Filsafat Perapian",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.636130+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_keamanan_siber.md",
+      "title": "Operasi Gorden Siberius",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.636130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kebun_buah.md",
+      "title": "Fenomena Tekstil di Ranting Apel",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.637132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kecap_manis.md",
+      "title": "Operasi Kedelai Hitam di Balik Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.637520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kecepatan_download.md",
+      "title": "Kecepatan Cahaya Melalui Kain Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.637520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kedelai.md",
+      "title": "Drama Kamar Tidur Berbahan Nabati",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.638523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kelinci.md",
+      "title": "Regulasi Gorden dan Fauna Berbulu Lokal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.638523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kembang_api.md",
+      "title": "Tirai Menutupi Ledakan Miniatur",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.638523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kemenyan.md",
+      "title": "Aroma Birokrasi Tirai Ungu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.639868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kenaikan_gaji.md",
+      "title": "Insiden Vertikal Blind Pukul Sepuluh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.639868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kenaikan_pangkat.md",
+      "title": "Fenomena Optik Departemen Arsip Lantai Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.640870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kepadatan_penduduk.md",
+      "title": "Dilema Gorden dan Densitas Manusiawi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.640870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_keramik_antik.md",
+      "title": "Konspirasi Katun dan Keramik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.640870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_keran_air.md",
+      "title": "Misteri Lipatan Kain dan Tetesan Ganjil",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.642214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kerang_mutiara.md",
+      "title": "Fenomena Gorden Berbisik dan Sindrom Moluska",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.642411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kerja_part_time.md",
+      "title": "Gulungan Takdir di Balik Gorden Kusam",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.643422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kertas_kado.md",
+      "title": "Fenomena Pembungkusan Fajar Buta",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.643422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kertas_karbon.md",
+      "title": "Keajaiban Karbonik di Kubikel Tiga Belas",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.643422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_keyboard_komputer.md",
+      "title": "Konspirasi Kafetaria dan Kode Kain",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.644436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kincir_angin.md",
+      "title": "Balada Bilah dan Baling Baling",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.645249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kloning_makhluk.md",
+      "title": "Proyek Biologi Gorden Kamar Tidur",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.645249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_klub_debat.md",
+      "title": "Drama Di Balik Kain Penutup Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.646251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kolam_hias.md",
+      "title": "Misteri Kain Bergelombang dan Ikan yang Terlalu Sopan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.646251+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kolam_renang.md",
+      "title": "Dilema Kain Berbunga dan Genangan Air Bahagia",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.647160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kolong_tempat_tidur.md",
+      "title": "Pergolakan Tekstil dan Pertarungan Di Bawah Ranjang",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.647160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_komik_jepang_(manga).md",
+      "title": "Teka Teki Kain Pembungkus Cahaya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.647160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kompor.md",
+      "title": "Gorden Pembakar Semangat Pagi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.648440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_koper.md",
+      "title": "Regulasi Harmonik Oranye Dan Abu-Abu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.649030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kota_obat.md",
+      "title": "Misteri Gorden Pagi Hari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.649030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kota_pintar_(smart_city).md",
+      "title": "Operasi Senyap di Apartemen Blok Kersen",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.650032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kotak_kardus.md",
+      "title": "Kiamat Kecil di Jalan Akasia Nomor Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.650032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kotak_pensil.md",
+      "title": "Lipatan Takdir di Ruang Tengah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.650973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kristal_salju.md",
+      "title": "Drama Dingin di Balik Kain Beludru",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.650973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kuburan_kapal.md",
+      "title": "Kain Penunjuk Bangkai Terapung",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.650973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_kubus_rubik.md",
+      "title": "Dilema Gorden dan Enigma Enam Warna",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.652444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kuda_nil.md",
+      "title": "Masalah Bobot di Balik Kelambu Persik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.652822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kue_macaron.md",
+      "title": "Elegi untuk Gradasi Ungu yang Hampir Sempurna",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.652822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kue_mochi.md",
+      "title": "Drama Dibalik Gorden dan Gumpalan Kenyal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.653825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_kunci_inggris.md",
+      "title": "Frekuensi Fundamental Kain Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.654259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kupon_diskon.md",
+      "title": "Tirai Tersingkap Harga Terungkap",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.654827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kupu-kupu.md",
+      "title": "Revolusi Kain Pengusir Serangga",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.654827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_kursi_goyang.md",
+      "title": "Dilema Draperi dan Dinamika Kursi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.655830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_labirin.md",
+      "title": "Mencari Kopi Diantara Lamella Kelabu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.655830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_lada_hitam.md",
+      "title": "Misteri Gorden Abu-Abu yang Ogah Simetris",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.655830+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_lagu_anak-anak.md",
+      "title": "Gorden Itu Menyanyikan Lagu Tentang Bebek",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.657193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_lagu_pengantar_tidur.md",
+      "title": "Simfoni di Balik Tenunan Poliester",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.657193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_lampion.md",
+      "title": "Menggantung Harapan Setinggi Lampion",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.658195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_lampu_petromax.md",
+      "title": "Misteri Luminesensi Gorden Warisan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.658688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_lampu_sorot.md",
+      "title": "Regulasi Iluminasi Tirai Krem",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.658688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_lampu_tidur.md",
+      "title": "Misteri Optik Apartemen Sebelah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.659691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_layang-layang.md",
+      "title": "Kepak Sayap Kertas di Atas Garis Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.659691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_layout_dark_mode.md",
+      "title": "Kegelapan Yang Tak Sepenuhnya Gelap",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.660733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_lemak_nabati.md",
+      "title": "Operasi Vertikal Pelapis Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.660733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_lemari_laci.md",
+      "title": "Drama Dibalik Tekstil Gantung dan Kompartemen Kayu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.661767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_lilin_ulang_tahun.md",
+      "title": "Misteri Tirai dan Ambisi Api Kecil",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.661767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_loket.md",
+      "title": "Birokrasi Gorden Dan Misteri Loket",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.662720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_mahkota.md",
+      "title": "Kegemparan Mahkota Tirai Agung Gordenburg",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.662720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_mahluk_mitologi.md",
+      "title": "Masalah Gorden dan Tetangga Gaibnya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.663723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_main_hujan.md",
+      "title": "Operasi Vertikal Gorden Krem",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.663723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_majalah_fesyen.md",
+      "title": "Saga Tirai dan Spektrum Majalah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.664563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_makanan_beku.md",
+      "title": "Misteri Kudapan Dingin di Balik Gorden Krem",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.664563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_makanan_impor.md",
+      "title": "Kudapan Tirai Keemasan dari Negeri Seberang",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.664563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_makanan_manis.md",
+      "title": "Konspirasi Karamel Gorden Senja",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.665771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_makanan_mentah.md",
+      "title": "Serat Optik Versus Serat Wortel",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.666435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_manisan.md",
+      "title": "Spektrum Sukrosa di Antara Lipatan Linen",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.666435+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_map_folder.md",
+      "title": "Dokumen Hari Kiamat Tirai",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.667437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_marmer.md",
+      "title": "Konspirasi Gorden dan Lempengan Batu Mahal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.667437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_masker_wajah.md",
+      "title": "Misteri Optik Serat Bambu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.668303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_maskot_hewan.md",
+      "title": "Insiden Tirai Flamingo di Distrik Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.668303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_mata_kucing.md",
+      "title": "Misteri Optik Felin di Apartemen Berpola Aneh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.668303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_medali.md",
+      "title": "Penghargaan Lipatan Sempurna",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.669775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_medusa.md",
+      "title": "Hiasan Jendela Pembeku Gaya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.670262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_meja_bundar_ksatria.md",
+      "title": "Pertarungan Abadi Warna Gorden di Ruang Rapat Nomor Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.670262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_meme_lucu.md",
+      "title": "Misteri Visual Vertikal Apartemenku",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.671264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_menanam_padi.md",
+      "title": "Elegi Gorden untuk Sebutir Gabah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.671264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_mengukus_(steaming).md",
+      "title": "Insiden Tirai Berkabut di Lembab Jaya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.672158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_meriam.md",
+      "title": "Gorden Pembawa Petaka Berujung Bahagia",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.672158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_mesin_diesel.md",
+      "title": "Kegaduhan Gorden Beraroma Industri",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.673161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_mesin_jet.md",
+      "title": "Gorden Bergetar di Frekuensi Absurd",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.673161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_mesin_tik.md",
+      "title": "Prosedur Pelipatan Gorden dan Sonata Mesin Ketik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.673161+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_mesin_uap.md",
+      "title": "Gorden Bertenaga Uap Sebuah Epik Keseharian",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.674596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_meteor_jatuh.md",
+      "title": "Epik Tirai Beige dan Bintang Jatuh yang Sedikit Kurang Ajar",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.674596+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_metode_modern_pesugihan_instan.md",
+      "title": "Gorden Pembawa Cuan atau Sekadar Kain Poliester",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.674596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_mikrotransaksi.md",
+      "title": "Pandangan Berbayar Per Menit",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.675918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_minotaur.md",
+      "title": "Makhluk Bertanduk Penggemar Gorden Renda",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.675918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_minuman_kaleng.md",
+      "title": "Anomali Aluminium di Ambang Pagi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.677292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_monopoli.md",
+      "title": "Tirai Itu Mengancam Peradaban",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.677292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_monumen.md",
+      "title": "Balada Gorden Penentu Martabat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.677292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_museum.md",
+      "title": "Misteri Melorotnya Beludru Lembayung",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.678685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Masalah Gorden Dan Skala Abu Abu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.678685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_nail_art.md",
+      "title": "Misteri Noda Kopi Pola Kuku",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.679687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_nama_produk.md",
+      "title": "Riwayat Tirai Pengubah Takdir",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.680149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_neanderthal.md",
+      "title": "Penghuni Gua yang Mengerti Estetika Ruangan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.680149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_nitrogen_cair.md",
+      "title": "Misteri Dingin Gorden Tuan Buttercup",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.681151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_nonton_maraton_(binge_watching).md",
+      "title": "Konspirasi Katun Poliester",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.681151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_oksigen.md",
+      "title": "Misteri Molekuler Gorden Beludru",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.681151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_oli_mesin.md",
+      "title": "Operasi Senyap Rel Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.682478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_oven_(utk_makanan).md",
+      "title": "Kehangatan Sintetis dan Optik Mengganggu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.682478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_pabrik.md",
+      "title": "Sinar Mentari yang Terjebak di Balik Kelabu Industri",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.683481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pameran_budaya.md",
+      "title": "Gorden Pembelah Jiwa dan Misteri Teh Tumpah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.683911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_panci_presto.md",
+      "title": "Harmoni Rumah Tangga yang Sedikit Meleset",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.683911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_pandangan_alternatif.md",
+      "title": "Tirai Berpandangan Luas Milik Pak Subagyo",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.684914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_panel_kontrol.md",
+      "title": "Panel Kendali Hari Kiamat Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.684914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_papan_tulis.md",
+      "title": "Misteri Sudut Gorden Keempat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.685914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_paradoks.md",
+      "title": "Masalah Tekstil Pelik di Jalan Kenari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.685914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_partikel_subatomik.md",
+      "title": "Anomali Gorden dan Dilema Kucing Tetangga",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.686917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pasar_malam.md",
+      "title": "Fenomena Tekstil Malam Hari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.686917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pasar_ternak.md",
+      "title": "Kekacauan Gorden di Kandang Sapi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.686917+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_pasir_hisap.md",
+      "title": "Dekorasi Mematikan di Ruang Kontemplasi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.688261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_patung_manusia_salju.md",
+      "title": "Insiden Pembekuan Gorden yang Meresahkan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.688261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Menang Banyak Hanya dengan Menyingkap Kain",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.689263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_payung.md",
+      "title": "Manual Pengoperasian Gorden yang Salah Kaprah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.689263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pejabat_penting.md",
+      "title": "Insiden Gorden Miring dan Ketenteraman Nasional",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.689263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_pelapisan_krom.md",
+      "title": "Pertikaian Gorden Melawan Logam Mengkilap",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.690686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pelet_makanan_ternak.md",
+      "title": "Simfoni Unggas dan Tekstil Berbintik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.690686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pemotong_kuku.md",
+      "title": "Misteri Kromatik Sang Penutup Pandangan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.691687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_penanda_buku.md",
+      "title": "Insiden Kaki Kucing dan Regulasi Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.691687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_penghapus_papan_tulis.md",
+      "title": "Misteri Gorden Pembersih Papan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.692704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_penimbunan_(hoarding_disorder).md",
+      "title": "Orkes Sunyi Penutup Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.692704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_penumbuh_rambut.md",
+      "title": "Fenomena Filamen Fungsional",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.693704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_penyeberangan_jalan.md",
+      "title": "Misteri Gorden Pemberontak di Zebra Cross",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.693704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_pepaya.md",
+      "title": "Misteri Buah Matang Jendela Sebelah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.694764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_pergerakan_saham.md",
+      "title": "Dinamika Draperi dan Dividen",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.694764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_perhiasan_imitasi.md",
+      "title": "Misteri Kilau Gorden dan Kalung Palsu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.694764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_permainan_bekel.md",
+      "title": "Perang Dingin Gorden dan Dentingan Bola Karet",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.696059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_permainan_roguelike.md",
+      "title": "Gulungan Takdir di Jendela Sebelah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.696059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_permainan_tebak_kata.md",
+      "title": "Fanatisme Gorden dan Misteri Kata Tergulung",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.697061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_perpustakaan.md",
+      "title": "Prosedur Pelipatan Tirai di Lorong Alfabet",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.697061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_piala_kemenangan.md",
+      "title": "Anomali Gorden Emas Sang Juara",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.697061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Manifesto Monokrom Perkotaan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.698461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_pintu_keluar.md",
+      "title": "Misteri Gorden Gugup dan Portal Opsional",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.698461+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tirai_jendela_pipa_rokok.md",
+      "title": "Kegaduhan Gorden dan Asap Penuh Teka Teki",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.698461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_plat_nomer_kendaraan.md",
+      "title": "Nomor Keramat dan Gorden Pembawa Petaka",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.699926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_plot_twist.md",
+      "title": "Konspirasi Gorden Bunga Matahari Murung",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.699926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pohon_sakura.md",
+      "title": "Pertempuran Abadi Melawan Serbuk Sari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.700929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pojok_terpencil_kota.md",
+      "title": "Ordonansi Ornamen Jendela Nomor Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.700929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_pompa_vakum.md",
+      "title": "Manual Pemeliharaan Hampa Udara Domestik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.700929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_powerbank.md",
+      "title": "Manual Pengoperasian Tirai Yang Sebaiknya Tidak Dibaca",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.702313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_printer_dot_matrix.md",
+      "title": "Perang Kertas dan Konspirasi Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.702313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_prosotan.md",
+      "title": "Kegagalan Tekstil Vertikal dan Anomali Lereng Plastik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.702313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_proyektor_presentasi.md",
+      "title": "Epik Stapler dan Balada Ruang Rapat Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.703762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pulau_terpencil.md",
+      "title": "Konspirasi Katun Pulau Karantina",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.703762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_pusat_oleh-oleh_khas.md",
+      "title": "Gorden Penentu Nasib Suvenir",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.704765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_raja_midas.md",
+      "title": "Sentuhan Beludru Pak Midasius",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.704765+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_rak_buku.md",
+      "title": "Orde Gorden dan Anarki Aksara",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.704765+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_ramalan_bintang.md",
+      "title": "Gorden Pembawa Sial Berbintang Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.706253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_rapat_rutin.md",
+      "title": "Agenda Tersembunyi Di Balik Gorden Beo",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.706253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_rautan_pensil.md",
+      "title": "Insiden Serutan dan Tabir Surya Kamar Pak Budi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.707253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_rice_cooker.md",
+      "title": "Dekrit Gorden Penanak Nasi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.707253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_roda_keberuntungan.md",
+      "title": "Konspirasi Gorden Paisley dan Perputaran Nasib Lokal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.708390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_roller_coaster.md",
+      "title": "Insiden Gorden di Lintasan Omega",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.708390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_rolling_pin_kayu.md",
+      "title": "Konspirasi Gorden dan Misteri Adonan Pipih",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.709447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_ruang_guru.md",
+      "title": "Misteri Gravitasi Gorden Guru",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.709447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_ruang_istirahat.md",
+      "title": "Drama Gorden di Lantai Tujuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.710450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_rumah_kaca.md",
+      "title": "Tirai Beige Pamungkas Peradaban",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.710450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_rumput.md",
+      "title": "Balada Beige dan Pertumbuhan Subversif",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.710450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_sabuk_pengaman.md",
+      "title": "Perjalanan Pulang Yang Sedikit Merekat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.711772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_sabun_cuci_tangan.md",
+      "title": "Misteri Gorden Persik dan Busa Beraroma Petunia",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.711772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_saham.md",
+      "title": "Lipatan Takdir di Lantai Bursa",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.712775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_salon_kecantikan.md",
+      "title": "Drama Dibalik Gorden Berenda Salon Rupawan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.713231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_saluran_got.md",
+      "title": "Operasi Gorden Tertutup Rapat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.713231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_santan_kelapa.md",
+      "title": "Pemandangan Kelabu Beraroma Gurih",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.714233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_saos_tomat.md",
+      "title": "Tragedi Merah di Lipatan Beige",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.714233+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_saripati.md",
+      "title": "Esensi Gorden Pualam Pukul Empat Sore",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.714233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_scrabble.md",
+      "title": "Drama Huruf di Balik Tirai",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.715604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_script_otomatis.md",
+      "title": "Algoritma Pagi yang Menyilaukan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.715604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_seafood.md",
+      "title": "Kepiting Kabur Tirai Terkuak",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.716608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Regulasi Visual Tingkat Rukun Tetangga",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.718143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna Cemerlang Dan Misteri Gorden Motif Nanas",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.718143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_seledri.md",
+      "title": "Pagi Hari Bersin Tak Terduga",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.719145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_semprotan_serangga.md",
+      "title": "Kain Vertikal Sumber Kegaduhan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.719145+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Perang Gorden yang Tak Kunjung Usai",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.719145+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_serat_optik.md",
+      "title": "Spektrum Kebenaran di Balik Gorden Kamar",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.720537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_serbet_meja.md",
+      "title": "Kepanikan Krem Kementerian",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.720537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_serbuk_gergaji.md",
+      "title": "Insiden Serbuk dan Pola Vertikal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.721539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_seruling.md",
+      "title": "Simfoni Gorden Berkepanjangan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.722076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_servis_online_berbayar.md",
+      "title": "Konspirasi Benang Kusut di Balik Kain Polos",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.722076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_shower_gel.md",
+      "title": "Aroma Pinus Yang Mengkhianati Pagi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.723147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tirai Itu Hanya Pengalih Perhatian Saja",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.723147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_sinar_matahari.md",
+      "title": "Saga Sendok Teh Subuh",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.724107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_sisa_makanan.md",
+      "title": "Misteri Metabolik di Apartemen Melati",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.724107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_sistem_operasi_komputer.md",
+      "title": "Vista Menuju Kegilaan Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.725118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_sistem_penanggalan.md",
+      "title": "Gorden Penghitung Hari Kiamat Lokal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.725118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_skuter.md",
+      "title": "Misteri Noda di Gorden Hari Selasa",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.725118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_slow_cooking.md",
+      "title": "Harmoni Gorden dan Rebusan Empuk",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.726577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_sol_sepatu.md",
+      "title": "Misteri Tapak Kaki di Balik Gorden",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.726577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_sop_ayam.md",
+      "title": "Tragedi Tirai Kuning Pucat dan Aroma Sop Tak Terduga",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.727580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_sop_buntut.md",
+      "title": "Kode Rahasia Gorden Berkuah Kaldu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.728057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_spesimen_yang_diawetkan.md",
+      "title": "Kegelisahan Beludru Ungu Terong",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.728057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_spons_cuci_piring.md",
+      "title": "Beige Bukan Sekadar Warna Tapi Pernyataan Birokrasi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.729059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tirai Itu Menatap Balik Rupanya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.729059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Konspirasi Gorden Jepret",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.729059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_stempel.md",
+      "title": "Biarkan Saja Tirai Itu Menganga",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.730417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_stiker_anak-anak.md",
+      "title": "Konspirasi Gorden Berkilau",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.730417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_stop_kontak_listrik.md",
+      "title": "Konduktivitas Gorden dan Dilema Teko Listrik",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.731419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_suara_pengumuman.md",
+      "title": "Gorden Itu Harus Nurut",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.731881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_sumur_tua.md",
+      "title": "Fenomena Fabrikasi Fluktuatif",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.731881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_superfood.md",
+      "title": "Gorden Berbisik Jus Berkhasiat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.732883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_surat_jalan_logistik.md",
+      "title": "Odisei Gorden Motif Batik Mega Mendung",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.732883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_sushi_sashimi.md",
+      "title": "Misteri Gorden Nori dan Pencarian Rasa Hakiki",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.733828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_t-rex.md",
+      "title": "Hari Tirai Mengalahkan Kiamat Kadal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.733828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_taksi.md",
+      "title": "Perjalanan Tekstil Vertikal Melintasi Aspal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.734831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_tali_jemuran.md",
+      "title": "Gorden Melambai Selamat Tinggal Pada Logika",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.734831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tali_rafia.md",
+      "title": "Drama Serat Optik Pinggir Jendela",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.734831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tali_tambang.md",
+      "title": "Manuver Gorden Tingkat Lanjut Kota Puddleford",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.736256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_tali_untuk_loncat_tali.md",
+      "title": "Fenomena Tekstil Vertikal dan Rotasi Tali Kompleks",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.736256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_taman_kota.md",
+      "title": "Perang Dingin Gorden dan Angsa Perunggu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.737260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_taman_safari.md",
+      "title": "Gorden Pembawa Petaka Suburbia",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.737260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tanda_seru.md",
+      "title": "Perkara Gorden Berkoma Satu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.738328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tanda_tanya.md",
+      "title": "Fenomena Tekstil Bertanya",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.738328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_tanduk_rusa.md",
+      "title": "Kisah Tirai dan Konspirasi Servida",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.739546+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tirai_jendela_tanggal_merah_di_kalender.md",
+      "title": "Hari Penyesuaian Vertikal Kain",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.739546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_taplak_meja.md",
+      "title": "Elegi Untuk Serat Sintetis",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.740549+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "tirai_jendela_teknik_sampling.md",
+      "title": "Konspirasi Tekstil di Departemen Statistik Tirai",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.740549+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tirai_jendela_teko_minuman.md",
+      "title": "Manual Tirai Otomatis yang Tidak Pernah Diminta",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.741550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_telenan_(alas_memotong).md",
+      "title": "Intervensi Interior Tingkat Lanjut",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.742260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_telepon_umum_jadul.md",
+      "title": "Regulasi Gorden Kota Paling Tidak Penting",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.742260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_teleskop.md",
+      "title": "Konspirasi Katun dan Lensa",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.743263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_telur_(hasil_unggas_piaraan).md",
+      "title": "Pertarungan Kromatika di Gang Melati",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.743263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tenaga_surya.md",
+      "title": "Kegemilangan Gorden Penyerap Mentari",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.743263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tepung_tapioka.md",
+      "title": "Regulasi Gorden Nomor Tujuh Belas Sub Paragraf C",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.744580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tepung_terigu.md",
+      "title": "Misteri Mekanis Gorden dan Tepung Anti Gravitasi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.744580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_termometer.md",
+      "title": "Misteri Temperatur Gorden Beludru",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.745583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_termos.md",
+      "title": "Misteri Motif Gorden dan Desisan Logam",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.746156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_tikar_anyaman.md",
+      "title": "Persekongkolan Benang dan Bambu",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.746156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_tiket_konser.md",
+      "title": "Kepanikan Optik dan Simfoni yang Hilang",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.747158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_timbangan_badan.md",
+      "title": "Angka Ganjil di Jendela Sebelah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.747158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_tisu_toilet.md",
+      "title": "Gulungan Takdir dan Tabir Kiamat Kecil",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.747158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_topi_fedora.md",
+      "title": "Konspirasi Lipatan Gorden dan Topi Fedora yang Meresahkan",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.748466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_topi_timah.md",
+      "title": "Misteri Lipatan Ketujuh Gorden Beludru",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.748466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_travel_murah.md",
+      "title": "Petualangan Tekstil Menuju Entah Di Mana",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.748466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tupai.md",
+      "title": "Opera Sabotase Gorden Berkaki Empat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.749889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_tutup_botol.md",
+      "title": "Regulasi Gorden Dan Soda Limun",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.749889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_uang_mainan.md",
+      "title": "Drama Finansial di Balik Gorden Beo",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.750891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_ubin_lantai.md",
+      "title": "Kekusutan Tekstil Di Apartemen Nyaris Simetris",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.750891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_video_VHS.md",
+      "title": "Misteri Optik Kelambu Kamar Tiga Beta",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.750891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_visual_novel.md",
+      "title": "Dilema Kain dan Cinta Beresolusi Rendah",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.752281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_voucher_belanja.md",
+      "title": "Perang Gorden Melawan Kupon Kertas Keramat",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.752281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tirai_jendela_wahana_rumah_hantu.md",
+      "title": "Misteri Beludru Merah dan Kepanikan Fiskal",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.753557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_wajan_penggorengan.md",
+      "title": "Misteri Kibaran Beludru dan Dendam Besi Ceper",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.754387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_waterpark.md",
+      "title": "Penutup Jendela Riang Gembira",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.754387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tirai_jendela_writer_s_block.md",
+      "title": "Kain Pembatas Imajinasi",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.755398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tirai_jendela_zat_besi.md",
+      "title": "Operasi Tirai Besi di Apartemen Magnolia",
+      "path": "gemini/benda/358 Tirai Jendela/tirai_jendela_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.755398+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 429,
+  "readingTimeMinutes": 2145,
+  "totalFileCount": 429,
+  "totalReadingTimeMinutes": 2145,
+  "lastUpdated": "2025-05-09T03:37:50.235672+00:00"
+}

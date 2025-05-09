@@ -1,0 +1,3218 @@
+{
+  "name": "496 Pandangan Alternatif",
+  "path": "gemini/benda/496 Pandangan Alternatif",
+  "files": [
+    {
+      "name": "pandangan_alternatif_CSS_di_html.md",
+      "title": "Tembok Itu Seharusnya Berwarna Biru",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.886997+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_DLC_(Downloadable_Content).md",
+      "title": "Manual Pengoperasian Optimisme Berbayar",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:33:18.886997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_GPU_terbaru.md",
+      "title": "Piksel Paralel Pak Purnomo",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.888046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_Highlighter_warna-warni.md",
+      "title": "Stabilo Pembuka Cakrawala Baru",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.888046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_Mesin_Babbage.md",
+      "title": "Mesin Pengubah Sudut Pandang Profesor Quentin",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.889049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_abakus_sempoa.md",
+      "title": "Alat Hitung Paling Mutakhir Sepanjang Kemarin Sore",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.889049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_abominable_snowman.md",
+      "title": "Departemen Urusan Jejak Kaki Raksasa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.889049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_acara_17_agustusan.md",
+      "title": "Ritual Tahunan Kompleks Griya Paling Dinamis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.890485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_acara_sains_populer_di_tv.md",
+      "title": "Sains Alternatif Untuk Orang Sibuk",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.890485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_agenda_kerja.md",
+      "title": "Birokrasi Kacamata Pelangi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.890485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_air_kelapa.md",
+      "title": "Hidrasi Holistik Hampa Harapan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.891977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_air_putih.md",
+      "title": "Hidrogen Oksida Yang Penuh Rahasia",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.891977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_alat_dapur.md",
+      "title": "Filosofi Roti Panggang Setengah Matang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.891977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_alat_kantor.md",
+      "title": "Manifesto Mesin Fotokopi yang Memberontak",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.892980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_alat_medis.md",
+      "title": "Klinik Sudut Pandang Sejajar",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.892980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_alat_olahraga.md",
+      "title": "Senam Pagi Penuh Tafsir",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.894294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_alat_pel.md",
+      "title": "Revolusi Kebersihan Lantai Dimulai Dari Sudut Pandang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.894294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_alat_pembuka_botol.md",
+      "title": "Alat Optik Sudut Pandang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.895298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_alat_pembuka_kaleng.md",
+      "title": "Revolusi Mental di Rak Dapur",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.895298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_alat_peraga.md",
+      "title": "Perspektif Lain Tentang Pemanggang Roti",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.896643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_alat_rumah_tangga.md",
+      "title": "Manual Pengoperasian Jiwa yang Sedikit Gosong",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.896643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_alat_sekolah.md",
+      "title": "Akademi Sudut Pandang Tak Lazim",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.896643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_aliran_minimalis.md",
+      "title": "Hidup Tanpa Beban Atau Tanpa Apa Apa Sama Sekali",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.898119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_amuba.md",
+      "title": "Memoar Menggeliat dari Protoplasma",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.899342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_anak_magang.md",
+      "title": "Sudut Pandang Baru Atau Sekadar Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.899342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_angin_sepoi-sepoi.md",
+      "title": "Udara Yang Berpikir Lain",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.899342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_angka_keberuntungan.md",
+      "title": "Perkara Ganjil Bilangan Pembawa Hoki",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.900561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_angka_sial.md",
+      "title": "Delapan Koma Sial",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.900561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_antrian_panjang.md",
+      "title": "Barisan Menuju Entah Berantah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.901561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_api_unggun.md",
+      "title": "Nyala Api Pemikiran Menyimpang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.901561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_apokalips_zombie.md",
+      "title": "Revolusi Diet Kota Ambarawa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.902839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_aromaterapi.md",
+      "title": "Hidung Yang Menemukan Makna Alternatif",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.902839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_asap_tebal.md",
+      "title": "Manual Pengoperasian Kabut Berwarna Aneh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.902839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_asinan_acar.md",
+      "title": "Ketika Acar Mulai Berfilsafat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.903839+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pandangan_alternatif_aspirin.md",
+      "title": "Pil Putih Penyeimbang Realita Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.903839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_babi_hutan.md",
+      "title": "Babad Borok Babi Berbudi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.905215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_baca_pidato.md",
+      "title": "Pidato Yang Tersesat di Departemen Margarin",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.905215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bahasa_buatan.md",
+      "title": "Ensiklopedia Kosong Kaidah Sintaksis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.906215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_bahasa_hewan.md",
+      "title": "Teori Konspirasi Seekor Cicak",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.907060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bahasa_non-verbal.md",
+      "title": "Gerakan Alis Mengubah Nasib Bangsa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.907607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_baju_selam.md",
+      "title": "Kegunaan Lain Karet Sintetis dan Makna Teripang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.907607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_baking_soda.md",
+      "title": "Misteri Bubuk Pemutih Aksara",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.908609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_balai_kota.md",
+      "title": "Urusan Tiang Listrik dan Serat Tekstil yang Hilang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.908609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_balapan_karung.md",
+      "title": "Lomba Lompat Karung Metafisik Tahunan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.909611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_balon_udara_mainan.md",
+      "title": "Perdebatan Sengit Udara Statis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.909611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bambu.md",
+      "title": "Bambu Berbisik Atau Hanya Angin Iseng",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.910610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_banana_split.md",
+      "title": "Traktat Es Krim tentang Realitas Retak",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.910610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bandara.md",
+      "title": "Terminal Tujuan Tak Terduga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.910610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bangku_sekolah.md",
+      "title": "Posisi Duduk Menentukan Takdir Pendidikan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.911907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bantal_leher.md",
+      "title": "Insiden Busa Memori di Jalur Ekspres",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.911907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_barang_KW_imitasi.md",
+      "title": "Akademi Apresiasi Artifisial Ambigu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.912908+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_barang_dari_kayu.md",
+      "title": "Orkestra Serat Kayu Universal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.912908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_barang_sekali_pakai.md",
+      "title": "Filosofi Gelas Kertas Terbuang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.912908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_batu_karang.md",
+      "title": "Kronik Karang Yang Ogah Diajak Mikir",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.914306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_batu_permata.md",
+      "title": "Batu Berguling Mengubah Segalanya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.915309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_bayam.md",
+      "title": "Konspirasi Klorofil di Kota Kembang Kol",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.915309+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pandangan_alternatif_belajar_sistem_flashcard.md",
+      "title": "Pikiran Itu Terminal Antarspesies",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.916310+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_bengkel_servis_perbaikan.md",
+      "title": "Bengkel Penyetel Sudut Pandang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.916310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_berburu.md",
+      "title": "Safari Pencerahan di Hutan Cemara",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.917402+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_beton.md",
+      "title": "Beton Bukanlah Jawaban Akhir Pekanmu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_beton.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.917402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bilangan_tak_berhingga.md",
+      "title": "Menghitung Bintang Dengan Kalkulator Rusak",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.917402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bintang_laut.md",
+      "title": "Spekulasi Bentuk Geometris Kehidupan Laut",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.918416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bis_kota.md",
+      "title": "Misteri Fauna Filantropis Rute 34B",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.918416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_blender_dapur.md",
+      "title": "Halus Sekali Dunia Berputar",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.919429+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_bola_kristal.md",
+      "title": "Misinterpretasi Optik Spekulatif",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.919429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_bonsai.md",
+      "title": "Strategi Miniatur Menuju Dominasi Global",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.920776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_bor_tanah.md",
+      "title": "Lubang Menuju Sudut Lain",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.920776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_botol_susu_bayi.md",
+      "title": "Konspirasi Saluran Kehidupan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.921845+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_branding_produk.md",
+      "title": "Artefak Minimalis Pengatur Kertas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.921845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_brownies_coklat.md",
+      "title": "Kue Coklat Pemecah Paradigma",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.922846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_buah_apukat.md",
+      "title": "Misteri Lembek Berbiji Tunggal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.922846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bubur_(konteks__makanan).md",
+      "title": "Sarapan Bukan Sekadar Sarapan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:18.923972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_buket_bunga.md",
+      "title": "Manual Pengoperasian Buket Bunga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.923972+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_buku_bergambar.md",
+      "title": "Manual Penguin Untuk Memahami Semesta",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.924782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_buku_mewarnai.md",
+      "title": "Manual Pewarnaan untuk Jiwa yang Gelisah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.924782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_buku_pelajaran_bahasa_inggris.md",
+      "title": "Tata Bahasa Kucing Terbang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.925783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_buku_tahunan.md",
+      "title": "Ensiklopedia Kenangan yang Mungkin Tidak Terjadi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.925783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_buku_teka-teki_silang.md",
+      "title": "Jawaban Menyamping di Kotak Kosong",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.926670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_buku_tulis.md",
+      "title": "Buku Catatan Realitas Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.926670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_bumper_cars.md",
+      "title": "Arena Sudut Pandang Beradu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.926670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_bunga_bangkai.md",
+      "title": "Aroma Alternatif Arboretum Aneh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.927976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bunga_matahari.md",
+      "title": "Polemik Polen Pagi Hari",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.927976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_bungkus_dari_daun_pisang.md",
+      "title": "Ketika Sudut Pandang Terlipat Rapi Dalam Selembar Daun",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.928991+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "pandangan_alternatif_burung_dodo.md",
+      "title": "Kepunahan Itu Pilihan Filosofis Rupanya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.928991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_cacing_tanah.md",
+      "title": "Perihal Perspektif Subterranean",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.930104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_capybara.md",
+      "title": "Hewan Pengerat Paling Filosofis Se-Kecamatan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.930104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_cara_baru_pengawetan_makanan.md",
+      "title": "Nasib Akhir Sebuah Alpukat Ambisius",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.930104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_cat_air.md",
+      "title": "Spektrum Basah Seorang Seniman",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.931561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_caviar.md",
+      "title": "Telur Ikan Penyingkap Tabir",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.931561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_cawan_mangkok.md",
+      "title": "Wadah Pikiran Semesta",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.932562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_celengan.md",
+      "title": "Perspektif Alternatif Wadah Koin Terakota",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.932562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_cengkeh.md",
+      "title": "Manual Penguraian Bunga Kering yang Disalahpahami",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.933755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_centaur.md",
+      "title": "Balada Empat Kaki dan Separuh Kebingungan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.934755+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pandangan_alternatif_cerita_versi_revisionis.md",
+      "title": "Kebenaran Adalah Konsep Yang Fleksibel",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.934755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_challenge_yg_viral.md",
+      "title": "Konspirasi Gravitasi Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.935763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_cosplay.md",
+      "title": "Jahit Menjahit Versi Diri Lain",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.935763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_cryptozoology.md",
+      "title": "Lubang Logika di Aspal Realita",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.936766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_cumi-cumi.md",
+      "title": "Konspirasi Tentakel Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.936766+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_dadu.md",
+      "title": "Benda Kecil Penyebab Sakit Kepala Nasional",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.936766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_daerah_kutub.md",
+      "title": "Manifesto Es Balok",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.938226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Perhitungan Karbohidrat Pinggir Jalan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.938226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Komposisi Emosi Sebuah Biskuit",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.939282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_dasar_palung_mariana.md",
+      "title": "Rahasia Terdalam Bukanlah Ikan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.939282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_daun_kering.md",
+      "title": "Musim Gugur Pemikiran Radikal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.940283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_debu.md",
+      "title": "Partikel Pembawa Kabar Buruk yang Tidak Diundang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_debu.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.940283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_deja_vu.md",
+      "title": "Nasib Malang Pengulang Kejadian",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.940283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_dendeng.md",
+      "title": "Daging Kering Pengubah Paradigma",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.941592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_di_atas_meja_makan.md",
+      "title": "Ritual Santap Malam Keluarga Santoso",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.941592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_diet_keto.md",
+      "title": "Lemak Lapang Karbohidrat Malang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.942674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_diet_paleo.md",
+      "title": "Evolusi Mundur Pak Bambang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.943070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_dispenser.md",
+      "title": "Mesin Penukar Pikiran Otomatis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.943070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_dodecahedron.md",
+      "title": "Polihedron Pembawa Pencerahan Parsial",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.944072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_dramatic_entrance.md",
+      "title": "Opini Liar Pintu Otomatis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.944072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_dramatic_exit.md",
+      "title": "Lompatan Iman Pak Barnaby",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.944072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_dungeon_gelap.md",
+      "title": "Menjelajahi Kegelapan Berstandar ISO",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.945457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_durian.md",
+      "title": "Buah Berduri Pemecah Realitas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_durian.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.945457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_efek_placebo.md",
+      "title": "Pil Ajaib dan Flamingo Pengering Rambut di Kota Lempung Melodi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.946460+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pandangan_alternatif_ekspresi_wajah.md",
+      "title": "Wajah yang Berbicara Bahasa Asing",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.947038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_emas_sepuhan.md",
+      "title": "Logam Mulia Versi Beta",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.947038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_emoji_dan_atau_emoticon.md",
+      "title": "Maklumat Piktogram Terjungkir",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.948097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_ending_alternatif.md",
+      "title": "Kisah Seribu Sudut Pandang Patung Kurcaci",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.948097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_es_campur.md",
+      "title": "Bambang dan Dilema Semangkuk Realitas Dingin",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.949004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_flash_disk.md",
+      "title": "Memori Stik Ungu dan Konspirasi Mesin Cuci",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.949004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_food_court.md",
+      "title": "Arena Aroma dan Argumen Absurd",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.950006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_foto_orang_penting_di_dinding.md",
+      "title": "Figura Resmi Butuh Sikap Hormat Khusus",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.950006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_fotokopi.md",
+      "title": "Kebenaran Versi Fotokopian",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.950006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_gado-gado.md",
+      "title": "Manual Mengurai Kacau Balau Sayuran Rebus",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.951390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_game_bajakan.md",
+      "title": "Manifestasi Piksel Yang Meragukan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.951390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_game_open_world.md",
+      "title": "Realitas Adalah Game dengan Tutorial yang Buruk",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.952442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_ganggang.md",
+      "title": "Ganggang Itu Lebih Rumit Dari Yang Anda Kira",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.952846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_gantungan_baju.md",
+      "title": "Misteri Segitiga Pemanggil Pakaian",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.952846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_garansi.md",
+      "title": "Biro Jaminan Sudut Pandang Lain",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.953848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_gaya_dramatis.md",
+      "title": "Drama Penjepit Kertas di Lantai Empat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.953848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_gayung_air.md",
+      "title": "Anomali Gayung Filosofis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.953848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_genangan.md",
+      "title": "Genangan Itu Memandang Balik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.955200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_gergaji.md",
+      "title": "Mesin Harmoni Berduri Pak Barnaby",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.955200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_gorong-gorong_kota.md",
+      "title": "Saluran Pemikiran Tingkat Selokan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.955200+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_grafika_komputer.md",
+      "title": "Piksel Penuh Prahara",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.956584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_gramafon.md",
+      "title": "Gramafon Pembelok Persepsi Universal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.956584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_green_energy.md",
+      "title": "Kilau Klorofil dan Kekacauan Kinetik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.957587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_gulai_kambing.md",
+      "title": "Santapan Sudut Pandang Warung Pojok",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.957942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_gurita.md",
+      "title": "Delapan Lengan Menuju Pencerahan Aneh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.957942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_hadiah_promo.md",
+      "title": "Bonus Sudut Pandang Yang Tidak Diminta",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.958944+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_halloween.md",
+      "title": "Musim Gugur Para Pemikir Labu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.958944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_handuk_mandi.md",
+      "title": "Serat Optik Penyejuk Jiwa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.958944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_happily_ever_after.md",
+      "title": "Formulir Kebahagiaan Abadi Atau Teh Hangat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.960255+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_hiasan_dinding.md",
+      "title": "Seni Memandang Tembok",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.962515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_hidroponik.md",
+      "title": "Simfoni Klorofil Perkotaan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.962515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_higienitas.md",
+      "title": "Babad Sanitasi Alternatif Ala Profesor Albus",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.963519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_hitungan_1+1=2.md",
+      "title": "Balada Sendok Teh dan Angka yang Meragukan Diri Sendiri",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.964522+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pandangan_alternatif_idle_game.md",
+      "title": "Evolusi Jari Jemari Profesional",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.964522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_igloo.md",
+      "title": "Kubah Es di Khatulistiwa Pikiran",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.965522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_ikan_bandeng.md",
+      "title": "Saga Sisik Perak Yang Terlupakan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.965522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_ikan_kepala.md",
+      "title": "Realitas Adalah Opini yang Keras Kepala",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.966640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_ikan_sidat.md",
+      "title": "Manual Perawatan Sidat untuk Pemikir Mundur",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.966640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_ilalang_(alang-alang).md",
+      "title": "Sabotase Serat Optik oleh Flora Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:33:18.967644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_info_genetik_DNA.md",
+      "title": "Kromosom Roti Panggang Barnaby",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.967644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_interpretive_dance.md",
+      "title": "Alergi Sebagai Bentuk Seni Tertinggi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.968838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kantong Tak Berdasar Milik Barnaby",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:18.968838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_irigasi.md",
+      "title": "Revolusi Air Ala Traktor Berbisik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.969842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jadwal_mendadak.md",
+      "title": "Rapat Revisi Realitas Pukul Tiga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.969842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_jagung.md",
+      "title": "Kisah Butir Emas yang Menilai Segalanya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.970882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jahe.md",
+      "title": "Akar Wangi Penentu Arah Jagat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.970882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jajanan_pasar.md",
+      "title": "Festival Filosofi Gorengan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.971884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jaket.md",
+      "title": "Realitas Opsi Kedua Barnaby",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.971884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jaket_hujan.md",
+      "title": "Mantel Kuning Pemecah Gelombang Skeptis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.971884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_jam_pasir.md",
+      "title": "Waktu Itu Relatif Kata Jam Pasir",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.973379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_jam_saku.md",
+      "title": "Alat Ukur Perspektif Portabel",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.973379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jamur.md",
+      "title": "Ensiklopedia Fungi yang Mungkin Keliru",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.973379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jamur_truffle.md",
+      "title": "Bumi Bersin Di Bawah Pohon Ek",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.974781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_jaring_laba-laba.md",
+      "title": "Maklumat Jaring Laba Laba",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.974781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_jaring_nelayan.md",
+      "title": "Nelayan Gagasan Dari Pesisir Antah Berantah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.975785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jaringan_server.md",
+      "title": "Algoritma Kesadaran yang Sedikit Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.975785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_jebakan_perangkap.md",
+      "title": "Mencari Lubang Keluar di Dalam Toples Selai",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.977085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jembatan_gantung.md",
+      "title": "Jembatan Ambruk Pikiran Sehat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.977085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_jepit_rambut.md",
+      "title": "Konspirasi Logam Melengkung",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.978315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jepitan_baju.md",
+      "title": "Menggantung Jemuran di Sudut Pemahaman",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.978315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_jimat_keberuntungan.md",
+      "title": "Hikayat Sendok Semen yang Mengubah Takdir Soto Ayam",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.978315+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pandangan_alternatif_kaca_pembesar.md",
+      "title": "Optik Oposisi Oom Barnaby",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.979729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kafein.md",
+      "title": "Kafein Membuka Mata Ketiga Tapi Salah Arah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.979729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_kain_lap.md",
+      "title": "Manual Pemeliharaan Noda Berkesadaran",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.980728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kain_sutra.md",
+      "title": "Kehalusan yang Menggelitik Dunia Persuteraan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.980728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_kaktus.md",
+      "title": "Duri Berbisik Kebenaran Relatif",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.981917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kaldu.md",
+      "title": "Cairan Bening Pembuka Cakrawala",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.981917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kalender_meja.md",
+      "title": "Agenda Hari Kiamat Skala Pribadi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.981917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kalkun.md",
+      "title": "Unggas Agung Penentu Takdir",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.983413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kamera_film.md",
+      "title": "Pikirkan Sesuatu Yang Lain Mungkin",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.983413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kamera_pinhole.md",
+      "title": "Realitas Terjepit Perspektif Jarum",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.984415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kamera_polaroid.md",
+      "title": "Potret Realitas yang Sedikit Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.984415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kaos_sablon.md",
+      "title": "Fabrikasi Filosofis Fatal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.985493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kapak_batu.md",
+      "title": "Batu Bukan Sembarang Alat Pukul",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.985493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kapur.md",
+      "title": "Kapur Adalah Kunci Jika Pintunya Tidak Ada",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.986735+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_kapur_barus_(camphor).md",
+      "title": "Aroma Baru Perspektif Lama",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:33:18.986735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_karat_logam.md",
+      "title": "Logam Berbisik Kebijaksanaan Usang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.986735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_karet_gelang.md",
+      "title": "Elastisitas Realitas Pak Broto",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.988092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kari_ayam.md",
+      "title": "Manifesto Unggas Berkuah Kuning",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.988092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_karnaval.md",
+      "title": "Pencerahan Rasa Brokoli",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.989091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kartu_koleksi.md",
+      "title": "Perspektif Seukuran Dompet",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.989091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kartu_kredit.md",
+      "title": "Limit Tak Terhingga Jiwa Raga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.990169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kartu_remi.md",
+      "title": "Dek Kartu Yang Memprediksi Jadwal Angkot",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.990169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kastil_kuno.md",
+      "title": "Menara Miring Menatap Masa Lalu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.991588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kata-kata_motivasi.md",
+      "title": "Manual Pengoperasian Optimisme yang Rumit",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.992666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kayu_bakar.md",
+      "title": "Serat Kayu Berbisik Rahasia",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.992666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_keamanan_siber.md",
+      "title": "Kata Sandi Nenek Bukanlah Pertahanan Terbaik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.993665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kebun_buah.md",
+      "title": "Ensiklopedia Hortikultura Perspektif",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.993665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kecap_manis.md",
+      "title": "Manifesto Saus Bangsa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.994754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kecepatan_download.md",
+      "title": "Jaringan Jiwa Jangan Ditanya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.994754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kedelai.md",
+      "title": "Perspektif Kacang Dalam Gelas Jus",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.995757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kelinci.md",
+      "title": "Rahasia Besar Getaran Hidung Kelinci",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.995757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kembang_api.md",
+      "title": "Langit Malam Penuh Angka Desimal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.996768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kemenyan.md",
+      "title": "Manifesto Kemenyan Orbital",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.996768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kenaikan_gaji.md",
+      "title": "Manifestasi Moneter Yang Sedikit Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.997770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kenaikan_pangkat.md",
+      "title": "Proyeksi Karier Melalui Lensa Absurditas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.997770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kepadatan_penduduk.md",
+      "title": "Kota Sesak Sebelah Sini",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.998959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kepunahan_dinosaurus.md",
+      "title": "Reptil Raksasa Tersandung Resep Pancake",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.998959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_keramba_ikan.md",
+      "title": "Proyeksi Akuatik Pak Bejo",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.999962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_keramik_antik.md",
+      "title": "Guci Berbisik Sejarah yang Keliru",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.999962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_keran_air.md",
+      "title": "Pipa Air Berkata Lain",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:18.999962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_kerang_mutiara.md",
+      "title": "Kilau Cangkang Kerang Kehidupan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.001354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kerja_part_time.md",
+      "title": "Realitas Adalah Opsi Bayar Per Tayang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.001354+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_kertas_kado.md",
+      "title": "Konspirasi Polkadot Merah Muda",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.001354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kertas_karbon.md",
+      "title": "Dokumen Berlapis Makna Tersembunyi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.002830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_keyboard_komputer.md",
+      "title": "Keyboard Pengubah Perspektif Pak Tuddle",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.002830+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_kincir_angin.md",
+      "title": "Baling Baling Keyakinan Berputar Liar",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.003978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_klub_debat.md",
+      "title": "Argumen Paling Tidak Penting di Alam Semesta Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.003978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kolam_hias.md",
+      "title": "Renungan Kedalaman Setengah Meter",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.005131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_kolam_renang.md",
+      "title": "Manual Pengamatan Ekosistem Akuatik Perkotaan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.005131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kolong_tempat_tidur.md",
+      "title": "Dunia Bawah Kasur yang Terabaikan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.006134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_komik_jepang_(manga).md",
+      "title": "Gulungan Naskah Ubi Jalar Ungu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.006134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kompor.md",
+      "title": "Api Unggun Dapur Berfilosofi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.007229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_koper.md",
+      "title": "Barnaby dan Perspektif Perangkat Bagasi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_koper.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.007229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kota_obat.md",
+      "title": "Farmakota Menyembuhkan Kewarasan Anda",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.008620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kotak_kardus.md",
+      "title": "Sudut Pandang Optimal dari Sebuah Wadah Coklat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.008620+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_kristal_salju.md",
+      "title": "Debat Dingin Di Bawah Mikroskop",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.010268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kuburan_kapal.md",
+      "title": "Konsultasi Senja di Teluk Dengkur",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.010838+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pandangan_alternatif_kubus_rubik.md",
+      "title": "Proyek Kubus Warna Warni Pemersatu Bangsa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.010838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kuda_nil.md",
+      "title": "Misteri Menganga Di Tepi Kolam Berlumpur",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.011858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kue_mochi.md",
+      "title": "Perkara Kenyal Tak Terduga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.011858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kunci_inggris.md",
+      "title": "Perkakas Pemikiran Pak Broto",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.012881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kupon_diskon.md",
+      "title": "Harmoni Emas di Balik Lipatan Kertas Manis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.012881+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "pandangan_alternatif_kupu-kupu.md",
+      "title": "Teori KupuKupu Kantor Pak Barnaby",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.013915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_kursi_beroda.md",
+      "title": "Manuver Tak Terduga Perabot Kantor",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.014838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_kursi_goyang.md",
+      "title": "Goyangan Realitas Pak Bambang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.014838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_label_harga.md",
+      "title": "Angka Angka Ganjil di Lorong Sembako",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.015841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_labirin.md",
+      "title": "Departemen Penyesuaian Arah Pikiran",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.015841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_lada_hitam.md",
+      "title": "Bumbu Kehidupan Yang Sedikit Terlalu Pedas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.016840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_lagu_anak-anak.md",
+      "title": "Ketika Anak Kecil Menyanyikan Konspirasi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.016840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_lagu_jadul.md",
+      "title": "Frekuensi Ganjil Nada Usang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.016840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_lagu_pengantar_tidur.md",
+      "title": "Simfoni Salah Sudut Pandang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.018256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_lampion.md",
+      "title": "Lentera Pemikiran Berbeda",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.018256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_lampu_petromax.md",
+      "title": "Teori Konspirasi Berbahan Bakar Spiritus",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.019255+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_lampu_sorot.md",
+      "title": "Panggung Dunia yang Jungkir Balik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.020255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_lampu_tidur.md",
+      "title": "Proyeksi Luminal Pribadi Bapak Sudarmin",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.020255+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_latihan_kebugaran.md",
+      "title": "Pusat Kebugaran Sudut Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.020255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_layang-layang.md",
+      "title": "Benang Kusut Di Atas Awan Warung Kopi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.021255+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_lebah.md",
+      "title": "Ketika Serangga Bekerja Sambilan Sebagai Filsuf",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.021255+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pandangan_alternatif_lemak_nabati.md",
+      "title": "Ketika Alpukat Menolak Gravitasi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.022429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_lemari_laci.md",
+      "title": "Misteri Kosmik Perabotan Penyimpanan Vertikal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.023431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_lilin_ulang_tahun.md",
+      "title": "Konspirasi Parafin di Pesta Teh Sore",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.023431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_loket.md",
+      "title": "Gerbang Perspektif Baru Nomor Tujuh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_loket.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.024431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_lumpur.md",
+      "title": "Substansi Coklat Kenyal Universal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.024431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_mahkota.md",
+      "title": "Audit Aksesori Kepala yang Berlebihan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.025431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_mahluk_mitologi.md",
+      "title": "Manual Operasional Standar Dunia Lain",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.025431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_main_hujan.md",
+      "title": "Interpretasi Cuaca Basah dan Pikiran yang Sama Basahnya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.026731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_majalah_fesyen.md",
+      "title": "Tren Paling Membingungkan Musim Ini",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.026731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_makanan_beku.md",
+      "title": "Kisah Bongkahan Es dan Sudut Pandang yang Mencair",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.027802+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pandangan_alternatif_makanan_impor.md",
+      "title": "Prosedur Standar Untuk Kubis Yang Berpikiran Maju",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.027802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_makanan_manis.md",
+      "title": "Manisan Pencipta Lubang Hitam Mini",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.028802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_makanan_mentah.md",
+      "title": "Manifesto Lobak Mentah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.028802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_manisan.md",
+      "title": "Gula-gula yang Mengguncang Cakrawala Pikiran",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.028802+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "pandangan_alternatif_map_folder.md",
+      "title": "Folder Yang Mengubah Segalanya Kecuali Jam Makan Siang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.029933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_marmer.md",
+      "title": "Bongkahan Pikiran Batu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.029933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_masker_wajah.md",
+      "title": "Konspirasi Krim Malam Alpukat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.030933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_maskot_hewan.md",
+      "title": "Diplomasi Bulu Ayam Krispi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.031933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_mata_kucing.md",
+      "title": "Dunia Dilihat Dari Sudut Karpet",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.031933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_medali.md",
+      "title": "Tupai Juga Butuh Konsultan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_medali.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.032933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_medusa.md",
+      "title": "Kencan Buta Dengan Rambut Berdesis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.032933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_meja_bundar_ksatria.md",
+      "title": "Konferensi Keju dan Kesalahpahaman Kronis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.032933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_meme_lucu.md",
+      "title": "Departemen Interpretasi Gambar Bergerak Yang Tidak Terlalu Penting",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.034037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_mengukus_(steaming).md",
+      "title": "Komunitas Penguap Pikiran",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.034037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_mentega.md",
+      "title": "Keseimbangan Lemak Dunia Terancam Runtuh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.035039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_mercusuar.md",
+      "title": "Cahaya Pemikat Pikiran Merpati",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.035039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_meriam.md",
+      "title": "Ledakan Gagasan di Ujung Pipa Besi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.036040+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pandangan_alternatif_mesin_diesel.md",
+      "title": "Logika Karburator Mampet",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.036040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_mesin_jet.md",
+      "title": "Turbulensi di Empang Belakang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.036040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_mesin_tik.md",
+      "title": "Ketukan Kode Rahasia Olympia",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.037513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_mesin_uap.md",
+      "title": "Hari Ketika Teko Teh Memprotes Keras",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.038532+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pandangan_alternatif_meteor_jatuh.md",
+      "title": "Batu Kosmik Rasa Kedelai Yang Mengejutkan Itu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.039795+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pandangan_alternatif_metode_modern_pesugihan_instan.md",
+      "title": "Manual Mutakhir Meraih Moneter",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.040847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_mikrotransaksi.md",
+      "title": "Cicilan Empati dan Konsekuensi Tapir",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.041851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_minotaur.md",
+      "title": "Labirin Pikiran Seorang Penjual Ensiklopedia",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.042855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_minuman_kaleng.md",
+      "title": "Dunia Dalam Genggaman Berkarbonasi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.044997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_minyak_goreng.md",
+      "title": "Krisis Lemak Tak Terduga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.046002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_mixer_kue.md",
+      "title": "Mesin Pengocok Realitas Alternatif",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.046002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_monopoli.md",
+      "title": "Geometri Kehidupan dan Konspirasi Tumpul",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.047007+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_monumen.md",
+      "title": "Monumen Pemanggang Roti Terbesar di Alam Semesta (Menurut Beberapa Orang)",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.048230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_museum.md",
+      "title": "Galeri Fakta-Fakta Opsional",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_museum.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.048230+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Risalah Ganjil Tentang Fauna Langit Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.049232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_nail_art.md",
+      "title": "Kuteks Kuantum Penghias Kuku Kosmos",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.049232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_neanderthal.md",
+      "title": "Ketika Dahi Bertemu Dokumen",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.050292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_night_market.md",
+      "title": "Pasang Taruhan di Pasar Senggol Paradoks",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.050292+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_nitrogen_cair.md",
+      "title": "Terapi Dingin Untuk Jiwa yang Agak Hangat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.051295+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pandangan_alternatif_nonton_maraton_(binge_watching).md",
+      "title": "Manual Singkat Mengamati Kenyataan dari Sofa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.051295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_oksigen.md",
+      "title": "Zat Perusak Tak Terlihat Itu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.052295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_oven_(utk_makanan).md",
+      "title": "Perangkat Pengubah Sudut Roti",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.052295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pabrik.md",
+      "title": "Manual Lipat yang Rumit Sekali",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.053435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pajangan.md",
+      "title": "Balada Sudut Pandang dan Debu yang Merenung",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.053435+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pandangan_alternatif_pameran_budaya.md",
+      "title": "Kegaduhan Perspektif di Pameran Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.054435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_panci_presto.md",
+      "title": "Polemik Rendang dan Realitas Retak",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.054435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_panel_kontrol.md",
+      "title": "Manual Pengoperasian Perspektif Baru Yang Agak Rewel",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.055548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_papan_tulis.md",
+      "title": "Institusi Kapur Yang Tercerahkan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.055548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_paradoks.md",
+      "title": "Paradoks Penjepit Kertas Pak Budi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.055548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_partikel_subatomik.md",
+      "title": "Teori Sendok Melengkung dan Kegelisahan Kuark",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.057007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pasar_malam.md",
+      "title": "Probabilitas Kebahagiaan di Tengah Genangan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.057007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pasar_ternak.md",
+      "title": "Ternak Juga Bisa Punya Opini Rupanya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.058009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pasir_hisap.md",
+      "title": "Lubang Lumpur Pengubah Pikiran",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.058009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Realitas Edisi Premium",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.058009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_payung.md",
+      "title": "Payung Bukan Sekadar Pelindung Kepala Basah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_payung.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.059440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pejabat_penting.md",
+      "title": "Rapat Darurat Perihal Sudut Pandang Empat Kaki",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.059440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pelapisan_krom.md",
+      "title": "Kilau Pandangan Baru Pada Teko Lama",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.059440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pelet_makanan_ternak.md",
+      "title": "Butiran Kebijaksanaan Unggas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.060929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pembajakan_(konteks_pertanian).md",
+      "title": "Manifesto Sebiji Lobak Merah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.060929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_pemotong_kuku.md",
+      "title": "Alat Pedikur Pencerah Semesta",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.061932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_penanda_buku.md",
+      "title": "Bab Terakhir Pembatas Kertas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.061932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_penghapus_karet.md",
+      "title": "Benda Tumpul Pemusnah Sudut Pandang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.063117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_penghapus_papan_tulis.md",
+      "title": "Departemen Yang Lupa Dirinya Sendiri",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.064120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_penimbunan_(hoarding_disorder).md",
+      "title": "Tumpukan Harapan Atau Sekedar Sampah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.065135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_penjilidan.md",
+      "title": "Buku Tak Terbaca Berkulit Aneh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.065135+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_penumbuh_rambut.md",
+      "title": "Solusi Kulit Kepala dan Kekusutan Persepsi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.066180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_penyeberangan_jalan.md",
+      "title": "Mengapa Ayam Tak Pernah Ragu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.066180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pepaya.md",
+      "title": "Buah Pikiran yang Agak Lembek",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.067180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_percetakan.md",
+      "title": "Kertas Menolak Konspirasi Tinta",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.067180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pergerakan_saham.md",
+      "title": "Indeks Sendok Beku",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.068331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_perhiasan_imitasi.md",
+      "title": "Kilauan Semu di Pasar Loak Realitas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.068331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_permainan_bekel.md",
+      "title": "Keajaiban Kinetik Biji Saga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.069333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_permainan_roguelike.md",
+      "title": "Prosedur Operasional Standar Kegagalan Berulang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.069333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_permainan_tebak_kata.md",
+      "title": "Kamus Ketiga dan Kekacauan Makna di Puncak Imaji",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.069333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_persediaan.md",
+      "title": "Misteri Menipisnya Stok Kesunyian Subuh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.070825+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pandangan_alternatif_piala_kemenangan.md",
+      "title": "Piala yang Mungkin Tidak Ada di Lemari Trofi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.070825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Dunia Berwarna Lembayung Pucat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.072076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_pintu_keluar.md",
+      "title": "Balada Penghapus Tapir dan Lorong Tanpa Ujung",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.072076+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pandangan_alternatif_pipa_pvc.md",
+      "title": "Ode untuk Pipa Abu-abu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.073163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_pipa_rokok.md",
+      "title": "Asap Membawa Kabar Burung",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.073163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_piramid.md",
+      "title": "Kerucut Adalah Pilihan Rasional",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.074162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_plat_nomer_kendaraan.md",
+      "title": "Angka-Angka Penyusun Takdir di Aspal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.074162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_plot_twist.md",
+      "title": "Selai Anda Berfungsi Sempurna Pak",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.075239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pohon_sakura.md",
+      "title": "Manual Pengamatan Kembang Merah Jambu yang Rumit",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.075239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pojok_terpencil_kota.md",
+      "title": "Manual Navigasi Gang Buntu Absurd",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.076240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pompa_vakum.md",
+      "title": "Kekosongan Ide Yang Berisik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.076240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_powerbank.md",
+      "title": "Energi Ganjil Untuk Dunia Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.077249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_prasasti.md",
+      "title": "Prasasti Perdebatan Paling Tidak Penting",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.077249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_printer_dot_matrix.md",
+      "title": "Mesin Ketik Pembuat Kebisingan Kosmik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.077249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_proposal_bisnis.md",
+      "title": "Strategi Elegan Menuju Jurang Keuangan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.078717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_prosotan.md",
+      "title": "Luncuran Menuju Pencerahan Birokratis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.078717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_proyektor_presentasi.md",
+      "title": "Departemen Realitas Opsional Mengumumkan Terobosan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.079720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_pulau_terpencil.md",
+      "title": "Perspektif Adalah Pantai Yang Aneh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.079720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_pusat_oleh-oleh_khas.md",
+      "title": "Kenang Kenangan Yang Mengenangkan Kebingungan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.080805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_raja_midas.md",
+      "title": "Dilema Logam Mulia Raja Pecinta Hal Baru",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.080805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_ramalan_bintang.md",
+      "title": "Prediksi Cuaca Jiwa Raga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.081808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_rapat_rutin.md",
+      "title": "Departemen Pemikiran Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.081808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_rautan_pensil.md",
+      "title": "Manual Meruncingkan Realitas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.081808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Proyek Minotaur Malu Malu Kucing",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.083178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_rice_cooker.md",
+      "title": "Manual Mesin Nasi Meresahkan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.083178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_roda_keberuntungan.md",
+      "title": "Departemen Variasi Perspektif Minor",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.084178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_roller_coaster.md",
+      "title": "Mesin Penyelaras Realitas Berkecepatan Tinggi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.084178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_rolling_pin_kayu.md",
+      "title": "Manual Navigasi Adonan Pemerintahan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.085424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_ruang_guru.md",
+      "title": "Ruang Istirahat Para Pemikir Miring",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.086533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_ruang_istirahat.md",
+      "title": "Perspektif Lain dari Poci Ketiga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.086533+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_rumah_kaca.md",
+      "title": "Para Penanam Sudut Pandang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.087536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_rumput.md",
+      "title": "Konspirasi Hijau di Halaman Belakang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.087536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_sabuk_pengaman.md",
+      "title": "Anatomi Penolakan Anyaman Sintetis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.088893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_saham.md",
+      "title": "Spekulasi Spektakuler Sang Spekulan Speleologi Awan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.088893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_salon_kecantikan.md",
+      "title": "Gunting Realitas Paralel",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.089946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_saluran_got.md",
+      "title": "Aliran Bawah Sadar Kota",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.089946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_santan_kelapa.md",
+      "title": "Riwayat Cairan Putih Pemutar Logika",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.091027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_saos_tomat.md",
+      "title": "Saus Merah Bukan Sekadar Bumbu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.091027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_saripati.md",
+      "title": "Institut Penyulingan Perspektif Ganjil",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.092203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_scrabble.md",
+      "title": "Alfabet Sup Yang Hampir Benar",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.092203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_script_otomatis.md",
+      "title": "Mesin Imajinasi Bulu Kucing",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.093299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_seafood.md",
+      "title": "Udang Juga Butuh Ruang Batin",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.093299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Terusan Menuju Kewarasan Alternatif",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.094828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_sebatang_bambu.md",
+      "title": "Ruas Keempat Dari Bawah Itu Mencurigakan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.095485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Budi Pekerti Fauna Urban",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.095485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_seledri.md",
+      "title": "Simfoni Renyah Batang Berbisik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.096488+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pandangan_alternatif_semprotan_serangga.md",
+      "title": "Manual Perjalanan Instan Serangga",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.096488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Perasa Birokrasi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.096488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_serat_optik.md",
+      "title": "Kabel Baru Bikin Pandangan Rancu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.097975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_serbet_meja.md",
+      "title": "Manifesto Lipatan Keempat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.097975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_serbuk_gergaji.md",
+      "title": "Harmoni Debu Kayu di Sudut Pandang Kiri",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.098978+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "pandangan_alternatif_seruling.md",
+      "title": "Babad Budi dan Seruling Pengungkap Kenyataan Retak",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.098978+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_servis_online_berbayar.md",
+      "title": "Pencerahan Berbayar Setiap Pagi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.100061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_shower_gel.md",
+      "title": "Sabun Cair Penyebab Kekacauan Kuantum Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.100061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Pencarian Stapler Hilang Tingkat Lanjut",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.101437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_singgasana.md",
+      "title": "Tahta Termostatik Atau Kenapa Raja Pegal Linu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.101437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_sisa_makanan.md",
+      "title": "Manifesto Mangkuk Sisa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.102529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_sistem_gacha.md",
+      "title": "Mesin Harapan Memberi Perspektif",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.102529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_sistem_operasi_komputer.md",
+      "title": "Komite Pembaruan Kopi Pagi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.103889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_sistem_penanggalan.md",
+      "title": "Kalender Yang Terlalu Fleksibel Untuk Kebaikan Anda Sendiri",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.104938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_skuter.md",
+      "title": "Perspektif Goyang Di Atas Roda Dua",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.104938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_slow_cooking.md",
+      "title": "Konspirasi Panci Lambat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.105951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_sop_ayam.md",
+      "title": "Manifesto Kaldu Kosmik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.105951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_spesimen_yang_diawetkan.md",
+      "title": "Botol Itu Ternyata Berisi Pendapat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.106975+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_spons_cuci_piring.md",
+      "title": "Memahami Dunia Dari Sudut Pandang Busa Pencuci",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.106975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Analisis Spektral Kapasitas Kerja Individu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.108011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Logika Penjepret Kertas yang Terhormat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.108011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_stempel.md",
+      "title": "Stempel Realitas Yang Kurang Meyakinkan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.109038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_stiker_anak-anak.md",
+      "title": "Konspirasi Kelinci Hologram dan Filsafat Pagi Hari",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.109038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_stiker_di_medsos.md",
+      "title": "Ekspresi Jempol Terbalik yang Mengguncang Semesta Lokal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.110065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_stop_kontak_listrik.md",
+      "title": "Soket Realitas Alternatif Pak Bambang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.111112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_suara_pengumuman.md",
+      "title": "Instruksi Darurat Bagi Pendengar yang Tak Sengaja",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.111557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_sumur_tua.md",
+      "title": "Misteri Dasar Penampungan Hujan Kuno",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.111557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_superfood.md",
+      "title": "Kale Adalah Konspirasi Kadaluarsa",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.112560+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_surat_jalan_logistik.md",
+      "title": "Manifestasi Makna Lain Selembar Kertas Pengiriman",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.112560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_sushi_sashimi.md",
+      "title": "Santapan Pencerah Pikiran Sepotong Demi Sepotong",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.113410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_t-rex.md",
+      "title": "Reptil Raksasa Ramah dan Kesalahpahaman Pakis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.113410+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_taksi.md",
+      "title": "Rute Terpendek Adalah Konsep Borjuis",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.114413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tali_rafia.md",
+      "title": "Serat Sintetis Penyingkap Semesta",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.114413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tali_tambang.md",
+      "title": "Simpul Keras Kepala dan Filosofi Vertikal",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.114413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Optik Tali Butut",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.115761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_taman_bermain.md",
+      "title": "Ayunan Menuju Entropi Birokrasi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.115761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_taman_kota.md",
+      "title": "Rumput Tetangga Selalu Lebih Hijau Secara Geometris",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.116764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_taman_safari.md",
+      "title": "Manual Operasional Mamalia Merajuk",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.116764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_tanda_seru.md",
+      "title": "Misteri Tipografi di Kota Semilir Angin Pagi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.117955+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pandangan_alternatif_tanda_tanya.md",
+      "title": "Biro Investigasi Pendapat Minoritas",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.117955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_tanduk_rusa.md",
+      "title": "Riwayat Tanduk yang Enggan Terlihat",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.119362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_taplak_meja.md",
+      "title": "Manifesto Tekstil di Meja Nomor Tujuh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.119362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_teknik_sampling.md",
+      "title": "Rasa Opini Di Ujung Lidah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.119362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_teko_minuman.md",
+      "title": "Benda Itu Bukan Sekedar Tempat Minum",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.120759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_telenan_(alas_memotong).md",
+      "title": "Polemik Papan Pemotong Polos",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.120759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_telepon_umum_jadul.md",
+      "title": "Mesin Pengganti Sudut Pandang Rusak Parah",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.120759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_teleskop.md",
+      "title": "Observatorium Atap Rumah Pak Broto",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.122254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_telur_(hasil_unggas_piaraan).md",
+      "title": "Omelet Untuk Para Pemberontak Pikiran",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.122254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tenaga_surya.md",
+      "title": "Sinar Aneh di Atap Pak Bejo",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.123257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tepung_terigu.md",
+      "title": "Roti Nalar Semesta Partikel",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.123257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_termos.md",
+      "title": "Termos Paralel Pak Budi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_termos.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.123257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_terowongan.md",
+      "title": "Perspektif Lain dari Lorong Binatu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.124651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_terumbu_karang.md",
+      "title": "Struktur Karang Pikiran Profesor",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.124651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tikar_anyaman.md",
+      "title": "Alas Lantai Mengubah Segalanya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.124651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_tiket_konser.md",
+      "title": "Riuh Rendah Sudut Pandang Berbeda",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.126039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_timbangan_badan.md",
+      "title": "Angka Adalah Opini Usang",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.126039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_tirai_jendela.md",
+      "title": "Ordonansi Optik Pinggiran Kota",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.127060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tisu_toilet.md",
+      "title": "Manifesto Serat Lembut",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.127060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_topi_fedora.md",
+      "title": "Kepala Berputar Karena Penutup Kepala",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.128317+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_topi_timah.md",
+      "title": "Kepala Berkilau Pikiran Merdeka",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.128317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tornado.md",
+      "title": "Angin Puyuh Pemikiran Baru",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.129320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_tupai.md",
+      "title": "Manifesto Kelabu dari Cabang Pohon Tertinggi",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.129320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pandangan_alternatif_tutup_botol.md",
+      "title": "Manifesto Lingkaran Plastik",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.129320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_uang_mainan.md",
+      "title": "Nilai Tukar Tawa di Ujung Jalan Buntu",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.130714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_ubin_lantai.md",
+      "title": "Lantai Itu Hanya Punya Satu Sudut Pandang Rupanya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.130714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_ukuran_spasi.md",
+      "title": "Perang Tipografi Demi Kewarasan",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.130714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_video_VHS.md",
+      "title": "Kaset Video Penyebab Realitas Berkedut",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.132161+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_visual_novel.md",
+      "title": "Aku Hanya Ingin Roti Tawar",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.132161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_voucher_belanja.md",
+      "title": "Kupon Menuju Kesadaran Kosmik Atau Sekadar Diskon Sabun",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.133165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_wahana_rumah_hantu.md",
+      "title": "Wisata Spektral Serikat Pekerja",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.133165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pandangan_alternatif_wajan_penggorengan.md",
+      "title": "Wajan Pengubah Perspektif Pak Broto",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.134593+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_waterpark.md",
+      "title": "Kolam Yang Berpikir Sendiri",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.134593+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pandangan_alternatif_writer_s_block.md",
+      "title": "Inspirasi Di Persimpangan Aneh",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.135700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pandangan_alternatif_zat_besi.md",
+      "title": "Besi Bukan Sekadar Logam Biasa Rupanya",
+      "path": "gemini/benda/496 Pandangan Alternatif/pandangan_alternatif_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.135700+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 458,
+  "readingTimeMinutes": 2389,
+  "totalFileCount": 458,
+  "totalReadingTimeMinutes": 2389,
+  "lastUpdated": "2025-05-09T03:40:30.371634+00:00"
+}

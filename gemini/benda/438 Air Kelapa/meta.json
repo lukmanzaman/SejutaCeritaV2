@@ -1,0 +1,2847 @@
+{
+  "name": "438 Air Kelapa",
+  "path": "gemini/benda/438 Air Kelapa",
+  "files": [
+    {
+      "name": "air_kelapa_CSS_di_html.md",
+      "title": "Algoritma Pendingin Tempurung",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:52.997495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_DLC_(Downloadable_Content).md",
+      "title": "Algoritma Kesegaran Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:52.998900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_GPU_terbaru.md",
+      "title": "Operasi Pendinginan Tropis Maha Dahsyat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:52.998900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_Highlighter_warna-warni.md",
+      "title": "Petaka Stabilo di Surga Dehidrasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.000724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_Mesin_Babbage.md",
+      "title": "Mesin Hitung Penangkal Dahaga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.000724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_TV_hitam_putih.md",
+      "title": "Elektrolit Statis dan Drama Tanpa Warna",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.001726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_abakus_sempoa.md",
+      "title": "Presisi Kelapa Tingkat Dewa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.002146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_abominable_snowman.md",
+      "title": "Perihal Yeti dan Logistik Kelapa Dingin",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.002146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_acara_17_agustusan.md",
+      "title": "Hidrasi Hari Kemerdekaan Ternyata Rumit",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.002146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_acara_sains_populer_di_tv.md",
+      "title": "Hidrasi Ilmiah dan Konspirasi Batok",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.003148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_acara_tv_jadul.md",
+      "title": "Ode Untuk Klorofil dan Katoda Dingin",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.003148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_adonan_semen.md",
+      "title": "Hidrasi Fundamental Konstruksi Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.004482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_agenda_kerja.md",
+      "title": "Hidrasi Prioritas Utama Bangsa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.004482+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_air_putih.md",
+      "title": "Pertempuran Hidrasi Di Persimpangan Jalan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.005485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_alat_dapur.md",
+      "title": "Konspirasi Sendok Sup Perak",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.005932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_alat_medis.md",
+      "title": "Hidrasi Histeris Rumah Sakit Harapan Hampa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.006428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_alat_olahraga.md",
+      "title": "Perjuangan Menggapai Kecepatan Siput Berlari",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.007488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_alat_pel.md",
+      "title": "Hidrasi Lantai dan Kegelisahan Jiwa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.007488+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_alat_pembuka_botol.md",
+      "title": "Operasi Ekstraksi Nektar Batok Keras",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.008571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_alat_pembuka_kaleng.md",
+      "title": "Misteri Pembuka Kelapa Pamungkas",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.008571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_alat_peraga.md",
+      "title": "Rehidrasi Kerangka Manusia",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.009618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_alat_rumah_tangga.md",
+      "title": "Hidrasi Radikal Di Rumah Pak Bronto",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.009618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_aliran_minimalis.md",
+      "title": "Nihilisme Tropis Dengan Sedotan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.009618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_amuba.md",
+      "title": "Kegemparan Protozoa Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.010872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_anak_magang.md",
+      "title": "Cairan Suci Dari Batok Kepala",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.010872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_angin_sepoi-sepoi.md",
+      "title": "Hembusan Kelapa Paling Ambigu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.011913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_angka_keberuntungan.md",
+      "title": "Oase Numerik di Dasar Tempurung",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.012934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_angka_sial.md",
+      "title": "Dehidrasi Numerik Kota Pinggiran",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.012934+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_animatronik.md",
+      "title": "Opera Sabut Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.012934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_antrian_panjang.md",
+      "title": "Dehidrasi Filosofis di Ujung Penantian",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.013967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_api_unggun.md",
+      "title": "Ekspedisi Memantik Percikan di Pantai Lupa Nama",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.014629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_apokalips_zombie.md",
+      "title": "Hidrasi Hakiki Menjelang Kiamat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.015490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_aromaterapi.md",
+      "title": "Manual Menghindari Busa Vokal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.015490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_aspirin.md",
+      "title": "Resonansi Elektrolit Kepala Berdenyut",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.016491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_atap_genteng.md",
+      "title": "Balada Retakan Nomaden di Sudut Properti",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.016491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_babi_hutan.md",
+      "title": "Operasi Sabut Kelapa dan Gerombolan Penggerutu Berkaki Empat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.016491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_baca_pidato.md",
+      "title": "Protokol Perkelapaan Nasional",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.017796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bahasa_hewan.md",
+      "title": "Hidrasi Hidro-Linguistik Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.017796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bahasa_non-verbal.md",
+      "title": "Negosiasi Kedipan di Pantai Goyang Lidah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.018915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_baju_selam.md",
+      "title": "Hidrasi Hidrostatik Herman",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.019426+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_baking_soda.md",
+      "title": "Rahasia Berkilau Air Kelapa Dan Serbuk Ajaib",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.019947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_balai_kota.md",
+      "title": "Peraturan Dehidrasi Gedung Putih Lokal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.019947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_balapan_karung.md",
+      "title": "Gravitasi Ganjil Karung Goni",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.019947+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_balon_udara_mainan.md",
+      "title": "Fenomena Aneh Cairan Penyegar dan Benda Terbang Tak Berawak",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.021366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bambu.md",
+      "title": "Sebuah Simfoni Hijau Penghasil Dahaga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.021366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_banana_split.md",
+      "title": "Regulasi Kelapa Pisang Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.021366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bandara.md",
+      "title": "Hidrasi Terminal dan Dilema Elektrolit",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.022971+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_bangku_sekolah.md",
+      "title": "Hidrasi Histeris di Koridor Ilmu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.023488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bantal_leher.md",
+      "title": "Jangan Minum Kelapa Sambil Bersandar",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.023488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_barang_dari_kayu.md",
+      "title": "Kegelisahan Hidrolik Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.024490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_barang_sekali_pakai.md",
+      "title": "Hidrasi Hakiki dan Sampah Abadi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.024490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_baterai.md",
+      "title": "Fenomena Elektro-Kelapa Kota Suka Ribut",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.025614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_batu_karang.md",
+      "title": "Misteri Cairan Tempurung dan Gundukan Kalsium",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.026717+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_bayam.md",
+      "title": "Cairan Keramat dan Dedaunan Pelik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.026717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_belajar_sistem_flashcard.md",
+      "title": "Kognisi Kelapa dan Kartu Kilat Kebingungan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.027720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_bengkel_servis_perbaikan.md",
+      "title": "Air Kelapa Mengguncang Poros Dunia",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.027720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_benih.md",
+      "title": "Hidrasi Hanyalah Permulaan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.028745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_berburu.md",
+      "title": "Ekspedisi Hidrasi Terakhir",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.029381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bintang_laut.md",
+      "title": "Hidrasi Holistik atau Halusinasi Laut",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.029913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bis_kota.md",
+      "title": "Hidrasi Halusinasi Rute Empat Puluh Dua",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.029913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_blender_dapur.md",
+      "title": "Perkara Pelik Pendingin Perut",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.029913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bola_kristal.md",
+      "title": "Ramalan Batok dan Kepanikan Birokratis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.031317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bonsai.md",
+      "title": "Misteri Miniatur Pulau Tropis Pribadi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.031317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bor_tanah.md",
+      "title": "Operasi Kelapa Bawah Tanah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.032493+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_botol_susu_bayi.md",
+      "title": "Insiden Cairan Tropis dan Nipel Karet",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.032493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_branding_produk.md",
+      "title": "Operasi Hidrasi Orbital Maksimal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.033513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_buah_apukat.md",
+      "title": "Hidrasi Hijau yang Mencurigakan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.034142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bubur_(konteks__makanan).md",
+      "title": "Konspirasi Mangkuk Pagi Hari",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.034142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_buket_bunga.md",
+      "title": "Hidrasi Harmonis Hari Rabu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.035144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_buku_bergambar.md",
+      "title": "Insiden Ilustrasi Cair Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.035498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_buku_mewarnai.md",
+      "title": "Hidrasi Histeris dan Pigmen Panik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.035498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_buku_pelajaran_bahasa_inggris.md",
+      "title": "Konspirasi Linguistik Batok Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.036496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_buku_tahunan.md",
+      "title": "Anomali Alkalisasi Almanak Angkatan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.036496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_buku_teka-teki_silang.md",
+      "title": "Teka Teki Kelapa Penghabisan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.036496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_buku_tulis.md",
+      "title": "Manual Minum Kelapa Muda Edisi Revisi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.037499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bumper_cars.md",
+      "title": "Senggolan Elektrolit di Arena Tabrak",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.038347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bunga_bangkai.md",
+      "title": "Cairan Ajaib dan Bau Tak Tergantikan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.038934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bunga_matahari.md",
+      "title": "Misteri Embun Tropis di Atas Aspal Kering",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.039500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_bungkus_dari_daun_pisang.md",
+      "title": "Hidrasi Histeris Puncak Hijau",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.039500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_burung_dodo.md",
+      "title": "Hidrasi Pra-Sejarah dan Dilema Unggas Gempal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.040802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_cacing_tanah.md",
+      "title": "Likuiditas Lumbricus yang Luar Biasa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.040802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_capybara.md",
+      "title": "Revolusi Cairan Elektrolit Pengerat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.041880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_caviar.md",
+      "title": "Kegemparan Telur Ikan di Pasar Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.041880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_cawan_mangkok.md",
+      "title": "Cawan Suci Pengukur Hidrasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.043177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_celengan.md",
+      "title": "Hidrasi Finansial Tingkat Kelurahan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.043177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_cengkeh.md",
+      "title": "Operasi Rahasia Es Kelapa Berbunga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.044182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_centaur.md",
+      "title": "Misteri Elektrolit Kaki Empat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.044182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_cerita_versi_revisionis.md",
+      "title": "Riwayat Hidrasi yang Direkonstruksi Secara Serampangan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.045455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_challenge_yg_viral.md",
+      "title": "Fenomena Cairan Tempurung Nasional",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.046674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_cheat_game.md",
+      "title": "Konspirasi Kelapa dan Kode Curang Kehidupan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.046674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_cosplay.md",
+      "title": "Perhelatan Serat Kelapa Sintetis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.047794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_cryptozoology.md",
+      "title": "Ekspedisi Pencarian Kutu Kelapa di Garis Pantai Nirkabar",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.047794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_cumi-cumi.md",
+      "title": "Saga Cephalopoda Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.049211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_dadu.md",
+      "title": "Keputusan Hidrasi Probabilistik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.049211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_daerah_kutub.md",
+      "title": "Ekspedisi Es Kelapa Anti Beku",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.050611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Regulasi Air Kelapa dan Misteri Mikrogram",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.051828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Hidrasi Hiperbolis dan Huruf Kecil Mematikan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.051828+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_dasar_palung_mariana.md",
+      "title": "Air Kelapa Tidak Pernah Salah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.053040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_daun_kering.md",
+      "title": "Proklamasi Hidrasi dan Resolusi Foliar",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.053040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_dendeng.md",
+      "title": "Konspirasi Lembab Penjaja Kering",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.054416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_di_atas_meja_makan.md",
+      "title": "Hidrasi Tropis Penuh Regulasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.054416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_diet_keto.md",
+      "title": "Air Kelapa Mengguncang Dunia Keto Barnaby",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.055422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_diet_paleo.md",
+      "title": "Perburuan Cairan Purba di Distrik Pusat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.055422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_dispenser.md",
+      "title": "Krisis Kelapa Pendingin Air",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.056777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_dodecahedron.md",
+      "title": "Manual Hidrasi Dua Belas Sisi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.057911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_dramatic_entrance.md",
+      "title": "Insiden Dehidrasi Spektakuler di Gang Senggol",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.058952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_dramatic_exit.md",
+      "title": "Hidrasi Histeris Keluar Kantor",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.059953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_durian.md",
+      "title": "Operasi Hidrasi Raja Berduri",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.059953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kelapa Kosmik dan Kode Tersembunyi Pantai Selatan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.061436+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_efek_placebo.md",
+      "title": "Hidrasi Hati Nurani Mungkin Tidak",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.061436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_ekspresi_wajah.md",
+      "title": "Ekspresi Kelapa Pak Burhan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.062437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_emoji_dan_atau_emoticon.md",
+      "title": "Elektrolit Ekspresi Digital",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.062437+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_ending_alternatif.md",
+      "title": "Hidrasi Histeris Penghujung Hari",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.063762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_font_pairing.md",
+      "title": "Huruf Bersanding Kelapa Memusingkan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.063762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_food_court.md",
+      "title": "Kronik Kepanikan Kelapa di Lantai Tiga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.065050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_foto_orang_penting_di_dinding.md",
+      "title": "Potret Itu Haus Rupanya",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.065050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_gado-gado.md",
+      "title": "Krisis Sayur Kacang Kosmik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.066209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_game_RPG.md",
+      "title": "Cairan Aneh dari Lorong Sebelah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.067213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_game_bajakan.md",
+      "title": "Manual Manifestasi Mandiri Mandat Misterius",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.067213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_game_open_world.md",
+      "title": "Kode Kelapa di Kepulauan Aethelgard",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.068283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_ganggang.md",
+      "title": "Tragedi Tropis Tingkat Tiga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.068283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_gantungan_baju.md",
+      "title": "Regulasi Hidrasi Gantung Konyol",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.069282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_garansi.md",
+      "title": "Manual Perawatan Hidrasi Tropis Bergaransi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.069282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_gaya_dramatis.md",
+      "title": "Hidrasi Histeris Hari Selasa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.070536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_gayung_air.md",
+      "title": "Cairan Langit dan Alat Sendok Kosmik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.070536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_gergaji.md",
+      "title": "Operasi Elektrolit Pulau Kelabu Asap",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.071754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_gorong-gorong_kota.md",
+      "title": "Misteri Hidrasi Perkotaan Bawah Tanah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.073107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_grafika_komputer.md",
+      "title": "Subpiksel Rasa Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.073107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_gramafon.md",
+      "title": "Akustika Kelapa dan Nada Gramofon",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.074135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_green_energy.md",
+      "title": "Revolusi Hijau Rasa Santan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.074135+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_gula_pasir.md",
+      "title": "Kristalisasi Cairan Ambigu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.075143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_gurita.md",
+      "title": "Delapan Lengan untuk Sepasang Kaki",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.075143+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_hadiah_promo.md",
+      "title": "Kepemilikan Awan dan Hidrasi Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.076143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_halloween.md",
+      "title": "Insiden Hidrasi Horor di Pasir Lembek",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.077156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_handuk_mandi.md",
+      "title": "Regulasi Rehidrasi Repot Ribet",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.077156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_hiasan_dinding.md",
+      "title": "Hidrasi Strategis Dinding Perkantoran",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.078157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_hidroponik.md",
+      "title": "Konspirasi Klorofil Cair",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.078692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_higienitas.md",
+      "title": "Bencana Botanikal Bening Berlendir",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.078692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_hitungan_1+1=2.md",
+      "title": "Departemen Penjaminan Hasil Tambah Dasar",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.079695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_idle_game.md",
+      "title": "Monumen Cair Kelapa Abadi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.080240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_igloo.md",
+      "title": "Kudeta Termodinamika Kelapa di Gang Sempit",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.080904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_ikan_kepala.md",
+      "title": "Mandat Marina Metabolik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.080904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_ikan_sidat.md",
+      "title": "Kelapa Berlistrik Sidat Menggoyang Lidah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.084296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_ilalang_(alang-alang).md",
+      "title": "Manifesto Hidrasi dan Gulma Strategis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.085300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_info_genetik_DNA.md",
+      "title": "Jangan Tanya Isi Kelapamu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.086565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_interpretive_dance.md",
+      "title": "Cairan Surga Penari Bingung",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.086565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Manifestasi Mineral Murni",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.087850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_irigasi.md",
+      "title": "Proyek Perpipaan Rasa Santan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.087850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jagung.md",
+      "title": "Polemik Panik Panen Pangan Primer",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.088940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_jahe.md",
+      "title": "Ekspedisi Menggapai Hidrasi Hakiki",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.089977+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_jajanan_pasar.md",
+      "title": "Misteri Lengket di Lorong Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.089977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_jaket.md",
+      "title": "Konspirasi Termos Air Kelapa dan Ritsleting Hilang",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.091007+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_jaket_hujan.md",
+      "title": "Operasi Tudung Aqua Maksimal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.091007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jam_pasir.md",
+      "title": "Saga Pasir dan Tempurung di Antah Berantah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.092014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jam_saku.md",
+      "title": "Hidrasi Kronologis Yang Meragukan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.092014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jamu_tradisional.md",
+      "title": "Legenda Cairan Palma Pengubah Nasib",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.093175+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_jamur.md",
+      "title": "Kelapa Berpendar dan Kebingungan Tingkat Lanjut",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.093175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jaring_laba-laba.md",
+      "title": "Eliksir Sutra Embun Pagi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.094216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jaringan_server.md",
+      "title": "Manifesto Cair Pusat Data",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.095220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jebakan_perangkap.md",
+      "title": "Regulasi Rehidrasi Radikal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.095220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jembatan_gantung.md",
+      "title": "Hidrasi Struktural Pulau Kelabu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.095220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jepit_rambut.md",
+      "title": "Harmoni Jepit Di Tengah Batok",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.096673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jimat_keberuntungan.md",
+      "title": "Kelapa Kosmik Pak Karman",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.097978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_jump_scare.md",
+      "title": "Fenomena Kejutan Kelapa Tengah Malam",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.097978+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kaca_pembesar.md",
+      "title": "Obsesi Optik Terhidrasi Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.099223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kafein.md",
+      "title": "Hidrasi Holistik atau Halusinasi Ringan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.099223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kain_lap.md",
+      "title": "Hidrasi Tropis dan Dilema Lap Pembersih",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.099223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kaktus.md",
+      "title": "Manifesto Kaktus Kelapa Barnaby",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.100623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kalkun.md",
+      "title": "Unggas Tropis Penghasil Minuman Segar",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.100623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kamera_film.md",
+      "title": "Manifesto Membran Film dan Misteri Air Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.101976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kamera_polaroid.md",
+      "title": "Kelapa Pembengkok Realitas dan Kamera Penangkap Niat Baik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.102982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kaos_sablon.md",
+      "title": "Legenda Cairan Tropis dan Tekstil yang Meragukan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.102982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kapsul_obat.md",
+      "title": "Hidrasi Hakiki Dalam Salut Enterik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.104429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kapur.md",
+      "title": "Misteri Putih Cair Pantai Pasir Terbalik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.104429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kapur_barus_(camphor).md",
+      "title": "Eliksir Penyegar Jiwa Anti Serangga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.105474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_karaoke.md",
+      "title": "Harmoni Hidrasi Harian",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.106560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_karat_logam.md",
+      "title": "Saga Elektrolit dan Oksidasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.106560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_karet_gelang.md",
+      "title": "Regulasi Hidrasi Elastis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.107715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kari_ayam.md",
+      "title": "Misteri Kuah Kuning dan Batok Berbisik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.107715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_karnaval.md",
+      "title": "Hidrasi Fatal di Tengah Huru-Hara Riang",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.109055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kartu_koleksi.md",
+      "title": "Cairan Berharga dan Karton Bergambar",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.110234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kartu_kredit.md",
+      "title": "Transaksi Tropis Terumit Sejagat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.110234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_karung_goni.md",
+      "title": "Hidrasi Goni yang Meragukan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.110234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kastil_kuno.md",
+      "title": "Rahasia Cair di Menara Gading Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.111693+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_kata-kata_motivasi.md",
+      "title": "Hidrasi Hakiki Menuju Pencerahan Pribadi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.111693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kayu_bakar.md",
+      "title": "Regulasi Air Kelapa Kayu Bakar Pulau Bintik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.112695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kecap_manis.md",
+      "title": "Keagungan Cairan Batok yang Ternoda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.112695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kecepatan_download.md",
+      "title": "Koneksi Tropis Yang Meragukan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.114063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kedelai.md",
+      "title": "Operasi Polong Tropis yang Meragukan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.114063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kelinci.md",
+      "title": "Misteri Hidrasi Hewan Pengerat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.115254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kembang_api.md",
+      "title": "Ledakan Dehidrasi Berwarna-warni",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.116334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kemenyan.md",
+      "title": "Saga Cairan Keramat dan Asap Ajaib",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.116334+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kenaikan_gaji.md",
+      "title": "Pergulatan Finansial Beraroma Santan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.117466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kenaikan_pangkat.md",
+      "title": "Jabatan Seteguk Kesegaran Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.117466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kepadatan_penduduk.md",
+      "title": "Hidrasi Metropolis Tropis Terjepit",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.118794+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kepunahan_dinosaurus.md",
+      "title": "Catatan Kaki Tentang Kelapa dan Kadal Raksasa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.120136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kerang_mutiara.md",
+      "title": "Hidrasi Hakiki dan Perhiasan Lautan yang Mencurigakan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.120988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kerja_part_time.md",
+      "title": "Petualangan Hidrasi Paruh Waktu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.121643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kertas_kado.md",
+      "title": "Minuman Pembungkus Keajaiban",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.121643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kertas_karbon.md",
+      "title": "Departemen Noda Ungu Takdir Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.122646+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_keyboard_komputer.md",
+      "title": "Papan Ketik Kelapa Takdir Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.123049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kincir_angin.md",
+      "title": "Audit Elektrolit Pulau Kelapangan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.123049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_klub_debat.md",
+      "title": "Argumen Cair Di Ruang Pengap",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.123049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kolam_hias.md",
+      "title": "Genangan Ajaib Pak Basuki",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.124139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kolam_renang.md",
+      "title": "Hidrasi Tingkat Dewa Atau Sekadar Paranoia",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.124957+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kolong_tempat_tidur.md",
+      "title": "Hidrasi Janggal di Bawah Ranjang",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.125692+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kompor.md",
+      "title": "Sebuah Hidrasi Termal yang Tak Terduga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.125692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_koper.md",
+      "title": "Hidrasi Bagasi Level Birokrasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.126694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kota_obat.md",
+      "title": "Ramuan Ajaib Dari Kota Yang Agak Keliru Namanya",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.126694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kota_pintar_(smart_city).md",
+      "title": "Manifesto Pendingin Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.126694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kotak_kardus.md",
+      "title": "Petualangan Cairan Tropis dalam Wadah Fungsional",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.127997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kotak_pensil.md",
+      "title": "Hidrasi Harmonis Berujung Huru Hara",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.127997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kristal_salju.md",
+      "title": "Kudapan Dingin dari Surga Tropis yang Sedikit Keliru",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.129072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kuburan_kapal.md",
+      "title": "Misteri Cairan Bening dan Rongsokan Terapung",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.129652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kubus_rubik.md",
+      "title": "Algoritma Air dan Anomali Anggota Baru",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.129652+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kuda_nil.md",
+      "title": "Mamalia Mengapung Minum Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.130655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kue_macaron.md",
+      "title": "Hidrasi Filosofis dan Kue Kering Kebetulan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.131089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_kue_mochi.md",
+      "title": "Cairan Bening Kenyal Aneh",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.131089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kunci_inggris.md",
+      "title": "Manual Perawatan Cairan Eksotis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.132092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kupu-kupu.md",
+      "title": "Kepakan Sayap Kelapa Nusantara",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.132092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_kursi_beroda.md",
+      "title": "Perburuan Nektar Tropis Beroda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.132092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_kursi_goyang.md",
+      "title": "Sebuah Ode untuk Serabut dan Ayunan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.133551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_labirin.md",
+      "title": "Saga Santan di Simpang Siur",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.135020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_lagu_anak-anak.md",
+      "title": "Simfoni Segar dari Batok Kepala",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.136032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_lagu_jadul.md",
+      "title": "Frekuensi Gemetar Batok Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.136032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_lagu_pengantar_tidur.md",
+      "title": "Cairan Pelipur Lara Planet Ketiga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.137043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_lampion.md",
+      "title": "Manual Apung Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.138270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_lampu_sorot.md",
+      "title": "Misteri Hidrasi Berpendar di Sudut Kota",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.138270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_lampu_tidur.md",
+      "title": "Protokol Hidrasi Sebelum Tidur",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.139272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_latihan_kebugaran.md",
+      "title": "Peluh Suci dan Hidrasi Ilahi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.140271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_layang-layang.md",
+      "title": "Hidrasi Hidrodinamis Tingkat Tinggi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.141270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_layout_dark_mode.md",
+      "title": "Hidrasi Piksel Gelap Yang Terlupakan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.141270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_lemak_nabati.md",
+      "title": "Minuman Keajaiban Kelapa Nabati",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.142269+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_lemari_laci.md",
+      "title": "Kabinet Kelapa Kosmik Pak Broto",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.142269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_lilin_ulang_tahun.md",
+      "title": "Manifesto Cairan Tropis dan Api Harapan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.143521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_loket.md",
+      "title": "Hidrasi Birokratis atau Mimpi Buruk Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.143521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_lumpur.md",
+      "title": "Operasi Lumpur Basah Rasa Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.144736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_mahkota.md",
+      "title": "Kemelut Cairan Tempurung dan Hiasan Kepala Ambisius",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.145818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_mahluk_mitologi.md",
+      "title": "Hidrasi Supranatural Pantai Selatan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.146836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_main_hujan.md",
+      "title": "Prosedur Operasional Standar Pembasahan Diri",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.146836+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_majalah_fesyen.md",
+      "title": "Kegaduhan Tropis di Antara Halaman Glossy",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.147837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_makanan_beku.md",
+      "title": "Cairan Jernih Bertemu Padatan Beku",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.147837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_makanan_manis.md",
+      "title": "Hidrasi Hakiki Picu Histeria Gula",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.148998+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_marmer.md",
+      "title": "Konspirasi Butir Cairan Bening",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.150009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_masker_wajah.md",
+      "title": "Cairan Ajaib Penebar Kekacauan Kosmetik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.151013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_maskot_hewan.md",
+      "title": "Misteri Kekeringan di Tengah Surplus Hidrasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.151013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_medali.md",
+      "title": "Cairan Surga dan Logam Lingkaran Gengsi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.152016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_medusa.md",
+      "title": "Misi Hidrasi Kepala Batu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.152016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_meja_bundar_ksatria.md",
+      "title": "Meja Bundar Kehausan Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.153025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_menanam_padi.md",
+      "title": "Hidrasi Elektrolit Sawah Warisan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.153025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_mengukus_(steaming).md",
+      "title": "Minuman Para Dewa Yang Sedikit Hangat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.154031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_mentega.md",
+      "title": "Keputusan Emulsi Tingkat Menteri",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.154031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_mercusuar.md",
+      "title": "Cahaya Putar dan Air Aneh Pulau Karang",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.155363+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_mesin_diesel.md",
+      "title": "Hidrasi Hidrolik yang Mencurigakan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.156488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_mesin_jet.md",
+      "title": "Turbulensi Santan Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.156488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_mesin_tik.md",
+      "title": "Mesin Kebenaran Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.157537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_mesin_uap.md",
+      "title": "Mesin Pengabut Pulau Kelabu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.157537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_meteor_jatuh.md",
+      "title": "Elektrolit Ekstraterestrial Pak Sobirin",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.158746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_metode_modern_pesugihan_instan.md",
+      "title": "Cairan Ajaib dari Pohon Keberuntungan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.158746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_minotaur.md",
+      "title": "Labirin Kelapa Pak Theodore",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.160127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_minuman_kaleng.md",
+      "title": "Anomali Hidrasi Pesisir Bergetah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.160127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_minyak_goreng.md",
+      "title": "Tirani Cairan Rumah Tangga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.161314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_mixer_kue.md",
+      "title": "Perjuangan Mencapai Buih Kelapa Sempurna",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.162636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_monumen.md",
+      "title": "Monumen Berbisik Kelapa Berubah Arah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.162636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_museum.md",
+      "title": "Kelapa Keramat Penyebab Cegukan Temporal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.163640+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Reptil Raksasa Dahaga Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.164646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_nail_art.md",
+      "title": "Kutikula Kosmik dan Kelapa Kuantum",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.165885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_nama_produk.md",
+      "title": "Cairan Ajaib Pulau Terpencil Itu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.166900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_night_market.md",
+      "title": "Kegemparan Cairan Tempurung di Pasar Remang",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.168257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_nonton_maraton_(binge_watching).md",
+      "title": "Hidrasi Hakiki dan Drama Sofa Empuk",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.168257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_oksigen.md",
+      "title": "Respirasi Kelapa Nusantara",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.169260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_oli_mesin.md",
+      "title": "Operasi Pelumasan Tropis yang Mencurigakan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.169260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_oven_(utk_makanan).md",
+      "title": "Proyek Pemanasan Global Skala Dapur",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.170462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pabrik.md",
+      "title": "Protokol Penyulingan Perasaan Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.170462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_pameran_budaya.md",
+      "title": "Hidrasi Histeris di Paviliun Pusaka",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.171650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_panci_presto.md",
+      "title": "Rebusan Hidrasi Bertekanan Tinggi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.171650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pandangan_alternatif.md",
+      "title": "Getaran Kosmik Buah Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.172943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_panel_kontrol.md",
+      "title": "Insiden Cairan Penyegar Elektrolit",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.172943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_papan_tulis.md",
+      "title": "Hidrasi Optimal Untuk Garis Abstrak",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.174366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_partikel_subatomik.md",
+      "title": "Misteri Minuman Probabilitas Tinggi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.175373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pasar_malam.md",
+      "title": "Manifesto Cairan Bening di Keramaian Malam",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.175373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_pasar_ternak.md",
+      "title": "Hidrasi Berlebih di Kandang Sapi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.176371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pasir_hisap.md",
+      "title": "Nasib Lembek Seorang Pencari Kesegaran",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.177627+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_patung_manusia_salju.md",
+      "title": "Ambisi Beku di Khatulistiwa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.177627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_payung.md",
+      "title": "Operasi Optimalisasi Osmosis Oranye",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.178627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pelapisan_krom.md",
+      "title": "Kilau Kelapa di Ujung Kehausan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.178627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pelet_makanan_ternak.md",
+      "title": "Minuman Surga Dan Pakan Para Dewa Unggas",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.179938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pembajakan_(konteks_pertanian).md",
+      "title": "Air Jernih Masalah Keruh",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.181350+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_pemotong_kuku.md",
+      "title": "Saga Kuku dan Kelapa Muda Karyawan Teladan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.181350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_penanda_buku.md",
+      "title": "Saga Serabut Pembatas Halaman",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.182340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_penghapus_karet.md",
+      "title": "Insiden Getah Bening dan Karet Kenyal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.182340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_penimbunan_(hoarding_disorder).md",
+      "title": "Strategi Hidrasi Total Pak Tedjo",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.183386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_penjilidan.md",
+      "title": "Manual Penjilidan Hidrofilik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.183386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_penumbuh_rambut.md",
+      "title": "Operasi Gondrong Tak Terduga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.184557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_penyeberangan_jalan.md",
+      "title": "Zebra Cross dan Elektrolit Eksotis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.185158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pepaya.md",
+      "title": "Buah Surga Cairan Abadi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.185697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_percetakan.md",
+      "title": "Mesin Cetak Pemurni Jiwa Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.186260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_pergerakan_saham.md",
+      "title": "Likuiditas Pasar Kelapa Hijau",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.186852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_perhiasan_imitasi.md",
+      "title": "Minuman Raja Palsu Berkilau Aneh",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.187453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_permainan_roguelike.md",
+      "title": "Petualangan Hidrasi Generasi Prosedural",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.187453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_permainan_tebak_kata.md",
+      "title": "Hidrasi Huru Hara Hipotesis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.188797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_persediaan.md",
+      "title": "Keputusan Hidrasi Tingkat Kelurahan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.189370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Hari Ketika Biru Memutuskan Cukup Sudah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.189971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_pintu_keluar.md",
+      "title": "Konspirasi Hidrasi dan Portal Darurat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.190519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_plat_nomer_kendaraan.md",
+      "title": "Hidrasi Numerik atau Mati Gaya",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.191324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_plot_twist.md",
+      "title": "Hidrasi Hiperbolis Nusantara",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.191324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_pohon_sakura.md",
+      "title": "Saga Cairan Floral Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.191324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pojok_terpencil_kota.md",
+      "title": "Hidrasi Hipotetis di Persimpangan Antah Berantah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.192801+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_pompa_vakum.md",
+      "title": "Strategi Hidrasi Tekanan Rendah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.193750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_popcorn.md",
+      "title": "Di Ambang Kesegaran dan Kerenyahan Absolut",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.193750+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_powerbank.md",
+      "title": "Hidrasi Hantaran Listrik Hijau",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.194821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_prasasti.md",
+      "title": "Legenda Cair Batu Bertulis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.194821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_printer_dot_matrix.md",
+      "title": "Manifesto Cair Pohon Palem",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.194821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_proposal_bisnis.md",
+      "title": "Cairan Ajaib dan Rapat Pemodal Pelik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.196221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_prosotan.md",
+      "title": "Luncuran Hidrasi Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.197550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_proyektor_presentasi.md",
+      "title": "Presentasi Tropis Yang Tak Terduga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.197550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_pulau_terpencil.md",
+      "title": "Hidrasi Tropis Tingkat Lanjut",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.198551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_pusat_oleh-oleh_khas.md",
+      "title": "Kelapa Kiamat Di Kios Kenangan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.198551+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "air_kelapa_raja_midas.md",
+      "title": "Nasib Tropis Seorang Pialang Asuransi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.199711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_ramalan_bintang.md",
+      "title": "Takdir Terbelah Di Ujung Sedotan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.199711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_rapat_rutin.md",
+      "title": "Konsensus Elektrolit Korporat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.200866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_rautan_pensil.md",
+      "title": "Rahasia Cairan Tropis dan Serutan Grafit",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.200866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Eliksir Tropis Spesies Terlupakan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.201873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_roda_keberuntungan.md",
+      "title": "Hidrasi Hanyalah Probabilitas",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.201873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_roller_coaster.md",
+      "title": "Getaran Tropis Tak Terkendali",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.203096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_ruang_istirahat.md",
+      "title": "Operasi Elektrolit Esensial",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.203096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_rumput.md",
+      "title": "Rumput Tetangga Selalu Lebih Hidrasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.204361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_sabuk_pengaman.md",
+      "title": "Getaran Elektrolit Tanpa Kendali",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.204361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_sabun_cuci_tangan.md",
+      "title": "Busa Kelapa Melawan Takdir",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.205573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_saham.md",
+      "title": "Bursa Efek Batok Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.205573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_salon_kecantikan.md",
+      "title": "Hidrasi Holistik Hijau Halus",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.206835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_saluran_got.md",
+      "title": "Dekrit Ilahi Air Kelapa dan Gorong-Gorong Keramat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.206835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_saripati.md",
+      "title": "Esensi Kosmik Buah Gantung",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.208319+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_scrabble.md",
+      "title": "Pertandingan Urat Saraf di Pantai Kata-kata",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.209325+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_sebatang_bambu.md",
+      "title": "Proyek Perpipaan yang Lebih Berisik Daripada Berguna",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.209854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_seledri.md",
+      "title": "Hidrasi Hijau Menuju Kegilaan Ringan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.209854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_semir_sepatu.md",
+      "title": "Misteri Kilau Kelapa Sepatu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.210855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam yang Merasa Sedikit Terlalu Personal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.210855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_serat_optik.md",
+      "title": "Misteri Elektrolit Pinggiran Kota",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.211869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_serbet_meja.md",
+      "title": "Hidrasi Strategis dan Serat Ambigu",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.211869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_serbuk_gergaji.md",
+      "title": "Debu Kayu Kosmik dan Nektar Tropis Ajaib",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.215321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_seruling.md",
+      "title": "Orkestrasi Tropis di Persimpangan Takdir",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.215321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_shower_gel.md",
+      "title": "Epifani Epidermal Elektrolit",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.226567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_sinar_matahari.md",
+      "title": "Protokol Fotosintesis Buah Palma",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.227868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_singgasana.md",
+      "title": "Yang Mulia Haus Sekali",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.228892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_sisa_makanan.md",
+      "title": "Misteri Perut Kosong dan Kelapa Genjah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.229906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_sistem_gacha.md",
+      "title": "Hidrasi Acak Berhadiah Absurditas",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.229906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_sistem_operasi_komputer.md",
+      "title": "Komputer Dahaga Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.230927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_skuter.md",
+      "title": "Petaka Hidrasi Roda Dua",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.231957+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_slow_cooking.md",
+      "title": "Keajaiban Termodinamika Batok Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.232994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_sol_sepatu.md",
+      "title": "Hidrasi Berujung Alas",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.232994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_spesimen_yang_diawetkan.md",
+      "title": "Hidrasi Hidroponik dan Hewan Laut Dalam Stoples",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.234018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_spons_cuci_piring.md",
+      "title": "Operasi Higienis Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.235048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manifesto Batok Berenergi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.236099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Stapler Kelapa Muda",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.236099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_stempel.md",
+      "title": "Legitimasi Cairan Tempurung Resmi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.237129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_stiker_anak-anak.md",
+      "title": "Operasi Stiker Kelapa Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.238153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_stiker_di_medsos.md",
+      "title": "Kode Kokos dan Kegelisahan Stiker Digital",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.239185+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_stop_kontak_listrik.md",
+      "title": "Perkara Ion Tropis Rumah Tangga",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.239185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_suara_pengumuman.md",
+      "title": "Proklamasi Kesegaran Intrakom",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.240212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_sumur_tua.md",
+      "title": "Hidrasi Hidrologis Hegemonik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.241242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_superfood.md",
+      "title": "Pohon Kebijaksanaan Berbuah Dehidrasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.242273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_surat_jalan_logistik.md",
+      "title": "Ekspedisi Elektrolit Birokrasi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.242273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_sushi_sashimi.md",
+      "title": "Misteri Dehidrasi Ikan Mentah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.243363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_taksi.md",
+      "title": "Operasi Kelapa Muda Darurat Perkotaan",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.244379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tali_jemuran.md",
+      "title": "Proyek Penyucian Serat Sintetis Suci",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.245410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tali_tambang.md",
+      "title": "Manual Operasional Serabut Lembab",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.245410+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_tali_untuk_loncat_tali.md",
+      "title": "Kejuaraan Lompat Tali Antar Gang Senggol",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.246427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_taman_kota.md",
+      "title": "Konsekuensi Cairan Kelapa Kota",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.246427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_taman_safari.md",
+      "title": "Investigasi Kelapa Muda Yang Hilang Entah Kemana",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.247448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_tanda_seru.md",
+      "title": "Kepanikan Hidrasi Berintonasi Tinggi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.248479+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_tanda_tanya.md",
+      "title": "Misteri Air Kelapa Pemikir Dunia",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.249513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tanduk_rusa.md",
+      "title": "Krisis Dehidrasi Bercula Dua",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.249513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tanggal_merah_di_kalender.md",
+      "title": "Manifesto Batok Kelapa Merah",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.250711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_taplak_meja.md",
+      "title": "Misteri Hidrasi Tropis dan Pola Kain Persegi",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.250711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_teknik_sampling.md",
+      "title": "Dehidrasi Metode Ilmiah Pulau Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.251716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_teko_minuman.md",
+      "title": "Hidrasi Histeris Teko Keramat",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.251716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_telenan_(alas_memotong).md",
+      "title": "Hidrasi Holistik Papan Potong",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.253093+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_telepon_umum_jadul.md",
+      "title": "Sambungan Terputus Rasa Segar",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.253093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_teleskop.md",
+      "title": "Pengamatan Langit Beraroma Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.254114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_telur_(hasil_unggas_piaraan).md",
+      "title": "Manual Beternak Ayam Berbaterai",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.254114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tenaga_surya.md",
+      "title": "Operasi Kelapa Berkilau di Pulau Sinar Terik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.255150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tepung_tapioka.md",
+      "title": "Saga Perekat Agung dari Gang Melati",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.255150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_termometer.md",
+      "title": "Hidrasi Histeris Higrometer Hipotetis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.256153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_termos.md",
+      "title": "Hidrasi Histeris Wadah Logam",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.256153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_terowongan.md",
+      "title": "Lubang Kelapa Menuju Entah Kemana",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.257278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_terumbu_karang.md",
+      "title": "Saga Kelapa Ungu Pulau Kinyil",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.257278+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_tikar_anyaman.md",
+      "title": "Ujian Akhir Kesegaran Absurd",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.258317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tiket_konser.md",
+      "title": "Hidrasi Harmoni Holistik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.258317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_timbangan_badan.md",
+      "title": "Misteri Penurunan Berat Badan Kelapa Supranatural",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.259320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tirai_jendela.md",
+      "title": "Misteri Noda Kelabu dan Cairan Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.259859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tisu_toilet.md",
+      "title": "Gulungan Penyegar Jiwa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.259859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_topi_fedora.md",
+      "title": "Topi Fedora dan Teka-teki Dehidrasi Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.259859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_topi_timah.md",
+      "title": "Konspirasi Batok Kepala Pak Bambang",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.261303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_tornado.md",
+      "title": "Riwayat Aneh Angin Puyuh dan Kesegaran Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.262322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_ubin_lantai.md",
+      "title": "Misteri Cairan Tropis di Lorong Keramik",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.262322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_ukuran_spasi.md",
+      "title": "Keajaiban Tipografi Tropis Nasional",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.262322+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_ulat_bulu.md",
+      "title": "Fenomena Kromatika Kelapa",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.263431+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "air_kelapa_video_VHS.md",
+      "title": "Manual Pemurnian Optik Dengan Metode Tropis",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.264154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_visual_novel.md",
+      "title": "Hidrasi Interaktif Tingkat Lanjut",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.264876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_voucher_belanja.md",
+      "title": "Hidrasi Maksimal Rabat Minimal",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.264876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_wahana_rumah_hantu.md",
+      "title": "Hidrasi Horor Hipotalamus",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.264876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_wajan_penggorengan.md",
+      "title": "Hari Ketika Kaus Kaki Menghilang Secara Misterius",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.266326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_kelapa_waterpark.md",
+      "title": "Kegemparan Cairan Kelapa di Aqua-Nesia",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.266326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_kelapa_zat_besi.md",
+      "title": "Magnetisme Kelapa Pak Bejo",
+      "path": "gemini/benda/438 Air Kelapa/air_kelapa_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.266326+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 405,
+  "readingTimeMinutes": 2043,
+  "totalFileCount": 405,
+  "totalReadingTimeMinutes": 2043,
+  "lastUpdated": "2025-05-09T03:39:15.585583+00:00"
+}

@@ -1,0 +1,2798 @@
+{
+  "name": "177 Caviar",
+  "path": "gemini/benda/177 Caviar",
+  "files": [
+    {
+      "name": "caviar_CSS_di_html.md",
+      "title": "Elegi Telur Ikan dalam Lembar Gaya",
+      "path": "gemini/benda/177 Caviar/caviar_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.527821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_DLC_(Downloadable_Content).md",
+      "title": "Telur Ikan dan Piksel Rasa",
+      "path": "gemini/benda/177 Caviar/caviar_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.527821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_GPU_terbaru.md",
+      "title": "Telur Ikan Mengguncang Dunia Komputasi",
+      "path": "gemini/benda/177 Caviar/caviar_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.529019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_Highlighter_warna-warni.md",
+      "title": "Insiden Tinta Stabilo dan Telur Ikan Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.529019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_Mesin_Babbage.md",
+      "title": "Mesin Hitung Telur Ikan Mahabijak",
+      "path": "gemini/benda/177 Caviar/caviar_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.529019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_TV_hitam_putih.md",
+      "title": "Telur Ikan Dan Tabung Gambar Monokrom",
+      "path": "gemini/benda/177 Caviar/caviar_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.530020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_abakus_sempoa.md",
+      "title": "Butiran Hitam Penghitung Nasib",
+      "path": "gemini/benda/177 Caviar/caviar_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.530724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_abominable_snowman.md",
+      "title": "Santapan Salju Penghuni Puncak",
+      "path": "gemini/benda/177 Caviar/caviar_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.530724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_acara_sains_populer_di_tv.md",
+      "title": "Mengurai Semesta Lewat Sebutir Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.530724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_acara_tv_jadul.md",
+      "title": "Telur Ikan yang Tersesat di Gelombang Udara",
+      "path": "gemini/benda/177 Caviar/caviar_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.531825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_adonan_semen.md",
+      "title": "Fondasi Kelezatan yang Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.531825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_agenda_kerja.md",
+      "title": "Operasi Telur Ikan Maha Penting",
+      "path": "gemini/benda/177 Caviar/caviar_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.533020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_air_kelapa.md",
+      "title": "Misteri Perut Bulat Telur Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.533020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_air_putih.md",
+      "title": "Pesta Telur Ikan dan Kejujuran Hidrasi",
+      "path": "gemini/benda/177 Caviar/caviar_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.533020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_alat_dapur.md",
+      "title": "Konspirasi Pengocok Telur di Laut Kaspia",
+      "path": "gemini/benda/177 Caviar/caviar_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.534280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_alat_kantor.md",
+      "title": "Stempel Telur Ikan Birokrasi",
+      "path": "gemini/benda/177 Caviar/caviar_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.534280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_alat_medis.md",
+      "title": "Prosedur Darurat Menggunakan Sendok Mutiara",
+      "path": "gemini/benda/177 Caviar/caviar_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.535281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_alat_olahraga.md",
+      "title": "Telur Ikan dan Tarikan Beban",
+      "path": "gemini/benda/177 Caviar/caviar_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.535281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_alat_pel.md",
+      "title": "Tragedi Telur Ikan di Lantai Dansa",
+      "path": "gemini/benda/177 Caviar/caviar_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.536308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_alat_pembuka_botol.md",
+      "title": "Telur Ikan Antik dan Rahasia Pembuka Gabus",
+      "path": "gemini/benda/177 Caviar/caviar_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.536308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_alat_pembuka_kaleng.md",
+      "title": "Bencana Telur Ikan Berteknologi Tinggi",
+      "path": "gemini/benda/177 Caviar/caviar_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.537372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_alat_rumah_tangga.md",
+      "title": "Operasi Telur Sturgéon dan Pemanggang Berdengung",
+      "path": "gemini/benda/177 Caviar/caviar_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.537372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_alat_sekolah.md",
+      "title": "Insiden Telur Ikan Di Tepian Sungai",
+      "path": "gemini/benda/177 Caviar/caviar_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.538326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_aliran_minimalis.md",
+      "title": "Telur Ikan Penghuni Ruang Hampa",
+      "path": "gemini/benda/177 Caviar/caviar_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.538326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_amuba.md",
+      "title": "Operasi Penyelamatan Telur Ikan yang Sedikit Licin",
+      "path": "gemini/benda/177 Caviar/caviar_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.538326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_anak_magang.md",
+      "title": "Perihal Telur Ikan dan Ekspektasi Karir yang Terlalu Tinggi",
+      "path": "gemini/benda/177 Caviar/caviar_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.539328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_angka_keberuntungan.md",
+      "title": "Misteri Mahal Telur Ikan Berangka",
+      "path": "gemini/benda/177 Caviar/caviar_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.540072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_angka_sial.md",
+      "title": "Mutiara Hitam dan Numerologi yang Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.540072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_antrian_panjang.md",
+      "title": "Saga Telur Ikan dan Penantian Abadi",
+      "path": "gemini/benda/177 Caviar/caviar_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.540072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_api_unggun.md",
+      "title": "Panduan Memanggang Telur Ikan di Alam Liar",
+      "path": "gemini/benda/177 Caviar/caviar_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.541376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_apokalips_zombie.md",
+      "title": "Telur Ikan Terakhir di Penghujung Zaman",
+      "path": "gemini/benda/177 Caviar/caviar_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.541376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_aromaterapi.md",
+      "title": "Gelembung Bau Wangi dan Ikan Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.542407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_asap_tebal.md",
+      "title": "Konspirasi Aroma Anggur di Menara Monokrom",
+      "path": "gemini/benda/177 Caviar/caviar_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.542407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_aspirin.md",
+      "title": "Telur Ikan Mengobati Pusing Tujuh Keliling",
+      "path": "gemini/benda/177 Caviar/caviar_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.543282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_atap_genteng.md",
+      "title": "Butiran Hitam Di Atas Seng Merah",
+      "path": "gemini/benda/177 Caviar/caviar_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.543812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_babi_hutan.md",
+      "title": "Operasi Rahasia Telur Ikan Berbulu",
+      "path": "gemini/benda/177 Caviar/caviar_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.543812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_baca_pidato.md",
+      "title": "Telur Ikan dan Retorika Ruang Rapat",
+      "path": "gemini/benda/177 Caviar/caviar_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.544747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_bahasa_hewan.md",
+      "title": "Kegelisahan Sebutir Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.544747+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "caviar_bahasa_non-verbal.md",
+      "title": "Telur Ikan Berbisik Kedipan Palsu",
+      "path": "gemini/benda/177 Caviar/caviar_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.544747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_baju_selam.md",
+      "title": "Gelembung Berkilau Pak Subroto",
+      "path": "gemini/benda/177 Caviar/caviar_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.546206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_baking_soda.md",
+      "title": "Insiden Bikarbonat Beluga",
+      "path": "gemini/benda/177 Caviar/caviar_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.546206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_bambu.md",
+      "title": "Telur Ikan Mahal Atau Tunas Rumput Raksasa",
+      "path": "gemini/benda/177 Caviar/caviar_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.546206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_banana_split.md",
+      "title": "Sendok Perak dan Pisang Terlarang",
+      "path": "gemini/benda/177 Caviar/caviar_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.547511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_bandara.md",
+      "title": "Drama Telur Ikan di Antara Pengumuman Keberangkatan",
+      "path": "gemini/benda/177 Caviar/caviar_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.547511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_bangku_sekolah.md",
+      "title": "Akademi Telur Ikan Mewah nan Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.547511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_bantal_leher.md",
+      "title": "Telur Ikan Mahal dan Penyangga Leher Ambisius",
+      "path": "gemini/benda/177 Caviar/caviar_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.548512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_barang_KW_imitasi.md",
+      "title": "Telur Ikan Aspirasi Tinggi",
+      "path": "gemini/benda/177 Caviar/caviar_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.549259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_barang_dari_kayu.md",
+      "title": "Elegi Telur Ikan dan Perabotan Ganjil",
+      "path": "gemini/benda/177 Caviar/caviar_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.549259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_baterai.md",
+      "title": "Kegagalan Fusi Dingin Dalam Stoples Kaca",
+      "path": "gemini/benda/177 Caviar/caviar_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.549259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_batu_karang.md",
+      "title": "Ledakan Rasa Karang Koralina",
+      "path": "gemini/benda/177 Caviar/caviar_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.550516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_batu_permata.md",
+      "title": "Kegemparan di Pesta Paling Berkilau Sejagat",
+      "path": "gemini/benda/177 Caviar/caviar_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.551963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_batu_sungai.md",
+      "title": "Kerikil Mahal Dari Perut Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.551963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_bayam.md",
+      "title": "Operasi Daun Hijau Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.552965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_belajar_sistem_flashcard.md",
+      "title": "Telur Ikan dan Kartu Kebingungan",
+      "path": "gemini/benda/177 Caviar/caviar_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.552965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_benih.md",
+      "title": "Biji Mutiara Hitam Paklik Partono",
+      "path": "gemini/benda/177 Caviar/caviar_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.553938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_beton.md",
+      "title": "Trotoar Termahal di Khatulistiwa",
+      "path": "gemini/benda/177 Caviar/caviar_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.553938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_bintang_laut.md",
+      "title": "Rahasia Lendiran Berkilau Itu",
+      "path": "gemini/benda/177 Caviar/caviar_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.553938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_blender_dapur.md",
+      "title": "Telur Ikan Berdansa dengan Pisau Baja",
+      "path": "gemini/benda/177 Caviar/caviar_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.554940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_bola_kristal.md",
+      "title": "Telur Ikan dan Pantulan Takdir yang Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.554940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_bonsai.md",
+      "title": "Telur Ikan di Akar Cemara Kerdil",
+      "path": "gemini/benda/177 Caviar/caviar_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.556211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_bor_tanah.md",
+      "title": "Telur Ikan Emas dari Perut Bumi",
+      "path": "gemini/benda/177 Caviar/caviar_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.556211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_botol_susu_bayi.md",
+      "title": "Telur Ikan Dan Dot Karet",
+      "path": "gemini/benda/177 Caviar/caviar_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.557149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_brownies_coklat.md",
+      "title": "Operasi Telur Ikan Cokelat Pahit",
+      "path": "gemini/benda/177 Caviar/caviar_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.557669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_buah_apukat.md",
+      "title": "Konspirasi Alpukat Berbuih",
+      "path": "gemini/benda/177 Caviar/caviar_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.557669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_bubur_(konteks__makanan).md",
+      "title": "Konspirasi Kuliner Butiran Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.558672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_buket_bunga.md",
+      "title": "Petaka Telur Ikan di Bukit Angan-Angan",
+      "path": "gemini/benda/177 Caviar/caviar_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.559056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_buku_bergambar.md",
+      "title": "Panduan Pinguin Menuju Telur Ikan Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.559056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_buku_mewarnai.md",
+      "title": "Manual Pewarnaan Santapan Elit",
+      "path": "gemini/benda/177 Caviar/caviar_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.560058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_buku_pelajaran_bahasa_inggris.md",
+      "title": "Telur Ikan Dan Tata Bahasa",
+      "path": "gemini/benda/177 Caviar/caviar_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.560058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_buku_tahunan.md",
+      "title": "Telur Ikan dan Foto Masa Lalu yang Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.560058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_buku_teka-teki_silang.md",
+      "title": "Misteri Butir Hitam di Kolom Menurun",
+      "path": "gemini/benda/177 Caviar/caviar_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.561323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_buku_tulis.md",
+      "title": "Telur Ikan Strategis dan Alat Tulis Esensial",
+      "path": "gemini/benda/177 Caviar/caviar_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.561323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_bumper_cars.md",
+      "title": "Turnamen Senggol Telur Kelas Kakap",
+      "path": "gemini/benda/177 Caviar/caviar_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.562325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_bunga_bangkai.md",
+      "title": "Hidangan Pamungkas Berbau Busuk",
+      "path": "gemini/benda/177 Caviar/caviar_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.562325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_bungkus_dari_daun_pisang.md",
+      "title": "Kelezatan Mutiara Hitam Berbalut Tradisi",
+      "path": "gemini/benda/177 Caviar/caviar_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.563117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cacing_tanah.md",
+      "title": "Geliat Mutiara Tanah Basah",
+      "path": "gemini/benda/177 Caviar/caviar_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.563117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cahaya_bulan.md",
+      "title": "Santapan Cahaya Bulan dan Telur Ikan Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.564119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_capybara.md",
+      "title": "Hewan Pengerat dan Telur Ikan yang Rumit",
+      "path": "gemini/benda/177 Caviar/caviar_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.564119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cara_baru_pengawetan_makanan.md",
+      "title": "Epope Telur Sturgeon dan Mesin Cuci Berdengung",
+      "path": "gemini/benda/177 Caviar/caviar_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.564119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cat_air.md",
+      "title": "Palet Berlendir Milik Maestro Pringle",
+      "path": "gemini/benda/177 Caviar/caviar_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.565379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cawan_mangkok.md",
+      "title": "Kegemparan Kecil Seputar Bintik Hitam dan Lekukan Keramik",
+      "path": "gemini/benda/177 Caviar/caviar_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.566022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_celengan.md",
+      "title": "Odisey Receh Menuju Kelezatan Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.566022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_centaur.md",
+      "title": "Manusia Setengah Kuda Pemakan Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.567628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cerita_versi_revisionis.md",
+      "title": "Telur Ikan yang Mengguncang Peradaban",
+      "path": "gemini/benda/177 Caviar/caviar_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.567628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_challenge_yg_viral.md",
+      "title": "Sensasi Telur Ikan Paling Keliru",
+      "path": "gemini/benda/177 Caviar/caviar_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.568675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cheat_game.md",
+      "title": "Telur Ikan Berkilau di Layar Kehidupan",
+      "path": "gemini/benda/177 Caviar/caviar_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.568675+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_cosplay.md",
+      "title": "Telur Ikan dan Jubah Kebesaran yang Mencurigakan",
+      "path": "gemini/benda/177 Caviar/caviar_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.568675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cryptozoology.md",
+      "title": "Telur Ikan Legendaris Atau Hanya Kesalahpahaman Basah",
+      "path": "gemini/benda/177 Caviar/caviar_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.569698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_cumi-cumi.md",
+      "title": "Kegelapan Lezat Dasar Laut",
+      "path": "gemini/benda/177 Caviar/caviar_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.569698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_dadu.md",
+      "title": "Telur Ikan Mengguncang Probabilitas",
+      "path": "gemini/benda/177 Caviar/caviar_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.570732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_daerah_kutub.md",
+      "title": "Perburuan Telur Ikan Dingin Atau Sesuatu Semacam Itu",
+      "path": "gemini/benda/177 Caviar/caviar_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.570732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Konspirasi Telur Ikan dan Angka Angka Kecil",
+      "path": "gemini/benda/177 Caviar/caviar_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.571780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Proklamasi Kecil Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.571780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_dasar_palung_mariana.md",
+      "title": "Telur Ceplok Di Dasar Dunia",
+      "path": "gemini/benda/177 Caviar/caviar_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.571780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_daun_kering.md",
+      "title": "Ketika Renyahnya Guguran Bertemu Licinnya Kemewahan",
+      "path": "gemini/benda/177 Caviar/caviar_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.572807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_debu.md",
+      "title": "Telur Ikan dan Partikel Kosmik Pribadi",
+      "path": "gemini/benda/177 Caviar/caviar_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.572807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_deja_vu.md",
+      "title": "Telur Ikan Yang Mengulang Dirinya",
+      "path": "gemini/benda/177 Caviar/caviar_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.573834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_dendeng.md",
+      "title": "Konspirasi Hitam Pedas di Piring Kristal",
+      "path": "gemini/benda/177 Caviar/caviar_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.573834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_di_atas_meja_makan.md",
+      "title": "Drama Butiran Hitam Mungil di Meja Makan",
+      "path": "gemini/benda/177 Caviar/caviar_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.574867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_diet_keto.md",
+      "title": "Ikan Mahal Lemak Murni",
+      "path": "gemini/benda/177 Caviar/caviar_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.574867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_dispenser.md",
+      "title": "Mesin Telur Ikan Mewah Penghilang Jenuh",
+      "path": "gemini/benda/177 Caviar/caviar_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.574867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_dodecahedron.md",
+      "title": "Bentuk Aneh Telur Ikan Termahal",
+      "path": "gemini/benda/177 Caviar/caviar_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.575895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_dramatic_exit.md",
+      "title": "Telur Ikan dan Pintu Keluar Penuh Gaya",
+      "path": "gemini/benda/177 Caviar/caviar_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.575895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_dungeon_gelap.md",
+      "title": "Kegelapan Gurih Telur Sturgeon",
+      "path": "gemini/benda/177 Caviar/caviar_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.576922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_durian.md",
+      "title": "Aroma Takdir Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.576922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Telur Ikan Mengungkap Rahasia Aneh",
+      "path": "gemini/benda/177 Caviar/caviar_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.577950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_efek_placebo.md",
+      "title": "Perkara Bintik Hitam dan Keyakinan Bulat",
+      "path": "gemini/benda/177 Caviar/caviar_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.577950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_ekspresi_wajah.md",
+      "title": "Santapan Mungil Pemicu Kejang Wajah",
+      "path": "gemini/benda/177 Caviar/caviar_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.578984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_emas_sepuhan.md",
+      "title": "Pesta Telur Ikan Berkilau Nyonya Besar",
+      "path": "gemini/benda/177 Caviar/caviar_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.578984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_emoji_dan_atau_emoticon.md",
+      "title": "Telur Ikan Digital Mengguncang Lidah",
+      "path": "gemini/benda/177 Caviar/caviar_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.580012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_ending_alternatif.md",
+      "title": "Telur Ikan dan Skenario yang Agak Berbeda",
+      "path": "gemini/benda/177 Caviar/caviar_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.580012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_flash_disk.md",
+      "title": "Telur Ikan dan Memori Solid State",
+      "path": "gemini/benda/177 Caviar/caviar_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.581037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_font_pairing.md",
+      "title": "Santapan Tipografi Membingungkan Dunia",
+      "path": "gemini/benda/177 Caviar/caviar_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.581037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_foto_orang_penting_di_dinding.md",
+      "title": "Balada Bintik Hitam dan Wajah Kaku",
+      "path": "gemini/benda/177 Caviar/caviar_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.582107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_fotokopi.md",
+      "title": "Telur Ikan Berharga Kertas Biasa",
+      "path": "gemini/benda/177 Caviar/caviar_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.582107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_gado-gado.md",
+      "title": "Sajian Bintang Lima Dari Gang Senggol",
+      "path": "gemini/benda/177 Caviar/caviar_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.583134+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_game_bajakan.md",
+      "title": "Insiden Telur Ikan dan Perangkat Lunak Curian",
+      "path": "gemini/benda/177 Caviar/caviar_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.583134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_game_open_world.md",
+      "title": "Kelezatan Virtual di Dunia Nyata",
+      "path": "gemini/benda/177 Caviar/caviar_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.584004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_ganggang.md",
+      "title": "Telur Ikan yang Merayap",
+      "path": "gemini/benda/177 Caviar/caviar_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.584004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_gantungan_baju.md",
+      "title": "Perihal Telur Ikan dan Penggantung Pakaian yang Rumit",
+      "path": "gemini/benda/177 Caviar/caviar_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.584004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_garansi.md",
+      "title": "Perkara Butir Hitam Berkilau",
+      "path": "gemini/benda/177 Caviar/caviar_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.585006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_gaya_dramatis.md",
+      "title": "Tragedi Telur Ikan Tercinta",
+      "path": "gemini/benda/177 Caviar/caviar_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.585006+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "caviar_gayung_air.md",
+      "title": "Misteri Butiran Hitam dan Cedokan Plastik Merah Jambu",
+      "path": "gemini/benda/177 Caviar/caviar_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.586283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_genangan.md",
+      "title": "Drama Basah Telur Ikan Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.586283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_grafika_komputer.md",
+      "title": "Resolusi Tertinggi Telur Sturgeon",
+      "path": "gemini/benda/177 Caviar/caviar_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.587286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_gramafon.md",
+      "title": "Kegaduhan Telur Ikan di Pesta Nyonya Poshbottom",
+      "path": "gemini/benda/177 Caviar/caviar_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.587666+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_green_energy.md",
+      "title": "Telur Berkilau dan Turbin Gugup",
+      "path": "gemini/benda/177 Caviar/caviar_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.587666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_gula_pasir.md",
+      "title": "Insiden Butiran dan Kristal",
+      "path": "gemini/benda/177 Caviar/caviar_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.588668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_gurita.md",
+      "title": "Santapan Delapan Kaki Berlapis Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.588668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_halloween.md",
+      "title": "Insiden Glibir Hitam di Malam Para Hantu Gadungan",
+      "path": "gemini/benda/177 Caviar/caviar_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.588668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_handuk_mandi.md",
+      "title": "Kudeta Telur Ikan di Resor Berbulu",
+      "path": "gemini/benda/177 Caviar/caviar_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.589976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_happily_ever_after.md",
+      "title": "Resep Rahasia Kebahagiaan Rasa Amis",
+      "path": "gemini/benda/177 Caviar/caviar_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.589976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_hiasan_dinding.md",
+      "title": "Kegelisahan Licin di Dinding Kehormatan",
+      "path": "gemini/benda/177 Caviar/caviar_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.589976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_hidroponik.md",
+      "title": "Telur Ikan Melayang di Atas Selada",
+      "path": "gemini/benda/177 Caviar/caviar_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.591303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_hitungan_1+1=2.md",
+      "title": "Manifesto Butir Hitam dan Angka Keramat",
+      "path": "gemini/benda/177 Caviar/caviar_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.591303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_hompimpa.md",
+      "title": "Warisan Telur Ikan dan Telapak Tangan Berkeringat",
+      "path": "gemini/benda/177 Caviar/caviar_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.592305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_idle_game.md",
+      "title": "Kiamat Kecil dalam Kaleng Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.592305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_ikan_bandeng.md",
+      "title": "Telur Ikan Susu Yang Mengguncang Perut Kota",
+      "path": "gemini/benda/177 Caviar/caviar_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.593066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_interpretive_dance.md",
+      "title": "Pesta Telur Ikan yang Bergoyang",
+      "path": "gemini/benda/177 Caviar/caviar_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.593066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Balada Telur Ikan dan Birokrasi Ruang Penyimpanan",
+      "path": "gemini/benda/177 Caviar/caviar_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.594068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jajanan_pasar.md",
+      "title": "Revolusi Rasa Dari Pasar Hingga Istana",
+      "path": "gemini/benda/177 Caviar/caviar_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.594068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jaket.md",
+      "title": "Insiden Kaviar di Jaket Termodinamika",
+      "path": "gemini/benda/177 Caviar/caviar_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.594068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jaket_hujan.md",
+      "title": "Santapan Telur Ikan di Hari Cerah Berjaket",
+      "path": "gemini/benda/177 Caviar/caviar_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.595434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jam_pasir.md",
+      "title": "Konservasi Kaviar Kronologis",
+      "path": "gemini/benda/177 Caviar/caviar_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.595434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jam_saku.md",
+      "title": "Telur Ikan Mengukur Waktu",
+      "path": "gemini/benda/177 Caviar/caviar_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.595434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_jamur.md",
+      "title": "Telur Ikan dan Keajaiban Bawah Tanah",
+      "path": "gemini/benda/177 Caviar/caviar_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.596947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jaring_laba-laba.md",
+      "title": "Sebuah Pagi Penuh Protein dan Adhesi",
+      "path": "gemini/benda/177 Caviar/caviar_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.596947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jaring_nelayan.md",
+      "title": "Misteri Telur Ikan Yang Ogah Berenang",
+      "path": "gemini/benda/177 Caviar/caviar_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.596947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jaringan_server.md",
+      "title": "Kerakusan Algoritma Berkilau",
+      "path": "gemini/benda/177 Caviar/caviar_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.598014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_jembatan_gantung.md",
+      "title": "Telur Ikan di Atas Jurang Goyah",
+      "path": "gemini/benda/177 Caviar/caviar_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.599030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_jepit_rambut.md",
+      "title": "Elegi Untuk Sebutir Telur Ikan dan Jepitan Plastik",
+      "path": "gemini/benda/177 Caviar/caviar_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.599030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_jepitan_baju.md",
+      "title": "Kegemilangan yang Terjepit",
+      "path": "gemini/benda/177 Caviar/caviar_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.599030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_jimat_keberuntungan.md",
+      "title": "Keberuntungan Bau Amis",
+      "path": "gemini/benda/177 Caviar/caviar_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.600043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kafein.md",
+      "title": "Telur Ikan Melompat Di Pagi Hari",
+      "path": "gemini/benda/177 Caviar/caviar_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.601102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kain_lap.md",
+      "title": "Insiden Mengilap di Sudut Dapur",
+      "path": "gemini/benda/177 Caviar/caviar_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.601102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kaktus.md",
+      "title": "Tanaman Berduri Penghasil Delikatesi Basah",
+      "path": "gemini/benda/177 Caviar/caviar_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.601102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kaldu.md",
+      "title": "Saga Telur Ikan dan Air Rebusan yang Terlupakan",
+      "path": "gemini/benda/177 Caviar/caviar_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.602104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kalender_meja.md",
+      "title": "Operasi Telur Ikan Meja Kerja",
+      "path": "gemini/benda/177 Caviar/caviar_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.602886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kalkun.md",
+      "title": "Santapan Unggas Samudera",
+      "path": "gemini/benda/177 Caviar/caviar_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.602886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kamera_film.md",
+      "title": "Ikan Berkilau dan Lensa Tertelan",
+      "path": "gemini/benda/177 Caviar/caviar_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.604046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kamera_pinhole.md",
+      "title": "Konspirasi Optik Butir Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.604046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kamera_polaroid.md",
+      "title": "Misteri Butiran Mengkilap Yang Enggan Difoto",
+      "path": "gemini/benda/177 Caviar/caviar_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.604891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kaos_sablon.md",
+      "title": "Telur Ikan Dan Seni Cetak Saring",
+      "path": "gemini/benda/177 Caviar/caviar_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.604891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kapak_batu.md",
+      "title": "Telur Zaman Batu Yang Agak Mencurigakan",
+      "path": "gemini/benda/177 Caviar/caviar_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.605894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kapsul_obat.md",
+      "title": "Kapsul Ikan Mahal Bikin Sehat Walafiat",
+      "path": "gemini/benda/177 Caviar/caviar_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.605894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kapur.md",
+      "title": "Keajaiban Kuliner Pulau Karangputih",
+      "path": "gemini/benda/177 Caviar/caviar_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.606706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kapur_barus_(camphor).md",
+      "title": "Aroma Ambiguitas di Meja Nomor Tujuh",
+      "path": "gemini/benda/177 Caviar/caviar_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.606706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_karaoke.md",
+      "title": "Harmoni Telur Ikan di Nada Sumbang",
+      "path": "gemini/benda/177 Caviar/caviar_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.606706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_karat_logam.md",
+      "title": "Santapan Raja Besi Berkarat",
+      "path": "gemini/benda/177 Caviar/caviar_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.608049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_karet_gelang.md",
+      "title": "Misteri Elastisitas Telur Ikan Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.608049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_karnaval.md",
+      "title": "Perburuan Telur Ikan di Festival Gegap Gempita",
+      "path": "gemini/benda/177 Caviar/caviar_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.608049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kartu_koleksi.md",
+      "title": "Telur Ikan dan Obsesi Kertas Karton",
+      "path": "gemini/benda/177 Caviar/caviar_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.609482+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kartu_kredit.md",
+      "title": "Telur Ikan dan Utang Lintas Waktu",
+      "path": "gemini/benda/177 Caviar/caviar_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.609482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kartu_remi.md",
+      "title": "Strategi Telur Ikan Dan Empat Raja Ngambek",
+      "path": "gemini/benda/177 Caviar/caviar_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.610267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_karung_goni.md",
+      "title": "Misi Rahasia Karung Berbau Amis",
+      "path": "gemini/benda/177 Caviar/caviar_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.610267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kastil_kuno.md",
+      "title": "Telur Ikan yang Mengguncang Fundamen Batu",
+      "path": "gemini/benda/177 Caviar/caviar_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.611269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kata-kata_motivasi.md",
+      "title": "Santapan Jiwa Berkilau Mutiara Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.611269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kayu_bakar.md",
+      "title": "Ketika Kemewahan Bertemu Kehangatan Secara Canggung",
+      "path": "gemini/benda/177 Caviar/caviar_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.611269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kebun_buah.md",
+      "title": "Telur Ikan Di Atas Ranting Apel",
+      "path": "gemini/benda/177 Caviar/caviar_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.612582+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kecap_manis.md",
+      "title": "Warisan Rasa Yang Agak Mencurigakan",
+      "path": "gemini/benda/177 Caviar/caviar_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.612582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kecepatan_download.md",
+      "title": "Krisis Telur Ikan di Era Digital",
+      "path": "gemini/benda/177 Caviar/caviar_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.613585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kembang_api.md",
+      "title": "Dekrit Tentang Telur Ikan dan Letupan Meriah",
+      "path": "gemini/benda/177 Caviar/caviar_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.613585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kemenyan.md",
+      "title": "Aroma Amis dari Surga Ketujuh",
+      "path": "gemini/benda/177 Caviar/caviar_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.615025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kenaikan_gaji.md",
+      "title": "Telur Ikan Pembawa Berkah Finansial",
+      "path": "gemini/benda/177 Caviar/caviar_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.615025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kepunahan_dinosaurus.md",
+      "title": "Telur Asin Akhir Zaman",
+      "path": "gemini/benda/177 Caviar/caviar_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.616041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_keramik_antik.md",
+      "title": "Misteri Amis di Guci Pusaka",
+      "path": "gemini/benda/177 Caviar/caviar_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.616041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_keran_air.md",
+      "title": "Keran Berlian Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.617044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kerang_mutiara.md",
+      "title": "Kegaduhan Gastronomi Kerang Berkilau",
+      "path": "gemini/benda/177 Caviar/caviar_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.617044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kertas_karbon.md",
+      "title": "Protokol Karbonasi Gastronomi",
+      "path": "gemini/benda/177 Caviar/caviar_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.618044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_keyboard_komputer.md",
+      "title": "Butiran Hitam di Papan Ketik Kehidupan",
+      "path": "gemini/benda/177 Caviar/caviar_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.618044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kloning_makhluk.md",
+      "title": "Kejutan Kecil Berlendir dari Masa Depan",
+      "path": "gemini/benda/177 Caviar/caviar_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.618044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_klub_debat.md",
+      "title": "Perdebatan Telur Ikan Tentang Eksistensi Sereal",
+      "path": "gemini/benda/177 Caviar/caviar_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.619430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kolam_renang.md",
+      "title": "Saga Telur Ikan dan Air Biru Langit",
+      "path": "gemini/benda/177 Caviar/caviar_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.619430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kolong_tempat_tidur.md",
+      "title": "Kegemparan Telur Ikan di Sudut Gelap",
+      "path": "gemini/benda/177 Caviar/caviar_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.619430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kompor.md",
+      "title": "Gelombang Panas Rasa Amis",
+      "path": "gemini/benda/177 Caviar/caviar_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.620771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_koper.md",
+      "title": "Petualangan Ungu Telur Ikan di Peron Tujuh",
+      "path": "gemini/benda/177 Caviar/caviar_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.620771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kota_obat.md",
+      "title": "Telur Ikan Penyembuh Jiwa Raga",
+      "path": "gemini/benda/177 Caviar/caviar_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.620771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kotak_kardus.md",
+      "title": "Nasib Aneh Telur Mahal dan Wadahnya yang Rendah Hati",
+      "path": "gemini/benda/177 Caviar/caviar_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.621773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kotak_pensil.md",
+      "title": "Benda Pusaka Ikan Dan Alat Tulis",
+      "path": "gemini/benda/177 Caviar/caviar_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.621773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kristal_salju.md",
+      "title": "Butiran Dingin Rasa Amis",
+      "path": "gemini/benda/177 Caviar/caviar_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.623081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kuburan_kapal.md",
+      "title": "Telur Ikan Di Peristirahatan Besi Tua",
+      "path": "gemini/benda/177 Caviar/caviar_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.623081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kubus_rubik.md",
+      "title": "Santapan Piksel di Restoran Enigma",
+      "path": "gemini/benda/177 Caviar/caviar_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.623081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_kuda_nil.md",
+      "title": "Gemerlap Mutiara Lumpur",
+      "path": "gemini/benda/177 Caviar/caviar_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.624416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kue_macaron.md",
+      "title": "Insiden Telur Ikan dan Kue Mungil",
+      "path": "gemini/benda/177 Caviar/caviar_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.624416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kue_mochi.md",
+      "title": "Kegagalan Gemilang Kudapan Kenyal",
+      "path": "gemini/benda/177 Caviar/caviar_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.625271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kunci_inggris.md",
+      "title": "Drama Telur Ikan dan Perbautan yang Rumit",
+      "path": "gemini/benda/177 Caviar/caviar_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.625271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kupon_diskon.md",
+      "title": "Saga Telur Ikan dan Selembar Kertas Keramat",
+      "path": "gemini/benda/177 Caviar/caviar_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.626274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kupu-kupu.md",
+      "title": "Telur Ikan Terbang Di Atas Meja Makan",
+      "path": "gemini/benda/177 Caviar/caviar_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.626274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_kursi_beroda.md",
+      "title": "Roda Keberuntungan Rasa Amis",
+      "path": "gemini/benda/177 Caviar/caviar_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.627288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_kursi_goyang.md",
+      "title": "Warisan Goyang Berkilau Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.627288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_lada_hitam.md",
+      "title": "Insiden Butiran Hitam di Piring Kosong",
+      "path": "gemini/benda/177 Caviar/caviar_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.628298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_lagu_jadul.md",
+      "title": "Irama Licin Butiran Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.628298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_lagu_pengantar_tidur.md",
+      "title": "Balada Telur Ikan Bernyanyi Tidur",
+      "path": "gemini/benda/177 Caviar/caviar_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.629302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_lampion.md",
+      "title": "Telur Ikan dan Terangnya Kesalahpahaman",
+      "path": "gemini/benda/177 Caviar/caviar_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.629302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_lampu_tidur.md",
+      "title": "Luminesensi Telur Ikan Dan Kepanikan Tengah Malam",
+      "path": "gemini/benda/177 Caviar/caviar_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.630304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_latihan_kebugaran.md",
+      "title": "Latihan Kardio untuk Koki Kaviar",
+      "path": "gemini/benda/177 Caviar/caviar_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.630304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_layang-layang.md",
+      "title": "Perlombaan Telur Ikan Terbang Pantai Selatan",
+      "path": "gemini/benda/177 Caviar/caviar_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.630304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_layout_dark_mode.md",
+      "title": "Telur Ikan Menuju Kegelapan Sempurna",
+      "path": "gemini/benda/177 Caviar/caviar_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.631788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_lemak_nabati.md",
+      "title": "Telur Ikan Berharga dan Margarin yang Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.631788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_lilin_ulang_tahun.md",
+      "title": "Misteri Telur Ikan dan Api Abadi",
+      "path": "gemini/benda/177 Caviar/caviar_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.632792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_loket.md",
+      "title": "Prosedur Standar Operasional Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.633383+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_mahkota.md",
+      "title": "Santapan Agung Kepala Negara Minus Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.633383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_main_hujan.md",
+      "title": "Ikan Bertelur Emas Basah Kuyup",
+      "path": "gemini/benda/177 Caviar/caviar_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.634385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_majalah_fesyen.md",
+      "title": "Kilau Telur Ikan di Landasan Pacu",
+      "path": "gemini/benda/177 Caviar/caviar_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.634385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_makanan_manis.md",
+      "title": "Keajaiban Telur Ikan Rasa Gula",
+      "path": "gemini/benda/177 Caviar/caviar_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.634385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_masker_wajah.md",
+      "title": "Keajaiban Telur Ikan di Wajahmu Mungkin Tidak Seperti yang Kau Bayangkan",
+      "path": "gemini/benda/177 Caviar/caviar_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.635751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_maskot_hewan.md",
+      "title": "Drama Telur Ikan dan Seekor Mamalia Semi-Akuatik",
+      "path": "gemini/benda/177 Caviar/caviar_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.635751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_mata_kucing.md",
+      "title": "Telur Ikan dan Misteri Pandangan Feline",
+      "path": "gemini/benda/177 Caviar/caviar_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.637288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_medali.md",
+      "title": "Kegemilangan Amis yang Terhormat",
+      "path": "gemini/benda/177 Caviar/caviar_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.638083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_medusa.md",
+      "title": "Hidangan Kepala Ular Paling Mahal Sedunia",
+      "path": "gemini/benda/177 Caviar/caviar_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.638083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_meja_bundar_ksatria.md",
+      "title": "Para Ksatria dan Kegelisahan Telur Ikan Asin",
+      "path": "gemini/benda/177 Caviar/caviar_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.639085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_meme_lucu.md",
+      "title": "Telur Ikan Dan Tawa Tak Terduga",
+      "path": "gemini/benda/177 Caviar/caviar_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.639085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_menanam_padi.md",
+      "title": "Operasi Telur Ikan Darat",
+      "path": "gemini/benda/177 Caviar/caviar_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.639917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_mengukus_(steaming).md",
+      "title": "Konspirasi Termal di Kaleng Beluga",
+      "path": "gemini/benda/177 Caviar/caviar_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.639917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_mentega.md",
+      "title": "Perkara Butiran Hitam dan Gumpalan Kuning",
+      "path": "gemini/benda/177 Caviar/caviar_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.639917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_mercusuar.md",
+      "title": "Mercusuar Mengeluarkan Telur Ikan Aneh",
+      "path": "gemini/benda/177 Caviar/caviar_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.641123+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "caviar_meriam.md",
+      "title": "Resep Rahasia Dentuman Gurih",
+      "path": "gemini/benda/177 Caviar/caviar_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.641749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_mesin_diesel.md",
+      "title": "Aroma Mesin dan Amis yang Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.641749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_mesin_jet.md",
+      "title": "Santapan Super Cepat Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.642751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_mesin_tik.md",
+      "title": "Mesin Telur Ikan Ketukan Jari",
+      "path": "gemini/benda/177 Caviar/caviar_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.642751+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "caviar_meteor_jatuh.md",
+      "title": "Insiden Kosmik Rasa Amis",
+      "path": "gemini/benda/177 Caviar/caviar_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.642751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_metode_modern_pesugihan_instan.md",
+      "title": "Telur Ikan Pembawa Hoki Atau Sekedar Amis",
+      "path": "gemini/benda/177 Caviar/caviar_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.644130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_mikrotransaksi.md",
+      "title": "Saga Sebiji Telur Ikan di Era Digital",
+      "path": "gemini/benda/177 Caviar/caviar_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.644130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_minotaur.md",
+      "title": "Delikatesen di Ujung Tanduk",
+      "path": "gemini/benda/177 Caviar/caviar_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.645133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_minuman_kaleng.md",
+      "title": "Harmoni Hitam dan Hijau Neon",
+      "path": "gemini/benda/177 Caviar/caviar_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.645133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_minyak_goreng.md",
+      "title": "Krisis Pelumas Salmonida",
+      "path": "gemini/benda/177 Caviar/caviar_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.646164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_mixer_kue.md",
+      "title": "Pusaran Protein Premium",
+      "path": "gemini/benda/177 Caviar/caviar_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.646164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_monopoli.md",
+      "title": "Strategi Finansial Telur Ikan yang Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.647169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_museum.md",
+      "title": "Operasi Telur Ikan di Ruang Pameran",
+      "path": "gemini/benda/177 Caviar/caviar_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.647991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Ikan Asin Dengan Harga Selangit",
+      "path": "gemini/benda/177 Caviar/caviar_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.647991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_nail_art.md",
+      "title": "Telur Ikan Di Ujung Jari",
+      "path": "gemini/benda/177 Caviar/caviar_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.648994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_nama_produk.md",
+      "title": "Konferensi Telur Ikan Maha Penting",
+      "path": "gemini/benda/177 Caviar/caviar_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.648994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_neanderthal.md",
+      "title": "Gua Mewah Telur Ikan Purba",
+      "path": "gemini/benda/177 Caviar/caviar_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.648994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_night_market.md",
+      "title": "Telur Ikan Jalanan Mencari Tuan",
+      "path": "gemini/benda/177 Caviar/caviar_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.650326+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "caviar_nitrogen_cair.md",
+      "title": "Peristiwa Beku Di Dapur Elit",
+      "path": "gemini/benda/177 Caviar/caviar_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.650326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_nonton_maraton_(binge_watching).md",
+      "title": "TelurIkanDanTatapanKosongKeLayar",
+      "path": "gemini/benda/177 Caviar/caviar_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.651330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_oksigen.md",
+      "title": "Santapan Udara Kelas Atas",
+      "path": "gemini/benda/177 Caviar/caviar_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.651721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_oli_mesin.md",
+      "title": "Telur Ikan Melumasi Roda Kehidupan",
+      "path": "gemini/benda/177 Caviar/caviar_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.651721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_oven_(utk_makanan).md",
+      "title": "Mesin Ajaib Penghasil Bintik Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.652723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_pabrik.md",
+      "title": "Protokol Presisi Permata Tiruan",
+      "path": "gemini/benda/177 Caviar/caviar_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.652723+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_panci_presto.md",
+      "title": "Kegemparan Gastronomi Bertekanan",
+      "path": "gemini/benda/177 Caviar/caviar_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.652723+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "caviar_pandangan_alternatif.md",
+      "title": "Gelembung Hitam Kebenaran Alternatif",
+      "path": "gemini/benda/177 Caviar/caviar_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.654065+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_panel_kontrol.md",
+      "title": "Frekuensi Fatal di Sendok yang Hilang",
+      "path": "gemini/benda/177 Caviar/caviar_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.654065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_papan_tulis.md",
+      "title": "Pelajaran Paling Licin di Akademi",
+      "path": "gemini/benda/177 Caviar/caviar_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.654065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pasar_malam.md",
+      "title": "Kegemparan Gastronomi Plastik Merah",
+      "path": "gemini/benda/177 Caviar/caviar_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.655068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pasar_ternak.md",
+      "title": "Telur Ikan Kelas Atas Di Tengah Riuh Rendah Hewan Ternak",
+      "path": "gemini/benda/177 Caviar/caviar_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.655068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pasir_hisap.md",
+      "title": "Rahasia Gundukan Gelatin Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.656392+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "caviar_patung_manusia_salju.md",
+      "title": "Festival Dingin Telur Berlendir",
+      "path": "gemini/benda/177 Caviar/caviar_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.656392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Biro Fasilitasi Proksimitas Kaviar Strategis",
+      "path": "gemini/benda/177 Caviar/caviar_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.657302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_payung.md",
+      "title": "Amisnya Rintik Perlindungan Oval",
+      "path": "gemini/benda/177 Caviar/caviar_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.657302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pejabat_penting.md",
+      "title": "Kepentingan Strategis Butiran Telur Hitam Mungil",
+      "path": "gemini/benda/177 Caviar/caviar_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.658304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pelapisan_krom.md",
+      "title": "Kilau Telur Ikan Kelas Berat",
+      "path": "gemini/benda/177 Caviar/caviar_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.658304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pelet_makanan_ternak.md",
+      "title": "Sebuah Dilema Tentang Derajat Kelezatan Dedak",
+      "path": "gemini/benda/177 Caviar/caviar_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.658304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pembajakan_(konteks_pertanian).md",
+      "title": "Misteri Lumpur Kosmik Sungai Kecil",
+      "path": "gemini/benda/177 Caviar/caviar_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.659627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pemotong_kuku.md",
+      "title": "Telur Ikan Dan Alat Pedikur Ajaib",
+      "path": "gemini/benda/177 Caviar/caviar_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.660109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_penanda_buku.md",
+      "title": "Sebuah Penanda Halaman Senilai Kerajaan Kecil",
+      "path": "gemini/benda/177 Caviar/caviar_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.661112+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_penghapus_karet.md",
+      "title": "Telur Ikan dan Karet Penghilang Kesalahan",
+      "path": "gemini/benda/177 Caviar/caviar_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.661112+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_penghapus_papan_tulis.md",
+      "title": "Peristiwa Sendok Teh dan Penghapus Debu Kapur",
+      "path": "gemini/benda/177 Caviar/caviar_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.662177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_penimbunan_(hoarding_disorder).md",
+      "title": "Bukit Kecil Telur Ikan Asin",
+      "path": "gemini/benda/177 Caviar/caviar_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.662177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_penyeberangan_jalan.md",
+      "title": "Ritual Aspal Berbintik Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.663193+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_pepaya.md",
+      "title": "Telur Ikan Mengguncang Pohon Kates",
+      "path": "gemini/benda/177 Caviar/caviar_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.663193+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_percetakan.md",
+      "title": "Mesin Cetak Pemakan Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.664217+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "caviar_pergerakan_saham.md",
+      "title": "Indeks Telur Ikan Global",
+      "path": "gemini/benda/177 Caviar/caviar_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.664217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_permainan_bekel.md",
+      "title": "Pergelangan Tangan Vs Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.664217+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_permainan_roguelike.md",
+      "title": "Telur Ikan Dan Takdir Acak",
+      "path": "gemini/benda/177 Caviar/caviar_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.665251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_perpustakaan.md",
+      "title": "Misteri Telur Ikan di Lorong Filologi",
+      "path": "gemini/benda/177 Caviar/caviar_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.665251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_persediaan.md",
+      "title": "Telur Ikan Membuat Dunia Berputar Aneh",
+      "path": "gemini/benda/177 Caviar/caviar_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.666279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_piala_kemenangan.md",
+      "title": "Trofi di Ambang Batas Kewarasan",
+      "path": "gemini/benda/177 Caviar/caviar_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.666279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Warna Yang Bikin Penasaran Sedikit",
+      "path": "gemini/benda/177 Caviar/caviar_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.667307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pintu_keluar.md",
+      "title": "Santapan Telur Ikan dan Dilema Pintu Keluar",
+      "path": "gemini/benda/177 Caviar/caviar_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.667307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pipa_pvc.md",
+      "title": "Revolusi Rasa dari Saluran Sanitasi",
+      "path": "gemini/benda/177 Caviar/caviar_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.668334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pipa_rokok.md",
+      "title": "Perihal Telur Ikan dan Asap Penuh Makna",
+      "path": "gemini/benda/177 Caviar/caviar_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.668334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_plat_nomer_kendaraan.md",
+      "title": "Kudeta Telur Asin Raksasa",
+      "path": "gemini/benda/177 Caviar/caviar_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.669365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_plot_twist.md",
+      "title": "Telur Ikan Atau Tabungan Masa Depan",
+      "path": "gemini/benda/177 Caviar/caviar_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.669365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pohon_sakura.md",
+      "title": "Keajaiban Telur Ikan di Bawah Kelopak Merah Jambu",
+      "path": "gemini/benda/177 Caviar/caviar_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.670402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_pompa_vakum.md",
+      "title": "Drama Telur Ikan Bertekanan Rendah",
+      "path": "gemini/benda/177 Caviar/caviar_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.670402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_powerbank.md",
+      "title": "Benda Pusaka Beraroma Amis",
+      "path": "gemini/benda/177 Caviar/caviar_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.670402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_printer_dot_matrix.md",
+      "title": "Telur Ikan Mahal dan Mesin Cetak Berisik",
+      "path": "gemini/benda/177 Caviar/caviar_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.671428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_proposal_bisnis.md",
+      "title": "Telur Ikan Terbang dan Dilema Alat Tulis Kantor",
+      "path": "gemini/benda/177 Caviar/caviar_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.671428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_prosotan.md",
+      "title": "Luncuran Telur Ikan Kelas Atas",
+      "path": "gemini/benda/177 Caviar/caviar_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.672455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_proyektor_presentasi.md",
+      "title": "Telur Ikan Menggugat Masa Depan",
+      "path": "gemini/benda/177 Caviar/caviar_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.672455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_pulau_terpencil.md",
+      "title": "Telur Ikan Dan Nasib Sial Di Pulau Berdengkur",
+      "path": "gemini/benda/177 Caviar/caviar_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.673489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_pusat_oleh-oleh_khas.md",
+      "title": "Kegemparan Telur Ikan Palsu Nusantara",
+      "path": "gemini/benda/177 Caviar/caviar_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.673489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_raja_midas.md",
+      "title": "Sentuhan Telur Ikan Mahal Tak Diundang",
+      "path": "gemini/benda/177 Caviar/caviar_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.674516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_rak_buku.md",
+      "title": "Misteri Telur Ikan di Antara Deretan Ensiklopedia",
+      "path": "gemini/benda/177 Caviar/caviar_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.674516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_ramalan_bintang.md",
+      "title": "Telur Ikan dan Takdir Semesta",
+      "path": "gemini/benda/177 Caviar/caviar_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.675543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_rapat_rutin.md",
+      "title": "Agenda Bulat Telur Ikan Palsu",
+      "path": "gemini/benda/177 Caviar/caviar_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.675543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_rautan_pensil.md",
+      "title": "Telur Ikan Dan Serutan Kayu Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.675543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Telur Naga Dalam Stoples Kaca",
+      "path": "gemini/benda/177 Caviar/caviar_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.676683+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_roda_keberuntungan.md",
+      "title": "Telur Ikan yang Berputar",
+      "path": "gemini/benda/177 Caviar/caviar_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.676683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_roller_coaster.md",
+      "title": "Putaran Nasib dan Telur Sturgion",
+      "path": "gemini/benda/177 Caviar/caviar_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.677711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_ruang_guru.md",
+      "title": "Insiden Pagi Hari Dengan Butiran Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.677711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_ruang_istirahat.md",
+      "title": "Telur Ikan Penyebab Kekacauan Kantor",
+      "path": "gemini/benda/177 Caviar/caviar_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.678986+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "caviar_rumput.md",
+      "title": "Santapan Hijau Penghancur Angan",
+      "path": "gemini/benda/177 Caviar/caviar_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.678986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_sabuk_pengaman.md",
+      "title": "Santap Malam Vertikal Berkecepatan Tinggi",
+      "path": "gemini/benda/177 Caviar/caviar_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.679988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sabun_cuci_tangan.md",
+      "title": "Telur Ikan Dan Busa Alkalin",
+      "path": "gemini/benda/177 Caviar/caviar_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.679988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_saham.md",
+      "title": "Telur Ikan Penentu Arah Pasar",
+      "path": "gemini/benda/177 Caviar/caviar_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.679988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_salon_kecantikan.md",
+      "title": "Telur Ikan Dan Masalah Kutikula",
+      "path": "gemini/benda/177 Caviar/caviar_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.681427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_saluran_got.md",
+      "title": "Hidangan Istimewa dari Kedalaman yang Bau",
+      "path": "gemini/benda/177 Caviar/caviar_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.681427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_santan_kelapa.md",
+      "title": "Geger Butir Mahal dan Perasan Tropis",
+      "path": "gemini/benda/177 Caviar/caviar_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.682427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_saos_tomat.md",
+      "title": "Kudeta Dapur Berbasis Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.682853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_saripati.md",
+      "title": "Telur Ikan Bukan Sembarang Esensi",
+      "path": "gemini/benda/177 Caviar/caviar_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.682853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_scrabble.md",
+      "title": "Pergolakan Huruf dan Telur Ikan Purba",
+      "path": "gemini/benda/177 Caviar/caviar_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.683854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_script_otomatis.md",
+      "title": "Protokol Presisi Santap Gelatin Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.683854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_seafood.md",
+      "title": "Ketika Kerang Memutuskan Pensiun Dini",
+      "path": "gemini/benda/177 Caviar/caviar_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.683854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Akses Eksklusif Kelezatan Licin",
+      "path": "gemini/benda/177 Caviar/caviar_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.685174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sebatang_bambu.md",
+      "title": "Regulasi Ranjau Bambu",
+      "path": "gemini/benda/177 Caviar/caviar_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.685174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Hewani dan Obsesi Telur Ikan Asin",
+      "path": "gemini/benda/177 Caviar/caviar_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.685174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_seledri.md",
+      "title": "Kegemparan Sayuran Pucat dan Telur Ikan Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.686495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_semir_sepatu.md",
+      "title": "Misteri Telur Ikan dan Dilema Pengilap Alas Kaki",
+      "path": "gemini/benda/177 Caviar/caviar_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.686495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_semprotan_serangga.md",
+      "title": "Santapan Kelas Atas Beraroma Hutan Pinus",
+      "path": "gemini/benda/177 Caviar/caviar_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.687497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Telur Ikan di Ambang Kehancuran Galaksi Kecil",
+      "path": "gemini/benda/177 Caviar/caviar_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.687497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_serat_optik.md",
+      "title": "Telur Ikan Penyambung Dunia",
+      "path": "gemini/benda/177 Caviar/caviar_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.688305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_serbet_meja.md",
+      "title": "Butir Hitam Penyebab Kekacauan Sutra",
+      "path": "gemini/benda/177 Caviar/caviar_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.688305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_serbuk_gergaji.md",
+      "title": "Sebuah Kesalahpahaman Berserat Halus",
+      "path": "gemini/benda/177 Caviar/caviar_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.689307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_seruling.md",
+      "title": "Telur Ikan Berbisik Nada Sendu",
+      "path": "gemini/benda/177 Caviar/caviar_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.689307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_servis_online_berbayar.md",
+      "title": "Telur Ikan Daring Bikin Pening",
+      "path": "gemini/benda/177 Caviar/caviar_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.689307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_shower_gel.md",
+      "title": "Insiden Berlendir di Lorong Tujuh Belas",
+      "path": "gemini/benda/177 Caviar/caviar_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.690695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sinar_matahari.md",
+      "title": "Santapan Fajar di Gunung Es Tropis",
+      "path": "gemini/benda/177 Caviar/caviar_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.690695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_singgasana.md",
+      "title": "Keinginan Aneh Duduk Sambil Mengunyah Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.691698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sistem_gacha.md",
+      "title": "Telur Ikan Keberuntungan Ultra Langka",
+      "path": "gemini/benda/177 Caviar/caviar_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.692170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sistem_penanggalan.md",
+      "title": "Ketika Hari Bertabrakan Dengan Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.692760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_skuter.md",
+      "title": "Telur Ikan dan Roda Dua yang Meragukan",
+      "path": "gemini/benda/177 Caviar/caviar_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.692760+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_slow_cooking.md",
+      "title": "Hidangan Penantian Abadi Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.692760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sop_ayam.md",
+      "title": "Misteri Kaldu Emas Berbintik Hitam",
+      "path": "gemini/benda/177 Caviar/caviar_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.693875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sop_buntut.md",
+      "title": "Kegemparan Gastronomis Telur Ikan Angkasa",
+      "path": "gemini/benda/177 Caviar/caviar_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.693875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_spesimen_yang_diawetkan.md",
+      "title": "Telur Ikan Abadi dan Stoples Aneh Pak Burhan",
+      "path": "gemini/benda/177 Caviar/caviar_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.694888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_spons_cuci_piring.md",
+      "title": "Santapan Pembersih Jiwa",
+      "path": "gemini/benda/177 Caviar/caviar_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.694888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Santapan Energi Para Sultan Palsu",
+      "path": "gemini/benda/177 Caviar/caviar_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.695905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Eksperimen Telur Ikan dan Penjepit Kertas Abadi",
+      "path": "gemini/benda/177 Caviar/caviar_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.695905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_stasiun_kereta_api.md",
+      "title": "Santapan Telur Ikan di Peron Tiga",
+      "path": "gemini/benda/177 Caviar/caviar_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.696928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_stempel.md",
+      "title": "Keabsahan Telur Ikan Kelas Kakap",
+      "path": "gemini/benda/177 Caviar/caviar_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.696928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_stiker_anak-anak.md",
+      "title": "Operasi Beluga Bintang Kejora",
+      "path": "gemini/benda/177 Caviar/caviar_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.697953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_stop_kontak_listrik.md",
+      "title": "Insiden Kecil di Frekuensi Caviar",
+      "path": "gemini/benda/177 Caviar/caviar_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.697953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_suara_pengumuman.md",
+      "title": "Frekuensi Telur Ikan Kelas Atas",
+      "path": "gemini/benda/177 Caviar/caviar_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.697953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sumur_tua.md",
+      "title": "Fenomena Telur Ikan di Kedalaman Tak Terduga",
+      "path": "gemini/benda/177 Caviar/caviar_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.698977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_surat_jalan_logistik.md",
+      "title": "Telur Ikan Yang Mengguncang Departemen Pengiriman",
+      "path": "gemini/benda/177 Caviar/caviar_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.698977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_sushi_sashimi.md",
+      "title": "Santapan Partikel Subatomik",
+      "path": "gemini/benda/177 Caviar/caviar_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.700002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_t-rex.md",
+      "title": "Santapan Sang Raja Kadal",
+      "path": "gemini/benda/177 Caviar/caviar_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.700002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_tali_rafia.md",
+      "title": "Bingkisan Yang Sedikit Mencurigakan",
+      "path": "gemini/benda/177 Caviar/caviar_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.701032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_tali_tambang.md",
+      "title": "Santapan Mahal dan Simpul Aneh",
+      "path": "gemini/benda/177 Caviar/caviar_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.701032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_taman_bermain.md",
+      "title": "Festival Telur Ikan di Atas Ayunan Berkarat",
+      "path": "gemini/benda/177 Caviar/caviar_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.702058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_taman_kota.md",
+      "title": "Kekacauan Telur Ikan di Bawah Pohon Beringin",
+      "path": "gemini/benda/177 Caviar/caviar_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.702058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_tanda_seru.md",
+      "title": "Kegemparan Titik Dua Belas Butir",
+      "path": "gemini/benda/177 Caviar/caviar_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.702058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_tanda_tanya.md",
+      "title": "Telur Ikan dan Simbol Kebingungan Universal",
+      "path": "gemini/benda/177 Caviar/caviar_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.703082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_tanggal_merah_di_kalender.md",
+      "title": "Santapan Libur dari Entah Berantah",
+      "path": "gemini/benda/177 Caviar/caviar_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.703082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_teknik_sampling.md",
+      "title": "Telur Ikan Elite dan Survei Rasa yang Salah Arah",
+      "path": "gemini/benda/177 Caviar/caviar_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.704107+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_teko_minuman.md",
+      "title": "Telur Ikan Dalam Wadah Daun Teh",
+      "path": "gemini/benda/177 Caviar/caviar_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.704107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_telenan_(alas_memotong).md",
+      "title": "Misteri Papan Potong Koki Hilang",
+      "path": "gemini/benda/177 Caviar/caviar_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.705137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_telepon_umum_jadul.md",
+      "title": "Operasi Telur Ikan Telepon Merah",
+      "path": "gemini/benda/177 Caviar/caviar_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.705137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_teleskop.md",
+      "title": "Telur Ikan Kosmik dan Teropong Penembus Sup",
+      "path": "gemini/benda/177 Caviar/caviar_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.706179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_telur_(hasil_unggas_piaraan).md",
+      "title": "Misteri Butir Hitam Dari Pekarangan Belakang",
+      "path": "gemini/benda/177 Caviar/caviar_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.706179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_tenaga_surya.md",
+      "title": "Kegemilangan Telur Ikan Bertenaga Matahari",
+      "path": "gemini/benda/177 Caviar/caviar_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.706179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_termometer.md",
+      "title": "Telur Ikan Mencapai Titik Didih Eksistensial",
+      "path": "gemini/benda/177 Caviar/caviar_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.707397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_terowongan.md",
+      "title": "Yang Menjalar di Bawah Telur Ikan Mahal",
+      "path": "gemini/benda/177 Caviar/caviar_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.708443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_terumbu_karang.md",
+      "title": "Telur Karang Raja Santap",
+      "path": "gemini/benda/177 Caviar/caviar_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.708443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_tikar_anyaman.md",
+      "title": "Operasi Inspeksi Alas Kemewahan",
+      "path": "gemini/benda/177 Caviar/caviar_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.709702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_tiket_konser.md",
+      "title": "Kelezatan Kosmik dan Harmoni yang Hilang",
+      "path": "gemini/benda/177 Caviar/caviar_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.709702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_timbangan_badan.md",
+      "title": "Timbangan Keseimbangan Telur Ikan",
+      "path": "gemini/benda/177 Caviar/caviar_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.710715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_tirai_jendela.md",
+      "title": "Telur Ikan dan Teka Teki Tirai",
+      "path": "gemini/benda/177 Caviar/caviar_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.710715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_tisu_toilet.md",
+      "title": "Gulungan Kemewahan Tak Terduga",
+      "path": "gemini/benda/177 Caviar/caviar_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.711739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_topi_fedora.md",
+      "title": "Telur Ikan Mahal Topi Miring",
+      "path": "gemini/benda/177 Caviar/caviar_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.711739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_topi_timah.md",
+      "title": "Santapan Berkilau Pelindung Pikiran",
+      "path": "gemini/benda/177 Caviar/caviar_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.711739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_tornado.md",
+      "title": "Kegemparan Kecil Rasa Laut di Daratan Kering",
+      "path": "gemini/benda/177 Caviar/caviar_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.712766+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_travel_murah.md",
+      "title": "Telur Ikan Murah Meriah Jelajah Dunia",
+      "path": "gemini/benda/177 Caviar/caviar_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.712766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_tupai.md",
+      "title": "Misteri Telur Ikan Pohon Ek",
+      "path": "gemini/benda/177 Caviar/caviar_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.713800+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_tutup_botol.md",
+      "title": "Telur Ikan Raja Tutup Logam",
+      "path": "gemini/benda/177 Caviar/caviar_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.713800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_uang_mainan.md",
+      "title": "Telur Ikan Dan Kertas Bergambar Lucu",
+      "path": "gemini/benda/177 Caviar/caviar_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.714828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_ubin_lantai.md",
+      "title": "TelurIkanDiAtasKeramikBukanMasalahUtama",
+      "path": "gemini/benda/177 Caviar/caviar_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.714828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_ulat_bulu.md",
+      "title": "Perjamuan Gatal di Klub Kumis",
+      "path": "gemini/benda/177 Caviar/caviar_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.715855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_video_VHS.md",
+      "title": "Telur Ikan dan Pita Magnetik Kuno",
+      "path": "gemini/benda/177 Caviar/caviar_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.715855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_visual_novel.md",
+      "title": "Telur Ikan Memilih Jalannya Sendiri",
+      "path": "gemini/benda/177 Caviar/caviar_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.716882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_voucher_belanja.md",
+      "title": "Telur Ikan Mahal Dan Secarik Kertas Diskon",
+      "path": "gemini/benda/177 Caviar/caviar_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.716882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar_wahana_rumah_hantu.md",
+      "title": "Telur Ikan Mengerikan Atau Sesuatu Semacam Itu",
+      "path": "gemini/benda/177 Caviar/caviar_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.717916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_wajan_penggorengan.md",
+      "title": "Kegemparan Telur Ikan Berharga dan Logam Dapur Terkutuk",
+      "path": "gemini/benda/177 Caviar/caviar_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.717916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_waterpark.md",
+      "title": "Telur Ikan dan Riak Air Buatan",
+      "path": "gemini/benda/177 Caviar/caviar_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.717916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar_writer_s_block.md",
+      "title": "Santapan Kreatif Sang Telur Ikan Kosmik",
+      "path": "gemini/benda/177 Caviar/caviar_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.719270+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar_zat_besi.md",
+      "title": "Santapan Pagi Para Magnet",
+      "path": "gemini/benda/177 Caviar/caviar_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.719270+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 398,
+  "readingTimeMinutes": 2008,
+  "totalFileCount": 398,
+  "totalReadingTimeMinutes": 2008,
+  "lastUpdated": "2025-05-09T03:34:30.100707+00:00"
+}

@@ -1,0 +1,2735 @@
+{
+  "name": "129 Kupu-kupu",
+  "path": "gemini/benda/129 Kupu-kupu",
+  "files": [
+    {
+      "name": "kupu-kupu_CSS_di_html.md",
+      "title": "Sayap Warna di Balik Kurung Kurawal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.113885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_GPU_terbaru.md",
+      "title": "Komputasi Kepompong Kuantum Kusut",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.115225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_Highlighter_warna-warni.md",
+      "title": "Fenomena Lepidoptera Neon di Lantai Tujuh",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.115225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_Mesin_Babbage.md",
+      "title": "Kalkulasi Sayap Kolibri",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.116540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_TV_hitam_putih.md",
+      "title": "Fenomena Sayap Monokrom Sukamundur",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.116540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_abakus_sempoa.md",
+      "title": "Kalkulasi Kepak Sayap Keuangan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.116540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_abominable_snowman.md",
+      "title": "Makhluk Salju dan Fobia Kepaknya",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.117542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_acara_17_agustusan.md",
+      "title": "Serangga Nasionalis Menginvasi Lapangan Merdeka",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.117542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_acara_sains_populer_di_tv.md",
+      "title": "Entomologi Birokrasi Tak Sengaja",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.118762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_acara_tv_jadul.md",
+      "title": "Frekuensi Sayap Yang Terlupakan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.118762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_adonan_semen.md",
+      "title": "Revolusi Aerodinamika Trotoar",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.119764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_air_kelapa.md",
+      "title": "Kepakan Sayap Aroma Tropis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.119764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_air_putih.md",
+      "title": "Saga Hidrasi Lepidoptera Lokal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.119764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_alat_dapur.md",
+      "title": "Perihal Lepidoptera dan Perangkat Pengolah Sarapan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.121174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_alat_kantor.md",
+      "title": "Operasi Monarki Kertas Karbon",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.121174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_alat_medis.md",
+      "title": "Operasi Sayap Sebelah Kiri Atas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.121925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_alat_olahraga.md",
+      "title": "Manuver Metabolik dan Misteri Monarki Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.122752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_alat_pel.md",
+      "title": "Pembersihan Besar Skala Kepak Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.122752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_alat_pembuka_botol.md",
+      "title": "Revolusi Bersayap Pembuka Tutup Limun",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.123767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_alat_pembuka_kaleng.md",
+      "title": "Perkara Lepidoptera dan Logam Berulir",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.123767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_alat_rumah_tangga.md",
+      "title": "Debu Kosmik di Ujung Penyedot",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.125016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_alat_sekolah.md",
+      "title": "Invasi Lepidoptera di Ruang Kelas Tiga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.125016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_aliran_minimalis.md",
+      "title": "Seni Menyederhanakan Kepakan Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.126019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_amuba.md",
+      "title": "Elegi Entomologis untuk Protoplasma Bingung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.126359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_anak_magang.md",
+      "title": "Kepakan Sayap Birokrasi Minor",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.126359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_angin_sepoi-sepoi.md",
+      "title": "Fenomena Terbang Mundur Sayap Berwarna",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.127361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_angka_keberuntungan.md",
+      "title": "Hari Ketika Kupu Kupu Menginvasi Petunia",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.127361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_angka_sial.md",
+      "title": "Tragedi Kupu-kupu di Lantai Tiga Belas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.127361+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_animatronik.md",
+      "title": "Invasi Kepak Sayap Berpelumas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.128701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_antrian_panjang.md",
+      "title": "Mengapa Sayap Mengepak Membuat Kaki Pegal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.128701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_api_unggun.md",
+      "title": "Ritual Malam Kupu-kupu Berasap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.129704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_apokalips_zombie.md",
+      "title": "Panduan Lapangan Kolektor Lepidoptera di Era Kurang Kehidupan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.130379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_aromaterapi.md",
+      "title": "Kepakan Sayap Rasa Jeruk Nipis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.130379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_asinan_acar.md",
+      "title": "Fenomena Fermentasi Fauna Terbang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.131414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_aspirin.md",
+      "title": "Kepakan Sayap Pereda Pening Kepala",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.131414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_atap_genteng.md",
+      "title": "Manual Terbang Tinggi Rendah Motif Keramik",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.132577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_babi_hutan.md",
+      "title": "Kegemparan Serangga Bersayap di Kandang Berduri",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.132577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_baca_pidato.md",
+      "title": "Proklamasi Kepompong yang Kurang Ajar",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.132577+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_bahasa_buatan.md",
+      "title": "Lepidoptera Lingua dan Insiden Selai Kacang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.133708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bahasa_hewan.md",
+      "title": "Kepakan Kode Kupu Taman Belakang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.133708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_baju_selam.md",
+      "title": "Fenomena Lepidoptera Dalam Lingkungan Bertekanan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.134861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_balai_kota.md",
+      "title": "Kepanikan Sayap di Koridor Kekuasaan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.134861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_balapan_karung.md",
+      "title": "Kepakan Sayap di Garis Lompatan Karung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.134861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_balon_udara_mainan.md",
+      "title": "Invasi Udara Divisi Serangga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.136120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bangku_sekolah.md",
+      "title": "Bangku Itu Bukan Tempat Hinggap Biasa",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.136120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bantal_leher.md",
+      "title": "Perburuan Sayap Berdebu dan Busa Memori",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.136120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_barang_KW_imitasi.md",
+      "title": "Kepakan Sayap Tiruan yang Membingungkan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.137121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_barang_dari_kayu.md",
+      "title": "Elegi Aerodinamis Seekor Serangga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.137982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_baterai.md",
+      "title": "Energi Kepak Sayap Biru",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.137982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_batu_karang.md",
+      "title": "Kepak Bersayap Di Karang Lembap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.139032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bayam.md",
+      "title": "Ketika Bayam Mengalami Metamorfosis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.139032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_belajar_sistem_flashcard.md",
+      "title": "Lepidoptera Lekat di Kartu Kilat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.139834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_berburu.md",
+      "title": "Manual Pembasmian Lepidoptera Langka",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.139834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bilangan_tak_berhingga.md",
+      "title": "Kepakan Sayap Mengguncang Kalkulus",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.140836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bintang_laut.md",
+      "title": "Epizooti Oranye di Pantai Pasir Kirana",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.140836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bis_kota.md",
+      "title": "Operasi Kepompong Rute Empat Bravo",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.141602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_blender_dapur.md",
+      "title": "Mesin Pencatat Kepak Sayap Revolusioner",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.141602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bola_kristal.md",
+      "title": "Prediksi Ngawur Berbahan Bakar Kentang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.141602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bonsai.md",
+      "title": "Fenomena Pendaratan Serangga Miniatur di Pohon Kerdil",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.143035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_bor_tanah.md",
+      "title": "Lepidoptera Penggali Lubang Nasib",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.143035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_botol_susu_bayi.md",
+      "title": "Perkara Serangga Bersayap dan Wadah Laktosa",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.144379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_brownies_coklat.md",
+      "title": "Revolusi Sayap Cokelat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.144379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_buah_apukat.md",
+      "title": "Alpukat Bernyanyi Untuk Kupu Kupu Bingung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.144379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_buket_bunga.md",
+      "title": "Inspeksi Sayap Warna Warni",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.146008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_buku_bergambar.md",
+      "title": "Lepidopterologi Tingkat Lanjut untuk Pemula yang Bingung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.146008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_buku_mewarnai.md",
+      "title": "Manual Pewarnaan Serangga Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.147018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Terbang Untuk Pemula Linguistik",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.147018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_buku_tahunan.md",
+      "title": "Riwayat Kepompong Buku Tahunan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.148031+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_buku_teka-teki_silang.md",
+      "title": "Teka Teki Serangga Berkepak",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.148031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bumper_cars.md",
+      "title": "Protokol Tabrakan Serangga Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.148031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bunga_matahari.md",
+      "title": "Invasi Warna Kuning yang Meresahkan Kepala",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.149052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_bungkus_dari_daun_pisang.md",
+      "title": "Regulasi Pembungkusan Fauna Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.149052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_burung_dodo.md",
+      "title": "Kepakan Sayap dan Keterusterangan yang Punah",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.150074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_cacing_tanah.md",
+      "title": "Operasi Klandestin di Petak Marigold",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.150074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_cahaya_bulan.md",
+      "title": "Invasi Lepidoptera di Lorong Akasia",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.151095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_capybara.md",
+      "title": "Fauna Tropis Paling Tidak Direkomendasikan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.151095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_cara_baru_pengawetan_makanan.md",
+      "title": "Sayap Sayap Penyegar Santapan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.152120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_cat_air.md",
+      "title": "Konspirasi Kertas dan Kepak Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.152120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_caviar.md",
+      "title": "Makanan Bersayap Untuk Para Bangsawan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.152120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_cawan_mangkok.md",
+      "title": "Operasi Penyelamatan Porselen Terbang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.153144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_celengan.md",
+      "title": "Insiden Porselen dan Kepak Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.153144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_centaur.md",
+      "title": "Galop Ganjil di Taman Petunia",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.154174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_cerita_versi_revisionis.md",
+      "title": "Riwayat Tersembunyi Para Pengepak Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.154174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_challenge_yg_viral.md",
+      "title": "Kepakan Sayap Algoritma Kekacauan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.155199+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_cheat_game.md",
+      "title": "Kode Konspirasi Kepompong",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.155199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_cosplay.md",
+      "title": "Kepakan Sayap di Pesta Kostum",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.156223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_cryptozoology.md",
+      "title": "Lepidoptera Pencari Keuntungan Finansial",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.156223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_cumi-cumi.md",
+      "title": "Perihal Lepidoptera Laut dan Cephalopoda Udara",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.156223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_dadu.md",
+      "title": "Probabilitas Kepakan dan Angka Enam yang Meragukan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.157248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_dasar_palung_mariana.md",
+      "title": "Teori Konspirasi Kepompong Bawah Air",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.157248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_daun_kering.md",
+      "title": "Fenomena Foliar Lepidoptera Lokal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.158278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_debu.md",
+      "title": "Insiden Partikulat Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.158278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_deja_vu.md",
+      "title": "Mencari Makna Lepidoptera Berulang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.159302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_dendeng.md",
+      "title": "Ketika Kupu Berkencan Dengan Dendeng",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.159302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_di_atas_meja_makan.md",
+      "title": "Serangga Bersayap dan Salmon yang Merana",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.160327+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_diet_keto.md",
+      "title": "Operasi Sayap Rendah Karbohidrat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.200680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_diet_paleo.md",
+      "title": "Serangga Prasejarah Pengkritik Menu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.201981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_dispenser.md",
+      "title": "Fenomena Filamen Fruktosa Fluktuatif",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.202992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_dodecahedron.md",
+      "title": "Teori Kupu Kupu Dua Belas Sisi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.202992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_dramatic_entrance.md",
+      "title": "Manual Pengoperasian Lepidoptera Otonom",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.204139+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_dramatic_exit.md",
+      "title": "Lepas Landas Spektakuler Ala Profesor Kepikiran",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.204139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Elegi Lepidoptera Digital",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.205141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_efek_placebo.md",
+      "title": "Farmakologi Lepidoptera Lokal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.205141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_ekspresi_wajah.md",
+      "title": "Senyum Tipis Serangga Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.206155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_emas_sepuhan.md",
+      "title": "Sindrom Sayap Emas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.206155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_emoji_dan_atau_emoticon.md",
+      "title": "Serangga Bersayap Digital yang Mengejutkan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.206155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_ending_alternatif.md",
+      "title": "Konsekuensi Tak Terduga dari Kebiasaan Mengoleksi Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.207380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_es_campur.md",
+      "title": "Konspirasi Sirup Merah Jambu Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.208126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_flash_disk.md",
+      "title": "Algoritma Sayap Warna-Warni",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.208126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_font_pairing.md",
+      "title": "Kepakan Sayap dan Perkawinan Huruf yang Meresahkan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.209127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_food_court.md",
+      "title": "Kepak Sayap di Atas Nampan Plastik",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.209127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_fotokopi.md",
+      "title": "Kegemparan Lepidoptera Elektrofotografi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.209127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_gado-gado.md",
+      "title": "Fenomena Gado Gado Pemanggil Serangga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.210458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_game_bajakan.md",
+      "title": "Invasi Oranye Berkedip",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.210458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_game_open_world.md",
+      "title": "Serangga Digital Penguasa Taman Maya",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.211460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_gantungan_baju.md",
+      "title": "Fenomena Aerodinamis Pengait Pakaian",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.211880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_garansi.md",
+      "title": "Fenomena Lepidoptera Berjaminan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.211880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_gaya_dramatis.md",
+      "title": "Opera Miniatur di Ujung Jarum Pentul",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.212882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_genangan.md",
+      "title": "Lepidoptera Lokal dan Lumpur Legendaris",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.212882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_gergaji.md",
+      "title": "Riwayat Gergaji Mini dan Kepakan Tak Terduga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.212882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_gorong-gorong_kota.md",
+      "title": "Keindahan Bersayap di Jalur Pembuangan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.214203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_grafika_komputer.md",
+      "title": "Algoritma Asmara Sayap Maya",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.214203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_gramafon.md",
+      "title": "Opera Serangga Piringan Hitam",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.214203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_gurita.md",
+      "title": "Proyek Penyambungan Silang Filum Tak Terduga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.215550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_hadiah_promo.md",
+      "title": "Insiden Serangga Bersayap Bonus Belanja",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.215550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_halloween.md",
+      "title": "Malam Sayap Berkilau di Kota Labu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.216552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_handuk_mandi.md",
+      "title": "Handuk Berpola Sayap Absurd",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.216552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_happily_ever_after.md",
+      "title": "Manual Pencapaian Kebahagiaan Melalui Serangga Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.217347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_hitungan_1+1=2.md",
+      "title": "Audit Kupu Kupu Kota Kecil",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.217347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_idle_game.md",
+      "title": "Manual Lapangan Penjinakan Lepidoptera Digital",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.218349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_igloo.md",
+      "title": "Proyek Monarki Kutub Utara",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.218349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_ikan_bandeng.md",
+      "title": "Kepakan Sayap di Atas Duri Lunak",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.219349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_ikan_kepala.md",
+      "title": "Keanehan Bersayap Beraroma Amis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.219349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_ikan_sidat.md",
+      "title": "Harmonisasi Basah dan Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.220556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_ilalang_(alang-alang).md",
+      "title": "Serangga Bersayap Melawan Regulasi Vegetasi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.220556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_info_genetik_DNA.md",
+      "title": "Genom Goyang Dombret Si Sayap Sutra",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.220556+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_interpretive_dance.md",
+      "title": "Fluktuasi Lepidoptera Dalam Tiga Babak",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.221911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Serangga Bersayap dan Saku Tak Berdasar",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.221911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_irigasi.md",
+      "title": "Serangga Bersayap dan Saluran Air yang Sengaja Dibikin Rumit",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.222915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jadwal_mendadak.md",
+      "title": "Proyeksi Kwartal dan Invasi Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.222915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jagung.md",
+      "title": "Protokol Penyerbukan Ganjil",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.223948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_jahe.md",
+      "title": "Opera Sabun Bersayap dari Lembah Dengung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.223948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jaket_hujan.md",
+      "title": "Fenomena Serbuk Sayap Kuning",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.224951+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_jam_pasir.md",
+      "title": "Riwayat Getar Sayap di Menit yang Terlewat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.224951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jam_saku.md",
+      "title": "Waktu Terbang Serangga Kronometer",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.226164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jamu_tradisional.md",
+      "title": "Manual Pembiakan Serangga Beraroma Temulawak",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.226164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jamur.md",
+      "title": "Fluktuasi Fatal Fauna Fungi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.227167+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_jamur_truffle.md",
+      "title": "Elegi Penciuman Ubi Bawah Tanah",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.227167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jaring_laba-laba.md",
+      "title": "Terbang Bersama Laba Laba",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.227167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jaring_nelayan.md",
+      "title": "Strategi Aerodinamis Rajutan Pantai",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.228617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jaringan_server.md",
+      "title": "Kepakan Kode Kupu Kupu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.228617+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_jebakan_perangkap.md",
+      "title": "Manual Penangkapan Lepidoptera Lokal yang Agak Merepotkan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.229508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jembatan_gantung.md",
+      "title": "Protokol Aerodinamika Lepidoptera di Lintasan Goyah",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.229508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_jepit_rambut.md",
+      "title": "Perburuan Lepidoptera Jepit Kepala",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.230510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_jimat_keberuntungan.md",
+      "title": "Kegilaan Lepidoptera Berbandul Giok",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.230510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_jump_scare.md",
+      "title": "Kepakan Sayap Penghantar Keterkejutan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.231363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kaca_pembesar.md",
+      "title": "Fenomena Optik Sayap Mengepak",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.231363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kafein.md",
+      "title": "Lepidoptera dan Stimulan Pagi Hari",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.231363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_kain_lap.md",
+      "title": "Kepak Sayap Debu Kosmik",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.232621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kain_sutra.md",
+      "title": "Serangga Penghasil Benang Mahal Itu Ribet",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.232621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kaktus.md",
+      "title": "Opera Sabotase Antena",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.233632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kaldu.md",
+      "title": "Aroma Kepak Sayap Di Atas Mangkuk",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.233632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kalender_meja.md",
+      "title": "Hari Ketika Serangga Menguasai Agenda",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.233632+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kupu-kupu_kalkun.md",
+      "title": "Operasi Lepidoptera Unggas Darat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.234973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kamera_film.md",
+      "title": "Lepidoptera Lensa Lapuk",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.234973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kamera_pinhole.md",
+      "title": "Perburuan Optik Serangga Berkilau",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.235975+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kamera_polaroid.md",
+      "title": "Kepakan Sayap Dalam Bingkai Persegi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.235975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kapak_batu.md",
+      "title": "Periode Mesozoikum Pribadi Pak Broto",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.235975+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kupu-kupu_kapsul_obat.md",
+      "title": "Pil Warna-Warni dan Lepidoptera Rumahan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.237401+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kapur.md",
+      "title": "Operasi Sayap Kapur Agung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.237401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_karaoke.md",
+      "title": "Kepakan Sayap Nada Sumbang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.238404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_karat_logam.md",
+      "title": "Fenomena Oksidasi Lepidoptera Perkotaan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.238928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_karet_gelang.md",
+      "title": "Birokrasi Kepak Sayap dan Kekuatan Tarik Elastis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.238928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kari_ayam.md",
+      "title": "Kepakan Sayap Beraroma Bumbu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.239929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_karnaval.md",
+      "title": "Perayaan Sayap dan Gula Kapas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.239929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kartu_kredit.md",
+      "title": "Riwayat Kredit Sayap Pelangi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.240773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kartu_remi.md",
+      "title": "Kepakan Sayap Membawa Sial Atau Malah Kartu As",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.240773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kastil_kuno.md",
+      "title": "Kelep Flapping di Reruntuhan Ningrat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.241775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kata-kata_motivasi.md",
+      "title": "Hari Ketika Semangat Berkibar di Kantor",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.241775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_keamanan_siber.md",
+      "title": "Kepakan Sayap di Jaringan Serat Optik",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.241775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kebun_buah.md",
+      "title": "Perang Dingin Sayap Warna Warni",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.243122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kecap_manis.md",
+      "title": "Formula Rahasia Lepidoptera Manis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.243122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kelinci.md",
+      "title": "Kegemparan Sayap di Ladang Oranye",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.243122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kembang_api.md",
+      "title": "Fenomena Lepidoptera Piroteknik Lokal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.244446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kenaikan_gaji.md",
+      "title": "Kepakan Sayap Menaikkan Pendapatan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.244446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kenaikan_pangkat.md",
+      "title": "Kepakan Sayap Menuju Meja Sudut",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.245447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kepadatan_penduduk.md",
+      "title": "Misteri Metamorfosis Metropolitan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.245447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kepunahan_dinosaurus.md",
+      "title": "Riwayat Sayap Berdebu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.245447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_keramik_antik.md",
+      "title": "Kegemparan Sayap Porselen",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.246768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_keran_air.md",
+      "title": "Episode Pipa dan Kepak Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.246768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kerang_mutiara.md",
+      "title": "Manual Perkembangbiakan Mutiara Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.246768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kertas_kado.md",
+      "title": "Manual Praktis Melipat Serangga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.248113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kertas_karbon.md",
+      "title": "Dokumen Bersayap dan Debu Biru Keberuntungan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.248113+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_keyboard_komputer.md",
+      "title": "Opera Sabun Seekor Serangga Biru",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.249115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_klub_debat.md",
+      "title": "Pertarungan Argumen Berwarna Pelangi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.249115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kolam_hias.md",
+      "title": "Manual Pemeliharaan Ikan Koi dan Masalah Bersayapnya",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.249933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kolam_renang.md",
+      "title": "Fenomena Air Berwarna warni",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.249933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kolong_tempat_tidur.md",
+      "title": "Frekuensi Fajar di Ranjang Pak Budi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.250935+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_komik_jepang_(manga).md",
+      "title": "Kepompong Komik Para Kolektor Keliru",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.250935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_koper.md",
+      "title": "Pengiriman Lepidoptera Skala Industri",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.250935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kota_obat.md",
+      "title": "Kepakan Sayap Pengubah Resep",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.252413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_kota_pintar_(smart_city).md",
+      "title": "Kepakan Sayap Mengacaukan Algoritma",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.252413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kotak_kardus.md",
+      "title": "Prosedur Standar Pengendalian Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.253412+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kupu-kupu_kristal_salju.md",
+      "title": "Fenomena Terbang yang Membekukan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.253858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kuburan_kapal.md",
+      "title": "Perihal Lepidoptera dan Lambung Kapal yang Kembung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.253858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kuda_nil.md",
+      "title": "Kegemparan Warna-Warni di Kandang Kelabu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.254860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kunci_inggris.md",
+      "title": "Kunci Pas Itu Terbang Bersama Angin",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.254860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kupon_diskon.md",
+      "title": "Sayap Diskon Pembawa Petaka",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.254860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kursi_beroda.md",
+      "title": "Revolusi Sayap Empat Roda",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.256181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_kursi_goyang.md",
+      "title": "Kegelisahan Aerodinamis di Perabotan Santai",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.256181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_label_harga.md",
+      "title": "Mahluk Bersayap Itu Ternyata Ada Harganya",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.256181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_lagu_anak-anak.md",
+      "title": "Balada Sayap dan Nada Sumbang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.257489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_lagu_jadul.md",
+      "title": "Frekuensi Kepak Sayap Lawas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.258050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_lagu_pengantar_tidur.md",
+      "title": "Balada Serangga Buntu dan Nada Sumbang Minor",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.258050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_lampion.md",
+      "title": "Balada Serangga Berkilau Kota Lumina",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.259052+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_lampu_petromax.md",
+      "title": "Cahaya Pemburu Serangga Malam",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.259708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_lampu_sorot.md",
+      "title": "Operasi Ngengat Cahaya Utara",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.259708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_lampu_tidur.md",
+      "title": "Invasi Nokturnal di Ruang Kepala Pak Bambang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.259708+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kupu-kupu_latihan_kebugaran.md",
+      "title": "Revolusi Aerobik Antena",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.261187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_layang-layang.md",
+      "title": "Ketika Kupu Mengepak Layangan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.261574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_lemak_nabati.md",
+      "title": "Kepakan Sayap Mentega Ajaib",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.261574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_lemari_laci.md",
+      "title": "Manifesto Sayap dalam Mahoni",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.262575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_lilin_ulang_tahun.md",
+      "title": "Perayaan Fatal Fauna Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.262575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_loket.md",
+      "title": "Departemen Urusan Getaran Sayap Kiri",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.263376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_lumpur.md",
+      "title": "Kepakan Sayap Di Genangan Coklat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.263376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_mahkota.md",
+      "title": "Insiden Jaring Berkilau dan Pewaris Tak Terduga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.264378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_mahluk_mitologi.md",
+      "title": "Departemen Kupu Dan Fauna Tak Masuk Akal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.264378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_main_hujan.md",
+      "title": "Manual Perburuan Lepidoptera Lembap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.264378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_majalah_fesyen.md",
+      "title": "Kepakan Sayap Penentu Gaya",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.265690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_makanan_beku.md",
+      "title": "Lepidoptera Dingin Menyergap Kota",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.265690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_makanan_impor.md",
+      "title": "Lepidoptera Langka Dalam Kaleng Asparagus",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.266996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_makanan_mentah.md",
+      "title": "Flutter Mentah Meresahkan Kota",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.266996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_manisan.md",
+      "title": "Lepidoptera Lapar Liar di Pekarangan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.266996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_map_folder.md",
+      "title": "Insiden Map Kuning dan Entomologi Amatir",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.268392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_marmer.md",
+      "title": "Batu Bersayap Mengepak Abadi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.268392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_maskot_hewan.md",
+      "title": "Kepakan Sayap Birokrasi Kota Kecil",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.269393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_mata_kucing.md",
+      "title": "Fenomena Optik Empat Kaki",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.269393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_medali.md",
+      "title": "Penerbang Bersayap dan Penghargaan Berkilau",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.270599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_medusa.md",
+      "title": "Misteri Tatapan Granit dan Kepakan Tak Acuh",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.270599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_meja_bundar_ksatria.md",
+      "title": "Ordo Sayap Bergetar dan Misteri Puding yang Hilang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.271488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_meme_lucu.md",
+      "title": "Ketika Sayap Mengepakkan Humor Digital",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.271488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_menanam_padi.md",
+      "title": "Proyeksi Agraris Sayap Berwarna Lembayung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.272490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_mengukus_(steaming).md",
+      "title": "Lembaga Penguapan Sayap Sutra",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.272490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_mentega.md",
+      "title": "Keajaiban Berminyak di Pekarangan Belakang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.273328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_meriam.md",
+      "title": "Proyeksi Papilio Presisi Tinggi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.273328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_mesin_diesel.md",
+      "title": "Getaran Sayap di Ruang Silinder",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.274603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_mesin_tik.md",
+      "title": "Mesin Ketik Pemanggil Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.274603+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kupu-kupu_metode_modern_pesugihan_instan.md",
+      "title": "Transaksi Sayap Malam di Era Digital",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.275478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_mikrotransaksi.md",
+      "title": "Kepak Sayap Berbayar di Lembah Sunyi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.275478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_minuman_kaleng.md",
+      "title": "Invasi Lepidopterologis di Rak Minuman",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.276480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_mixer_kue.md",
+      "title": "Pengaduk Bersayap Kota Metropol",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.276480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_monumen.md",
+      "title": "Penerbangan Terakhir Serangga Birokratis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.277349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_museum.md",
+      "title": "Kepakan Sayap di Lorong Berdebu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.277349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Makhluk Bersayap dan Reptil Raksasa yang Mungkin Saja Bohong",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.277349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_nail_art.md",
+      "title": "Keindahan Sementara di Ujung Kuku",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.278766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_nama_produk.md",
+      "title": "Fenomena Sayap Rasa Jeruk Nipis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.278766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_neanderthal.md",
+      "title": "Lembah Kibasan Sayap Purba",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.279768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_night_market.md",
+      "title": "Gerobak Kupu-Kupu Paling Meragukan di Kota",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.279768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_nitrogen_cair.md",
+      "title": "Keajaiban Dingin Sayap Pelangi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.280877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_nonton_maraton_(binge_watching).md",
+      "title": "Sindrom Sayap Maraton",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.280877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_oksigen.md",
+      "title": "Invasi Kepak Warna-warni di Udara yang Semakin Tipis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.281879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_oven_(utk_makanan).md",
+      "title": "Ode untuk Oven dan Sayap Berkepak",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.281879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pandangan_alternatif.md",
+      "title": "Manual Lapangan Pengintai Bersayap Pelangi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.281879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_panel_kontrol.md",
+      "title": "Kepak Sayap Pengatur Alur Kota",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.283285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_papan_tulis.md",
+      "title": "Insiden Serangga Berkapur di Ruang Seminar Tiga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.283285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_paradoks.md",
+      "title": "Kepakan Sayap Yang Mungkin Ada Mungkin Juga Tidak",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.283285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_partikel_subatomik.md",
+      "title": "Kepakan Sayap dan Kegagalan Fungsi Gelombang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.284682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pasar_ternak.md",
+      "title": "Riwayat Aneh Sayap Sayap yang Salah Tempat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.284682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_pasir_hisap.md",
+      "title": "Manual Darurat Menjaring Kepak di Lumpur Lengket",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.285684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kepakan Sayap Berlapis Emas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.285684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_payung.md",
+      "title": "Manual Pengendalian Getaran Kanopi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.286537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pejabat_penting.md",
+      "title": "Kepakan Sayap di Ruang Rapat Paripurna",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.286537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pelapisan_krom.md",
+      "title": "Operasi Sayap Mengkilap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.287539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pelet_makanan_ternak.md",
+      "title": "Kepakan Sayap Penyebab Kegaduhan Unggas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.287539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pembajakan_(konteks_pertanian).md",
+      "title": "Manual Penanganan Krisis Ulat Bulu Kabupaten",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.288800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pemotong_kuku.md",
+      "title": "Kegemparan Kutikula Kupu Kupu Kota Kusam",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.288800+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kupu-kupu_penanda_buku.md",
+      "title": "Kepakan Sayap di Halaman Tujuh Puluh Tiga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.288800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_penghapus_karet.md",
+      "title": "Memo Teh Sore Dan Anomali Ungu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.289802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_penghapus_papan_tulis.md",
+      "title": "Fenomena Aerodinamis Kapur Barus Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.290578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_penimbunan_(hoarding_disorder).md",
+      "title": "Invasi Sayap Kering di Unit Tujuh Belas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.290578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_penjilidan.md",
+      "title": "Debu Sayap Mengikat Waktu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.291579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_penumbuh_rambut.md",
+      "title": "Mahkota Bergetar Sang Raja Serangga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.291579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_penyeberangan_jalan.md",
+      "title": "Revolusi Rentan di Garis Putih",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.291579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_percetakan.md",
+      "title": "Manual Kupu Biru Langit",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.292919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_pergerakan_saham.md",
+      "title": "Manual Investor Fauna Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.292919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_perhiasan_imitasi.md",
+      "title": "Invasi Bersayap di Kediaman Finch",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.292919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_permainan_bekel.md",
+      "title": "Keajaiban Pantul Logam Rasa Soto",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.294272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_permainan_roguelike.md",
+      "title": "Manual Bertahan Hidup di Tengah Kepakan Sayap Acak",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.294272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_permainan_tebak_kata.md",
+      "title": "Kejuaraan Mengeja Lepidoptera Lokal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.295274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_perpustakaan.md",
+      "title": "Riwayat Kepakan Sayap di Lorong Senyap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.295274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_persediaan.md",
+      "title": "Invasi Kapasitas Angkut Serangga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.296425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_pintu_keluar.md",
+      "title": "Prosedur Evakuasi Fauna Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.296425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_pipa_pvc.md",
+      "title": "Epik Perpipaan Kupu-Kupu Kota Praja",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.297426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pipa_rokok.md",
+      "title": "Makhluk Bersayap Menyukai Asap Tertentu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.297426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_piramid.md",
+      "title": "Monarki Bersayap Struktur Segitiga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.298253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_plat_nomer_kendaraan.md",
+      "title": "Serangga Bersayap Ganjil dan Angka Kendaraan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.298253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_plot_twist.md",
+      "title": "Keajaiban Bersayap Yang Agak Mencurigakan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.298253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_popcorn.md",
+      "title": "Manual Menghadapi Hama Renyah",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.299431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_powerbank.md",
+      "title": "Perangkat Pengisi Daya Abadi Metode Kepakan Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.300435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_prasasti.md",
+      "title": "Babad Bolu Batu Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.301454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_printer_dot_matrix.md",
+      "title": "Fenomena Sayap Berkarbon",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.301454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_proposal_bisnis.md",
+      "title": "Proposal Bersayap Menuju Kehampaan Finansial",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.302463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_prosotan.md",
+      "title": "Fenomena Aerodinamis Sayap dan Plastik Licin",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.303167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_pulau_terpencil.md",
+      "title": "Pemberontakan Flamboyan di Pulau Nihil",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.303167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_pusat_oleh-oleh_khas.md",
+      "title": "Cendera Mata Bersayap Tanpa Tujuan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.304201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_raja_midas.md",
+      "title": "Sentuhan Fatal Bagi Fauna Terbang Tertentu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.304201+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_rak_buku.md",
+      "title": "Manual Pemeliharaan Lepidoptera Literer",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.305248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_ramalan_bintang.md",
+      "title": "Fenomena Lepidoptera Astrologi Perkotaan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.305248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Kepak Sayap Peri dan Formulir DNA yang Tertukar",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.306477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_rice_cooker.md",
+      "title": "Mesin Penetas Sayap Beraroma Pandan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.306477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_roller_coaster.md",
+      "title": "Sensasi Getar Sayap Setengah Porsi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.307448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_rolling_pin_kayu.md",
+      "title": "Perburuan Penggulung Adonan Pengejar Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.307448+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_ruang_guru.md",
+      "title": "Invasi Warna-Warni di Zona Nyaman Pendidik",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.308450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_ruang_istirahat.md",
+      "title": "Invasi Warna Warni Ruang Kopi Pagi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.308450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_rumah_kaca.md",
+      "title": "Kepakan Algoritma di Kubah Flora",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.309252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_saham.md",
+      "title": "Kepakan Sayap Membawa Kehancuran Finansial Global",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.309252+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_salon_kecantikan.md",
+      "title": "Kepompong Kosmetik Kebingungan Kota",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.309252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_santan_kelapa.md",
+      "title": "Revolusi Sayap Rasa Gurih",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.310480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_saos_tomat.md",
+      "title": "Perihal Lepidoptera dan Kondimen Merah Pekat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.311176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_saripati.md",
+      "title": "Departemen Urusan Kepakan Sayap yang Rumit",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.311176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_scrabble.md",
+      "title": "Konsonan Bersayap dan Vokal Terbang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.312179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_script_otomatis.md",
+      "title": "Kode Sayap Merayu Dunia",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.312179+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Regulasi Kepak Sayap Musiman",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.313342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_sebatang_bambu.md",
+      "title": "Bambu Terbang Kupu Mengejar",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.313342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Kepompong Kelas Atas",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.313342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_semir_sepatu.md",
+      "title": "Kilau Sepatu Mengundang Kepak Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.314484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_semprotan_serangga.md",
+      "title": "Ketika Serangga Menjadi Terlalu Antusias",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.314484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Serangga Mengkilap Menginvasi Kebun Raya",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.315677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_serat_optik.md",
+      "title": "Koneksi Kepompong Kecepatan Cahaya",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.315677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_serbuk_gergaji.md",
+      "title": "Konspirasi Kepompong Beraroma Pinus",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.316680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_seruling.md",
+      "title": "Orkestra Serangga Desa Sumbing",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.317055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_servis_online_berbayar.md",
+      "title": "Kepak Sayap Keberuntungan Atau Sekadar Angin Lalu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.317055+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_shower_gel.md",
+      "title": "Insiden Lepidoptera di Bilik Pancuran",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.318057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Serangga Pembawa Pesan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.318057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_sinar_matahari.md",
+      "title": "Fenomena Lepidoptera Acar Mentimun",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.318057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_singgasana.md",
+      "title": "Monarki Bersayap di Kerajaan Kertas Lipat",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.319392+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kupu-kupu_sisa_makanan.md",
+      "title": "Invasi Oranye di Atas Piring Semalam",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.319392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_sistem_penanggalan.md",
+      "title": "Kepakan Penentu Hari Libur Nasional",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.320682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_sol_sepatu.md",
+      "title": "Insiden Invasi Bersayap di Departemen Alas Kaki",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.321118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_spesimen_yang_diawetkan.md",
+      "title": "Sayap Peta Sosis Gulung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.321118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Fenomena Lepidoptera Digitalis yang Mengganggu Istirahat Siang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.322121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_stasiun_kereta_api.md",
+      "title": "Kepakan Sayap Birokrasi di Peron Tiga Belas Setengah",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.322121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_stiker_anak-anak.md",
+      "title": "Invasi Gemerlap Sayap di Serambi Senyap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.322933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_stiker_di_medsos.md",
+      "title": "Kepakan Sayap dan Kekacauan Piksel",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.322933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_stop_kontak_listrik.md",
+      "title": "Kepakan Sayap di Sumber Arus AC",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.323936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_sumur_tua.md",
+      "title": "Sumur Pencari Jodoh Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.323936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_superfood.md",
+      "title": "Lepidoptera Lezat Luar Biasa",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.323936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_surat_jalan_logistik.md",
+      "title": "Prosedur Operasional Standar Kupu-Kupu Gentayangan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.325245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_sushi_sashimi.md",
+      "title": "Deru Sayap di Atas Wasabi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.325245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_t-rex.md",
+      "title": "Dinosaurus Tidak Suka Warna Oranye",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.326248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_taksi.md",
+      "title": "Fenomena Lepidoptera di Kursi Belakang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.326636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_tali_rafia.md",
+      "title": "Simfoni Kepakan Sayap dan Jeratan Plastik",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.326636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tali_untuk_loncat_tali.md",
+      "title": "Manual Pengguna Tali Pelompat Pemikat Serangga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.327637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_taman_bermain.md",
+      "title": "Peraturan Kupu-kupu Taman Riang Gembira",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.328003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_taman_kota.md",
+      "title": "Manual Bertahan Hidup di Lanskap Perkotaan Penuh Warna",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.328003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_taman_safari.md",
+      "title": "Ekspedisi Lepidoptera yang Menggentarkan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.329005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tanda_seru.md",
+      "title": "Manual Pengendalian Hama Punctualis",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.329005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_tanda_tanya.md",
+      "title": "Seekor Lepidoptera Mengajukan Pertanyaan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.330005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_tanduk_rusa.md",
+      "title": "Fenomena Aerodinamis Ruminansia Bersayap Sutra",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.330005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Terbang Rendah",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.331010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_taplak_meja.md",
+      "title": "Regulasi Tekstil dan Anomali Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.331010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_teknik_sampling.md",
+      "title": "Kepakan Sayap Statistik",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.332013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_teko_minuman.md",
+      "title": "Pergolakan Porselen dan Kepakan Sayap Abnormal",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.332420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_telenan_(alas_memotong).md",
+      "title": "Elegi Papan Kayu Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.332420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_telepon_umum_jadul.md",
+      "title": "Fenomena Telephonic Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.333422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_teleskop.md",
+      "title": "Orbit Sayap Warna",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.333422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tepung_tapioka.md",
+      "title": "Fenomena Kepakan Sayap Bertepung",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.333422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_tepung_terigu.md",
+      "title": "Fenomena Aerodinamis Adonan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.334722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_termometer.md",
+      "title": "Suhu Sayap dan Kegelisahan Merkuri",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.334722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_termos.md",
+      "title": "Pedoman Lapangan Tidak Resmi untuk Termodinamika Lepidoptera",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.335612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tikar_anyaman.md",
+      "title": "Keributan Serat Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.336303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tiket_konser.md",
+      "title": "Konser Rok Kertas Karbon",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.336303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tirai_jendela.md",
+      "title": "Kode Rahasia Kepakan Sayap Di Balik Gorden",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.337305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_topi_fedora.md",
+      "title": "Fedora Penuh Fauna Terbang",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.337305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_topi_timah.md",
+      "title": "Konspirasi Lepidoptera Berkilau",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.337305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tornado.md",
+      "title": "Manual Kontrol Kepak Sayap Cuaca",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.338624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_travel_murah.md",
+      "title": "Perjalanan Hemat Sayap Pelangi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.338624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_tupai.md",
+      "title": "Kekacauan Sayap dan Buntut Berbulu",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.338624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_uang_mainan.md",
+      "title": "Fenomena Flutter Finansial",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.339957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_ubin_lantai.md",
+      "title": "Lantai Bergetar Di Bawah Kepak Sayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.339957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_ukuran_spasi.md",
+      "title": "Manual Pengaturan Jeda Antar Huruf Berbasis Serangga Bersayap",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.340958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_ulat_bulu.md",
+      "title": "Invasi Berbulu Warna Pastel",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.340958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kupu-kupu_video_VHS.md",
+      "title": "Pola Statis Di Antena Serangga",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.341785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_visual_novel.md",
+      "title": "Kepakan Sayap di Layar Kaca",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.341785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_voucher_belanja.md",
+      "title": "Perburuan Lepidoptera Diskon Tertinggi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.341785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kupu-kupu_wahana_rumah_hantu.md",
+      "title": "Petualangan Ngeri di Kepompong Ketakutan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.343136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_wajan_penggorengan.md",
+      "title": "Frekuensi Fatal Penggorengan",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.344484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_waterpark.md",
+      "title": "Fenomena Lepidoptera di Kolam Kaporit",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.344484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kupu-kupu_writer_s_block.md",
+      "title": "Invasi Oranye Neon di Benak Budi",
+      "path": "gemini/benda/129 Kupu-kupu/kupu-kupu_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.344484+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 389,
+  "readingTimeMinutes": 1978,
+  "totalFileCount": 389,
+  "totalReadingTimeMinutes": 1978,
+  "lastUpdated": "2025-05-09T03:33:31.452963+00:00"
+}

@@ -1,0 +1,2728 @@
+{
+  "name": "029 Sushi dan Sashimi",
+  "path": "gemini/benda/029 Sushi dan Sashimi",
+  "files": [
+    {
+      "name": "sushi_sashimi_CSS_di_html.md",
+      "title": "Kode Ikan Mentah Penentu Gaya",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.981561+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_DLC_(Downloadable_Content).md",
+      "title": "Paket Unduhan Salmon Atlantik",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:29:47.982853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_GPU_terbaru.md",
+      "title": "Gigahertz Gurame Rasa Grafis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.983343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_Highlighter_warna-warni.md",
+      "title": "Regulasi Gulungan Nasi Berwarna Neon",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.983343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_Mesin_Babbage.md",
+      "title": "Gulungan Tuna Perhitungan Terakhir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.984333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_TV_hitam_putih.md",
+      "title": "Ikan Mentah Mengguncang Tabung Katoda",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.984333+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_abakus_sempoa.md",
+      "title": "Kalkulasi Perut Kosong",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.984333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_abominable_snowman.md",
+      "title": "Gulungan Nasi Berbulu Dingin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.985335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_acara_17_agustusan.md",
+      "title": "Revolusi Ikan Mentah Desa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.985335+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_acara_sains_populer_di_tv.md",
+      "title": "Gelombang Gravitasi Gurita",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.986631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_acara_tv_jadul.md",
+      "title": "Misteri Nasi Cuka dan Gelombang Katoda",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.986631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_adonan_semen.md",
+      "title": "Santapan Berpondasi Kuat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.987633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_agenda_kerja.md",
+      "title": "Kronik Rumput Laut dan Kertas Karbon",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.988149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_alat_dapur.md",
+      "title": "Rahasia Gulungan Ikan Mentah Berperasaan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.988149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_alat_kantor.md",
+      "title": "Nigiri Klip Kertas dan Tragedi Mesin Fotokopi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.988149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_alat_olahraga.md",
+      "title": "Latihan Kardio Nigiri Paling Ambisius",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.989831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_alat_pel.md",
+      "title": "Kebersihan Level Dewa Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.990470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_alat_pembuka_botol.md",
+      "title": "Potongan Ikan Mentah dan Logam Pengungkit Gabus",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.990470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_alat_pembuka_kaleng.md",
+      "title": "Risalah Tuna Kalengan yang Tak Pernah Ada",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.991473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_alat_peraga.md",
+      "title": "Misteri Plastik Rasa Laut",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.991473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_alat_sekolah.md",
+      "title": "Misteri Gulungan Nasi Akademi Bambu Runcing",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.991473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_aliran_minimalis.md",
+      "title": "Seni Mengiris Udara",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.992783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_amuba.md",
+      "title": "Kecelakaan Kecil di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.992783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_angin_sepoi-sepoi.md",
+      "title": "Angin Sepoi Sepoi Membawa Pergi Toro",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.992783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_angka_keberuntungan.md",
+      "title": "Ketika Takdir Berbau Amis Ikan Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.994059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_angka_sial.md",
+      "title": "Potongan Keempat Belas yang Meragukan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.994059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_animatronik.md",
+      "title": "Revolusi Gulungan Nasi Berlogam",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.995061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_antrian_panjang.md",
+      "title": "Misteri Gulungan Nasi Hari Selasa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.995061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_api_unggun.md",
+      "title": "Ikan Mentah Bertemu Bara Membara",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.995061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_apokalips_zombie.md",
+      "title": "Gulungan Terakhir Sebelum Kiamat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.996404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_aromaterapi.md",
+      "title": "Ikan Mentah Beraroma Kenangan Palsu",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.996404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_asap_tebal.md",
+      "title": "Malam Kelabu di Zenith Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.996404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_asinan_acar.md",
+      "title": "Ikan Mentah Bertemu Cuka Pedas",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.997894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_aspirin.md",
+      "title": "Opera Sabun Ikan Mentah dan Pil Putih Pipih",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.997894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_atap_genteng.md",
+      "title": "Kudeta Nigiri di Punggung Bukit Merah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.997894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_bahasa_buatan.md",
+      "title": "Gulungan Bahasa di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.999300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bahasa_hewan.md",
+      "title": "Ikan Mentah Bicara Sedikit Aneh",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.999788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bahasa_non-verbal.md",
+      "title": "Gerakan Alis dan Rahasia Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:29:47.999788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_baju_selam.md",
+      "title": "Ikan Mentah Dalam Karet Ketat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.000791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_baking_soda.md",
+      "title": "Ikan Mentah Pembersih Jiwa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.000791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_balai_kota.md",
+      "title": "Insiden Nigiri Departemen Keperluan Tak Perlu",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.000791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_balapan_karung.md",
+      "title": "Konspirasi Wasabi di Garis Finis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.002224+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_balon_udara_mainan.md",
+      "title": "Ikan Mentah Melayang Sedikit",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.002224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bambu.md",
+      "title": "Gulungan Takdir Bambu Kuning",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.003228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_banana_split.md",
+      "title": "Pertarungan Rasa Di Garis Khatulistiwa Perut",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.003228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_bandara.md",
+      "title": "Penerbangan Tertunda Akibat Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.004339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bangku_sekolah.md",
+      "title": "Anatomi Ikan dan Kegelisahan Eksistensial di Kelas Sepuluh",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.004339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_barang_dari_kayu.md",
+      "title": "Misteri Serpihan Cedar di Bawah Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.005344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_barang_sekali_pakai.md",
+      "title": "Ketika Ikan Mentah Bertemu Kehancuran Instan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.005344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_baterai.md",
+      "title": "Gulungan Listrik Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.006705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_batu_karang.md",
+      "title": "Santapan Karang Berbisik Rahasia",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.006705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_batu_permata.md",
+      "title": "Perkara Permata Perut Ikan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.007707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bayam.md",
+      "title": "Kudapan Mentah Hijau Penghilang Arah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.008102+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "sushi_sashimi_benih.md",
+      "title": "Revolusi Pertanian Perikanan Darat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_benih.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.008102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_berburu.md",
+      "title": "Manual Definitif Perburuan Salmon Puitis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.009104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_beton.md",
+      "title": "Beton Ternyata Nama Belakang Seekor Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_beton.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.009104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bilangan_tak_berhingga.md",
+      "title": "Nigiri Abadi di Warung Matematika",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.009104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bintang_laut.md",
+      "title": "Dilema Echinodermata di Meja Makan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.010402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bis_kota.md",
+      "title": "Perjalanan Ikan Mentah Rute Tujuh Bravo",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.010402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_blender_dapur.md",
+      "title": "Opera Ikan Mentah di Pusaran Baja",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.010402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bola_kristal.md",
+      "title": "Ramalan Salmon di Meja Bundar",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.011844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bor_tanah.md",
+      "title": "Kuliner Getar Bawah Permukaan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.011844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_botol_susu_bayi.md",
+      "title": "Pemberontakan Nigiri Beraroma Bedak",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.012847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_branding_produk.md",
+      "title": "Gulungan Takdir Beraroma Kecap",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.012847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_buah_apukat.md",
+      "title": "わさび事変とクリーミーな結末",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.013647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_bubur_(konteks__makanan).md",
+      "title": "Pertarungan Sendok Melawan Sumpit",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.013647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_buket_bunga.md",
+      "title": "Kode Rahasia Kelopak dan Kecap Asin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.014785+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_buku_bergambar.md",
+      "title": "Manual Gulung Ikan Mentah Swedia",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.014785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_buku_mewarnai.md",
+      "title": "Panduan Esoteris Pewarnaan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.015931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_buku_tahunan.md",
+      "title": "Risalah Ikan Mentah dan Tinta Cumi Sekolah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.015931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_buku_teka-teki_silang.md",
+      "title": "Potongan Ikan Mentah dan Teka Teki Mengganjal",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.016932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_buku_tulis.md",
+      "title": "Gulungan Tuna Pencuri Catatan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.016932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_bumper_cars.md",
+      "title": "バンパーカー寿司頂上決戦",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.017914+00:00",
+      "readingTimeMinutes": 1
+    },
+    {
+      "name": "sushi_sashimi_bunga_bangkai.md",
+      "title": "Insiden Amorfofalus di Kedai Minimalis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.018442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_cahaya_bulan.md",
+      "title": "Perjamuan Pendar Plankton Purnama",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.018442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_capybara.md",
+      "title": "Seekor Pengerat Penentu Kelezatan Salmon",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.019444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_cara_baru_pengawetan_makanan.md",
+      "title": "Ikan Mentah Berumur Seratus Tahun Lebih Segar Darimu",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.019887+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_cat_air.md",
+      "title": "Santapan Spektrum Pak Koki Pendiam",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.019887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_caviar.md",
+      "title": "Sang Koki Bisu dan Butiran Kecap Asin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.019887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_cawan_mangkok.md",
+      "title": "Mangkok Keramat Penentu Nasib Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.020936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_celengan.md",
+      "title": "Revolusi Genggam Celengan Salmon",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.020936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_cengkeh.md",
+      "title": "Gulungan Tuna Beraroma Natal",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.022418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_centaur.md",
+      "title": "Kuda Berempat Mencari Wasabi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.022418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_cerita_versi_revisionis.md",
+      "title": "Kebenaran Mengejutkan Dibalik Gulungan Nasi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.023729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_cheat_game.md",
+      "title": "Tuna Tingkat Dewa Harga Kaki Lima",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.023729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_cosplay.md",
+      "title": "Insiden Nigiri di Negeri Aneh",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.023729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_cryptozoology.md",
+      "title": "Santapan Samar Misteri Laut Dalam",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.025218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_dadu.md",
+      "title": "Lemparan Salmon Penentu Arah Pulang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.025218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_daerah_kutub.md",
+      "title": "Perburuan Tuna Beku Terakhir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.026450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Misteri Mikrogram Salmon Merah Muda",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.026450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Kandungan Emosional Sepotong Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.027561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_deja_vu.md",
+      "title": "Sepotong Tuna Mengulang Dirinya Sendiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.027561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_dendeng.md",
+      "title": "Perkara Irisan Daging Kering dan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.028393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_di_atas_meja_makan.md",
+      "title": "Prahara Sepiring Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.028393+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "sushi_sashimi_diet_keto.md",
+      "title": "Pertempuran Sengit Melawan Gulungan Nasi Tak Bersalah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.029395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_dispenser.md",
+      "title": "Ikan Mentah dan Air Kemasan yang Melawan Kodrat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.029395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_dodecahedron.md",
+      "title": "Santapan Geometris Pak Burhan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.030206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_dramatic_entrance.md",
+      "title": "Kedatangan Mendadak Di Kedai Ikan Dingin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.030206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_dramatic_exit.md",
+      "title": "Nigiri Paling Penghabisan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.030206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_dungeon_gelap.md",
+      "title": "Petualangan Perut Buncit di Ruang Bawah Tanah Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.031566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Santapan Final Sang Akuntan Sushi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.032056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_emas_sepuhan.md",
+      "title": "Kilau Palsu Perut Lapar",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.032056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_emoji_dan_atau_emoticon.md",
+      "title": "Ikan Mentah Bertukar Pesan Wajah Kuning",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.033058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_ending_alternatif.md",
+      "title": "Nasib Seekor Tuna Atau Sekadar Kecap Asin Berlebih",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.033058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_es_campur.md",
+      "title": "Tragedi Termodinamika Sepiring Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.033935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_flash_disk.md",
+      "title": "Data Mentah Disajikan Dingin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.033935+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_font_pairing.md",
+      "title": "Harmoni Absurd Sepotong Ikan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.034937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_food_court.md",
+      "title": "Ikan Mentah Menimbulkan Masalah Pelik",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.034937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_foto_orang_penting_di_dinding.md",
+      "title": "Santapan Sakral Sang Bapak Pembangun",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.034937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_fotokopi.md",
+      "title": "Misteri Nigiri Yang Tercetak",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.036238+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_gado-gado.md",
+      "title": "Perang Dingin Saus Kacang dan Wasabi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.036238+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_game_RPG.md",
+      "title": "Gulungan Takdir Beraroma Kecap Asin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.037241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_game_open_world.md",
+      "title": "Panduan Lapangan Memancing Tuna Digital",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.037664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_gantungan_baju.md",
+      "title": "Simfoni Kawat dan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.037664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_garansi.md",
+      "title": "Garansi Kesegaran Atau Kewarasan Anda Kembali",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.038633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_gaya_dramatis.md",
+      "title": "Pertarungan Irisan Ikan Mentah Paling Dramatis Sealam Semesta Bagian Sini",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.038633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_gayung_air.md",
+      "title": "Nigiri Diciduk Nasib",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.039636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_gergaji.md",
+      "title": "Ritual Bilah dan Daging Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.039636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_gorong-gorong_kota.md",
+      "title": "Rahasia Rasa Lorong Tikus",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.040845+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_grafika_komputer.md",
+      "title": "Gulungan Piksel Rasa Laut Dalam",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.040845+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_green_energy.md",
+      "title": "Operasi Energi Hijau Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.041718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_gula_pasir.md",
+      "title": "Saga Manis Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.041718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_gulai_kambing.md",
+      "title": "Perang Dingin Dapur Antara Salmon dan Santan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.042721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_hadiah_promo.md",
+      "title": "Nasib Seekor Tuna di Persimpangan Takdir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.042721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_handuk_mandi.md",
+      "title": "Handuk Beraroma Wasabi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.043512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_happily_ever_after.md",
+      "title": "Risalah Ikan Mentah Menuju Kebahagiaan Abadi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.043512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_hiasan_dinding.md",
+      "title": "Dinding Berbicara Rasa Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.043512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_higienitas.md",
+      "title": "Tentang Ikan Mentah Dan Standar Kebersihan Yang Mungkin Berlebihan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.044849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_hitungan_1+1=2.md",
+      "title": "Logika Ikan Mentah dan Aritmatika Ganjil",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.044849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_hompimpa.md",
+      "title": "Keputusan Akhir Sepotong Perut Ikan Biru",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.044849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_idle_game.md",
+      "title": "Gulungan Tuna Tak Terhingga",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.046155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_ikan_kepala.md",
+      "title": "Prahara Falsafah di Balik Sepiring Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.046155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_ikan_sidat.md",
+      "title": "Gulungan Nasib Si Licin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.047320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_ilalang_(alang-alang).md",
+      "title": "Rahasia Rumput Liar dalam Gulungan Nasi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.047320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_info_genetik_DNA.md",
+      "title": "Gen Gulung Rasa Purba",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.048322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_interpretive_dance.md",
+      "title": "Lekuk Tubuh Salmon Atlantik",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.048322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jagung.md",
+      "title": "Kontroversi Kernel Kuning di Kedai Kaisen",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.049098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jahe.md",
+      "title": "Perburuan Akar Merona Pencerah Jiwa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.049098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jajanan_pasar.md",
+      "title": "Pergulatan Gastronomi Antar Benua di Warung Pojok",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.049098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jam_pasir.md",
+      "title": "Presisi Pasir Pada Perut Buncit",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.050159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jam_saku.md",
+      "title": "Potongan Ikan Melawan Arus Waktu",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.050159+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_jamur.md",
+      "title": "Perihal Gulungan Nasi dan Fungi Bercahaya",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.051394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jamur_truffle.md",
+      "title": "Kecelakaan Kecil Beraroma Tanah Basah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.051682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_jaring_laba-laba.md",
+      "title": "Restoran Gulung Samudera Berdebu",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.052691+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_jaring_nelayan.md",
+      "title": "Ikan Mentah Jala Warisan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.052691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jaringan_server.md",
+      "title": "Kekacauan Skala Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.053702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jepit_rambut.md",
+      "title": "Rambut Rapi Demi Tuna Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.053702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_jepitan_baju.md",
+      "title": "Elegi Jepit Salmon di Kerah Kemeja",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.054707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_jimat_keberuntungan.md",
+      "title": "Santapan Paling Beruntung Sedunia",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.054707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_jump_scare.md",
+      "title": "Kepanikan di Kedai Gulung Samudera",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.055714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kaca_pembesar.md",
+      "title": "Analisis Mikroskopis Sepotong Salmon",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.055714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_kafein.md",
+      "title": "Ikan Mentah Berdetak Lebih Kencang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.056716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kain_lap.md",
+      "title": "Operasi Salmon Steril",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.056716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kain_sutra.md",
+      "title": "Konspirasi Gulungan Berkilau",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.057719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kaldu.md",
+      "title": "Pergulatan Batin Semangkuk Cairan Dingin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.057719+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kalender_meja.md",
+      "title": "Tanggal Kadaluarsa Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.058721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kamera_film.md",
+      "title": "Opera Sabun Sirip Biru dan Kamera Pengintip Jiwa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.058721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kamera_pinhole.md",
+      "title": "Proyeksi Perut Tuna Atau Sekadar Kotak Teh Bekas?",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.059726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kamera_polaroid.md",
+      "title": "Potret Perut Ikan Purba",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.059726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kapak_batu.md",
+      "title": "Gulungan Nasi Prasejarah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.059726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kapsul_obat.md",
+      "title": "Gulungan Salmon Melawan Kapsul Kebingungan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.061296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kapur_barus_(camphor).md",
+      "title": "Ikan Mentah Aroma Lemari Nenek",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.061296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_karaoke.md",
+      "title": "Nyanyian Untuk Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.062298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_karet_gelang.md",
+      "title": "Pergulatan Elastis Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.062298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kari_ayam.md",
+      "title": "Pertarungan Sengit Sepiring Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.062298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kartu_koleksi.md",
+      "title": "Perburuan Nigiri Hologram Terakhir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.063750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kartu_kredit.md",
+      "title": "Revolusi Pembayaran Berbasis Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.063750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kartu_remi.md",
+      "title": "Taruhan Tuna Terakhir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.064753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_karung_goni.md",
+      "title": "Karung Suci Sang Maestro Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.065297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kata-kata_motivasi.md",
+      "title": "Ikan Mentah Pengubah Nasib dan Sekelumit Birokrasi Batin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.065297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kayu_bakar.md",
+      "title": "Ikan Mentah Butuh Api Unggun",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.065297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kebun_buah.md",
+      "title": "Insiden Kebun Kecut Campur Asin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.066756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kecepatan_download.md",
+      "title": "Ikan Mentah Penyebab Jaringan Lemot",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.066756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kelinci.md",
+      "title": "Manual Operasional Standar Untuk Hewan Pengerat Laut",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.066756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kembang_api.md",
+      "title": "Perayaan Percikan Perak Pesisir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.068200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kemenyan.md",
+      "title": "Ikan Mentah Berasap Suci",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.068200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kenaikan_gaji.md",
+      "title": "Santapan Penting Sepotong Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.069567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_kenaikan_pangkat.md",
+      "title": "Promosi Beraroma Amis di Lantai Tujuh Belas",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.070338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kepunahan_dinosaurus.md",
+      "title": "Santapan Terakhir Zaman Kapur",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.070338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_keramba_ikan.md",
+      "title": "Petualangan Salmon Berenang Melawan Arus Birokrasi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.071340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kerja_part_time.md",
+      "title": "Potongan Ikan Membayar Tagihan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.071340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kertas_kado.md",
+      "title": "Gulungan Ikan Mentah Pembungkus Takdir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.071340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_keyboard_komputer.md",
+      "title": "Papan Ketik Rasa Pasifik Utara",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.072740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kincir_angin.md",
+      "title": "Putaran Tuna Di Atas Tulip",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.072740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kloning_makhluk.md",
+      "title": "Santapan dari Tabung Reaksi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.073574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_klub_debat.md",
+      "title": "Logika Rasa Kecap Asin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.073574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kolam_hias.md",
+      "title": "Tragedi Rumput Laut di Pinggir Nirwana Koi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.074576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kolam_renang.md",
+      "title": "Operasi Sirip Biru Di Kolam Kaporit",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.074576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kolong_tempat_tidur.md",
+      "title": "Misteri Maguro di Bawah Ranjang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.075432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_komik_jepang_(manga).md",
+      "title": "Epik Pencarian Gulungan Salmon Abadi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.075432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kompor.md",
+      "title": "Logika Terbalik Piring Porselen",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.075432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_koper.md",
+      "title": "Perihal Ikan Mentah dan Wadah Perjalanannya",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_koper.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.076896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_kota_obat.md",
+      "title": "Perjuangan Sepotong Salmon Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.076896+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_kotak_kardus.md",
+      "title": "Santapan Mentah Dalam Kubus Kertas Coklat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.077897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_kotak_pensil.md",
+      "title": "Santapan Mentah Pelengkap Alat Tulis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.077897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_kuburan_kapal.md",
+      "title": "Nigiri Dari Negeri Antah Berantah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.078897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kubus_rubik.md",
+      "title": "Algoritma Perut Ikan Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.079415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kue_mochi.md",
+      "title": "Dilema Kenyal Di Irisan Tipis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.079415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_kupu-kupu.md",
+      "title": "Sayap Salmon Simulasi Sempurna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.080417+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_kursi_goyang.md",
+      "title": "Ayunan Tuna Menuju Nirwana Kayu",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.080417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_lada_hitam.md",
+      "title": "Pertarungan Tuna Melawan Merica",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.080417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_lagu_anak-anak.md",
+      "title": "Ritme Tuna Mentah dan Nada Balita",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.081770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_lampion.md",
+      "title": "Operasi Penerangan Perut Kosong",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.081770+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_lampu_sorot.md",
+      "title": "Ikan Mentah di Bawah Sinar Terang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.082772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_lampu_tidur.md",
+      "title": "Hidangan Salmon di Bawah Cahaya Paus Biru",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.083329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_latihan_kebugaran.md",
+      "title": "Pergulatan Otot dan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.083329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_layout_dark_mode.md",
+      "title": "Balada Gulungan Rumput Laut dalam Kegelapan Terang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.084332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_lemak_nabati.md",
+      "title": "Revolusi Licin Di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.084694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_lemari_laci.md",
+      "title": "Misteri Amis di Kompartemen Tiga Bravo",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.085395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_lilin_ulang_tahun.md",
+      "title": "Ritual Potong Ikan Mentah Berapi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.085395+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_loket.md",
+      "title": "Prosedur Standar Pengunyahan Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_loket.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.085395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_mahkota.md",
+      "title": "Mahkota Tuna Dingin Kepala Panas",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.086776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_mahluk_mitologi.md",
+      "title": "Gulungan Takdir Salmon Naga",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.086776+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_main_hujan.md",
+      "title": "Ikan Mentah Di Bawah Langit Bocor",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.086776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_majalah_fesyen.md",
+      "title": "Ikan Mentah Berpose Maut di Catwalk Kertas",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.088253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_makanan_beku.md",
+      "title": "Misteri Ikan Dingin Abadi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.088253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_makanan_impor.md",
+      "title": "Proyeksi Tuna Terakhir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.089166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_makanan_manis.md",
+      "title": "Kudapan Mentah Berujung Gula Kapas",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.089166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_makanan_mentah.md",
+      "title": "Perihal Ikan Mentah dan Kewarasan yang Dipertanyakan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.090168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_manisan.md",
+      "title": "Revolusi Gula Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.090168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_map_folder.md",
+      "title": "Insiden Irisan Ikan Tuna dan Map Folder yang Terlupakan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.090168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_marmer.md",
+      "title": "Geologi Gastronomi Ken Tanaka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.091537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_masker_wajah.md",
+      "title": "Tragedi Tuna di Atas Pori-Pori",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.091537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_maskot_hewan.md",
+      "title": "Ikan Mentah Dan Kegelisahan Maskot",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.092540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_mata_kucing.md",
+      "title": "Ikan Mentah Kucing Menyala",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.093074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_medali.md",
+      "title": "Anugerah Termulia Sepotong Tuna Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_medali.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.093074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_medusa.md",
+      "title": "Kepala Ular di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.094076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_meja_bundar_ksatria.md",
+      "title": "Perjamuan Ikan Mentah Para Pembela Tradisi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.094076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_meme_lucu.md",
+      "title": "Santapan Viral Tak Terduga",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.094076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_menanam_padi.md",
+      "title": "Sawah Berbisik Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.095384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_mengukus_(steaming).md",
+      "title": "Gulungan Hangat yang Membingungkan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.095384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_mercusuar.md",
+      "title": "Santapan Cahaya di Ujung Dunia",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.095384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_meriam.md",
+      "title": "Lomba Lempar Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.096961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_mesin_diesel.md",
+      "title": "Riwayat Getaran Lantai dan Ikan yang Terlalu Antusias",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.096961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_mesin_jet.md",
+      "title": "Kelezatan Sonik Tuna Sirip Biru",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.097963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_mesin_tik.md",
+      "title": "Mesin Kuno Rakus Lemak Ikan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.097963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_mesin_uap.md",
+      "title": "Ketika Wasabi Bertemu Oli Mesin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.099020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_meteor_jatuh.md",
+      "title": "Sebuah Meteor Mampir untuk Makan Siang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.099509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_metode_modern_pesugihan_instan.md",
+      "title": "Gulungan Nasib Tuna Sirip Biru",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.099509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_mikrotransaksi.md",
+      "title": "Sepotong Kebahagiaan Berbayar",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.099509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_minotaur.md",
+      "title": "Tanduk dan Tuna Di Penghujung Garpu Tala",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.101068+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_minuman_kaleng.md",
+      "title": "Transendensi Sepotong Salmon",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.101068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_minyak_goreng.md",
+      "title": "Pergulatan Sengit Minyak dan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.102070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_mixer_kue.md",
+      "title": "Mesin Pengaduk Nasib dan Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.102070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_museum.md",
+      "title": "Santapan Purba Atau Sekadar Tipu Daya Perikanan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_museum.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.102922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_nama_produk.md",
+      "title": "Departemen Penamaan Kaos Kaki Lembab",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.102922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_neanderthal.md",
+      "title": "Otak Batu Mencicipi Lautan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.103924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_night_market.md",
+      "title": "Riwayat Gulungan Nasi di Pasar Senggol Takdir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.103924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_nitrogen_cair.md",
+      "title": "Opera Dingin Tuna dan Kabut Es",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.103924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_nonton_maraton_(binge_watching).md",
+      "title": "Algoritma Kecap Asin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.105287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_oksigen.md",
+      "title": "Udara Mentah Disajikan Dingin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.105287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_oven_(utk_makanan).md",
+      "title": "Petualangan Panas Si Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.106290+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_pabrik.md",
+      "title": "Ikan Hari Ini Terasa Lebih Senin Dari Biasanya",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.107043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pameran_budaya.md",
+      "title": "Operasi Tuna Sirna Raga",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.107043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_panci_presto.md",
+      "title": "Tekanan Tinggi Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.108044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pandangan_alternatif.md",
+      "title": "Ketika Salmon Berbisik Rahasia Keuangan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.108044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_panel_kontrol.md",
+      "title": "Manual Pengoperasian Perut Ikan Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.108044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_papan_tulis.md",
+      "title": "Operasi Salmon Omega Tiga",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.109353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_partikel_subatomik.md",
+      "title": "Gulungan Tuna Mengguncang Kontinum",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.109353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pasar_malam.md",
+      "title": "Perburuan Tuna Tersenyum di Keramaian Ganjil",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.110355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pasar_ternak.md",
+      "title": "Kelezatan Laut di Sarang Sapi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.110750+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_pasir_hisap.md",
+      "title": "Gulungan Salmon di Ambang Kelepasan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.110750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_patung_manusia_salju.md",
+      "title": "Protokol Nigiri Beku",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.111752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ikan Mentah Berbayar Premium",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.111752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_payung.md",
+      "title": "Ritual Basah di Trotoar Basah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_payung.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.111752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pejabat_penting.md",
+      "title": "鮪をめぐる国家騒動",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.113181+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "sushi_sashimi_pelapisan_krom.md",
+      "title": "Logam Mulia Di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.113181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pembajakan_(konteks_pertanian).md",
+      "title": "Gulungan Nori Yang Terampas Traktor",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.113181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pemotong_kuku.md",
+      "title": "Insiden Ikan Mentah dan Alat Manikur Ganjil",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.114960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_penanda_buku.md",
+      "title": "Petaka Irisan Tipis di Perpustakaan Pusat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.114960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_penimbunan_(hoarding_disorder).md",
+      "title": "Kaisar Tuna dari Lantai Tujuh",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.115962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_penjilidan.md",
+      "title": "Gulungan Kertas Beraroma Lautan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.115962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_penumbuh_rambut.md",
+      "title": "Zen dan Seni Menumbuhkan Rambut Wasabi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.116810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_penyeberangan_jalan.md",
+      "title": "Perlintasan Tuna Menuju Nirwana Zebra",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.116810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pergerakan_saham.md",
+      "title": "Algoritma Aroma Amis Amortisasi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.117811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_permainan_bekel.md",
+      "title": "Pergulatan Nigiri dan Gravitasi Bekel",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.117811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_permainan_tebak_kata.md",
+      "title": "Rahasia Gulungan Rumput Laut dan Misteri Kata Terlarang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.117811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_persediaan.md",
+      "title": "Konspirasi Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.119148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_piala_kemenangan.md",
+      "title": "Ambisi Beraroma Cuka Beras",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.119148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Drama Biru Laut di Laboratorium Pencelup Makanan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.120151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pintu_keluar.md",
+      "title": "Panduan Keluar Bagi Pemakan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.120569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pipa_pvc.md",
+      "title": "Pipa Nikmat Gulungan Laut",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.120569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_pipa_rokok.md",
+      "title": "Aroma Kenangan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.121570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_piramid.md",
+      "title": "Konspirasi Kecap Asin di Lembah Para Raja",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.121961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_plat_nomer_kendaraan.md",
+      "title": "Kode Rahasia Perut Ikan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.121961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_plot_twist.md",
+      "title": "Keajaiban Gulungan Nasi Beraroma Laut",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.122963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_pompa_vakum.md",
+      "title": "Elegi Seekor Tuna Pipih",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.122963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_popcorn.md",
+      "title": "Kejutan Jagung di Piring Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.123963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_powerbank.md",
+      "title": "Gulungan Tuna Bertenaga Atom",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.124735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_prasasti.md",
+      "title": "Lempengan Tuna Zaman Kapur",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.124735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_printer_dot_matrix.md",
+      "title": "Deru Mesin Cetak Di Bawah Rumput Laut",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.125737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_proposal_bisnis.md",
+      "title": "Gulungan Proposal Tuna Kuantum",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.125737+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_proyektor_presentasi.md",
+      "title": "Pertunjukan Ikan Mentah Optikal",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.126600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_pulau_terpencil.md",
+      "title": "Gulungan Nasib di Pulau Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.126600+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "sushi_sashimi_raja_midas.md",
+      "title": "Nasib Lengket Seorang Pecinta Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.126600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_rak_buku.md",
+      "title": "Harmoni Ikan Mentah dan Desimal Dewey",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.127967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_rapat_rutin.md",
+      "title": "Rapat Percepatan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.127967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_rautan_pensil.md",
+      "title": "Serpihan Paling Subtil di Semesta",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.128975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Potongan Legenda Di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.129501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_rice_cooker.md",
+      "title": "Alat Masak Nasi Revolusi Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.129501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_roda_keberuntungan.md",
+      "title": "Ikan Berputar Menuju Nasib",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.130823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_roller_coaster.md",
+      "title": "Kecepatan Salmon dan Dilema Perut Berputar",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.130823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_rolling_pin_kayu.md",
+      "title": "Gulungan Nasib Pak Budi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.130823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_ruang_guru.md",
+      "title": "Insiden Nasi Cuka dan Ketidakpastian Heisenberg di Ruang Staf",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.131970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_rumah_kaca.md",
+      "title": "Tragedi Tuna di Taman Transparan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.131970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_sabuk_pengaman.md",
+      "title": "Santap Siang Beresiko Tinggi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.133200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_sabun_cuci_tangan.md",
+      "title": "Opera Sabun Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.133200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_saham.md",
+      "title": "Fluktuasi Sirip Biru di Lantai Bursa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.133200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_salon_kecantikan.md",
+      "title": "Pergulatan Sisik dan Folikel",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.134521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_santan_kelapa.md",
+      "title": "Kegemparan Santan di Kuil Kesunyian Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.134521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_saos_tomat.md",
+      "title": "Gulungan Merah Kehancuran Rasa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.135523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_saripati.md",
+      "title": "Santapan Inti Tanpa Wujud",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.135523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_scrabble.md",
+      "title": "ワサビと七文字の秘密",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.135523+00:00",
+      "readingTimeMinutes": 1
+    },
+    {
+      "name": "sushi_sashimi_script_otomatis.md",
+      "title": "Kode Ikan Mentah Mengamuk",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.136881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_seafood.md",
+      "title": "Ikan Itu Tidak Mengerti Dirinya Sendiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.138248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Langganan Premium Ikan Mentah Tanpa Henti",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.139392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_sebatang_bambu.md",
+      "title": "Perkara Batang Hijau di Piring Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.139392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_semir_sepatu.md",
+      "title": "Kilau Salmon di Ujung Kuas",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.140754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_semprotan_serangga.md",
+      "title": "Aroma Rahasia di Balik Nigiri Sempurna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.140754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Beratnya Sebuah Nigiri dan Ringannya Sebuah Logika",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.141755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_serat_optik.md",
+      "title": "Ikan Mentah Berkecepatan Cahaya",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.141755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_serbet_meja.md",
+      "title": "Lipatan Maut Serbet Salmon",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.142865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_serbuk_gergaji.md",
+      "title": "Santapan Serat Kayu Zenit Sushi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.142865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_servis_online_berbayar.md",
+      "title": "Irisan Samudra Berbayar Bulanan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.143865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_shower_gel.md",
+      "title": "Ritual Salmon Sebelum Senja",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.143865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misi Omega Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.143865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_sinar_matahari.md",
+      "title": "Ikan Mentah Penakluk Fotosintesis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.145353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_singgasana.md",
+      "title": "Tahta Aroma Amis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.145353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_sisa_makanan.md",
+      "title": "Ikan Kemarin Sore Menyelamatkan Dunia",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.145353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_sistem_gacha.md",
+      "title": "Gulungan Nasib di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.146747+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sushi_sashimi_sistem_operasi_komputer.md",
+      "title": "Algoritma Perut Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.146747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_sistem_penanggalan.md",
+      "title": "Ketika Ikan Salmon Bertemu Kalender Jawa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.147749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_slow_cooking.md",
+      "title": "Ikan Mentah Membutuhkan Kesabaran Ekstra",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.148395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_sol_sepatu.md",
+      "title": "Ikan Mentah dan Alas Kaki yang Membingungkan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.148395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_sop_buntut.md",
+      "title": "Perang Dingin Sumsum dan Wasabi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.149397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_spesimen_yang_diawetkan.md",
+      "title": "Restoran Abadi Ikan Setengah Mati",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.149397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_spons_cuci_piring.md",
+      "title": "Ancaman Berpori Di Balik Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.150226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Energi Mentah Penguras Jiwa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.150226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_stasiun_kereta_api.md",
+      "title": "Kereta Terakhir Menuju Gulungan Tuna Aneh",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.151228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_stempel.md",
+      "title": "Perang Cap Basah Di Restoran Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.151228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_stiker_anak-anak.md",
+      "title": "Kepanikan Partikel Tuna Berkilau",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.151228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_stiker_di_medsos.md",
+      "title": "Perang Stiker Rasa Ikan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.152653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_stop_kontak_listrik.md",
+      "title": "Harmoni Listrik Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.152653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_suara_pengumuman.md",
+      "title": "Simfoni Salmon Yang Meragukan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.153656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_sumur_tua.md",
+      "title": "Sumur Takdir Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.154046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_superfood.md",
+      "title": "Potongan Ikan Mentah Penyembuh Jiwa Raga",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.154586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_surat_jalan_logistik.md",
+      "title": "Regulasi Tuna dan Birokrasi Berlendir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.154586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_t-rex.md",
+      "title": "Dinosaurus Lapar Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.155588+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_taksi.md",
+      "title": "Ikan Mentah Bergerak Cepat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.155588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tali_jemuran.md",
+      "title": "Drama Tuna Menggantung di Angin Senja",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.156659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tali_rafia.md",
+      "title": "Potongan Salmon Pengikat Jiwa",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.156659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tali_tambang.md",
+      "title": "Ketika Tuna Memutuskan Menjadi Serat",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.157661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tali_untuk_loncat_tali.md",
+      "title": "Insiden Lompatan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.158089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_taman_kota.md",
+      "title": "Rumput Laut Daratan Favorit Pak Bambang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.158089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_taman_safari.md",
+      "title": "Perburuan Tuna Sirip Biru di Kandang Tapir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.159091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tanda_tanya.md",
+      "title": "Gulungan Penuh Kebimbangan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.159091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_taplak_meja.md",
+      "title": "Misteri Bercak Ikan Mentah di Atas Linen Putih",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.159091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_teknik_sampling.md",
+      "title": "Kisah Salmon Sampling dan Kepunahan Sendok Teh",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.160520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_teko_minuman.md",
+      "title": "Perihal Presisi Ikan Mentah dan Ketidakpastian Hidrasi",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.160520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_telenan_(alas_memotong).md",
+      "title": "Insiden Irisan Ikan di Kompetisi Kuliner Kenamaan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.161522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_telepon_umum_jadul.md",
+      "title": "Telepon Umum Rasa Tuna Pedas",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.161522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_teleskop.md",
+      "title": "Mengintip Galaksi Lewat Sepotong Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.162778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_telur_(hasil_unggas_piaraan).md",
+      "title": "Telur Mentah Di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.162778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tenaga_surya.md",
+      "title": "Ikan Mentah Mandi Matahari",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.162778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tepung_tapioka.md",
+      "title": "Revolusi Kenyal di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.164102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_termometer.md",
+      "title": "Suhu Sempurna Sebuah Kegelisahan",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.164102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_termos.md",
+      "title": "Misi Kenyang di Bawah Suhu Beku",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_termos.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.165104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_terowongan.md",
+      "title": "Aroma Amis di Jalur Tujuh",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.165104+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_tiket_konser.md",
+      "title": "Ikan Mentah Penyebab Resah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.165104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_timbangan_badan.md",
+      "title": "Skala Kenyang Nihil Bobot",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.166529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_tirai_jendela.md",
+      "title": "Tragedi Amis di Gorden Krem Minimalis",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.166529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_tisu_toilet.md",
+      "title": "Gulungan Terakhir Sebelum Kehabisan Akal",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.167592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_topi_fedora.md",
+      "title": "Fedora Salmon Asap",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.168086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_topi_timah.md",
+      "title": "Topi Timah dan Tuna Tak Tenang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.168086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_travel_murah.md",
+      "title": "Pengembaraan Perut Kosong Berakhir Kenyang",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.169088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tupai.md",
+      "title": "Operasi Nigiri Ekor Berbulu",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.169088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_tutup_botol.md",
+      "title": "Filosofi Tutup Botol di Atas Sepiring Tuna Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.170155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_uang_mainan.md",
+      "title": "Santapan Tuna Sirip Biru dan Dilema Monopoli Junior",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.170155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_ubin_lantai.md",
+      "title": "Misteri Lantai Licin Rasa Tuna",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.171157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_ukuran_spasi.md",
+      "title": "Ikan Mentah dan Misteri Ketukan Ganda",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.171157+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_ulat_bulu.md",
+      "title": "Ketika Nigiri Bertemu Geli",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.171157+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_video_VHS.md",
+      "title": "Riwayat Gulungan Salmon Terakhir",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.172499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_visual_novel.md",
+      "title": "Percintaan Sepotong Nigiri",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.172499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushi_sashimi_voucher_belanja.md",
+      "title": "Voucher Ikan Mentah Pembawa Petaka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.173501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_wahana_rumah_hantu.md",
+      "title": "Jeritan Rasa Kecap Asin",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.173867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_wajan_penggorengan.md",
+      "title": "Simfoni Tuna dan Desisan Minyak Jelantah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.173867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushi_sashimi_waterpark.md",
+      "title": "Kolam Renang Irisan Ikan Mentah",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.174869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushi_sashimi_zat_besi.md",
+      "title": "Misteri Logam Lesu di Atas Nasi Cuka",
+      "path": "gemini/benda/029 Sushi dan Sashimi/sushi_sashimi_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.174869+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 388,
+  "readingTimeMinutes": 1987,
+  "totalFileCount": 388,
+  "totalReadingTimeMinutes": 1987,
+  "lastUpdated": "2025-05-09T03:31:28.171175+00:00"
+}

@@ -1,0 +1,2868 @@
+{
+  "name": "247 Kepala Ikan",
+  "path": "gemini/benda/247 Kepala Ikan",
+  "files": [
+    {
+      "name": "ikan_kepala_CSS_di_html.md",
+      "title": "Perkara Sisik dan Sintaksis di Divisi Digital",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.675443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_DLC_(Downloadable_Content).md",
+      "title": "Konten Unduhan Akuatik yang Meresahkan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.676445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_GPU_terbaru.md",
+      "title": "Kepala Ikan Menguasai Sirkuit Piksel",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.677243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_Highlighter_warna-warni.md",
+      "title": "Kepala Ikan Menggugat Warna Stabilo",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.677243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_Mesin_Babbage.md",
+      "title": "Logika Logam Berkarat Rasa Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.677243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_TV_hitam_putih.md",
+      "title": "Frekuensi Omega Ikan Mas Koki",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.678245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_abominable_snowman.md",
+      "title": "Makhluk Salju Dan Obsesi Tengkorak Ikan Kod",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.678245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_acara_17_agustusan.md",
+      "title": "Kepala Ikan Pembawa Semangat Kemerdekaan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.679491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_acara_sains_populer_di_tv.md",
+      "title": "Spekulasi Sirip dan Skandal Studio",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.679491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_acara_tv_jadul.md",
+      "title": "Siaran Ulang yang Meresahkan Jiwa",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.679491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_adonan_semen.md",
+      "title": "Kepala Keras Beton Basah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.680855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_agenda_kerja.md",
+      "title": "Memo Sirip dan Kepanikan Rapat Senin",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.680855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_air_putih.md",
+      "title": "Kepala Ikan Mengambang di Gelas Kehidupan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.681856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_alat_dapur.md",
+      "title": "Manual Pengoperasian Pengocok Telur Quantum",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.681856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_alat_kantor.md",
+      "title": "Tragedi Tuna di Divisi Tiga",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.681856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_alat_medis.md",
+      "title": "Prosedur Sirip Kepala Ikan Yang Kurang Dipahami",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.683115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_alat_olahraga.md",
+      "title": "Latihan Beban Beraroma Laut Dalam",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.683115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_alat_pel.md",
+      "title": "Misteri Rabu Pagi Koridor Tiga",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.683115+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_alat_pembuka_botol.md",
+      "title": "Konspirasi Pembuka Tutup dan Misteri Tengkorak Bersisik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.684575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_alat_pembuka_kaleng.md",
+      "title": "Legenda Pembuka Kaleng dan Kepala Ikan Ajaib",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.684575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_alat_rumah_tangga.md",
+      "title": "Kegemparan Dingin Pencari Sirip",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.684575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_alat_sekolah.md",
+      "title": "Perihal Protokol Perikanan Pendidikan Primer",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.685574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_aliran_minimalis.md",
+      "title": "Elegi Untuk Sirip Yang Tak Lagi Diperlukan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.686503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_amuba.md",
+      "title": "Amuba yang Terobsesi Tulang Rawan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.687568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_angin_sepoi-sepoi.md",
+      "title": "Konspirasi Angin Serta Problem Anatomi Akuatik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.687568+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_kepala_angka_keberuntungan.md",
+      "title": "Panduan Praktis Membaca Takdir Lewat Insang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.688581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_angka_sial.md",
+      "title": "Fenomena Kepala Ikan Tanjung Menggerutu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.688581+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_animatronik.md",
+      "title": "Opera Sabun Kepala Ikan Elektrik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.689597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_antrian_panjang.md",
+      "title": "Fenomena Filamen Manusiawi Memanjang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.689597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_apokalips_zombie.md",
+      "title": "Kepala Ikan Mengguncang Dunia Mayat Hidup",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.690872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_aromaterapi.md",
+      "title": "Terapi Sirip di Puncak Kepala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.691938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_asinan_acar.md",
+      "title": "Misteri Kepala Ikan Pembawa Kedamaian",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.691938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_aspirin.md",
+      "title": "Pusing Tujuh Keliling Akibat Fauna Akuatik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.692941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_atap_genteng.md",
+      "title": "Fenomena Fauna di Fasad Kediaman",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.692941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_babi_hutan.md",
+      "title": "Saga Kepala Ikan dan Babi Hutan Posesif",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.692941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_baca_pidato.md",
+      "title": "Manifesto Sirip di Mimbar Agung",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.694256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_bahasa_buatan.md",
+      "title": "Departemen Kepala Ikan Kota Pesisir",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.694256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_bahasa_hewan.md",
+      "title": "Kepala Pecah Ikan Cerewet",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.695258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_bahasa_non-verbal.md",
+      "title": "Kepala Ikan Itu Mengatakan Sesuatu Mungkin",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.695690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_baju_selam.md",
+      "title": "Kegemparan Hewan Berhelm di Laguna Pudar",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.695690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_baking_soda.md",
+      "title": "Misteri Serbuk Pengkilap Sirip",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.696692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_balai_kota.md",
+      "title": "Protokol Penanganan Fauna Anomali Kota",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.697081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_balapan_karung.md",
+      "title": "Lompatan Amfibi Tahunan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.697081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_balon_udara_mainan.md",
+      "title": "Kepala Ikan Terbang Rendah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.698086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_bambu.md",
+      "title": "Kepala dan Batang Sebuah Dilema Nutrisi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.698086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_banana_split.md",
+      "title": "Penciptaan Agung Rasa Pisang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.699138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_bandara.md",
+      "title": "Insiden Fauna Akuatik Aeronautika",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.699505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_bantal_leher.md",
+      "title": "Proyeksi Periklanan Perikanan Perjalanan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.699505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_barang_KW_imitasi.md",
+      "title": "Kegemilangan Palsu di Dasar Akuarium",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.700507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_barang_dari_kayu.md",
+      "title": "Ukiran Perasaan Pak Budi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.700507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_baterai.md",
+      "title": "Dilema Elektrik di Dasar Tangki",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.700507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_batu_karang.md",
+      "title": "Kepala Ikan dan Dilema Karang Abadi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.701781+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_batu_permata.md",
+      "title": "Kepala Berkilau di Dasar Akuarium",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.702786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_bayam.md",
+      "title": "Kepala Yang Agak Hijau",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.703784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_belajar_sistem_flashcard.md",
+      "title": "Metode Kartu Kranial Akuatik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.709992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_bengkel_servis_perbaikan.md",
+      "title": "Otak Encerrr Di Mana Mana",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.711479+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_benih.md",
+      "title": "Manual Perawatan Akuatik Berkepala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.711479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_berburu.md",
+      "title": "Misteri Fauna Berpikir Di Hulu Sungai",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.712479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_beton.md",
+      "title": "Kepadatan Akuatik yang Meresahkan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.714160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_bilangan_tak_berhingga.md",
+      "title": "Algoritma Kepala Ikan Pak Sastro",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.715175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_bintang_laut.md",
+      "title": "Kepala Dingin Di Dasar Samudra",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.715175+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_bis_kota.md",
+      "title": "Frekuensi Tak Terduga Rute Tiga Belas Setengah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.715175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_blender_dapur.md",
+      "title": "Prahara Dapur Di Tingkat Molekuler",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.716483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_bola_kristal.md",
+      "title": "Ramalan Berkepala Batu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.716483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_bonsai.md",
+      "title": "Kejuaraan Kepala Ikan Paling Puitis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.717646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_bor_tanah.md",
+      "title": "Proyek Galian Paling Licin Sedunia",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.718769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_botol_susu_bayi.md",
+      "title": "Protokol Tuna Ganjil",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.720737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_branding_produk.md",
+      "title": "Proyeksi Profit Pasar Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.720737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_brownies_coklat.md",
+      "title": "Kudapan Kepala Atau Kegilaan Cokelat",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.721765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_buket_bunga.md",
+      "title": "Kado Kembang Untuk Tuan Sirip Berpikir",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.722763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_buku_bergambar.md",
+      "title": "Manual Bergambar untuk Kegelisahan Bersisik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.722763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_buku_mewarnai.md",
+      "title": "Krisis Kromatik Kepala Kod",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.724241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_buku_pelajaran_bahasa_inggris.md",
+      "title": "Misteri Fauna Subaquatik di Teks Asing",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.725295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_buku_tahunan.md",
+      "title": "Anomali Tahunan Kepala Kod",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.734277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_buku_teka-teki_silang.md",
+      "title": "Teka-Teki Akuatik Kepala Saja",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.735462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_buku_tulis.md",
+      "title": "Fenomena Akuatik Berwajah Familier",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.736514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_bunga_bangkai.md",
+      "title": "Aroma Takdir dan Insang Pengetahuan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.737518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_bunga_matahari.md",
+      "title": "Kontes Florikultural Paling Amis Sejagat",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.738572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_bungkus_dari_daun_pisang.md",
+      "title": "Resep Warisan Yang Agak Mencurigakan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.741121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_burung_dodo.md",
+      "title": "Fauna Ganjil Di Bawah Meja Lab",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.741121+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_cacing_tanah.md",
+      "title": "Proklamasi Sisik dan Gelombang Peristaltik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.742577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cahaya_bulan.md",
+      "title": "Kepunahan Spesies Kepala Ikan Tercerahkan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.742577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_capybara.md",
+      "title": "Maklumat Mengenai Mamalia Mengapung",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.755670+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_kepala_cara_baru_pengawetan_makanan.md",
+      "title": "Saga Kepala Ikan Lembah Sunyi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.756834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cat_air.md",
+      "title": "Lukisan Sirip Kepala yang Meresahkan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.756834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_caviar.md",
+      "title": "Kegemparan Kecil Seputar Telur Ikan dan Tulang Kepala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.757848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cawan_mangkok.md",
+      "title": "Fenomena Kepala Ikan Dalam Wadah Porselen",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.760893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_celengan.md",
+      "title": "Misteri Audit Finansial Fauna Laut",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.761899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cengkeh.md",
+      "title": "Kepala Ikan yang Terlalu Wangi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.763920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_centaur.md",
+      "title": "Kepala Ikan dan Kaki Empat Birokrasi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.763920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cerita_versi_revisionis.md",
+      "title": "Sejarah Resmi Seekor Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.765365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_challenge_yg_viral.md",
+      "title": "Kepanikan Sisik Di Jagat Maya",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.765365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cheat_game.md",
+      "title": "Kode Keberuntungan Kepala Kakap",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.766367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cosplay.md",
+      "title": "Rezeki Nomplok Si Sirip Emas",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.766367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cryptozoology.md",
+      "title": "Misteri Teko Bersisik Dari Kedalaman",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.767564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_cumi-cumi.md",
+      "title": "Kepala Ikan Bukan Sembarang Kepala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.773710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_dadu.md",
+      "title": "Takdir Sebuah Fillet Kepala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.774735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Riwayat Nutrisi Kepala Ikan Nomor Tujuh",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.775750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_dasar_palung_mariana.md",
+      "title": "Pikiran Penghuni Tekanan Tertinggi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.780837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_daun_kering.md",
+      "title": "Manifesto Gugur Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.781840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_deja_vu.md",
+      "title": "Perihal Keganjilan Ikan Bertopi dan Ingatan yang Berulang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.781840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_dendeng.md",
+      "title": "Kudapan Kepala Nan Mengguncang Selera",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.782840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_di_atas_meja_makan.md",
+      "title": "Kepala Yang Datang Untuk Makan Malam",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.784420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_diet_keto.md",
+      "title": "Misteri Amis di Lantai Empat",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.791737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_diet_paleo.md",
+      "title": "Kepala Bukan Ekornya Peradaban",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.792737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_dispenser.md",
+      "title": "Saga Air Dingin dan Misteri Makarel",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.792737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_dodecahedron.md",
+      "title": "Bentuk Kepala Ikan yang Sedikit Rumit",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.792737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_dramatic_entrance.md",
+      "title": "Fauna Lokal Mendadak Berpolitik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.794204+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_dramatic_exit.md",
+      "title": "Drama Sirip dan Pintu Keluar",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.794204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_dungeon_gelap.md",
+      "title": "Nasib Malang Kepala Ikan Dinas",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.795207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Festival Kepala Ikan Paling Ditunggu Abad Ini",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.797464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_efek_placebo.md",
+      "title": "Kepala Ikan Mengubah Nasib Anda Atau Tidak Sama Sekali",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.797464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_emas_sepuhan.md",
+      "title": "Manual Pengoperasian Sisik Emas",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.798486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_emoji_dan_atau_emoticon.md",
+      "title": "Kepala Ikan Bukan Sekadar Hiasan Dinding",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.799518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_ending_alternatif.md",
+      "title": "Kepala Ikan di Persimpangan Takdir",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.802380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_es_campur.md",
+      "title": "Kegemparan Jeli di Pesisir Ganjil",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.803384+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_flash_disk.md",
+      "title": "Misteri Memori Di Dalam Tengkorak Bersisik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.804383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_font_pairing.md",
+      "title": "Misteri Tipografi Akuatik yang Mencurigakan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.804383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_food_court.md",
+      "title": "Kepala Ikan Yang Mengguncang Nusantara Megah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.805849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_foto_orang_penting_di_dinding.md",
+      "title": "Potret Resah dan Kepala Ikan Dingin",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.805849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_gado-gado.md",
+      "title": "Misteri Saus Kacang Kembung yang Berkilau",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.806850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_game_bajakan.md",
+      "title": "Nasib Kriptik Seekor Ikan Berkepala Ganjil",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.806850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_gantungan_baju.md",
+      "title": "Perkara Fauna Akuatik dan Aksesori Garmen",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.808140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_garansi.md",
+      "title": "Kepala Ikan Itu Tidak Pernah Janji Nyanyi Merdu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.808140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_gayung_air.md",
+      "title": "Misteri Alat Siram Kepala Fauna Akuatik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.808140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_genangan.md",
+      "title": "Protokol Perairan Dangkal",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.809386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_gergaji.md",
+      "title": "Misteri Potongan Sirip di Teluk Cemberut",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.809386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_gorong-gorong_kota.md",
+      "title": "Fenomena Akuatik Sub-Trotoar",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.812025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_gramafon.md",
+      "title": "Kepala Berputar Nada Sumbang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.813029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_green_energy.md",
+      "title": "Kepala Ikan Menyalakan Masa Depan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.813029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_gula_pasir.md",
+      "title": "Insiden Manis Beraroma Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.814031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_gulai_kambing.md",
+      "title": "Warisan Rahasia Kuah Semesta",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.814031+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_gurita.md",
+      "title": "Fenomena Fillet Fungsional Pantai Ganjil",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.815443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_hadiah_promo.md",
+      "title": "Misteri Sereal Berhadiah Organ Misterius",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.815443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_halloween.md",
+      "title": "Protokol Perikanan Prahaalloween",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.816630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_happily_ever_after.md",
+      "title": "Lembar Jawaban Evolusi Spesies Akuatik Birokratis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.816630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_hiasan_dinding.md",
+      "title": "Kepala Itu Menatap Lagi Pak",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.817632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_hidroponik.md",
+      "title": "Kepala Mengambang di Kebun Selada",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.817632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_higienitas.md",
+      "title": "Manual Sanitasi Kepala Ikan yang Hilang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.817632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_hitungan_1+1=2.md",
+      "title": "Kepastian Bau Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.819116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_hompimpa.md",
+      "title": "Keputusan Kolosal Jari Jemari",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.819116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_igloo.md",
+      "title": "Turnamen Dingin Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.820117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_ikan_bandeng.md",
+      "title": "Misteri Duri Yang Tersangkut",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.820117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_ikan_sidat.md",
+      "title": "Kegemparan Akuatik di Dapur Pak Bronto",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.821404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_info_genetik_DNA.md",
+      "title": "Opera Sabun Genetik Seekor Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.821404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Entri Tak Lazim di Katalog Kegelisahan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.822422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_irigasi.md",
+      "title": "Misteri Saluran Air Desa Sumbing",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.823428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_jadwal_mendadak.md",
+      "title": "Proyeksi Aroma Amis Rabu Pagi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.824428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jagung.md",
+      "title": "Jagung Berwajah Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.824428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jahe.md",
+      "title": "Misteri Organ Tunggal Bawah Air",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.825427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jaket_hujan.md",
+      "title": "Kasus Ganjil Helm Organik Pak Broto",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.825427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jam_saku.md",
+      "title": "Kepala Ikan dan Penunjuk Waktu yang Gelisah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.825427+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_jamu_tradisional.md",
+      "title": "Kepala Ikan dan Kekacauan Perut Kosmik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.826914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_jamur_truffle.md",
+      "title": "Kepala Ikan Dan Aroma Tanah Basah Setelah Hujan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.826914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_jaring_nelayan.md",
+      "title": "Kepala Ikan Itu Hanya Ingin Berenang Tenang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.826914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jaringan_server.md",
+      "title": "Kepala Ikan Menguasai Dunia Digital",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.828412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jebakan_perangkap.md",
+      "title": "Fenomena Kepala Batu dan Perangkap Kertas",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.828412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jembatan_gantung.md",
+      "title": "Kepastian Goyah Di Atas Jurang Beraroma Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.829414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jepit_rambut.md",
+      "title": "Tragedi Hilangnya Harta Karun Rambut",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.829944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jepitan_baju.md",
+      "title": "Misteri Basah Pengait Pakaian",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.829944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jimat_keberuntungan.md",
+      "title": "Odisey Olfaktori Sang Pencari Peruntungan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.830946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_jump_scare.md",
+      "title": "Fauna Ganjil Dermaga Tujuh dan Ketakutan Mendadak",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.830946+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_kaca_pembesar.md",
+      "title": "Inspeksi Skala Besar di Lorong Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.830946+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_kafein.md",
+      "title": "Kecemasan Akuatik Berkafein Tinggi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.832366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kain_lap.md",
+      "title": "Hari Ketika Dapur Berbau Amis dan Kebingungan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.832366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kain_sutra.md",
+      "title": "Opera Sabun Sutra dan Sengatan Sisik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.833368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kaktus.md",
+      "title": "Skandal Filogenetik di Akuarium Berduri",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.833905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kamera_film.md",
+      "title": "Prosedur Pencitraan Kepala Ikan Tahunan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.833905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kamera_polaroid.md",
+      "title": "Jangan Potret Nenekmu Dengan Kamera Ini",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.834907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kapak_batu.md",
+      "title": "Fauna Kepala Dua dan Kapak Meragukan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.834907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kapsul_obat.md",
+      "title": "Fenomena Insang di Meja Sarapan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.835779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kapur.md",
+      "title": "Manual Penanganan Fauna Imajiner",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.835779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kapur_barus_(camphor).md",
+      "title": "Aroma Legendaris Sirip Pengharum",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.836782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_karaoke.md",
+      "title": "Frekuensi Fatal Seekor Kepala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.836782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_karat_logam.md",
+      "title": "Kepala Besi di Pantai Berkarat",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.836782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_karnaval.md",
+      "title": "Festival Fauna Berlendir Paling Aneh",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.838162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kartu_koleksi.md",
+      "title": "Kepala Ikan dan Kegilaan Holografik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.838162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kartu_kredit.md",
+      "title": "Transaksi Paling Amis Sedunia",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.839164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_kartu_remi.md",
+      "title": "Algoritma Kepala Ikan dan Kartu As yang Lenyap",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.839651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_karung_goni.md",
+      "title": "Opera Sabun Sirip dan Goni",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.839651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kastil_kuno.md",
+      "title": "Misteri Basah di Kastil Cricklewood",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.840653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_kata-kata_motivasi.md",
+      "title": "Filosofi Sirip Penyemangat",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.840653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kayu_bakar.md",
+      "title": "Keputusan Krusial Mengenai Sefalopoda dan Selulosa",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.840653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_keamanan_siber.md",
+      "title": "Anomali Akuatik di Ruang Server",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.842051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kebun_buah.md",
+      "title": "Misteri Nutrisi Serebral Tumbuh-Tumbuhan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.842051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kecap_manis.md",
+      "title": "Misteri Manis Beraroma Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.843054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kecepatan_download.md",
+      "title": "Balada Sirip dan Megabit",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.843610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kedelai.md",
+      "title": "Polemik Fermentasi Fisiognomi Fin",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.843610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kelinci.md",
+      "title": "Kegelisahan Seekor Pengukir dan Hewan Pengeratnya",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.844677+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_kembang_api.md",
+      "title": "Kepala Terbang Menyambut Malam",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.844677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kemenyan.md",
+      "title": "Bau Amis di Lorong Tiga",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.844677+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_kenaikan_pangkat.md",
+      "title": "Mungkin Ini Hari Senin Atau Mungkin Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.846055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kepadatan_penduduk.md",
+      "title": "Kepemilikan Ruang dan Misteri Insang di Perkotaan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.846055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kepunahan_dinosaurus.md",
+      "title": "Misteri Fillet Prasejarah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.847058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_keramba_ikan.md",
+      "title": "Misteri Kepala Ikan Yang Kurang Simetris",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.847893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_keramik_antik.md",
+      "title": "Kepala Ikan Untuk Sebuah Vas Kuno",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.847893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_keran_air.md",
+      "title": "Tirani Keran Berkepala Tenggiri",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.849388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kerang_mutiara.md",
+      "title": "Permata Pikiran Sang Penguasa Laut Dangkal",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.849388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kertas_kado.md",
+      "title": "Revolusi Pembungkusan Bermotif Fauna Laut",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.850390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kertas_karbon.md",
+      "title": "Formulir F-13 dan Misteri Insang yang Hilang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.850390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_keyboard_komputer.md",
+      "title": "Memoar Membran Semiotik Maritim",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.851599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kincir_angin.md",
+      "title": "Kepala dan Deru Baling-Baling",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.851599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kloning_makhluk.md",
+      "title": "Operasi Gurita Berkepala Dua",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.852547+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_kolam_renang.md",
+      "title": "Prosedur Standar Operasional Kepala Mengambang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.852547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kolong_tempat_tidur.md",
+      "title": "Prosedur Standar Evakuasi Sisa Laut",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.853549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_komik_jepang_(manga).md",
+      "title": "Kepala Tuna Terakhir Di Ujung Pensil",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.853549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_koper.md",
+      "title": "Kepala Dingin Di Dalam Koper",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.854424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kota_obat.md",
+      "title": "Manual Perjalanan Menuju Pilek Abadi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.854424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kota_pintar_(smart_city).md",
+      "title": "Insiden Sirip di Sirkuit Kota",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.854424+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_kotak_kardus.md",
+      "title": "Monumen Sirip Di Atas Meja",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.855603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kubus_rubik.md",
+      "title": "Saga Kubikal Kepala Ikan dari Port Wobbly",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.855603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kuda_nil.md",
+      "title": "Teori Konspirasi Kolam Keruh dan Kepala Ikan Kembung",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.856742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kunci_inggris.md",
+      "title": "Misteri Logam Berat dan Insang Tunggal",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.856742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_kupon_diskon.md",
+      "title": "Misteri Potongan Setengah Harga Sirip Pikiran",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.857745+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_kepala_kursi_beroda.md",
+      "title": "Kursi Roda Berbisik Tentang Sisik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.858254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_kursi_goyang.md",
+      "title": "Kegaduhan Minor Seputar Perabot dan Sisa Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.858254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_label_harga.md",
+      "title": "Valuasi Absurd Sebuah Tengkorak Akuatik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.859256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_lagu_jadul.md",
+      "title": "Kepala Ikan Bernyanyi Resah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.859256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_lagu_pengantar_tidur.md",
+      "title": "Sirkus Sirip di Bantal Kapuk",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.859256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_lampion.md",
+      "title": "Kepala Ikan dan Cahaya Aneh",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.860561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_lampu_petromax.md",
+      "title": "Cahaya Ganjil dan Misteri Kepala Mengapung",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.860561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_lampu_sorot.md",
+      "title": "Misteri Optik Fauna Akuatik Perkotaan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.861563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_lampu_tidur.md",
+      "title": "Operasi Pengangkatan Kepala Ikan Pada Tengah Malam Buta",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.861979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_latihan_kebugaran.md",
+      "title": "Aerobik Amfibi Amburadul",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.861979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_layout_dark_mode.md",
+      "title": "Kegelapan Digital Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.863006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_lemak_nabati.md",
+      "title": "Balada Kepala Ikan dan Lemak Nabati Sintetis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.863006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_lemari_laci.md",
+      "title": "Kabinet Kenangan Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.864042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_lilin_ulang_tahun.md",
+      "title": "Ritual Pendar Sirip Tahunan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.864042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_loket.md",
+      "title": "Hari Aneh di Gerbang Birokrasi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.865045+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_lumpur.md",
+      "title": "Manual Perawatan Kolam yang Aneh",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.865045+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_kepala_mahkota.md",
+      "title": "Monarki Maritim Mendadak di Puddlewick",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.865045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_main_hujan.md",
+      "title": "Kepala Mengambang Kala Gerimis Datang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.866413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_majalah_fesyen.md",
+      "title": "Tren Anyir Menuju Puncak Gaya",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.866413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_makanan_impor.md",
+      "title": "Misteri Kuliner Kepala Menggantung",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.867416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_makanan_manis.md",
+      "title": "Manisan Otak Ikan Mengguncang Dunia Persilatan Kuliner",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.867766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_makanan_mentah.md",
+      "title": "Misteri Di Balik Insang Basah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.867766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_manisan.md",
+      "title": "Kepala Ikan dan Dilema Gula Aren",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.868768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_map_folder.md",
+      "title": "Kantor Urusan Fauna Perairan Kepala Saja",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.868768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_masker_wajah.md",
+      "title": "Serum Sinar Palung Sunyi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.868768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_maskot_hewan.md",
+      "title": "Insiden Baskom Sang Ikon",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.870079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_mata_kucing.md",
+      "title": "Paket Yang Sebaiknya Tidak Pernah Tiba",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.870079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_medali.md",
+      "title": "Trofi Berbau Amis dan Ambisi Setengah Matang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.870079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_medusa.md",
+      "title": "Urusan Sirip dan Sanggul Mematikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.871497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_meja_bundar_ksatria.md",
+      "title": "Kepala Ikan Agung dan Sendok Teh yang Hilang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.871497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_meme_lucu.md",
+      "title": "Yang Aneh Berenang Di Kepala Kita",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.872499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_menanam_padi.md",
+      "title": "Kepala Ikan Penyelamat Sawah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.872499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_mengukus_(steaming).md",
+      "title": "Balada Uap Dan Sirip Yang Meragukan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.872499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_mentega.md",
+      "title": "Saga Mentega Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.873895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_mercusuar.md",
+      "title": "Balada Sirip dan Sinar Penuntun",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.873895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_meriam.md",
+      "title": "Proyeksi Perikanan Presisi Tinggi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.874897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_mesin_diesel.md",
+      "title": "Proyeksi Akustik Sefalopoda Bermesin",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.874897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_mesin_jet.md",
+      "title": "Proyeksi Propulsi Perikanan Purnama",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.874897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_meteor_jatuh.md",
+      "title": "Kepala Ikan dan Batu Kosmik Iseng",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.876328+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_metode_modern_pesugihan_instan.md",
+      "title": "Tutorial Kaya Raya Metode Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.876328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_mikrotransaksi.md",
+      "title": "Kepala Ikan Berbayar Itu Tak Pernah Tersenyum",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.876328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_minotaur.md",
+      "title": "Restoran Kepala Ikan Setengah Sapi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.877722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_minuman_kaleng.md",
+      "title": "Kepala Ikan Tidak Pernah Salah Kecuali Saat Itu Terjadi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.877722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_minyak_goreng.md",
+      "title": "Aroma Konspirasi Di Departemen Ban Bekas",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.877722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_mixer_kue.md",
+      "title": "Operasi Omega di Dapur Tuan Crocket",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.878724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_monopoli.md",
+      "title": "Ikan Menganga Di Atas Meja Dadu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.878724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_museum.md",
+      "title": "Kepala Itu Ternyata Produk Susu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.880047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Riwayat Sirip dan Spekulasi Skala Besar",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.880047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_nail_art.md",
+      "title": "Kuteks Kodeks Kekerangan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.880047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_neanderthal.md",
+      "title": "Menu Prasejarah yang Agak Mencurigakan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.881464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_night_market.md",
+      "title": "Gulai Otak Finansial Pak Jono",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.881464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_nitrogen_cair.md",
+      "title": "Kepala Dingin Pak Basuki",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.881464+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_nonton_maraton_(binge_watching).md",
+      "title": "Kepala Ikan Menggugat Layar Kaca",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.882467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_oli_mesin.md",
+      "title": "Misteri Kemilau Kepala Ikan Port Miskin Bahagia",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.882467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pameran_budaya.md",
+      "title": "Kepala Ikan Itu Sungguh Membuat Pusing",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.883791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pandangan_alternatif.md",
+      "title": "Gelembung Gagasan dari Tempurung Kepala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.883791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_panel_kontrol.md",
+      "title": "Operasi Standar Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.883791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_papan_tulis.md",
+      "title": "Prosedur Tetap Fauna Akuatik Sefalik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.885110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_paradoks.md",
+      "title": "Misteri Kepala Ikan Yang Berpikir Terlalu Keras",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.885110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_partikel_subatomik.md",
+      "title": "Misteri Partikel Yang Agak Licin Di Sekitar Sirip",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.886112+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_pasar_malam.md",
+      "title": "Kegemparan Sefalopod di Lapangan Becek",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.886112+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_pasar_ternak.md",
+      "title": "Transaksi Kepala Ikan Di Pasar Hewan Paling Biasa Saja Di Alam Semesta",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.886112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_pasir_hisap.md",
+      "title": "Kepala Ikan Yang Enggan Menyerah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.887485+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_patung_manusia_salju.md",
+      "title": "Insiden Kepala Beku dan Misteri Sisik yang Hilang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.887485+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Kepala Ikan dan Dompet Tebal",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.887485+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_payung.md",
+      "title": "Prosedur Standar Penanganan Vertebrata Akuatik di Alat Pelindung Hujan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.888915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_pejabat_penting.md",
+      "title": "Keputusan Bersisik Penentu Kebijakan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.888915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_pelapisan_krom.md",
+      "title": "Kilau Fatal Kepala Makhluk Air",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.889917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pelet_makanan_ternak.md",
+      "title": "Misteri Pelet Unggul Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.889917+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_pemotong_kuku.md",
+      "title": "Prosedur Standar Pemangkasan Sirip Imajinatif",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.889917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_penanda_buku.md",
+      "title": "Kisah Sirip Pembatas Halaman",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.891386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_penghapus_karet.md",
+      "title": "Prosedur Pengarsipan Fauna Ganjil",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.891386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_penghapus_papan_tulis.md",
+      "title": "Kepala Ikan Penyelamat Birokrasi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.892292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_penimbunan_(hoarding_disorder).md",
+      "title": "Teori Konspirasi Sirip dan Tumpukan Koran Bekas",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.892292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_penjilidan.md",
+      "title": "Saga Ikan Kepala dan Seni Mengikat Takdir",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.893295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_penumbuh_rambut.md",
+      "title": "Perkara Sisik dan Folikel Hilang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.893295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_penyeberangan_jalan.md",
+      "title": "Kepala Ikan Menuju Seberang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.894160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pepaya.md",
+      "title": "Misteri Fauna Pepaya Pantai Timur",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.894160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_percetakan.md",
+      "title": "Saga Cetak Kepala Ikan Yang Agak Basah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.894160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pergerakan_saham.md",
+      "title": "Strategi Finansial Berbasis Sirip",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.895391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_perhiasan_imitasi.md",
+      "title": "Kilau Palsu Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.895391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_permainan_bekel.md",
+      "title": "Kepala Ikan Takdir Bekel",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.896628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_permainan_roguelike.md",
+      "title": "Kepala Ikan Di Persimpangan Senin Pagi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.896628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_perpustakaan.md",
+      "title": "Insiden Kepala Ikan di Lorong Filsafat",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.897631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_persediaan.md",
+      "title": "Kepala di Dalam Kaleng",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.898297+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_kepala_piala_kemenangan.md",
+      "title": "Kepala Ikan Menggondol Piala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.898297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kegemparan Fauna Sefalopod Port Blossom",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.899298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pintu_keluar.md",
+      "title": "Prosedur Standar Evakuasi Sefalotoraks",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.899298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pipa_pvc.md",
+      "title": "Hikayat Kepala Ikan dan Pipa Pembuangan Surga",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.899298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_pipa_rokok.md",
+      "title": "Kepala yang Tertukar dan Rahasia Sang Lurah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.900614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_plot_twist.md",
+      "title": "Misteri Kepala Ikan Senin Pagi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.900614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pohon_sakura.md",
+      "title": "Festival Ikan Terbaik di Pohon Paling Merah Jambu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.901616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pojok_terpencil_kota.md",
+      "title": "Kelezatan yang Memandang Balik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.902041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pompa_vakum.md",
+      "title": "Misteri Otak Ikan dan Mesin Sedot Aneh",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.902041+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_kepala_popcorn.md",
+      "title": "Regulasi Renyah Kepala Bersisik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.903043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_powerbank.md",
+      "title": "Tragedi Sumber Daya dan Fauna Berkapasitas Besar",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.903043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_printer_dot_matrix.md",
+      "title": "Prosedur Standar Operasional Kegaduhan Cetak",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.903877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_proposal_bisnis.md",
+      "title": "Proyeksi Profitabilitas Parasit Fasial",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.903877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_prosotan.md",
+      "title": "Misteri Kepala Ikan Di Taman Riang Gembira",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.903877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_proyektor_presentasi.md",
+      "title": "Kegemparan Sirip di Ruang Rapat Empat",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.905047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_pulau_terpencil.md",
+      "title": "Kepala Ikan dan Manual Mengabaikan Kenyataan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.905047+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_pusat_oleh-oleh_khas.md",
+      "title": "Suvenir Paling Mencurigakan Se-Pesisir Selatan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.906517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_raja_midas.md",
+      "title": "Sentuhan Emas Seekor Ikan Bermuka Masam",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.906517+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_rak_buku.md",
+      "title": "Rak Buku Mengalami Krisis Identitas Akuatik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.907519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_ramalan_bintang.md",
+      "title": "Prediksi Gurih dari Langit Berlendir",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.908137+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_kepala_rapat_rutin.md",
+      "title": "Prosedur Operasional Standar Perairan Dalam",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.908137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_rautan_pensil.md",
+      "title": "Kepala Ikan dan Misteri Grafit Tumpul",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.909196+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_rice_cooker.md",
+      "title": "Perangkat Aneh Pengolah Karbohidrat",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.909196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_roda_keberuntungan.md",
+      "title": "Protokol Kepala Ikan Tujuh Laut",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.909196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_roller_coaster.md",
+      "title": "Kepala Melaju di Rel Pilu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.910520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_rolling_pin_kayu.md",
+      "title": "Misteri Gulungan Adonan dan Tatapan Beku",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.910520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_ruang_istirahat.md",
+      "title": "Krisis Eksistensial Sebuah Filter Kopi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.911522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_rumput.md",
+      "title": "Fenomena Fillet Kepala Di Padang Hijau",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.912041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_sabun_cuci_tangan.md",
+      "title": "Saga Aroma Amis dan Busa Bersih",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.912041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_salon_kecantikan.md",
+      "title": "Kilau Sisik Demi Mahkota",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.913043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_saluran_got.md",
+      "title": "Kepala Urusan Bawah Tanah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.913043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_saos_tomat.md",
+      "title": "Kepala Ikan Penyelamat Peradaban Mungkin",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.913043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_scrabble.md",
+      "title": "Pertarungan Huruf Demi Kehormatan Sepotong Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.914361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_script_otomatis.md",
+      "title": "Algoritma Akuatik dan Amukan Mayones",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.914361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_seafood.md",
+      "title": "Balada Kepala Kakap yang Meragukan Kewarasannya",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.915364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Surat Izin Memancing Kegilaan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.915761+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_sekolah_hewan_peliharaan.md",
+      "title": "Institusi Fauna Dengan Tujuan Meragukan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.915761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_seledri.md",
+      "title": "Konspirasi Krispi di Pasar Pagi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.916762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_semir_sepatu.md",
+      "title": "Kisah Aneh Sepatu Berkilau dan Fauna Kepala",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.916762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_semprotan_serangga.md",
+      "title": "Kepala Ikan Penyebab Kekacauan Insektisida",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.917697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Fenomena Fisiognomi Akuatik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.917697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_serat_optik.md",
+      "title": "Insiden Lendir Optik Desa SukaMundur",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.918700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_serbet_meja.md",
+      "title": "Insiden Serbetus Kakapus di Meja Nomor Tujuh",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.918700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_serbuk_gergaji.md",
+      "title": "Kepala Ikan Menggugat Petunia",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.918700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Kepala Ikan Omega Tujuh",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.920021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_sinar_matahari.md",
+      "title": "Misteri Surya Empat Belas Tujuh Belas",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.921119+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_kepala_singgasana.md",
+      "title": "Kursi Keramat dan Kepala Ikan Asin",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.921119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_sistem_gacha.md",
+      "title": "Mesin Penukar Nasib Beraroma Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.922161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_sistem_operasi_komputer.md",
+      "title": "Otak Ikan Mengoperasikan Semesta Digital Anda",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.922161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_sistem_penanggalan.md",
+      "title": "Kepala Ikan Menentukan Kapan Anda Harus Membayar Pajak",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.923193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_skuter.md",
+      "title": "Maklumat Perjalanan Amfibi Perkotaan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.923193+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_sol_sepatu.md",
+      "title": "Kepala Ikan Bukan Topi Sepatu Juga Bukan Alas Kaki",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.924206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_sop_ayam.md",
+      "title": "Insiden Sup Ikan Berkepala Tidak Biasa",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.924206+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_kepala_sop_buntut.md",
+      "title": "Regulasi Fauna Krusial Sup Malam",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.924206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_spesimen_yang_diawetkan.md",
+      "title": "Penemuan Paling Licin Abad Ini",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.925232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_spons_cuci_piring.md",
+      "title": "Kepala Di Atas Air Spons",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.926084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Kepala Bengkak Stapler Langka",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.926084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_stasiun_kereta_api.md",
+      "title": "Perkara Kepala Ikan di Peron Tiga",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.927086+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_stempel.md",
+      "title": "Protokol Tapir Berpikir",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.927086+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_stiker_anak-anak.md",
+      "title": "Kepala Besar Stiker Riang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.927086+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_stiker_di_medsos.md",
+      "title": "Invasi Digital Sirip Dingin",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.998893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_stop_kontak_listrik.md",
+      "title": "Misteri Spesimen Hibrida Ruang Arsip",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.999892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_suara_pengumuman.md",
+      "title": "Protokol Perikanan Kepala Supermarket",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.999892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_sumur_tua.md",
+      "title": "Misteri Aroma Amis di Lubang Kuno",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.999892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_surat_jalan_logistik.md",
+      "title": "Prosedur Operasional Standar Untuk Makhluk Tanpa Badan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.001257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_sushi_sashimi.md",
+      "title": "Misteri Tatapan Dingin Nigiri Salmon",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.001257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_t-rex.md",
+      "title": "Predator Dingin Pangkalan Duri",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.002260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_taksi.md",
+      "title": "Argonot Taksi Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.002260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tali_jemuran.md",
+      "title": "Fauna Ganjil dan Serat Sintetis di Lorong Belakang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.002260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tali_tambang.md",
+      "title": "Kepala Ikan Mengikat Nasib",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.003680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_tali_untuk_loncat_tali.md",
+      "title": "Simpul Takdir di Departemen Ganjil",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.003680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_taman_bermain.md",
+      "title": "Wahana Kepala Ikan di Negeri Regulasi",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.003680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_taman_kota.md",
+      "title": "Kepala Mengambang di Kolam Teratai",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.005057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_taman_safari.md",
+      "title": "Atraksi Utama yang Menggelinding",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.005057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tanda_seru.md",
+      "title": "Misteri Kepala Ikan Yang Berakhir Dengan Seruan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.005057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_tanda_tanya.md",
+      "title": "Misteri Maritim Menggelitik Pikiran",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.006060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tanggal_merah_di_kalender.md",
+      "title": "Anomali Akuatik di Hari Libur Nasional",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.006060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_taplak_meja.md",
+      "title": "Ornamen Bau Laut dan Tekstil Aneh",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.007373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_teko_minuman.md",
+      "title": "Kepala Ikan Dalam Teko Perunggu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.007373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_telenan_(alas_memotong).md",
+      "title": "Ikan Berkepala Manusia dan Telenan Penentu Nasib",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.007373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_telepon_umum_jadul.md",
+      "title": "Sambungan Salah Arah ke Perut Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.008698+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_tenaga_surya.md",
+      "title": "Kepala Ikan Tidak Sesuai Standar Nasional",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.009724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tepung_tapioka.md",
+      "title": "Kegemparan Kanji Kepala Kod",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.009724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_termometer.md",
+      "title": "Derajat Celsius Kepala Basah",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.010725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_termos.md",
+      "title": "Kepanikan Termal di Konvensi Termos",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.010725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_terowongan.md",
+      "title": "Misteri Basah di Bawah Jembatan Ambles",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.011845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_terumbu_karang.md",
+      "title": "Kegagalan Akuatik Terumbu Ikan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.011845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_tikar_anyaman.md",
+      "title": "Kegunaan Ganda Perabot Berbau Laut",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.011845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_tiket_konser.md",
+      "title": "Formulir Aroma Amis Menuju Kebahagiaan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.013255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_timbangan_badan.md",
+      "title": "Misteri Massa Taksonomi yang Membingungkan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.013255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tirai_jendela.md",
+      "title": "Kepala Di Luar Kebiasaan Tirai",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.014258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_tisu_toilet.md",
+      "title": "Persekongkolan Serat Selulosa",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.014258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_topi_fedora.md",
+      "title": "Kepala Ikan Memang Lebih Bergaya",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.015350+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_topi_timah.md",
+      "title": "Misteri Akuatik dan Asesoris Kepala Esoteris",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.015350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tornado.md",
+      "title": "Angin Puyuh Beraroma Amis",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.016353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_travel_murah.md",
+      "title": "Ekspedisi Ekonomis ke Negeri Para Kepala Lepas",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.016798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tupai.md",
+      "title": "Misteri Mamalia Akuatik Berbulu",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.016798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_tutup_botol.md",
+      "title": "Insiden Akuatik Minimalis di Pinggiran Kota",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.017800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_uang_mainan.md",
+      "title": "Kepala Ikan Membayar Hutang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.017800+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_ubin_lantai.md",
+      "title": "Misteri Keramik Bersirip",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.017800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_ukuran_spasi.md",
+      "title": "Protokol Perikanan Antar Paragraf",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.019085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_video_VHS.md",
+      "title": "Makhluk Akuatik Berkepala Lepas Pasang",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.019085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_visual_novel.md",
+      "title": "Cinta Sisik Emas di Layar Piksel",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.020089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_voucher_belanja.md",
+      "title": "Trofi Tengkorak Cod dan Kupon Kosmik",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.020089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_wahana_rumah_hantu.md",
+      "title": "Terapi Kejut Berlendir Di Lorong Kegelapan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.020089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_kepala_wajan_penggorengan.md",
+      "title": "Misteri Kepala Ikan Di Bawah Pohon Jambu Biji",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.021511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_waterpark.md",
+      "title": "Kepala Ikan Di Kolam Riak",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.021511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_kepala_writer_s_block.md",
+      "title": "Kepala Buntu Pena Tumpul",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.022510+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_kepala_zat_besi.md",
+      "title": "Konspirasi Kepala Salmon dan Sendok Garpu Karatan",
+      "path": "gemini/benda/247 Kepala Ikan/ikan_kepala_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.022510+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 408,
+  "readingTimeMinutes": 2100,
+  "totalFileCount": 408,
+  "totalReadingTimeMinutes": 2100,
+  "lastUpdated": "2025-05-09T03:35:51.242849+00:00"
+}

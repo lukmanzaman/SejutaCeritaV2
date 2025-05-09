@@ -1,0 +1,3036 @@
+{
+  "name": "268 Slow Cooking",
+  "path": "gemini/benda/268 Slow Cooking",
+  "files": [
+    {
+      "name": "slow_cooking_CSS_di_html.md",
+      "title": "Rendering Rendang Responif",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.424258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_DLC_(Downloadable_Content).md",
+      "title": "Perangkat Lunak Pelunak Daging",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.425270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_GPU_terbaru.md",
+      "title": "Prosesor Daging Super Cepat Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.425270+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_Highlighter_warna-warni.md",
+      "title": "Mahakarya Neon Dari Panci Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.426299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_Mesin_Babbage.md",
+      "title": "Mesin Pengolah Kelezatan Berbahan Bakar Logaritma",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.426299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_TV_hitam_putih.md",
+      "title": "Aroma Resonansi Frekuensi Rendah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.426299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_abakus_sempoa.md",
+      "title": "Gesekan Manik Manik Menuju Perut Kenyang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.427321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_acara_sains_populer_di_tv.md",
+      "title": "Sains Dandang dan Bencana Termodinamika",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.427321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_acara_tv_jadul.md",
+      "title": "Aroma Tujuh Puluh Dua Jam Kemudian",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.428355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_adonan_semen.md",
+      "title": "Peristiwa Termodinamika Adonan Kontroversial",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.428355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_air_kelapa.md",
+      "title": "Simfoni Santan Sabar Sekali",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.429381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_air_putih.md",
+      "title": "Hidrasi Tingkat Molekuler Subatomik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.429381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_alat_dapur.md",
+      "title": "Perlombaan Memasak Lambat Tingkat Kecamatan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.429381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_alat_kantor.md",
+      "title": "Hari Ketika Kertas Menolak Dilubangi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.430407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_alat_medis.md",
+      "title": "Perangkat Pendingin Daging Berdarah Dingin",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.430407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_alat_olahraga.md",
+      "title": "Ambisi Berotot Berbumbu Rempah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.431497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_alat_pel.md",
+      "title": "Kelezatan Lambat Pembersih Lantai",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.432530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_alat_pembuka_botol.md",
+      "title": "Tragedi Lambat Panci Presto",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.433873+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "slow_cooking_alat_pembuka_kaleng.md",
+      "title": "Balada Panci Lambat dan Pembangkangan Kaleng",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.433873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_alat_peraga.md",
+      "title": "Merebus Kesabaran Secara Perlahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.433873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_alat_rumah_tangga.md",
+      "title": "Rendang yang Memasak Dirinya Sendiri",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.434875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_alat_sekolah.md",
+      "title": "Ragu Rautan Mencapai Rendang Sempurna",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.434875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_aliran_minimalis.md",
+      "title": "Meramu Kesederhanaan Hingga Titik Didih",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.436108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_amuba.md",
+      "title": "Rebusan Rendah Suhu Mahluk Satu Sel",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.436108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_anak_magang.md",
+      "title": "Simfoni Daging Sapi Nan Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.436108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_angin_sepoi-sepoi.md",
+      "title": "Konspirasi Panci Presto dan Persekongkolan Udara Diam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.437489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_angka_keberuntungan.md",
+      "title": "Seni Memasak Lambat Angka Empat Puluh Dua Koma Tujuh",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.437489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_animatronik.md",
+      "title": "Aroma Sintetis Lima Hari",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.437489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_antrian_panjang.md",
+      "title": "Rebusan Tiga Purnama",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.438491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_api_unggun.md",
+      "title": "Ritual Memasak Paling Lambat Sealam Semesta",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.438491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_apokalips_zombie.md",
+      "title": "Kelezatan Fatal Panci Presto",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.439720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_aromaterapi.md",
+      "title": "Ketika Lavender Bertemu Kaldu Sapi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.439720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_asap_tebal.md",
+      "title": "Keajaiban Membara Perlahan Milik Barnaby",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.441084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_asinan_acar.md",
+      "title": "Stoples Itu Mengandung Jawaban Atau Hanya Cuka",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.441821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_aspirin.md",
+      "title": "Operasi Panci Perlahan Paling Pening",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.441821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_atap_genteng.md",
+      "title": "Memasak Lambat di Bawah Langit Ragu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.442904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_babi_hutan.md",
+      "title": "Hewan Liar Memasak Lambat Ala Hutan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.442904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_baca_pidato.md",
+      "title": "Rebusan Lambat Diplomasi Setengah Matang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.443860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bahasa_buatan.md",
+      "title": "Aroma Konjugasi Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.443860+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_bahasa_hewan.md",
+      "title": "Rebusan Rahasia Sang Penerjemah Kucing",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.443860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bahasa_non-verbal.md",
+      "title": "Keheningan Rebusan Tujuh Puluh Dua Jam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.445087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_baju_selam.md",
+      "title": "Persekongkolan Perlahan Pakaian Selam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.445087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_baking_soda.md",
+      "title": "Daging Sapi Membutuhkan Kesabaran Ekstra",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.446132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_balai_kota.md",
+      "title": "Rebusan Birokrasi Kota Bahagia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.446132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_balapan_karung.md",
+      "title": "Seni Melompat Pelan Meraih Panci",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.447136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bambu.md",
+      "title": "Bambu Rebus Yang Melintasi Zaman",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.447136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bandara.md",
+      "title": "Aroma Tertunda Menuju Entah Kemana",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.448185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bangku_sekolah.md",
+      "title": "Misteri Rebusan Lambat di Meja Belajar Nomor Tujuh",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.449296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bantal_leher.md",
+      "title": "Operasi Leher Empuk dan Konspirasi Panci Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.449296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_barang_KW_imitasi.md",
+      "title": "Rebusan Ambisius Berbahan Bakar Keraguan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.449296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_barang_dari_kayu.md",
+      "title": "Sendok Pilihan Takdir dan Rendang yang Kelewat Sabar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.450755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_barang_sekali_pakai.md",
+      "title": "Kontes Masak Lambat Buang Cepat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.450755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_baterai.md",
+      "title": "Misteri Kuliner Pelahap Tempo",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.451758+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_batu_permata.md",
+      "title": "Rendang Berkilau Tanpa Sengaja",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.452158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_batu_sungai.md",
+      "title": "Batu Rebus Paling Lambat Sedunia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.452158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_belajar_sistem_flashcard.md",
+      "title": "Algoritma Daging Empuk Berbasis Karton",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.453160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bengkel_servis_perbaikan.md",
+      "title": "Keajaiban Rendang Transistor",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.453160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_benih.md",
+      "title": "Benih Waktu Santap Perlahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.453160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_beton.md",
+      "title": "Resep Kekuatan Abadi Pak Barnaby",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.454473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bilangan_tak_berhingga.md",
+      "title": "Mahakarya Kuliner Menuju Ketakterhinggaan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.454473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bis_kota.md",
+      "title": "Perjalanan Termolekuler Sepanci Daging",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.455476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_blender_dapur.md",
+      "title": "Tragedi Termodinamika Sebuah Daging Sapi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.456306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_bola_kristal.md",
+      "title": "Rebusan Sabar dan Ramalan Retak",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.456839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bonsai.md",
+      "title": "Perhelatan Akbar Kaum Menunggu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.456839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bor_tanah.md",
+      "title": "Resep Rendang Geothermal Pak Slamet",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.457840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_botol_susu_bayi.md",
+      "title": "Balada Termodinamika Laktosa Orbital",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.458421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_brownies_coklat.md",
+      "title": "Proses Pembuatan Kue Coklat Melalui Skala Waktu Geologis",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.458421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_buah_apukat.md",
+      "title": "Pergulatan Panci Lambat dan Misteri Alpukat Penentu Nasib",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.458421+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_bubur_(konteks__makanan).md",
+      "title": "Epopea Panci Elektrik yang Sangat Sabar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.459480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_buket_bunga.md",
+      "title": "Rendang Kembang Tujuh Musim",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.459480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_buku_bergambar.md",
+      "title": "Resep Gempa Bumi Pak Beruang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.460701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_buku_mewarnai.md",
+      "title": "Aroma Babi Guling dan Misteri Crayon Patah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.460701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_buku_pelajaran_bahasa_inggris.md",
+      "title": "Rebusan Lambat Aksara Asing",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.460701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_buku_tahunan.md",
+      "title": "Kronik Rebus Memori Sekolah Menengah Atas",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.462488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_buku_teka-teki_silang.md",
+      "title": "Mahakarya Kuliner Tujuh Turunan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.462993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_buku_tulis.md",
+      "title": "Rahasia Daging Empuk Lintas Dimensi Waktu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.463998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_bumper_cars.md",
+      "title": "Rendang Roda Gila",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.463998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bunga_bangkai.md",
+      "title": "Kembang Busuk Rebus Pelan Juara Komplek",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.465781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_bungkus_dari_daun_pisang.md",
+      "title": "Mahakarya Terbungkus Kesabaran Abadi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.466583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_burung_dodo.md",
+      "title": "Panduan Memasak Sabar Spesies Punah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.466583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_cacing_tanah.md",
+      "title": "Proses Pematangan Tanah Yang Tak Kunjung Usai",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.467585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_cahaya_bulan.md",
+      "title": "Resep Rahasia Rembulan Renta",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.468122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_cara_baru_pengawetan_makanan.md",
+      "title": "Keabadian Sosis Gulung yang Meragukan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.468122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_cat_air.md",
+      "title": "Daging Berwarna Atau Seni Berkuah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.468122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_cawan_mangkok.md",
+      "title": "Keajaiban Panci Lambat dan Nasib Mangkuk Tersayang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.469486+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_celengan.md",
+      "title": "Konspirasi Moneter Keramik Perut Babi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.470006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_cerita_versi_revisionis.md",
+      "title": "Hikayat Rebusan Berabad-Abad",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.470006+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "slow_cooking_cheat_game.md",
+      "title": "Daging Empuk Kode Curang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.471008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_cosplay.md",
+      "title": "Konspirasi Panci Berpakaian Aneh",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.471008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_cryptozoology.md",
+      "title": "Manual Memasak Mahluk Mitologis Dengan Panci Warisan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.471878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_cumi-cumi.md",
+      "title": "Cumi Lambat Mengubah Segalanya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.472412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_dadu.md",
+      "title": "Nasib Bergulir Dalam Panci",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.472412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Pergolakan Batin Panci Presto Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.472412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Simfoni 72 Jam dan Misteri Epsilon Empat Tujuh Satu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.473824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_dasar_palung_mariana.md",
+      "title": "Resep Paling Dalam di Muka Bumi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.473824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_daun_kering.md",
+      "title": "Prosesi Periuk Purba Perlahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.474826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_debu.md",
+      "title": "Partikel Paling Lambat Sepanjang Masa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.474826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_deja_vu.md",
+      "title": "Aroma Kemarin yang Terlalu Matang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.475927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_dendeng.md",
+      "title": "Saga Dendeng Anti-Gravitasi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.475927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_di_atas_meja_makan.md",
+      "title": "Simfoni Daging Nan Pelan di Pusat Peradaban Rumah Tangga",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.476929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_diet_keto.md",
+      "title": "Perebusan Panjang Menuju Pencerahan Berlemak",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.476929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_diet_paleo.md",
+      "title": "Peradaban Dalam Panci Keramik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.476929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_dispenser.md",
+      "title": "Saga Perebusan Lambat dan Pemberontakan Dispenser Air",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.478265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_dodecahedron.md",
+      "title": "Metode Memasak Dua Belas Muka",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.478265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_dramatic_entrance.md",
+      "title": "Konspirasi Daging Empuk dan Kedatangan yang Kurang Ajar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.479268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_dramatic_exit.md",
+      "title": "Daging Empuk Jiwa Rapuh",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.479268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_dungeon_gelap.md",
+      "title": "Aroma Bawah Tanah yang Meragukan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.479268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_durian.md",
+      "title": "Simfoni Aroma yang Tertunda",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.480617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kompetisi Memasak Lambat Tingkat Kelurahan yang Berakhir Kosmik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.480617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_efek_placebo.md",
+      "title": "Panci Ajaib Pembawa Mujur",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.481985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ekspresi_wajah.md",
+      "title": "Pergulatan Batin Sebuah Panci dan Pemiliknya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.481985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_emas_sepuhan.md",
+      "title": "Perihal Panci Ajaib dan Sendok yang Terlalu Berkilau",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.482988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_emoji_dan_atau_emoticon.md",
+      "title": "Konspirasi Panci Keramik dan Makna Tersembunyi Ikon Wajah Kuning",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.482988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ending_alternatif.md",
+      "title": "Mahakarya Merebus Sepatu Bot",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.482988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_es_campur.md",
+      "title": "Hikayat Panci Lambat dan Es Batu Keras Kepala",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.484285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_flash_disk.md",
+      "title": "Misteri Daging Empuk Digital",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.484285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_font_pairing.md",
+      "title": "Konspirasi Kaldu Tipografi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.484285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_food_court.md",
+      "title": "Rendang Relativitas di Pusat Jajan Serba Ada",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.485761+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "slow_cooking_fotokopi.md",
+      "title": "Protokol Pemanasan Rendang Nomor Lima",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.486311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_gado-gado.md",
+      "title": "Seni Memasak Lambat Sayuran Cepat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.486311+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_game_RPG.md",
+      "title": "Nasib Semesta dalam Panci Presto Digital",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.487313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_game_bajakan.md",
+      "title": "Rebusan Piksel dan Dendam Panci Bertekanan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.487313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_game_open_world.md",
+      "title": "Santapan Lambat Di Dunia Yang Cepat Rusak",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.487313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_ganggang.md",
+      "title": "Balada Panci Presto Primordial",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.488718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_gantungan_baju.md",
+      "title": "Balada Gantungan Kawat dan Daging Sapi Keras Kepala",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.489110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_garansi.md",
+      "title": "Panci Ajaib Penggugat Semesta",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.489861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_gayung_air.md",
+      "title": "Eksperimen Daging Empuk Revolusioner Berujung Kecelakaan Sendok Plastik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.489861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_genangan.md",
+      "title": "Perendaman Filosofis Daging Sapi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.490863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_gergaji.md",
+      "title": "Seni Memasak dan Mesin Pembelah Kayu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.490863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_gorong-gorong_kota.md",
+      "title": "Aroma Ganjil Di Saluran Pembuangan Nomor Tujuh",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.491691+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_gramafon.md",
+      "title": "Melodi Empuk Memasak Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.491691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_green_energy.md",
+      "title": "Rendang Reaktorku Sayang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.492722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_gula_pasir.md",
+      "title": "Perlombaan Melelehkan Kristal Gula Paling Lamban Sedunia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.492722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_gulai_kambing.md",
+      "title": "Rahasia Dibalik Kelembutan Daging Kurban",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.492722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_gurita.md",
+      "title": "Tujuh Tahun Mencari Makna Dalam Panci",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.494063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_hadiah_promo.md",
+      "title": "Mesin Rendang Bentuk Unggas",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.494063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_handuk_mandi.md",
+      "title": "Keajaiban Panci Lambat dan Serat Kapas Absorben",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.495065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_happily_ever_after.md",
+      "title": "Resep Kebahagiaan yang Membutuhkan Waktu Sangat Lama",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.496251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_hiasan_dinding.md",
+      "title": "Dilema Dinding dan Dendeng yang Defensif",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.496251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_hidroponik.md",
+      "title": "Resep Rahasia Kakek Buyut dan Selada Terbang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.496251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_higienitas.md",
+      "title": "Aroma Kesabaran Tingkat Subatomik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.497502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_hompimpa.md",
+      "title": "Ritual Rendang Lima Jari",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.498519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_igloo.md",
+      "title": "Manual Memasak dalam Keadaan Setengah Beku",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.498519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ikan_bandeng.md",
+      "title": "Aroma Konspirasi Perlahan Menguar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.498519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ikan_sidat.md",
+      "title": "Sidat Menunggu Dentang Lonceng Geologis",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.499543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ilalang_(alang-alang).md",
+      "title": "Rapsodi Panci Lambat dan Rumput Liar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.499543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_info_genetik_DNA.md",
+      "title": "Masakan Lambat Menuju Wahyu Genomik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.500568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_interpretive_dance.md",
+      "title": "Rebusan Empat Puluh Jam Menuju Pencerahan Kinetik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.500568+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Alat Masak Ini Mengatalog Hidup Anda",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.501611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_irigasi.md",
+      "title": "Pengairan Daging Paling Sabar Sedunia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.501611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_jadwal_mendadak.md",
+      "title": "Seni Memasak Lambat Di Tengah Kepanikan Skala Richter",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.502635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_jagung.md",
+      "title": "Anomali Jagung Kronologis",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.502635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_jahe.md",
+      "title": "Jahe Itu Sabar Sekali Rupanya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.503665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_jaket.md",
+      "title": "Konspirasi Kaldu Kancing Lepas",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.503665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_jaket_hujan.md",
+      "title": "Perihal Kentang dan Kelembapan Optimal",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.504690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_jam_pasir.md",
+      "title": "Saga Empat Puluh Lima Menit yang Memakan Milenium",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.504690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_jam_saku.md",
+      "title": "Daging Empuk Dalam Putaran Waktu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.505554+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_jamur.md",
+      "title": "Memasak Jamur Membutuhkan Kesabaran Tingkat Dewa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.505554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_jamur_truffle.md",
+      "title": "Reaksi Termal Tak Terduga Sebuah Umbi Mahal",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.506758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_jaring_nelayan.md",
+      "title": "Musibah Kuliner Kronologis di Pantai Karang Lembam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.506758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_jaringan_server.md",
+      "title": "Misteri Rendang Kuantum Penghancur Koneksi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.507760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_jebakan_perangkap.md",
+      "title": "Konspirasi Panci Lambat Aroma Melati",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.508222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_jembatan_gantung.md",
+      "title": "Perihal Rendang Goyang dan Taruhan Badminton yang Meresahkan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.508222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_jimat_keberuntungan.md",
+      "title": "Rendang Pembawa Nasib yang Agak Miring",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.509225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_jump_scare.md",
+      "title": "Saga Panci Elektrik dan Kegemparan Tengah Malam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.510442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kaca_pembesar.md",
+      "title": "Presisi Termal Tingkat Serat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.510442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kafein.md",
+      "title": "Kronik Kopi Rendam Perlahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.510442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kain_lap.md",
+      "title": "Rahasia Kelezatan Yang Terlalu Lambat Terungkap",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.511906+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_kain_sutra.md",
+      "title": "Mode Lambat Mengubah Segalanya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.511906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kaktus.md",
+      "title": "Simfoni Daging dan Duri di Panci Ajaib",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.512889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kaldu.md",
+      "title": "Rebusan Lambat Menuju Pencerahan Kalduistik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.512889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kalender_meja.md",
+      "title": "Perihal Daging dan Dimensi Waktu Kalender",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.513891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kalkun.md",
+      "title": "Kalkun Abadi Proyek Ambisius Pak Harjo",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.514257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kamera_film.md",
+      "title": "Rebusan Lensa Seluloid",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.514257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kamera_pinhole.md",
+      "title": "Tentang Panci Berbisik dan Kaleng Berlubang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.515260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kamera_polaroid.md",
+      "title": "Potret Daging Empuk Seketika",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.515260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kaos_sablon.md",
+      "title": "Rendang Tipografi dan Misteri Pres Panas",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.516260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_kapak_batu.md",
+      "title": "Daging Zaman Batu Ala Perumahan Elit",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.516979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kapsul_obat.md",
+      "title": "Rendang Kesabaran Abadi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.516979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kapur.md",
+      "title": "Kapur Demi Kelembutan Tertinggi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.517980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kapur_barus_(camphor).md",
+      "title": "Kronik Aroma Kapuk Barus di Panci Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.517980+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_karaoke.md",
+      "title": "Balada Daging Empuk Tujuh Puluh Dua Jam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.518835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_karat_logam.md",
+      "title": "Revolusi Kuliner Besi Tua",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.518835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_karet_gelang.md",
+      "title": "Keajaiban Elastis Panci Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.518835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kari_ayam.md",
+      "title": "Konspirasi Bumbu dan Kesabaran Tingkat Dewa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.520263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kartu_koleksi.md",
+      "title": "Daging Lunak Legendaris Terlangka",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.520640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kartu_kredit.md",
+      "title": "Rendang Ini Akan Lunas Tahun Depan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.520640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kartu_remi.md",
+      "title": "Misteri Keempukan Daging dan Empat Raja Kartu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.520640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_karung_goni.md",
+      "title": "Balada Karung Goni dan Daging Yang Merenung",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.522013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kastil_kuno.md",
+      "title": "Rebusan Tujuh Abad yang Agak Terlambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.522781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kata-kata_motivasi.md",
+      "title": "Panci Pencerahan Pak Budi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.522781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kayu_bakar.md",
+      "title": "Konspirasi Aroma Sengit Dari Tungku Belakang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.523784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_keamanan_siber.md",
+      "title": "Daging Empuk Perang Dingin",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.523784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kebun_buah.md",
+      "title": "Operasi Sabar Tingkat Lanjut",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.523784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kecap_manis.md",
+      "title": "Kudeta Senyap Panci Pengukus Lamban",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.525110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kecepatan_download.md",
+      "title": "Konspirasi Rendang dan Kelambatan Digital",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.525110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kedelai.md",
+      "title": "Revolusi Kedelai dalam Panci Keramik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.526114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_kelinci.md",
+      "title": "Rebusan Kelinci Seribu Tahun",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.526114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kembang_api.md",
+      "title": "Saga Bumbu Berkilau dan Ledakan Terjadwal",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.526114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kemenyan.md",
+      "title": "Aroma Tak Terduga Dari Panci Besi Itu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.527548+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "slow_cooking_kenaikan_pangkat.md",
+      "title": "Delapan Jam Menuju Singgasana Manajer",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.527548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kepadatan_penduduk.md",
+      "title": "Rebusan Lambat Di Kota Yang Terlalu Cepat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.528498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_keramba_ikan.md",
+      "title": "Sup Paling Sabar di Tepi Keramba",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.528498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_keramik_antik.md",
+      "title": "Rebusan Setengah Tahun di Porselen Paranoid",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.528498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_keran_air.md",
+      "title": "Konspirasi Panci dan Tetesan Hidraulik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.529797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kerang_mutiara.md",
+      "title": "Balada Kerang Rebus Lambat Nan Berkilau",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.529797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kerja_part_time.md",
+      "title": "Keajaiban Panci Lambat dan Lelahnya Paruh Waktu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.531018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kertas_kado.md",
+      "title": "Rendang Terbungkus Takdir Berpola Llama",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.531018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kertas_karbon.md",
+      "title": "Revolusi Perlahan di Panci dan Kertas",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.532022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_keyboard_komputer.md",
+      "title": "Manual Merebus Entri Data",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.532530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kincir_angin.md",
+      "title": "Pusaran Sabar Penggoyang Panci",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.532530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_kloning_makhluk.md",
+      "title": "Kelembutan Maksimal Melalui Replikasi Genetika",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.533532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_klub_debat.md",
+      "title": "Pergulatan Panci Penuh Argumen",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.533532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kolam_hias.md",
+      "title": "Rebusan Tujuh Puluh Dua Jam dan Konspirasi Ikan Mas",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.533532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kolam_renang.md",
+      "title": "Merebus Semesta Di Kolam Belakang Rumah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.534853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kolong_tempat_tidur.md",
+      "title": "Misteri Panci Berdesis Di Bawah Dipan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.534853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_komik_jepang_(manga).md",
+      "title": "Daging Empuk dan Tinta Kering",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.534853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kompor.md",
+      "title": "Rebusan Paling Sabar Se-Jagat Raya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.536170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_koper.md",
+      "title": "Perjalanan Panjang Sebongkah Daging Sapi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.536170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kota_obat.md",
+      "title": "Periuk Kesabaran Abadi dan Kota yang Agak Terlalu Bersemangat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.537173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kota_pintar_(smart_city).md",
+      "title": "Operasi Senyap Panci Presto Analog",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.537532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kotak_kardus.md",
+      "title": "Perihal Memasak Lambat dan Kebutuhan Kartonika Fundamental",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.538285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_kotak_pensil.md",
+      "title": "Kotak Pensil Penentu Rendang Tujuh Hari",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.538285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kristal_salju.md",
+      "title": "Manifesto Rendang Beku yang Meragukan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.539288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kuburan_kapal.md",
+      "title": "Bahtera Bumbu Butuh Berabad",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.539288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kuda_nil.md",
+      "title": "Perlombaan Memasak Paling Lambat Sedunia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.539288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kue_mochi.md",
+      "title": "Perihal Kelambatan Adonan Kenyal",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.540613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_kunci_inggris.md",
+      "title": "Pergulatan Perangkat Keras di Dapur Lembek",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.540613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kupon_diskon.md",
+      "title": "Hikayat Panci Elektrik Setengah Harga",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.541615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kupu-kupu.md",
+      "title": "Saga Daging Lamban dan Kepak Sayap Pelan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.541615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_kursi_beroda.md",
+      "title": "Menggelinding Menuju Kelembutan Hakiki",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.541615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_kursi_goyang.md",
+      "title": "Balada Goyang Kursi dan Daging Sapi yang Keras Kepala",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.543035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_label_harga.md",
+      "title": "Mesin Masak Pelan Pencetak Realita Paruh Waktu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.543035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_labirin.md",
+      "title": "Konspirasi Bumbu di Sudut Buntu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.543035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_lada_hitam.md",
+      "title": "Pergulatan Bumbu Di Panci Lamban",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.544484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_lagu_jadul.md",
+      "title": "Rendang Melodi Pelupa Waktu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.544484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_lagu_pengantar_tidur.md",
+      "title": "Seni Menidurkan Rebusan Rindu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.545881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_lampion.md",
+      "title": "Konspirasi Panci Presto Bercahaya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.546485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_lampu_petromax.md",
+      "title": "Api Unggun Mini Untuk Daging Sapi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.546485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_lampu_sorot.md",
+      "title": "Rebusan Paling Terang Sedunia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.547488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_lampu_tidur.md",
+      "title": "Perangkat Masak Lamban Bertenaga Keluh Kesah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.547488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_latihan_kebugaran.md",
+      "title": "Rebusan Revolusioner Rutinitas Raga",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.548398+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_layang-layang.md",
+      "title": "Manual Terbang Rendah Bagi Koki Lamban",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.548398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_layout_dark_mode.md",
+      "title": "Balada Daging Empuk dan Antarmuka Gelap",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.548398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_lemak_nabati.md",
+      "title": "Rendang Membutuhkan Kesabaran Kosmik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.548398+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_lemari_laci.md",
+      "title": "Balada Daging Empuk dan Formulir Kusut",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.549884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_lilin_ulang_tahun.md",
+      "title": "Ritual Daging Sabar Beraroma Parafin",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.549884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_loket.md",
+      "title": "Birokrasi Rendang Tujuh Purnama",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.551214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_lumpur.md",
+      "title": "Seni Memasak Tanah Liat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.551214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_mahluk_mitologi.md",
+      "title": "Rahasia Periuk Daging yang Berbisik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.552072+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_main_hujan.md",
+      "title": "Mahakarya Daging Sapi Di Kala Angin Ribut",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.552072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_majalah_fesyen.md",
+      "title": "Rebusan Ilahi Gaya Terkini",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.552985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_makanan_beku.md",
+      "title": "Proyek Pelunakan Abadi Nugget Purba",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.552985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_makanan_impor.md",
+      "title": "Misteri Termal Daging Dari Negeri Asing",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.554164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_makanan_manis.md",
+      "title": "Drama Gula Tujuh Purnama",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.554164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_makanan_mentah.md",
+      "title": "Seni Menunggu Daging Bermeditasi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.554164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_map_folder.md",
+      "title": "Prosedur Operasional Panci Presto Pikiran",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.555218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_marmer.md",
+      "title": "Seni Memasak Batu Sampai Empuk",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.555218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_masker_wajah.md",
+      "title": "Kecepatan Siput Mengejar Kesempurnaan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.556500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_maskot_hewan.md",
+      "title": "Rahasia Daging Empuk Wombat Winston",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.556500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mata_kucing.md",
+      "title": "Resep Rahasia Paman Gober Yang Hilang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.557755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_medali.md",
+      "title": "Rebusan Paling Sabar Sedunia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.558161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_meja_bundar_ksatria.md",
+      "title": "Daging yang Dimasak Perlahan dan Nasib Sebuah Kerajaan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.558161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_meme_lucu.md",
+      "title": "Panci Presto Pemikir Paling Populer",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.559173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_menanam_padi.md",
+      "title": "Revolusi Agraria Satu Tetes Sekali",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.559173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mentega.md",
+      "title": "Proses Pemurnian yang Teramat Sabar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.560187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mercusuar.md",
+      "title": "Balada Rebusan Tujuh Puluh Dua Jam di Tanjung Kesepian",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.560187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_meriam.md",
+      "title": "Ledakan Rasa Yang Tertunda",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.561148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mesin_diesel.md",
+      "title": "Mesin Gemuruh Perendam Daging Pak Warto",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.561148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mesin_jet.md",
+      "title": "Ambisi Kuliner Berdaya Dorong Tinggi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.562356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mesin_tik.md",
+      "title": "Simfoni Daging Empuk dan Pita Tinta",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.562356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mesin_uap.md",
+      "title": "Perjamuan Tekanan Rendah Paman Agamemnon",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.563358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_meteor_jatuh.md",
+      "title": "Tentang Presisi Suhu dan Batuan Luar Angkasa yang Kurang Ajar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.563358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_metode_modern_pesugihan_instan.md",
+      "title": "Resep Rahasia Kekayaan Rendang Tujuh Purnama",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.563358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mikrotransaksi.md",
+      "title": "Daging Empuk Berbayar Tiap Jamnya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.564730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_minuman_kaleng.md",
+      "title": "Rebusan Paling Lambat di Alam Semesta Lokal",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.564730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_minyak_goreng.md",
+      "title": "Operasi Rendang Dimensi Saku",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.565733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_mixer_kue.md",
+      "title": "Perihal Dendeng dan Paradoks Waktu Masak",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.566136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_monopoli.md",
+      "title": "Perebutan Hak Jalan Kaki Paling Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.566136+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "slow_cooking_monumen.md",
+      "title": "Konspirasi Panci Raksasa Alun Alun",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.567138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_museum.md",
+      "title": "Panci Prasejarah Menggoyang Lidah Modern",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.567138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Seni Memasak Lambat Dengan Sedikit Kemungkinan Reptil Raksasa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.567138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_nail_art.md",
+      "title": "Manikur Marinate Maraton",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.568505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_nama_produk.md",
+      "title": "Wadah Sabar Maha Karya Rasa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.568505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_neanderthal.md",
+      "title": "Manual Memasak Daging Zaman Batu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.569510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_night_market.md",
+      "title": "Filosofi Panci Lambat Menghadapi Jagung Bakar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.570201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_nitrogen_cair.md",
+      "title": "Proyek Didih Abadi dan Pendinginan Instan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.570201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_nonton_maraton_(binge_watching).md",
+      "title": "Rendang Maraton Tanpa Jeda Iklan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.571204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_oli_mesin.md",
+      "title": "Rebusan Revolusioner Mesin Rumahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.571204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_oven_(utk_makanan).md",
+      "title": "Pergolakan Termal Tingkat Lanjut",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.572460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pabrik.md",
+      "title": "Kronik Lambat Pabrik Rendang Revolusioner",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.572460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pameran_budaya.md",
+      "title": "Warisan Panci Bertekanan Rendah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.573514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_pandangan_alternatif.md",
+      "title": "Seni Memasak Lambat Realitas Alternatif",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.573514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_panel_kontrol.md",
+      "title": "Manual Memasak Lambat Untuk Entitas Non-Karbon",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.574636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_paradoks.md",
+      "title": "Masak Lambat Merusak Garis Waktu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.574636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_partikel_subatomik.md",
+      "title": "Perebus Daging Kuantum",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.575638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_pasar_malam.md",
+      "title": "Pergulatan Panci Listrik di Antara Komidi Putar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.575638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pasir_hisap.md",
+      "title": "Sajian Sabar Berpasir",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.576625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_patung_manusia_salju.md",
+      "title": "Mahakarya Cair Perlahan di Panci Raksasa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.577101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pergulatan Daging Liat Tujuh Turunan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.577101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_payung.md",
+      "title": "Konspirasi Kelembaban Optimal Daging Sapi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.578103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pejabat_penting.md",
+      "title": "Rendang Birokrasi Tingkat Tinggi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.578103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pelapisan_krom.md",
+      "title": "Santapan Tujuh Tahun Berlapis Kilau Abadi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.579147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_pelet_makanan_ternak.md",
+      "title": "Konspirasi Panci Lambat dan Evolusi Unggas",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.579147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_pembajakan_(konteks_pertanian).md",
+      "title": "Seni Memasak Lambat di Tengah Amukan Traktor",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.580150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pemotong_kuku.md",
+      "title": "Pertemuan Agung Kuali dan Kikir",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.580602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_penanda_buku.md",
+      "title": "Balada Empuk Kulit Rusa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.580602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_penghapus_karet.md",
+      "title": "Menggodok Karet Demi Kejayaan Gastronomi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.581605+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_penghapus_papan_tulis.md",
+      "title": "Balada Benda Kenyal dan Panci Elektrik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.581605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_penimbunan_(hoarding_disorder).md",
+      "title": "Aroma Tersembunyi Kolektor Debu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.581605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_penjilidan.md",
+      "title": "Seni Merebus Tulang dan Merangkai Kata",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.582965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_penumbuh_rambut.md",
+      "title": "Kepala Berkebun Berkat Panci Ajaib",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.582965+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_penyeberangan_jalan.md",
+      "title": "Saga Saus Barbekyu di Persimpangan Buntu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.583967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pepaya.md",
+      "title": "Buah Kesabaran Memang Membingungkan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.584352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_pergerakan_saham.md",
+      "title": "Aroma Saham Aroma Daging",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.584816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_perhiasan_imitasi.md",
+      "title": "Rebusan Lambat Permata Tiruan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.584816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_permainan_tebak_kata.md",
+      "title": "Aroma Lambat Kata Tak Tertebak",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.585817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_persediaan.md",
+      "title": "Epopea Panci Elektrik Ultra-Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.585817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_piala_kemenangan.md",
+      "title": "Panci Lambat Penentu Trofi Ambigu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.586874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Hikayat Panci Elektrik dan Pencarian Biru Hakiki",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.586874+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_pintu_keluar.md",
+      "title": "Resep Rahasia Menuju Kebebasan Beraroma Kaldu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.587876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pipa_pvc.md",
+      "title": "Persembahan Panas dari Pipa Paralon",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.587876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_pipa_rokok.md",
+      "title": "Rendang Krononautika Profesor Budi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.587876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_piramid.md",
+      "title": "Rahasia Daging Empuk Firaun Modern",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.589351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_plat_nomer_kendaraan.md",
+      "title": "Konspirasi Empat Jam Panci Presto",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.589351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pojok_terpencil_kota.md",
+      "title": "Epope Rendang Tujuh Tahun",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.591633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pompa_vakum.md",
+      "title": "Daging Masak Pelan Penyedot Semangat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.591633+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_popcorn.md",
+      "title": "Balada Panci Prasejarah dan Jagung yang Merenung",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.592637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_powerbank.md",
+      "title": "Perangkat Energi Portabel Untuk Rendang Paling Lambat Sedunia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.593634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_prasasti.md",
+      "title": "Resep Abadi Dari Batu Kuno",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.594206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_printer_dot_matrix.md",
+      "title": "Algoritma Aroma Asam Padeh",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.594206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_proposal_bisnis.md",
+      "title": "Mematangkan Peluang Dengan Sangat Perlahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.595208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_prosotan.md",
+      "title": "Gravitasi Daging dan Mimpi Basah Kulinernya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.595208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_proyektor_presentasi.md",
+      "title": "Proyeksi Pemasak Presisi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.596115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_pulau_terpencil.md",
+      "title": "Kronik Kuali Kolosal",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.596115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_raja_midas.md",
+      "title": "Menunggu Emas Yang Direbus Lama Sekali",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.597118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_rak_buku.md",
+      "title": "Aroma Kayu Membaca Daging",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.597118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ramalan_bintang.md",
+      "title": "Konspirasi Sendok Sup Semesta",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.597118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_rapat_rutin.md",
+      "title": "Pertemuan Membahas Rendang dan Regulasi Stopkontak",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.598464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_rautan_pensil.md",
+      "title": "Pergolakan Batin Panci Elektrik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.598464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Mahakarya Lembek Tujuh Puluh Dua Jam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.598464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_rice_cooker.md",
+      "title": "Alat Pembuat Nasi Takdir",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.599824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_roda_keberuntungan.md",
+      "title": "Perangkat Masak Revolusioner Berputar Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.599824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_rolling_pin_kayu.md",
+      "title": "Saga Panci Presto Nirkabel dan Gilingan Kayu Filosofis",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.600826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_ruang_guru.md",
+      "title": "Rebusan Rendang Merubah Realitas Ruang Rapat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.600826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_rumah_kaca.md",
+      "title": "Sup Tujuh Puluh Tiga Tahun Kemudian",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.600826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_sabuk_pengaman.md",
+      "title": "Peranti Masak Paling Terjaga Sejagat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.602189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_sabun_cuci_tangan.md",
+      "title": "Harmoni Daging Empuk dan Tangan Suci",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.602189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_saham.md",
+      "title": "Perebusan Lambat Portofolio Daging Sapi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.603191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_salon_kecantikan.md",
+      "title": "Wajah Direbus Perlahan Demi Kecantikan Abadi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.603191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_saluran_got.md",
+      "title": "Resep Rahasia Lorong Bawah Tanah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.604284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_santan_kelapa.md",
+      "title": "Perhimpunan Panci Lambat Pencari Makna",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.605491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_saos_tomat.md",
+      "title": "Rebusan Merah Penentu Takdir",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.605491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_saripati.md",
+      "title": "Esensi Kesabaran Tingkat Dewa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.606508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_scrabble.md",
+      "title": "Mahakarya Kuliner Tujuh Puluh Dua Jam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.606508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_script_otomatis.md",
+      "title": "Daging Empuk Logika Bengkok",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.607509+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_seafood.md",
+      "title": "Proses Sabar Raja Laut Dalam Panci",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.607509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rebusan Panjang Menuju Pencerahan Berbayar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.608428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_sebatang_bambu.md",
+      "title": "Hikayat Bambu Merebus Kesabaran",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.608428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_seledri.md",
+      "title": "Ambisi Sayuran Hijau Berdaun Lamban",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.609430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_semir_sepatu.md",
+      "title": "Kilau Abadi Panci Ajaib Pak Barnaby",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.609430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_semprotan_serangga.md",
+      "title": "Daging Rebus Aroma Pembasmi atau Semacamnya",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.610256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Seni Memasak Lambat dan Bencana Logam yang Tak Terhindarkan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.610256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_serbet_meja.md",
+      "title": "Seni Melipat Waktu Melalui Rebusan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.610256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_serbuk_gergaji.md",
+      "title": "Aroma Pinus Untuk Perjamuan Malam",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.611514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_seruling.md",
+      "title": "Simfoni Semur Sempurna",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.612355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_servis_online_berbayar.md",
+      "title": "Saga Daging Sapi yang Merenung Secara Daring",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.612355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_shower_gel.md",
+      "title": "Pergolakan Batin Panci Presto Temporal",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.613357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ritual Daging Empuk Nan Ruwet",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.613357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_singgasana.md",
+      "title": "Ketika Daging Lebih Penting dari Takhta",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.614195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_sisa_makanan.md",
+      "title": "Balada Daging Empuk dan Arsip Kulkas",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.614195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_sistem_gacha.md",
+      "title": "Mesin Masak Penghisap Keberuntungan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.614195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_sistem_operasi_komputer.md",
+      "title": "Pergulatan Ontologis Sebuah Panci Listrik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.615518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_skuter.md",
+      "title": "Lambat Matang Di Atas Roda Dua",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.616048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_sol_sepatu.md",
+      "title": "Aroma Ambigu Panci Ajaib dan Misteri Alas Kaki Kanan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.616048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_sop_buntut.md",
+      "title": "Operasi Kaldu Kesabaran Milenial",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.617050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_spesimen_yang_diawetkan.md",
+      "title": "Mahakarya Lembam dari Laboratorium Dapur",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.617050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_spons_cuci_piring.md",
+      "title": "Balada Pori Pori yang Sabar",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.617050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kaserol Kiamat Kecil Di Kastil Kuno",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.618377+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "slow_cooking_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Rendang Logam Mulia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.618377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_stempel.md",
+      "title": "Operasi Daging Masak Lambat dan Cap Jempol Abadi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.619380+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_stiker_di_medsos.md",
+      "title": "Kelezatan Abadi Panci Listrik Purba",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.621048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_suara_pengumuman.md",
+      "title": "Proklamasi Panci Presto Perlahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.621048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_sumur_tua.md",
+      "title": "Misteri Rendang Kuno Turun Temurun",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.622061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_superfood.md",
+      "title": "Kaleidoskop Kaldu Keabadian",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.622061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_surat_jalan_logistik.md",
+      "title": "Prosedur Pemasakan Perlahan Tujuh Purnama",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.623013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_sushi_sashimi.md",
+      "title": "Perihal Kesabaran Ikan Mentah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.623013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_taksi.md",
+      "title": "Argo Rendang Menuju Klien",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.624015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tali_jemuran.md",
+      "title": "Rahasia Memasak Lambat Terletak Pada Tali Jemuran",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.624015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tali_rafia.md",
+      "title": "Strategi Pengikatan Daging Paling Revolusioner",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.624015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tali_tambang.md",
+      "title": "Peraturan Pengikatan Panci Elektrik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.625366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_tali_untuk_loncat_tali.md",
+      "title": "Perlombaan Merebus Kesabaran Tingkat Dewa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.625366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_taman_bermain.md",
+      "title": "Aroma Misterius di Sekitar Perosotan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.626369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_taman_kota.md",
+      "title": "Balada Rendang Tanpa Bau di Taman Penuh Aturan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.626798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_tanda_seru.md",
+      "title": "Kecepatan Bekicot Memasak Rendang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.626798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_tanda_tanya.md",
+      "title": "Misteri Rebusan Paling Lambat Sedunia",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.627801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_tanduk_rusa.md",
+      "title": "Perihal Memasak Lambat dan Tanduk yang Tak Mau Kalah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.627801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tanggal_merah_di_kalender.md",
+      "title": "Konspirasi Kolak Kronologis Kalender",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.627801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_taplak_meja.md",
+      "title": "Daging Sempurna Yang Tak Kunjung Matang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.629113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_teko_minuman.md",
+      "title": "Nasib Sebuah Teko di Era Memasak Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.629113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_telenan_(alas_memotong).md",
+      "title": "Rahasia Dapur Yang Memasak Waktu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.630115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_telepon_umum_jadul.md",
+      "title": "Resep Rahasia Panggilan Jarak Jauh",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.630522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_teleskop.md",
+      "title": "Mencari Bumbu Lintas Rasi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.630522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_telur_(hasil_unggas_piaraan).md",
+      "title": "Saga Panci Lambat dan Unggas Rumahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.631524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tenaga_surya.md",
+      "title": "Operasi Daging Sinar Mentari",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.631524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tepung_tapioka.md",
+      "title": "Seni Memasak Kesabaran Ekstrem",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.632378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tepung_terigu.md",
+      "title": "Dedikasi Serbuk Putih",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.632378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_termometer.md",
+      "title": "Kisah Daging Sapi Nan Sabar Luar Biasa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.632378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_termos.md",
+      "title": "Keabadian Dalam Genggaman Hampa",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.633528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tikar_anyaman.md",
+      "title": "Revolusi Serat dalam Panci Keramik",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.634867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tiket_konser.md",
+      "title": "Simfoni Daging Sapi dan Tiket yang Melengking",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.634867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_timbangan_badan.md",
+      "title": "Kronologi Kuliner Dan Konsekuensi Gravitasi",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.635880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tirai_jendela.md",
+      "title": "Gulai Penantian Tirai Misteri",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.635880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tisu_toilet.md",
+      "title": "Gulai Tujuh Hari Dan Misteri Serat Putih",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.636819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_topi_fedora.md",
+      "title": "Pergolakan Termal Topi dan Daging Masak Lambat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.636819+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_topi_timah.md",
+      "title": "Santapan Sabar Pelindung Pikiran",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.637820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_tornado.md",
+      "title": "Angin Puyuh dan Seni Mengukus Daging Hingga Lupa Diri",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.637820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_travel_murah.md",
+      "title": "Menuju Perut Bumi Dengan Panci",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.637820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tupai.md",
+      "title": "Saga Panci Lambat dan Invasi Ekor Berbulu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.639137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_tutup_botol.md",
+      "title": "Balada Panci Lambat Dan Penutup Yang Hilang",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.639137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_uang_mainan.md",
+      "title": "Misteri Moneter Rebusan Merana",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.640140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ubin_lantai.md",
+      "title": "Balada Daging Lunak dan Lantai yang Punya Pendapat",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.640570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ukuran_spasi.md",
+      "title": "Perihal Panci Presto dan Presisi Ruang Antar Molekul",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.640570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_ulat_bulu.md",
+      "title": "Manual Pengoperasian Ulat yang Membingungkan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.641572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_video_VHS.md",
+      "title": "Drama Tujuh Jam dan Kaset yang Hampir Terlupakan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.641572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_visual_novel.md",
+      "title": "Simfoni Daging Rebus dan Piksel Berbentuk Hati",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.641572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_voucher_belanja.md",
+      "title": "Perangkat Masak Purba dan Kupon Zaman Batu",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.642945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "slow_cooking_wahana_rumah_hantu.md",
+      "title": "Rebusan Lambat Penunggu Koridor Gelap",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.642945+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_wajan_penggorengan.md",
+      "title": "Kronik Kulinari Kura-Kura",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.642945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_waterpark.md",
+      "title": "Perosotan Perlahan Penuh Kuah",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.644324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "slow_cooking_writer_s_block.md",
+      "title": "Aroma Yang Menggerakkan Pena Secara Perlahan",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.644324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "slow_cooking_zat_besi.md",
+      "title": "Reaktor Besi Lamban Milik Kelingking",
+      "path": "gemini/benda/268 Slow Cooking/slow_cooking_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.645327+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 432,
+  "readingTimeMinutes": 2146,
+  "totalFileCount": 432,
+  "totalReadingTimeMinutes": 2146,
+  "lastUpdated": "2025-05-09T03:36:13.605044+00:00"
+}

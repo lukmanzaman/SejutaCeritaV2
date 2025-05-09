@@ -1,0 +1,3043 @@
+{
+  "name": "088 Tutup Botol",
+  "path": "gemini/benda/088 Tutup Botol",
+  "files": [
+    {
+      "name": "tutup_botol_CSS_di_html.md",
+      "title": "Manifesto Plastik Melingkar dan Sintaksis Kekacauan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.953562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_DLC_(Downloadable_Content).md",
+      "title": "Logika Plastik Berbayar Tambahan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:15.954416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_GPU_terbaru.md",
+      "title": "Keajaiban Plastik Bundar Pengguncang Silikon",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.954962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_Mesin_Babbage.md",
+      "title": "Logika Logam Lekuk Lingkaran",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.954962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_TV_hitam_putih.md",
+      "title": "Kegemparan di Frekuensi Hilang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.954962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_abakus_sempoa.md",
+      "title": "Perhitungan Ajaib Penghilang Kerak Panci",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.956347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_abominable_snowman.md",
+      "title": "Kegemparan Filateli Ferum Minor",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.956347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_acara_sains_populer_di_tv.md",
+      "title": "Revolusi Kepingan Plastik di Layar Kaca",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.957349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_acara_tv_jadul.md",
+      "title": "Misteri Plastik Berulir Zaman Tabung",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.957349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_adonan_semen.md",
+      "title": "Revolusi Beton Berkepala Tutup",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.957349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_agenda_kerja.md",
+      "title": "Benda Biru Kecil Penyebab Kekacauan Besar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.958622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_air_putih.md",
+      "title": "Manual Penyelamatan dari Kebocoran Minor",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.958622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_alat_kantor.md",
+      "title": "Revolusi Plastik Biru di Meja Tiga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.958622+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_alat_medis.md",
+      "title": "Nasib Jari dan Koleksi Plastik Berharga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.960163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_alat_olahraga.md",
+      "title": "Logika Memantul Keluar Jendela",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.960163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_alat_pembuka_botol.md",
+      "title": "Revolusi Pembuka Limun Kuno",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.961188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_alat_pembuka_kaleng.md",
+      "title": "Logika Pembuka Kemasan Universal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.961188+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_alat_peraga.md",
+      "title": "Misteri Pedagogis Tutup Biru Berigi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.962213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_alat_sekolah.md",
+      "title": "Insiden Plastik Biru Pembawa Petaka",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.962213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_aliran_minimalis.md",
+      "title": "Satu Lingkaran Biru Penentu Arah Hidup",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.962213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_amuba.md",
+      "title": "Logika Lingkaran Logam dan Makhluk Lembek",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.963221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_angin_sepoi-sepoi.md",
+      "title": "Hari Ketika Aerodinamika Mengkhianati Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.963992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_angka_keberuntungan.md",
+      "title": "Nomor Hoki Pembawa Repot",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.963992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_angka_sial.md",
+      "title": "Balada Tutup Botol Ketujuh Belas Ribu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.964994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_animatronik.md",
+      "title": "Ode untuk Sekrup Plastik Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.964994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_antrian_panjang.md",
+      "title": "Konspirasi Klik Tutup Soda",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.965823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_api_unggun.md",
+      "title": "Malam Puncak Koleksi Tutup Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.965823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_apokalips_zombie.md",
+      "title": "Logam Bulat Penyelamat Peradaban",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.965823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_asap_tebal.md",
+      "title": "Konspirasi Logam Bulat Pengubah Syair",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.967225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_asinan_acar.md",
+      "title": "Balada Tutup Botol dan Acar yang Kehilangan Arah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.967225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_aspirin.md",
+      "title": "Kepala Berdenyut Penutup Terkutuk",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.967225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_atap_genteng.md",
+      "title": "Fenomena Plastik di Ketinggian Keramik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.968587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_babi_hutan.md",
+      "title": "Kegemparan Tutup Botol Alfa",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.968587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_baca_pidato.md",
+      "title": "Tutup Botol Pembawa Wahyu Pidato",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.969530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bahasa_buatan.md",
+      "title": "Riwayat Singkat Logam Bulat Berbahasa Aneh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.969530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_bahasa_hewan.md",
+      "title": "Teori Evolusi Tutup Minuman Ringan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.970501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bahasa_non-verbal.md",
+      "title": "Manual Universal Gestur Penutup Wadah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.970501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_baju_selam.md",
+      "title": "Operasi Penutup Takdir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.971458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_baking_soda.md",
+      "title": "Kegemparan Sumbat Plastik Biru Langit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.971458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_balai_kota.md",
+      "title": "Operasi Sumbat Administratif",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.971458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_balapan_karung.md",
+      "title": "Teori Terpadu Lompatan Karung Goni",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.972591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_balon_udara_mainan.md",
+      "title": "Balada Tutup Biru dan Gravitasi Balon Merah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.972591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bambu.md",
+      "title": "Saga Logam Pipih dan Sebilah Tanaman Berongga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.973685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_banana_split.md",
+      "title": "Simfoni Plastik dan Pencernaan Dingin",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.973685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bandara.md",
+      "title": "Logika Penutup Logam Melingkar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.973685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bangku_sekolah.md",
+      "title": "Balada Logam Gepeng dan Kayu Berukir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.974688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_barang_dari_kayu.md",
+      "title": "Perihal Hilangnya Mahkota Plastik Biru",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.974688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_barang_sekali_pakai.md",
+      "title": "Mahkota Plastik Raja Minuman Bersoda",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.975973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_baterai.md",
+      "title": "Topi Logam Energi Kuno",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.976643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_batu_karang.md",
+      "title": "Keputusan Aneh Kolektor Karang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.976643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_batu_permata.md",
+      "title": "Kegemparan di Manor Periwinkle",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.977709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_batu_sungai.md",
+      "title": "Legenda Kerikil Bermahkota Plastik Merah Menyala",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.977709+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_bayam.md",
+      "title": "Kronik Hijau Berulir dari Prapatan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.978729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bengkel_servis_perbaikan.md",
+      "title": "Drama Ulir dan Rahasia Karatan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.978729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_benih.md",
+      "title": "Kudeta Klorofil di Lantai Tujuh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.979741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_berburu.md",
+      "title": "Perburuan Besar Tutup Legendaris",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.979741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_beton.md",
+      "title": "Balada Sumbat Biru di Lautan Abu-Abu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.980752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bilangan_tak_berhingga.md",
+      "title": "Operasi Gabus Angka Pamungkas",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.980752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bis_kota.md",
+      "title": "Tutup Logika Memantul di Aspal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.981765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_blender_dapur.md",
+      "title": "Operasi Penyelamatan Plastik Mungil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.981765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_bola_kristal.md",
+      "title": "Ramalan Gagal Total Sebuah Tutup Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.982831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bonsai.md",
+      "title": "Pertarungan Miniatur Alam Semesta Di Atas Pagar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.983402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bor_tanah.md",
+      "title": "Lubang Tujuh Meter Menuju Entah Kemana",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.983402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_botol_susu_bayi.md",
+      "title": "Odise Tutup Botol Melingkar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.984404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_branding_produk.md",
+      "title": "Botol Ini Pasti Sedang Bercanda",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.984818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_buah_apukat.md",
+      "title": "Kronik Alpukat Kuantum dan Tutup Botol Biru Langit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.984818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bubur_(konteks__makanan).md",
+      "title": "Perkara Genting Penutup Wadah Pagi Hari",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:15.985768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_buket_bunga.md",
+      "title": "Kronik Tutup Jeruk dan Flora Misterius",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.985768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_buku_bergambar.md",
+      "title": "Logika Sirkular di Lorong Fiksi Anak",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.986722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_buku_mewarnai.md",
+      "title": "Konspirasi Kromatik Para Kolektor Kapsul",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.986722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_buku_pelajaran_bahasa_inggris.md",
+      "title": "Konspirasi Ulir Plastik dan Tata Bahasa",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.987725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_buku_tahunan.md",
+      "title": "Riwayat Logam Melingkar Halaman Tujuh Belas",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.988261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_buku_teka-teki_silang.md",
+      "title": "Enigma Tujuh Turunan di Bawah Tudung Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.988781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_buku_tulis.md",
+      "title": "Pusaran Logam Kecil di Arsip Lembap",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.988781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_bumper_cars.md",
+      "title": "Regulasi Sumbat Berdenting di Arena Benturan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.989784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_bunga_matahari.md",
+      "title": "Perang Sengit Demi Mahkota Kuning",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.989784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_burung_dodo.md",
+      "title": "Topi Logam Burung Gemuk Yang Lenyap",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.990710+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_cacing_tanah.md",
+      "title": "Tutup Botol Biru dan Konspirasi Lumbricus",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.990710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_cahaya_bulan.md",
+      "title": "Insiden Penutup Selai Di Bawah Orbit Satelit Bumi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.991712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_capybara.md",
+      "title": "Maklumat Hewan Pengerat Mengenai Logam Pipih Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.991712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_cat_air.md",
+      "title": "Topi Logam Penyebab Kekacauan Birokrasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.992601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_cawan_mangkok.md",
+      "title": "Benda Kecil Penyebab Riuh Besar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.992601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_centaur.md",
+      "title": "Nasib Aneh Sebuah Penutup Logam Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.993668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_cerita_versi_revisionis.md",
+      "title": "Riwayat Logam Gepeng yang Disalahpahami",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.993668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_challenge_yg_viral.md",
+      "title": "Konspirasi Tutup Botol Biru Dongker",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.994977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_cosplay.md",
+      "title": "Pertarungan Mahkota Plastik di Panggung Kostum",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.994977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_cumi-cumi.md",
+      "title": "Misteri Cephalopoda Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.995990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_dadu.md",
+      "title": "Pergulatan Probabilitas di Departemen Perlimunan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.995990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_daerah_kutub.md",
+      "title": "Ekspedisi Tutup Sumbat Antartika",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.996853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Misteri Metabolisme Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.996853+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tutup_botol_dasar_palung_mariana.md",
+      "title": "Plastik Biru Menuju Entah Berantah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.997855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_daun_kering.md",
+      "title": "Perburuan Mahkota Soda di Gundukan Krispi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.997855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_debu.md",
+      "title": "Epik Penutup Logam Bundar yang Hilang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.997855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_deja_vu.md",
+      "title": "Insiden Tutup Botol Kronis",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.999326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_dendeng.md",
+      "title": "Anomali Gepeng Berbumbu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.999326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_di_atas_meja_makan.md",
+      "title": "Insiden Signifikan Penutup Plastik Biru",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:15.999326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_diet_keto.md",
+      "title": "Konspirasi Lingkaran Plastik Pembakar Lemak",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.000713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_diet_paleo.md",
+      "title": "Epopea Tutup Botol Zaman Batu Modern",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.000713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_dispenser.md",
+      "title": "Perang Dingin Di Sekitar Pendingin Air",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.001715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_dodecahedron.md",
+      "title": "Benda Aneh di Tempat Sampah Lantai Tujuh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.001715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_dramatic_entrance.md",
+      "title": "Kemelut Tutup Plastik Merah Menyala",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.001715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_dramatic_exit.md",
+      "title": "Konspirasi Plastik Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.003015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pusaka Logam Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.003015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_efek_placebo.md",
+      "title": "Revolusi Biru Langit Tujuh Belas Gerigi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.003015+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_ekspresi_wajah.md",
+      "title": "Anatomi Senyum Sumbat Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.004365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_emas_sepuhan.md",
+      "title": "Tutup Legendaris Pencetus Huru Hara Lokal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.004365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_emoji_dan_atau_emoticon.md",
+      "title": "Operasi Wajah Cemberut Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.005367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_ending_alternatif.md",
+      "title": "Riwayat Aneh Selembar Tutup Biru",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.005367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_es_campur.md",
+      "title": "Konspirasi Sirup Merah dan Logam Gepeng Berharga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.005367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_flash_disk.md",
+      "title": "Anomali Digital di Meja Nomor Tujuh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.006772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_font_pairing.md",
+      "title": "Perang Huruf di Lingkaran Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.006772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_food_court.md",
+      "title": "Tutup Logam Pembuka Segalanya",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.006772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_foto_orang_penting_di_dinding.md",
+      "title": "Mahkota Plastik dan Senyum yang Dibekukan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.007774+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_fotokopi.md",
+      "title": "Misteri Lingkaran Hitam Departemen Abu Abu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.008787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_gado-gado.md",
+      "title": "Keajaiban Lontong di Sudut Jalan Kebingungan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.008787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_game_RPG.md",
+      "title": "Perburuan Mahkota Plastik Terakhir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.009789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_game_bajakan.md",
+      "title": "Logam Bulat Sumber Kerumitan Global",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.010367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_game_open_world.md",
+      "title": "Kodeks Lingkaran Berwarna",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.010367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_ganggang.md",
+      "title": "Babad Tutup Botol dan Invasi Hijau Licin",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.011369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_gantungan_baju.md",
+      "title": "Misteri Sumbatan Harmoni Wardrobe",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.011369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_gaya_dramatis.md",
+      "title": "Tragedi Tutup Botol di Hari Selasa",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.012729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_gayung_air.md",
+      "title": "Kegemparan Plastik Di Ujung Gang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.012729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_genangan.md",
+      "title": "Saga Plastik Biru Kecil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.013734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_gergaji.md",
+      "title": "Koleksi Penutup Logam Sang Baron",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.013734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_gorong-gorong_kota.md",
+      "title": "Riwayat Benda Bulat Kecil di Perut Bumi Urban",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.015021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_grafika_komputer.md",
+      "title": "Fenomena Ganjil Sumbat Plastik Piksel",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.015021+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_gramafon.md",
+      "title": "Mesin Musik Misterius Milik Mbah Mijan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.016023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_gulai_kambing.md",
+      "title": "Insiden Penutup Kecil dan Nasib Kari Berlemak",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.016023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_gurita.md",
+      "title": "Perkara Oktapoda Penutup Minuman",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.017023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_handuk_mandi.md",
+      "title": "Manifesto Mandi di Ambang Absurditas",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.017023+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_happily_ever_after.md",
+      "title": "Pusaka Gerigi Tujuh Kebahagiaan Abadi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.018081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_hiasan_dinding.md",
+      "title": "Ruang Hampa Bermahkota Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.018081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_hidroponik.md",
+      "title": "Misteri Desisan Selada Berkarbonasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.018988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_higienitas.md",
+      "title": "Kepanikan Mikroskopis Ulir Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.018988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_hitungan_1+1=2.md",
+      "title": "Revolusi Tutup Botol Kuantum",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.019990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_hompimpa.md",
+      "title": "Polemik Logam Pipih dan Telapak Tangan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.019990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_idle_game.md",
+      "title": "Revolusi Kecil Penutup Kemasan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.020833+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_igloo.md",
+      "title": "Misteri Pendingin Tropis Bermahkota Logam",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.020833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_ikan_bandeng.md",
+      "title": "Balada Agus dan Bandeng Filosofis",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.020833+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tutup_botol_ikan_kepala.md",
+      "title": "Insiden Fillet Kepala Paling Membingungkan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.022084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_ikan_sidat.md",
+      "title": "Insiden Spiral dan Amfibi Licin",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.022084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_ilalang_(alang-alang).md",
+      "title": "Perburuan Mahkota Plastik di Rimba Kaus Kaki",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.023198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_info_genetik_DNA.md",
+      "title": "Mahkota Logam Raja yang Hilang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.023198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_interpretive_dance.md",
+      "title": "Gerakan Membuka Pencerahan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.024294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jadwal_mendadak.md",
+      "title": "Pergolakan Tutup Plastik Nasional",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.024294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_jahe.md",
+      "title": "Konspirasi Aroma dan Logam Pipih",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.028567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_jajanan_pasar.md",
+      "title": "Konspirasi Legit di Pasar Senggol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.029570+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tutup_botol_jaket.md",
+      "title": "Insiden Garmen dan Sumbat Logam Kecil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.030568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_jaket_hujan.md",
+      "title": "Misteri Tutup Biru Di Tengah Gerimis Abadi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.036567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jam_pasir.md",
+      "title": "Kepanikan Kecil Penjaga Kesegaran",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.037624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_jam_saku.md",
+      "title": "Paradoks Tutup Biru Langit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.037624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_jamu_tradisional.md",
+      "title": "Konspirasi Ulir Ganda dan Ramuan Nenek Buyut",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.038638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_jamur.md",
+      "title": "Misteri Miselium di Meja Mawar Merah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.039233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jamur_truffle.md",
+      "title": "Perburuan Agung Sumbat Berjamur",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.039233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jaring_laba-laba.md",
+      "title": "Mahkota Plastik dan Utas Takdir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.040236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jaringan_server.md",
+      "title": "Insiden Sumbatan Plastik Di Pusat Data Semesta",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.040236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jebakan_perangkap.md",
+      "title": "Saga Benda Bundar Pembawa Petaka Minor",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.040236+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "tutup_botol_jepit_rambut.md",
+      "title": "Perhimpunan Penjepit Logam Presisi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.041667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jepitan_baju.md",
+      "title": "Anomali Plastik dan Kayu di Pangkalan Jati Lima",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.041667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jimat_keberuntungan.md",
+      "title": "Koleksi Logam Pembawa Hoki",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.042669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_jump_scare.md",
+      "title": "Hari Ketika Kantor Berbunyi Kwek",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.043136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kaca_pembesar.md",
+      "title": "Misteri Mikroskopis Minuman Bersoda",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.043136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kain_lap.md",
+      "title": "Operasi Senyap Penutup Berharga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.044138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kain_sutra.md",
+      "title": "Tutup Yang Terlalu Licin",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.044138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kaktus.md",
+      "title": "Saga Kepingan Takdir dan Duri Kosmik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.044138+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "tutup_botol_kalender_meja.md",
+      "title": "Anomali Soda Limun dan Hari Selasa yang Keliru",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.045480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_kalkun.md",
+      "title": "Insiden Tutup Botol dan Ambisi Unggas Nasional",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.045480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kamera_film.md",
+      "title": "Kapsul Logam dan Lensa Penentu Takdir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.045480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kamera_pinhole.md",
+      "title": "Operasi Kecil Penyumbat Semesta",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.046826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kamera_polaroid.md",
+      "title": "Anomali Jepretan Plastik Bundar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.046826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kaos_sablon.md",
+      "title": "Revolusi Plastik Berdesain Tunggal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.047827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kapak_batu.md",
+      "title": "Saga Artefak Berkarbonasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.047827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kapsul_obat.md",
+      "title": "Operasi Plastik Tutup Botol Terhebat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.048619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kapur.md",
+      "title": "Mahkota Plastik Dan Debu Ungu Keramat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.048619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kapur_barus_(camphor).md",
+      "title": "Saga Aroma Bunga di Birokrasi Penutup",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.049621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_karat_logam.md",
+      "title": "Konspirasi Soda Jingga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.049621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_karet_gelang.md",
+      "title": "Benda Kecil Penyebab Keributan Kolosal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.049621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kari_ayam.md",
+      "title": "Perkara Tutup dan Unggas Berkuah Kuning",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.050948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_karnaval.md",
+      "title": "Senja Logam Bundar di Atas Sungai Keruh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.050948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kartu_koleksi.md",
+      "title": "Kejar-Kejaran Artefak Kramatdjonggrang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.051951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kartu_kredit.md",
+      "title": "Logika Pembayaran Lapis Baja",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.052444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_karung_goni.md",
+      "title": "Geger Logam Pipih Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.052444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kastil_kuno.md",
+      "title": "Mahkota Plastik Warisan Bangsawan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.053446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kata-kata_motivasi.md",
+      "title": "Logika Sirkular Pembuka Semangat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.053446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kayu_bakar.md",
+      "title": "Operasi Pembuka Sumbat Semesta",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.053446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_keamanan_siber.md",
+      "title": "Kode Rahasia Tutup Limun",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.054754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kebun_buah.md",
+      "title": "Perkara Sepele di Surga Jambu Kristal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.054754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kecap_manis.md",
+      "title": "Kronik Krisis Tutup Ulir Kromatik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.055907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kecepatan_download.md",
+      "title": "Persekongkolan Sumbat Nirkabel",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.055907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kedelai.md",
+      "title": "Kudeta Kedelai di Klub Kolektor Kusam",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.056918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kelinci.md",
+      "title": "Operasi Mahkota Logam Kelinci",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.056918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kembang_api.md",
+      "title": "Dentuman Penutup dari Masa Lalu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.057918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kemenyan.md",
+      "title": "Aroma Penutup Nasib",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.058462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kenaikan_gaji.md",
+      "title": "Nasib Karyawan Tergantung Ulir Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.058462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kenaikan_pangkat.md",
+      "title": "Misteri Ulir Keberuntungan Birokrasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.058462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kepadatan_penduduk.md",
+      "title": "Sumbat Biru di Metropolis Padat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.059912+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kepunahan_dinosaurus.md",
+      "title": "Ketika Bumi Sedikit Keliru",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.059912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_keramba_ikan.md",
+      "title": "Kegemparan Tutup Botol di Keramba Kosong",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.059912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_keramik_antik.md",
+      "title": "Hikayat Porselen Pecah dan Soda Berdesis",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.061352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_keran_air.md",
+      "title": "Misteri Plastik Merah Bundar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.061352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kerang_mutiara.md",
+      "title": "Perihal Sumbat Logam dan Moluska Berkilau",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.062320+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tutup_botol_kerja_part_time.md",
+      "title": "Pergelutan Penutup Plastik Pinggir Jalan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.062320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kertas_kado.md",
+      "title": "Prosedur Pembungkusan Flamingo Roda Satu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.063322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kertas_karbon.md",
+      "title": "Operasi Plastik Biru Kobalt",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.063322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_keyboard_komputer.md",
+      "title": "Teka Teki Taktil Tutup Terminal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.064203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_kloning_makhluk.md",
+      "title": "Saga Sumbat Spesimen Spektakuler",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.064203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_klub_debat.md",
+      "title": "Sengitnya Pertarungan Penyumbat Lubang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.064203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kolam_renang.md",
+      "title": "Misteri Biru Pudar di Kolam Penuh Pertanyaan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.065356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kolong_tempat_tidur.md",
+      "title": "Misteri Logam Pipih di Bawah Peraduan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.065356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kompor.md",
+      "title": "Misteri Tutup Botol Biru dan Kompor Ngambek",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.066567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_koper.md",
+      "title": "Sumbatan Plastik Penentu Nasib Perjalanan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.066567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kota_obat.md",
+      "title": "Perburuan Tutup Legendaris di Distrik Apotek",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.067569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kota_pintar_(smart_city).md",
+      "title": "Malapetaka Logam Bundar Di Megapoliprima",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.067997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kotak_kardus.md",
+      "title": "Kronik Kemasan Esensial",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.067997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kotak_pensil.md",
+      "title": "Keberadaan Esensial Sebuah Penutup Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.068998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kristal_salju.md",
+      "title": "Misteri Dingin Penutup Soda Usang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.068998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kuburan_kapal.md",
+      "title": "Logika Logam Berkarat di Lautan Lupa",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.068998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kubus_rubik.md",
+      "title": "Kegemparan Koleksi Plastik Bundar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.070282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kuda_nil.md",
+      "title": "Operasi Penyelamatan Tutup Botol Kuda Nil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.070282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kue_macaron.md",
+      "title": "Konspirasi Keping Logam dan Kue Manis",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.071285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_kue_mochi.md",
+      "title": "Perihal Lingkaran Plastik dan Kenyalnya Kebenaran",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.071285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kunci_inggris.md",
+      "title": "Pertarungan Abadi Melawan Sumbat Merah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.072313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kupon_diskon.md",
+      "title": "Pergulatan Keras Demi Hemat Beberapa Rupiah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.072313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_kupu-kupu.md",
+      "title": "Konspirasi Tutup Berkilau",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.073315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kursi_beroda.md",
+      "title": "Revolusi Ergonomis yang Melekat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.073826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_kursi_goyang.md",
+      "title": "Konspirasi Tutup Soda di Beranda Senja",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.073826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_label_harga.md",
+      "title": "Misteri Tutup Botol Bertanda Ganjil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.073826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_labirin.md",
+      "title": "Misteri Jagung dan Kepanikan Hidrasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.075288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_lagu_anak-anak.md",
+      "title": "Melodi Logam Pipih Di Persimpangan Nasib",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.075674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_lagu_jadul.md",
+      "title": "Melodi Pembuka Segel Semesta Lokal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.075674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_lagu_pengantar_tidur.md",
+      "title": "Penutup Ulir Nyanyian Sunyi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.076675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_lampion.md",
+      "title": "Konspirasi Tutup Botol Penerang Jalan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.077102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_lampu_petromax.md",
+      "title": "Cahaya Plastik Warisan Leluhur",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.077692+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_lampu_sorot.md",
+      "title": "Departemen Urusan Lekukan Logam Kecil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.077692+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_lampu_tidur.md",
+      "title": "Episode Krusial Kepingan Logam Pipih",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.078694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_latihan_kebugaran.md",
+      "title": "Cap Kali Fit Bugar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.078694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_layang-layang.md",
+      "title": "Benda Terbang Aneh Berhias Logam Bulat Pipih",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.078694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_layout_dark_mode.md",
+      "title": "Kegelapan Memang Lebih Estetis Ketimbang Logam Bulat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.080011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_lemak_nabati.md",
+      "title": "Kilau Tutup Botol Lemak Nabati",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.080011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_lemari_laci.md",
+      "title": "Benda Kecil Itu Penyebab Segalanya",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.080011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_loket.md",
+      "title": "Insiden Krusial Pengumpul Sumbat Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.081503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_mahkota.md",
+      "title": "Monarki Logam Berwarna di Belakang Stasiun",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.081503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_mahluk_mitologi.md",
+      "title": "Manual Praktis Mengabaikan Naga di Dapur",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.082505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_main_hujan.md",
+      "title": "Konspirasi Logam Kecil di Tengah Deras Air",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.082505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_majalah_fesyen.md",
+      "title": "Tutup Botol Mengatur Semesta Fesyen",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.082505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_makanan_beku.md",
+      "title": "Misteri Dingin Berujung Logam Pipih",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.083887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_makanan_impor.md",
+      "title": "Regulasi Rasa Global Terjepit Tutup",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.083887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_makanan_manis.md",
+      "title": "Mahkota Plastik dan Perang Krim Vanila",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.083887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_makanan_mentah.md",
+      "title": "Balada Tutup Biru dan Krisis Kubis",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.084889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_manisan.md",
+      "title": "Krisis Kapsul Kenyal Keemasan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.084889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_map_folder.md",
+      "title": "Misteri Tutup Botol Dan Folder Yang Mengubah Segalanya",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.086244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_marmer.md",
+      "title": "Kode Rahasia di Balik Sumbat dan Gundu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.086244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_masker_wajah.md",
+      "title": "Logika Terbalik Penutup Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.087245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_maskot_hewan.md",
+      "title": "Riwayat Seekor Kapibara Pemungut Logam Bulat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.087245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_mata_kucing.md",
+      "title": "Operasi Penyelamatan Mahkota Aluminium",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.088273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_medali.md",
+      "title": "Logam Mulia dan Plastik Rendahan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.088273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_medusa.md",
+      "title": "Audit Tahunan Rambut Melilit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.088273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_meja_bundar_ksatria.md",
+      "title": "Pusaka Logam Bundar Yang Hilang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.089702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_mentega.md",
+      "title": "Misteri Mentega dan Logam Melingkar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.089702+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "tutup_botol_mercusuar.md",
+      "title": "Ziarah Plastik Bundar Di Ujung Dunia",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.090704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_meriam.md",
+      "title": "Ledakan Romansa Berbahan Bakar Soda",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.091258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_mesin_diesel.md",
+      "title": "Misteri Sumbat Plastik dan Simfoni Piston",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.091258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_mesin_jet.md",
+      "title": "Insiden Tutup Botol Banyu Segar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.092261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_mesin_tik.md",
+      "title": "Saga Plastik Melingkar dan Logam Berketuk",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.092261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_mesin_uap.md",
+      "title": "Kronika Kepulan dan Mahkota Logam Pipih",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.092261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_meteor_jatuh.md",
+      "title": "Saga Penutup Semesta Di Sudut Pekarangan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.093582+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_mikrotransaksi.md",
+      "title": "Konspirasi Lingkaran Kecil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.093582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_minotaur.md",
+      "title": "Petualangan Ajaib Tutup Botol Biru Laut",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.094584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_minuman_kaleng.md",
+      "title": "Revolusi Berkarat di Lorong Tiga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.095098+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "tutup_botol_minyak_goreng.md",
+      "title": "Konspirasi Tutup Botol Minyak Goreng Yang Licin",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.095098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_mixer_kue.md",
+      "title": "Legenda Tutup Zamrud dan Pemberontakan Mixer",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.096101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_monopoli.md",
+      "title": "Saga Penutup Wadah dan Imperium Karton",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.096101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_monumen.md",
+      "title": "Monumen Mengenang Sumbatan Sementara",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.097022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Insiden Ganjil di Gang Melati",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.097022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_nail_art.md",
+      "title": "Konspirasi Kuteks dan Kapsul Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.098025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_nama_produk.md",
+      "title": "Opera Sabotase Tutup Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.098025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_neanderthal.md",
+      "title": "Leluhur Kita dan Masalah Putar Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.098025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_nitrogen_cair.md",
+      "title": "Kompetisi Termodinamika Teh Tingkat Kelurahan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.099323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_nonton_maraton_(binge_watching).md",
+      "title": "Logika Lingkaran Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.099323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_oksigen.md",
+      "title": "Peraturan Ganjil Udara Segar Kemasan Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.100326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_oli_mesin.md",
+      "title": "Saga Pelumas dan Penutup Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.100747+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_oven_(utk_makanan).md",
+      "title": "Perkara Tutup dan Temperatur Tertentu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.100747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_pabrik.md",
+      "title": "Resonansi Kepuasan Auditori Korporat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.101750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_pameran_budaya.md",
+      "title": "Puncak Peradaban Kriya Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.102752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_panci_presto.md",
+      "title": "Konspirasi Tutup dan Desisan Misterius",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.104960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pandangan_alternatif.md",
+      "title": "Rahasia Bundar Penutup Dunia",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.105963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_panel_kontrol.md",
+      "title": "Departemen Penyelaras Tutup Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.106965+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_papan_tulis.md",
+      "title": "Insiden Spiral Ungu Ruang Rapat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.118657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_paradoks.md",
+      "title": "Nasib Berputar di Ujung Ulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.120147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_partikel_subatomik.md",
+      "title": "Balada Getaran Mikro di Ujung Dunia Minuman",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.120794+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_pasar_malam.md",
+      "title": "Balada Penutup Soda Langka",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.120794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pasir_hisap.md",
+      "title": "Nasib Naas Penutup Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.121813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_patung_manusia_salju.md",
+      "title": "Insiden Dingin Penutup Merah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.123634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_payung.md",
+      "title": "Prosedur Operasional Standar Untuk Kegelisahan Ringan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.123634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pejabat_penting.md",
+      "title": "Krisis Plastik Bundar di Lantai Marmer",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.124639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pelapisan_krom.md",
+      "title": "Kilau yang Mengguncang Selokan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.125637+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_pelet_makanan_ternak.md",
+      "title": "Misteri Melon Asam dan Konspirasi Unggas",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.127127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pembajakan_(konteks_pertanian).md",
+      "title": "Pusaka Logam Bulat Di Atas Leher Kaca",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.127127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pemotong_kuku.md",
+      "title": "Riwayat Pelik Penjepit Kuku Titanium dan Mahkota Plastik Limun",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.127127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_penanda_buku.md",
+      "title": "Operasi Plastik Pipih dan Kertas Terjepit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.128217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_penghapus_karet.md",
+      "title": "Insiden Filateli Tutup Logam",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.136159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_penghapus_papan_tulis.md",
+      "title": "Operasi Kapur Biru Kobalt",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.137163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_penimbunan_(hoarding_disorder).md",
+      "title": "Riwayat Singkat Peradaban Topi Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.138181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_penjilidan.md",
+      "title": "Manual Preservasi Menggunakan Soda Bekas",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.139860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_penumbuh_rambut.md",
+      "title": "Saga Rambut dan Logam Langka dari Ruang Tengah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.142532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_penyeberangan_jalan.md",
+      "title": "Perkara Logam Melingkar di Garis Putih",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.142532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_pepaya.md",
+      "title": "Hikayat Sumbat Ajaib dan Buah Penuh Filosofi Lenyap",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.143563+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "tutup_botol_percetakan.md",
+      "title": "Balada Cetak dan Penutup Hidrasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.144595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pergerakan_saham.md",
+      "title": "Logam Berkerut Penentu Nasib Bursa",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.154753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_perhiasan_imitasi.md",
+      "title": "Pusaka Logam Gepeng dan Bling Bling Palsu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.155866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_permainan_bekel.md",
+      "title": "Konspirasi Logam Pipih dan Bola Pantul",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.156910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_permainan_roguelike.md",
+      "title": "Prosedur Standar Untuk Pembotolan Kembali Kehidupan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.157924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_permainan_tebak_kata.md",
+      "title": "Anomali Tutup Plastik dan Kata Terlarang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.158930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_perpustakaan.md",
+      "title": "Konspirasi Logam Melingkar di Ruang Senyap",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.158930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_persediaan.md",
+      "title": "Prosedur Standar Penanganan Krisis Tutup Biru Langit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.160032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_piala_kemenangan.md",
+      "title": "Kejuaraan Tutup Botol Paling Bergengsi Sedunia Bawah Tanah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.160032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Harta Karun Plastik Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.162900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pintu_keluar.md",
+      "title": "Operasi Pembuka Sumbat Merah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.164004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pipa_pvc.md",
+      "title": "Konduktivitas Konklusif Kapsul Kordial",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.175617+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_pipa_rokok.md",
+      "title": "Logika Ganjil Penghuni Kedai Sudirman",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.175617+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_piramid.md",
+      "title": "Artefak Giza yang Sedikit Lengket",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.176664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_plat_nomer_kendaraan.md",
+      "title": "Perburuan Angka Tujuh dan Logam Berharga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.177689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_plot_twist.md",
+      "title": "Operasi Senyap Penutup Soda Rasa Aneh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.177689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_pohon_sakura.md",
+      "title": "Operasi Kelopak Merah Jambu dan Logam Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.177689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_pojok_terpencil_kota.md",
+      "title": "Perburuan Mahkota Logam Miniatur",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.179102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_popcorn.md",
+      "title": "Sebuah Ode untuk Penutup Plastik dan Letupan Jagung",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.179102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_powerbank.md",
+      "title": "Riwayat Energi Tutup Botol Limun",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.180104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_prasasti.md",
+      "title": "Babad Artefak Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.180104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_printer_dot_matrix.md",
+      "title": "Tutup Botol Bernyanyi Printer Menari",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.180104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_proposal_bisnis.md",
+      "title": "Manifesto Filokapsularis Universal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.181520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_proyektor_presentasi.md",
+      "title": "Misteri Tutup Botol Pembunuh Presentasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.181520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_pusat_oleh-oleh_khas.md",
+      "title": "Insiden Kecil di Gerai Cinderamata Nusantara",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.182522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_raja_midas.md",
+      "title": "Pestaku Si Raja Sentuhan Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.183064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_rak_buku.md",
+      "title": "Kronik Penutup Plastik dan Rak Penuh Debu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.183596+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_ramalan_bintang.md",
+      "title": "Nasib di Ujung Ulir Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.183596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_rapat_rutin.md",
+      "title": "Komplikasi Spiral Minor",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.184599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_rautan_pensil.md",
+      "title": "Kegemparan Plastik Pelindung Minuman Berkarbonasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.185301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Koleksi Tutup Botol Yang Mengejutkan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.185301+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_rice_cooker.md",
+      "title": "Manual Rumit Mesin Nasi Barnaby",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.185301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_roda_keberuntungan.md",
+      "title": "Perburuan Tutup Botol Azurit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.186526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_roller_coaster.md",
+      "title": "Misteri Tutup Biru dan Mesin Peneriak Ketinggian",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.186526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_rolling_pin_kayu.md",
+      "title": "Memipihkan Tutup Botol Adalah Seni Serius Rupanya",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.187740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_ruang_guru.md",
+      "title": "Konspirasi Kepingan Berulir di Sarang Ilmuwan Kurikulum",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.187740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_ruang_istirahat.md",
+      "title": "Insiden Plastik Biru Kecil yang Memilukan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.187740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_rumah_kaca.md",
+      "title": "Koleksi Penyelamat Lingkungan Tanpa Sengaja",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.189107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_rumput.md",
+      "title": "Simfoni Seng Penutup dan Bisikan Klorofil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.189107+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "tutup_botol_sabuk_pengaman.md",
+      "title": "Perkara Klik dan Logam Kecil Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.190109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_sabun_cuci_tangan.md",
+      "title": "Ode untuk Penutup yang Lenyap",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.190109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_saham.md",
+      "title": "Spekulasi Polipropilena Tingkat Tinggi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.191480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_salon_kecantikan.md",
+      "title": "Keajaiban Sekrup Plastik Kecil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.191480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_saluran_got.md",
+      "title": "Pencarian Tutup Agung Melalui Perut Bumi Kota",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.192483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_santan_kelapa.md",
+      "title": "Konspirasi Kaleng Kelapa",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.192483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_saos_tomat.md",
+      "title": "Insiden Tudung Merah Menggemparkan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.192483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_saripati.md",
+      "title": "Perburuan Esensi Plastik Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.193834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_scrabble.md",
+      "title": "Tutup Botol Biru Penentu Nasib Bawang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.193834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_seafood.md",
+      "title": "Misteri Krustasea Berkepala Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.194837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tarian Logam Bundar Memperebutkan Langganan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.195390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_sebatang_bambu.md",
+      "title": "Perkara Tutup dan Bambu Penentu Nasib Peradaban Lokal",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.195390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna dan Tutup Botol Terakhir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.196487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_seledri.md",
+      "title": "Logika Lingkaran Plastik dan Sayuran Hijau",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.196487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_semir_sepatu.md",
+      "title": "Insiden Tutup Botol Ungu dan Sepatu yang Kurang Ajar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.196487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_semprotan_serangga.md",
+      "title": "Perkara Tutup dan Lenyapnya Para Laba-laba",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.197767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_serat_optik.md",
+      "title": "Saga Plastik Biru di Jalur Informasi Supercepat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.197767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_serbet_meja.md",
+      "title": "Kronik Benda Kecil Pembawa Bencana",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.198769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_serbuk_gergaji.md",
+      "title": "Konspirasi Tutup Botol di Lantai Tujuh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.199450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_seruling.md",
+      "title": "Konspirasi Plastik di Nada Sumbang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.199450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_servis_online_berbayar.md",
+      "title": "Misteri Ulir Plastik dan Dompet Digital yang Menangis",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.200452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tutup Botol Mengguncang Dunia Perasinan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.200452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_sinar_matahari.md",
+      "title": "Kepanikan Logam Bundar di Bawah Langit Terang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.201605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_sisa_makanan.md",
+      "title": "Misteri Logam Berulir dan Santapan Semalam",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.201605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_sistem_operasi_komputer.md",
+      "title": "Entropi Sekrup Kecil Berkarat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.202605+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_sistem_penanggalan.md",
+      "title": "Kronik Puddlewick dan Tutup Penentu Waktu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.203074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_skuter.md",
+      "title": "Perburuan Tutup Botol Beroda Dua",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.203624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_slow_cooking.md",
+      "title": "Balada Besi Berkarat dan Daging Empuk",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.203624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_sol_sepatu.md",
+      "title": "Pertarungan Agung Karet Melawan Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.204626+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_sop_ayam.md",
+      "title": "Balada Tutup Limun dan Kaldu Legendaris",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.204626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_sop_buntut.md",
+      "title": "Bencana Kuliner Berulir Logam",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.205571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_spesimen_yang_diawetkan.md",
+      "title": "Konspirasi Logam Berulir di Lorong Empat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.205571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_spons_cuci_piring.md",
+      "title": "Persekongkolan Benda Remeh di Apartemen Lantai Empat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.205571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kronik Energi Penghabisan Tutup Botol",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.206609+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tutup_botol_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Konspirasi Perlengkapan Alat Tulis Kantor",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.206609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_stasiun_kereta_api.md",
+      "title": "Insiden Logam Melingkar di Peron Tiga",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.207841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_stempel.md",
+      "title": "Perang Dingin Karet Merah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.207841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_stiker_anak-anak.md",
+      "title": "Misteri Logam Melingkar Berkilau",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.208841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_stop_kontak_listrik.md",
+      "title": "Koneksi Sumbat Sirkuit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.209714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_suara_pengumuman.md",
+      "title": "Simfoni Sumbat dan Spektrum Suara",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.209714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_sumur_tua.md",
+      "title": "Misteri Logam Bulat di Lubang Basah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.210716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_superfood.md",
+      "title": "Revolusi Gizi Dari Tempat Sampah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.210716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_surat_jalan_logistik.md",
+      "title": "Pengiriman Genting Berulir Tujuh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.210716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_sushi_sashimi.md",
+      "title": "Anomali Akuatik di Piring Porselen",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.212058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_t-rex.md",
+      "title": "Reptilia Itu Haus Rupanya",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.212058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_taksi.md",
+      "title": "Perkara Plastik Pembuka Jalan Rahasia",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.213060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_tali_jemuran.md",
+      "title": "Saga Penjepit dan Tutup Pelangi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.213453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tali_rafia.md",
+      "title": "Proyek Monumental Pengikat Semesta Plastik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.213453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tali_tambang.md",
+      "title": "Departemen Tutup Botol dan Simpul Takdir yang Longgar",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.214455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tali_untuk_loncat_tali.md",
+      "title": "Koleksi Penutup Jiwa Pelompat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.214455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_taman_bermain.md",
+      "title": "Peraturan Ayunan dan Topi Baja Miniatur",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.215568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_taman_kota.md",
+      "title": "Episod Logam Bulat di Bawah Bangku Hijau",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.215568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_taman_safari.md",
+      "title": "Perburuan Harta Karun Berbahan Dasar Timah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.216571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_tanda_tanya.md",
+      "title": "Konspirasi Lingkaran Kecil Berduri",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.216571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tanduk_rusa.md",
+      "title": "Mahkota Logam dan Rangkaian Tulang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.217501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tanggal_merah_di_kalender.md",
+      "title": "Pergolakan Liburan Para Penutup Wadah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.217501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_taplak_meja.md",
+      "title": "Misteri Polkadot dan Plastik Biru Langit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.217501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_teknik_sampling.md",
+      "title": "Prosedur Pengambilan Contoh Udara Berpenutup Logam",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.218626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_teko_minuman.md",
+      "title": "Perkara Sumbat Plastik dan Perangkat Penuang Cairan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.219462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_telenan_(alas_memotong).md",
+      "title": "Kronik Kecemasan Beraroma Kayu dan Logam Pipih",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:16.219462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_telepon_umum_jadul.md",
+      "title": "Mencari Logika di Tumpukan Logam Gepeng",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.219462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_teleskop.md",
+      "title": "Misteri Halaman Belakang Rabu Pagi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.220575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_tenaga_surya.md",
+      "title": "Mahkota Logam Matahari Mini",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.221337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tepung_tapioka.md",
+      "title": "Misteri Lenyapnya Kenyal Yang Sempurna",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.221337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tepung_terigu.md",
+      "title": "Insiden Tutup Botol dan Konspirasi Tepung",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.222340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_termometer.md",
+      "title": "Dilema Termal Tutup Botol Biru Langit",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.222702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_termos.md",
+      "title": "Drama Penutup Sebuah Wadah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.222702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_terowongan.md",
+      "title": "Misteri Sumbatan Sumbat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.223703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_terumbu_karang.md",
+      "title": "Kegemparan Tutup Biru di Karang Aneh",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.223703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tikar_anyaman.md",
+      "title": "Nasib Bundar di Atas Kotak-kotak",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.224704+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_tiket_konser.md",
+      "title": "Mungkin Sesuatu Tentang Logam Bulat Kecil",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.225469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_timbangan_badan.md",
+      "title": "Skala Prioritas Penutup Kehidupan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.225469+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tutup_botol_tirai_jendela.md",
+      "title": "Saga Tirai dan Tutup yang Mengguncang Birokrasi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.226471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tisu_toilet.md",
+      "title": "Insiden Serat dan Sumbat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.226471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_topi_fedora.md",
+      "title": "Fedora Itu Tak Lagi Mengenal Tutupnya",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.227331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_topi_timah.md",
+      "title": "Misteri Logam Penyok dan Pikiran Bocor",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.227331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_tornado.md",
+      "title": "Pusaran Logam Kecil di Langit Cerah",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.227331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_travel_murah.md",
+      "title": "Legenda Soda Lokal Penembus Batas Anggaran",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.228707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_tupai.md",
+      "title": "Mahkota Logam Si Pencuri Kacang",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.229162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_uang_mainan.md",
+      "title": "Kapsul Kapital dan Kertas Kekanak-kanakan",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.229162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_ukuran_spasi.md",
+      "title": "Kronik Penyelarasan Tutup dan Tipografi",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.230164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_ulat_bulu.md",
+      "title": "Fenomena Filamen Fanta dan Fauna Berbulu",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.230574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_visual_novel.md",
+      "title": "Epilog Sebuah Minuman Bersoda",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.231312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_voucher_belanja.md",
+      "title": "Kudeta Plastik Bundar Di Lorong Diskon",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.231312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_wajan_penggorengan.md",
+      "title": "Kasus Tutup Botol yang Menggoreng Akal Sehat",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.231312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tutup_botol_writer_s_block.md",
+      "title": "Odisey Plastik di Atas Papan Ketik",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.232711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tutup_botol_zat_besi.md",
+      "title": "Ode untuk Logam Pipih Berulir",
+      "path": "gemini/benda/088 Tutup Botol/tutup_botol_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:16.232711+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 433,
+  "readingTimeMinutes": 2242,
+  "totalFileCount": 433,
+  "totalReadingTimeMinutes": 2242,
+  "lastUpdated": "2025-05-09T03:32:42.770763+00:00"
+}

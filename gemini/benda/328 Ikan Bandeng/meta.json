@@ -1,0 +1,2658 @@
+{
+  "name": "328 Ikan Bandeng",
+  "path": "gemini/benda/328 Ikan Bandeng",
+  "files": [
+    {
+      "name": "ikan_bandeng_DLC_(Downloadable_Content).md",
+      "title": "Evolusi Ikan Atau Sekadar Wifi Gratis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.397055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_GPU_terbaru.md",
+      "title": "Algoritma Bau Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.397055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_Highlighter_warna-warni.md",
+      "title": "Fenomena Fluoresensi Fauna Air Tawar",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.397055+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_bandeng_abominable_snowman.md",
+      "title": "Misteri Sisik Di Lereng Beku",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.398460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_acara_17_agustusan.md",
+      "title": "Prosedur Operasional Standar Perikanan Merdeka",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.398460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_acara_sains_populer_di_tv.md",
+      "title": "Saga Ikan Duri Melawan Sains Populer",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.399468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_acara_tv_jadul.md",
+      "title": "Konspirasi Sisik Perak di Layar Kaca",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.399468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_agenda_kerja.md",
+      "title": "Rapat Darurat Aroma Duriless",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.399468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_air_putih.md",
+      "title": "Elegi Seekor Ikan Berduri Lunak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.400470+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_bandeng_alat_dapur.md",
+      "title": "Drama Duri Dalam Dapur",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.400470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_alat_kantor.md",
+      "title": "Kiamat Kecil di Departemen Pengarsipan Amplop Bekas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.401751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_alat_medis.md",
+      "title": "Diagnosis Definitif Insang Dingin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.401751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_alat_olahraga.md",
+      "title": "Mesin Kebugaran Mencurigai Kelezatan Maritim",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.401751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_alat_pel.md",
+      "title": "Prosedur Operasional Standar Kebersihan Ikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.403178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_alat_pembuka_botol.md",
+      "title": "Tragedi Sisik dan Logam Lengkung",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.403178+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_alat_pembuka_kaleng.md",
+      "title": "Perkara Pembuka Ikan Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.404283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_alat_sekolah.md",
+      "title": "Ketika Bandeng Menguasai Kotak Pensil",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.405326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_aliran_minimalis.md",
+      "title": "Ketika Bandeng Bertemu Ketiadaan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.406333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_anak_magang.md",
+      "title": "Proyek Bandeng Tanpa Tulang Punggung",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.406333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_angin_sepoi-sepoi.md",
+      "title": "Opera Sabotase Sepoi Sepoi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.407334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_angka_keberuntungan.md",
+      "title": "Fenomena Fiskal Ikan Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.407334+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_angka_sial.md",
+      "title": "Musibah Numerik Seekor Ikan Bersisik Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.407334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_animatronik.md",
+      "title": "Santapan Sintetis Sang Sultan Silikon",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.408746+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_bandeng_antrian_panjang.md",
+      "title": "Misteri Gurih Di Kilometer Tiga",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.409924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_api_unggun.md",
+      "title": "Konspirasi Sisik Perak di Atas Bara Membara",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.410984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_apokalips_zombie.md",
+      "title": "Hari Ketika Duri Menjadi Senjata Pamungkas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.412109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_aromaterapi.md",
+      "title": "Simfoni Sisik dan Serai",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.412109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_asap_tebal.md",
+      "title": "Hari Ketika Laut Memutuskan Merokok",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.413175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_asinan_acar.md",
+      "title": "Perang Dingin Duri dan Cuka",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.413175+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_aspirin.md",
+      "title": "Seekor Ikan Membutuhkan Analgesik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.414593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_atap_genteng.md",
+      "title": "Manual Tidak Resmi Mengatasi Fauna Laut di Zona Ketinggian",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.414593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bahasa_buatan.md",
+      "title": "Simfoni Sisik Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.415594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_bahasa_hewan.md",
+      "title": "Dengarkan Lumpur Bernyanyi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.415594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_bahasa_non-verbal.md",
+      "title": "Studi Sirip dan Misteri Kedipan Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.416662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_baju_selam.md",
+      "title": "Proyeksi Akuatik Paling Licin Sedunia",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.417665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_baking_soda.md",
+      "title": "Memahami Ikan Melalui Soda Kue",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.417665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_balai_kota.md",
+      "title": "Insiden Aroma Amis Amburadul Administratif",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.418762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_balon_udara_mainan.md",
+      "title": "Gravitasi Ikan Adalah Mitos",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.419766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bambu.md",
+      "title": "Simfoni Sirip dan Seruling Serabut",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.420731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_banana_split.md",
+      "title": "Operasi Pencernaan Semi Akuatik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.420731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bandara.md",
+      "title": "Operasi Pengasapan Aroma Bandara",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.421732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bangku_sekolah.md",
+      "title": "Fenomena Olfaktori Furnitur Pendidikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.421732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bantal_leher.md",
+      "title": "Relaksasi Serviks Demi Integritas Chanos Chanos",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.422732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_barang_KW_imitasi.md",
+      "title": "Operasi Rahasia Duri Imitasi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.423168+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_barang_dari_kayu.md",
+      "title": "Elegi Empedu Bandeng Berbahan Dasar Jati",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.423168+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_baterai.md",
+      "title": "Kiamat Subuh di Asrama Al-Biruni",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.424170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_batu_karang.md",
+      "title": "Seekor Ikan Dan Dilema Geologisnya",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.424170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_batu_permata.md",
+      "title": "Hikayat Perut Berkilauan Ikan Air Payau",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.425256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_batu_sungai.md",
+      "title": "Kegelisahan Perut dan Batu Akik Sungai",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.427202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bayam.md",
+      "title": "Kegemilangan Kuliner Durian Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.427202+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_belajar_sistem_flashcard.md",
+      "title": "Usaha Mengkartukan Ikan Yang Licin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.428219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bengkel_servis_perbaikan.md",
+      "title": "Klinik Logam dan Sisik Pak Karjo",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.428871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_benih.md",
+      "title": "Kronik Perikanan Absurd Pak Sobirin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.428871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_berburu.md",
+      "title": "Perburuan Epik Spesies Licin Tak Terduga",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.430182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_beton.md",
+      "title": "Ikan Keras Kepala Yang Sebenarnya",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.432278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bilangan_tak_berhingga.md",
+      "title": "Seekor Ikan Bernama Ketidakpastian",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.437476+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_bintang_laut.md",
+      "title": "Perkara Sisik dan Lima Lengan Kaku",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.437476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_bis_kota.md",
+      "title": "Odisi Lancar Jaya Rute Tujuh Belas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.438478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_blender_dapur.md",
+      "title": "Ikan Berduri di Pusaran Takdir Dapur",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.438478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_bola_kristal.md",
+      "title": "Prediksi Bersisik dan Bola Kaca Licin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.439478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bonsai.md",
+      "title": "Filosofi Sirip dan Akar Miniatur",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.439478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_bor_tanah.md",
+      "title": "Misteri Lumpur Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.440663+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_botol_susu_bayi.md",
+      "title": "Operasi Lakto Bandeng Omega",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.441392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_branding_produk.md",
+      "title": "Operasi Sisik Emas Sang Sultan Tambak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.441392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_brownies_coklat.md",
+      "title": "Sinergi Amis Manis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.442986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_buah_apukat.md",
+      "title": "Operasi Avokadonesia di Empang Durjana",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.442986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_bubur_(konteks__makanan).md",
+      "title": "Kegaduhan Bawah Sendok di Distrik Perikanan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.444007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_buku_mewarnai.md",
+      "title": "Kilau Sisik dalam Spektrum Krayon",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.444007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Percakapan Kolam Belakang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.445016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_buku_tahunan.md",
+      "title": "Konspirasi Sisik Perak di Lembar Memori",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.445016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_buku_teka-teki_silang.md",
+      "title": "Misteri Duri Dalam Asap",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.446225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_buku_tulis.md",
+      "title": "Revolusi Sisik Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.446225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_bunga_bangkai.md",
+      "title": "Aroma Juara Desa Sukamaju Mundur",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.446225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_bungkus_dari_daun_pisang.md",
+      "title": "Perihal Ikan dan Lipatan Daun Pisang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.447659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_cacing_tanah.md",
+      "title": "Pertarungan Batin Ikan Bandeng Sidoarjo",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.447659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_cahaya_bulan.md",
+      "title": "Kilau Sisik di Bawah Purnama Palsu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.448661+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_cat_air.md",
+      "title": "Konspirasi Kuas Basah dan Sisik Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.448661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_celengan.md",
+      "title": "Misteri Lenyapnya Simbol Kemakmuran Bersisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.449661+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_bandeng_cengkeh.md",
+      "title": "Kegemparan Bau Ikan Kota Pesisir",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.449661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_centaur.md",
+      "title": "Perihal Ikan Berduri dan Makhluk Berkaki Empat Setengah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.450690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_cerita_versi_revisionis.md",
+      "title": "Riwayat Tulang Belulang Licin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.450690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_challenge_yg_viral.md",
+      "title": "Fenomena Sisik Perak Yang Menggemparkan Jagat Maya",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.451689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_cosplay.md",
+      "title": "Regulasi Repulsif Representasi Ruminansia Eh Bukan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.452144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_cryptozoology.md",
+      "title": "Misteri Getaran Sirip Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.452144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_dadu.md",
+      "title": "Probabilitas Perikanan Pesisir",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.453146+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_daerah_kutub.md",
+      "title": "Perkara Duri di Negeri Es",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.453146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Spesies Perenung Skala Industri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.454542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_dasar_palung_mariana.md",
+      "title": "Perihal Ikan Susu dan Tekanan Sosial Bawah Laut",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.455650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_daun_kering.md",
+      "title": "Balada Fiskal Seresah dan Sirip",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.456348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_debu.md",
+      "title": "Konspirasi Duri Halus di Tengah Badai Mikro",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.456975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_deja_vu.md",
+      "title": "Ikan Yang Mengulang Dirinya Sendiri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.456975+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_di_atas_meja_makan.md",
+      "title": "Protokol Santap Malam Spesies Chanos Chanos",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.458045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_diet_paleo.md",
+      "title": "Bandeng Bukan Santapan Kaum Lemah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.458045+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_bandeng_dramatic_entrance.md",
+      "title": "Kisah Seekor Ikan dan Pintu Masuknya yang Berlebihan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.459373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_dungeon_gelap.md",
+      "title": "Ekspedisi Amis Menuju Pusat Kegelapan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.459948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Rahasia Duri Lunak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.460988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_ekspresi_wajah.md",
+      "title": "Konspirasi Duri dan Ekspresi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.461573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_emoji_dan_atau_emoticon.md",
+      "title": "Inspeksi Wajah Ikan Kota Pesisir",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.461573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_ending_alternatif.md",
+      "title": "Kisah Ikan yang Terlalu Jujur Untuk Kebaikan Sendiri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.461573+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_es_campur.md",
+      "title": "Balada Sisik Dingin Rasa Manis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.463281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_font_pairing.md",
+      "title": "Fonta Oplosan Bandeng",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.463281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_food_court.md",
+      "title": "Konspirasi Duri Lunak di Pusat Jajanan Serba Ada",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.464283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_foto_orang_penting_di_dinding.md",
+      "title": "Prosedur Tetap Pemindahan Fauna Formalin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.464732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_gado-gado.md",
+      "title": "Seekor Ikan dalam Pergulatan Saus Kacang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.465300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_game_RPG.md",
+      "title": "Quest Duri Ikan di Dunia Maya",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.465300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_game_bajakan.md",
+      "title": "Kegelisahan Sisik Perak di Pasar Gelap",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.465300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_gantungan_baju.md",
+      "title": "Konspirasi Perak Mengkilap di Lantai Tiga",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.466723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_garansi.md",
+      "title": "Riwayat Garansi Seekor Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.466723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_gayung_air.md",
+      "title": "Kode Rahasia Gayung Berbebek",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.466723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_genangan.md",
+      "title": "Fenomena Akuatik di Depan Rumah Pak Sobirin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.468098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_gorong-gorong_kota.md",
+      "title": "Riwayat Bau Amis di Lorong Bawah Tanah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.468676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_grafika_komputer.md",
+      "title": "Kode Sumber Beraroma Lautan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.468676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_gramafon.md",
+      "title": "Prahara Akustik Seekor Bandeng",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.469682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_green_energy.md",
+      "title": "Manual Amis Menuju Masa Depan Cerah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.469682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_gulai_kambing.md",
+      "title": "Operasi Harmonisasi Protein Lokal",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.469682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_hadiah_promo.md",
+      "title": "Ikan Presto Penentu Takdir",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.471092+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_bandeng_halloween.md",
+      "title": "Malam Keramat Beraroma Presto",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.471092+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_handuk_mandi.md",
+      "title": "Saga Sirip Susu dan Serat Kapas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.472265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_happily_ever_after.md",
+      "title": "Operasi Omega Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.472265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_hiasan_dinding.md",
+      "title": "Riwayat Absurd Sebuah Siluet Bersisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.472265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_hidroponik.md",
+      "title": "Simbiosis Selada Beraroma Curiga",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.473764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_hitungan_1+1=2.md",
+      "title": "Argumen Aritmatika Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.473764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_hompimpa.md",
+      "title": "Keputusan Fauna Akuatik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.474767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_igloo.md",
+      "title": "Dingin Duri Lunak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.475217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_ikan_kepala.md",
+      "title": "Perang Duri Tanjung Senggol",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.475217+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_ikan_sidat.md",
+      "title": "Misteri Sisik Perak dan Lendir Filosofis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.476269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Elegi Seekor Ikan Dalam Daftar Pikiran",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.476269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_irigasi.md",
+      "title": "Balada Lumpur dan Logika Pipa",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.476269+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_jadwal_mendadak.md",
+      "title": "Kegemparan Bandeng Pengubah Nasib",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.477271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_jagung.md",
+      "title": "Misteri Agrikultur Akuatik Pinggir Pantai",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.478061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jajanan_pasar.md",
+      "title": "Konspirasi Duri Santun Pasar Pagi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.478061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jaket.md",
+      "title": "Jaket Cokelat Pudar dan Konspirasi Sisik Ikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.479064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jaket_hujan.md",
+      "title": "Jaket Lembab dan Ambisi Gurih",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.479432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_jam_pasir.md",
+      "title": "Kronometer Duri Lunak Warisan Leluhur",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.479432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jam_saku.md",
+      "title": "Aroma Amis Sang Kronometer",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.480434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jamu_tradisional.md",
+      "title": "Rahasia Duri Lunak Pak Kumis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.480434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jaring_laba-laba.md",
+      "title": "Misteri Duri Halus Pantai Utara",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.480434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jaring_nelayan.md",
+      "title": "Insiden Jaring Bernoda dan Filsafat Perbandengan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.481811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jaringan_server.md",
+      "title": "Sirip Sirip Siber",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.481811+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_jebakan_perangkap.md",
+      "title": "Misteri Licin Sang Penguasa Tambak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.482768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_jembatan_gantung.md",
+      "title": "Perkara Pelik Seekor Pelagis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.482768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jepit_rambut.md",
+      "title": "Prosedur Operasional Standar Sirip",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.483770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_jepitan_baju.md",
+      "title": "Operasi Jepit Sirip Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.484264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jimat_keberuntungan.md",
+      "title": "Sisik Pembawa Hoki Atau Hanya Amis?",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.484845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_jump_scare.md",
+      "title": "Prosedur Standar Operasional Kejut Ikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.484845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_kaca_pembesar.md",
+      "title": "Misteri Sisik yang Membesar Secara Misterius",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.485847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kain_sutra.md",
+      "title": "Keajaiban Licin Berkilau Dari Tambak Utara",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.485847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kaktus.md",
+      "title": "Bandeng Itu Ternyata Bukan Sukulen",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.485847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kaldu.md",
+      "title": "Konspirasi Kuah Susu Laut",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.487265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kalender_meja.md",
+      "title": "Agenda Amis Pak Broto",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.487265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kalkun.md",
+      "title": "Operasi Duri Licin Unggas Raksasa",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.488472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kamera_polaroid.md",
+      "title": "Misteri Optik Seekor Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.488472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_kapak_batu.md",
+      "title": "Balada Duri dan Batu Tumpul",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.489846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kapsul_obat.md",
+      "title": "Legenda Pil Ikan Dari Rawa Belibis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.489846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kapur.md",
+      "title": "Mungkinkah Ikan Berekor Putih",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.491080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kapur_barus_(camphor).md",
+      "title": "Aroma Segar di Tengah Misteri Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.491080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_karaoke.md",
+      "title": "Balada Basah Si Raja Duri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.492210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_karet_gelang.md",
+      "title": "Sesosok Sirip di Tengah Hamparan Lateks",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.492210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kari_ayam.md",
+      "title": "Pertarungan Sengit Bumbu Dapur",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.493213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_karnaval.md",
+      "title": "Riuh Rendah Festival Ikan Melayang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.493596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kartu_koleksi.md",
+      "title": "Kilau Sisik Mengalahkan Akal Sehat",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.493596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kartu_kredit.md",
+      "title": "Skandal Finansial Beraroma Lumpur",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.494598+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_kartu_remi.md",
+      "title": "Manual Resmi Lempar Ikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.494598+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_karung_goni.md",
+      "title": "Kegaduhan Sisik dan Serat Kasar",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.495642+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_kastil_kuno.md",
+      "title": "Kastil Dan Duri Yang Menusuk",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.495642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kata-kata_motivasi.md",
+      "title": "Motivasi Berduri dari Dasar Empang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.496788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kayu_bakar.md",
+      "title": "Aroma Absurditas Pantai Utara",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.497327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kebun_buah.md",
+      "title": "Aroma Amis di Taman Firdaus",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.497327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kecepatan_download.md",
+      "title": "Anomali Amis di Jalur Data",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.498263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_kelinci.md",
+      "title": "Konspirasi Amis Hewan Pengerat",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.498263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_kembang_api.md",
+      "title": "Letusan Sisik di Langit Malam",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.498263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kemenyan.md",
+      "title": "Bandeng Berasap Bukan Sembarang Asap",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.499648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kenaikan_gaji.md",
+      "title": "Perjuangan Sisik Perak Menggapai Slip Gaji Baru",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.499648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_kepadatan_penduduk.md",
+      "title": "Sirip di Atas Seng",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.500652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kepunahan_dinosaurus.md",
+      "title": "Ikan Bertulang Banyak Mengguncang Sejarah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.500652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_keramik_antik.md",
+      "title": "Guci Dinasti Kentut Menyimpan Rahasia Sisik Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.500652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_keran_air.md",
+      "title": "Insiden Perikanan Dapur Pribadi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.502059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kerang_mutiara.md",
+      "title": "Kegemilangan Sisik dan Kilau Cangkang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.502059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kerja_part_time.md",
+      "title": "Bandeng Merajalela Di Jam Kerja Sempit",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.502059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_kertas_kado.md",
+      "title": "Insiden Pembungkusan Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.503506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_keyboard_komputer.md",
+      "title": "Prosedur Operasional Baku Akuatik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.503506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kincir_angin.md",
+      "title": "Turbin Tulang Takdir Temanggung",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.504664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kloning_makhluk.md",
+      "title": "Proyek Omega Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.504664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_kolam_renang.md",
+      "title": "Sirkus Sisik di Kolam Biru",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.505713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_komik_jepang_(manga).md",
+      "title": "Perburuan Sisik Perak Pemantik Imajinasi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.506944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kompor.md",
+      "title": "Prosedur Operasional Standar Spesies Licin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.506944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kota_obat.md",
+      "title": "Farmakologi Licin Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.507913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kota_pintar_(smart_city).md",
+      "title": "Algoritma Amis Kota Cerdas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.508910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kotak_kardus.md",
+      "title": "Kasus Pelik Sirip Perak Dalam Bingkisan Coklat",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.509718+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_bandeng_kotak_pensil.md",
+      "title": "Perihal Fauna Akuatik dan Wadah Alat Tulis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.510863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kristal_salju.md",
+      "title": "Misteri Sisik Es Nusantara",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.511434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_kuburan_kapal.md",
+      "title": "Petualangan Basah Sang Pengamat Sirip",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.511434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kubus_rubik.md",
+      "title": "Teka Teki Perut Bandeng Juwana",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.511434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kue_macaron.md",
+      "title": "Balada Amis Manis di Dapur Chef Beno",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.512515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_kue_mochi.md",
+      "title": "Saga Bandeng Kenyal Menyambut Fajar",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.513391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kunci_inggris.md",
+      "title": "Perkara Licin di Jalur Pipa",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.513391+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_kupon_diskon.md",
+      "title": "Konspirasi Sirip Perak di Lorong Sembilan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.513391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kursi_beroda.md",
+      "title": "Perlombaan Menggelinding Ikan Licin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.514866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_kursi_goyang.md",
+      "title": "Frekuensi Duri Di Atas Rotan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.515286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_label_harga.md",
+      "title": "Saga Label Harga Ikan Bandeng",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.515286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_labirin.md",
+      "title": "Persimpangan Sirip Takdir Bandeng",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.516340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_lada_hitam.md",
+      "title": "Saga Sengit Sejumput Merica",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.516867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_lagu_jadul.md",
+      "title": "Frekuensi Duri Ikan Laut Utara",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.516867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_lampion.md",
+      "title": "Perihal Pencahayaan Akuatik Tahunan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.517870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_lampu_petromax.md",
+      "title": "Konspirasi Sisik Perak di Bawah Sinar Mendesis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.517870+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_lampu_sorot.md",
+      "title": "Konspirasi Sirip dan Filamen",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.517870+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_latihan_kebugaran.md",
+      "title": "Gerakan Bandeng Bagi Insan Bingung",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.519279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_layout_dark_mode.md",
+      "title": "Balada Si Ikan Pengubah Tema",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.519940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_lemak_nabati.md",
+      "title": "Bandeng Berbisik Lemak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.519940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_lemari_laci.md",
+      "title": "Logika Licin dan Laci yang Lancung",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.521005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_lilin_ulang_tahun.md",
+      "title": "Kegelisahan Sisik Perak dan Api Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.521522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_lumpur.md",
+      "title": "Fenomena Tak Lazim Lumpur Sesi Tujuh Bravo",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.522099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_mahluk_mitologi.md",
+      "title": "Insiden Duri Runcing dan Cumi-Cumi Kolosal yang Rewel",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.522099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_main_hujan.md",
+      "title": "Ikan Bandeng Melawan Gravitasi Basah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.522099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_makanan_beku.md",
+      "title": "Misteri Beku Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.523282+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_makanan_impor.md",
+      "title": "Operasi Duri Lunak Internasional",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.523282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_makanan_manis.md",
+      "title": "Balada Bandeng Berkilau Gula",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.524630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_manisan.md",
+      "title": "Bandeng Berbisik Rahasia Manisan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.524630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_marmer.md",
+      "title": "Riwayat Bandeng Marmer nan Licin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.525550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_maskot_hewan.md",
+      "title": "Evangelium Ikan Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.526129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_mata_kucing.md",
+      "title": "Rahasia Duri Penguak Gulita",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.526129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_medali.md",
+      "title": "Riwayat Sengit Perebutan Logam Mulia Beraroma Lumpur",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.527132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_medusa.md",
+      "title": "Misteri Rambut Kusut Dan Duri Lunak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.527527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_meja_bundar_ksatria.md",
+      "title": "Perkara Duri dan Takdir Meja",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.527527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_menanam_padi.md",
+      "title": "Proyek Lumbung Sirip",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.527527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_mengukus_(steaming).md",
+      "title": "Riwayat Uap dan Tulang Belulang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.529011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_mentega.md",
+      "title": "Kegemparan Lipid di Departemen Perikanan Darat",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.529594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_meriam.md",
+      "title": "Proyektil Perairan Pantai Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.530136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_mesin_diesel.md",
+      "title": "Bandeng Mengguncang Blok Silinder",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.530653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_mesin_jet.md",
+      "title": "Proyeksi Percepatan Fauna Akuatik Lokal",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.530653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_mesin_tik.md",
+      "title": "Kronik Ketukan Sisik Berirama",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.531656+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_mesin_uap.md",
+      "title": "Uap Takdir Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.531656+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_meteor_jatuh.md",
+      "title": "Bandeng Pun Berjingkat Kala Semesta Bersin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.531656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_metode_modern_pesugihan_instan.md",
+      "title": "Rezeki Lancar Skema Ponzi Akuatik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.533163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_mikrotransaksi.md",
+      "title": "Bandeng Premium Dan Tagihan Tak Terduga",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.533163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_minotaur.md",
+      "title": "Masalah Tanduk Seusai Santap Siang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.534165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_minuman_kaleng.md",
+      "title": "Manifesto Sirip Perak Minuman Berkarbonasi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.534165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_minyak_goreng.md",
+      "title": "Konspirasi Emas Cair di Gang Sempit",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.535165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_mixer_kue.md",
+      "title": "Revolusi Dapur Beraroma Tambak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.535165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_monopoli.md",
+      "title": "Hegemoni Duri Lunak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.536346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_monumen.md",
+      "title": "Legenda Licin Sang Ikon Kota",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.537823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_museum.md",
+      "title": "Riwayat Singkat Spesimen Ikan Susah Senang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.538831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Catatan Harian Petambak Naga Amatir",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.538831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_nama_produk.md",
+      "title": "Dilema Duri Lunak Dan Nama Yang Mengguncang Jiwa",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.538831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_neanderthal.md",
+      "title": "Evolusi Rasa Asin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.539831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_night_market.md",
+      "title": "Seekor Bandeng Melawan Arus Takdir",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.541128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_nitrogen_cair.md",
+      "title": "Elegi Beku Pasar Ikan Pagi Buta",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.541128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_nonton_maraton_(binge_watching).md",
+      "title": "Konspirasi Duri Halus di Layar Kaca",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.542128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_oksigen.md",
+      "title": "Insiden Oksigenasi Sirip",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.542128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_oli_mesin.md",
+      "title": "Kisah Bandeng Berpelumas Tanjung Gelepar",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.543231+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_oven_(utk_makanan).md",
+      "title": "Perkara Alat Pemanggang dan Makhluk Bersisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.543231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_panci_presto.md",
+      "title": "Sebuah Studi Tekanan Tinggi Tentang Duri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.544541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pandangan_alternatif.md",
+      "title": "Konspirasi Sirip Perak Yang Rumit",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.544541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_panel_kontrol.md",
+      "title": "Proyeksi Perasaan Perairan Payau",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.544541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_papan_tulis.md",
+      "title": "Hari Ketika Duri Bandeng Mengubah Segalanya",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.545918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_paradoks.md",
+      "title": "Misteri Tulang Ikan Yang Terus Bertambah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.545918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pasar_malam.md",
+      "title": "Konspirasi Bianglala Rasa Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.546963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pasar_ternak.md",
+      "title": "Bandeng Bukan Sapi Biasa",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.546963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pasir_hisap.md",
+      "title": "Perdebatan Sengit Tentang Habitat Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.548151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_patung_manusia_salju.md",
+      "title": "Misteri Olfaktori di Lorong Tujuh",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.548151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Balada Bandeng Berkilau dan Dompet Merana",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.549155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_payung.md",
+      "title": "Konspirasi Sisik dan Rangka Kawat",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.549155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pelapisan_krom.md",
+      "title": "Ketika Bandeng Bertemu Bumper",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.550165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_pelet_makanan_ternak.md",
+      "title": "Misteri Butiran Pakan Empang Sebelah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.550165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Sisik Licin Melawan Arus",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.551165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pemotong_kuku.md",
+      "title": "Riwayat Pedikur Seekor Bandeng",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.552275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_penanda_buku.md",
+      "title": "Insiden Sisik di Halaman Seratus Tujuh",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.553337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_penghapus_karet.md",
+      "title": "Penghapus Menggugat Ikan Bau",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.553337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_penimbunan_(hoarding_disorder).md",
+      "title": "Kilau Sisik Di Ruang Tamu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.554340+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_penjilidan.md",
+      "title": "Manual Penjilidan Ikan Berduri Banyak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.555449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pepaya.md",
+      "title": "Operasi Pepaya Tenang Ikan Riang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.555449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_percetakan.md",
+      "title": "Aroma Laut di Ruang Cetak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.555449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pergerakan_saham.md",
+      "title": "Indeks Harga Sirip Gabungan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.556450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_perhiasan_imitasi.md",
+      "title": "Kilau Palsu Sirip Legendaris",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.556450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_permainan_tebak_kata.md",
+      "title": "Kegelisahan Akuatik dan Teka-teki Leksikal",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.557674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_persediaan.md",
+      "title": "Masalah Serius Seputar Duri Lunak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.557674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_piala_kemenangan.md",
+      "title": "Kejuaraan Aerodinamika Perikanan Paling Bergengsi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.558687+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Fenomena Kromatik Kelurahan Suka Asri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.558687+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_pintu_keluar.md",
+      "title": "Strategi Keluar Melalui Jalur Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.558687+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_plat_nomer_kendaraan.md",
+      "title": "Fenomena Ikan Kode Plat Nomor",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.560184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_plot_twist.md",
+      "title": "Misteri Licin Di Rembang Pesisir",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.560184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pohon_sakura.md",
+      "title": "Ketika Bandeng Bertanya Tentang Musim Semi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.561230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pompa_vakum.md",
+      "title": "Operasi Pengawetan Kehormatan Bersisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.561230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_popcorn.md",
+      "title": "Simfoni Jagung Mengusir Ikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.562240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_powerbank.md",
+      "title": "Kegemparan Elektrik Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.562240+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_prasasti.md",
+      "title": "Riwayat Aneh Seekor Ikan dan Batu Bertulis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.563370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_printer_dot_matrix.md",
+      "title": "Riwayat Cetak Seekor Ikan Juara",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.563370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_proposal_bisnis.md",
+      "title": "Presentasi Licin Menuju Sukses Berduri",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.563370+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_prosotan.md",
+      "title": "Manuver Sirip di Lereng Kebahagiaan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.564821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_proyektor_presentasi.md",
+      "title": "Spektrum Sisik Digital",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.564821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pulau_terpencil.md",
+      "title": "Konspirasi Sisik Perak di Selatan Khatulistiwa",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.564821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_pusat_oleh-oleh_khas.md",
+      "title": "Simfoni Duri Lunak Pinggir Pantura",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.566320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_raja_midas.md",
+      "title": "Kegemilangan Sisik yang Merepotkan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.566320+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_rak_buku.md",
+      "title": "Perihal Bandeng Dan Ketertiban Bibliotekal",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.567572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_ramalan_bintang.md",
+      "title": "Zodiak Sisik Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.567572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_rapat_rutin.md",
+      "title": "Notulen Bau Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.568628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_rautan_pensil.md",
+      "title": "Perihal Lancip dan Licin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.569632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_rice_cooker.md",
+      "title": "Dilema Duri Durjana Dalam Panci Cerdas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.569632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_roda_keberuntungan.md",
+      "title": "Nasib Terjamin Atau Garansi Uang Kembali",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.570632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_roller_coaster.md",
+      "title": "Kecepatan Maksimal Seekor Bandeng",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.570632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_rolling_pin_kayu.md",
+      "title": "Misteri Penggilas Pipih dan Sirip Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.571725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_ruang_guru.md",
+      "title": "Protokol Perikanan Darat di Satuan Pendidikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.571725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_ruang_istirahat.md",
+      "title": "Misteri Aroma Ikan di Bilik Kopi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.572743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_rumput.md",
+      "title": "Polemik Perumputan Bersisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.572743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sabuk_pengaman.md",
+      "title": "Perkara Duri dan Sabuk di Pasar Senggol",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.573849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sabun_cuci_tangan.md",
+      "title": "Kilau Licin Penghilang Sisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.573849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_saham.md",
+      "title": "Fluktuasi Finansial Berduri Halus",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.574852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_saluran_got.md",
+      "title": "Misteri Perenang Perak di Selokan Senja",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.574852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_santan_kelapa.md",
+      "title": "Riwayat Hidup Singkat Santan Kelapa yang Terlalu Kental",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.574852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_saos_tomat.md",
+      "title": "Kegemparan Bandeng Berlumur Merah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.576262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_scrabble.md",
+      "title": "Bandeng Alfabetis dan Teori Konspirasi Huruf",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.576262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_script_otomatis.md",
+      "title": "Aroma Algoritma Amburadul",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.576262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_seafood.md",
+      "title": "Misteri Duri Finansial Tanjung Garam",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.577658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sebatang_bambu.md",
+      "title": "Protokol Getar Untuk Sirip dan Capit",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.577658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_seledri.md",
+      "title": "Prosedur Standar Operasional Sirip dan Tangkai",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.578660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_serat_optik.md",
+      "title": "Kolam Resonansi Digital",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.578660+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_serbet_meja.md",
+      "title": "Elegi Duri dan Lipatan Kain",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.578660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_serbuk_gergaji.md",
+      "title": "Insiden Serbuk Ikan di Distrik Administratif Tujuh",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.580069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_seruling.md",
+      "title": "Orkestra Akuatik Profesor Archibald",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.580069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_servis_online_berbayar.md",
+      "title": "Operasi Sirip Perak di Era Digital",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.580069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_shower_gel.md",
+      "title": "Aroma Samudra di Pasar Pagi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.581448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sinar_matahari.md",
+      "title": "Misteri Sisik Perak di Bawah Tatapan Sang Surya",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.581448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sisa_makanan.md",
+      "title": "Saga Tragis Bandeng Kemarin Sore",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.582460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sistem_gacha.md",
+      "title": "Taruhan Terakhir Seekor Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.582460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sistem_operasi_komputer.md",
+      "title": "Bandeng Berbasis Kernel Linux",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.582460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sistem_penanggalan.md",
+      "title": "Kiamat Kecil di Tambak Tanjung Melipir",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.583901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_skuter.md",
+      "title": "Skuter Melaju Ikan Membisu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.583901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_slow_cooking.md",
+      "title": "Balada Panci Presto Yang Sabar",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.583901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sop_ayam.md",
+      "title": "Konspirasi Duri di Mangkuk Kaldu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.585337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_spesimen_yang_diawetkan.md",
+      "title": "Kisah Seekor Ikan Dan Formalin Yang Meragukan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.585337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_spons_cuci_piring.md",
+      "title": "Skandal Berbusa di Wastafel",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.586339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Saga Bandeng Pemicu Semangat Kerja",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.586339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_stasiun_kereta_api.md",
+      "title": "Perjalanan Tak Lazim Seekor Vertebrata Bersirip",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.586339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_stempel.md",
+      "title": "Kegemparan Duri di Balik Cap Resmi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.587782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_stiker_di_medsos.md",
+      "title": "Kepanikan Aroma Amis di Era Digital",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.587782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_stop_kontak_listrik.md",
+      "title": "Frekuensi Fatal Fauna Duri Lunak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.587782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_suara_pengumuman.md",
+      "title": "Proklamasi Perut Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.589150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_sumur_tua.md",
+      "title": "Misteri Bawah Tanah Yang Agak Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.589150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_superfood.md",
+      "title": "Sesudah Duri Itu Tercabut",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.590153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_t-rex.md",
+      "title": "Insiden Duri Tulang di Lorong Tiga Belas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.590153+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_taksi.md",
+      "title": "Tarif Tinggi Menggapai Sirip",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.590153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tali_jemuran.md",
+      "title": "Bandeng Terbang Rendah",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.591622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tali_rafia.md",
+      "title": "Konspirasi Senar dan Sisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.591622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tali_tambang.md",
+      "title": "Operasi Penyelamatan Reputasi Ikan Licin",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.591622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tali_untuk_loncat_tali.md",
+      "title": "Departemen Urusan Lompatan Fauna Air",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.592952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_taman_kota.md",
+      "title": "Riwayat Seekor Ikan Yang Mungkin Tidak Ada",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.592952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_taman_safari.md",
+      "title": "Safari Rasa Laut",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.593954+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_tanda_seru.md",
+      "title": "Perkara Fauna Akuatik Berpenanda Khas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.593954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tanda_tanya.md",
+      "title": "Kasus Rumit Sisik Interogatif",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.593954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tanduk_rusa.md",
+      "title": "Fenomena Tanduk Ikan Muara Kembung",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.595375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tanggal_merah_di_kalender.md",
+      "title": "Balada Sirip dan Libur Nasional Absurd",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.595375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_teknik_sampling.md",
+      "title": "Statistik Licin Ikan Susu",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.595375+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_bandeng_telenan_(alas_memotong).md",
+      "title": "Riwayat Tragis Sebuah Alas Potong Ikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.596751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_telepon_umum_jadul.md",
+      "title": "Frekuensi Tak Terduga dari Duri Lunak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.596751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_telur_(hasil_unggas_piaraan).md",
+      "title": "Kegalauan Seekor Bandeng Dan Sebutir Telur Filsuf",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.597956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tenaga_surya.md",
+      "title": "Kepincut Kilau Silau Ikan",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.597956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tepung_tapioka.md",
+      "title": "Anomali Aci dan Kegelisahan Sisik Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.597956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_termometer.md",
+      "title": "Skandal Termal Ikan Budi",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.599396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_termos.md",
+      "title": "Misi Termostatik Ikan Primadona",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.599396+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_bandeng_terowongan.md",
+      "title": "Proyek Perikanan Paling Ambisius Sejak Nabi Nuh Salah Ukur Kapal",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.600394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_terumbu_karang.md",
+      "title": "Balada Bandeng Bimbang dan Karang Kekinian",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.600394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tikar_anyaman.md",
+      "title": "Elegi Seekor Ikan di Atas Bidang Anyam",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.601470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_timbangan_badan.md",
+      "title": "Konspirasi Bobot Presisisonik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.601470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_tirai_jendela.md",
+      "title": "Misteri Duri Lunak di Balik Gorden",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.602582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tisu_toilet.md",
+      "title": "Gulungan Licin Beraroma Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.602582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_topi_timah.md",
+      "title": "Manual Perlindungan Sirip Perak",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.603582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_tornado.md",
+      "title": "Revolusi Sisik Terbang",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.603582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_travel_murah.md",
+      "title": "Operasi Liburan Aroma Laut",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.603582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_tupai.md",
+      "title": "Konspirasi Kacang dan Kilau Sisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.604943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_uang_mainan.md",
+      "title": "Saga Sirip dan Simulakra Finansial",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.604943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_ubin_lantai.md",
+      "title": "Insiden Sisik Perak Di Lantai Tiga Belas",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.605947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_ukuran_spasi.md",
+      "title": "Skandal Milimeter Bandeng",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.606946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng_ulat_bulu.md",
+      "title": "Opera Sabotase Berduri dan Bersisik",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.606946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_visual_novel.md",
+      "title": "Romansa Berlendir Di Layar Kaca",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.607965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_voucher_belanja.md",
+      "title": "Kegemilangan Seekor Bandeng Biasa Saja",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.608980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_wahana_rumah_hantu.md",
+      "title": "Yang Aneh di Lorong Gelap Berbau Amis",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.609982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_writer_s_block.md",
+      "title": "Sindrom Sisik Perak Penghalang Ide",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.610981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng_zat_besi.md",
+      "title": "Fenomena Ferum Dalam Fauna Air Tawar Lokal",
+      "path": "gemini/benda/328 Ikan Bandeng/ikan_bandeng_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.610981+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 378,
+  "readingTimeMinutes": 1944,
+  "totalFileCount": 378,
+  "totalReadingTimeMinutes": 1944,
+  "lastUpdated": "2025-05-09T03:37:18.308311+00:00"
+}

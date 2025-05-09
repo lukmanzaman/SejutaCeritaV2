@@ -1,0 +1,2840 @@
+{
+  "name": "266 Saos Tomat",
+  "path": "gemini/benda/266 Saos Tomat",
+  "files": [
+    {
+      "name": "saos_tomat_CSS_di_html.md",
+      "title": "Kode Merah di Piring Nasi Goreng",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.010487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_DLC_(Downloadable_Content).md",
+      "title": "Saos Digital Pengubah Takdir Blargonia",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.010487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_GPU_terbaru.md",
+      "title": "Perebutan Piksel Merah Penghabisan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.011490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_Highlighter_warna-warni.md",
+      "title": "Proyeksi Pigmen Pangan Pokok",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.011490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_Mesin_Babbage.md",
+      "title": "Mesin Penghitung Rasa Asam Manis",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.012493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_TV_hitam_putih.md",
+      "title": "Misteri Merah Marun yang Meragukan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.012493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_abominable_snowman.md",
+      "title": "Ekspedisi Kecap Merah di Gang Sembako",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.013497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_acara_17_agustusan.md",
+      "title": "Merah Putih Bukan Sekadar Warna Saos",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.013497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_acara_sains_populer_di_tv.md",
+      "title": "Misteri Merah Menggumpal",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.013497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_acara_tv_jadul.md",
+      "title": "Anomali Cairan Kental di Relikui Analog",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.014500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_adonan_semen.md",
+      "title": "Tragedi Kental di Pabrik Olahan Segar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.014500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_agenda_kerja.md",
+      "title": "Kode Merah di Lembar Selasa",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.015502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_air_kelapa.md",
+      "title": "Regulasi Merah Putih Cair",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.015502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_air_putih.md",
+      "title": "Pertarungan Terakhir Rasa Hambar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.016505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_alat_dapur.md",
+      "title": "Tragedi Merah di Atas Teflon",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.016505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_alat_kantor.md",
+      "title": "Kode Merah Di Lantai Empat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.017509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_alat_medis.md",
+      "title": "Revolusi Merah di Ruang Periksa",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.017509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_alat_pel.md",
+      "title": "Insiden Merah Di Lantai Dua Belas",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.018512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_alat_pembuka_botol.md",
+      "title": "Kepanikan Senin Akibat Cairan Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.018512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_alat_pembuka_kaleng.md",
+      "title": "Tragedi Tomat Dan Timah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.019514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_alat_peraga.md",
+      "title": "Misteri Kekentalan yang Menggemparkan Kota Agak Aneh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.019514+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "saos_tomat_alat_rumah_tangga.md",
+      "title": "Kecamuk Likopen di Apartemen Lantai Empat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.020525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_alat_sekolah.md",
+      "title": "Letusan Merah di Jam Pelajaran Geometri",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.020525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_aliran_minimalis.md",
+      "title": "Kisah Pelik Saus Merah di Era Sederhana",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.021552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_amuba.md",
+      "title": "Insiden Saus Merah Berlendir",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.021552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_angka_sial.md",
+      "title": "Numerologi Cair Merah Menggoda",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.022609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_animatronik.md",
+      "title": "Mesin Merindukan Merah Merona",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.022609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_antrian_panjang.md",
+      "title": "Sebuah Polemik Kondimen Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.022609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_api_unggun.md",
+      "title": "Api Suci Saus Surgawi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.023611+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_apokalips_zombie.md",
+      "title": "Merah Bukan Hanya Warna Berani",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.023611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_aromaterapi.md",
+      "title": "Esensi Merah Penenang Jiwa",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.024847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_asap_tebal.md",
+      "title": "Kegagalan Kolosal Industri Kecap Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.025319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_atap_genteng.md",
+      "title": "Kondensasi Merah di Ketinggian Tiga Meter",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.025319+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_babi_hutan.md",
+      "title": "Invasi Merah di Hutan Belakang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.026235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_baca_pidato.md",
+      "title": "Kepentingan Merah Menyala di Podium Kehormatan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.026235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_bahasa_buatan.md",
+      "title": "Kontroversi Kondimen Ungu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.027194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bahasa_hewan.md",
+      "title": "Misteri Merah Menggoda Fauna Kota",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.027194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bahasa_non-verbal.md",
+      "title": "Diplomasi Cair Merah Kental",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.027194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_baju_selam.md",
+      "title": "Kehebohan Gurita Lembam di Kota Kecap Asin",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.028649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_baking_soda.md",
+      "title": "Kegemparan Kondimen Kolosal",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.028649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_balai_kota.md",
+      "title": "Insiden Kondimen Di Gedung Keputusan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.029653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_balapan_karung.md",
+      "title": "Karung Merah Melompat Riang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.030311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_balon_udara_mainan.md",
+      "title": "Manuver Tak Terduga Si Merah Kental",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.030311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bambu.md",
+      "title": "Regulasi Cairan Merah dalam Batang Hijau",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.031313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_bandara.md",
+      "title": "Insiden Likuid Merah di Terminal Tiga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.031313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_bangku_sekolah.md",
+      "title": "Legenda Noda Merah Abadi di Meja Belajar Tujuh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.032110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_bantal_leher.md",
+      "title": "Misteri Merah di Departemen Arsip Lembek",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.032642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_barang_KW_imitasi.md",
+      "title": "Kecap Merah Kelas Kambing",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.033656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_barang_dari_kayu.md",
+      "title": "Merah Mengkilap Beraroma Cemara",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.033656+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_barang_sekali_pakai.md",
+      "title": "Dunia Tenggelam Dalam Saus Merah Kecil",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.034545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_baterai.md",
+      "title": "Insiden Merah di Lorong Tiga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.034545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_batu_permata.md",
+      "title": "Operasi Kondimen Kristalin",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.035547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_batu_sungai.md",
+      "title": "Operasi Merah Basah di Pinggir Kali",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.035547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_belajar_sistem_flashcard.md",
+      "title": "Memori Merah Kental",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.035547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bengkel_servis_perbaikan.md",
+      "title": "Bengkel Resonansi Likopen",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.036848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_berburu.md",
+      "title": "Ekspedisi Merah Merona Mencari Keberadaan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.036848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_beton.md",
+      "title": "Fondasi Rasa Asam Manis",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.037850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bintang_laut.md",
+      "title": "Kelezatan Merah di Dasar Lautan Dangkal",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.038373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bis_kota.md",
+      "title": "Insiden Kecap Tomat di Jalur Tujuh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.038373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bola_kristal.md",
+      "title": "Prediksi Picisan Hari Selasa",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.038373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bonsai.md",
+      "title": "Konspirasi Cairan Merah Kental di Atas Miniatur Hijau",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.039375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bor_tanah.md",
+      "title": "Misteri Merah di Bawah Permukaan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.040283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_botol_susu_bayi.md",
+      "title": "Manual Penggunaan Cairan Merah Muda",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.040283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_branding_produk.md",
+      "title": "Merah Bukan Sekadar Warna",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.041284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_buah_apukat.md",
+      "title": "Harmoni Ganjil Dua Bahan Pokok",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.041284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_buket_bunga.md",
+      "title": "Logika Merah Anyelir",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.041284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_buku_mewarnai.md",
+      "title": "Krisis Kromatik Merah Matang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.042545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_buku_pelajaran_bahasa_inggris.md",
+      "title": "Insiden Merah Menyala di Koridor Tiga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.042545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_buku_tulis.md",
+      "title": "Traktat Likopen yang Hilang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.042545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bunga_bangkai.md",
+      "title": "Aroma Ambigu dari Kebun Raya",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.043890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bunga_matahari.md",
+      "title": "Festival Biji Matahari Ketchup Merah Merona",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.044418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_bungkus_dari_daun_pisang.md",
+      "title": "Keajaiban Likopen Dalam Lipatan Tropis",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.044418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_burung_dodo.md",
+      "title": "Kelezatan Punah Yang Merah Merona",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.045420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_cacing_tanah.md",
+      "title": "Saus Ini Agak Terlalu Hidup",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.045420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_cahaya_bulan.md",
+      "title": "Manifestasi Merah Marun Tengah Malam",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.046759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_capybara.md",
+      "title": "Mamalia Merah Yang Aneh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.046759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_cara_baru_pengawetan_makanan.md",
+      "title": "Kondimentum Kuantum Pak Kardi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.046759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_cat_air.md",
+      "title": "Komite Merah Membara Karena Tomat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.048479+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_caviar.md",
+      "title": "Insiden Kondimen Internasional",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.048479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_cawan_mangkok.md",
+      "title": "Keajaiban Cairan Merah dalam Mangkuk Biasa Saja",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.049482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_celengan.md",
+      "title": "Merah Merona Berharta Karun",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.049482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_cengkeh.md",
+      "title": "Misteri Merah Berbunga Tajam",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.050400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_centaur.md",
+      "title": "Kuda Berkepala Orang dan Saus Merah Berharga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.050400+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_cerita_versi_revisionis.md",
+      "title": "Pertarungan Sengit Sejarah Sebotol Saus",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.051403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_challenge_yg_viral.md",
+      "title": "Insiden Merah Menggelikan di Era Digital",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.051403+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_cosplay.md",
+      "title": "Balada Likopen dan Legging Ketat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.051403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_cryptozoology.md",
+      "title": "Makhluk Legendaris dan Dilema Perasa Botolan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.052775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_cumi-cumi.md",
+      "title": "Cairan Merah Penentu Nasib Cephalopoda",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.052775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_dadu.md",
+      "title": "Pertaruhan Merah Mencekam di Lantai Linoleum",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.053778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_daerah_kutub.md",
+      "title": "Gerobak yang Tersesat dan Misteri Cairan Merah Delima",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.054260+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "saos_tomat_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Misteri Merah Menggugah Selera",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.054260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Kode Rahasia Sebotol Cairan Kental",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.055267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_dasar_palung_mariana.md",
+      "title": "Insiden Lika-Liku Likopen di Titik Terdalam",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.055267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_debu.md",
+      "title": "Memo Merah Marun Tak Terklasifikasi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.056288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_deja_vu.md",
+      "title": "Riwayat Merah Kental di Lorong Tiga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.056288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_di_atas_meja_makan.md",
+      "title": "Insiden Kondimen Darurat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.056288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_diet_paleo.md",
+      "title": "Cairan Merah Terlarang Zaman Batu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.057313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_dispenser.md",
+      "title": "Mesin Merah Pembawa Petaka",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.057313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_dodecahedron.md",
+      "title": "Regulasi Bentuk Saus Wajib Dua Belas Sisi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.058345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_dramatic_entrance.md",
+      "title": "Aksi Merah Menyala Budi Santoso",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.058345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_dungeon_gelap.md",
+      "title": "Misteri Merah Di Bawah Meja Kerja",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.059370+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_durian.md",
+      "title": "Tragedi Merah Kuning di Alun Alun Puddlewick",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.059370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_ekspresi_wajah.md",
+      "title": "Kode Merah di Departemen Akuntansi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.060395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_emas_sepuhan.md",
+      "title": "Misteri Bercak Merah di Karpet Krem Pucat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.060395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_emoji_dan_atau_emoticon.md",
+      "title": "Konspirasi Kondimen dan Kode Kuning Kecil",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.060395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_ending_alternatif.md",
+      "title": "Riwayat Gumpalan Merah Nomor Lima",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.061681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_es_campur.md",
+      "title": "Ketika Merah Bukan Lagi Sekadar Warna",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.061681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_flash_disk.md",
+      "title": "Insiden Saus Merah Penyimpanan Mega",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.062683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_font_pairing.md",
+      "title": "Menemukan Pasangan Jiwa dalam Huruf dan Bumbu Dapur",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.062683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_food_court.md",
+      "title": "Insiden Merah Mengguncang Pusat Jajan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.063498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_fotokopi.md",
+      "title": "Merah Menyala Mesin Salin Merana",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.063498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_gado-gado.md",
+      "title": "Saus Dunia Bawah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.064500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_game_bajakan.md",
+      "title": "Kondimen Kode Klandestin",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.064500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_game_open_world.md",
+      "title": "Balada Terakhir Saos Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.065500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_ganggang.md",
+      "title": "Fenomena Fotosintesis di Lantai Empat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.065500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_garansi.md",
+      "title": "Manifesto Merah Yang Tak Cukup Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.066500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_gaya_dramatis.md",
+      "title": "Saga Saus Merah Merona",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.066500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_gayung_air.md",
+      "title": "Insiden Merah Kental di Lantai Tujuh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.066500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_genangan.md",
+      "title": "Misteri Merah Marun di Jalan Akasia Nomor Tujuh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.067837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_gergaji.md",
+      "title": "Prosedur Standar Pembukaan Saus Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.067837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_gramafon.md",
+      "title": "Melodi Merah Menyala di Piring Makan Malam",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.068840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_green_energy.md",
+      "title": "Krisis Kondimen Konversi Energi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.068840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_gula_pasir.md",
+      "title": "Simfoni Merah Manis yang Hampir Sempurna",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.068840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_gulai_kambing.md",
+      "title": "Kegemparan Kuliner di Lembah Kecap Asin",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.070219+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "saos_tomat_gurita.md",
+      "title": "Delapan Lengan Merah yang Membingungkan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.070219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_hadiah_promo.md",
+      "title": "Operasi Saus Merah Delima",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.071292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_halloween.md",
+      "title": "Tragedi Saus Di Malam Oranye",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.071292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_handuk_mandi.md",
+      "title": "Drama Merah dan Putih Pudar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.072294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_happily_ever_after.md",
+      "title": "Manifesto Merah Menuju Kebahagiaan yang Agak Lengket",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.072726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_hiasan_dinding.md",
+      "title": "Misteri Merah Di Dinding Kelabu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.072726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_higienitas.md",
+      "title": "Inspeksi Merah Yang Mencurigakan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.073729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_hitungan_1+1=2.md",
+      "title": "Kepastian Merah Pekat Yang Licin",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.074733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_hompimpa.md",
+      "title": "Regulasi Kondimen Merah dan Permainan Tangan Suci",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.075195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_igloo.md",
+      "title": "Konspirasi Kondimen di Kubah Kristal",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.075195+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_ikan_bandeng.md",
+      "title": "Insiden Saus Merah di Jalur Pantura",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.076197+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_ikan_kepala.md",
+      "title": "Keajaiban Cair Merah Pekat di Warung Pak Bejo",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.076197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_ilalang_(alang-alang).md",
+      "title": "Perkara Vegetasi Agresif dan Kondimen Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.077173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_info_genetik_DNA.md",
+      "title": "Saos Merah Penyimpan Rahasia Leluhur",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.077173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_interpretive_dance.md",
+      "title": "Elegi Merah di Panggung Ekspresi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.078175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_irigasi.md",
+      "title": "Ketika Saluran Air Berubah Warna Aneh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.078175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jadwal_mendadak.md",
+      "title": "Kekacauan Merah di Meja Nomor Tujuh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.078175+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_jagung.md",
+      "title": "Kecelakaan Saos Merah di Ladang Jagung Emas",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.079538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jahe.md",
+      "title": "Birokrasi Merah Pedas Berakar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.079538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_jajanan_pasar.md",
+      "title": "Saus Itu Warnanya Harus Jelas Kawan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.080541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jaket.md",
+      "title": "Sebuah Tragedi Merah di Atas Kulit Imitasi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.080965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jaket_hujan.md",
+      "title": "Tragedi Kuning di Lorong Kopi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.080965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jam_pasir.md",
+      "title": "Keajaiban Merah Penghitung Detik",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.081967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jam_saku.md",
+      "title": "Pertarungan Demi Lonceng Likopen",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.081967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jamu_tradisional.md",
+      "title": "Kekuatan Tersembunyi Cairan Merah Pejuang Liver",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.081967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jamur.md",
+      "title": "Perdebatan Sengit Merah dan Coklat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.083281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_jamur_truffle.md",
+      "title": "Kelezatan yang Terlalu Berharga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.083281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_jaring_laba-laba.md",
+      "title": "Problem Merah di Pabrik Tua",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.084284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jaring_nelayan.md",
+      "title": "Misteri Merah di Ujung Dermaga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.084749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jaringan_server.md",
+      "title": "Insiden Merah di Rak Pendingin Pusat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.084749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_jebakan_perangkap.md",
+      "title": "Konspirasi Kecap Merah di Kota Aneh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.085764+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "saos_tomat_jepit_rambut.md",
+      "title": "Drama Merah Di Atas Piring Keramik",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.085764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jepitan_baju.md",
+      "title": "Insiden Polkadot Merah pada Senin Kuning",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.086738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jimat_keberuntungan.md",
+      "title": "Likopen Merah Pemicu Semesta",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.086738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_jump_scare.md",
+      "title": "Kecap Merah Menjemput Maut",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.087740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kaca_pembesar.md",
+      "title": "Misteri Merah Menyala di Meja Makan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.087740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kain_lap.md",
+      "title": "Hari Penghakiman Kain Lap Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.087740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kain_sutra.md",
+      "title": "Catatan Kaki Merah di Sutra Gading",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.089073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kalender_meja.md",
+      "title": "Anomali Merah Kental di Meja Tulis Barnaby",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.089073+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_kalkun.md",
+      "title": "Insiden Merah Pekat di Kandang Berbulu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.089073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kamera_film.md",
+      "title": "Manifesto Likopen Lensa Tua",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.090402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kamera_pinhole.md",
+      "title": "Misteri Kemerahan Fotografi Kucing Ngantuk",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.090402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_kamera_polaroid.md",
+      "title": "Dokumentasi Merah Seketika",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.091404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_kapsul_obat.md",
+      "title": "Manifesto Merah di Meja Farmasi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.091404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kapur.md",
+      "title": "Misteri Merah Putih Di Meja Laboratorium",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.091404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kapur_barus_(camphor).md",
+      "title": "Dunia Beraroma Aneh Namun Akrab",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.092703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_karaoke.md",
+      "title": "Malam Merah Penuh Nada Sumbang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.092703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_karat_logam.md",
+      "title": "Anomali Oranye di Kota Saus",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.092703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_karet_gelang.md",
+      "title": "Insiden Merah Kenyal Tak Terduga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.094068+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_kari_ayam.md",
+      "title": "Pertarungan Rasa Di Wilayah Neutral",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.094068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_karnaval.md",
+      "title": "Perayaan Merah Delima di Kota Merpulir",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.095070+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "saos_tomat_kartu_koleksi.md",
+      "title": "Saga Saus Vulkanik dan Filateli Fiskal",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.095070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kartu_kredit.md",
+      "title": "Saga Merah Mengkilap dan Plastik Ajaib",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.096001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_kastil_kuno.md",
+      "title": "Balada Cairan Merah di Balik Tembok Kusam",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.096001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kata-kata_motivasi.md",
+      "title": "Kondimen Merah Pencerah Jiwa",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.097003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_kebun_buah.md",
+      "title": "Kegagalan Klasifikasi Hortikultura Skala Kecil",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.097003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_kecepatan_download.md",
+      "title": "Botol Merah Penyumbat Aliran Data",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.097003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kedelai.md",
+      "title": "Opera Sabun Merah dan Hitam",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.098282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kelinci.md",
+      "title": "Kudeta Kental di Kandang Empuk",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.098282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kemenyan.md",
+      "title": "Perang Dingin Merah dan Asap",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.099284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_kenaikan_gaji.md",
+      "title": "Manual Peningkatan Saldo Melalui Derivatif Tomat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.099284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kenaikan_pangkat.md",
+      "title": "Likuiditas Posisi Senior",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.100136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kepadatan_penduduk.md",
+      "title": "Operasi Botol Merah di Kota Sesak",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.101140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kepunahan_dinosaurus.md",
+      "title": "Kondimen Merah Zaman Kapur",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.101140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_keramba_ikan.md",
+      "title": "Prosedur Standar Operasional Kesedihan Ikan Patin",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.102139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_keramik_antik.md",
+      "title": "Drama Merah di Vas Porselen",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.102139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_keran_air.md",
+      "title": "Krisis Merah di Pipa Perunggu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.103235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kerang_mutiara.md",
+      "title": "Konspirasi Merah di Cangkang Putih",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.103235+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_kerja_part_time.md",
+      "title": "Insiden Merah Menyala di Gerai Pangan Terlewatkan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.104856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kertas_kado.md",
+      "title": "Memo Merah Pembungkus Masalah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.104856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kertas_karbon.md",
+      "title": "Misteri Noda Merah di Sela-sela Regulasi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.105858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_keyboard_komputer.md",
+      "title": "Insiden Ketchup di Kubikel Tujuh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.105858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kincir_angin.md",
+      "title": "Angin Merah Mengguyur Genteng",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.105858+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_kloning_makhluk.md",
+      "title": "Kegemparan Genetik Beraroma Tomat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.107182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kolam_hias.md",
+      "title": "Kondimentasi Akuatik Tak Terduga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.107182+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_kolam_renang.md",
+      "title": "Merah Bukan Warna Air Seharusnya",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.108238+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_kolong_tempat_tidur.md",
+      "title": "Misteri Ketchup di Kedalaman Ranjang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.108701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_kompor.md",
+      "title": "Insiden Api Unggun Dapur Skala Mikro",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.108701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_koper.md",
+      "title": "Tragedi Merah di Ban Berjalan Nomor Tiga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.109703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kota_obat.md",
+      "title": "Rekor Penjualan Kondimen Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.109703+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_kota_pintar_(smart_city).md",
+      "title": "Saus Merah Menguasai Kota Algoritma",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.110551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kotak_kardus.md",
+      "title": "Kronik Likuiditas Kardiovaskular Karton",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.110551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kotak_pensil.md",
+      "title": "Tragedi Merah Lengket dan Misteri Persegi Panjang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.111552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kristal_salju.md",
+      "title": "Kecap Rasa Dingin Mematikan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.111552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kubus_rubik.md",
+      "title": "Teka Teki Pencernaan Korporat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.111552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kuda_nil.md",
+      "title": "Insiden Ketchup Kuda Nil Kabupaten Kembang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.112950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kue_macaron.md",
+      "title": "Perseteruan Manis Asam di Jalan Kenanga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.112950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_kue_mochi.md",
+      "title": "Insiden Pencernaan Internasional",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.113952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kunci_inggris.md",
+      "title": "Kudeta Cair Berwarna Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.113952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_kupon_diskon.md",
+      "title": "Kupon Merah Pembawa Petaka",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.113952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_kupu-kupu.md",
+      "title": "Fenomena Merah Bersayap di Pagi Hari",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.115409+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_kursi_beroda.md",
+      "title": "Manuver Merah di Lorong Tiga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.115409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_kursi_goyang.md",
+      "title": "Dilema Kondimen dan Goyangan Kuantum Kursi Nenek",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.115409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_label_harga.md",
+      "title": "Insiden Kecil Merah di Rak Nomor Empat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.116831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lada_hitam.md",
+      "title": "Perang Bumbu Dapur di Distrik Sembilan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.116831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lagu_jadul.md",
+      "title": "Balada Botol Merah di Persimpangan Takdir",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.118128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lagu_pengantar_tidur.md",
+      "title": "Melodi Merah Pengantar Mimpi Aneh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.118762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lampion.md",
+      "title": "Kisah Merah Pudar di Festival Puddleton",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.118762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lampu_petromax.md",
+      "title": "Inspeksi Merah Menyala Di Bawah Terang Bulan Buatan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.119795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lampu_sorot.md",
+      "title": "Tragedi Lirik Saus Tomat Tersorot",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.119795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lampu_tidur.md",
+      "title": "Dilema Likopen di Lorong Apartemen",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.120653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_latihan_kebugaran.md",
+      "title": "Kondimen Kardio Konspirasi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.120653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_layang-layang.md",
+      "title": "Tragedi Merah di Atas Aspal Bernomor",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.121655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_layout_dark_mode.md",
+      "title": "Perang Dunia Saos Keempat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.121655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lebah.md",
+      "title": "Misteri Dengungan Rasa Asam Manis",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.121655+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_lemari_laci.md",
+      "title": "Birokrasi Rasa Tomat Merah Menyala",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.123062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_loket.md",
+      "title": "Dilema Saus di Stasiun Antah Berantah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.123062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_lumpur.md",
+      "title": "Bencana Merah Di Lembah Subur",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.124062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_mahkota.md",
+      "title": "Mahkota Dalam Dilema Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.124527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_mahluk_mitologi.md",
+      "title": "Cairan Merah Pemanggil Legenda",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.124527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_majalah_fesyen.md",
+      "title": "Kepanikan Merah Mengkilap Di Lantai Tujuh Belas",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.125529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_makanan_beku.md",
+      "title": "Pergulatan Batin Sebungkus Kroket",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.125529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_makanan_impor.md",
+      "title": "Kudeta Merah Berbasis Tomat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.125529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_makanan_manis.md",
+      "title": "Balada Saus Merah di Atas Kue Bulan Manis Legit",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.126875+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "saos_tomat_manisan.md",
+      "title": "Bencana Merah Manis di Jalan Akasia",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.126875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_map_folder.md",
+      "title": "Kode Merah di Map Hijau Limau",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.127877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_marmer.md",
+      "title": "Ketika Cairan Merah Bertemu Batu Keras",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.128332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_maskot_hewan.md",
+      "title": "Kepanikan Saus Pangolin Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.128332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_mata_kucing.md",
+      "title": "Kecap Merah Mata Zamrud",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.129335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_medali.md",
+      "title": "Prestasi Merah di Balik Lencana Emas",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.129335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_medusa.md",
+      "title": "Rambut Bernada Minor Saus Mayor",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.129335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_meja_bundar_ksatria.md",
+      "title": "Rahasia Keabadian di Balik Saus Merah Kusam",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.130659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_meme_lucu.md",
+      "title": "Fenomena Feline Merah Menggemparkan Divisi Empat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.130659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_menanam_padi.md",
+      "title": "Panen Merah di Lembah Flamingo",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.131750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_mengukus_(steaming).md",
+      "title": "Manifesto Uap Rasa Buah Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.131750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_mentega.md",
+      "title": "Insiden Kecap Asin Yang Sebenarnya Bukan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.132756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_mercusuar.md",
+      "title": "Saga Merah Tanjung Kesepian",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.132756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_mesin_diesel.md",
+      "title": "Riwayat Mesin Pengaduk Sambal Legendaris",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.133756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_mesin_jet.md",
+      "title": "Manuver Merah Menggelegar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.134198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_mesin_tik.md",
+      "title": "Prosedur Operasional Saus Merah Standar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.134799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_mesin_uap.md",
+      "title": "Viskositas Merah dan Tekanan Berlebih",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.134799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_meteor_jatuh.md",
+      "title": "Insiden Kecap Langit di Merah Delima",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.135801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_metode_modern_pesugihan_instan.md",
+      "title": "Merah Mengundang Rezeki Atau Sekedar Masalah Pencernaan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.135801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_minotaur.md",
+      "title": "Perkara Tanduk dan Saus Merah Menggoda",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.136874+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_minuman_kaleng.md",
+      "title": "Insiden Merah di Lorong Tiga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.136874+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_minyak_goreng.md",
+      "title": "Balada Kentang Goreng Kiamat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.137876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_mixer_kue.md",
+      "title": "Dilema Saus Merah Pengaduk Adonan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.138258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_monumen.md",
+      "title": "Tugu Merah Yang Bukan Darah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.138258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_museum.md",
+      "title": "Noda Merah di Atas Ketiadaan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.139260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_neanderthal.md",
+      "title": "Merah Purba Pelipur Lara",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.139260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_nitrogen_cair.md",
+      "title": "Revolusi Rasa Dingin di Gang Sebelah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.139260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_nonton_maraton_(binge_watching).md",
+      "title": "Kecanduan Merah di Layar Kaca",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.140544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_oli_mesin.md",
+      "title": "Anomali Viskositas di Kilometer Tujuh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.140544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_oven_(utk_makanan).md",
+      "title": "Insiden Dapur di Ambang Kenormalan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.141547+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_pabrik.md",
+      "title": "Aroma Kenangan dalam Botol Merah Kecut",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.142247+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "saos_tomat_pameran_budaya.md",
+      "title": "Kondimen Merah Penentu Nasib Bangsa",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.142247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_panci_presto.md",
+      "title": "Ledakan Merah Kental di Dapur Minimalis",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.143249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_pandangan_alternatif.md",
+      "title": "Insiden Kecap Merah Global",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.143249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_panel_kontrol.md",
+      "title": "Bahaya Merah di Tombol Kesebelas",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.144134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_papan_tulis.md",
+      "title": "Insiden Saus Merah di Ruang Rapat Omega",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.144134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_paradoks.md",
+      "title": "Kondimen Kontradiktif Profesor Bumble",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.144134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_partikel_subatomik.md",
+      "title": "Merahnya Sebuah Paradoks Rasa",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.145550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pasar_malam.md",
+      "title": "Insiden Merah di Riang Gembira",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.145550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pasar_ternak.md",
+      "title": "Misteri Merah Di Kandang Kejut",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.145550+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_pasir_hisap.md",
+      "title": "Insiden Lembek di Dataran Lembek",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.146964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_patung_manusia_salju.md",
+      "title": "Saga Saus Merah dan Kentang Beku",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.146964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_payung.md",
+      "title": "Algoritma Agregat Agak Asam",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.148461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pelapisan_krom.md",
+      "title": "Kilau Abadi Di Persimpangan Kecap Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.148461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pelet_makanan_ternak.md",
+      "title": "Operasi Pelor Merah Saus Tomat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.149472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pembajakan_(konteks_pertanian).md",
+      "title": "Saga Saus Merah Paling Dicari",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.149472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_pemotong_kuku.md",
+      "title": "Peraturan Merah Kental dan Logam Mengilap",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.150851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_penghapus_karet.md",
+      "title": "Insiden Penghapus Saus Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.150851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_penghapus_papan_tulis.md",
+      "title": "Protokol Pembersihan Berlendir Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.151855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_penimbunan_(hoarding_disorder).md",
+      "title": "Merah Menggumpal Di Sudut Ruangan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.152853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_penumbuh_rambut.md",
+      "title": "Botol Merah Pemicu Huru Hara Folikel",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.153457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pepaya.md",
+      "title": "Insiden Internasional Buah Merah Lonjong",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.153457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pergerakan_saham.md",
+      "title": "Fluktuasi Merah Pekat di Penghujung Sendok",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.154507+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "saos_tomat_perhiasan_imitasi.md",
+      "title": "Misteri Merah Merona di Meja Rias",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.154507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_permainan_bekel.md",
+      "title": "Insiden Bekel Merah Jambu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.155540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_permainan_roguelike.md",
+      "title": "Prosedur Operasional Standar Rasa Tomat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.155540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_permainan_tebak_kata.md",
+      "title": "Departemen Saus Dan Silabisme Absolut",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.156542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_perpustakaan.md",
+      "title": "Misteri Bercak Merah Di Lorong Fiksi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.156542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_persediaan.md",
+      "title": "Krisis Merah Mengguncang Peradaban",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.157484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_piala_kemenangan.md",
+      "title": "Kejuaraan Kondimen Konspiratif",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.157484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pintu_keluar.md",
+      "title": "Protokol Kondimen Pelarian",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.158511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pipa_pvc.md",
+      "title": "Pipa Penyedot Saus Yang Hampir Benar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.158511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pipa_rokok.md",
+      "title": "Peraturan Saus dan Misteri Pipa yang Hilang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.159514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_piramid.md",
+      "title": "Struktur Merah Pekat Menggoda",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.160112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_plat_nomer_kendaraan.md",
+      "title": "Algoritma Agak Asam di Aspal Abuabu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.160112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_plot_twist.md",
+      "title": "Anomali Merah di Piring Sarapan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.161114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_pohon_sakura.md",
+      "title": "Fenomena Tomat Merona di Kebun Belakang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.161114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pojok_terpencil_kota.md",
+      "title": "Kegemparan Merah di Persimpangan Terlupakan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.161114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pompa_vakum.md",
+      "title": "Kegagalan Gastronomi Tingkat Vakum",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.162495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_powerbank.md",
+      "title": "Kecemasan Elektrolit Merah Kental",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.162495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_prasasti.md",
+      "title": "Batu Bertulis Merah Misterius",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.163496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_printer_dot_matrix.md",
+      "title": "Manifesto Merah di Atas Kertas Berlubang",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.163496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_proposal_bisnis.md",
+      "title": "Proyeksi Profit Saus Perubahan Dunia",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.164654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_prosotan.md",
+      "title": "Gravitasi Merah Berlendir",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.164654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_proyektor_presentasi.md",
+      "title": "Insiden Kondimen Digital",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.166074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pulau_terpencil.md",
+      "title": "Tragedi Merah di Atol Entah Berantah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.166074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_pusat_oleh-oleh_khas.md",
+      "title": "Drama Delima Merah di Sentra Cinderamata",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.166990+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_raja_midas.md",
+      "title": "Kondisi Merah Sang Monarki",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.166990+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_rak_buku.md",
+      "title": "Rak Merah Masalah Besar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.167992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_ramalan_bintang.md",
+      "title": "Kosmos Dalam Botol Kecap Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.167992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_rapat_rutin.md",
+      "title": "Memo Merah Mengikat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.169184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_rautan_pensil.md",
+      "title": "Kegentingan Merah dan Ujung Tumpul Takdir",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.169184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Saus Merah Burung Abadi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.170067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_rice_cooker.md",
+      "title": "Revolusi Dapur Berbasis Tomat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.170067+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_roda_keberuntungan.md",
+      "title": "Perputaran Merah Yang Tak Terduga",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.171068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_roller_coaster.md",
+      "title": "Kecelakaan Kondimen di Ketinggian",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.171068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_rolling_pin_kayu.md",
+      "title": "Regulasi Merah yang Melelahkan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.172011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_ruang_istirahat.md",
+      "title": "Kontroversi Kondimen Kondominium Karyawan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.172011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_rumput.md",
+      "title": "Kegemparan Botanikal Berbahan Dasar Kondimen Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.172011+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "saos_tomat_sabun_cuci_tangan.md",
+      "title": "Perang Merah Di Wastafel",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.173188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_salon_kecantikan.md",
+      "title": "Kecantikan Merah Padam dan Saus Misterius",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.174262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_santan_kelapa.md",
+      "title": "Merah Cair vs Putih Kental di Blok C",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.174262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_script_otomatis.md",
+      "title": "Skrip Merah Menginvasi Meja Kerja",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.175264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_seafood.md",
+      "title": "Misteri Merah Menggoda di Pesisir Menguap",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.175264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Paspor Merah Menuju Kebahagiaan Perut",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.176112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Hewan Peliharaan Paling Merah di Dunia",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.176112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_seledri.md",
+      "title": "Kepanikan Merah Yang Menjadi Biru Aneh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.176112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_semir_sepatu.md",
+      "title": "Kilau Merona Di Ujung Kaki",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.177193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_semprotan_serangga.md",
+      "title": "Perang Kondimen Kiamat Kecil",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.177193+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kecap Merah Pemantul Laser",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.178474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_serat_optik.md",
+      "title": "Merah Menjalar Di Kabel Cepat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.179478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_serbet_meja.md",
+      "title": "Kiamat Kecil di Meja Makan Nomor Tujuh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.179478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_seruling.md",
+      "title": "Orkestra Merah Mengalir",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.180960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misi Merah Delima Di Persimpangan Takdir",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.180960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_singgasana.md",
+      "title": "Mahkota Merah Penguasa Agropoli",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.181975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_sisa_makanan.md",
+      "title": "Merah Tak Berujung Di Dalam Kulkas",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.181975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_sistem_operasi_komputer.md",
+      "title": "Kode Merah di Pusat Pengolahan Grafit",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.183346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_sistem_penanggalan.md",
+      "title": "Kronik Kondimen Kalender Kota Kecil",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.183346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_skuter.md",
+      "title": "Insiden Likopen Merah Muda",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.184348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_slow_cooking.md",
+      "title": "Kecepatan Relatif Sebuah Tomat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.184348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_sol_sepatu.md",
+      "title": "Kegagalan Merah Yang Mengambangkan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.185183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_sop_ayam.md",
+      "title": "Insiden Saus Merah Di Warung Legenda",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.185183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_spesimen_yang_diawetkan.md",
+      "title": "Cacing dan Kondimen",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.186184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_spons_cuci_piring.md",
+      "title": "Insiden Merah Di Wastafel Kuning",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.186184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Balada Batang Energi dan Saus Merah Legendaris",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.187556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Insiden Pelumas Kertas Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.187556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_stasiun_kereta_api.md",
+      "title": "Insiden Saus di Peron Sembilan Kurang Sedikit",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.188558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_stiker_anak-anak.md",
+      "title": "Kontroversi Kondimen dan Konspirasi Kleptomania Kertas",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.188558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_stiker_di_medsos.md",
+      "title": "Drama Kecap di Zaman Jempol",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.189424+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_stop_kontak_listrik.md",
+      "title": "Insiden Saus Merah dan Sengatan Statis",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.189424+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_suara_pengumuman.md",
+      "title": "Merah Menyala Di Antara Frekuensi Statis",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.190487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_sumur_tua.md",
+      "title": "Sumur Merah Bukan Karena Darah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.190487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_superfood.md",
+      "title": "Saus Merah Pembawa Pesan Semut",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.191666+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_sushi_sashimi.md",
+      "title": "Insiden Kecap Merah di Kuil Ikan Mentah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.191666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_t-rex.md",
+      "title": "Gigi Raksasa Rasa Asam Manis",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.192668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_taksi.md",
+      "title": "Kabin Merah Pengantar Kecemasan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.192668+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_tali_jemuran.md",
+      "title": "Konspirasi Kondimen Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.192668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tali_tambang.md",
+      "title": "Misteri Merah Licin dan Kekuatan Tarik Menarik",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.193999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tali_untuk_loncat_tali.md",
+      "title": "Konspirasi Kenyal Ketchup",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.195251+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_taman_bermain.md",
+      "title": "Si Merah Licin di Ayunan Pagi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.195251+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_taman_kota.md",
+      "title": "Insiden Merah di Bawah Pohon Beringin",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.195251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_taman_safari.md",
+      "title": "Manifesto Merah dari Kandang Monyet",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.196709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tanda_seru.md",
+      "title": "Revolusi Kecap Merah Berujung Klimaks Tipografi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.196709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tanda_tanya.md",
+      "title": "Botol Merah Berakhir Bingung",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.197834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_tanduk_rusa.md",
+      "title": "Perihal Merah Pekat dan Ranting di Kepala",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.197834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tanggal_merah_di_kalender.md",
+      "title": "Kepanikan Merah di Lorong Supermarket",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.198752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_taplak_meja.md",
+      "title": "Noda Merah di Atas Linen Eslandia",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.198752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_teknik_sampling.md",
+      "title": "Saus Misteri Populasi Tersembunyi",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.199754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_telenan_(alas_memotong).md",
+      "title": "Elegi Merah di Atas Kayu Mahoni",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.199754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_telepon_umum_jadul.md",
+      "title": "Insiden Merah di Kotak Telepon Kelabu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.200878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_teleskop.md",
+      "title": "Pengamat Bintang Paling Merah Sejagat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.200878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_telur_(hasil_unggas_piaraan).md",
+      "title": "Tragedi Merah Kental Di Atas Kuning Pucat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.201833+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_tenaga_surya.md",
+      "title": "Revolusi Rasa Radiasi Rendah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.201833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tepung_tapioka.md",
+      "title": "Kontroversi Kondimen Merah Kenyal",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.202836+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saos_tomat_termometer.md",
+      "title": "Kepanikan Merah di Bilik Pemeriksaan Suhu",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.202836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_termos.md",
+      "title": "Saga Merah yang Tak Pernah Dingin",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.203712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_terowongan.md",
+      "title": "Rutinitas Kecap Merah Yang Mencurigakan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.203712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_terumbu_karang.md",
+      "title": "Rahasia Terendam Saus Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.203712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tikar_anyaman.md",
+      "title": "Petaka Merah di Atas Anyaman",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.204882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tiket_konser.md",
+      "title": "Kepanikan Merah dan Konser Entah Apa",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.204882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_timbangan_badan.md",
+      "title": "Angka Merah Yang Aneh",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.206093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_tisu_toilet.md",
+      "title": "Merah Lembap Pengganti Gulungan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.206586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_topi_timah.md",
+      "title": "Kepanikan Merah di Lower Crumpling",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.206586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_tornado.md",
+      "title": "Fenomena Merah Yang Berputar",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.207773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_travel_murah.md",
+      "title": "Ekspedisi Merah Murah Meriah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.207773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_tutup_botol.md",
+      "title": "Pergulatan Eksistensial Sebutir Sumbat Merah",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.208776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_uang_mainan.md",
+      "title": "Monopoli Merah Lembayung",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.208776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saos_tomat_ubin_lantai.md",
+      "title": "Insiden Merah Delima di Lantai Beige Pucat",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.208776+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_ulat_bulu.md",
+      "title": "Delima Merayap Di Atas Piring",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.210077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_video_VHS.md",
+      "title": "Misteri Merah Menggulung Pita",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.210077+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saos_tomat_visual_novel.md",
+      "title": "Tragedi Cairan Merah di Layar Pipih",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.211079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_voucher_belanja.md",
+      "title": "Periode Merah Tak Berkesudahan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.211079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_wahana_rumah_hantu.md",
+      "title": "Misteri Merah di Lorong Kegelapan Artifisial",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.212213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_wajan_penggorengan.md",
+      "title": "Insiden Sarapan Pagi Merah Delima",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.212213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_waterpark.md",
+      "title": "Kolam Merah Bukan Karena Sirup",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.213704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saos_tomat_zat_besi.md",
+      "title": "Kondimen Merah Penyebab Karatan",
+      "path": "gemini/benda/266 Saos Tomat/saos_tomat_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.213704+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 404,
+  "readingTimeMinutes": 2101,
+  "totalFileCount": 404,
+  "totalReadingTimeMinutes": 2101,
+  "lastUpdated": "2025-05-09T03:36:12.493170+00:00"
+}

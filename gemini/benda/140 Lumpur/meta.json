@@ -1,0 +1,2763 @@
+{
+  "name": "140 Lumpur",
+  "path": "gemini/benda/140 Lumpur",
+  "files": [
+    {
+      "name": "lumpur_CSS_di_html.md",
+      "title": "Kegagalan Penataan Gaya Kolam Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.664191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_DLC_(Downloadable_Content).md",
+      "title": "Manual Perawatan Lumpur Generasi Berikutnya",
+      "path": "gemini/benda/140 Lumpur/lumpur_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.665220+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_GPU_terbaru.md",
+      "title": "Komputasi Kubangan Kosmik Kliwon",
+      "path": "gemini/benda/140 Lumpur/lumpur_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.665220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_Highlighter_warna-warni.md",
+      "title": "Manual Birokrasi untuk Lumpur Berkilau",
+      "path": "gemini/benda/140 Lumpur/lumpur_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.667534+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_Mesin_Babbage.md",
+      "title": "Gegap Gempita Gigi Gerinda di Genangan Gundah",
+      "path": "gemini/benda/140 Lumpur/lumpur_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.667534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_TV_hitam_putih.md",
+      "title": "Siaran Dari Dasar Kubangan",
+      "path": "gemini/benda/140 Lumpur/lumpur_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.668534+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_abakus_sempoa.md",
+      "title": "Kalkulasi Lumpur Desa Permai",
+      "path": "gemini/benda/140 Lumpur/lumpur_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.668534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_abominable_snowman.md",
+      "title": "Kegemparan Cokelat di Puncak Dunia",
+      "path": "gemini/benda/140 Lumpur/lumpur_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.669534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_acara_sains_populer_di_tv.md",
+      "title": "Lumpur Oh Lumpur Ke Mana Kau Mengalir",
+      "path": "gemini/benda/140 Lumpur/lumpur_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.669534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_acara_tv_jadul.md",
+      "title": "Lumpur Tak Berkesudahan di Acara Kuis yang Terlupakan",
+      "path": "gemini/benda/140 Lumpur/lumpur_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.670571+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "lumpur_adonan_semen.md",
+      "title": "Epik Gumpalan Tak Terdefinisi",
+      "path": "gemini/benda/140 Lumpur/lumpur_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.670571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_air_kelapa.md",
+      "title": "Lumpur Cair Otak Beku",
+      "path": "gemini/benda/140 Lumpur/lumpur_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.671571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_air_putih.md",
+      "title": "Misteri Hidrasi Di Lumpur Kental",
+      "path": "gemini/benda/140 Lumpur/lumpur_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.671571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_alat_dapur.md",
+      "title": "Invasi Viskositas Dapur Barnaby",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.672700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_alat_kantor.md",
+      "title": "Memo Dari Kedalaman Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.672700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_alat_medis.md",
+      "title": "Klinik Lumpur Berdenyut Ajaib",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.673864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_alat_pel.md",
+      "title": "Benda Lembek Itu Mengubah Segalanya",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.674768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_alat_pembuka_botol.md",
+      "title": "Kegemilangan di Dasar Endapan",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.674768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_alat_pembuka_kaleng.md",
+      "title": "Menggali Makna Dalam Kekentalan yang Salah",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.675723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_alat_peraga.md",
+      "title": "Demonstrasi Viskositas Tak Terduga",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.675723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_alat_rumah_tangga.md",
+      "title": "Invasi Perkakas Tanah Liat",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.676706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_alat_sekolah.md",
+      "title": "Misteri Endapan Coklat Pendidikan",
+      "path": "gemini/benda/140 Lumpur/lumpur_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.676706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_aliran_minimalis.md",
+      "title": "Estetika Endapan Esensial",
+      "path": "gemini/benda/140 Lumpur/lumpur_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.677724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_amuba.md",
+      "title": "Misteri Kolam Organik Pak RT",
+      "path": "gemini/benda/140 Lumpur/lumpur_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.678296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_anak_magang.md",
+      "title": "Operasi Sendok Perak di Rawa Keputusasaan",
+      "path": "gemini/benda/140 Lumpur/lumpur_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.678296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_angin_sepoi-sepoi.md",
+      "title": "Perdebatan Pelik Endapan Basah Berhembus",
+      "path": "gemini/benda/140 Lumpur/lumpur_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.679297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_animatronik.md",
+      "title": "Taman Hiburan Terendam Atau Hanya Sedikit Becek",
+      "path": "gemini/benda/140 Lumpur/lumpur_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.679297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_antrian_panjang.md",
+      "title": "Festival Genangan Tahunan Paling Dinanti",
+      "path": "gemini/benda/140 Lumpur/lumpur_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.679297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_api_unggun.md",
+      "title": "Lumpur Berapi Atau Api Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.680612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_apokalips_zombie.md",
+      "title": "Hari Ketika Bumi Sedikit Lebih Becek",
+      "path": "gemini/benda/140 Lumpur/lumpur_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.680612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_aromaterapi.md",
+      "title": "Wangi Kotor Yang Membumi",
+      "path": "gemini/benda/140 Lumpur/lumpur_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.680612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_aspirin.md",
+      "title": "Kolam Kebijaksanaan Aspirin",
+      "path": "gemini/benda/140 Lumpur/lumpur_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.681615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_atap_genteng.md",
+      "title": "Invasi Gumpalan Coklat di Atas Kepala",
+      "path": "gemini/benda/140 Lumpur/lumpur_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.681615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_babi_hutan.md",
+      "title": "Perihal Kegelisahan Tanah Basah dan Urusan Perut Babi",
+      "path": "gemini/benda/140 Lumpur/lumpur_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.683045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_baca_pidato.md",
+      "title": "Orasi Di Atas Kubangan Kosmik",
+      "path": "gemini/benda/140 Lumpur/lumpur_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.683045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bahasa_hewan.md",
+      "title": "Manual Komunikasi Fauna Interlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.684007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_bahasa_non-verbal.md",
+      "title": "Dialog Tanah Liat",
+      "path": "gemini/benda/140 Lumpur/lumpur_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.684573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_baju_selam.md",
+      "title": "Petualangan Licin di Kedalaman yang Dangkal",
+      "path": "gemini/benda/140 Lumpur/lumpur_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.684573+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_baking_soda.md",
+      "title": "Kepanikan Ungu Di Lembek Jaya",
+      "path": "gemini/benda/140 Lumpur/lumpur_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.684573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_balapan_karung.md",
+      "title": "Kompetisi Karung Kolosal Khas Kampung Karet",
+      "path": "gemini/benda/140 Lumpur/lumpur_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.685619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_balon_udara_mainan.md",
+      "title": "Insiden Elevasi Tak Terduga di Persawahan Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.685619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bambu.md",
+      "title": "Festival Vertikal Rawa Tahunan",
+      "path": "gemini/benda/140 Lumpur/lumpur_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.686928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_banana_split.md",
+      "title": "Ketika Tanah Bercita Rasa Pencuci Mulut",
+      "path": "gemini/benda/140 Lumpur/lumpur_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.686928+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lumpur_bandara.md",
+      "title": "Insiden Viskositas di Gerbang Keberangkatan Tujuh",
+      "path": "gemini/benda/140 Lumpur/lumpur_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.687903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_bangku_sekolah.md",
+      "title": "Manifesto Pedagogi Sedimenter",
+      "path": "gemini/benda/140 Lumpur/lumpur_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.687903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bantal_leher.md",
+      "title": "Lumpur Bukan Halangan Beristirahat",
+      "path": "gemini/benda/140 Lumpur/lumpur_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.687903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_barang_KW_imitasi.md",
+      "title": "Kekacauan Kolam Cokelat Kosmik",
+      "path": "gemini/benda/140 Lumpur/lumpur_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.688972+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_barang_dari_kayu.md",
+      "title": "Kekacauan Tekstur Kayu Di Tengah Lautan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.689901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_barang_sekali_pakai.md",
+      "title": "Kisah Heroik Gelas Plastik Melawan Invasi Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.689901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_baterai.md",
+      "title": "Baterai Basah Beraroma Terasi",
+      "path": "gemini/benda/140 Lumpur/lumpur_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.691494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_batu_karang.md",
+      "title": "Misteri Pantai Lengket",
+      "path": "gemini/benda/140 Lumpur/lumpur_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.691494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_batu_permata.md",
+      "title": "Fenomena Gemerlap di Desa Panyipuhan",
+      "path": "gemini/benda/140 Lumpur/lumpur_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.692425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_batu_sungai.md",
+      "title": "Dekrit Endapan Sedimentasi Sungai Cikeruh",
+      "path": "gemini/benda/140 Lumpur/lumpur_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.692425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bayam.md",
+      "title": "Misteri Nutrisi Tanah Gambut Puddleton",
+      "path": "gemini/benda/140 Lumpur/lumpur_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.692425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_belajar_sistem_flashcard.md",
+      "title": "Lumpur Bukan Sekadar Kotoran Kaki",
+      "path": "gemini/benda/140 Lumpur/lumpur_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.693428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_bengkel_servis_perbaikan.md",
+      "title": "Manual Perawatan Sedimen yang Agak Lengket",
+      "path": "gemini/benda/140 Lumpur/lumpur_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.694191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_berburu.md",
+      "title": "Misteri Selutut di Rawa Kekeliruan",
+      "path": "gemini/benda/140 Lumpur/lumpur_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.694191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_beton.md",
+      "title": "Balada Becek Peradaban",
+      "path": "gemini/benda/140 Lumpur/lumpur_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.694191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bilangan_tak_berhingga.md",
+      "title": "Fenomena Coklat yang Agak Melelahkan",
+      "path": "gemini/benda/140 Lumpur/lumpur_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.695289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bintang_laut.md",
+      "title": "Operasi Echinoderm Darat",
+      "path": "gemini/benda/140 Lumpur/lumpur_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.695962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bis_kota.md",
+      "title": "Inspeksi Mendadak Endapan Sedimen di Transportasi Publik",
+      "path": "gemini/benda/140 Lumpur/lumpur_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.695962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_blender_dapur.md",
+      "title": "Bencana Dapur Bertekstur Tanah Liat",
+      "path": "gemini/benda/140 Lumpur/lumpur_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.696964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bola_kristal.md",
+      "title": "Ramalan Becek Pak Barnaby",
+      "path": "gemini/benda/140 Lumpur/lumpur_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.696964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bonsai.md",
+      "title": "Manifesto Lumpur Miniatur",
+      "path": "gemini/benda/140 Lumpur/lumpur_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.697977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bor_tanah.md",
+      "title": "Proyek Subteranean Kebun Mentimun Pak Tono",
+      "path": "gemini/benda/140 Lumpur/lumpur_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.697977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_botol_susu_bayi.md",
+      "title": "Proyeksi Kemakmuran dari Selokan Pabrik Acar",
+      "path": "gemini/benda/140 Lumpur/lumpur_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.699293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_brownies_coklat.md",
+      "title": "Revolusi Cokelat Basah nan Kotor",
+      "path": "gemini/benda/140 Lumpur/lumpur_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.699293+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_buah_apukat.md",
+      "title": "Revolusi Lembek di Tepian Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.699293+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_buket_bunga.md",
+      "title": "Kembang Lumpur Birokrasi",
+      "path": "gemini/benda/140 Lumpur/lumpur_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.700580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_buku_bergambar.md",
+      "title": "Ekspedisi Subterranean Menuju Akhir Cerita Yang Hilang",
+      "path": "gemini/benda/140 Lumpur/lumpur_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.700580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_buku_mewarnai.md",
+      "title": "Terapi Endapan Warna Warni",
+      "path": "gemini/benda/140 Lumpur/lumpur_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.701583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Komunikasi Endapan Sedimentasi",
+      "path": "gemini/benda/140 Lumpur/lumpur_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.701583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_buku_tahunan.md",
+      "title": "Riwayat Lengket Kenangan Masa Sekolah",
+      "path": "gemini/benda/140 Lumpur/lumpur_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.701583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_buku_teka-teki_silang.md",
+      "title": "Kebajikan Terendam Teka Teki",
+      "path": "gemini/benda/140 Lumpur/lumpur_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.703016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_buku_tulis.md",
+      "title": "Manual Pengeringan Genangan Pikiran",
+      "path": "gemini/benda/140 Lumpur/lumpur_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.703016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_bumper_cars.md",
+      "title": "Peraturan Lumpur Abadi Kota Blotong",
+      "path": "gemini/benda/140 Lumpur/lumpur_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.704270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bunga_bangkai.md",
+      "title": "Aroma Manis Kekacauan Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.704270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_bunga_matahari.md",
+      "title": "Kegembiraan Kuning di Atas Kubangan Kelabu",
+      "path": "gemini/benda/140 Lumpur/lumpur_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.705273+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_burung_dodo.md",
+      "title": "Mandilah Dodo Sebelum Terlambat",
+      "path": "gemini/benda/140 Lumpur/lumpur_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.705273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_cahaya_bulan.md",
+      "title": "Kilau Basah di Bawah Tatapan Sang Dewi Malam",
+      "path": "gemini/benda/140 Lumpur/lumpur_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.706896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_capybara.md",
+      "title": "Lumpur Itu Tenang Kapibara Itu Diam",
+      "path": "gemini/benda/140 Lumpur/lumpur_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.706896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_cat_air.md",
+      "title": "Keajaiban Lumpur Warna Jambu Biji",
+      "path": "gemini/benda/140 Lumpur/lumpur_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.707898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_cawan_mangkok.md",
+      "title": "Misteri Lumpur Abadi Lembah Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.707898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_celengan.md",
+      "title": "Operasi Penyelamatan Celengan Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.707898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_cengkeh.md",
+      "title": "Aroma Ambiguitas Agrikultur",
+      "path": "gemini/benda/140 Lumpur/lumpur_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.709142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_cerita_versi_revisionis.md",
+      "title": "Riwayat Resmi Lumpur Yang Direvisi",
+      "path": "gemini/benda/140 Lumpur/lumpur_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.709142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_challenge_yg_viral.md",
+      "title": "Kegilaan Kolam Cokelat Kosmik",
+      "path": "gemini/benda/140 Lumpur/lumpur_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.709142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_cheat_game.md",
+      "title": "Kode Kotor Penguasa Lahan Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.710487+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lumpur_cosplay.md",
+      "title": "Pergelutan Kostum di Kubangan Keganjilan",
+      "path": "gemini/benda/140 Lumpur/lumpur_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.710487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_cryptozoology.md",
+      "title": "Lumpur Legendaris dan Logika Yang Licin",
+      "path": "gemini/benda/140 Lumpur/lumpur_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.711488+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_cumi-cumi.md",
+      "title": "Lumpur Menggugat Cumi Cumi Menjawab",
+      "path": "gemini/benda/140 Lumpur/lumpur_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.711488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_daerah_kutub.md",
+      "title": "Misteri Genangan Cokelat di Negeri Putih",
+      "path": "gemini/benda/140 Lumpur/lumpur_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.712287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_dasar_palung_mariana.md",
+      "title": "Ekspedisi Lumpur Paling Tidak Penting",
+      "path": "gemini/benda/140 Lumpur/lumpur_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.712287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_daun_kering.md",
+      "title": "Konspirasi Kompos Kosmik",
+      "path": "gemini/benda/140 Lumpur/lumpur_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.713289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_deja_vu.md",
+      "title": "Fenomena Ganjil Kubangan Abadi Muddington",
+      "path": "gemini/benda/140 Lumpur/lumpur_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.713289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_dendeng.md",
+      "title": "Saga Kenyal dari Pedalaman Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.714500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_di_atas_meja_makan.md",
+      "title": "Ekspresi Basah Tengah Hari",
+      "path": "gemini/benda/140 Lumpur/lumpur_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.714500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_diet_keto.md",
+      "title": "Revolusi Nutrisi Berbasis Endapan",
+      "path": "gemini/benda/140 Lumpur/lumpur_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.715349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_diet_paleo.md",
+      "title": "Kembali Ke Akar Tanpa Sabun",
+      "path": "gemini/benda/140 Lumpur/lumpur_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.715349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_dispenser.md",
+      "title": "Perkara Hidrasi dan Sedimentasi di Pinggiran Realita",
+      "path": "gemini/benda/140 Lumpur/lumpur_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.716291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_dodecahedron.md",
+      "title": "Benda Aneh di Kubangan Abadi",
+      "path": "gemini/benda/140 Lumpur/lumpur_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.716291+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_dramatic_entrance.md",
+      "title": "Lumpur Salah Alamat di Gala Dinner",
+      "path": "gemini/benda/140 Lumpur/lumpur_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.717294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_dramatic_exit.md",
+      "title": "Eksodus Lumpur Pak Joko",
+      "path": "gemini/benda/140 Lumpur/lumpur_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.717294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_dungeon_gelap.md",
+      "title": "Manifestasi Lumpur Birokratis",
+      "path": "gemini/benda/140 Lumpur/lumpur_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.717294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_durian.md",
+      "title": "Petaka Aroma di Parit Perbatasan",
+      "path": "gemini/benda/140 Lumpur/lumpur_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.718595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Penyelamatan Lumut di Kubangan Legendaris",
+      "path": "gemini/benda/140 Lumpur/lumpur_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.718595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_efek_placebo.md",
+      "title": "Keajaiban Lembek dari Desa Terpencil",
+      "path": "gemini/benda/140 Lumpur/lumpur_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.719598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ekspresi_wajah.md",
+      "title": "Manual Mengekspresikan Diri di Genangan",
+      "path": "gemini/benda/140 Lumpur/lumpur_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.720212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_emas_sepuhan.md",
+      "title": "Lumpur Bukan Sekadar Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.720212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ending_alternatif.md",
+      "title": "Perihal Lumpur Yang Enggan Berakhir",
+      "path": "gemini/benda/140 Lumpur/lumpur_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.721222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_es_campur.md",
+      "title": "Simfoni Sendok dan Lumpur yang Meragukan",
+      "path": "gemini/benda/140 Lumpur/lumpur_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.721812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_flash_disk.md",
+      "title": "Rekaman Terakhir di Endapan Paling Tidak Penting",
+      "path": "gemini/benda/140 Lumpur/lumpur_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.722607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_font_pairing.md",
+      "title": "Tipografi Lumpur Basah Memang Beda",
+      "path": "gemini/benda/140 Lumpur/lumpur_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.722607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_food_court.md",
+      "title": "Misteri Endapan Coklat yang Meragukan di Plaza Ceria",
+      "path": "gemini/benda/140 Lumpur/lumpur_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.723624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_foto_orang_penting_di_dinding.md",
+      "title": "Protokol Darurat Endapan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.723624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_fotokopi.md",
+      "title": "Opera Lumpur Xerxes 9000",
+      "path": "gemini/benda/140 Lumpur/lumpur_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.723624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_gado-gado.md",
+      "title": "Gado-Gado Geologi",
+      "path": "gemini/benda/140 Lumpur/lumpur_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.724654+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lumpur_game_RPG.md",
+      "title": "Petualangan Viskositas Virtual",
+      "path": "gemini/benda/140 Lumpur/lumpur_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.724654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_game_bajakan.md",
+      "title": "Kode Sumber Bencana Cokelat",
+      "path": "gemini/benda/140 Lumpur/lumpur_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.725681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_game_open_world.md",
+      "title": "Fenomena Tekstur Rendah di Distrik Tujuh Belas",
+      "path": "gemini/benda/140 Lumpur/lumpur_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.725681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_gantungan_baju.md",
+      "title": "Seni Menggantung Harapan di Lumpur Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.726705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_garansi.md",
+      "title": "Sepatu Bot Anti Kebelet Pipis dan Lumpur Sengkelit",
+      "path": "gemini/benda/140 Lumpur/lumpur_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.726705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_gaya_dramatis.md",
+      "title": "Tragedi Tekstur Lembek",
+      "path": "gemini/benda/140 Lumpur/lumpur_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.727730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_gayung_air.md",
+      "title": "Regulasi Genangan Tujuh Empat Dua Gamma",
+      "path": "gemini/benda/140 Lumpur/lumpur_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.727730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_gergaji.md",
+      "title": "Prosedur Pemisahan Pagar Secara Partikel Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.728760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_gorong-gorong_kota.md",
+      "title": "Petualangan Basah di Bawah Aspal",
+      "path": "gemini/benda/140 Lumpur/lumpur_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.729146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_grafika_komputer.md",
+      "title": "Ketika Tanah Bercampur Kode",
+      "path": "gemini/benda/140 Lumpur/lumpur_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.729146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_gramafon.md",
+      "title": "Konser Alam Paling Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.730346+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_green_energy.md",
+      "title": "Lumpur Gemilang Desa Katakbernyanyi",
+      "path": "gemini/benda/140 Lumpur/lumpur_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.730346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_gulai_kambing.md",
+      "title": "Manifesto Lumpur dan Rempah Kambing",
+      "path": "gemini/benda/140 Lumpur/lumpur_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.731349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_gurita.md",
+      "title": "Operasi Cephalopoda di Sawah Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.731349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_halloween.md",
+      "title": "Malam Ketika Aspal Menyerah",
+      "path": "gemini/benda/140 Lumpur/lumpur_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.731349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_hiasan_dinding.md",
+      "title": "Peraturan Endapan Mengusik Kedamaian",
+      "path": "gemini/benda/140 Lumpur/lumpur_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.732642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_hidroponik.md",
+      "title": "Manifesto Lumpur Mengambang",
+      "path": "gemini/benda/140 Lumpur/lumpur_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.732642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_higienitas.md",
+      "title": "Inspeksi Mendadak di Pesta Porak Poranda",
+      "path": "gemini/benda/140 Lumpur/lumpur_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.732642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_hitungan_1+1=2.md",
+      "title": "Kebenaran Dasar Terendam Endapan",
+      "path": "gemini/benda/140 Lumpur/lumpur_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.733645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_hompimpa.md",
+      "title": "Lomba Legendaris Perebutan Genangan Terakhir",
+      "path": "gemini/benda/140 Lumpur/lumpur_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.733645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_igloo.md",
+      "title": "Kubah Coklat Pak Button",
+      "path": "gemini/benda/140 Lumpur/lumpur_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.734925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ikan_kepala.md",
+      "title": "Agenda Rapat Evaluasi Endapan Sedimen",
+      "path": "gemini/benda/140 Lumpur/lumpur_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.734925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ilalang_(alang-alang).md",
+      "title": "Strategi Lumpur dan Ilusi Ilalang",
+      "path": "gemini/benda/140 Lumpur/lumpur_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.736033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_info_genetik_DNA.md",
+      "title": "Lumpur Leluhur Nusantara",
+      "path": "gemini/benda/140 Lumpur/lumpur_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.736033+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_interpretive_dance.md",
+      "title": "Ekspresi Terpendam di Endapan Kolam Lele",
+      "path": "gemini/benda/140 Lumpur/lumpur_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.737572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Birokrasi Lahan Basah Yang Rumit",
+      "path": "gemini/benda/140 Lumpur/lumpur_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.737572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_jadwal_mendadak.md",
+      "title": "Kekacauan Lengket Tepat Waktu",
+      "path": "gemini/benda/140 Lumpur/lumpur_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.738791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_jahe.md",
+      "title": "Akar Pedas Di Bawah Lapisan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.738791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_jaket.md",
+      "title": "Fenomena Fesyen Sedimen Suburbia",
+      "path": "gemini/benda/140 Lumpur/lumpur_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.739793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_jam_pasir.md",
+      "title": "Manual Operasional Endapan Lembek dan Pengukur Waktu Berpasir",
+      "path": "gemini/benda/140 Lumpur/lumpur_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.739793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_jam_saku.md",
+      "title": "Ketika Waktu Tersandung Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.739793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_jamur.md",
+      "title": "Manual Bertahan Hidup di Ekosistem Becek",
+      "path": "gemini/benda/140 Lumpur/lumpur_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.741105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_jebakan_perangkap.md",
+      "title": "Petualangan Tergelincir di Polder Paling Kolot",
+      "path": "gemini/benda/140 Lumpur/lumpur_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.741105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_jembatan_gantung.md",
+      "title": "Konspirasi Kaus Kaki di Lembah Lendir",
+      "path": "gemini/benda/140 Lumpur/lumpur_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.742107+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_jepit_rambut.md",
+      "title": "Misteri Endapan Coklat dan Aksesori Kepala yang Hilang",
+      "path": "gemini/benda/140 Lumpur/lumpur_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.742467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_jepitan_baju.md",
+      "title": "Proyek Penjepit Kolosal Desa Mampet",
+      "path": "gemini/benda/140 Lumpur/lumpur_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.742467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_jimat_keberuntungan.md",
+      "title": "Nasib Mujur yang Lengket dan Beraroma Aneh",
+      "path": "gemini/benda/140 Lumpur/lumpur_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.743469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_jump_scare.md",
+      "title": "Prosedur Operasional Standar Kejutan Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.743469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kafein.md",
+      "title": "Insiden Kopi Pagi dan Tekstur Tanah yang Meragukan",
+      "path": "gemini/benda/140 Lumpur/lumpur_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.744333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_kain_lap.md",
+      "title": "Saga Pembersihan Abadi Di Sudut Kota",
+      "path": "gemini/benda/140 Lumpur/lumpur_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.744333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kaldu.md",
+      "title": "Sup Bumi Paling Cair",
+      "path": "gemini/benda/140 Lumpur/lumpur_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.745338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_kalender_meja.md",
+      "title": "Kronik Lumpur di Bulan Ketigabelas",
+      "path": "gemini/benda/140 Lumpur/lumpur_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.745338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kamera_film.md",
+      "title": "Gulungan Gambar Dalam Kubangan Kelabu",
+      "path": "gemini/benda/140 Lumpur/lumpur_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.746675+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_kamera_pinhole.md",
+      "title": "Jiwa Berlumpur Tertangkap Kamera Bolong",
+      "path": "gemini/benda/140 Lumpur/lumpur_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.746675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_kamera_polaroid.md",
+      "title": "Panduan Lapangan Fotografi Endapan Sedimentasi Minor",
+      "path": "gemini/benda/140 Lumpur/lumpur_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.747676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kaos_sablon.md",
+      "title": "Kepelikan Sedimen Pak Prawiro",
+      "path": "gemini/benda/140 Lumpur/lumpur_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.747676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_kapak_batu.md",
+      "title": "Perang Benda Tumpul di Hamparan Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.748475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kapsul_obat.md",
+      "title": "Keajaiban Basah Pengguncang Perut",
+      "path": "gemini/benda/140 Lumpur/lumpur_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.748475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_karaoke.md",
+      "title": "Balada Lumpur Lapindo Karaoke Klub",
+      "path": "gemini/benda/140 Lumpur/lumpur_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.749476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_karet_gelang.md",
+      "title": "Elastisitas Lumpur yang Meragukan",
+      "path": "gemini/benda/140 Lumpur/lumpur_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.749476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_karnaval.md",
+      "title": "Pesta Porak Poranda di Rawa Riang",
+      "path": "gemini/benda/140 Lumpur/lumpur_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.749476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kartu_remi.md",
+      "title": "Keajaiban Lumpur Kartu Kota Kecil",
+      "path": "gemini/benda/140 Lumpur/lumpur_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.750733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kastil_kuno.md",
+      "title": "Misteri Manis di Dasar Rawa Puddlewick",
+      "path": "gemini/benda/140 Lumpur/lumpur_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.750733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kata-kata_motivasi.md",
+      "title": "Ambisi Lembek Sang Tanah Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.751912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kayu_bakar.md",
+      "title": "Dekrit Lumpur Dan Dendam Serat Kayu",
+      "path": "gemini/benda/140 Lumpur/lumpur_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.753038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kebun_buah.md",
+      "title": "Peraturan Resmi Lumpur Kebun Nenek Sihir",
+      "path": "gemini/benda/140 Lumpur/lumpur_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.753624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_kecepatan_download.md",
+      "title": "Koneksi Melambat Di Atas Gundukan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.753624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_kedelai.md",
+      "title": "Fenomena Ladang Lengket Kota Tepian",
+      "path": "gemini/benda/140 Lumpur/lumpur_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.754626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kelinci.md",
+      "title": "Lumpur Lembek Kelinci Pelik",
+      "path": "gemini/benda/140 Lumpur/lumpur_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.754626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kemenyan.md",
+      "title": "Aroma Tak Lazim di Sudut Desa Terlupakan",
+      "path": "gemini/benda/140 Lumpur/lumpur_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.755722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_kenaikan_gaji.md",
+      "title": "Karir Melejit Berkat Endapan Organik",
+      "path": "gemini/benda/140 Lumpur/lumpur_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.755722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kenaikan_pangkat.md",
+      "title": "Viskositas Kesuksesan di Lantai Tiga",
+      "path": "gemini/benda/140 Lumpur/lumpur_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.756724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kepadatan_penduduk.md",
+      "title": "Solusi Licin Masalah Sempit",
+      "path": "gemini/benda/140 Lumpur/lumpur_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.757082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kepunahan_dinosaurus.md",
+      "title": "Warisan Lengket Dari Masa Lalu",
+      "path": "gemini/benda/140 Lumpur/lumpur_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.757082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_keramba_ikan.md",
+      "title": "Inspeksi Viskositas Yang Tak Perlu",
+      "path": "gemini/benda/140 Lumpur/lumpur_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.758404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_keramik_antik.md",
+      "title": "Warisan Basah Dinasti Ming",
+      "path": "gemini/benda/140 Lumpur/lumpur_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.758404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_keran_air.md",
+      "title": "Keran Itu Ternyata Punya Agenda Pribadi",
+      "path": "gemini/benda/140 Lumpur/lumpur_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.758404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kerang_mutiara.md",
+      "title": "Lumpur Terbaik Adalah Lumpur Yang Salah",
+      "path": "gemini/benda/140 Lumpur/lumpur_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.759726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kerja_part_time.md",
+      "title": "Profesi Pengaduk Endapan Profesional",
+      "path": "gemini/benda/140 Lumpur/lumpur_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.759726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kertas_kado.md",
+      "title": "Operasi Bungkus Coklat Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.760730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kertas_karbon.md",
+      "title": "Petualangan Karbon di Departemen Kebasahan",
+      "path": "gemini/benda/140 Lumpur/lumpur_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.761584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_keyboard_komputer.md",
+      "title": "Entitas Kotor di Peralatan Ketik",
+      "path": "gemini/benda/140 Lumpur/lumpur_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.761584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kincir_angin.md",
+      "title": "Perputaran Lumpur Paling Tidak Penting Sedunia",
+      "path": "gemini/benda/140 Lumpur/lumpur_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.762586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kloning_makhluk.md",
+      "title": "Tentang Prospek Gembur Bisnis Replikasi Lembek",
+      "path": "gemini/benda/140 Lumpur/lumpur_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.762586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_kolam_renang.md",
+      "title": "Bencana Cokelat di Oasis Biru",
+      "path": "gemini/benda/140 Lumpur/lumpur_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.762586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_kolong_tempat_tidur.md",
+      "title": "Misteri Sedimen Sub-Kasur",
+      "path": "gemini/benda/140 Lumpur/lumpur_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.763994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_komik_jepang_(manga).md",
+      "title": "Gulungan Berlumpur Pembawa Petaka dan Resep Mi",
+      "path": "gemini/benda/140 Lumpur/lumpur_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.763994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kompor.md",
+      "title": "Penemuan Coklat Panas Bumi",
+      "path": "gemini/benda/140 Lumpur/lumpur_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.764995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_koper.md",
+      "title": "Lumpur Lacquer Legendaris",
+      "path": "gemini/benda/140 Lumpur/lumpur_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.764995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_kotak_kardus.md",
+      "title": "Misteri Basah Penyimpanan Kering",
+      "path": "gemini/benda/140 Lumpur/lumpur_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.764995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_kotak_pensil.md",
+      "title": "Departemen Endapan dan Alat Tulis Melakukan Intervensi",
+      "path": "gemini/benda/140 Lumpur/lumpur_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.766352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_kuburan_kapal.md",
+      "title": "Manual Pemetaan Lumpur Warisan Maritim",
+      "path": "gemini/benda/140 Lumpur/lumpur_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.766352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kubus_rubik.md",
+      "title": "Kubus Kolosal Klebek Klebek",
+      "path": "gemini/benda/140 Lumpur/lumpur_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.766352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kuda_nil.md",
+      "title": "Perkara Sedimentasi Preferensial Hubertus",
+      "path": "gemini/benda/140 Lumpur/lumpur_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.767805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kue_macaron.md",
+      "title": "Lumpur Ungu Penyelamat Jiwa",
+      "path": "gemini/benda/140 Lumpur/lumpur_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.767805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kue_mochi.md",
+      "title": "Viskositas Ganjil dan Tekstur Kenyal",
+      "path": "gemini/benda/140 Lumpur/lumpur_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.769022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kunci_inggris.md",
+      "title": "Perkara Perkakas dan Tanah Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.769978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kupon_diskon.md",
+      "title": "Kupon Terakhir di Lautan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.769978+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lumpur_kupu-kupu.md",
+      "title": "Fenomena Lepidoptera Lumpur Langka",
+      "path": "gemini/benda/140 Lumpur/lumpur_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.771008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kursi_beroda.md",
+      "title": "Pergulatan Sengit Menuju Secangkir Kopi Pagi",
+      "path": "gemini/benda/140 Lumpur/lumpur_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.771008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_kursi_goyang.md",
+      "title": "Kursi Goyang Penentu Nasib Lobak",
+      "path": "gemini/benda/140 Lumpur/lumpur_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.772032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_label_harga.md",
+      "title": "Nasib Malang Benda Berharga di Kubangan Kota",
+      "path": "gemini/benda/140 Lumpur/lumpur_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.772032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_labirin.md",
+      "title": "Manual Lumpur Bagi Pemula Beruntung",
+      "path": "gemini/benda/140 Lumpur/lumpur_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.773058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_lada_hitam.md",
+      "title": "Prahara Pedas di Genangan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.773058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_lagu_anak-anak.md",
+      "title": "Nada Coklat dari Dasar Bumi",
+      "path": "gemini/benda/140 Lumpur/lumpur_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.774093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_lagu_jadul.md",
+      "title": "Nada Sumbang Dari Dasar Kubangan",
+      "path": "gemini/benda/140 Lumpur/lumpur_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.774093+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_lagu_pengantar_tidur.md",
+      "title": "Balada Endapan Mengantuk",
+      "path": "gemini/benda/140 Lumpur/lumpur_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.775121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_lampion.md",
+      "title": "Kisah Lengket Festival Cahaya Lembah Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.775121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_lampu_petromax.md",
+      "title": "Cahaya di Tengah Kekacauan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.776148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_lampu_sorot.md",
+      "title": "Insiden Iluminasi Viskositas Tinggi",
+      "path": "gemini/benda/140 Lumpur/lumpur_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.776148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_layout_dark_mode.md",
+      "title": "Lumpur Hitam Penghemat Piksel",
+      "path": "gemini/benda/140 Lumpur/lumpur_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.776148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_lemak_nabati.md",
+      "title": "Keajaiban Cokelat Cair Bumi",
+      "path": "gemini/benda/140 Lumpur/lumpur_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.777174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_lilin_ulang_tahun.md",
+      "title": "Ekspedisi Lumpur Aroma Pesta",
+      "path": "gemini/benda/140 Lumpur/lumpur_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.777174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_loket.md",
+      "title": "Birokrasi Basah Setengah Mati",
+      "path": "gemini/benda/140 Lumpur/lumpur_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.778208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_mahkota.md",
+      "title": "Mahkota Itu Ternyata Hanya Butuh Mandi Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.778208+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_mahluk_mitologi.md",
+      "title": "Makhluk Becek Dan Birokrasi Pelik",
+      "path": "gemini/benda/140 Lumpur/lumpur_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.779235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_main_hujan.md",
+      "title": "Pedoman Praktis Menaklukkan Genangan",
+      "path": "gemini/benda/140 Lumpur/lumpur_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.779235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_makanan_beku.md",
+      "title": "Misteri Gastronomi Tanah Beku Puddlebrook",
+      "path": "gemini/benda/140 Lumpur/lumpur_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.780262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_makanan_impor.md",
+      "title": "Importir Tanah Gambut Terakhir",
+      "path": "gemini/benda/140 Lumpur/lumpur_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.780262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_makanan_mentah.md",
+      "title": "Bumi Bukan Hanya Tempat Berpijak",
+      "path": "gemini/benda/140 Lumpur/lumpur_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.780262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_manisan.md",
+      "title": "Opera Sabun Lumpur dan Gula-Gula Kebahagiaan",
+      "path": "gemini/benda/140 Lumpur/lumpur_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.781310+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_map_folder.md",
+      "title": "Dokumen Penting Rawa Belakang",
+      "path": "gemini/benda/140 Lumpur/lumpur_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.781310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_marmer.md",
+      "title": "Menara Angan Di Atas Kubangan",
+      "path": "gemini/benda/140 Lumpur/lumpur_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.782344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_masker_wajah.md",
+      "title": "Kecantikan Abadi dari Endapan Terabaikan",
+      "path": "gemini/benda/140 Lumpur/lumpur_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.782344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_mata_kucing.md",
+      "title": "Kilauan Lumpur di Desa Mata Kucing",
+      "path": "gemini/benda/140 Lumpur/lumpur_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.783449+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_medali.md",
+      "title": "Protokol Kekentalan yang Terganggu",
+      "path": "gemini/benda/140 Lumpur/lumpur_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.783449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_medusa.md",
+      "title": "Insiden Patung Basah di Kolam Bebek",
+      "path": "gemini/benda/140 Lumpur/lumpur_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.784474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_meja_bundar_ksatria.md",
+      "title": "Para Penjaga Gumpalan Cokelat di Meja Kehormatan",
+      "path": "gemini/benda/140 Lumpur/lumpur_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.784474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_menanam_padi.md",
+      "title": "Lumpur Istimewa Milik Petani Filosofis",
+      "path": "gemini/benda/140 Lumpur/lumpur_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.785500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_mengukus_(steaming).md",
+      "title": "Proklamasi Lumpur Panas Desa Tepian Sungai",
+      "path": "gemini/benda/140 Lumpur/lumpur_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.785500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_mentega.md",
+      "title": "Revolusi Lembek di Meja Birokrasi",
+      "path": "gemini/benda/140 Lumpur/lumpur_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.785500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_meriam.md",
+      "title": "Balada Lumpur Terbang dan Birokrasi Tersumbat",
+      "path": "gemini/benda/140 Lumpur/lumpur_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.786534+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_mesin_diesel.md",
+      "title": "Mesin Keramat Lembah Becek",
+      "path": "gemini/benda/140 Lumpur/lumpur_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.786534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_mesin_jet.md",
+      "title": "Tragedi Aviasi Di Kubangan Tak Berdasar",
+      "path": "gemini/benda/140 Lumpur/lumpur_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.787560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_mesin_tik.md",
+      "title": "Ketika Aksara Terendam Kubangan",
+      "path": "gemini/benda/140 Lumpur/lumpur_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.787560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_mesin_uap.md",
+      "title": "Operasi Penguapan Lumpur Tahunan",
+      "path": "gemini/benda/140 Lumpur/lumpur_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.788585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_mikrotransaksi.md",
+      "title": "Solusi Cairan Kental Berbasis Langganan",
+      "path": "gemini/benda/140 Lumpur/lumpur_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.788585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_minuman_kaleng.md",
+      "title": "Reaktor Endapan Skala Rumah Tangga",
+      "path": "gemini/benda/140 Lumpur/lumpur_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.789611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_mixer_kue.md",
+      "title": "Adonan Ajaib Pak Barata",
+      "path": "gemini/benda/140 Lumpur/lumpur_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.789611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_museum.md",
+      "title": "Kehebohan Tanah Becek di Galeri Agung",
+      "path": "gemini/benda/140 Lumpur/lumpur_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.790646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Insiden Lumpur yang Sedikit Licin",
+      "path": "gemini/benda/140 Lumpur/lumpur_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.791195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_nail_art.md",
+      "title": "Lumpur Mengilap Kuku Memesona",
+      "path": "gemini/benda/140 Lumpur/lumpur_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.791195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_neanderthal.md",
+      "title": "Lontaran Prasejarah Dari Genangan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.792197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_night_market.md",
+      "title": "Catatan Kaki Tentang Viskositas Takdir",
+      "path": "gemini/benda/140 Lumpur/lumpur_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.792197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_nitrogen_cair.md",
+      "title": "Insiden Pembekuan Lumpur yang Tidak Direncanakan",
+      "path": "gemini/benda/140 Lumpur/lumpur_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.792197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_nonton_maraton_(binge_watching).md",
+      "title": "Viskositas Hiburan Maksimal",
+      "path": "gemini/benda/140 Lumpur/lumpur_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.793508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_oksigen.md",
+      "title": "Prosedur Operasional Standar Lumpur Bernapas",
+      "path": "gemini/benda/140 Lumpur/lumpur_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.793508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_oli_mesin.md",
+      "title": "Traktat Filosofis Genangan Berminyak",
+      "path": "gemini/benda/140 Lumpur/lumpur_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.794510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_oven_(utk_makanan).md",
+      "title": "Bencana Panggang Coklat Tua",
+      "path": "gemini/benda/140 Lumpur/lumpur_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.794915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pabrik.md",
+      "title": "Lumpur yang Bercita Rasa Ambigu",
+      "path": "gemini/benda/140 Lumpur/lumpur_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.794915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pameran_budaya.md",
+      "title": "Lendir Lembah Labil",
+      "path": "gemini/benda/140 Lumpur/lumpur_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.795916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_panci_presto.md",
+      "title": "Misteri Mendesis di Genangan Grumbleshire",
+      "path": "gemini/benda/140 Lumpur/lumpur_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.795916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pandangan_alternatif.md",
+      "title": "Properti Primordial Pinggir Kota",
+      "path": "gemini/benda/140 Lumpur/lumpur_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.795916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_panel_kontrol.md",
+      "title": "Operasi Konsistensi Gumpalan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.797274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_paradoks.md",
+      "title": "Manifesto Lumpur Untuk Jiwa Yang Rapi",
+      "path": "gemini/benda/140 Lumpur/lumpur_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.797274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_partikel_subatomik.md",
+      "title": "Peraturan Partikel Endapan Nomor Tujuh",
+      "path": "gemini/benda/140 Lumpur/lumpur_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.798276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_pasar_malam.md",
+      "title": "Malam Berlendir Di Bawah Roda Ferris",
+      "path": "gemini/benda/140 Lumpur/lumpur_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.798276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_pasir_hisap.md",
+      "title": "Manual Bertahan Hidup Di Genangan Mencurigakan",
+      "path": "gemini/benda/140 Lumpur/lumpur_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.799356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_patung_manusia_salju.md",
+      "title": "Misteri Kekerasan Termodinamika Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.799356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kejayaan Finansial di Kubangan Keruh",
+      "path": "gemini/benda/140 Lumpur/lumpur_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.800389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_payung.md",
+      "title": "Manual Pengoperasian Genangan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.800888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pejabat_penting.md",
+      "title": "Agenda Kerja Berlendir Bapak Hartono",
+      "path": "gemini/benda/140 Lumpur/lumpur_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.800888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pembajakan_(konteks_pertanian).md",
+      "title": "Bajak Laut Darat Merana Di Kubangan Kerbau",
+      "path": "gemini/benda/140 Lumpur/lumpur_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.801891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_pemotong_kuku.md",
+      "title": "Kegemparan Pedikur Prasejarah",
+      "path": "gemini/benda/140 Lumpur/lumpur_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.801891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_penanda_buku.md",
+      "title": "Petaka Penanda di Rawa Cokelat",
+      "path": "gemini/benda/140 Lumpur/lumpur_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.801891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_penghapus_karet.md",
+      "title": "Kecelakaan Tekstural di Kilometer Dua Belas",
+      "path": "gemini/benda/140 Lumpur/lumpur_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.803248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_penghapus_papan_tulis.md",
+      "title": "Inspeksi Lumpur dan Artefak Penghapus",
+      "path": "gemini/benda/140 Lumpur/lumpur_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.803248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_penimbunan_(hoarding_disorder).md",
+      "title": "Balada Lumpur Seorang Kolektor Kompulsif",
+      "path": "gemini/benda/140 Lumpur/lumpur_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.803248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_penjilidan.md",
+      "title": "Manual Mengaduk Lumpur Dengan Gaya",
+      "path": "gemini/benda/140 Lumpur/lumpur_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.804586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_penumbuh_rambut.md",
+      "title": "Gondrong Berkat Genangan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.804586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_penyeberangan_jalan.md",
+      "title": "Opera Sabun Lumpur Perkotaan",
+      "path": "gemini/benda/140 Lumpur/lumpur_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.805588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pepaya.md",
+      "title": "Misteri Pepaya Cepat Matang Desa Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.805588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pergerakan_saham.md",
+      "title": "Manual Singkat Investasi Endapan Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.806351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_perhiasan_imitasi.md",
+      "title": "Perihal Lumpur dan Kepalsuan yang Menjebak",
+      "path": "gemini/benda/140 Lumpur/lumpur_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.806351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_permainan_bekel.md",
+      "title": "Misteri Gumpalan Coklat dan Bola Pantul Aneh",
+      "path": "gemini/benda/140 Lumpur/lumpur_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.807352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_permainan_roguelike.md",
+      "title": "Ekspedisi Menuju Dasar Kebosanan",
+      "path": "gemini/benda/140 Lumpur/lumpur_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.807352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_permainan_tebak_kata.md",
+      "title": "Crudwell Dan Seni Menebak Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.807352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_perpustakaan.md",
+      "title": "Indeksasi Endapan Intelektual",
+      "path": "gemini/benda/140 Lumpur/lumpur_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.808646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_persediaan.md",
+      "title": "Misteri Menyusutnya Pantulan di Rawa Lumpur Indah",
+      "path": "gemini/benda/140 Lumpur/lumpur_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.808646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_piala_kemenangan.md",
+      "title": "Piala Emas Berlapis Coklat Pekat",
+      "path": "gemini/benda/140 Lumpur/lumpur_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.808646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Inspeksi Mendadak Di Kolam Ketenangan Jiwa",
+      "path": "gemini/benda/140 Lumpur/lumpur_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.809996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pintu_keluar.md",
+      "title": "Panduan Definitif Menapaki Endapan Sedimenter",
+      "path": "gemini/benda/140 Lumpur/lumpur_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.809996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_pipa_pvc.md",
+      "title": "Misteri Lumpur Pracetak",
+      "path": "gemini/benda/140 Lumpur/lumpur_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.810998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pipa_rokok.md",
+      "title": "Misteri Galian Paling Lembek Sedunia",
+      "path": "gemini/benda/140 Lumpur/lumpur_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.810998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_piramid.md",
+      "title": "Konstruksi Terlengket Sepanjang Masa",
+      "path": "gemini/benda/140 Lumpur/lumpur_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.810998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_plat_nomer_kendaraan.md",
+      "title": "Petualangan Aneh Plat Nomor Kesayangan Pak Bronto",
+      "path": "gemini/benda/140 Lumpur/lumpur_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.812422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pohon_sakura.md",
+      "title": "Catatan Harian Seorang Pecinta Flora Resah",
+      "path": "gemini/benda/140 Lumpur/lumpur_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.812422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pojok_terpencil_kota.md",
+      "title": "Agenda Tersembunyi Endapan Coklat di Distrik Terlupakan",
+      "path": "gemini/benda/140 Lumpur/lumpur_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.812422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pompa_vakum.md",
+      "title": "Ambisi Lumpur Barnaby Klump",
+      "path": "gemini/benda/140 Lumpur/lumpur_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.813424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_popcorn.md",
+      "title": "Rahasia Renyah Medan Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.813424+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_powerbank.md",
+      "title": "Baterai Keabadian Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.814814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_prasasti.md",
+      "title": "Misteri Endapan Prasejarah Desa Sumber Kepeleset",
+      "path": "gemini/benda/140 Lumpur/lumpur_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.815817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_printer_dot_matrix.md",
+      "title": "Birokrasi Cair Dan Mesin Ketik Yang Meronta",
+      "path": "gemini/benda/140 Lumpur/lumpur_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.816203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_pulau_terpencil.md",
+      "title": "Pulau Lumpur Yang Tak Kunjung Kering",
+      "path": "gemini/benda/140 Lumpur/lumpur_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.816203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_pusat_oleh-oleh_khas.md",
+      "title": "Manual Lumpur Universal Untuk Turis Bingung",
+      "path": "gemini/benda/140 Lumpur/lumpur_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.817205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_raja_midas.md",
+      "title": "Sentuhan Coklat Lembap Yang Kurang Menguntungkan",
+      "path": "gemini/benda/140 Lumpur/lumpur_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.817205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_rak_buku.md",
+      "title": "Rak Buku Beraroma Filosofi Comberan",
+      "path": "gemini/benda/140 Lumpur/lumpur_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.817205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ramalan_bintang.md",
+      "title": "Departemen Lumpur Kosmis dan Prediksi Genangan Berikutnya",
+      "path": "gemini/benda/140 Lumpur/lumpur_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.818516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_rapat_rutin.md",
+      "title": "Kronik Lumpur Ruang Konferensi Tulip",
+      "path": "gemini/benda/140 Lumpur/lumpur_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.818516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Eksperimen Lumpur dan Masalah Setengah Kuda",
+      "path": "gemini/benda/140 Lumpur/lumpur_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.818516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_rice_cooker.md",
+      "title": "Perhelatan Tanah Basah Dalam Alat Listrik",
+      "path": "gemini/benda/140 Lumpur/lumpur_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.819849+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lumpur_roda_keberuntungan.md",
+      "title": "Perputaran Nasib di Departemen Kekacauan Terkendali",
+      "path": "gemini/benda/140 Lumpur/lumpur_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.819849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_roller_coaster.md",
+      "title": "Perjalanan Menuju Pusat Kelekatan Bumi",
+      "path": "gemini/benda/140 Lumpur/lumpur_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.820850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ruang_istirahat.md",
+      "title": "Bencana Coklat di Lantai Tiga",
+      "path": "gemini/benda/140 Lumpur/lumpur_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.820850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_rumah_kaca.md",
+      "title": "Lumpur Terbaik Adalah Lumpur yang Dipanaskan",
+      "path": "gemini/benda/140 Lumpur/lumpur_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.821851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_rumput.md",
+      "title": "Perang Dingin di Halaman Belakang",
+      "path": "gemini/benda/140 Lumpur/lumpur_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.821851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_sabuk_pengaman.md",
+      "title": "Sabuk Lumpur Peraturan Tiga Belas",
+      "path": "gemini/benda/140 Lumpur/lumpur_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.822938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_sabun_cuci_tangan.md",
+      "title": "Lagu Sendu dari Dispenser Sabun",
+      "path": "gemini/benda/140 Lumpur/lumpur_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.822938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_salon_kecantikan.md",
+      "title": "Kulit Kinclong Berkat Lumpur Misterius",
+      "path": "gemini/benda/140 Lumpur/lumpur_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.823779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_saluran_got.md",
+      "title": "Lumpur Menggugat Logika Perkotaan",
+      "path": "gemini/benda/140 Lumpur/lumpur_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.824338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_saos_tomat.md",
+      "title": "Misteri Merah di Tengah Gundukan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.824338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_saripati.md",
+      "title": "Lumpur Bukan Sekedar Kotoran Biasa",
+      "path": "gemini/benda/140 Lumpur/lumpur_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.825340+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_scrabble.md",
+      "title": "Turnamen Alfabet Lumpur Tahunan",
+      "path": "gemini/benda/140 Lumpur/lumpur_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.825798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_script_otomatis.md",
+      "title": "Protokol Pembersihan Piksel Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.825798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_seafood.md",
+      "title": "Misteri Aroma Amis di Tanah Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.826800+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Musim Lumpur Atau Konsekuensi Lainnya",
+      "path": "gemini/benda/140 Lumpur/lumpur_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.826800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_sekolah_hewan_peliharaan.md",
+      "title": "Institut Lumpur Dan Perilaku Manja",
+      "path": "gemini/benda/140 Lumpur/lumpur_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.826800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_seledri.md",
+      "title": "Fenomena Vegetasi Lembek Cipariuk",
+      "path": "gemini/benda/140 Lumpur/lumpur_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.828148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_semir_sepatu.md",
+      "title": "Kilau Abadi Sepatu Pak Pos",
+      "path": "gemini/benda/140 Lumpur/lumpur_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.828148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_semprotan_serangga.md",
+      "title": "Keajaiban Lelehan Lembah Lanyah",
+      "path": "gemini/benda/140 Lumpur/lumpur_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.828148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_serbet_meja.md",
+      "title": "Elegi Endapan Dan Seni Melipat Kain",
+      "path": "gemini/benda/140 Lumpur/lumpur_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.829151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_serbuk_gergaji.md",
+      "title": "Bencana Berserat di Desa Becek",
+      "path": "gemini/benda/140 Lumpur/lumpur_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.829151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_seruling.md",
+      "title": "Nada Sumbang Lumpur Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.830508+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lumpur_servis_online_berbayar.md",
+      "title": "Keajaiban Koloid Berlangganan",
+      "path": "gemini/benda/140 Lumpur/lumpur_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.830508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_shower_gel.md",
+      "title": "Pergulatan Higienis Lumpur Urban",
+      "path": "gemini/benda/140 Lumpur/lumpur_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.830508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Lumpur Tanpa Tujuan Jelas",
+      "path": "gemini/benda/140 Lumpur/lumpur_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.831933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_sinar_matahari.md",
+      "title": "Opera Sabun Di Balik Genangan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.831933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_sistem_gacha.md",
+      "title": "Manifestasi Probabilitas Tanah Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.832935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_sistem_operasi_komputer.md",
+      "title": "Debug Lumpur Desa Sukaambles",
+      "path": "gemini/benda/140 Lumpur/lumpur_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.833420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_skuter.md",
+      "title": "Ekspedisi Lumpur Paling Tidak Penting",
+      "path": "gemini/benda/140 Lumpur/lumpur_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.833420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_slow_cooking.md",
+      "title": "Lumpur Legit Panci Lambat",
+      "path": "gemini/benda/140 Lumpur/lumpur_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.834422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_sol_sepatu.md",
+      "title": "Tapak Tak Lekang Oleh Zaman",
+      "path": "gemini/benda/140 Lumpur/lumpur_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.834422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_sop_ayam.md",
+      "title": "Keajaiban Kubangan Peraturan Empat Ratus Dua B",
+      "path": "gemini/benda/140 Lumpur/lumpur_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.835228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_spesimen_yang_diawetkan.md",
+      "title": "Petaka Bawah Tanah yang Licin",
+      "path": "gemini/benda/140 Lumpur/lumpur_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.835228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_spons_cuci_piring.md",
+      "title": "Misteri Kebersihan Ekstrem di Rawa Gelap",
+      "path": "gemini/benda/140 Lumpur/lumpur_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.836230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Pengendalian Kekentalan Internal",
+      "path": "gemini/benda/140 Lumpur/lumpur_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.836230+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Kiamat Kecil di Meja Tulis",
+      "path": "gemini/benda/140 Lumpur/lumpur_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.836230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_stasiun_kereta_api.md",
+      "title": "Episode Pelicin Relasi Antar Peron",
+      "path": "gemini/benda/140 Lumpur/lumpur_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.837590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_stiker_anak-anak.md",
+      "title": "Manual Navigasi Lumpur Berkilau",
+      "path": "gemini/benda/140 Lumpur/lumpur_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.837590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_stiker_di_medsos.md",
+      "title": "Protokol Lumpur Tak Terduga",
+      "path": "gemini/benda/140 Lumpur/lumpur_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.837590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_suara_pengumuman.md",
+      "title": "Insiden Pengendapan Partikel Karbon Organik",
+      "path": "gemini/benda/140 Lumpur/lumpur_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.838914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_superfood.md",
+      "title": "Nutrisi Terkini Langsung Dari Inti Bumi",
+      "path": "gemini/benda/140 Lumpur/lumpur_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.838914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_sushi_sashimi.md",
+      "title": "Mencari Ikan di Air Keruh",
+      "path": "gemini/benda/140 Lumpur/lumpur_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.839916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_t-rex.md",
+      "title": "Kekeliruan Kolosal Kolam Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.839916+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_taksi.md",
+      "title": "Lumpur Itu Relatif Rupanya",
+      "path": "gemini/benda/140 Lumpur/lumpur_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.839916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tali_jemuran.md",
+      "title": "Misteri Sendal Jepit Di Rawa Beku",
+      "path": "gemini/benda/140 Lumpur/lumpur_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.841248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tali_rafia.md",
+      "title": "Lumpur Mengikat Takdir Rafia",
+      "path": "gemini/benda/140 Lumpur/lumpur_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.841248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tali_tambang.md",
+      "title": "Lomba Tarik Menarik Serat Sintetis di Medan Lembek",
+      "path": "gemini/benda/140 Lumpur/lumpur_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.842251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tali_untuk_loncat_tali.md",
+      "title": "Fenomena Lumpur Berayun di Grimsburg",
+      "path": "gemini/benda/140 Lumpur/lumpur_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.842621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_taman_bermain.md",
+      "title": "Invasi Substrat Rekreasional di Taman Harmoni",
+      "path": "gemini/benda/140 Lumpur/lumpur_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.842621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_taman_kota.md",
+      "title": "Taman Lumpur Yang Sedikit Terlalu Antusias",
+      "path": "gemini/benda/140 Lumpur/lumpur_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.843622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_taman_safari.md",
+      "title": "Petualangan Substrat Coklat Lengket",
+      "path": "gemini/benda/140 Lumpur/lumpur_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.844993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tanda_seru.md",
+      "title": "Manual Lumpur Untuk Pemula Birokrasi",
+      "path": "gemini/benda/140 Lumpur/lumpur_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.846107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tanda_tanya.md",
+      "title": "Alun-Alun yang Terlalu Banyak Bertanya",
+      "path": "gemini/benda/140 Lumpur/lumpur_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.847107+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_tanduk_rusa.md",
+      "title": "Lembah Pusaka Yang Agak Becek",
+      "path": "gemini/benda/140 Lumpur/lumpur_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.848110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_taplak_meja.md",
+      "title": "Kegemilangan Tekstil di Tengah Kubangan",
+      "path": "gemini/benda/140 Lumpur/lumpur_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.848110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_teko_minuman.md",
+      "title": "Misteri Endapan Poci Abadi",
+      "path": "gemini/benda/140 Lumpur/lumpur_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.849521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_telenan_(alas_memotong).md",
+      "title": "Operasi Telenan Di Medan Berlumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.850529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_telepon_umum_jadul.md",
+      "title": "Telepon Umum Mengatasi Masalah Lumpur Tentu Saja",
+      "path": "gemini/benda/140 Lumpur/lumpur_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.850529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_teleskop.md",
+      "title": "Pandangan Jauh di Kubangan Dekat",
+      "path": "gemini/benda/140 Lumpur/lumpur_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.851529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tenaga_surya.md",
+      "title": "Terang yang Datang dari Kegelapan Lumpur",
+      "path": "gemini/benda/140 Lumpur/lumpur_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.851529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tepung_tapioka.md",
+      "title": "Fenomena Aci di Tepian Sungai Keruh",
+      "path": "gemini/benda/140 Lumpur/lumpur_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.851529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_tepung_terigu.md",
+      "title": "Prosedur Penanganan Materi Adonan Geologis",
+      "path": "gemini/benda/140 Lumpur/lumpur_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.852964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_termometer.md",
+      "title": "Temperatur Lumpur Bukan Urusan Sepele",
+      "path": "gemini/benda/140 Lumpur/lumpur_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.852964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_termos.md",
+      "title": "Prosedur Operasional Standar Cairan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.852964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_terowongan.md",
+      "title": "Insiden Fermentasi Subteranian",
+      "path": "gemini/benda/140 Lumpur/lumpur_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.854338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_terumbu_karang.md",
+      "title": "Misteri Terumbu Terakota",
+      "path": "gemini/benda/140 Lumpur/lumpur_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.854338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tikar_anyaman.md",
+      "title": "Kronik Lengket Desa Suka Sopan",
+      "path": "gemini/benda/140 Lumpur/lumpur_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.854338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tiket_konser.md",
+      "title": "Tiket Berlumpur Menuju Kebisingan",
+      "path": "gemini/benda/140 Lumpur/lumpur_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.855341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_timbangan_badan.md",
+      "title": "Neraka Timbangan dan Berkah Lumpur Pak Bronto",
+      "path": "gemini/benda/140 Lumpur/lumpur_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.855341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tirai_jendela.md",
+      "title": "Tragedi Kain Gorden dan Lumpur yang Terlalu Antusias",
+      "path": "gemini/benda/140 Lumpur/lumpur_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.856694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_tisu_toilet.md",
+      "title": "Drama Lumpur Dan Kertas Pembersih",
+      "path": "gemini/benda/140 Lumpur/lumpur_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.857230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_topi_fedora.md",
+      "title": "Topi Yang Terlalu Menyerap",
+      "path": "gemini/benda/140 Lumpur/lumpur_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.857827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_topi_timah.md",
+      "title": "Kepala Kaleng Diatas Kubangan Keruh",
+      "path": "gemini/benda/140 Lumpur/lumpur_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.857827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_tornado.md",
+      "title": "Balada Belut di Pusaran Cokelat",
+      "path": "gemini/benda/140 Lumpur/lumpur_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.858829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_travel_murah.md",
+      "title": "Tiket Promo ke Inti Keputusasaan",
+      "path": "gemini/benda/140 Lumpur/lumpur_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.858829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_uang_mainan.md",
+      "title": "Pasar Gelap Cebokan Bumi",
+      "path": "gemini/benda/140 Lumpur/lumpur_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.858829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ubin_lantai.md",
+      "title": "Kilap Abadi Noda Bandel",
+      "path": "gemini/benda/140 Lumpur/lumpur_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.860285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ukuran_spasi.md",
+      "title": "Tentang Lumpur Dan Ketidakserasian Spasi",
+      "path": "gemini/benda/140 Lumpur/lumpur_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.860285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_ulat_bulu.md",
+      "title": "Manual Prosedur Pengendalian Fauna Merayap",
+      "path": "gemini/benda/140 Lumpur/lumpur_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.861431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_visual_novel.md",
+      "title": "Kisah Asmara Sepetak Endapan Basah",
+      "path": "gemini/benda/140 Lumpur/lumpur_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.861958+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_wahana_rumah_hantu.md",
+      "title": "Fenomena Lumpur Spektral",
+      "path": "gemini/benda/140 Lumpur/lumpur_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.861958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_wajan_penggorengan.md",
+      "title": "Konspirasi Kubangan Belakang Rumah",
+      "path": "gemini/benda/140 Lumpur/lumpur_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.861958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumpur_waterpark.md",
+      "title": "Bencana Manis di Kolam Ombak Laguna",
+      "path": "gemini/benda/140 Lumpur/lumpur_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.863168+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumpur_writer_s_block.md",
+      "title": "Inspirasi Yang Agak Becek",
+      "path": "gemini/benda/140 Lumpur/lumpur_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.863909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumpur_zat_besi.md",
+      "title": "Geliat Karatan di Bawah Lapisan Coklat",
+      "path": "gemini/benda/140 Lumpur/lumpur_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.863909+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 393,
+  "readingTimeMinutes": 2024,
+  "totalFileCount": 393,
+  "totalReadingTimeMinutes": 2024,
+  "lastUpdated": "2025-05-09T03:33:44.304637+00:00"
+}

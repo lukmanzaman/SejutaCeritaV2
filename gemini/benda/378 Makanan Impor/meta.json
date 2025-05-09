@@ -1,0 +1,2840 @@
+{
+  "name": "378 Makanan Impor",
+  "path": "gemini/benda/378 Makanan Impor",
+  "files": [
+    {
+      "name": "makanan_impor_CSS_di_html.md",
+      "title": "Keju Meluber dan Kode Kusut",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.321977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_DLC_(Downloadable_Content).md",
+      "title": "Revolusi Rasa yang Bisa Diunduh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.321977+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "makanan_impor_GPU_terbaru.md",
+      "title": "Keju Edam Dan Prosesor Grafis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.323247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_Highlighter_warna-warni.md",
+      "title": "Kromatik Kudapan Kosmik",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.323247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_Mesin_Babbage.md",
+      "title": "Logika Uap di Lorong Makanan Beku",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.324249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_TV_hitam_putih.md",
+      "title": "Harmoni Monokrom Roti Panggang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.324249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_abakus_sempoa.md",
+      "title": "Perhitungan Kuliner Para Pedagang Kelontong Antik",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.324249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_abominable_snowman.md",
+      "title": "Fenomena Feromon Feta Fiktif",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.325249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_acara_17_agustusan.md",
+      "title": "Merdeka Dengan Keju Swiss Atau Mati",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.325249+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_acara_sains_populer_di_tv.md",
+      "title": "Keju Kuantum dan Kepanikan Kosmis Lokal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.326507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_acara_tv_jadul.md",
+      "title": "Aroma Normandia di Gang Sempit",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.326507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_adonan_semen.md",
+      "title": "Keajaiban Kuliner Abu Abu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.327359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_alat_dapur.md",
+      "title": "Prahara Pengolah Partikel Pangan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.327359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_alat_kantor.md",
+      "title": "Operasi Penghapus Konsep Truffle Hitam",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.327359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_alat_medis.md",
+      "title": "Insiden Ravioli Digital",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.328360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_alat_olahraga.md",
+      "title": "Saga Salmon Asap dan Sepeda Statis Swedia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.329618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_alat_pembuka_botol.md",
+      "title": "Ketika Acar Menolak Dibuka",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.329618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_alat_pembuka_kaleng.md",
+      "title": "Saga Kaleng Sarden Segi Delapan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.330696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_alat_peraga.md",
+      "title": "Kegemparan Anatomis Akibat Ikan Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.330696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_alat_sekolah.md",
+      "title": "Misteri Pelunakan Alat Tulis Nasional",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.331618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_amuba.md",
+      "title": "Gumpalan Menggeliat di Atas Foie Gras",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.331618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_anak_magang.md",
+      "title": "Operasi Keju Biru Langit Swedia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.332620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_angka_keberuntungan.md",
+      "title": "Angka Ganjil di Bagian Kargo Makanan Beku",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.332620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_angka_sial.md",
+      "title": "Kisah Keju Cheddar dan Angka Pembawa Petaka",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.332620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_antrian_panjang.md",
+      "title": "Opera Sabar Para Pemburu Stempel Kelayakan Impor",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.333955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_api_unggun.md",
+      "title": "Sosis Antarplanet dan Sengkarut Kayu Bakar Basah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.333955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_apokalips_zombie.md",
+      "title": "Gudeg Basi Mengguncang Peradaban",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.333955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_aromaterapi.md",
+      "title": "Operasi Pengharum Biskuit Internasional",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.335255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_asap_tebal.md",
+      "title": "Aroma Birokrasi Keju Bintang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.335255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_aspirin.md",
+      "title": "Kapsul Kepalabatu dan Kaviar Kadaluwarsa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.336257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_atap_genteng.md",
+      "title": "Operasi Genteng Artichoke Tuscany",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.336635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_baca_pidato.md",
+      "title": "Ode Untuk Keju Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.336635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bahasa_hewan.md",
+      "title": "Operasi Lidah Berduri",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.337636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_bahasa_non-verbal.md",
+      "title": "Pesan Pakai Kedipan Mata Saja",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.337636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_baju_selam.md",
+      "title": "Santapan Selam Sang Penikmat Keju Bekicot",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.337636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_baking_soda.md",
+      "title": "Konspirasi Natrium di Meja Makan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.338963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_balai_kota.md",
+      "title": "Operasi Pencairan Durian Beku Utara",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.338963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_balapan_karung.md",
+      "title": "Perlombaan Karung Demi Keju Prancis Kadaluwarsa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.339965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_balon_udara_mainan.md",
+      "title": "Insiden Keju Berlubang dan Wahana Terbang Mini",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.339965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_bambu.md",
+      "title": "Bambu Penyelamat Nafsu Makan Mikro",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.340788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_bandara.md",
+      "title": "Misteri Keju Yang Melolong",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.340788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bantal_leher.md",
+      "title": "Saga Bantal Beraroma Islandia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.341789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_barang_KW_imitasi.md",
+      "title": "Operasi Keaslian Keju Edam",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.341789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_barang_dari_kayu.md",
+      "title": "Keju Biru dan Konspirasi Papan Kayu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.341789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_baterai.md",
+      "title": "Paspor Rasa di Kantong Celana",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.343194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_batu_karang.md",
+      "title": "Keributan Koral di Piring Makan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.343194+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_bayam.md",
+      "title": "Bayam Itu Berdendang Lirih",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.344196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_belajar_sistem_flashcard.md",
+      "title": "Katalog Kelezatan Karton",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.344196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_bengkel_servis_perbaikan.md",
+      "title": "Bengkel Rasa Bintang Lima",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.344196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_benih.md",
+      "title": "Regulasi Artichoke dan Konspirasi Kecambah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.345573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_beton.md",
+      "title": "Fondasi Keju Di Atas Reruntuhan Roti Kering",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.345573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bintang_laut.md",
+      "title": "Riwayat Binatang Laut Kelas Bisnis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.345573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bis_kota.md",
+      "title": "Operasi Keju Rahasia di Rute Empat Puluh Dua",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.346992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_blender_dapur.md",
+      "title": "Manual Membuat Bencana Ungu Skala Dapur",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.346992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bola_kristal.md",
+      "title": "Regulasi Santapan Surgawi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.346992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bonsai.md",
+      "title": "Penyelarasan Citarasa Pohon Kerdil",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.347995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bor_tanah.md",
+      "title": "Operasi Perforasi Gastronomi Suburbia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.347995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_botol_susu_bayi.md",
+      "title": "Susu Mahal Botol Aneh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.349314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_brownies_coklat.md",
+      "title": "Prosedur Impor Cokelat Tingkat Kabupaten",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.349314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_buah_apukat.md",
+      "title": "Misteri Alpukat Kargo Klandestin",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.350160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_bubur_(konteks__makanan).md",
+      "title": "Dekrit Konsistensi Kongee Global",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.350160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_buket_bunga.md",
+      "title": "Aromaterapi Keju dan Dilema Krisan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.351162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_buku_pelajaran_bahasa_inggris.md",
+      "title": "Aroma Asing dan Dialog Masa Lampau",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.351162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_buku_tahunan.md",
+      "title": "Keju Biru Dan Kenangan Kelabu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.351162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_buku_teka-teki_silang.md",
+      "title": "Keju Berbisik dan Teka Teki Yang Terlalu Hening",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.352466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_buku_tulis.md",
+      "title": "Krisis Kertas dan Komoditas Kaki",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.352466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bumper_cars.md",
+      "title": "Tabrakan Rasa Di Gudang Pelabuhan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.353468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_bunga_bangkai.md",
+      "title": "Keju Kaus Kaki Melawan Aroma Kiamat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.353929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bunga_matahari.md",
+      "title": "Kargo Kembang Matahari yang Terlalu Wangi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.353929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_bungkus_dari_daun_pisang.md",
+      "title": "Globalisasi Aroma Tropis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.354931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_burung_dodo.md",
+      "title": "Manifesto Kargo Bulu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.354931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_cacing_tanah.md",
+      "title": "Invasi Gelinyir di Piring Mungil",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.355931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_cahaya_bulan.md",
+      "title": "Pelabuhan Malam Ikan Berdengung",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.355931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_cara_baru_pengawetan_makanan.md",
+      "title": "Keajaiban Keju Beku Abadi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.357159+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_cat_air.md",
+      "title": "Keju Ambigu dan Palet Paradoks",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.357159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_caviar.md",
+      "title": "Petualangan Telur Ikan yang Terlalu Mewah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.358418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_cawan_mangkok.md",
+      "title": "Kudapan Global dan Teka Teki Porselen",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.358418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_celengan.md",
+      "title": "Takdir Bau Sebuah Celengan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.359420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_cengkeh.md",
+      "title": "Petualangan Aroma Yang Melampaui Nalar",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.359420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_centaur.md",
+      "title": "Empat Kaki Empat Keju",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.359420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_cerita_versi_revisionis.md",
+      "title": "Lingkaran Adonan Perisai Kuno",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.360738+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_cheat_game.md",
+      "title": "Manual Pengoperasian Perut Kosong dan Piksel Berlebih",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.360738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_cosplay.md",
+      "title": "Perjuangan Epik Mendapatkan Camilan Antarplanet",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.361741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Keripik Pengubah Realitas",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.362243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_dasar_palung_mariana.md",
+      "title": "Santapan Tekanan Tinggi Paling Dicari",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.362243+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_impor_daun_kering.md",
+      "title": "Kudapan Krispi Dari Kerajaan Kemarin Sore",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.363245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_debu.md",
+      "title": "Serbuk Status",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.363245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_deja_vu.md",
+      "title": "Keju Moose dan Memori Kemarin Sore",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.364085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_dendeng.md",
+      "title": "Saga Dendeng Transkontinental yang Rumit",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.364085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_di_atas_meja_makan.md",
+      "title": "Gastronomi Glasial Greenland",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.365087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_diet_keto.md",
+      "title": "Saga Lemak Lintas Benua",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.365087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_dispenser.md",
+      "title": "Hidrasi Berbasis Moralitas Impor",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.365087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_dodecahedron.md",
+      "title": "Geometri Perut Buncit di Dermaga Tiga",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.366361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_dramatic_entrance.md",
+      "title": "Insiden Aroma Internasional Tingkat Empat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.366361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_dramatic_exit.md",
+      "title": "Saga Keju Asing dan Evakuasi Prematur",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.367364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_dungeon_gelap.md",
+      "title": "Misteri Moluska Dalam Ruang Bawah Tanah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.367741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Keju Biru Petunjuk Semesta",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.367741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_efek_placebo.md",
+      "title": "Fenomena Buah Beri dari Langit Ketujuh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.368699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_ekspresi_wajah.md",
+      "title": "Keju Biru dan Misteri Kedutan Pipi Kiri",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.368699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_emas_sepuhan.md",
+      "title": "Rahasia Kuning di Dalam Kaleng Sardin",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.369701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_emoji_dan_atau_emoticon.md",
+      "title": "Operasi Gurita Emotikon Gorgonzola",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.369701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_ending_alternatif.md",
+      "title": "Keju Pembawa Kiamat Atau Sekadar Bau",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.369701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_font_pairing.md",
+      "title": "Fontastropi Keju Pelabuhan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.371113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_food_court.md",
+      "title": "Kelezatan Birokrasi Global di Lantai Empat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.371543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_foto_orang_penting_di_dinding.md",
+      "title": "Aroma Konspirasi Keju Swedia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.371543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_fotokopi.md",
+      "title": "Mesin Salin Selera Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.372545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_gado-gado.md",
+      "title": "Perkara Legum Lintas Benua",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.372940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_game_RPG.md",
+      "title": "Santapan Statis Sang Penyelidik Piksel",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.372940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_game_bajakan.md",
+      "title": "Operasi Keju Galacticus",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.373942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_game_open_world.md",
+      "title": "Perburuan Piksel Rasa Acar di Dunia Nyata",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.373942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_ganggang.md",
+      "title": "Misteri Ganggang Biru Langit Ibukota",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.373942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_gantungan_baju.md",
+      "title": "Keju Prasejarah dan Dilema Laundromat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.375294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_garansi.md",
+      "title": "Riwayat Garansi Keripik Lumut yang Sedikit Membengkokkan Waktu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.375294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_gaya_dramatis.md",
+      "title": "Keagungan Sebutir Zaitun Kalamata",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.375294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_gayung_air.md",
+      "title": "Perang Dingin Keju dan Gayung Merah Jambu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.376728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_genangan.md",
+      "title": "Tragedi Lelehan Keju dan Kubangan Berkepribadian",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.377172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_gergaji.md",
+      "title": "Panduan Membuka Keju Tanpa Merusak Reputasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.377808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_gorong-gorong_kota.md",
+      "title": "Kejutan Biru di Bawah Aspal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.377808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_grafika_komputer.md",
+      "title": "Render Rasa Resah Rendang Digital",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.377808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_gramafon.md",
+      "title": "Orkestra Keju Berjamur di Ruang Tamu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.379299+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_impor_green_energy.md",
+      "title": "Energi Biru Kota Hijau",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.379299+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_impor_gula_pasir.md",
+      "title": "Insiden Pencicipan Internasional",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.379299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_gulai_kambing.md",
+      "title": "Aroma Birokrasi Berkuah Santan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.380764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_gurita.md",
+      "title": "Saga Tentakel Rasa Kopi Pagi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.380764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_hadiah_promo.md",
+      "title": "Kudapan Planet Asing Edisi Terbatas",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.381765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_halloween.md",
+      "title": "Malam Permen Aneh dan Tetangga Vampir",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.382119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_handuk_mandi.md",
+      "title": "Handukku Kasar Keju Mereka Lancar",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.382119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_happily_ever_after.md",
+      "title": "Kebahagiaan Kalengan dari Benua Seberang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.383121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_hiasan_dinding.md",
+      "title": "Seni Dinding Rasa Keju",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.383508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_hidroponik.md",
+      "title": "Invasi Sayuran Impor dan Kegagalan Spektakuler Sistem Tanam Mandiri",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.383508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_higienitas.md",
+      "title": "Perkara Serpihan Roti Lintas Benua",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.384511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_hitungan_1+1=2.md",
+      "title": "Logika Lancar Jual Murah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.384511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_idle_game.md",
+      "title": "Manual Pengelolaan Acar Lituania",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.384511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_igloo.md",
+      "title": "Sensasi Beku Rasa Miliaran",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.385908+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_ikan_bandeng.md",
+      "title": "Insiden Bandeng Berstandar Internasional",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.385908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_ikan_kepala.md",
+      "title": "Kepala Ikan Yang Mengguncang Birokrasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.386909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_ikan_sidat.md",
+      "title": "Prosedur Operasional Standar Spesies Licin",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.386909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_ilalang_(alang-alang).md",
+      "title": "Hikayat Gulma Berharga Triliunan Rupiah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.387677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_info_genetik_DNA.md",
+      "title": "Asal Usul Keju Parmesan yang Diragukan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.387677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_interpretive_dance.md",
+      "title": "Balada Keju Alpen dan Pirouette Pelabuhan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.388679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Gudang Pangan Antah Berantah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.388679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_irigasi.md",
+      "title": "Saluran Fondue Menuju Swasembada",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.388679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jadwal_mendadak.md",
+      "title": "Misteri Paket Berduri Dari Kutub Dingin",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.390079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_jagung.md",
+      "title": "Ketika Jagung Mengguncang Protokol Internasional",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.390079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jahe.md",
+      "title": "Ketika Rempah Bertingkah Aneh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.391164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jaket.md",
+      "title": "Sebuah Insiden Mengenai Produk Pangan Nordik dan Pakaian Luar Berwarna Pasir",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.391164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jaket_hujan.md",
+      "title": "Saga Kelembapan Keju dan Garmen Anti Air",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.391164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jamu_tradisional.md",
+      "title": "Aroma Persilangan Antarbenua yang Meresahkan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.392652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jamur_truffle.md",
+      "title": "Aroma Kemewahan Setengah Matang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.392652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_jaring_laba-laba.md",
+      "title": "Kudapan Dunia Lain dan Benang Halus di Sudut",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.393855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_jaring_nelayan.md",
+      "title": "Misteri Kudapan Apung di Muara Angin",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.393855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jaringan_server.md",
+      "title": "Algoritma Aroma dan Angka",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.395018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jebakan_perangkap.md",
+      "title": "Perkara Kudapan Asing dan Formulir Terlupakan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.395018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_jepit_rambut.md",
+      "title": "Aksesori Pelik Pengharum Ruangan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.395018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jepitan_baju.md",
+      "title": "Tragedi Keju Biru dan Konspirasi Jemuran",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.396359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jimat_keberuntungan.md",
+      "title": "Batu Akik Aroma Fermentasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.396359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_jump_scare.md",
+      "title": "Keju Swiss Melolong di Malam Hari",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.396359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kaca_pembesar.md",
+      "title": "Inspeksi Optik Jamur Mars",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.397361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_kafein.md",
+      "title": "Misteri Makarel Asin Pagi Hari",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.397361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kain_lap.md",
+      "title": "Perburuan Buah Beri Beku dan Lap Penyerap Segalanya",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.398659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kaktus.md",
+      "title": "Tanaman Berduri dan Keju Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.398659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kaldu.md",
+      "title": "Kaldu Pembawa Pencerahan Atau Sekadar Mahal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.398659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kalender_meja.md",
+      "title": "Kalender Kosmik dan Keju Kurang Ajar",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.400080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kalkun.md",
+      "title": "Operasi Unggas Transkontinental",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.400080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kamera_pinhole.md",
+      "title": "Lubang Jarum di Keju Semesta",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.401242+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kamera_polaroid.md",
+      "title": "Misteri Lumut Bulan dan Lensa Kebenaran Alternatif",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.401242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kaos_sablon.md",
+      "title": "Kaos Oblong Rasa Keju Biru",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.402245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_kapak_batu.md",
+      "title": "Artefak Pencernaan Prasejarah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.402245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kapsul_obat.md",
+      "title": "Misteri Pil Keju dari Pegunungan Aneh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.402245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kapur.md",
+      "title": "Kapur Prancis Bukan Keju Biasa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.403689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kapur_barus_(camphor).md",
+      "title": "Aroma Internasional yang Meresahkan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.403689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_karaoke.md",
+      "title": "Keju Bernyanyi di Lorong Gelap",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.404732+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_impor_karat_logam.md",
+      "title": "Ancaman Oranye di Gang Melati",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.404732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_karet_gelang.md",
+      "title": "Elastisitas Takdir Birokratik",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.405936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_karnaval.md",
+      "title": "Aroma Asing Penghenti Dunia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.405936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_kartu_koleksi.md",
+      "title": "Keju Biru Pertanda Kiamat Kardus",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.407242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kartu_kredit.md",
+      "title": "Tarif Keju Biru dari Sisi Gelap Bulan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.407242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kartu_remi.md",
+      "title": "Manual Bertahan Hidup di Lelang Absurd",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.409913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_karung_goni.md",
+      "title": "Kudeta Lubang Keju di Gudang Goni",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.410591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kastil_kuno.md",
+      "title": "Derita Gastronomi Bangsawan Sengsara",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.410591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kata-kata_motivasi.md",
+      "title": "Keju Edam dan Pencarian Makna Hidup",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.411613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_kayu_bakar.md",
+      "title": "Misteri Kehangatan Rasa Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.411613+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_keamanan_siber.md",
+      "title": "Keju Swiss Diretas Hingga Bolong",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.412569+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kecap_manis.md",
+      "title": "Perang Manis Pahit di Lorong Sembilan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.412569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kecepatan_download.md",
+      "title": "Konspirasi Kilobit dan Lemak Angsa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.413571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kembang_api.md",
+      "title": "Ledakan Keju di Festival Terasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.413571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kemenyan.md",
+      "title": "Aroma Ambigu Sebuah Bisnis Global",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.413571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kenaikan_gaji.md",
+      "title": "Gaji Naik Seujung Kuku Asparagus",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.414969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kenaikan_pangkat.md",
+      "title": "Keju Swiss Mengguncang Karir Bambang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.414969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kepadatan_penduduk.md",
+      "title": "Ruang Gerak dan Keju Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.416148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kepunahan_dinosaurus.md",
+      "title": "Santapan Akhir Zaman Kadal Raksasa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.417311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_keramik_antik.md",
+      "title": "Keseimbangan Glasir dan Gorgonzola",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.417311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kerang_mutiara.md",
+      "title": "Kerang Mewah dan Birokrasi Lapar",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.418325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kerja_part_time.md",
+      "title": "Ketika Keju Memutuskan Curhat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.418325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kertas_kado.md",
+      "title": "Misteri Bungkus Kado Rasa Puding Prem",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.419333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kertas_karbon.md",
+      "title": "Aroma Birokrasi Saus Tiram",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.419333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_klub_debat.md",
+      "title": "Argumen Paling Bau Sepanjang Sejarah Debat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.420366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kolam_hias.md",
+      "title": "Misteri Koi Kaviaar Pak Suryo",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.420366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kolam_renang.md",
+      "title": "Renang Gaya Bebas Beraroma Keju Finlandia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.420366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_kolong_tempat_tidur.md",
+      "title": "Misteri Fermentasi Sub-Ranjang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.421414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_komik_jepang_(manga).md",
+      "title": "Petualangan Epik Pencarian Saus Wasabi Autentik",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.421414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kompor.md",
+      "title": "Operasi Siput Termonuklir",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.422440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_koper.md",
+      "title": "Perihal Koper Keju dan Konspirasi Bandara",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.422440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kota_pintar_(smart_city).md",
+      "title": "Krisis Kroisan Kubistis Kota Canggih",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.423466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kuda_nil.md",
+      "title": "Kudapan Kuda Nil Kelas Kakap",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.423466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kue_mochi.md",
+      "title": "Kelembutan Global di Ujung Jari",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.424500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_kunci_inggris.md",
+      "title": "Alat Makan Berstandar Industri Berat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.424500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kupon_diskon.md",
+      "title": "Perburuan Keju Aroma Debu Kosmik",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.424500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_kursi_beroda.md",
+      "title": "Roda Keju dan Konspirasi Acar Polandia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.425588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_kursi_goyang.md",
+      "title": "Balada Biskuit Bintang dan Kursi Berderit",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.425588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_label_harga.md",
+      "title": "Insiden Kecap Asin Seharga Ginjal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.426615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lada_hitam.md",
+      "title": "Drama Pepercorman Di Pelabuhan Perdana",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.426615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lagu_anak-anak.md",
+      "title": "Keju Berhantu dan Cicak Disko",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.427642+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_lagu_jadul.md",
+      "title": "Balada Keju dan Frekuensi Terlupakan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.427642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lagu_pengantar_tidur.md",
+      "title": "Keju Swiss dan Simfoni Kantuk yang Keliru",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.428660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lampion.md",
+      "title": "Lampion Pembawa Keju Biru",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.428660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lampu_petromax.md",
+      "title": "Ledakan Kecil Bernuansa Plankton",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.429684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lampu_tidur.md",
+      "title": "Keju Biru Pemancar Mimpi Buruk",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.429684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_latihan_kebugaran.md",
+      "title": "Transformasi Tubuh Total Atau Sekadar Tersandung Kabel",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.429684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_layout_dark_mode.md",
+      "title": "Manifesto Mentega Asin Prancis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.430711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lemak_nabati.md",
+      "title": "Lemak Himalaya Yang Menggemparkan Dunia Persilatan Dapur",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.430711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lemari_laci.md",
+      "title": "Misteri Meubel Beraroma Susu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.431737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lilin_ulang_tahun.md",
+      "title": "Keju Bernyanyi Dari Tanah Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.431737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_loket.md",
+      "title": "Keju Dari Negeri Antah Berantah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.432770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_lumpur.md",
+      "title": "Delikatesi Tanah Basah Kota Metropolitan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.432770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mahkota.md",
+      "title": "Huru Hara Keju Berdaulat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.433797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_majalah_fesyen.md",
+      "title": "Keju Biru Kosmik dan Kemelut Kaus Kaki",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.433797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_makanan_beku.md",
+      "title": "Misteri Kroket Beku Internasional",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.434810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_makanan_mentah.md",
+      "title": "Sesuatu yang Ganjil dari Kargo Udara",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.434810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_manisan.md",
+      "title": "Gula-Gula Global Gegerkan Gang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.434810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_map_folder.md",
+      "title": "Kronik Folder Merah Muda dan Keju Belanda yang Meresahkan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.436291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_marmer.md",
+      "title": "Bongkahan Beku Bernuansa Bumi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.436291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_masker_wajah.md",
+      "title": "Petaka Keju Biru dan Lumpur Suci",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.437293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_maskot_hewan.md",
+      "title": "Misteri Air Mata Beku Sang Beruang Kutub",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.437293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mata_kucing.md",
+      "title": "Saga Pencarian Sarden Salju Siberia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.438189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_medali.md",
+      "title": "Aroma Ambisi Dan Ambiguitas Amoniak",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.438189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_medusa.md",
+      "title": "Acar Pengubah Nasib Birokrat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.439191+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_meja_bundar_ksatria.md",
+      "title": "Ksatria Mencicip Keganjilan Global",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.439191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_menanam_padi.md",
+      "title": "Saga Spageti Sawah Sukamundur",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.439191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mengukus_(steaming).md",
+      "title": "Panduan Esoteris Mengolah Angin Pegunungan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.440561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mentega.md",
+      "title": "Perburuan Olesan Emas yang Lenyap",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.440561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mercusuar.md",
+      "title": "Opera Sabun di Puncak Batu Karang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.442010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_meriam.md",
+      "title": "Ledakan Rasa Lintas Provinsi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.442672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mesin_diesel.md",
+      "title": "Opera Sabotase Keju dan Deru Mesin",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.442672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mesin_jet.md",
+      "title": "Ambisi Aerodinamis Keju Cheddar",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.443705+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_mesin_tik.md",
+      "title": "Manual Santapan Mekanis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.443705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mesin_uap.md",
+      "title": "Keju Prancis dan Uap Panas Berlebih",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.444735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_meteor_jatuh.md",
+      "title": "Traktat Keju dan Kerikil Angkasa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.445774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_metode_modern_pesugihan_instan.md",
+      "title": "Keju Swiss untuk Dewi Kekayaan Lokal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.445774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mikrotransaksi.md",
+      "title": "Aroma Premium Dengan Biaya Tambahan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.445774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_minuman_kaleng.md",
+      "title": "Warung Global Atau Sekadar Global Warung",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.446802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_minyak_goreng.md",
+      "title": "Operasi Penggorengan Global Skala Kelurahan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.446802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_mixer_kue.md",
+      "title": "Revolusi Dapur yang Sedikit Terlambat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.447830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_monopoli.md",
+      "title": "Geger Kudapan Keriput Belgia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.447830+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_monumen.md",
+      "title": "Patung Hamster Abu Abu Aspal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.448857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_museum.md",
+      "title": "Kelezatan Fosil di Balik Etalase Kaca",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.448857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_nail_art.md",
+      "title": "Kecantikan Kutikula Keju Camembert",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.449892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_nama_produk.md",
+      "title": "Manual Pengoperasian Biskuit Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.449892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_neanderthal.md",
+      "title": "Spesies Baru Di Bagian Pendingin",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.450918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_night_market.md",
+      "title": "Keripik Kentang Dari Negeri Antah Berantah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.450918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_nitrogen_cair.md",
+      "title": "Misteri Kudapan Kutub dan Aroma Asing di Garasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.450918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_nonton_maraton_(binge_watching).md",
+      "title": "Kejuaraan Menatap Layar Hingga Pagi Buta",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.451968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_oksigen.md",
+      "title": "Aroma Feta dan Fatamorgana Pernapasan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.451968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_oli_mesin.md",
+      "title": "Sensasi Pelumas Lidah Paling Hakiki",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.452995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_oven_(utk_makanan).md",
+      "title": "Bencana Beku Berlabel Aneh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.452995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_pabrik.md",
+      "title": "Protokol Pengemasan Artichoke Andromeda",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.454030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pameran_budaya.md",
+      "title": "Aroma Autentik Atau Alarm Asap",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.454030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_pandangan_alternatif.md",
+      "title": "Ketika Keju Biru Berbisik Bahasa Purba",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.455058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_panel_kontrol.md",
+      "title": "Operasi Keju Emosional Nusantara",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.455058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_papan_tulis.md",
+      "title": "Prosedur Kekerangan dan Kapur Kebingungan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.456085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_paradoks.md",
+      "title": "Paspor Keju dan Dilema Alpukat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.457160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_partikel_subatomik.md",
+      "title": "Partikel Pengecap Global",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.458189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pasar_ternak.md",
+      "title": "Sapi Suka Keju di Pasar Rebo Wage",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.458189+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_pasir_hisap.md",
+      "title": "Insiden Keju Apung dan Lumpur Bergerak",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.459216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_patung_manusia_salju.md",
+      "title": "Operasi Beku Keju Edelweiss",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.460126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Keju Biru Langka",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.460126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_payung.md",
+      "title": "Keju Biru dan Badai yang Terlalu Sopan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.461162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pejabat_penting.md",
+      "title": "Kepanikan Keju Aroma Angkasa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.462182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pelapisan_krom.md",
+      "title": "Insiden Logam di Piring Porselen",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.462182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pelet_makanan_ternak.md",
+      "title": "Ketika Sapi Mengunyah Kaviar",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.463209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Lobak Polandia di Lumbung Padi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.463209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pemotong_kuku.md",
+      "title": "Nasib Naas Penganut Kuku Presisi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.463209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_penanda_buku.md",
+      "title": "Regulasi Rasa Kudapan Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.464237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_penghapus_karet.md",
+      "title": "Regulasi Penghapus Rasa Keju",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.464237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_penghapus_papan_tulis.md",
+      "title": "Misteri Keju Apung dan Debu Kapur Ajaib",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.465263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_penimbunan_(hoarding_disorder).md",
+      "title": "Biskuit Liechtenstein Penunjuk Arah Cokelat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.465263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_penjilidan.md",
+      "title": "Perkara Lubang dan Lakban Departemen Pangan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.466311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_penyeberangan_jalan.md",
+      "title": "Manuver Herring di Persimpangan Mustahil",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.466311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_percetakan.md",
+      "title": "Manual Mencerna Keju Biru Cetakan Stensil",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.467346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pergerakan_saham.md",
+      "title": "Bursa Efek Perut Buncit",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.467346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_perhiasan_imitasi.md",
+      "title": "Kegemparan Kaviar Palsu dan Kalung Kwaci",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.468497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_permainan_bekel.md",
+      "title": "Insiden Zaitun Melambung Tinggi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.468497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_permainan_roguelike.md",
+      "title": "Keju Biru Penentu Nasib Acak",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.469499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_permainan_tebak_kata.md",
+      "title": "Hijau Oranye dan Teka Teki Birokrasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.469499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_persediaan.md",
+      "title": "Operasi Tongkol Asin Norwegia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.469499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_piala_kemenangan.md",
+      "title": "Trofi Aroma Kaki Bersejarah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.470859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Profesor Alistair dan Spektrum Emosi Cair",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.470859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pintu_keluar.md",
+      "title": "Insiden Keju Biru dan Pintu Keluar Tujuh Gamma",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.471861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_pipa_pvc.md",
+      "title": "Fenomena Pipa Penentu Rasa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.472397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_pipa_rokok.md",
+      "title": "Insiden Jamur dan Asap Bertanya",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.472397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_piramid.md",
+      "title": "Kemakmuran Beraroma Keju Biru",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.473459+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_plat_nomer_kendaraan.md",
+      "title": "Kode Ganjil Acar Bit Lithuania",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.473459+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_plot_twist.md",
+      "title": "Kudapan Global Penyebab Kekacauan Lokal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.474531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_pohon_sakura.md",
+      "title": "Prosedur Operasional Standar Putik Merona",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.474531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pompa_vakum.md",
+      "title": "Keju Normandia dan Nihilisme Udara Lokal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.474531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_popcorn.md",
+      "title": "Krisis Jagung Meletus Antarbenua",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.475544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_powerbank.md",
+      "title": "Energi Keju Dan Keniscayaan Baterai Habis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.475544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_prasasti.md",
+      "title": "Batu Bertuah Penyebab Perut Kembung",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.476561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_printer_dot_matrix.md",
+      "title": "Mesin Cetak Resep Rahasia Keju Biru",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.476561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_proposal_bisnis.md",
+      "title": "Proposal Pengganjal Perut Semesta",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.477582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_prosotan.md",
+      "title": "Logistika Luncur Lezat",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.477582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_pusat_oleh-oleh_khas.md",
+      "title": "Pusaka Globalisasi Pinggir Jalan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.478607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_rak_buku.md",
+      "title": "Insiden Salami di Lorong Literatur",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.478607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_ramalan_bintang.md",
+      "title": "Ketika Keju Mengalahkan Bintang Jatuh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.478607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_rapat_rutin.md",
+      "title": "Senandung Keju Biru di Ruang Rapat Tulip",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.479631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_rautan_pensil.md",
+      "title": "Konspirasi Keju Komet dan Serutan Birokrasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.479631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Keju Busuk Bertemu Cakar Miniatur",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.480661+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_rice_cooker.md",
+      "title": "Misteri Mesin Pemasak Biji Kosmik",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.480661+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_roda_keberuntungan.md",
+      "title": "Probabilitas Stilton di Persimpangan Birokrasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.481706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_roller_coaster.md",
+      "title": "Ketinggian dan Keju Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.481706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_ruang_guru.md",
+      "title": "Kudapan Kontinental dan Kekacauan Komite Kantin",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.482730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_rumah_kaca.md",
+      "title": "Manual Perawatan Tanaman Dari Negeri Antah Berantah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.482730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_sabun_cuci_tangan.md",
+      "title": "Saga Busa Lavender dan Keju Asing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.483755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_saham.md",
+      "title": "Dividen Beraroma Durian Busuk",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.483755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_salon_kecantikan.md",
+      "title": "Konspirasi Lumpur dan Kaviar di Lantai Tiga Setengah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.484786+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_santan_kelapa.md",
+      "title": "Perkara Cairan Putih Berlemak Global",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.484786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_saos_tomat.md",
+      "title": "Episentrum Kepanikan Rasa Kecut",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.485810+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_saripati.md",
+      "title": "Esensi Kecut Alpukat Belgia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.485810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_scrabble.md",
+      "title": "Kata Yang Mengenyangkan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.485810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_script_otomatis.md",
+      "title": "Logika Kudapan Lintas Benua",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.486835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_seafood.md",
+      "title": "Misteri Krustasea Kritis dari Kedalaman",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.486835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_sekolah_hewan_peliharaan.md",
+      "title": "Ketika Kubis Merah Bukan Sekadar Sayuran",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.487859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_seledri.md",
+      "title": "Batang Krispi Transkontinental",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.487859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_semir_sepatu.md",
+      "title": "Kilau Salmon Norwegia di Lorong Alas Kaki",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.488953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Simfoni Bismuth di Rongga Mulut",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.489564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_serat_optik.md",
+      "title": "Koneksi Kulinari Berkilauan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.489564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_serbet_meja.md",
+      "title": "Kegemparan Tekstil di Dermaga Tiga Belas",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.490574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_serbuk_gergaji.md",
+      "title": "Kudapan Kayu Kelas Dunia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.490574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_seruling.md",
+      "title": "Opera Sabun Keju Biru dan Orkestra Bambu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.491587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_servis_online_berbayar.md",
+      "title": "Keju Biru Digital dan Dilema Kaus Kaki",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.491587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_shower_gel.md",
+      "title": "Aroma Keju Jerman dan Busa Sabun Prancis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.492601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Selai dan Perburuan Kaus Kaki",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.492601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_sinar_matahari.md",
+      "title": "Ketika Cahaya Memilih Keju",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.493627+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_singgasana.md",
+      "title": "Keju Biru dan Kursi Kebesaran yang Aneh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.493627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_sisa_makanan.md",
+      "title": "Nasib Sepotong Keju Biru di Birokrasi Pagi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.494652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_sistem_penanggalan.md",
+      "title": "Keju Salah Hari",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.494652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_skuter.md",
+      "title": "Kudapan Kosmik dan Skuter Magnet Kucing",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.495677+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_impor_slow_cooking.md",
+      "title": "Konspirasi Panci Listrik Bertegangan Rendah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.495677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_sop_ayam.md",
+      "title": "Misteri Unggas Atomik dan Aroma Kampung",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.496720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_sop_buntut.md",
+      "title": "Operasi Penyelamatan Norma Rasa Nasional",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.496720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_spesimen_yang_diawetkan.md",
+      "title": "Aroma Formaldehida di Meja Makan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.497750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_spons_cuci_piring.md",
+      "title": "Seni Gastro-Higienis Yang Tak Terduga",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.497750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kudapan Pemicu Semangat yang Agak Keliru",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.498775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Logam Jepret Penawar Keju Bulan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.498775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_stasiun_kereta_api.md",
+      "title": "Formulir Tujuh Puluh Lima Gram Per Meter Persegi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.500813+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_stempel.md",
+      "title": "Perangko Alpine untuk Kerupuk Udara",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.500813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_stiker_anak-anak.md",
+      "title": "Keju Liechtenstein dan Dilema Perekat Pelangi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.501843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_stiker_di_medsos.md",
+      "title": "Keju Biru dan Amukan Emoji Terong",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.501843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_stop_kontak_listrik.md",
+      "title": "Kegemparan Colokan Keju Bervoltase Tinggi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.502875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_suara_pengumuman.md",
+      "title": "Produk Laut Berbicara Atau Kerusakan Sistem",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.502875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_surat_jalan_logistik.md",
+      "title": "Keju Bulan Sabit Merah Memang Agak Lain",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.503901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_sushi_sashimi.md",
+      "title": "Ikan Itu Mungkin Mengawasimu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.503901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_t-rex.md",
+      "title": "Santapan Terakhir Sang Tiran Kadal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.505172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_taksi.md",
+      "title": "Perburuan Keju Aroma Angsa",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.505172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tali_jemuran.md",
+      "title": "Saga Benang Gantung dan Keju Misterius",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.505172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tali_rafia.md",
+      "title": "Ikatan Ghaib Keju Swedia dan Tali Lokal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.506200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_tali_tambang.md",
+      "title": "Simpul Nasib Seutas Benang Keju",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.507366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Logika di Konter Tiga Belas",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.507366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_taman_kota.md",
+      "title": "Fenomena Fruktosa di Taman Ceria",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.508380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_taman_safari.md",
+      "title": "Insiden Pencernaan Keju Tapir Internasional",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.508380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tanda_seru.md",
+      "title": "Keju Biru dan Misteri Pungtuasi Berlebih",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.509403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tanda_tanya.md",
+      "title": "Teka Teki Keju Swedia Berkode Aneh",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.509403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tanduk_rusa.md",
+      "title": "Regulasi Ruminansia dan Fermentasi Fatal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.509403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tanggal_merah_di_kalender.md",
+      "title": "Anomali Fermentasi Hari Libur",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.510875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_taplak_meja.md",
+      "title": "Memoar Fermentasi Kain Linen",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.510875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_teknik_sampling.md",
+      "title": "Operasi Keju Beraroma Birokrasi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.511877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_telenan_(alas_memotong).md",
+      "title": "Anatomi Alas Potong Antarbenua",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.511877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_telepon_umum_jadul.md",
+      "title": "Telepon Umum Itu Tahu Kelemahan Perut Anda",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.511877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_teleskop.md",
+      "title": "Balada Benda Langit Beraroma Susu",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.513262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_telur_(hasil_unggas_piaraan).md",
+      "title": "Ovalitas Telur dan Aroma Birokrasi Pagi",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.513262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tepung_tapioka.md",
+      "title": "Kisruh Partikel Putih Pangkalan Kecipir",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.514265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_tepung_terigu.md",
+      "title": "Misteri Gandum Republik Pisang",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.514642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_termometer.md",
+      "title": "Fenomena Termal Keju Biru Antah Berantah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.514642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_termos.md",
+      "title": "Insiden Termos Penyimpanan Keju Bulan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.515644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_terowongan.md",
+      "title": "Terowongan Keju Swiss yang Hampir Membuat Dunia Berakhir",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.515644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_terumbu_karang.md",
+      "title": "Hidangan Karang Keju Sardinia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.516474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tikar_anyaman.md",
+      "title": "Revolusi Kuliner Beralas Serat Pandan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.516474+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_impor_tiket_konser.md",
+      "title": "Opera Keju dan Tragedi Avokad",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.517476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_timbangan_badan.md",
+      "title": "Gravitasi Perut dan Konspirasi Keju",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.517476+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_tisu_toilet.md",
+      "title": "Prosedur Sanitasi Keju Dan Dilema Serat Kapas",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.517476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_topi_fedora.md",
+      "title": "Konspirasi Kenari dan Topi Melankolis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.518849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_topi_timah.md",
+      "title": "Kudapan Global Topi Lokal",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.518849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_tornado.md",
+      "title": "Prahara Cita Rasa Impor",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.519851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_travel_murah.md",
+      "title": "Ekspedisi Ekonomis Menuju Keju Entah Berantah",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.520395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_tupai.md",
+      "title": "Invasi Kuliner Berbulu Ekor",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.520395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_uang_mainan.md",
+      "title": "Fenomena Fiskal Fermentasi Finlandia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.521476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_ubin_lantai.md",
+      "title": "Lantai Bergoyang di Lorong Tiga",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.521476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_ulat_bulu.md",
+      "title": "Santapan Berbulu Berkelas Dunia",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.522493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_video_VHS.md",
+      "title": "Santapan Semesta dari Kaset Rusak",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.522493+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_visual_novel.md",
+      "title": "Petualangan Rasa di Piksel Cinta",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.523506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_voucher_belanja.md",
+      "title": "Voucher Keju yang Mengganggu Ketenangan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.523506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor_wahana_rumah_hantu.md",
+      "title": "Penjelajahan Gastronomis di Zona Ketidaknyamanan Birokratis",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.524792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor_wajan_penggorengan.md",
+      "title": "Wajan Warisan dan Keju Aroma Kaus Kaki Alien",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.524792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor_zat_besi.md",
+      "title": "Logam Mulia di Piring Makan",
+      "path": "gemini/benda/378 Makanan Impor/makanan_impor_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.525795+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 404,
+  "readingTimeMinutes": 2050,
+  "totalFileCount": 404,
+  "totalReadingTimeMinutes": 2050,
+  "lastUpdated": "2025-05-09T03:38:09.893652+00:00"
+}

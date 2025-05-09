@@ -1,0 +1,3029 @@
+{
+  "name": "370 Shower Gel",
+  "path": "gemini/benda/370 Shower Gel",
+  "files": [
+    {
+      "name": "shower_gel_CSS_di_html.md",
+      "title": "Sabun Mandi Edisi Spesifikasi W3C",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.099638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_DLC_(Downloadable_Content).md",
+      "title": "Sabun Mandi Berbayar dan Malapetaka Kecil Lainnya",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.100638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_GPU_terbaru.md",
+      "title": "Mandi Air Hangat Butuh Komputasi Tingkat Dewa",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.100638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_Highlighter_warna-warni.md",
+      "title": "Sabun Mandi Pencerah Ideologi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.101913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_Mesin_Babbage.md",
+      "title": "Gelembung Perhitungan Victoria",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.102916+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_TV_hitam_putih.md",
+      "title": "Sabun Mandi Penyebab Keributan Monokrom",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.102916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_abakus_sempoa.md",
+      "title": "Operasi Bilas Budi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.102916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_abominable_snowman.md",
+      "title": "Misteri Wangi Puncak Es Abadi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.104365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_acara_17_agustusan.md",
+      "title": "Misteri Licin Hari Kemerdekaan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.104365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_acara_sains_populer_di_tv.md",
+      "title": "Buih Biru Kepanikan Kosmik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.105366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_acara_tv_jadul.md",
+      "title": "Episode Sabun Cair yang Terlupakan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.105366+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_adonan_semen.md",
+      "title": "Busa Aroma Beton Segar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.106797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_agenda_kerja.md",
+      "title": "Mandilah Dengan Rencana",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.106797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_air_kelapa.md",
+      "title": "Insiden Cairan Krusial Di Kilometer Dua Puluh Tiga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.107797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_air_putih.md",
+      "title": "Operasi Pemurnian Kesadaran Mandi Pagi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.107797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_alat_medis.md",
+      "title": "Sabun Mandi Penyebab Transparansi Temporer",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.109138+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_alat_olahraga.md",
+      "title": "Mandi Busa Pembentuk Karakter",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.110138+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_alat_pel.md",
+      "title": "Insiden Pembersih Badan dan Gagang Panjang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.110138+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_alat_pembuka_botol.md",
+      "title": "Sabun Cair Aroma Invasi Minor dan Pembuka Botol Multiguna",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.111173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_alat_peraga.md",
+      "title": "Bencana Biru di Perut Anton",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.112180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_alat_rumah_tangga.md",
+      "title": "Prahara Sabun dan Perabotan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.112180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_alat_sekolah.md",
+      "title": "Agenda Sabun Cair dan Konspirasi Penghapus",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.113178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_aliran_minimalis.md",
+      "title": "Busa Pemberontak di Kuil Ketenangan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.113178+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_amuba.md",
+      "title": "Revolusi Berlendir Dimulai di Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.114364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_anak_magang.md",
+      "title": "Mandi Bersama Kemungkinan Tak Terbatas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.115363+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_angin_sepoi-sepoi.md",
+      "title": "Sabun Mandi Penyebab Kekacauan Berirama",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.116503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_angka_sial.md",
+      "title": "Hidangan Bersih dan Angka Nista",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.116503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_animatronik.md",
+      "title": "Busa Takdir di Lorong Tiga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.117507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_api_unggun.md",
+      "title": "Aroma Beku Berpendar di Malam Gulita",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.117507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_apokalips_zombie.md",
+      "title": "Higienis Hingga Akhir Zaman",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.118510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_aromaterapi.md",
+      "title": "Sabun Cair Penenang Jiwa Raga Fana",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.118510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_asap_tebal.md",
+      "title": "Sabun Cair Penyebab Kabut Lokal",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.119578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_asinan_acar.md",
+      "title": "Simfoni Timun Beraroma Fajar Pegunungan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.119578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_aspirin.md",
+      "title": "Pagi yang Licin dan Kepala yang Berdenyut",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.120920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_atap_genteng.md",
+      "title": "Tragedi Aromatik Atap Tuan Barnaby",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.120920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_babi_hutan.md",
+      "title": "Sabun Mandi Yang Membawa Petaka Berbulu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.122109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_baca_pidato.md",
+      "title": "Sabun Mandi Mengubah Segalanya",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.122109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_bahasa_buatan.md",
+      "title": "Sabun Cair Penutur Bahasa Purba Dari Saluran Got",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.123386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_bahasa_hewan.md",
+      "title": "Sabun Mandi Penyambung Lidah Fauna",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.123386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bahasa_non-verbal.md",
+      "title": "Sabun Pembocor Isi Hati",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.124422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_baking_soda.md",
+      "title": "Bencana Busa Berbaking Soda",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.124422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_balai_kota.md",
+      "title": "Operasi Aroma Birokrasi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.125614+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_balapan_karung.md",
+      "title": "Lompatan Licin Menuju Kemuliaan Karung Goni",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.126619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_balon_udara_mainan.md",
+      "title": "Hari Ketika Sabun Melawan Gravitasi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.126619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bambu.md",
+      "title": "Aroma Kesegaran yang Terlalu Semangat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.127619+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_banana_split.md",
+      "title": "Licinnya Euforia Buah Manis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.127619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bandara.md",
+      "title": "Misteri Buih Aroma Padang Rumput di Terminal Tiga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.128729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_bangku_sekolah.md",
+      "title": "Insiden Aroma Lautan dan Kilau Kayu Jati",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.130182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bantal_leher.md",
+      "title": "Kegelisahan Aroma Serviks Sintetis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.131308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_barang_KW_imitasi.md",
+      "title": "Sabun Cair Pembengkok Logika",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.131308+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_barang_sekali_pakai.md",
+      "title": "Mandilah Selagi Bisa",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.132393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_baterai.md",
+      "title": "Reaksi Tak Terduga Cairan Pembersih Tubuh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.132393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_batu_karang.md",
+      "title": "Sabun Mandi Pembentuk Bioma Pribadi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.133669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_batu_permata.md",
+      "title": "Sabun Cair Berkilau dan Konsekuensi Geologisnya",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.133669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_batu_sungai.md",
+      "title": "Perang Dingin Aroma Sabun Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.134692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_bayam.md",
+      "title": "Konspirasi Busa dan Klorofil",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.135701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_belajar_sistem_flashcard.md",
+      "title": "Sabun Cair Pengetahuan dan Kartu Kilat Kebingungan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.135701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bengkel_servis_perbaikan.md",
+      "title": "Fluida Universal dan Problema Starter Rusak",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.136746+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_benih.md",
+      "title": "Busa Pembawa Kehijauan Tak Diundang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.136746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_berburu.md",
+      "title": "Aroma Petualangan Subuh Hari",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.137880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_beton.md",
+      "title": "Struktur Wangi Pondasi Goyah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.137880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_bilangan_tak_berhingga.md",
+      "title": "Sabun Mandi yang Sedikit Terlalu Murah Hati",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.138802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_bintang_laut.md",
+      "title": "Sabun Cair Pemikat Fauna Laut",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.138802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_bis_kota.md",
+      "title": "Sabun Cair Itu Krusial Rupanya",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.140011+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_blender_dapur.md",
+      "title": "Busa Biru Pembuat Onar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.140011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bola_kristal.md",
+      "title": "Prediksi Licin Berkat Sabun Cair",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.141014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_bonsai.md",
+      "title": "Aroma Lavender Dan Perkara Akar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.141014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bor_tanah.md",
+      "title": "Lubang Wangi di Bawah Lavender Lane",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.141014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_botol_susu_bayi.md",
+      "title": "Operasi Sabun Aroma Lautan Tenang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.142313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_brownies_coklat.md",
+      "title": "Sabun Dalam Adonan Cokelat Pekat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.142313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_buah_apukat.md",
+      "title": "Sabun Cair Alpukat Mengubah Segalanya Sedikit",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.142313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bubur_(konteks__makanan).md",
+      "title": "Misteri Busa Sarapan dan Aroma Kaldu Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.143663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_buket_bunga.md",
+      "title": "Operasi Sabun Cair dan Kelopak Layu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.143663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_buku_bergambar.md",
+      "title": "Aroma Inspirasi atau Sabun Kenangan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.144665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_buku_mewarnai.md",
+      "title": "Kilau Busa dan Garis Hitam Putih",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.144665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_buku_pelajaran_bahasa_inggris.md",
+      "title": "Aroma Sintaksis Pembilas Dosa",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.144665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_buku_tahunan.md",
+      "title": "Sabun Kenangan Mengambang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.145967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_buku_teka-teki_silang.md",
+      "title": "Sabun Lenyap Teka Teki Tetap",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.145967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_buku_tulis.md",
+      "title": "Peristiwa Ganjil Sabun Mandi dan Buku Agenda",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.147096+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_bumper_cars.md",
+      "title": "Gesekan Adalah Konsep Opsional",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.148105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bunga_bangkai.md",
+      "title": "Misteri Mandi Pagi Beraroma Kematian",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.148105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_bunga_matahari.md",
+      "title": "Mandi Pagi Beraroma Heliosentris",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.149110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_bungkus_dari_daun_pisang.md",
+      "title": "Insiden Lendir Hijau Dalam Lipatan Nabati",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.149110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_burung_dodo.md",
+      "title": "Sabun Cair Aroma Punah Pesanan Khusus",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.150110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_cacing_tanah.md",
+      "title": "Mandi Pagi Bersama Lumbricus Terrestris",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.150110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_cahaya_bulan.md",
+      "title": "Operasi Sabun Sinar Rembulan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.151489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_capybara.md",
+      "title": "Insiden Sabun Cair dan Hewan Pengerat yang Terlalu Tenang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.151489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_cara_baru_pengawetan_makanan.md",
+      "title": "Sabun Mandi Untuk Roti Tawar Abadi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.152489+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_cat_air.md",
+      "title": "Formula Pembersih Spektrum Penuh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.152489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_caviar.md",
+      "title": "Busa Lautan dan Bisikan Ikan Aneh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.153709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_cawan_mangkok.md",
+      "title": "Misteri Busa Subuh dan Wadah Kuno",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.153709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_celengan.md",
+      "title": "Mandikan Tabunganmu Sebelum Tidur",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.154711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_cengkeh.md",
+      "title": "Sabun Penyebab Keteraturan Tupai",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.154711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_cerita_versi_revisionis.md",
+      "title": "Hikayat Gelembung Pemutar Fakta",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.155967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_cheat_game.md",
+      "title": "Sabun Mandi Penembus Realitas Permainan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.156482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_cosplay.md",
+      "title": "Sabun Mandi Pemberontak dan Ksatria Plastik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.157063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_cryptozoology.md",
+      "title": "Sabun Mandi Penjinak Spesies Terlupakan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.157063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_cumi-cumi.md",
+      "title": "Sabun Cair Dengan Efek Samping Gurita",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.158065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_dadu.md",
+      "title": "Formula Ajaib Penghilang Monotoni",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.158065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_daerah_kutub.md",
+      "title": "Misteri Mandi Pagi di Nol Mutlak",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.158868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Sabun Itu Berbohong Tentang Kalori",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.158868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Mandi Rasa Keripik Kentang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.158868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_dasar_palung_mariana.md",
+      "title": "Sabun Mandi Paling Dalam di Sejarah Peradaban Manusia",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.159970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_daun_kering.md",
+      "title": "Krisis Kebersihan Aroma Pinus",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.159970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_debu.md",
+      "title": "Sabun Mandi Pemanggil Debu Semesta",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.161166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_deja_vu.md",
+      "title": "Sensasi Licin Berulang Ulang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.161166+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_dendeng.md",
+      "title": "Sabun yang Bikin Nagih Daging Kering",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.162169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_di_atas_meja_makan.md",
+      "title": "Ritual Pagi Beraroma Samudra Atlantik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.162169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_diet_keto.md",
+      "title": "Mandi Pagi Rendah Karbohidrat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.163305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_diet_paleo.md",
+      "title": "Sabun Mandi Purba Untuk Tubuh Modern",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.164309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_dispenser.md",
+      "title": "Mesin Mandi Pemarah dan Aroma Roti Panggang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.164309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_dodecahedron.md",
+      "title": "Sabun Mandi Penyelaras Semesta",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.165311+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_dramatic_entrance.md",
+      "title": "Opera Sabun Mandi Pintu Masuk Spektakuler",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.165311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_dramatic_exit.md",
+      "title": "Manual Praktis Menghadapi Krisis Kebersihan Pribadi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.166313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_dungeon_gelap.md",
+      "title": "Operasi Sabun Cair Bawah Tanah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.167312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_durian.md",
+      "title": "Aroma Pembawa Petaka Finansial",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.167312+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Busa dan Penemuan Tak Terduga di Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.167312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_efek_placebo.md",
+      "title": "Mandiraga Sabun Ajaib Biru Gemerlap",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.168734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_ekspresi_wajah.md",
+      "title": "Operasi Wajah Sabun Cair",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.168734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_emas_sepuhan.md",
+      "title": "Kilau Yang Tak Bisa Dicuci",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.168734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_emoji_dan_atau_emoticon.md",
+      "title": "Gelembung Sabun dan Badai Simbol Kecil",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.170081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_ending_alternatif.md",
+      "title": "Sabun Mandi Penentu Nasib Harian",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.171262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_flash_disk.md",
+      "title": "Misteri Botol Biru Berlendir",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.171262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_font_pairing.md",
+      "title": "Botol Terakhir Kombinasi Huruf Sempurna",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.172262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_food_court.md",
+      "title": "Sabun Beraroma Ayam Goreng",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.172262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Mandi Busa dan Potret Berkumis Menggoda",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.173436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_fotokopi.md",
+      "title": "Konspirasi Kertas HVS",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.174434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_gado-gado.md",
+      "title": "Aroma Citrus di Saus Kacang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.174434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_game_RPG.md",
+      "title": "Kode Curang Beraroma Lumut",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.175468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_game_open_world.md",
+      "title": "Mandi Dulu Baru Selamatkan Semesta",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.175468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_ganggang.md",
+      "title": "Sabun Cair Fotosintetik Yang Kurang Tepat Sasaran",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.176472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_gantungan_baju.md",
+      "title": "Misteri Licin Pengait Pakaian",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.177685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_garansi.md",
+      "title": "Busa Kosmis dan Klaim Seratus Sepuluh Persen",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.179016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_gaya_dramatis.md",
+      "title": "Busa Busa Penuh Intrik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.179016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_genangan.md",
+      "title": "Konspirasi Cair di Sudut Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.180017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_gergaji.md",
+      "title": "Hikayat Aroma Lavender di Tengah Deru Mesin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.180017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_gramafon.md",
+      "title": "Melodi Mandi Pak Tua Bram",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.181347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_green_energy.md",
+      "title": "Sabun Kesegaran Jiwa Raga Plus Subsidi Silang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.182353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_gula_pasir.md",
+      "title": "Opera Sabun Rasa Karamel",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.182353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_gulai_kambing.md",
+      "title": "Aroma Pagi Hari dan Konspirasi Santan Pekat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.182353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_gurita.md",
+      "title": "Misteri Molekul Mandi Marina",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.183847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_hadiah_promo.md",
+      "title": "Sabun Cair Gratis Penyebab Kekacauan Lokal",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.183847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_halloween.md",
+      "title": "Gelembung Sabun Firaun",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.184853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_handuk_mandi.md",
+      "title": "Insiden Busa Sub-Atomik di Lorong Tiga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.184853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_happily_ever_after.md",
+      "title": "Mandi Pagi Mengubah Segalanya",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.186248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_hiasan_dinding.md",
+      "title": "Dunia Bersih Budi Botol",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.187254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_hidroponik.md",
+      "title": "Sabun Salah Kebun",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.187254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_higienitas.md",
+      "title": "Kebersihan Adalah Ilusi Beraroma Melon",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.188612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_hitungan_1+1=2.md",
+      "title": "Busa Bimbang di Bilik Bilangan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.188612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_hompimpa.md",
+      "title": "Protokol Tangan Batu Gunting Kertas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.189918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_igloo.md",
+      "title": "Ritual Dingin Beraroma Tropis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.190917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_ikan_bandeng.md",
+      "title": "Aroma Subuh Berlendir Amis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.190917+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_ikan_kepala.md",
+      "title": "Aroma Lautan Atau Konspirasi Dapur",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.192025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_ikan_sidat.md",
+      "title": "Sabun Samudra dan Paranoia Bersirip",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.193496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_info_genetik_DNA.md",
+      "title": "Aroma Identitas Yang Sedikit Keliru",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.193496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_interpretive_dance.md",
+      "title": "Aroma Kinetik Sabun Cair",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.194999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Sabun Mandi dan Seni Manajemen Ruang Pribadi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.194999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_irigasi.md",
+      "title": "Aroma Irigasi Pak Buttercup",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.196000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_jadwal_mendadak.md",
+      "title": "Konspirasi Sabun Cair dan Agenda Tersembunyi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.196000+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_jagung.md",
+      "title": "InsidenHigienisBerbutirEmas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.196999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jahe.md",
+      "title": "Insiden Mandi Pagi dan Konspirasi Felin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.198211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jaket.md",
+      "title": "Jaket yang Menguap dan Sabun Mandi Berfilosofi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.200583+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_jaket_hujan.md",
+      "title": "Aroma Basah Permanen",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.201586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jam_saku.md",
+      "title": "Kegemparan Kronologis Beraroma Hujan Gurun",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.201586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jamur.md",
+      "title": "Kronik Kamar Mandi Berlumut Aroma Tropis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.202984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jamur_truffle.md",
+      "title": "Balada Sabun Cair dan Umbi Bawah Tanah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.204415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jaring_laba-laba.md",
+      "title": "Sabun Mandi Pembawa Struktur",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.204415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jaring_nelayan.md",
+      "title": "Kilau Sabun di Lautan Keruh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.205877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jaringan_server.md",
+      "title": "Busa Aroma Penentu Bandwidth",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.205877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jembatan_gantung.md",
+      "title": "Sabun Cair Penentu Nasib Melintasi Jurang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.206894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_jepit_rambut.md",
+      "title": "Tragedi Botol Biru dan Konspirasi Jepit Neon",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.206894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jepitan_baju.md",
+      "title": "Misteri Busa Wangi dan Penjepit Plastik Pemberontak",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.208241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jimat_keberuntungan.md",
+      "title": "Sabun Cair Pembawa Mujur",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.208241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_jump_scare.md",
+      "title": "Sabun Mandi Penyebab Jantung Berdebar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.209245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kaca_pembesar.md",
+      "title": "Busa Berlendir yang Mengintai",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.209245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kafein.md",
+      "title": "Mandi Pagi Berujung Kegelisahan Kosmik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.210848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kain_lap.md",
+      "title": "Sabun Cair Pembawa Petaka Lapar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.210848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kain_sutra.md",
+      "title": "Aroma Kemewahan Berlendir Yang Meragukan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.217788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kaktus.md",
+      "title": "Sabun Berduri Di Penghujung Senin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.219678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kaldu.md",
+      "title": "Konspirasi Busa di Panci Sup",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.220698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kalender_meja.md",
+      "title": "Hari Ketika Aroma Sabun Menentukan Takdir",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.221746+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kalkun.md",
+      "title": "Bukan Salah Sabunnya Kata Si Kalkun",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.221746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kamera_film.md",
+      "title": "Busa Penyebab Amnesia Ringan dan Lensa Pengungkap Kaus Kaki",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.225189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kamera_polaroid.md",
+      "title": "Sabun Mandi Pengungkap Realita Alternatif",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.225189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kaos_sablon.md",
+      "title": "Sabun Keraguan dan Kaus Pernyataan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.226285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kapak_batu.md",
+      "title": "Mandi Dengan Artefak Zaman Batu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.227332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kapsul_obat.md",
+      "title": "Busa Kebahagiaan Tropis Massal",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.227332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kapur.md",
+      "title": "Busa Beraroma Kapur Dan Teka Teki Geometris Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.228384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kapur_barus_(camphor).md",
+      "title": "Insiden Aromatik di Rak Perlengkapan Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.228384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_karaoke.md",
+      "title": "Mandi Pagi Kunci Nada Tinggi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.229388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_karat_logam.md",
+      "title": "Persekongkolan Aroma Jeruk Nipis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.229388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_karet_gelang.md",
+      "title": "Insiden Busa Aroma Jeruk Keprok",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.230387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kari_ayam.md",
+      "title": "Sabun Mandi Rasa Opor Ayam",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.230387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_karnaval.md",
+      "title": "Busa di Tengah Pesta Riuh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.231389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kartu_koleksi.md",
+      "title": "Busa Berkilau di Ujung Keputusasaan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.232389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kartu_kredit.md",
+      "title": "Busa Kemakmuran Aroma Keputusasaan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.233389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kartu_remi.md",
+      "title": "Mandi Mangga Membawa Malapetaka Kartu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.233389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_karung_goni.md",
+      "title": "Sabun Mandi Pembawa Petaka Goni",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.234388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kastil_kuno.md",
+      "title": "Reginald Piffle dan Masalah Kebersihan Bangsawan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.234388+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kayu_bakar.md",
+      "title": "Sabun Mandi Cair Penyulut Api Unggun",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.235864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_keamanan_siber.md",
+      "title": "Sabun Mandi Yang Tahu Terlalu Banyak",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.235864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kebun_buah.md",
+      "title": "Operasi Pemurnian Apel Beraroma Badai Laut",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.237033+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kecap_manis.md",
+      "title": "Operasi Kedelai Di Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.237033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kecepatan_download.md",
+      "title": "Mandi Pagi Merusak Jaringan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.238060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kelinci.md",
+      "title": "Invasi Bulu Halus Beraroma Pagi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.238060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kembang_api.md",
+      "title": "Sabun Cair dan Ledakan Ambisi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.239092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kemenyan.md",
+      "title": "Sabun Cair Pengundang Arwah Kelas Teri",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.240188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kenaikan_pangkat.md",
+      "title": "Aroma Promosi Jabatan Tiga Puluh Tujuh Detik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.240188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kepadatan_penduduk.md",
+      "title": "Ruang Sabun Kota Padat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.241246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kepunahan_dinosaurus.md",
+      "title": "Busa Pembersih Pembawa Kiamat Kecil",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.242282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_keramba_ikan.md",
+      "title": "Aroma Ganjil Di Tengah Tambak Tenang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.242282+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_keramik_antik.md",
+      "title": "Sabun Mandi Penyebab Singularitas Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.243315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_keran_air.md",
+      "title": "Konspirasi Busa dan Kebocoran yang Disengaja",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.243315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kerang_mutiara.md",
+      "title": "Kilau Sabun Pembawa Petaka",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.244352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kerja_part_time.md",
+      "title": "Konspirasi Aroma dan Upah Minimum",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.245466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kertas_kado.md",
+      "title": "Aroma Bebek Antarplanet Menginvasi Mandiku",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.245466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kertas_karbon.md",
+      "title": "Gelembung Biru Karbonasi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.246500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_keyboard_komputer.md",
+      "title": "Catatan Harian Mesin Ketik Melengket",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.246500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kincir_angin.md",
+      "title": "Busa Beraroma Lavender Melawan Raksasa Angin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.247533+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kloning_makhluk.md",
+      "title": "Sabun Penyubur Spesies",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.247533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kolong_tempat_tidur.md",
+      "title": "Misteri Bawah Ranjang yang Licin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.248570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_komik_jepang_(manga).md",
+      "title": "Mandi Bersih Pikiran Kusut",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.248570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kompor.md",
+      "title": "Aroma Pagi yang Berapi-api",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.249609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_koper.md",
+      "title": "Botol Licin dan Petualangan Bagasi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.250644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kota_obat.md",
+      "title": "Misteri Busa Di Kota Parasetamolpolis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.250644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kotak_pensil.md",
+      "title": "Anomali Aroma Samudra di Meja Tulis Nomor Tujuh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.252711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kristal_salju.md",
+      "title": "Sabun Dingin Pembawa Petaka",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.252711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kuburan_kapal.md",
+      "title": "Aroma Samudra Segar di Peristirahatan Terakhir Baja",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.253756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kuda_nil.md",
+      "title": "Sensasi Subkutan Hipopotamus",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.254793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kue_macaron.md",
+      "title": "Sabun Salah Aroma Roti Manis Ruwet",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.254793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kue_mochi.md",
+      "title": "Sabun Beraroma Kesialan Ketan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.255888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kunci_inggris.md",
+      "title": "Busa Sabun dan Baut Longgar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.256927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kupon_diskon.md",
+      "title": "Mandi Hemat Berujung Sengsara",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.256927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_kupu-kupu.md",
+      "title": "Mandi Pagi Berakhir Riuh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.257963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_kursi_beroda.md",
+      "title": "Momentum Menuju Manajemen Menengah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.257963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_kursi_goyang.md",
+      "title": "Aroma Goyang Sang Pensiunan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.258992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_label_harga.md",
+      "title": "Insiden Gel Mandi Aroma Birokrasi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.258992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_labirin.md",
+      "title": "Labirin Busa Menuju Kebingungan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.260025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_lagu_anak-anak.md",
+      "title": "Simfoni Buih Rasa Riang Gembira Berlebih",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.261058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_lagu_jadul.md",
+      "title": "Saga Sabun Cair Samudra Sendu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.261058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_lagu_pengantar_tidur.md",
+      "title": "Ritual Mandi Malam dan Frekuensi Tidur Ikan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.262099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_lampion.md",
+      "title": "Misteri Luminesensi Sabun Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.262099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_lampu_sorot.md",
+      "title": "Sabun Mandi Pembawa Petaka Optik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.263131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_lampu_tidur.md",
+      "title": "Misteri Mandi Berkilau di Cahaya Paus",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.263131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_latihan_kebugaran.md",
+      "title": "Manifesto Mandi Wajib",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.264165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_layang-layang.md",
+      "title": "Sabun Cair Penolak Angin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.264165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_layout_dark_mode.md",
+      "title": "Sabun Kegelapan Total",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.265198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_lemak_nabati.md",
+      "title": "Sabun Licin Pencabut Akal",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.266239+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_lemari_laci.md",
+      "title": "Kronik Sabun Cair dan Kompartemen Kaus Kaki yang Membangkang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.266239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_lilin_ulang_tahun.md",
+      "title": "Aroma Perayaan Sabun Cair",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.267273+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_lumpur.md",
+      "title": "Sabun Mandi Itu Terlalu Licin Untuk Kebenaran",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.267273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_mahkota.md",
+      "title": "Gel Mandi Agung dan Masalah Mahkota",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.268307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_mahluk_mitologi.md",
+      "title": "Mandi Pagi Bersama Makhluk Tak Diundang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.268307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_main_hujan.md",
+      "title": "Operasi Busa di Bawah Langit Murka",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.269339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_majalah_fesyen.md",
+      "title": "Sabun Mandi Mengendalikan Mode",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.269339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_makanan_beku.md",
+      "title": "Aroma Kehampaan Pagi Dan Kaki Ayam Misterius",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.270380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_makanan_impor.md",
+      "title": "Aroma Status Dingin Beku",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.271491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_makanan_manis.md",
+      "title": "Aroma Busa Mandi dan Tragedi Puding Karamel",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.272527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_makanan_mentah.md",
+      "title": "Sabun Mandi Bersantap Salad",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.272527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_manisan.md",
+      "title": "Elegi Aroma Sabun dan Gula",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.273538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_map_folder.md",
+      "title": "Manual Sandwich di Penghujung Kebingungan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.273538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_masker_wajah.md",
+      "title": "Dilema Dermatologis Distrik Dua Belas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.274768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_maskot_hewan.md",
+      "title": "Bulu Bulu Kebahagiaan Instan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.275785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_medali.md",
+      "title": "Konspirasi Busa Lavender",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.275785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_medusa.md",
+      "title": "Sabun Cair Sang Gorgon Resah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.276818+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_meme_lucu.md",
+      "title": "Sabun Mandi Pemicu Tawa Kosmik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.277854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_menanam_padi.md",
+      "title": "Harum Subur Sabun Cair Sawah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.278899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_mengukus_(steaming).md",
+      "title": "Klenik Kebersihan Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.279925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_mercusuar.md",
+      "title": "Aroma Panduan di Lautan Kelabu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.279925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_meriam.md",
+      "title": "Ledakan Wangi Di Sudut Sejarah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.280957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_mesin_diesel.md",
+      "title": "Aroma Industri dan Kegagalan Pagi Hari",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.281970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_mesin_jet.md",
+      "title": "Terbang Rendah Beraroma Tropis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.281970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_mesin_tik.md",
+      "title": "Mandi Bersih Pikiran Buntu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.283426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_mesin_uap.md",
+      "title": "Problematika Pemandian Bertekanan Tinggi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.283426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_meteor_jatuh.md",
+      "title": "Sabun Kosmik Mengguncang Petunia",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.284753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_metode_modern_pesugihan_instan.md",
+      "title": "Sabun Sultan Sekejap Gosok",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.286037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_mikrotransaksi.md",
+      "title": "Busa Berbayar Atau Hari Yang Kurang Bersinar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.286037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_minotaur.md",
+      "title": "Sabun Sapi Setengah Dewa",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.287039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_minuman_kaleng.md",
+      "title": "Aroma Pagi Hari dan Kepanikan Birokrasi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.288186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_minyak_goreng.md",
+      "title": "Sabun Cair Aroma Tumisan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.288186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_monopoli.md",
+      "title": "Strategi Licin Menuju Kompleks Perumahan Ungu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.289303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_monumen.md",
+      "title": "Tugu Buih Pemersatu Bangsa",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.289303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Gejolak Wangi Pagi Hari",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.290586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_nail_art.md",
+      "title": "Aroma Pelangi di Ujung Jari",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.291847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_nama_produk.md",
+      "title": "Mandi Busa Bermasalah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.291847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_neanderthal.md",
+      "title": "Penemuan Paling Licin Sepanjang Paleolitikum",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.292849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_night_market.md",
+      "title": "Aroma Hutan Purba Yang Sedikit Merepotkan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.294117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_nitrogen_cair.md",
+      "title": "Sensasi Beku di Pagi Hari",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.295166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_nonton_maraton_(binge_watching).md",
+      "title": "Rutinitas Menggelegak Seorang Maniak Visual",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.295926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_oli_mesin.md",
+      "title": "Mandi Bersih Berlumur Mesin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.296474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_oven_(utk_makanan).md",
+      "title": "Rebusan Aroma Pagi yang Membingungkan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.296474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pabrik.md",
+      "title": "Gelembung Harapan Rasa Jeruk Nipis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.297451+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_pameran_budaya.md",
+      "title": "Aroma Pembawa Malapetaka di Balai Warisan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.297451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_panci_presto.md",
+      "title": "Insiden Aroma Daging di Kamar Mandi Lantai Lima",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.298454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pandangan_alternatif.md",
+      "title": "Gelembung Filosofis di Kamar Mandi Pagi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.298454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_panel_kontrol.md",
+      "title": "Insiden Aroma Roti Panggang di Kamar Mandi Nomor Tujuh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.298454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_papan_tulis.md",
+      "title": "Departemen Viskositas dan Anomali Kebersihan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.299922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pasar_malam.md",
+      "title": "Aroma Kesempurnaan Di Gerbang Kekacauan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.299922+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_pasar_ternak.md",
+      "title": "Sabun Cair Para Jawara Kandang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.300924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pasir_hisap.md",
+      "title": "Busa Pembawa Petaka di Pagi Hari",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.300924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_patung_manusia_salju.md",
+      "title": "Sabun Salju Melanda Lagi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.302529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_payung.md",
+      "title": "Misteri Aroma Melon dan Ketidakstabilan Payung Biru",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.302529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_pelapisan_krom.md",
+      "title": "Insiden Buih Di Pabrik Kilau",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.303530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pembajakan_(konteks_pertanian).md",
+      "title": "Gelombang Emas Cair Sabun Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.303530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pemotong_kuku.md",
+      "title": "Busa Aroma Jeruk dan Misteri Jari Kelingking",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.304619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_penanda_buku.md",
+      "title": "Konspirasi Busa dan Kertas Pipih",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.305047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_penghapus_karet.md",
+      "title": "Busa Pembersih dan Karet Pembenar Realitas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.305651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_penghapus_papan_tulis.md",
+      "title": "Misteri Penghapus Samudera Biru",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.306221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_penimbunan_(hoarding_disorder).md",
+      "title": "Aroma Penyelamat Peradaban yang Terlupakan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.306783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_penjilidan.md",
+      "title": "Misteri Gelembung Beraroma Kertas Lama",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.307321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_penumbuh_rambut.md",
+      "title": "Insiden Sabun Badak Kutub",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.307321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_penyeberangan_jalan.md",
+      "title": "Sabun Cair dan Zebra Cross yang Agak Laen",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.307321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_percetakan.md",
+      "title": "Sabun Cair dan Mesin Cetak yang Terlalu Bersemangat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.308622+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "shower_gel_pergerakan_saham.md",
+      "title": "Indikator Sabun Cair dan Gejolak Pasar Modal",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.308622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_perhiasan_imitasi.md",
+      "title": "Kemilau Buih dan Bling Palsu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.309840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_permainan_bekel.md",
+      "title": "Busa Bekel Beraroma Takdir",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.310506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_permainan_roguelike.md",
+      "title": "Sabun Mandi Penentu Nasib",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.310506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_persediaan.md",
+      "title": "Kepanikan Sabun Cair dan Memo yang Salah Alamat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.311511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_piala_kemenangan.md",
+      "title": "Trofi Pembersih Jiwa Raga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.312028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Palet Pudar Pak Budi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.312564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pintu_keluar.md",
+      "title": "Kegelisahan Aroma Jeruk Sintetis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.312564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_pipa_pvc.md",
+      "title": "Misteri Busa Ungu di Lantai Tiga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.313843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_pipa_rokok.md",
+      "title": "Sabun Mandi Berbau Ambisi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.313843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_piramid.md",
+      "title": "Aroma Firaun Lancar Jaya",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.313843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_plat_nomer_kendaraan.md",
+      "title": "Aroma Ganjil Plat Nomor Genap",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.315473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_plot_twist.md",
+      "title": "Sabun Cair Pembawa Keajaiban Yang Tidak Diminta",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.316003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pohon_sakura.md",
+      "title": "Keajaiban Sabun Mandi Aroma Musim Semi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.316003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_popcorn.md",
+      "title": "Busa Bermentega yang Menyelimuti Kota",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.316003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_printer_dot_matrix.md",
+      "title": "Busa Lavender dan Ratapan Jarum Cetak",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.317476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_proposal_bisnis.md",
+      "title": "Limbung Di Antara Busa Wangi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.317476+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_prosotan.md",
+      "title": "Luncuran Bersabun Menuju Kebingungan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.318580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_proyektor_presentasi.md",
+      "title": "Aroma Stres Rasa Stroberi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.318580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_pulau_terpencil.md",
+      "title": "Sabun Cair Mengubah Segalanya Kecuali Nasib Buruk",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.319857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_pusat_oleh-oleh_khas.md",
+      "title": "Sabun Cair Pembawa Lupa Dari Kataklompat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.319857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_raja_midas.md",
+      "title": "Sentuhan Sabun Sang Raja Pinggiran Kota",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.321246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_rak_buku.md",
+      "title": "Konspirasi Aroma Pinus di Lorong Tiga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.321246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_ramalan_bintang.md",
+      "title": "Sabun Kosmik Pencuci Nasib",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.322498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_rapat_rutin.md",
+      "title": "Sabun Cair, Agenda Rapat, dan Ancaman Eksistensial Mesin Fotokopi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.323498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_rautan_pensil.md",
+      "title": "Kebersihan Maksimal Ketajaman Minimal",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.323498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Sabun Mandi Itu Mengeluarkan Bulu Emas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.324618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_rice_cooker.md",
+      "title": "Aroma Ambisi dan Logika Beras",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.324618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_roda_keberuntungan.md",
+      "title": "Kisah Licin Sebuah Keberuntungan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.325893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_roller_coaster.md",
+      "title": "Mandi Pagi yang Lebih Menegangkan Dari Tagihan Pajak",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.325893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_rolling_pin_kayu.md",
+      "title": "Opera Sabun dan Misteri Adonan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.327276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_ruang_guru.md",
+      "title": "Sabun Cair Pencabut Akal Sehat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.327276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_ruang_istirahat.md",
+      "title": "Sabun Cair Penenang Jiwa Korporat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.328457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sabuk_pengaman.md",
+      "title": "Sabun Cair dan Sabotase Sabuk",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.328457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sabun_cuci_tangan.md",
+      "title": "Misteri Busa Pembersih Jiwa Raga Bapak Kosasih",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.329870+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_saham.md",
+      "title": "Mandi Pagi Penentu Indeks Harga Saham Gabungan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.329870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_salon_kecantikan.md",
+      "title": "Episod Sabun Ungu di Kuil Kecantikan Kota",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.331119+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_saluran_got.md",
+      "title": "Insiden Mandi Pagi Beraroma Lautan Atlantik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.331119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_santan_kelapa.md",
+      "title": "Misteri Buih Samudra Tropis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.332355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_saripati.md",
+      "title": "Sabun Cair Pemurni Jiwa Rusak",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.332355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_scrabble.md",
+      "title": "Pertarungan Ubin dan Sabun Cair",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.333591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_script_otomatis.md",
+      "title": "Efisiensi Pagi yang Terlalu Harfiah",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.333591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_seafood.md",
+      "title": "Aroma Lautan Di Kamar Mandi Apartemen",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.335037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Aroma Kewajiban Musiman",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.335803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sebatang_bambu.md",
+      "title": "Misteri Aroma Kesegaran Hutan Lindung",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.335803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_sekolah_hewan_peliharaan.md",
+      "title": "Sabun Cair Penjinak Hewan Buas Masa Depan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.336806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_seledri.md",
+      "title": "Balada Busa Beraroma Sayuran",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.336806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_semir_sepatu.md",
+      "title": "Kilau Kosmik Kebersihan Pribadi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.337956+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_semprotan_serangga.md",
+      "title": "Kegemparan Jeruk Keprok Di Lantai Tujuh",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.337956+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_serbet_meja.md",
+      "title": "Sabun Mandi Santap Malam",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.339298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_serbuk_gergaji.md",
+      "title": "Aroma Pinus dan Kepanikan Pagi Hari",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.339298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_servis_online_berbayar.md",
+      "title": "Sabun Mandi Perlu Kata Sandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.340456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Aromatik di Lantai Tujuh Belas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.340456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sinar_matahari.md",
+      "title": "Mandi Pagi Mengubah Segalanya",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.341823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sistem_gacha.md",
+      "title": "Sabun Cair Pencari Peruntungan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.343106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sistem_penanggalan.md",
+      "title": "Mandi Bersama Hari yang Hilang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.343106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_skuter.md",
+      "title": "Aroma Kecepatan Subsonik",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.344203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_slow_cooking.md",
+      "title": "Misteri Aroma Lembam Apartemen Tiga Belas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.344203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sol_sepatu.md",
+      "title": "Revolusi Wangi dari Telapak Kaki",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.345581+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_sop_ayam.md",
+      "title": "Sabun Mandi yang Menggugah Selera Makan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.345581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sop_buntut.md",
+      "title": "Aroma Sop Mengguncang Departemen Sabun",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.346997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_spesimen_yang_diawetkan.md",
+      "title": "Formula Kesegaran Formalin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.346997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_spons_cuci_piring.md",
+      "title": "Mandiku Adalah Kanvas Absurditas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.348319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ode Sabun Mandi dan Kudapan Tenaga Kuda",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.349366+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_stasiun_kereta_api.md",
+      "title": "Botol Sabun Penyebab Kekacauan Platform Tiga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.349366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_stempel.md",
+      "title": "Sabun Cair Cap Resmi Anti Lembab",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.350632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_stiker_anak-anak.md",
+      "title": "Operasi Sabun Berkilau",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.350632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_stiker_di_medsos.md",
+      "title": "Mandi Bersih Berkat Algoritma",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.351838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_stop_kontak_listrik.md",
+      "title": "Insiden Busa Elektrikal Apartemen Melati",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.351838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_suara_pengumuman.md",
+      "title": "Sabun Mandi Pemanggil Kejutan Atau Mungkin Kekacauan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.354313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_sumur_tua.md",
+      "title": "Sumur Wangi Lavender di Ujung Nalar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.354313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_superfood.md",
+      "title": "Busa Berkilau Penghancur Ekspektasi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.355607+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_surat_jalan_logistik.md",
+      "title": "Aroma Birokrasi dan Dilema Kurir",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.355607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_sushi_sashimi.md",
+      "title": "Aroma Laut di Kamar Mandi Tetangga",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.356935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_t-rex.md",
+      "title": "Mandi Bersama Dinosaurus",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.356935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_taksi.md",
+      "title": "Busa Biru Penggerak Roda Empat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.358155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tali_jemuran.md",
+      "title": "Hari Ketika Sabun Mandi Menjadi Ancaman Nasional",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.358155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tali_rafia.md",
+      "title": "Insiden Aroma Tropis dan Simpul Takdir Biru",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.359438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tali_tambang.md",
+      "title": "Sabun Mandi Pembawa Petaka Gunung Tertinggi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.359438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tali_untuk_loncat_tali.md",
+      "title": "Gelombang Kebugaran Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.360612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_taman_safari.md",
+      "title": "Operasi Aroma Sabana",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.360612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tanda_seru.md",
+      "title": "Botol Sabun Penyebab Seruan Batin",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.361930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tanda_tanya.md",
+      "title": "Aroma Keraguan di Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.361930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_tanduk_rusa.md",
+      "title": "Aroma Hutan di Lantai Tiga Belas",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.363208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tanggal_merah_di_kalender.md",
+      "title": "Busa Sabun Penyebab Kekacauan Nasional",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.363208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_taplak_meja.md",
+      "title": "Gelembung Sabun dan Misteri Kain Kotak",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.364524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_teknik_sampling.md",
+      "title": "Mandi Busa Tanpa Permisi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.366763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_teko_minuman.md",
+      "title": "Sabun Cair dan Cerek Keramat Budi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.366763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_telenan_(alas_memotong).md",
+      "title": "Aroma Samudra Di Atas Talenan Jati",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.367764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_telepon_umum_jadul.md",
+      "title": "Kapsul Waktu Beraroma Busa Sabun",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.369047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_teleskop.md",
+      "title": "Sabun Mengintip Semesta",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.369047+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_telur_(hasil_unggas_piaraan).md",
+      "title": "Sabun Cair dan Unggas Pagi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.370063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tepung_tapioka.md",
+      "title": "Gelembung Sabun dan Debu Kanji yang Menyesatkan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.370063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_tepung_terigu.md",
+      "title": "Aroma Gandum Lautan Birokrasi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.371067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_termometer.md",
+      "title": "Misteri Mandi Pagi dan Angka-Angka Digital yang Tak Sopan",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.371067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_termos.md",
+      "title": "Ritual Subuh Beraroma Kepanikan Sintetis",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.372254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_terowongan.md",
+      "title": "Busa Menggiring Kita ke Perut Bumi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.372254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_terumbu_karang.md",
+      "title": "Buih Karang Pembuat Onar",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.373467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tikar_anyaman.md",
+      "title": "Efisiensi Wangi Rotan Pagi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.373467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_tiket_konser.md",
+      "title": "Kegelisahan Aroma Birokrasi Pagi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.374728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_timbangan_badan.md",
+      "title": "Operasi Kebersihan Aura Pagi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.374728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_tirai_jendela.md",
+      "title": "Tirai Jendela dan Sabun Pembuka Semesta",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.376067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_tisu_toilet.md",
+      "title": "Busa Sabun dan Gulungan Kertas yang Menguap",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.377091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_topi_timah.md",
+      "title": "Buih Berkilau dan Konspirasi Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.377091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_tornado.md",
+      "title": "Busa Laut Dan Angin Puyuh Lokal",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.378447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_travel_murah.md",
+      "title": "Ekspedisi Ekonomis Berbusa",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.378447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tupai.md",
+      "title": "Insiden Sabun Cair dan Invasi Tupai Kacang",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.379884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_tutup_botol.md",
+      "title": "Kepanikan Biru Laut Penghilang Penutup",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.381315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_ubin_lantai.md",
+      "title": "Insiden Sabun Cair dan Simfoni Lantai Kamar Mandi",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.382446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "shower_gel_ukuran_spasi.md",
+      "title": "Perkara Titik Koma di Bawah Pancuran",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.382446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_ulat_bulu.md",
+      "title": "Operasi Pengeluaran Invertebrata Berlendir",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.383579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_video_VHS.md",
+      "title": "Sabun Cair Samudera Dan Seminar Desahan Sinkron",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.383579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_visual_novel.md",
+      "title": "Mandi Pagi Bersama Takdir Cair",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.384623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_voucher_belanja.md",
+      "title": "Insiden Busa Kosmik dan Kupon Keramat",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.384623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_wahana_rumah_hantu.md",
+      "title": "Insiden Licin di Antara Arwah Palsu",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.385837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "shower_gel_waterpark.md",
+      "title": "Insiden Licin di Laguna Labil",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.385837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_writer_s_block.md",
+      "title": "Konspirasi Busa Laut Dalam Botol",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.386944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "shower_gel_zat_besi.md",
+      "title": "Bilasan Pagi Penuh Kekuatan Baja",
+      "path": "gemini/benda/370 Shower Gel/shower_gel_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.386944+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 431,
+  "readingTimeMinutes": 2175,
+  "totalFileCount": 431,
+  "totalReadingTimeMinutes": 2175,
+  "lastUpdated": "2025-05-09T03:38:01.849913+00:00"
+}

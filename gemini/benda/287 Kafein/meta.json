@@ -1,0 +1,2798 @@
+{
+  "name": "287 Kafein",
+  "path": "gemini/benda/287 Kafein",
+  "files": [
+    {
+      "name": "kafein_DLC_(Downloadable_Content).md",
+      "title": "Paket Stimulan Tambahan",
+      "path": "gemini/benda/287 Kafein/kafein_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.253219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_GPU_terbaru.md",
+      "title": "Kopi Kuantum dan Kartu Grafis Gelisah",
+      "path": "gemini/benda/287 Kafein/kafein_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.254723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_Highlighter_warna-warni.md",
+      "title": "Dokumen Bercahaya di Ujung Tenggat",
+      "path": "gemini/benda/287 Kafein/kafein_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.255661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_Mesin_Babbage.md",
+      "title": "Mesin Pengolah Angka Beraroma Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.255661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_TV_hitam_putih.md",
+      "title": "Monokrom Menggantikan Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.256663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_abakus_sempoa.md",
+      "title": "Manik Manik Kehidupan Berkafein",
+      "path": "gemini/benda/287 Kafein/kafein_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.256663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_acara_sains_populer_di_tv.md",
+      "title": "Prediksi Cuaca dari Dasar Cangkir",
+      "path": "gemini/benda/287 Kafein/kafein_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.256663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_air_kelapa.md",
+      "title": "Kegelisahan Tropis Yang Menenangkan",
+      "path": "gemini/benda/287 Kafein/kafein_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.257925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_air_putih.md",
+      "title": "Hidrasi Atau Mati Gaya",
+      "path": "gemini/benda/287 Kafein/kafein_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.257925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_alat_dapur.md",
+      "title": "Pagi yang Agak Terlalu Berkafein",
+      "path": "gemini/benda/287 Kafein/kafein_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.257925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_alat_kantor.md",
+      "title": "Konspirasi Klip Kertas dan Kopi Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.259236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_alat_medis.md",
+      "title": "Denyut Nadi Aroma Moka",
+      "path": "gemini/benda/287 Kafein/kafein_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.259236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_alat_olahraga.md",
+      "title": "Mesin Gerak Badan Peminum Kopi Garis Keras",
+      "path": "gemini/benda/287 Kafein/kafein_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.260237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_alat_pel.md",
+      "title": "Operasi Pembersihan Subatomik Lorong Tujuh",
+      "path": "gemini/benda/287 Kafein/kafein_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.260237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_alat_pembuka_botol.md",
+      "title": "Cairan Pencerah dan Tuas Kehidupan",
+      "path": "gemini/benda/287 Kafein/kafein_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.260237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_alat_pembuka_kaleng.md",
+      "title": "Konspirasi Kaleng Kopi yang Terlupakan",
+      "path": "gemini/benda/287 Kafein/kafein_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.261497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_alat_peraga.md",
+      "title": "Presentasi Propelan Pagi Profesor",
+      "path": "gemini/benda/287 Kafein/kafein_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.262528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_alat_rumah_tangga.md",
+      "title": "Manual Pengoperasian Mesin Kopi yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/287 Kafein/kafein_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.263576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_alat_sekolah.md",
+      "title": "Penggaris Segitiga Menuju Kewarasan",
+      "path": "gemini/benda/287 Kafein/kafein_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.264885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_aliran_minimalis.md",
+      "title": "Ruang Hampa Beraroma Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.264885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_amuba.md",
+      "title": "Organisme Bersel Tunggal Menginginkan Gula",
+      "path": "gemini/benda/287 Kafein/kafein_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.265899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_anak_magang.md",
+      "title": "Mesin Kopi Sakti dan Anak Magang Aneh",
+      "path": "gemini/benda/287 Kafein/kafein_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.265899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_angin_sepoi-sepoi.md",
+      "title": "Manual Pengguna Kafein yang Tidak Pernah Diminta",
+      "path": "gemini/benda/287 Kafein/kafein_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.265899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_angka_keberuntungan.md",
+      "title": "Tujuh Ratus Empat Puluh Tiga Tetes Kopi Menuju Petaka",
+      "path": "gemini/benda/287 Kafein/kafein_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.266913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_angka_sial.md",
+      "title": "Perkara Seduhan Ketujuhbelas",
+      "path": "gemini/benda/287 Kafein/kafein_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.266913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_animatronik.md",
+      "title": "Logika Cair Di Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.267936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_antrian_panjang.md",
+      "title": "Simfoni Pagi Tanpa Nada Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.268539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_api_unggun.md",
+      "title": "Ritual Kafein Tengah Malam Di Tepi Bara",
+      "path": "gemini/benda/287 Kafein/kafein_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.268539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_apokalips_zombie.md",
+      "title": "Kopi Pahit Akhir Zaman",
+      "path": "gemini/benda/287 Kafein/kafein_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.269541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_asap_tebal.md",
+      "title": "Konspirasi Uap Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.269541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_aspirin.md",
+      "title": "Konspirasi Pil Putih Kecil",
+      "path": "gemini/benda/287 Kafein/kafein_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.270353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_atap_genteng.md",
+      "title": "Kegaduhan Kafein di Ketinggian Keramik",
+      "path": "gemini/benda/287 Kafein/kafein_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.270353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_babi_hutan.md",
+      "title": "Operasi Kopi Pagi dan Invasi Berbulu",
+      "path": "gemini/benda/287 Kafein/kafein_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.271355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_baca_pidato.md",
+      "title": "Getaran Kata Di Bawah Lampu Neon Pucat",
+      "path": "gemini/benda/287 Kafein/kafein_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.271355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bahasa_buatan.md",
+      "title": "Eksperimen Linguistik di Kedai Kopi Paling Gelisah di Dunia",
+      "path": "gemini/benda/287 Kafein/kafein_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.272614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bahasa_hewan.md",
+      "title": "Manual Terjemahan Merpati Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.272614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_bahasa_non-verbal.md",
+      "title": "Manifesto Kedutan Alis Kiri",
+      "path": "gemini/benda/287 Kafein/kafein_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.273509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_baking_soda.md",
+      "title": "Ledakan Busa Di Cangkir Kopi Kehidupan",
+      "path": "gemini/benda/287 Kafein/kafein_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.273509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_balapan_karung.md",
+      "title": "Lompatan Kopi Menuju Garis Finis Goni",
+      "path": "gemini/benda/287 Kafein/kafein_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.274468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_balon_udara_mainan.md",
+      "title": "Eskapisme Berbahan Bakar Kafein dan Udara Panas Miniatur",
+      "path": "gemini/benda/287 Kafein/kafein_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.274468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bambu.md",
+      "title": "Tanaman Paling Rapi Sedunia",
+      "path": "gemini/benda/287 Kafein/kafein_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.275470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_banana_split.md",
+      "title": "Pukulan Ganda Pencuci Mulut di Pinggir Jurang Kewarasan",
+      "path": "gemini/benda/287 Kafein/kafein_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.275470+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_bangku_sekolah.md",
+      "title": "Balada Meja Belajar Bergetar",
+      "path": "gemini/benda/287 Kafein/kafein_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.275470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_bantal_leher.md",
+      "title": "Paradoks Istirahat yang Membangunkan",
+      "path": "gemini/benda/287 Kafein/kafein_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.276719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_barang_KW_imitasi.md",
+      "title": "Efek Plasebo yang Terlalu Bersemangat",
+      "path": "gemini/benda/287 Kafein/kafein_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.276719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_barang_dari_kayu.md",
+      "title": "Simfoni Serbuk Gergaji dan Seduhan Pahit",
+      "path": "gemini/benda/287 Kafein/kafein_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.276719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_barang_sekali_pakai.md",
+      "title": "Gelas Kopi Menolak Dibuang Begitu Saja",
+      "path": "gemini/benda/287 Kafein/kafein_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.278009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_baterai.md",
+      "title": "Manual Operasional Kafein Bervoltase",
+      "path": "gemini/benda/287 Kafein/kafein_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.278009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_batu_karang.md",
+      "title": "Kopi Pagi dan Konspirasi Karang",
+      "path": "gemini/benda/287 Kafein/kafein_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.279012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_batu_permata.md",
+      "title": "Manual Perawatan Geoda yang Kecanduan Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.279653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_batu_sungai.md",
+      "title": "Riwayat Kerikil Pemicu Semangat Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.280723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_belajar_sistem_flashcard.md",
+      "title": "Kartu Memori dan Kopi Kosmik",
+      "path": "gemini/benda/287 Kafein/kafein_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.280723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bengkel_servis_perbaikan.md",
+      "title": "Operasi Oktan Overdosis Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.280723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_benih.md",
+      "title": "Proyeksi Produktivitas Perkebunan Pribadi",
+      "path": "gemini/benda/287 Kafein/kafein_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.281739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_berburu.md",
+      "title": "Perburuan Pagi Beraroma Robusta",
+      "path": "gemini/benda/287 Kafein/kafein_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.282438+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_beton.md",
+      "title": "Cairan Pembangkit Semen Semangat",
+      "path": "gemini/benda/287 Kafein/kafein_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.282438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_bilangan_tak_berhingga.md",
+      "title": "Gilingan Kopi Menuju Abadi",
+      "path": "gemini/benda/287 Kafein/kafein_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.283440+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kafein_bintang_laut.md",
+      "title": "Gejolak Eksistensial di Dasar Cangkir Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.283440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_blender_dapur.md",
+      "title": "Mesin Penggiling Kopi dan Kekacauan Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.284240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bola_kristal.md",
+      "title": "Ramalan Gemetar Secangkir Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.284240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bonsai.md",
+      "title": "Akar Berkafein Pohon Kerdil",
+      "path": "gemini/benda/287 Kafein/kafein_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.284240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_botol_susu_bayi.md",
+      "title": "Formula Pertumbuhan Jenggot Kilat",
+      "path": "gemini/benda/287 Kafein/kafein_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.284240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_branding_produk.md",
+      "title": "Sentral Stimulasi Sentosa",
+      "path": "gemini/benda/287 Kafein/kafein_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.286074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_brownies_coklat.md",
+      "title": "Kegelisahan Kafeinik Coklat Pekat",
+      "path": "gemini/benda/287 Kafein/kafein_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.286614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_buah_apukat.md",
+      "title": "Balada Biji Kopi dan Buah Mentega Ganjil",
+      "path": "gemini/benda/287 Kafein/kafein_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.286614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bubur_(konteks__makanan).md",
+      "title": "Sarapan Pagi Pengguncang Persepsi",
+      "path": "gemini/benda/287 Kafein/kafein_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.287872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_buket_bunga.md",
+      "title": "Konspirasi Krisan Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.288440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_buku_bergambar.md",
+      "title": "Manual Minum Gambar Sebelum Tenggat",
+      "path": "gemini/benda/287 Kafein/kafein_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.288440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_buku_mewarnai.md",
+      "title": "Pagi yang Terlalu Berwarna Untuk Dimengerti",
+      "path": "gemini/benda/287 Kafein/kafein_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.288440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_buku_pelajaran_bahasa_inggris.md",
+      "title": "Bahasa Inggris Bikin Jantung Berdebar",
+      "path": "gemini/benda/287 Kafein/kafein_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.289746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_buku_teka-teki_silang.md",
+      "title": "Misteri Labyrinth Pikiran Nomor Empat Puluh Dua",
+      "path": "gemini/benda/287 Kafein/kafein_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.290288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_buku_tulis.md",
+      "title": "Kopi Tanpa Akhir Agenda Yang Lupa",
+      "path": "gemini/benda/287 Kafein/kafein_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.290288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bumper_cars.md",
+      "title": "Senggolan Pagi Hari yang Terlalu Semangat",
+      "path": "gemini/benda/287 Kafein/kafein_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.290288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bunga_bangkai.md",
+      "title": "Aroma Ambiguitas Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.291290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_bunga_matahari.md",
+      "title": "Bunga Matahari Bergetar di Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.291290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_cacing_tanah.md",
+      "title": "Ritual Pagi dan Revolusi Lumbricina",
+      "path": "gemini/benda/287 Kafein/kafein_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.292762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_cahaya_bulan.md",
+      "title": "Kopi Pahit Sinar Bulan Pucat",
+      "path": "gemini/benda/287 Kafein/kafein_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.292762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_capybara.md",
+      "title": "Proyek Pengerat Pembawa Damai Paling Meresahkan",
+      "path": "gemini/benda/287 Kafein/kafein_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.293764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_cara_baru_pengawetan_makanan.md",
+      "title": "Kudapan Abadi Warung Pak Bronto",
+      "path": "gemini/benda/287 Kafein/kafein_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.293764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_caviar.md",
+      "title": "Kopi Pagi Hari Para Ikan Mahal",
+      "path": "gemini/benda/287 Kafein/kafein_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.293764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_cawan_mangkok.md",
+      "title": "Wadah Kopi Yang Mengerti Fisika Kuantum",
+      "path": "gemini/benda/287 Kafein/kafein_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.295800+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_celengan.md",
+      "title": "Celengan Anti Kantuk Penambah Cuan",
+      "path": "gemini/benda/287 Kafein/kafein_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.295800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_cengkeh.md",
+      "title": "Aroma Revolusi Dalam Secangkir Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.296973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_centaur.md",
+      "title": "Problematika Empat Kaki dan Secangkir Energi",
+      "path": "gemini/benda/287 Kafein/kafein_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.296973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_cerita_versi_revisionis.md",
+      "title": "Riwayat Kopi Yang Terlupa Tapi Sebenarnya Tidak",
+      "path": "gemini/benda/287 Kafein/kafein_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.297976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_cheat_game.md",
+      "title": "Kode Kehidupan Rasa Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.297976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_cosplay.md",
+      "title": "Espreso Ekstasi Kabupaten Karanganyar",
+      "path": "gemini/benda/287 Kafein/kafein_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.297976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_cryptozoology.md",
+      "title": "Kopi Kriptid dan Konspirasi Karung Goni",
+      "path": "gemini/benda/287 Kafein/kafein_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.299229+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_cumi-cumi.md",
+      "title": "Espreso Delapan Lengan Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.299229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_dadu.md",
+      "title": "Minuman Pagi Berisiko Tinggi",
+      "path": "gemini/benda/287 Kafein/kafein_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.300231+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_daerah_kutub.md",
+      "title": "Kiamat Tanpa Espreso",
+      "path": "gemini/benda/287 Kafein/kafein_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.300706+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kafein_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Energi Pagi Hari Yang Membingungkan Angka",
+      "path": "gemini/benda/287 Kafein/kafein_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.300706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Perburuan Kafein dan Kode Rahasia E472b",
+      "path": "gemini/benda/287 Kafein/kafein_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.301708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_dasar_palung_mariana.md",
+      "title": "Perkolasi Tekanan Tertinggi",
+      "path": "gemini/benda/287 Kafein/kafein_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.301708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_daun_kering.md",
+      "title": "Gemetar Gegara Guguran",
+      "path": "gemini/benda/287 Kafein/kafein_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.301708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_debu.md",
+      "title": "Guncangan Serbuk Coklat",
+      "path": "gemini/benda/287 Kafein/kafein_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.302986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_deja_vu.md",
+      "title": "Secangkir Pengulangan Tak Terhindarkan",
+      "path": "gemini/benda/287 Kafein/kafein_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.302986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_di_atas_meja_makan.md",
+      "title": "Paradoks Permukaan Datar Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.302986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_diet_keto.md",
+      "title": "Perburuan Lemak di Departemen Debu",
+      "path": "gemini/benda/287 Kafein/kafein_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.304516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_dispenser.md",
+      "title": "Mesin Penyeduh Kegelisahan Universal",
+      "path": "gemini/benda/287 Kafein/kafein_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.304516+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kafein_dodecahedron.md",
+      "title": "Geometri Pagi yang Meruncing",
+      "path": "gemini/benda/287 Kafein/kafein_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.305536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_dungeon_gelap.md",
+      "title": "Ruang Bawah Tanah Kopi Pahit",
+      "path": "gemini/benda/287 Kafein/kafein_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.305536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_ekspresi_wajah.md",
+      "title": "Wajah Kopi Senin Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.305536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_emoji_dan_atau_emoticon.md",
+      "title": "Ekspedisi Piktogram Berkedip",
+      "path": "gemini/benda/287 Kafein/kafein_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.306561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_ending_alternatif.md",
+      "title": "Kronologi Kafein Konfusius",
+      "path": "gemini/benda/287 Kafein/kafein_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.306561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_flash_disk.md",
+      "title": "Secangkir Ambisi dan Sejuta Gigabyte Kepanikan",
+      "path": "gemini/benda/287 Kafein/kafein_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.307585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_font_pairing.md",
+      "title": "Kopi Pahit Huruf Miring",
+      "path": "gemini/benda/287 Kafein/kafein_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.307585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_food_court.md",
+      "title": "Riwayat Getar Kafein di Pusat Jajan",
+      "path": "gemini/benda/287 Kafein/kafein_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.308610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_foto_orang_penting_di_dinding.md",
+      "title": "Dinding Berkedip dan Kopi Mematikan",
+      "path": "gemini/benda/287 Kafein/kafein_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.308610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_fotokopi.md",
+      "title": "Kronik Kertas Keracunan Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.308610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_gado-gado.md",
+      "title": "Kode Rahasia Bumbu Kacang",
+      "path": "gemini/benda/287 Kafein/kafein_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.309700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_game_bajakan.md",
+      "title": "Ritual Pagi dan Perangkat Lunak Meragukan",
+      "path": "gemini/benda/287 Kafein/kafein_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.310897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_game_open_world.md",
+      "title": "Realitas Rendah Kafein Tinggi Piksel",
+      "path": "gemini/benda/287 Kafein/kafein_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.310897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_gantungan_baju.md",
+      "title": "Cangkir yang Menggantung di Udara",
+      "path": "gemini/benda/287 Kafein/kafein_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.311903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_garansi.md",
+      "title": "Jaminan Kafein Atau Kewarasan Anda Kembali",
+      "path": "gemini/benda/287 Kafein/kafein_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.311903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_gaya_dramatis.md",
+      "title": "Secangkir Pagi Pemicu Opera Sabun Kantor",
+      "path": "gemini/benda/287 Kafein/kafein_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.312917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_gayung_air.md",
+      "title": "Ritual Pagi Beraroma Kopi Gayung",
+      "path": "gemini/benda/287 Kafein/kafein_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.312917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_genangan.md",
+      "title": "Insiden Trotoar Cair Sebelum Dosis Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.313935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_gergaji.md",
+      "title": "Mesin Potong dan Secangkir Semangat Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.313935+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_gorong-gorong_kota.md",
+      "title": "Aroma Pagi Hari di Perut Bumi",
+      "path": "gemini/benda/287 Kafein/kafein_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.314948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_grafika_komputer.md",
+      "title": "Mesin Render Kopi Seduh Otak",
+      "path": "gemini/benda/287 Kafein/kafein_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.315953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_gramafon.md",
+      "title": "Mesin Musik Pengocok Sel Saraf",
+      "path": "gemini/benda/287 Kafein/kafein_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.315953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_gula_pasir.md",
+      "title": "Misteri Butiran Terakhir",
+      "path": "gemini/benda/287 Kafein/kafein_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.316972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_gulai_kambing.md",
+      "title": "Domba Berlari di Atas Papan Ketik",
+      "path": "gemini/benda/287 Kafein/kafein_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.316972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_gurita.md",
+      "title": "Delapan Lengan Merengkuh Espresso",
+      "path": "gemini/benda/287 Kafein/kafein_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.316972+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_hadiah_promo.md",
+      "title": "Guncangan Ganda Gelas Kopi Kelima",
+      "path": "gemini/benda/287 Kafein/kafein_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.318019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_halloween.md",
+      "title": "Malam Keramat Penuh Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.318019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_handuk_mandi.md",
+      "title": "Ritual Pagi Yang Mengguncang Serat Kain",
+      "path": "gemini/benda/287 Kafein/kafein_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.319032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_happily_ever_after.md",
+      "title": "Mesin Kopi Penentu Jodoh Abadi",
+      "path": "gemini/benda/287 Kafein/kafein_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.319032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_hiasan_dinding.md",
+      "title": "Seni Stimulan di Dinding Kelabu",
+      "path": "gemini/benda/287 Kafein/kafein_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.320037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_higienitas.md",
+      "title": "Inspeksi Mendadak di Warung Kejutan Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.320037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_hompimpa.md",
+      "title": "Pertaruhan Telapak Tangan Demi Ketenangan Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.321041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_igloo.md",
+      "title": "Ekspedisi Es Kopi Setengah Beku",
+      "path": "gemini/benda/287 Kafein/kafein_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.321041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_ikan_bandeng.md",
+      "title": "Insomnia Sisik Perak",
+      "path": "gemini/benda/287 Kafein/kafein_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.322076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_ikan_kepala.md",
+      "title": "Manual Operasional Untuk Pagi yang Lebih Baik",
+      "path": "gemini/benda/287 Kafein/kafein_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.322076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_ikan_sidat.md",
+      "title": "Cairan Pagi Pembangkit Jiwa Licin",
+      "path": "gemini/benda/287 Kafein/kafein_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.323079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_ilalang_(alang-alang).md",
+      "title": "Misteri Metabolisme Merayap",
+      "path": "gemini/benda/287 Kafein/kafein_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.323079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_interpretive_dance.md",
+      "title": "Ritme Laporan Keuangan Kuartalan",
+      "path": "gemini/benda/287 Kafein/kafein_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.323079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Logika Cair Pengelola Aset",
+      "path": "gemini/benda/287 Kafein/kafein_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.324082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_irigasi.md",
+      "title": "Kopi Pagi Sepanjang Hari",
+      "path": "gemini/benda/287 Kafein/kafein_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.324082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jadwal_mendadak.md",
+      "title": "Kronik Kopi Pagi Yang Terinterupsi",
+      "path": "gemini/benda/287 Kafein/kafein_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.325085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jajanan_pasar.md",
+      "title": "Gula Jawa Menuju Ledakan Kosmik",
+      "path": "gemini/benda/287 Kafein/kafein_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.325085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jam_pasir.md",
+      "title": "Kronik Kopi Kosmik di Persimpangan Waktu",
+      "path": "gemini/benda/287 Kafein/kafein_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.326381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jam_saku.md",
+      "title": "Guncangan Pukul Setengah Delapan",
+      "path": "gemini/benda/287 Kafein/kafein_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.326907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jamu_tradisional.md",
+      "title": "Turbulensi Temulawak di Pagi Buta",
+      "path": "gemini/benda/287 Kafein/kafein_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.326907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jamur.md",
+      "title": "Kopi Pagi Hari Mengandung Kejutan Berspora",
+      "path": "gemini/benda/287 Kafein/kafein_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.327918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_jamur_truffle.md",
+      "title": "Gejolak Lambung Demi Kemewahan Hutan",
+      "path": "gemini/benda/287 Kafein/kafein_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.327918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jaring_laba-laba.md",
+      "title": "Kopi Pagi dan Konspirasi Delapan Kaki",
+      "path": "gemini/benda/287 Kafein/kafein_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.328930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_jaring_nelayan.md",
+      "title": "Misteri Kopi Aroma Laut Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.328930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jembatan_gantung.md",
+      "title": "Goyangan Kafein Di Atas Jurang Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.329943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jepit_rambut.md",
+      "title": "Insiden Klip Rambut Berkafein Tinggi",
+      "path": "gemini/benda/287 Kafein/kafein_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.330319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_jepitan_baju.md",
+      "title": "Jepitan Terakhir Sebelum Kopi Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.330319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_jimat_keberuntungan.md",
+      "title": "Tutup Botol Penyelamat Semesta Perkantoran",
+      "path": "gemini/benda/287 Kafein/kafein_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.331322+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_jump_scare.md",
+      "title": "Anomali Kardus dan Kopi Pukul Tiga Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.331322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kaca_pembesar.md",
+      "title": "Misteri Biji Kopi yang Terlalu Bersemangat",
+      "path": "gemini/benda/287 Kafein/kafein_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.331322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kain_lap.md",
+      "title": "Keajaiban Serat Mikro di Pagi yang Bergejolak",
+      "path": "gemini/benda/287 Kafein/kafein_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.332646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kain_sutra.md",
+      "title": "Konspirasi Benang Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.332646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kaktus.md",
+      "title": "Pukulan Kafein Kaktus Gurun Gobi",
+      "path": "gemini/benda/287 Kafein/kafein_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.333650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kalender_meja.md",
+      "title": "Algoritma Ruang Waktu Mesin Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.333650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kalkun.md",
+      "title": "Para Pekerja Berbulu Membutuhkan Stimulan",
+      "path": "gemini/benda/287 Kafein/kafein_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.335104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kamera_film.md",
+      "title": "Kopikalips Optikal",
+      "path": "gemini/benda/287 Kafein/kafein_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.335104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kamera_pinhole.md",
+      "title": "Kopi Pagi dan Distorsi Optik Spontan",
+      "path": "gemini/benda/287 Kafein/kafein_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.335104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kamera_polaroid.md",
+      "title": "Mesin Pengganda Kecemasan Instan",
+      "path": "gemini/benda/287 Kafein/kafein_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.336403+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kaos_sablon.md",
+      "title": "Kaus Kopi dan Konsekuensi Literal",
+      "path": "gemini/benda/287 Kafein/kafein_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.336403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kapsul_obat.md",
+      "title": "Manual Pengoperasian Mesin Seduh Revolusioner",
+      "path": "gemini/benda/287 Kafein/kafein_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.337405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kapur.md",
+      "title": "Elegi Espresso Kapur",
+      "path": "gemini/benda/287 Kafein/kafein_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.337405+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kapur_barus_(camphor).md",
+      "title": "Kopi Pagi Dengan Aroma Lemari Nenek",
+      "path": "gemini/benda/287 Kafein/kafein_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.337405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_karaoke.md",
+      "title": "Frekuensi Aneh Penenang Hama Kota",
+      "path": "gemini/benda/287 Kafein/kafein_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.338674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_karat_logam.md",
+      "title": "Sindrom Besi Berkafein",
+      "path": "gemini/benda/287 Kafein/kafein_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.338674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_karet_gelang.md",
+      "title": "Anomali Elastis di Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.338674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_karnaval.md",
+      "title": "Malam Terang Benderang di Korsel Kejut",
+      "path": "gemini/benda/287 Kafein/kafein_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.339676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kartu_koleksi.md",
+      "title": "Kopi Kumbang Kertas",
+      "path": "gemini/benda/287 Kafein/kafein_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.339676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_karung_goni.md",
+      "title": "Kegelisahan Akut Akibat Karung Goni",
+      "path": "gemini/benda/287 Kafein/kafein_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.341033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kastil_kuno.md",
+      "title": "Batuan Berdengung Cairan Mengepul",
+      "path": "gemini/benda/287 Kafein/kafein_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.341033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kata-kata_motivasi.md",
+      "title": "Gelas Kopi Menuju Pencerahan Getar",
+      "path": "gemini/benda/287 Kafein/kafein_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.342002+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kayu_bakar.md",
+      "title": "Energi Tersembunyi Ranting Kering",
+      "path": "gemini/benda/287 Kafein/kafein_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.342516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_keamanan_siber.md",
+      "title": "Insomnia Digital dan Secangkir Bencana Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.342516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kecap_manis.md",
+      "title": "Cairan Hitam Pembawa Petaka Atau Solusi Entahlah",
+      "path": "gemini/benda/287 Kafein/kafein_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.343571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kecepatan_download.md",
+      "title": "Sambungan Jiwa dan Algoritma Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.344795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kedelai.md",
+      "title": "Saga Kedelai Kafein Penghancur Kewarasan",
+      "path": "gemini/benda/287 Kafein/kafein_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.344795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kelinci.md",
+      "title": "Kopi Kelinci Melompat Jauh",
+      "path": "gemini/benda/287 Kafein/kafein_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.345809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kemenyan.md",
+      "title": "Aroma Produktivitas Pagi yang Menyesatkan",
+      "path": "gemini/benda/287 Kafein/kafein_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.345809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kenaikan_gaji.md",
+      "title": "Gaji Beraroma Espresso",
+      "path": "gemini/benda/287 Kafein/kafein_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.346713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kenaikan_pangkat.md",
+      "title": "Ritual Kopi Pengatrol Nasib",
+      "path": "gemini/benda/287 Kafein/kafein_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.346713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kepadatan_penduduk.md",
+      "title": "Distrik Tujuh Berdenyut Terlalu Kencang",
+      "path": "gemini/benda/287 Kafein/kafein_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.347715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kepunahan_dinosaurus.md",
+      "title": "Gemetar Pagi dan Rahang Raksasa",
+      "path": "gemini/benda/287 Kafein/kafein_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.347715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_keramba_ikan.md",
+      "title": "Proyek Percepatan Perikanan Perkotaan",
+      "path": "gemini/benda/287 Kafein/kafein_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.347715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_keran_air.md",
+      "title": "Pagi Hari Tanpa Interupsi Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.349023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kerang_mutiara.md",
+      "title": "Rahasia Seduh Kerang Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.349023+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kerja_part_time.md",
+      "title": "Espreso Pencerah Nalar Sekaligus Perusak Akal",
+      "path": "gemini/benda/287 Kafein/kafein_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.350025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kertas_kado.md",
+      "title": "Misteri Origami Kafeinik",
+      "path": "gemini/benda/287 Kafein/kafein_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.350479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kertas_karbon.md",
+      "title": "Noda Biru Getaran Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.351019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_keyboard_komputer.md",
+      "title": "PapanKetikPemurnianJiwa",
+      "path": "gemini/benda/287 Kafein/kafein_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.351019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kincir_angin.md",
+      "title": "Rapat Kopi Kincir Angin",
+      "path": "gemini/benda/287 Kafein/kafein_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.352020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_kloning_makhluk.md",
+      "title": "Secangkir Duplikat Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.352020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_klub_debat.md",
+      "title": "Perdebatan Pahit Sepahit Ampas Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.353027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kolam_hias.md",
+      "title": "Ikan Mas Berdansa Di Atas Espresso",
+      "path": "gemini/benda/287 Kafein/kafein_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.353027+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kolam_renang.md",
+      "title": "Manual Mengapung Dengan Pikiran",
+      "path": "gemini/benda/287 Kafein/kafein_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.354092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kolong_tempat_tidur.md",
+      "title": "Gemetar di Bawah Ranjang",
+      "path": "gemini/benda/287 Kafein/kafein_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.354549+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_komik_jepang_(manga).md",
+      "title": "Balada Kopi Hitam dan Samurai Mengantuk",
+      "path": "gemini/benda/287 Kafein/kafein_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.354549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kompor.md",
+      "title": "Mesin Desis Pembawa Wahyu Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.355551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_koper.md",
+      "title": "Koper Kopi Kosmik Konspirasi",
+      "path": "gemini/benda/287 Kafein/kafein_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.355551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kota_obat.md",
+      "title": "Regimen Pagi dan Kekacauan Pil Sehat",
+      "path": "gemini/benda/287 Kafein/kafein_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.355551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kota_pintar_(smart_city).md",
+      "title": "Algoritma Pagi yang Gelisah",
+      "path": "gemini/benda/287 Kafein/kafein_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.357053+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kotak_kardus.md",
+      "title": "Fenomena Kardus Pagi yang Mengejutkan",
+      "path": "gemini/benda/287 Kafein/kafein_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.358193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kotak_pensil.md",
+      "title": "Kotak Ajaib Pemacu Jantung",
+      "path": "gemini/benda/287 Kafein/kafein_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.358193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kristal_salju.md",
+      "title": "Serbuan Serbuk Putih Berenergi",
+      "path": "gemini/benda/287 Kafein/kafein_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.359679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kuburan_kapal.md",
+      "title": "Bahaya Laten Minuman Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.360257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_kubus_rubik.md",
+      "title": "Enigma Kotak Warna Berkafein Tinggi",
+      "path": "gemini/benda/287 Kafein/kafein_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.360257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kuda_nil.md",
+      "title": "Balada Amfibi Berdenyut Kencang",
+      "path": "gemini/benda/287 Kafein/kafein_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.361259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kue_macaron.md",
+      "title": "Pagi yang Bergetar Rasa Vanila",
+      "path": "gemini/benda/287 Kafein/kafein_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.361259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kue_mochi.md",
+      "title": "Energi Pagi Kenyal Tak Terduga",
+      "path": "gemini/benda/287 Kafein/kafein_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.362386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kunci_inggris.md",
+      "title": "Operasi Penyelamatan Tekanan Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.362386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kupon_diskon.md",
+      "title": "Mesin Pembuat Panik Dengan Aroma Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.363389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kupu-kupu.md",
+      "title": "Lepidoptera Laten dalam Latte",
+      "path": "gemini/benda/287 Kafein/kafein_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.363779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kursi_beroda.md",
+      "title": "Stimulan Subuh dan manuver Kursi Kantor",
+      "path": "gemini/benda/287 Kafein/kafein_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.363779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_kursi_goyang.md",
+      "title": "Goyangan Hiperaktif Mesin Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.364781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_label_harga.md",
+      "title": "Mesin Tiket Kopi Bermasalah",
+      "path": "gemini/benda/287 Kafein/kafein_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.364781+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_labirin.md",
+      "title": "Ekspres Kopi Menuju Ketidakpastian Koridor",
+      "path": "gemini/benda/287 Kafein/kafein_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.364781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_lada_hitam.md",
+      "title": "Perkara Tujuh Belas Menit Lada Hitam",
+      "path": "gemini/benda/287 Kafein/kafein_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.366064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_lagu_pengantar_tidur.md",
+      "title": "Simfoni Biji Kopi dan Mimpi Buruk Domba Elektrik",
+      "path": "gemini/benda/287 Kafein/kafein_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.366064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_lampion.md",
+      "title": "Misteri Redupnya Kota Penuh Energi",
+      "path": "gemini/benda/287 Kafein/kafein_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.367066+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_lampu_petromax.md",
+      "title": "Ritual Pagi Berbahan Bakar Minyak",
+      "path": "gemini/benda/287 Kafein/kafein_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.367878+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_lampu_sorot.md",
+      "title": "Kegemparan Cahaya Pagi Berkafein",
+      "path": "gemini/benda/287 Kafein/kafein_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.367878+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_lampu_tidur.md",
+      "title": "Ritual Malam Pak Broto yang Terlalu Berenergi",
+      "path": "gemini/benda/287 Kafein/kafein_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.368880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_latihan_kebugaran.md",
+      "title": "Denyut Nadi di Ambang Kehancuran Espresso",
+      "path": "gemini/benda/287 Kafein/kafein_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.368880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_layout_dark_mode.md",
+      "title": "Kegelapan Pekat Berkafein",
+      "path": "gemini/benda/287 Kafein/kafein_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.369785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_lemari_laci.md",
+      "title": "Manual Pengoperasian Laci Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.369785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_lilin_ulang_tahun.md",
+      "title": "Perihal Stimulan dan Api Harapan Kecil",
+      "path": "gemini/benda/287 Kafein/kafein_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.369785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_loket.md",
+      "title": "Kopi Penunggu Antrean Abadi",
+      "path": "gemini/benda/287 Kafein/kafein_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.371069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_mahkota.md",
+      "title": "Mahkota Berdosis Tinggi",
+      "path": "gemini/benda/287 Kafein/kafein_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.371069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_mahluk_mitologi.md",
+      "title": "Kantuk Abadi Beraroma Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.372087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_main_hujan.md",
+      "title": "Hari Ketika Air Langit Berkonspirasi Dengan Biji Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.372087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_majalah_fesyen.md",
+      "title": "Jurnal Jitter Jubah Jengki",
+      "path": "gemini/benda/287 Kafein/kafein_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.372087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_makanan_beku.md",
+      "title": "Perang Dingin di Mesin Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.373089+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kafein_makanan_impor.md",
+      "title": "Revolusi Energi dari Rak Paling Bawah",
+      "path": "gemini/benda/287 Kafein/kafein_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.373089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_makanan_manis.md",
+      "title": "Revolusi Gula di Tikungan Jalan",
+      "path": "gemini/benda/287 Kafein/kafein_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.374414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_manisan.md",
+      "title": "Manual Mengoperasikan Hiperaktif",
+      "path": "gemini/benda/287 Kafein/kafein_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.377144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_map_folder.md",
+      "title": "Dokumen Hilang Di Tengah Riuh Espreso",
+      "path": "gemini/benda/287 Kafein/kafein_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.396804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_masker_wajah.md",
+      "title": "Wajah Terjaga Jiwa Gelisah",
+      "path": "gemini/benda/287 Kafein/kafein_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.400536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_maskot_hewan.md",
+      "title": "Kapibara Kafein Kiamat Kecil",
+      "path": "gemini/benda/287 Kafein/kafein_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.400536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_medali.md",
+      "title": "Medali Emas Kopi Pahit",
+      "path": "gemini/benda/287 Kafein/kafein_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.401538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_medusa.md",
+      "title": "Rambut Keriting Batu dan Kopi Pahit",
+      "path": "gemini/benda/287 Kafein/kafein_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.402538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_meja_bundar_ksatria.md",
+      "title": "Dekrit Kafein di Meja Kusam",
+      "path": "gemini/benda/287 Kafein/kafein_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.402538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_mengukus_(steaming).md",
+      "title": "Departemen Stimulasi Kafeinik dan Penguapan Kompulsif",
+      "path": "gemini/benda/287 Kafein/kafein_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.403655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_mercusuar.md",
+      "title": "Sinar Berdenyut di Tepi Kewarasan",
+      "path": "gemini/benda/287 Kafein/kafein_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.403655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_meriam.md",
+      "title": "Peluru Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.404655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_mesin_jet.md",
+      "title": "Dorongan Kopi Kecepatan Suara",
+      "path": "gemini/benda/287 Kafein/kafein_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.405864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_mesin_tik.md",
+      "title": "Ketukan Jantung di Atas Kertas Karbon",
+      "path": "gemini/benda/287 Kafein/kafein_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.405864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_mesin_uap.md",
+      "title": "Gerobak Beruap Pembawa Nikmat",
+      "path": "gemini/benda/287 Kafein/kafein_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.406864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_meteor_jatuh.md",
+      "title": "Energi Pagi yang Sedikit Berlebihan",
+      "path": "gemini/benda/287 Kafein/kafein_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.407905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_mikrotransaksi.md",
+      "title": "Alarm Saldo Rasa Moka",
+      "path": "gemini/benda/287 Kafein/kafein_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.407905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_minotaur.md",
+      "title": "Espresso Ganda Sebelum Fajar Menyingsing",
+      "path": "gemini/benda/287 Kafein/kafein_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.409283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_minuman_kaleng.md",
+      "title": "Ledakan Energi di Lorong Tiga",
+      "path": "gemini/benda/287 Kafein/kafein_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.409283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_mixer_kue.md",
+      "title": "Mesin Pengocok Semangat Senin Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.410772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_monopoli.md",
+      "title": "Regulasi Denyut Nadi Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.410772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_monumen.md",
+      "title": "Monumen Kafein Kronis",
+      "path": "gemini/benda/287 Kafein/kafein_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.411774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_museum.md",
+      "title": "Benda Tumpul dan Otak Berputar",
+      "path": "gemini/benda/287 Kafein/kafein_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.411774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Reptil Penggila Kopi Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.411774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_nail_art.md",
+      "title": "Seni Kuku Secepat Kilat Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.413176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_nama_produk.md",
+      "title": "Kopi Pemusnah Senja Tanpa Nama",
+      "path": "gemini/benda/287 Kafein/kafein_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.413176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_night_market.md",
+      "title": "Pasar Senggol Kafein Kosmik",
+      "path": "gemini/benda/287 Kafein/kafein_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.414178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_nonton_maraton_(binge_watching).md",
+      "title": "Realitas Retak Akibat Maraton",
+      "path": "gemini/benda/287 Kafein/kafein_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.414751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_oksigen.md",
+      "title": "Udara Pagi Rasa Kopi Pekat",
+      "path": "gemini/benda/287 Kafein/kafein_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.414751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_oli_mesin.md",
+      "title": "Konspirasi Kafein Oktan Tinggi",
+      "path": "gemini/benda/287 Kafein/kafein_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.415753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_oven_(utk_makanan).md",
+      "title": "Mesin Panggang Pagi Pemacu Jantung",
+      "path": "gemini/benda/287 Kafein/kafein_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.415753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pabrik.md",
+      "title": "Pabrik Tempat Mimpi Terlalu Cepat Terbangun",
+      "path": "gemini/benda/287 Kafein/kafein_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.415753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pameran_budaya.md",
+      "title": "Gelas Kopi Terakhir di Festival Antarbangsa",
+      "path": "gemini/benda/287 Kafein/kafein_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.417124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_pandangan_alternatif.md",
+      "title": "Gelas Keempat Membuka Cakrawala",
+      "path": "gemini/benda/287 Kafein/kafein_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.417124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_panel_kontrol.md",
+      "title": "Operasi Pengoptimalan Pagi Buta",
+      "path": "gemini/benda/287 Kafein/kafein_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.418126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_papan_tulis.md",
+      "title": "Insiden Rumit Tentang Garis dan Stimulan",
+      "path": "gemini/benda/287 Kafein/kafein_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.418584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_partikel_subatomik.md",
+      "title": "Kopi Kuantum Pencabut Akal",
+      "path": "gemini/benda/287 Kafein/kafein_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.418584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pasir_hisap.md",
+      "title": "Kopi Terakhir di Rawa Kelabu",
+      "path": "gemini/benda/287 Kafein/kafein_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.419586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_patung_manusia_salju.md",
+      "title": "Saga Beku Berkafein",
+      "path": "gemini/benda/287 Kafein/kafein_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.419586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pejabat_penting.md",
+      "title": "Espresso Diplomasi Tingkat Tinggi",
+      "path": "gemini/benda/287 Kafein/kafein_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.419586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pelapisan_krom.md",
+      "title": "Kilau Pagi Hari Juminten",
+      "path": "gemini/benda/287 Kafein/kafein_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.420893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_pembajakan_(konteks_pertanian).md",
+      "title": "Kopi Raib Di Subuh Kelabu",
+      "path": "gemini/benda/287 Kafein/kafein_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.420893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pemotong_kuku.md",
+      "title": "Potongan Presisi Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.420893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_penanda_buku.md",
+      "title": "Riwayat Getir Secangkir Kopi dan Selembar Pembatas",
+      "path": "gemini/benda/287 Kafein/kafein_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.422056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_penghapus_karet.md",
+      "title": "Proyeksi Partikel Penghapus Karet Kopi Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.422056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_penghapus_papan_tulis.md",
+      "title": "Pagi Tanpa Dorongan Cair Ajaib",
+      "path": "gemini/benda/287 Kafein/kafein_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.423391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_penimbunan_(hoarding_disorder).md",
+      "title": "Biji Kopi Menguasai Segalanya",
+      "path": "gemini/benda/287 Kafein/kafein_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.423391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_penjilidan.md",
+      "title": "Energi Gelap dalam Sampul Keras",
+      "path": "gemini/benda/287 Kafein/kafein_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.424358+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_penumbuh_rambut.md",
+      "title": "Kepala Penuh Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.424358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_penyeberangan_jalan.md",
+      "title": "Perjuangan Melintasi Garis Demi Stimulan Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.425360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pepaya.md",
+      "title": "Pepaya Pagi Penghilang Ngantuk",
+      "path": "gemini/benda/287 Kafein/kafein_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.425360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_percetakan.md",
+      "title": "Manifesto Mesin Cetak Berkafein",
+      "path": "gemini/benda/287 Kafein/kafein_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.426219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pergerakan_saham.md",
+      "title": "Gejolak Kopi di Lantai Bursa",
+      "path": "gemini/benda/287 Kafein/kafein_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.426219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_perhiasan_imitasi.md",
+      "title": "Insiden Biji Kopi di Klub Kilau Palsu",
+      "path": "gemini/benda/287 Kafein/kafein_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.426219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_permainan_roguelike.md",
+      "title": "Kopi Kolaps dan Kutukan Ksatria Keyboard",
+      "path": "gemini/benda/287 Kafein/kafein_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.427395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_perpustakaan.md",
+      "title": "Decibel Desimal dan Dilema Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.428148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Kromatik Tujuh Belas",
+      "path": "gemini/benda/287 Kafein/kafein_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.428148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pintu_keluar.md",
+      "title": "Kafein Kosmik dan Krisis Pintu Darurat",
+      "path": "gemini/benda/287 Kafein/kafein_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.429150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pipa_rokok.md",
+      "title": "Ritual Pagi dan Konspirasi Serbuk Hitam",
+      "path": "gemini/benda/287 Kafein/kafein_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.429150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_plat_nomer_kendaraan.md",
+      "title": "Mesin Kopi Penentu Nasib Plat Nomer",
+      "path": "gemini/benda/287 Kafein/kafein_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.430029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_plot_twist.md",
+      "title": "Manual Bertahan Hidup Tanpa Stimulan Pokok",
+      "path": "gemini/benda/287 Kafein/kafein_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.430029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pohon_sakura.md",
+      "title": "Bunga Merah Muda Beraroma Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.430029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pompa_vakum.md",
+      "title": "Tekanan Pagi yang Aneh",
+      "path": "gemini/benda/287 Kafein/kafein_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.431399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_popcorn.md",
+      "title": "Fenomena Sereal Sarapan Singularitas",
+      "path": "gemini/benda/287 Kafein/kafein_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.431399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_powerbank.md",
+      "title": "Baterai Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.431399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_prasasti.md",
+      "title": "Kopi Purba dan Kutukan Kurang Tidur",
+      "path": "gemini/benda/287 Kafein/kafein_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.432842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_printer_dot_matrix.md",
+      "title": "Mesin Cetak Mengguncang Cangkir",
+      "path": "gemini/benda/287 Kafein/kafein_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.432842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_proposal_bisnis.md",
+      "title": "Proposal Paling Bergetar di Sejagat",
+      "path": "gemini/benda/287 Kafein/kafein_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.433726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_prosotan.md",
+      "title": "Gravitasi Pagi dan Momentum Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.433726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_proyektor_presentasi.md",
+      "title": "Mesin Gambar dan Cairan Hitam Ajaib",
+      "path": "gemini/benda/287 Kafein/kafein_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.434727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_pusat_oleh-oleh_khas.md",
+      "title": "Emporium Pernak-Pernik dan Denyut Nadi yang Hilang",
+      "path": "gemini/benda/287 Kafein/kafein_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.434727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_raja_midas.md",
+      "title": "Sentuhan Kopi Membawa Petaka",
+      "path": "gemini/benda/287 Kafein/kafein_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.434727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_rak_buku.md",
+      "title": "Manual Mesin Espreso dan Makhluk Mezanin",
+      "path": "gemini/benda/287 Kafein/kafein_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.436010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_ramalan_bintang.md",
+      "title": "Peramal Kafein dan Horoskop Kacau",
+      "path": "gemini/benda/287 Kafein/kafein_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.436010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_rapat_rutin.md",
+      "title": "Revolusi Espresso di Ruang Magnolia",
+      "path": "gemini/benda/287 Kafein/kafein_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.437013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_rautan_pensil.md",
+      "title": "Runcingkan Nasibmu Satu Cangkir Sekaligus",
+      "path": "gemini/benda/287 Kafein/kafein_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.437013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Institut Kopi dan Kriptozoologi Terapan",
+      "path": "gemini/benda/287 Kafein/kafein_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.437013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_rice_cooker.md",
+      "title": "Alarm Pagi Beraroma Kopi dan Nasi",
+      "path": "gemini/benda/287 Kafein/kafein_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.438447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_roda_keberuntungan.md",
+      "title": "Mesin Kopi Penentu Takdir Harian",
+      "path": "gemini/benda/287 Kafein/kafein_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.438447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_roller_coaster.md",
+      "title": "Puncak Produktivitas Pening Pala",
+      "path": "gemini/benda/287 Kafein/kafein_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.439954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_rolling_pin_kayu.md",
+      "title": "Gilingan Nasib dan Secangkir Gelisah",
+      "path": "gemini/benda/287 Kafein/kafein_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.440987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_ruang_guru.md",
+      "title": "Gelombang Energi Tak Terkendali di Bilik Pendidik",
+      "path": "gemini/benda/287 Kafein/kafein_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.440987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sabuk_pengaman.md",
+      "title": "Sabuk Kopi Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.440987+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_saham.md",
+      "title": "Ledakan Espresso di Lantai Bursa",
+      "path": "gemini/benda/287 Kafein/kafein_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.442361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_salon_kecantikan.md",
+      "title": "Operasi Stimulan Kulit Kepala",
+      "path": "gemini/benda/287 Kafein/kafein_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.442361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_saluran_got.md",
+      "title": "Arus Deras Aroma Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.443363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_saos_tomat.md",
+      "title": "Insiden Gastro-Stimulan Merah",
+      "path": "gemini/benda/287 Kafein/kafein_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.443363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_saripati.md",
+      "title": "Cairan Peningkat Kewaspadaan Yang Agak Mencurigakan",
+      "path": "gemini/benda/287 Kafein/kafein_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.444157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_script_otomatis.md",
+      "title": "Mesin Kopi Pemrogram Dunia",
+      "path": "gemini/benda/287 Kafein/kafein_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.444157+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_seafood.md",
+      "title": "Gelegar Kafein di Dasar Samudra Rasa",
+      "path": "gemini/benda/287 Kafein/kafein_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.445159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sebatang_bambu.md",
+      "title": "Insomnia Bambu Eksperimental Pak Broto",
+      "path": "gemini/benda/287 Kafein/kafein_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.445159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sekolah_hewan_peliharaan.md",
+      "title": "Kurikulum Kafein Kaki Empat",
+      "path": "gemini/benda/287 Kafein/kafein_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.445159+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_semir_sepatu.md",
+      "title": "Ritual Mengkilap Sebelum Jam Sembilan",
+      "path": "gemini/benda/287 Kafein/kafein_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.446491+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_semprotan_serangga.md",
+      "title": "Kiamat Kecil di Cangkir Kopi dan Kaleng Semprot",
+      "path": "gemini/benda/287 Kafein/kafein_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.446491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_serat_optik.md",
+      "title": "Kabel Kusut Kopi Kentjana",
+      "path": "gemini/benda/287 Kafein/kafein_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.447494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_serbet_meja.md",
+      "title": "Kertas Penyerap Kopi Kosmik",
+      "path": "gemini/benda/287 Kafein/kafein_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.447901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_serbuk_gergaji.md",
+      "title": "Kopi Pagi dan Konspirasi Serat Kayu",
+      "path": "gemini/benda/287 Kafein/kafein_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.447901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_seruling.md",
+      "title": "Konser Kafein Minor",
+      "path": "gemini/benda/287 Kafein/kafein_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.448903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_servis_online_berbayar.md",
+      "title": "Frekuensi Fajar Pak Budi",
+      "path": "gemini/benda/287 Kafein/kafein_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.448903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_shower_gel.md",
+      "title": "Ketika Pagi Mengguncang Jiwa Raga",
+      "path": "gemini/benda/287 Kafein/kafein_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.448903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misi Secangkir Kopi Terakhir Sebelum Kiamat Jam Sembilan",
+      "path": "gemini/benda/287 Kafein/kafein_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.450264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_sinar_matahari.md",
+      "title": "Ritual Pagi Pencari Sinar Jingga",
+      "path": "gemini/benda/287 Kafein/kafein_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.450264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_singgasana.md",
+      "title": "Kursi Panas Beraroma Kopi Pekat",
+      "path": "gemini/benda/287 Kafein/kafein_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.451267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sisa_makanan.md",
+      "title": "Hari Ketika Rendang Memberi Kode",
+      "path": "gemini/benda/287 Kafein/kafein_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.451267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sistem_operasi_komputer.md",
+      "title": "Algoritma Ampas Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.452277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sistem_penanggalan.md",
+      "title": "Konspirasi Cangkir Ketujuh",
+      "path": "gemini/benda/287 Kafein/kafein_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.452277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_skuter.md",
+      "title": "Insiden Roda Dua Beraroma Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.453280+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_slow_cooking.md",
+      "title": "Mesin Waktu Rasa Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.453817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sol_sepatu.md",
+      "title": "Sepatu yang Terlalu Bersemangat di Selasa Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.453817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sop_ayam.md",
+      "title": "Manual Pengoperasian Unggas Cair",
+      "path": "gemini/benda/287 Kafein/kafein_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.454887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sop_buntut.md",
+      "title": "Kronik Sendok Mengambang dan Otak Berdengung",
+      "path": "gemini/benda/287 Kafein/kafein_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.454887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_spesimen_yang_diawetkan.md",
+      "title": "Seduhan Eksperimental di Lorong Spesimen",
+      "path": "gemini/benda/287 Kafein/kafein_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.454887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_spons_cuci_piring.md",
+      "title": "Gegara Ampas dan Busa Kuning",
+      "path": "gemini/benda/287 Kafein/kafein_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.455900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Energi Pagi dan Sebatang Produktivitas",
+      "path": "gemini/benda/287 Kafein/kafein_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.455900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Tragedi Pagi Tanpa Ampas Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.456917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_stasiun_kereta_api.md",
+      "title": "Peron Pagi Aroma Kopi Sintetis",
+      "path": "gemini/benda/287 Kafein/kafein_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.457601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_stempel.md",
+      "title": "Hiruk Pikuk Mesin Stempel Bertenaga Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.457601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_stiker_anak-anak.md",
+      "title": "Stimulan Stiker Supernatural Sesaat",
+      "path": "gemini/benda/287 Kafein/kafein_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.458602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_stiker_di_medsos.md",
+      "title": "Mesin Kopi Pemberi Makna Kehidupan Digital",
+      "path": "gemini/benda/287 Kafein/kafein_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.458602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_stop_kontak_listrik.md",
+      "title": "Arus Pagi yang Menggetarkan Jiwa",
+      "path": "gemini/benda/287 Kafein/kafein_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.458602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_sumur_tua.md",
+      "title": "Manual Pengguna Sumur Ajaib dan Sedikit Gila",
+      "path": "gemini/benda/287 Kafein/kafein_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.459880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_superfood.md",
+      "title": "Kegemparan Kubis Kale Kosmik",
+      "path": "gemini/benda/287 Kafein/kafein_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.459880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_surat_jalan_logistik.md",
+      "title": "Prosedur Stimulasi Pengantaran Paket Prioritas",
+      "path": "gemini/benda/287 Kafein/kafein_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.460882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_t-rex.md",
+      "title": "Dinosaurus Anti Ngantuk",
+      "path": "gemini/benda/287 Kafein/kafein_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.461342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_taksi.md",
+      "title": "Ode Kafein di Kursi Belakang",
+      "path": "gemini/benda/287 Kafein/kafein_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.461342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_tali_jemuran.md",
+      "title": "Simfoni Senar Keringat Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.462344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_tali_rafia.md",
+      "title": "Kopi Rafia Mengguncang Birokrasi",
+      "path": "gemini/benda/287 Kafein/kafein_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.462344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_tali_tambang.md",
+      "title": "Saga Serat Kafeinik",
+      "path": "gemini/benda/287 Kafein/kafein_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.463165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_tali_untuk_loncat_tali.md",
+      "title": "Ritme Kafein dan Ruang Lipat",
+      "path": "gemini/benda/287 Kafein/kafein_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.463165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_taman_bermain.md",
+      "title": "Ayunan Mengintai di Bawah Pengaruh Espresso",
+      "path": "gemini/benda/287 Kafein/kafein_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.464167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_taman_kota.md",
+      "title": "Hari Ketika Tupai Hampir Mengungkap Semuanya",
+      "path": "gemini/benda/287 Kafein/kafein_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.464167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_taman_safari.md",
+      "title": "Operasi Penjinakan Fauna Berkafein",
+      "path": "gemini/benda/287 Kafein/kafein_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.464167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_tanda_seru.md",
+      "title": "Letusan Kafein dan Serbuan Tanda Seru",
+      "path": "gemini/benda/287 Kafein/kafein_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.465443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_tanda_tanya.md",
+      "title": "Hari Ketika Tanda Baca Menginvasi Pantry",
+      "path": "gemini/benda/287 Kafein/kafein_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.465443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_tanduk_rusa.md",
+      "title": "Perburuan Tanduk Setelah Ngopi Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.466446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_tanggal_merah_di_kalender.md",
+      "title": "Hari Ketika Jadwal Berhenti Berdetak",
+      "path": "gemini/benda/287 Kafein/kafein_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.466446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_taplak_meja.md",
+      "title": "Ritual Pagi dan Tekstil Penentu Takdir",
+      "path": "gemini/benda/287 Kafein/kafein_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.466446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_telenan_(alas_memotong).md",
+      "title": "Kopi, Pisau, dan Konspirasi Telenan",
+      "path": "gemini/benda/287 Kafein/kafein_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.467867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_telepon_umum_jadul.md",
+      "title": "Mesin Waktu Bertenaga Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.467867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_teleskop.md",
+      "title": "Mengintip Nebula Melalui Ampas Kopi",
+      "path": "gemini/benda/287 Kafein/kafein_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.468955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_tepung_tapioka.md",
+      "title": "Dilema Elastisitas di Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.468955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_termometer.md",
+      "title": "Suhu Pagi Pengacau Pikiran",
+      "path": "gemini/benda/287 Kafein/kafein_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.468955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_termos.md",
+      "title": "Cairan Kehidupan dari Logam Mengkilap",
+      "path": "gemini/benda/287 Kafein/kafein_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.469958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_terumbu_karang.md",
+      "title": "Seduhan Samudera Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.470920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_tikar_anyaman.md",
+      "title": "Ketika Ketenangan Menjadi Terlalu Merangsang",
+      "path": "gemini/benda/287 Kafein/kafein_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.470920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_tiket_konser.md",
+      "title": "Gema Nebula dan Bencana Kafein",
+      "path": "gemini/benda/287 Kafein/kafein_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.471922+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_timbangan_badan.md",
+      "title": "Angka Angka Amfetamin",
+      "path": "gemini/benda/287 Kafein/kafein_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.471922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_tirai_jendela.md",
+      "title": "Prosedur Operasional Standar Gorden Pembasmi Kantuk",
+      "path": "gemini/benda/287 Kafein/kafein_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.472785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_tisu_toilet.md",
+      "title": "Krisis Serat Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.472785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_topi_fedora.md",
+      "title": "Topi yang Terlalu Bersemangat dan Kopi yang Kurang Ajar",
+      "path": "gemini/benda/287 Kafein/kafein_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.472785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_topi_timah.md",
+      "title": "Frekuensi Pikiran Pukul Tujuh Pagi",
+      "path": "gemini/benda/287 Kafein/kafein_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.473961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_tornado.md",
+      "title": "Angin Ribut Pemicu Insomnia Akut",
+      "path": "gemini/benda/287 Kafein/kafein_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.474654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_travel_murah.md",
+      "title": "Tiket Hemat Menuju Hiperaktif",
+      "path": "gemini/benda/287 Kafein/kafein_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.474654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_tupai.md",
+      "title": "Konspirasi Kafein di Bawah Pohon Kenari",
+      "path": "gemini/benda/287 Kafein/kafein_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.475657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_tutup_botol.md",
+      "title": "Perihal Pagi Hari dan Konspirasi Logam Melingkar",
+      "path": "gemini/benda/287 Kafein/kafein_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.475657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_uang_mainan.md",
+      "title": "Monopoli Cair yang Mengguncang Dompet",
+      "path": "gemini/benda/287 Kafein/kafein_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.476546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_ukuran_spasi.md",
+      "title": "Tipografi Turbulensi Tingkat Tinggi",
+      "path": "gemini/benda/287 Kafein/kafein_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.476546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_ulat_bulu.md",
+      "title": "Kopi Pagi dan Invasi Berbulu",
+      "path": "gemini/benda/287 Kafein/kafein_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.476546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kafein_video_VHS.md",
+      "title": "Mesin Kopi Zaman Pita Magnetik",
+      "path": "gemini/benda/287 Kafein/kafein_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.477965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein_visual_novel.md",
+      "title": "Pilih Jalan Kopimu Sendiri",
+      "path": "gemini/benda/287 Kafein/kafein_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.477965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_voucher_belanja.md",
+      "title": "Saga Secangkir Kebutuhan Pokok",
+      "path": "gemini/benda/287 Kafein/kafein_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.477965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_wajan_penggorengan.md",
+      "title": "Logaritma Pagi dan Koefisien Penggorengan",
+      "path": "gemini/benda/287 Kafein/kafein_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.479373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein_zat_besi.md",
+      "title": "Menemukan Magnetisme Pagi Hari",
+      "path": "gemini/benda/287 Kafein/kafein_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.479373+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 398,
+  "readingTimeMinutes": 2005,
+  "totalFileCount": 398,
+  "totalReadingTimeMinutes": 2005,
+  "lastUpdated": "2025-05-09T03:36:32.059533+00:00"
+}

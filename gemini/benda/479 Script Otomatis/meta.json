@@ -1,0 +1,2889 @@
+{
+  "name": "479 Script Otomatis",
+  "path": "gemini/benda/479 Script Otomatis",
+  "files": [
+    {
+      "name": "script_otomatis_CSS_di_html.md",
+      "title": "Kode Kucing Kosmik dan Krisis Kaleng Sarden",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.301461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_DLC_(Downloadable_Content).md",
+      "title": "Program Pembalas Pesan Paling Canggih Sedunia",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.301461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_GPU_terbaru.md",
+      "title": "Algoritma Penggorengan Telur Mata Sapi Maha Rumit",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.302757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_Highlighter_warna-warni.md",
+      "title": "Balada Birokrasi Berwarna Neon",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.302757+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_Mesin_Babbage.md",
+      "title": "Rapsodi Roda Gigi dan Kode Keliru",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.303758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_TV_hitam_putih.md",
+      "title": "Sirkuit Sentimen Stasiun Swasta",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.303758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_abakus_sempoa.md",
+      "title": "Kalkulator Kuno Bertenaga Kode Ajaib",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.304624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_acara_17_agustusan.md",
+      "title": "Kode Merah Putih Tak Terduga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.304624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_acara_sains_populer_di_tv.md",
+      "title": "Algoritma Alam Semesta Amburadul",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.304624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_acara_tv_jadul.md",
+      "title": "Mesin Cerita Mengguncang Jagat Persilatan Layar Kaca",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.305626+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_adonan_semen.md",
+      "title": "Algoritma Adonan Absurd",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.305626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_agenda_kerja.md",
+      "title": "Algoritma Pengatur Jadwal Senin Pagi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.307003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_air_kelapa.md",
+      "title": "Algoritma Air Batok Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.307003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_alat_dapur.md",
+      "title": "Kode Sumber Kekacauan Kuliner",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.307003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_alat_medis.md",
+      "title": "Diagnosa Otomatis Penuh Tanda Tanya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.308348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_alat_olahraga.md",
+      "title": "Mesin Keringat dan Algoritma Sesat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.309329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_alat_pel.md",
+      "title": "Prosedur Pembersihan Lantai Tingkat Lanjut",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.309329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_alat_pembuka_botol.md",
+      "title": "Revolusi Tutup Botol yang Tak Terhindarkan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.310349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_alat_pembuka_kaleng.md",
+      "title": "Operasi Pembuka Kaleng Tuna Omega-3",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.310349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_alat_peraga.md",
+      "title": "Manuskrip Mesin Pengacau Adegan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.310349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_alat_rumah_tangga.md",
+      "title": "Manual Pengguna yang Terlupakan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.311373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_alat_sekolah.md",
+      "title": "Proyek Prometheus Kelas Tiga C",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.311373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_aliran_minimalis.md",
+      "title": "Kode Sunyi Penghapus Riuh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.312405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_anak_magang.md",
+      "title": "Kode Kehormatan Kopi Pagi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.312405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_angin_sepoi-sepoi.md",
+      "title": "Manual Operasi Semilir Standar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.313429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_angka_keberuntungan.md",
+      "title": "Probabilitas Kuantum Kaus Kaki Hilang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.313429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_angka_sial.md",
+      "title": "Algoritma Apes Sang Paman",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.314499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_antrian_panjang.md",
+      "title": "Departemen Efisiensi Yang Membutuhkan Kesabaran Ekstra",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.315523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_api_unggun.md",
+      "title": "Koding Kayu Bakar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.315523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_apokalips_zombie.md",
+      "title": "Prosedur Standar Operasional Kiamat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.316556+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_aromaterapi.md",
+      "title": "Kode Sumber Ketenangan Jiwa yang Agak Rusak",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.317137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_asap_tebal.md",
+      "title": "Kronik Kopi Kiamat Kecil Kantor",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.317137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_asinan_acar.md",
+      "title": "Algoritma Acar Amburadul",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.318140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_atap_genteng.md",
+      "title": "Genteng Yang Lebih Tahu Dari Pemiliknya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.318140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_babi_hutan.md",
+      "title": "Operasi Pemulihan Kode Liar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.318140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_baca_pidato.md",
+      "title": "Mesin Pengganti Kata Kata",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.319397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_bahasa_hewan.md",
+      "title": "Proklamasi Para Pengerat dan Problematika Piranti Lunak",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.319397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_bahasa_non-verbal.md",
+      "title": "Departemen Interpretasi Kedutan Alis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.320506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_baju_selam.md",
+      "title": "Kode Basah Departemen Kertas",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.321024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_baking_soda.md",
+      "title": "Insiden Tingkat Keputihan Korporat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.321024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_balai_kota.md",
+      "title": "Mesin Keluh Kesah Otomatis Kota Praja",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.322026+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "script_otomatis_balapan_karung.md",
+      "title": "Kode Karung dan Kekacauan Terprogram",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.322026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_balon_udara_mainan.md",
+      "title": "Invasi Heliumik Resep Nenek Moyang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.322858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_bambu.md",
+      "title": "Algoritma Hutan Bambu yang Lapar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.322858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_banana_split.md",
+      "title": "Anomali Manis di Baris Kode 734",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.322858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_bandara.md",
+      "title": "Terminal Terakhir Menuju Kewarasan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.324320+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_bangku_sekolah.md",
+      "title": "Insiden Algoritma Amburadul di Akademi Antah Berantah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.324320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_bantal_leher.md",
+      "title": "Protokol Kenyamanan Yang Membengkok",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.325551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_barang_KW_imitasi.md",
+      "title": "Algoritma Aspirasi Artifisial",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.325551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_barang_dari_kayu.md",
+      "title": "Algoritma Aroma Pinus Melanda Dunia Maya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.326554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_barang_sekali_pakai.md",
+      "title": "Kode Kadaluwarsa Komunikasi Kita",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.326928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_baterai.md",
+      "title": "Algoritma Aroma Kaus Kaki",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.326928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_batu_karang.md",
+      "title": "Riwayat Karang yang Mungkin Agak Keliru",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.327930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_batu_permata.md",
+      "title": "Optimasi Kerikil Kesayangan Barnaby",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.327930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_batu_sungai.md",
+      "title": "Batu Berpikir Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.327930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_bayam.md",
+      "title": "Algoritma Hijau yang Merepotkan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.329253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_belajar_sistem_flashcard.md",
+      "title": "Mesin Pengingat Yang Terlalu Bersemangat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.329253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_benih.md",
+      "title": "Tanaman Memprogram Nasibnya Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_benih.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.330412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_berburu.md",
+      "title": "Operasi Perburuan Otomatis Yang Sebaiknya Tidak Diulang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.330950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_beton.md",
+      "title": "Prosedur Pengerasan Perkotaan Parsial",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_beton.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.330950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_bilangan_tak_berhingga.md",
+      "title": "Mesin Pembuat Angka yang Kelewat Rajin",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.331961+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "script_otomatis_bintang_laut.md",
+      "title": "Skrip Bintang dan Kegagalan Fungsi Algoritma",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.331961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_blender_dapur.md",
+      "title": "Rutinitas Pagi Yang Dioptimalkan Hingga Titik Absurd",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.332856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_bola_kristal.md",
+      "title": "Prediksi Picisan Penembus Piksel",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.332856+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_bonsai.md",
+      "title": "Pohon Mungil Kode Berduri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.332856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_bor_tanah.md",
+      "title": "Algoritma Ambles Tanah Tetangga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.333858+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_branding_produk.md",
+      "title": "Mesin Pemasar Paling Ambisius Sedunia",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.333858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_brownies_coklat.md",
+      "title": "Kode Cokelat Pencipta Kekacauan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.335530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_buah_apukat.md",
+      "title": "Kode Keras Buah Lembut",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.335530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_bubur_(konteks__makanan).md",
+      "title": "Mesin Makna di Dasar Mangkok",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.336549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_buket_bunga.md",
+      "title": "Malapetaka Floral Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.337018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_buku_bergambar.md",
+      "title": "Mesin Narasi Pengantar Tidur",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.337018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_buku_mewarnai.md",
+      "title": "Algoritma Pensil Warna yang Menggigit",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.337995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_buku_pelajaran_bahasa_inggris.md",
+      "title": "Prosa Prosedural Paling Problematik",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.337995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_buku_tahunan.md",
+      "title": "Kronika Kelulusan Kode Kacau",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.337995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_buku_teka-teki_silang.md",
+      "title": "Entropi Kata dan Mesin Pengisinya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.339110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_buku_tulis.md",
+      "title": "Nasib Tergores di Kertas Buram",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.339110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_bumper_cars.md",
+      "title": "Manuver Presisi Otomatis Di Arena Senggol",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.340113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_bunga_bangkai.md",
+      "title": "Pengkodean Aroma Kiamat Kecil",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.340768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_bungkus_dari_daun_pisang.md",
+      "title": "Proklamasi Aroma Pandan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.340768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_burung_dodo.md",
+      "title": "Algoritma Kepunahan Burung Biru",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.341770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_cacing_tanah.md",
+      "title": "Operasi Cacing Kode Berjalan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.341770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_cahaya_bulan.md",
+      "title": "Kode Kesalahan Cahaya Rembulan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.341770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_capybara.md",
+      "title": "Kode Ketenangan Kapibara",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.343040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_cara_baru_pengawetan_makanan.md",
+      "title": "Kode Sumber Keabadian Roti Tawar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.343040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_cat_air.md",
+      "title": "Mesin Kritik Seni Berbasis Uap",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.343040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_caviar.md",
+      "title": "Operasi Telur Ikan Berkilauan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.344042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_cawan_mangkok.md",
+      "title": "Mangkok Yang Mengacaukan Algoritma",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.344042+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_celengan.md",
+      "title": "Tabungan Yang Mengatur Hidup Anda",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.345364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_cengkeh.md",
+      "title": "Aroma Algoritma yang Aneh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.346142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_centaur.md",
+      "title": "Kode Kuda Setengah Manusia",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.346142+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_cerita_versi_revisionis.md",
+      "title": "Burung Unta Menggugat Realitas",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.347213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_challenge_yg_viral.md",
+      "title": "Algoritma Nada Jiwa Atau Sekadar Gangguan Sistemik",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.347213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_cheat_game.md",
+      "title": "Manual Manipulasi Mesin Menang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.347213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_cosplay.md",
+      "title": "Pahlawan Bertopeng Salah Server",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.348226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_cryptozoology.md",
+      "title": "Perburuan Warik Digital di Distrik Debu",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.348226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_daerah_kutub.md",
+      "title": "Protokol Penguin Tango",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.349241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_dasar_palung_mariana.md",
+      "title": "Skrip Bawah Laut Menulis Dirinya Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.349241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_daun_kering.md",
+      "title": "Kode Kerontokan Musim Gugur",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.350265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_deja_vu.md",
+      "title": "Kopi Pagi yang Terulang Kembali",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.350265+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "script_otomatis_dendeng.md",
+      "title": "Kode Basah Daging Kering",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.351309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_di_atas_meja_makan.md",
+      "title": "Santap Malam Sesuai Prosedur",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.352024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_diet_keto.md",
+      "title": "Lemak Cair Otak Sintetis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.352024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_diet_paleo.md",
+      "title": "Algoritma Ayam Panggang Prasejarah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.353027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_dispenser.md",
+      "title": "Kode Hidrasi Melawan Logika Cair",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.353027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_dramatic_exit.md",
+      "title": "Program Perpisahan Otomatis 3000",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.354323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Protokol Penjepit Kertas Magenta",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.354323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_efek_placebo.md",
+      "title": "Kode Penyelamat Jiwa yang Sedikit Error",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.354323+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_ekspresi_wajah.md",
+      "title": "Algoritma Air Muka Pak Budi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.355326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_emas_sepuhan.md",
+      "title": "Logaritma Logam Kuning Lembayung",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.356140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_emoji_dan_atau_emoticon.md",
+      "title": "Algoritma Senyum Terpaksa",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.356140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_ending_alternatif.md",
+      "title": "Nasib yang Direvisi Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.357142+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_es_campur.md",
+      "title": "Logika Cair Sang Peracik Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.357142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_flash_disk.md",
+      "title": "Ketika USB Berbisik Logika Aneh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.357142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_food_court.md",
+      "title": "Pusat Santap Siang Berprogram Ulang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.358471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_foto_orang_penting_di_dinding.md",
+      "title": "Bingkai Berbisik Birokrasi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.358471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_gado-gado.md",
+      "title": "Algoritma Bumbu Kacang Paling Logis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.359360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_game_RPG.md",
+      "title": "Kode Etik Sang Pembasmi Goblin",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.359360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_game_bajakan.md",
+      "title": "Konspirasi Klik Otomatis dan Invasi Pupuk Kandang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.360549+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_game_open_world.md",
+      "title": "Kode Kehidupan Kedua yang Kacau",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.361313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_ganggang.md",
+      "title": "Algoritma Alga Ajaib",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.361313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_garansi.md",
+      "title": "Prosedur Standar Pengoptimalan Jiwa",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.361313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_gaya_dramatis.md",
+      "title": "Elegi Elektronik Sang Penulis Naskah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.362474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_gayung_air.md",
+      "title": "Prosedur Standar Pengambilan Air Minum",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.362474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_genangan.md",
+      "title": "Algoritma Lembap di Ujung Jalan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.363477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_gergaji.md",
+      "title": "Prosedur Standar Pemotongan Keluhan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.364154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_grafika_komputer.md",
+      "title": "Mesin Penggambar Rasa Nusantara",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.364154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_gramafon.md",
+      "title": "Naskah Nasib Otomatis yang Kurang Ajar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.365156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_green_energy.md",
+      "title": "Roda Berputar Jawaban Melantur",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.365156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_gula_pasir.md",
+      "title": "Krisis Kristal Manis Kantor Pusat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.366084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_gurita.md",
+      "title": "Kekeliruan Oktopus Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.366084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_hadiah_promo.md",
+      "title": "Kegagalan Gemilang Mesin Pemenang Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.366084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_halloween.md",
+      "title": "Hantu Punya Jadwal Tayang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.367481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_handuk_mandi.md",
+      "title": "Skrip Pemberontak Handuk Penggugat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.368186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_happily_ever_after.md",
+      "title": "Mesin Takdir Salah Sambung",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.368186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_hiasan_dinding.md",
+      "title": "Algoritma Estetika dan Konspirasi Toples Selai",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.369189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_hidroponik.md",
+      "title": "Kode Hijau Pertumbuhan Liar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.369189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_higienitas.md",
+      "title": "Prosedur Pembersihan Tingkat Lanjut Kode Alfa",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.370021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_hitungan_1+1=2.md",
+      "title": "Angka Dua dan Kekacauan Algoritma",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.370021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_hompimpa.md",
+      "title": "Algoritma Alaihim Gambreng",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.370021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_idle_game.md",
+      "title": "Simfoni Klik Tanpa Akhir",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.371485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_ikan_kepala.md",
+      "title": "Kepastian Pemeliharaan Kepala Ikan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.371485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_ikan_sidat.md",
+      "title": "Sidat Sibuk Sebab Skrip",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.371485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_ilalang_(alang-alang).md",
+      "title": "Manual Kontrol Gulma Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.372857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_info_genetik_DNA.md",
+      "title": "Kode Dapur yang Sedikit Terlalu Pribadi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.373330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_interpretive_dance.md",
+      "title": "Ketika Algoritma Memutuskan Meregangkan Kaki",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.373841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Nasib Malang Divisi Pemrosesan Formulir Ganda",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.373841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_irigasi.md",
+      "title": "Lembah Subur Algoritma",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.374789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jadwal_mendadak.md",
+      "title": "Algoritma Perayaan Yang Tak Terduga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.374789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jagung.md",
+      "title": "Operasi Optimalisasi Tongkol Jagung Kantor",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.375844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_jahe.md",
+      "title": "Kode Sumber Kehangatan Bumi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.375844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_jajanan_pasar.md",
+      "title": "Algoritma Rasa Pasar Tradisional",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.376923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jaket.md",
+      "title": "Pakaian Penghasil Prosa",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.378034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jaket_hujan.md",
+      "title": "Jas Hujan Berpikir Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.378664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jam_saku.md",
+      "title": "Kronometer Pembantu Pribadi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.378664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jamu_tradisional.md",
+      "title": "Kronik Kacaunya Kode Kuno di Pabrik Peramu",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.379667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jamur.md",
+      "title": "Algoritma Amurka dan Amarah Jamur",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.379667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jamur_truffle.md",
+      "title": "Kegagalan Sistematis Akar Berharga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.379667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_jaring_laba-laba.md",
+      "title": "Skrip Otomatis Menjaring Akal Sehat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.380994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_jaring_nelayan.md",
+      "title": "Kode Kusut di Laut Lepas",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.380994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jaringan_server.md",
+      "title": "Mengapa Server Kami Memutuskan Pensiun Dini",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.381996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_jembatan_gantung.md",
+      "title": "Algoritma Keseimbangan Pak Basuki",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.382442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jepit_rambut.md",
+      "title": "Departemen Kealpaan Minor dan Jepitan Rambut Penentu Takdir",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.382442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jepitan_baju.md",
+      "title": "Musibah Universal Penjepit Garmen",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.383400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_jimat_keberuntungan.md",
+      "title": "Kode Keberuntungan Yang Agak Melenceng",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.383400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_jump_scare.md",
+      "title": "Algoritma Pagi yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.384402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kaca_pembesar.md",
+      "title": "Kebesaran Mikroskopis Entitas Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.384402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kafein.md",
+      "title": "Mesin Obrol Kopi Pagi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.385501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_kain_sutra.md",
+      "title": "Kode Keras Sutra Lembut",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.385501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kaktus.md",
+      "title": "Operasi Sukulen Super Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.386469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kaldu.md",
+      "title": "Algoritma Ayam Berkuah Jiwa",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.386469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_kalender_meja.md",
+      "title": "Insiden Kronologis di Meja Nomor Tujuh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.387471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kalkun.md",
+      "title": "Unggas Otomatis Melawan Logika",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.387471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kamera_film.md",
+      "title": "Gulungan Takdir Mesin Tik Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.388299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kamera_pinhole.md",
+      "title": "Naskah Berlubang Pikiran Penciptanya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.388299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kamera_polaroid.md",
+      "title": "Nasib Naskah Otomatis dan Foto Spontan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.388299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kapak_batu.md",
+      "title": "Algoritma Zaman Batu yang Tak Terduga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.389505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kapur.md",
+      "title": "Debu Abadi Papan Tulis Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.389505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kapur_barus_(camphor).md",
+      "title": "Aroma Pemrograman yang Menyengat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.390636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_karat_logam.md",
+      "title": "Program Pelapukan Terencana",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.390636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kari_ayam.md",
+      "title": "Konspirasi Ayam Bumbu Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.390636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_karnaval.md",
+      "title": "Mesin Wahana yang Terlalu Pintar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.392348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kartu_koleksi.md",
+      "title": "Algoritma Kopi dan Artefak Kertas Kecil",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.392348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kartu_kredit.md",
+      "title": "Kartu Plastik Pemikir Mandiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.393350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_kartu_remi.md",
+      "title": "Logika Algoritma Kartu Liar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.394382+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_karung_goni.md",
+      "title": "Manual Operasional Karung Goni yang Berantakan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.394382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kastil_kuno.md",
+      "title": "Kastil Berkabel Berhantu Kode",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.395395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kata-kata_motivasi.md",
+      "title": "Algoritma Pencerahan Karyawan 7000",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.395395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_keamanan_siber.md",
+      "title": "Kode Merah Jambu di Sarang Laba-Laba Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.396422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kecap_manis.md",
+      "title": "Insiden Legit di Baris Ke Tujuh Belas",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.396960+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kecepatan_download.md",
+      "title": "Kode Kecepatan Tinggi Menuju Ketiadaan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.396960+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kedelai.md",
+      "title": "Algoritma Agung Agrikultur Amburadul",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.397974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_kelinci.md",
+      "title": "Operasi Wortel Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.397974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kembang_api.md",
+      "title": "Festival Kembang Api Paling Tertib (Secara Teoritis)",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.397974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kemenyan.md",
+      "title": "Prosedur Operasional Standar Wangi Surga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.399413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kenaikan_gaji.md",
+      "title": "Manifesto Mesin Pengganda Upah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.399413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kenaikan_pangkat.md",
+      "title": "Mesin Promosi Yang Keliru",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.400416+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "script_otomatis_kepadatan_penduduk.md",
+      "title": "Proyek Optimalisasi Populasi Perkotaan Yang Agak Serampangan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.401029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kepunahan_dinosaurus.md",
+      "title": "Ketika Kode Menentukan Nasib Kadal Raksasa",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.401029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_keramba_ikan.md",
+      "title": "Operasi Air Tenang Berujung Sengkarut",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.402032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_keramik_antik.md",
+      "title": "Kode Kuno dalam Guci Pecah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.402032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_keran_air.md",
+      "title": "Balada Keran Berkode dan Teknisi Yang Hampir Menyerah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.402032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kloning_makhluk.md",
+      "title": "Duplikasi Demi Dompet",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.403372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_klub_debat.md",
+      "title": "Argumen Algoritma Atau Api Asmara",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.403372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kolam_hias.md",
+      "title": "Opera Otomatis Ornamen Oase",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.404375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kolam_renang.md",
+      "title": "Operasi Klorinasi Kuantum Kacau",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.404846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_kolong_tempat_tidur.md",
+      "title": "Skrip Otomatis Penyebab Insomnia Akut",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.404846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_komik_jepang_(manga).md",
+      "title": "Mesin Cerita Lima Ribu dan Insiden Pensil 2B",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.405849+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "script_otomatis_kompor.md",
+      "title": "Api Unggun Otomatis Di Dapur Budi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.407880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kota_obat.md",
+      "title": "Kota Seribu Miligram",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.407880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kota_pintar_(smart_city).md",
+      "title": "Kode Etik Mesin Pengatur Hujan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.409133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kotak_kardus.md",
+      "title": "Proyek Kertas Pembungkus Semesta",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.409859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kotak_pensil.md",
+      "title": "Kode Organisasi Keras Kepala",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.409859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kristal_salju.md",
+      "title": "Algoritma Dingin di Bulan Juli yang Basah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.410889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kuburan_kapal.md",
+      "title": "Kode Karam di Kerajaan Karat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.410889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kubus_rubik.md",
+      "title": "Algoritma Pemutar Kotak Warna",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.411927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kuda_nil.md",
+      "title": "Algoritma Lembah Sungai Purba",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.411927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kue_macaron.md",
+      "title": "Algoritma Rasa Manis yang Meresahkan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.412953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_kupon_diskon.md",
+      "title": "Kode Diskon Penghancur Kewarasan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.412953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_kupu-kupu.md",
+      "title": "Algoritma Kepakan Sayap yang Keliru",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.412953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_kursi_beroda.md",
+      "title": "Algoritma Asmara Kursi Roda",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.413980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_lagu_anak-anak.md",
+      "title": "Algoritma Balita Mengguncang Korporasi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.413980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_lagu_jadul.md",
+      "title": "Mesin Pembasmi Nada Sumbang Beraksi Lagi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.415013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_lagu_pengantar_tidur.md",
+      "title": "Nyanyian Malam Mesin Pembuat Kebijaksanaan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.415714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_lampion.md",
+      "title": "Algoritma Penerangan Jalan Kampung",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.415714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_lampu_petromax.md",
+      "title": "Operasi Senyap Sang Lentera Kuno",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.416924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_lampu_tidur.md",
+      "title": "Kode Kuno Pengantar Tidur",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.416924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_latihan_kebugaran.md",
+      "title": "Mesin Keringat Kode Kusut",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.417984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_layang-layang.md",
+      "title": "Angin Ribut Dalam Kode Biner",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.417984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_layout_dark_mode.md",
+      "title": "Algoritma Pencinta Kegelapan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.418851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_lemak_nabati.md",
+      "title": "Margarin yang Memprogram Dirinya Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.418851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_lemari_laci.md",
+      "title": "Kabinet Kiamat Algoritma",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.419853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_lilin_ulang_tahun.md",
+      "title": "Perayaan Lilin Kode Resmi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.419853+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_mahkota.md",
+      "title": "Prosedur Penobatan Paling Efisien Sedunia",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.420769+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_main_hujan.md",
+      "title": "Prosedur Operasi Standar Basah Kuyup",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.420769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_majalah_fesyen.md",
+      "title": "Kode Busana Kacau Balau",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.420769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_makanan_manis.md",
+      "title": "Algoritma Puding Paling Mutakhir",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.421988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_makanan_mentah.md",
+      "title": "Algoritma Perut Lapar Tak Terkendali",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.421988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_manisan.md",
+      "title": "Manisan Otomatis Mengguncang Departemen",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.424180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_map_folder.md",
+      "title": "Direktori Menuju Kegilaan Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.425183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_marmer.md",
+      "title": "Patung Abadi Penghasil Kode Berulang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.425183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_masker_wajah.md",
+      "title": "Algoritma Obrolan dan Lumpur Ajaib",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.426262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_maskot_hewan.md",
+      "title": "Seekor Kapibara dan Simfoni Kode yang Sumbang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.427265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_mata_kucing.md",
+      "title": "Operasi Pupil Paling Ambisius",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.427265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_medali.md",
+      "title": "Program Penghargaan Logaritma Acak",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_medali.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.428397+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "script_otomatis_medusa.md",
+      "title": "Kepala Batu Layanan Pelanggan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.428397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_menanam_padi.md",
+      "title": "Algoritma Akar Padi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.429399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_mengukus_(steaming).md",
+      "title": "Uap Logika Memasak Kekacauan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.429399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_mentega.md",
+      "title": "Perang Dingin Mentega Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.430563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_mercusuar.md",
+      "title": "Rutinitas Rotasi Lampu yang Rumit",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.430563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_meriam.md",
+      "title": "Otomatisasi Meriam Kebun Pak Barnaby",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.431565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_mesin_diesel.md",
+      "title": "Mesin Narasi Minyak Jelantah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.431565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_mesin_tik.md",
+      "title": "Mesin Ketik Yang Terlalu Antusias Mengetik Nasib",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.432489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_mesin_uap.md",
+      "title": "Uap Berpuisi dan Algoritma Berkeringat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.432994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_metode_modern_pesugihan_instan.md",
+      "title": "Harta Karun Algoritma Klenik",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.432994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_mikrotransaksi.md",
+      "title": "Algoritma Amplop dan Biaya Berkedip",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.433996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_minotaur.md",
+      "title": "Kode Kerbau Kepala Manusia",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.433996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_minuman_kaleng.md",
+      "title": "Manual Penaklukan Kafein Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.435067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_minyak_goreng.md",
+      "title": "Sebotol Minyak Sejuta Notifikasi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.435067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_mixer_kue.md",
+      "title": "Operasi Adonan Birokrasi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.436043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_monopoli.md",
+      "title": "Algoritma Dominasi Verbal",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.436043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kode Kuno dan Komplikasi Bersisik",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.437045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_nail_art.md",
+      "title": "Algoritma Cat Kuku Antimateri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.437045+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_nama_produk.md",
+      "title": "Algoritma Penamaan Mi Instan Revolusioner",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.437045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_neanderthal.md",
+      "title": "Riwayat Digital Manusia Bertongkat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.438416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_night_market.md",
+      "title": "Kegaduhan Kode di Pasar Malam Gulita",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.438416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_nitrogen_cair.md",
+      "title": "Kode Dingin Beraroma Ragi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.439625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_nonton_maraton_(binge_watching).md",
+      "title": "Algoritma Kursi Malas Terakhir",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.439625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_oksigen.md",
+      "title": "Manual Pernapasan Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.440636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_oli_mesin.md",
+      "title": "Prosedur Pelumasan Semesta Perkantoran",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.442179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pabrik.md",
+      "title": "Sendok Garpu Berpikir Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.442179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pameran_budaya.md",
+      "title": "Panduan Sintetis Menuju Kesalahpahaman Budaya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.443182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pandangan_alternatif.md",
+      "title": "Mesin Pemutar Realitas Kantor",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.443182+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_papan_tulis.md",
+      "title": "Presentasi Pikiran Pak Guru Tua",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.443182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_paradoks.md",
+      "title": "Kegagalan Optimalisasi Sebelum Waktunya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.444547+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_pasar_malam.md",
+      "title": "Algoritma Rasa Gulali",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.444547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pasar_ternak.md",
+      "title": "Manual Operasional Merumput",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.445528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_patung_manusia_salju.md",
+      "title": "Proyek Putih Dingin Pak Budi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.445528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Skrip Sukses Sempurna Sekali Bayar",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.446530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_payung.md",
+      "title": "Proyek Perpayungan Paling Ambisius Sejagad",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_payung.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.447031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pejabat_penting.md",
+      "title": "Departemen Koordinasi Dan Bebek Karet",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.447956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pelapisan_krom.md",
+      "title": "Operasi Kilap Otomatis Tak Terduga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.447956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pelet_makanan_ternak.md",
+      "title": "Manifesto Unggas Otomatis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.447956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_pembajakan_(konteks_pertanian).md",
+      "title": "Algoritma Panen Tetangga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.449334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pemotong_kuku.md",
+      "title": "Algoritma Manikur Pak Burhan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.449842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_penanda_buku.md",
+      "title": "Manual Manifestasi Malapetaka Minor",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.450500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_penghapus_karet.md",
+      "title": "Kode Karet Penghapus Kekacauan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.450500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_penghapus_papan_tulis.md",
+      "title": "Kekacauan Kode Penghapus Kuno",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.451524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_penimbunan_(hoarding_disorder).md",
+      "title": "Gudang Gagasan Otomatis Barnaby",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.451524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_penjilidan.md",
+      "title": "Algoritma Pengikat Kertas Merajalela",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.451524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_penumbuh_rambut.md",
+      "title": "Skrip Error Rambut Berdiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.452962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pepaya.md",
+      "title": "Buah Pikiran Mesin",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.452962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_pergerakan_saham.md",
+      "title": "Keuntungan Mengambang Di Atas Algoritma Acak",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.453965+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_perhiasan_imitasi.md",
+      "title": "Derit Algoritma dan Kilau Murahan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.453965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_permainan_bekel.md",
+      "title": "Hari Ketika Komputer Belajar Main Bekel",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.455021+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "script_otomatis_permainan_roguelike.md",
+      "title": "Manual Kehidupan Acak Budi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.455021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_permainan_tebak_kata.md",
+      "title": "Algoritma Asbun Menuju Kebenaran Semu",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.456156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_perpustakaan.md",
+      "title": "Perpustakaan dan Algoritma Pemberontak yang Sopan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.456156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_persediaan.md",
+      "title": "Mesin Pesan Puisi Pusing",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.457335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_piala_kemenangan.md",
+      "title": "Mesin Kata Menang Piala Entah Apa",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.457851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Krisis Kromatik di Kompleks Kencana",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.458583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pintu_keluar.md",
+      "title": "Menggali Potensi Keluar Dari Ruangan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.458583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pipa_rokok.md",
+      "title": "Otomatisasi Kepulan Asap Pagi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.459566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_piramid.md",
+      "title": "Algoritma Pembangun Puncak Kemakmuran",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.459566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_plat_nomer_kendaraan.md",
+      "title": "Nomor Cantik Hasil Ketidakbecusan Algoritma",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.459566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_plot_twist.md",
+      "title": "Algoritma Nasib yang Sedikit Ngaco",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.461029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_pohon_sakura.md",
+      "title": "Algoritma Kelopak Merah Jambu",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.461029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pojok_terpencil_kota.md",
+      "title": "Kode Kesepian di Ujung Aspal",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.461029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_pompa_vakum.md",
+      "title": "Kode Pembersih Aura Kantor",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.462524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_popcorn.md",
+      "title": "Mesin Cerita Rasa Jagung Berondong",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.462524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_powerbank.md",
+      "title": "Algoritma Kehidupan Barnaby Tuttle",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.463497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_prasasti.md",
+      "title": "Batu Bertuah dari Bilik Server",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.463497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_printer_dot_matrix.md",
+      "title": "Cetakan Ketidaknyamanan Kronis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.464500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_proposal_bisnis.md",
+      "title": "Mesin Proposal Paling Mujarab Sejagat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.464500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_prosotan.md",
+      "title": "Perosotan Pemberontak Kode Baris 734",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.465368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_proyektor_presentasi.md",
+      "title": "Strategi Korporat Dengan Saus Curhat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.465368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_raja_midas.md",
+      "title": "Kilau Piksel Pembawa Petaka",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.466528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_rak_buku.md",
+      "title": "Kode Ketertiban Kacau Balau",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.466528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_ramalan_bintang.md",
+      "title": "Piksel Peramal Penentu Produktivitas",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.467482+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_rautan_pensil.md",
+      "title": "Requiem Untuk Sebuah Runcingan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.467482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_rice_cooker.md",
+      "title": "Operasi Nasi Tanpa Cela",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.468484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_roda_keberuntungan.md",
+      "title": "Logaritma Nasib dan Kaktus yang Tidak Diinginkan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.468484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_roller_coaster.md",
+      "title": "Opera Sabun Otomatis Lintasan Maut",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.468484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_rolling_pin_kayu.md",
+      "title": "Algoritma Adonan Kehidupan Pak Broto",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.469888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_ruang_guru.md",
+      "title": "Algoritma Aspirasi Akademik",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.471149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_ruang_istirahat.md",
+      "title": "Konspirasi Mesin Kopi dan Skrip Penghilang Ketenangan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.471788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_rumah_kaca.md",
+      "title": "Elegi Pupuk Cair di Selasa Pagi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.471788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sabuk_pengaman.md",
+      "title": "Sabuk Pengaman Mengucapkan Selamat Tinggal Pada Kewarasan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.472856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sabun_cuci_tangan.md",
+      "title": "Operasi Busa Tanpa Henti",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.472856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_saham.md",
+      "title": "Investasi Cerdas Mesin Pembuat Kopi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.473672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_salon_kecantikan.md",
+      "title": "Rambut Berakhir Logika Dimulai",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.473672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_saluran_got.md",
+      "title": "Prosedur Pembersihan Selokan Nomor Tujuh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.475070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_santan_kelapa.md",
+      "title": "Kode Santan Tak Pernah Ingkar Janji",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.475070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_saos_tomat.md",
+      "title": "Opera Sabun Merah Sang Mesin",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.475946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_saripati.md",
+      "title": "Proyek Ekstraksi Otomatis Jiwa Kertas",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.475946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_scrabble.md",
+      "title": "Huruf Acak dan Makna yang Tak Diduga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.476966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_seafood.md",
+      "title": "Algoritma Aroma Amis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.476966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_sebatang_bambu.md",
+      "title": "Algoritma Cinta untuk Sebatang Tumbuhan Beruas",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.477986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_seledri.md",
+      "title": "Krisis Krusial Krispi Hijau",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.477986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_semir_sepatu.md",
+      "title": "Naskah Otomatis Pengilap Sepatu",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.479074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_semprotan_serangga.md",
+      "title": "Kode Kecoak dan Konspirasi Kue Jahe",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.479074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Prosedur Operasional Standar Flamingo Merah Jambu",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.479074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_serat_optik.md",
+      "title": "Serabut Sinyal Semrawut",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.480367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_serbuk_gergaji.md",
+      "title": "Protokol Partikel Pinus",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.480367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_seruling.md",
+      "title": "Melodi Otomatis Pemanggil Hujan Lokal",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.481586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_servis_online_berbayar.md",
+      "title": "Produktivitas Otomatis Harga Mati",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.482064+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_shower_gel.md",
+      "title": "Operasi Pembersihan Skala Industri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.482064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Petualangan Tak Terduga Pengantar Kopi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.483078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sinar_matahari.md",
+      "title": "Efisiensi Surga Ketujuh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.483808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_singgasana.md",
+      "title": "Takhta yang Terlalu Cerdas untuk Kebaikan Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.483808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sistem_gacha.md",
+      "title": "Kode Kesempatan Di Ujung Koridor",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.483808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sistem_operasi_komputer.md",
+      "title": "Orkestra Digital Yang Sumbang Nadanya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.485535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sistem_penanggalan.md",
+      "title": "Kronologi Kacau dan Krisis Kukis Korporat",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.489032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_skuter.md",
+      "title": "Skuter Otonom Pencari Kopi Pagi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.494999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_slow_cooking.md",
+      "title": "Kode Rebus Lembam Itu Rumit",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.497026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sop_ayam.md",
+      "title": "Ayam Algoritma Amburadul",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.497026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sop_buntut.md",
+      "title": "Kode Keramat Kuah Semangkuk",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.498141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_spesimen_yang_diawetkan.md",
+      "title": "Prosedur Standar Pengawetan Kejanggalan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.498141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_spons_cuci_piring.md",
+      "title": "Piring Bersih Nasib Tragis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.499143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Protokol Produktivitas Pribadi Pak Budi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.500210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Kegagalan Kertas Ketujuh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.500210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_stasiun_kereta_api.md",
+      "title": "Peron Penuh Paradoks",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.501759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_stempel.md",
+      "title": "Proklamasi Kurcaci Taman Berkewarganegaraan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.502844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_stiker_anak-anak.md",
+      "title": "Algoritma Gemerlap Budi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.502844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_stiker_di_medsos.md",
+      "title": "Kode Kebahagiaan Buatan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.503867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_stop_kontak_listrik.md",
+      "title": "Balada Listrik Lantai Tujuh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.503867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_sumur_tua.md",
+      "title": "Sumur Tua yang Menggugat Nasib Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.504899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_superfood.md",
+      "title": "Algoritma Pencernaan Ambisi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.504899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_surat_jalan_logistik.md",
+      "title": "Pengiriman Menuju Entah Berantah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.505922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_sushi_sashimi.md",
+      "title": "Skrip Tuna Mencari Makna",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.505922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tali_jemuran.md",
+      "title": "Kode Gantung di Beranda Belakang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.507139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_tali_rafia.md",
+      "title": "Algoritma Pengikat Benang Kusut Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.507139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tali_tambang.md",
+      "title": "Manifesto Serat Sintetis Sang Pengkode",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.508141+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "script_otomatis_tali_untuk_loncat_tali.md",
+      "title": "Ritual Senar Melompat Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.508141+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_taman_bermain.md",
+      "title": "Algoritma Ayunan dan Ambiguitas Sosis",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.508141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_taman_kota.md",
+      "title": "Algoritma Aspirasi Asparagus",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.509523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_taman_safari.md",
+      "title": "Safari Cerdas Waras Pun Kandas",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.509523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tanda_seru.md",
+      "title": "Kegemparan Sintaksis Digital",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.510886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tanda_tanya.md",
+      "title": "Pertanyaan Penghujung Segalanya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.510886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tanduk_rusa.md",
+      "title": "Algoritma Menghendaki Hiasan Kepala",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.510886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tanggal_merah_di_kalender.md",
+      "title": "Algoritma Libur Nasional Tak Terduga",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.511886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_teknik_sampling.md",
+      "title": "Sonata Mesin Jahit dan Amukan Algoritma",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.512667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_teko_minuman.md",
+      "title": "Algoritma Seduh yang Salah Belok",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.512667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_telenan_(alas_memotong).md",
+      "title": "Revolusi Dapur Bermodal Ketikan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.513669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_teleskop.md",
+      "title": "Langit Memang Penuh Kejutan Algoritmik",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.513669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tenaga_surya.md",
+      "title": "Regulasi Radiasi Rumah Bekicot",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.513669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tepung_tapioka.md",
+      "title": "Konspirasi Kanji Komputasi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.514995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_tepung_terigu.md",
+      "title": "Algoritma Adonan Gagal",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.514995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_termometer.md",
+      "title": "Fluktuasi Afektif Pendingin Udara",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.515998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_termos.md",
+      "title": "Algoritma Aroma Pagi yang Abnormal",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_termos.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.519022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_terowongan.md",
+      "title": "Kode Yang Menggali Lubangnya Sendiri",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.520041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tikar_anyaman.md",
+      "title": "Manual Mesin Tenun Ruang Waktu",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.521141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tiket_konser.md",
+      "title": "Perjuangan Algoritmik Menuju Panggung Utama",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.524069+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_timbangan_badan.md",
+      "title": "Algoritma Angka Berat Badan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.526576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tirai_jendela.md",
+      "title": "Algoritma Bayangan Pagi Buta",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.526576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_tisu_toilet.md",
+      "title": "Skrip yang Membersihkan Segalanya",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.527581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_topi_fedora.md",
+      "title": "Fedora Bermasalah Dengan Syntax",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.528579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_topi_timah.md",
+      "title": "Logika Aluminium Foil yang Fleksibel",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.529584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_tornado.md",
+      "title": "Manual Pengoperasian Bencana Terjadwal",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.529584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_travel_murah.md",
+      "title": "Algoritma Ambigu dan Angsa Terbang Aneh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.530586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_tupai.md",
+      "title": "Invasi Kode Kacang Merajalela",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.530586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_tutup_botol.md",
+      "title": "Operasi Leunca Berdenging",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.535221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_ubin_lantai.md",
+      "title": "Algoritma Feng Shui yang Salah Arah",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.536225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_ukuran_spasi.md",
+      "title": "Kegemparan Tipografis di Departemen Tujuh",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.537224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_ulat_bulu.md",
+      "title": "Kode Keramat Pengundang Gatal",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.537224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_video_VHS.md",
+      "title": "Mesin Cerita Dari Masa Lalu Yang Berdebu",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.538567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_visual_novel.md",
+      "title": "Mesin Cerita Mabuk Asmara Rajutan",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.538567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_wahana_rumah_hantu.md",
+      "title": "Logika Lembah Lengang",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.540756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "script_otomatis_wajan_penggorengan.md",
+      "title": "Operasi Telur Dadar Kuantum",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.540756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "script_otomatis_waterpark.md",
+      "title": "Kode Basah Pengoptimal Sirkulasi",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.542640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "script_otomatis_writer_s_block.md",
+      "title": "Mesin Mimpi Macet",
+      "path": "gemini/benda/479 Script Otomatis/script_otomatis_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.542640+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 411,
+  "readingTimeMinutes": 2053,
+  "totalFileCount": 411,
+  "totalReadingTimeMinutes": 2053,
+  "lastUpdated": "2025-05-09T03:40:08.824676+00:00"
+}

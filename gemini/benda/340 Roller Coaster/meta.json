@@ -1,0 +1,2994 @@
+{
+  "name": "340 Roller Coaster",
+  "path": "gemini/benda/340 Roller Coaster",
+  "files": [
+    {
+      "name": "roller_coaster_CSS_di_html.md",
+      "title": "Lintasan Melayang Gaya Berjenjang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.854820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_GPU_terbaru.md",
+      "title": "Putaran Piksel Pembengkok Realitas",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.856361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_Highlighter_warna-warni.md",
+      "title": "Manuver Stabilo di Lintasan Besi Tua",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.856929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_Mesin_Babbage.md",
+      "title": "Logika Lintasan Nenek Moyang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.857489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_TV_hitam_putih.md",
+      "title": "Wahana Penghilang Warna Dunia",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.857984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_abakus_sempoa.md",
+      "title": "Lintasan Manik Manik Kebahagiaan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.858475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_abominable_snowman.md",
+      "title": "Wahana Salju Penghilang Nalar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.858475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_acara_17_agustusan.md",
+      "title": "Lintasan Merdeka Tujuh Belas Gerobak",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.858475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_acara_sains_populer_di_tv.md",
+      "title": "Goyangan Ilmiah Profesor Kribo",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.859937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_acara_tv_jadul.md",
+      "title": "Wahana Kenangan Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.859937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_adonan_semen.md",
+      "title": "Puncak Sensasi Cor Beton",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.861057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_agenda_kerja.md",
+      "title": "Lintasan Mulus Menuju Persetujuan Absurditas",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.861057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_air_kelapa.md",
+      "title": "Vertigo Elektrolit dan Kelapa Pilihan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.862052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_air_putih.md",
+      "title": "Gravitasi Cair yang Menyesatkan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.862052+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_alat_dapur.md",
+      "title": "Manuver Sendok Sup di Lintasan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.863162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_alat_pel.md",
+      "title": "Lintasan Kebersihan Berkecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.863162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_alat_pembuka_botol.md",
+      "title": "Orbit Pembuka Tutup Logam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.864645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_alat_pembuka_kaleng.md",
+      "title": "Lintasan Logam Pembuka Semesta",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.864645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_alat_peraga.md",
+      "title": "Wahana Pemikir Ulang Segala",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.865670+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_alat_rumah_tangga.md",
+      "title": "Wahana Rumah Tangga Berputar Cepat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.866225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_alat_sekolah.md",
+      "title": "Gravitasi Bukan Lagi Masalah Utama",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.866746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_aliran_minimalis.md",
+      "title": "Lintasan Esensi Jiwa yang Sedikit Miring",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.866746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_amuba.md",
+      "title": "Lintasan Lendir Logaritmik",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.866746+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_anak_magang.md",
+      "title": "Magang Memicu Mual Massal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.867939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_angin_sepoi-sepoi.md",
+      "title": "Wahana Teratur Di Tengah Angin Nakal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.867939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_angka_keberuntungan.md",
+      "title": "Angka Keramat dan Kereta Maut Karatan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.869203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_angka_sial.md",
+      "title": "Gerbong Gemetar dan Konspirasi Kacang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.869750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_animatronik.md",
+      "title": "Gerbong Gila Penuh Tupai Mekanis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.870339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_apokalips_zombie.md",
+      "title": "Naik Turun Menuju Akhir Zaman",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.870906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_aromaterapi.md",
+      "title": "Zenith Zap Lavender",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.871443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_asinan_acar.md",
+      "title": "Guncangan Asam di Rel Kecepatan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.872054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_aspirin.md",
+      "title": "Pusing Tujuh Keliling Solusi Paling Mengguncang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.872054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_atap_genteng.md",
+      "title": "Gejolak Genteng Kompleks Melati",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.873206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_babi_hutan.md",
+      "title": "Gembira Ria Dan Misteri Hewan Berbulu Kasar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.873206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_bahasa_buatan.md",
+      "title": "Lintasan Leksikal Lintasan Logika",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.874224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bahasa_hewan.md",
+      "title": "Pergulatan Fauna di Rel Kecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.874224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bahasa_non-verbal.md",
+      "title": "Lintasan Logika yang Melingkar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.875584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_baju_selam.md",
+      "title": "Wahana Basah Ala Kapten Nemo Amatiran",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.876117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_baking_soda.md",
+      "title": "Wahana Mual Berkarbonasi Agung",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.876653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_balai_kota.md",
+      "title": "Birokrasi Berputar Tujuh Keliling",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.877231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_balapan_karung.md",
+      "title": "Wahana Goni Paling Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.877231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_balon_udara_mainan.md",
+      "title": "Riwayat Singkat Benda Terbang Merah Muda",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.878374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_banana_split.md",
+      "title": "Lintasan Licin Menuju Puncak Kenikmatan Beku",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.878374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bandara.md",
+      "title": "Terminal Kecepatan Maksimal dan Koper yang Tertinggal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.879344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bangku_sekolah.md",
+      "title": "Kursi Belajar Melaju Kencang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.879901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bantal_leher.md",
+      "title": "Regulasi Sentrifugal dan Kenyamanan Servikal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.880439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_barang_KW_imitasi.md",
+      "title": "Wahana Emosi Kelas Kambing",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.880981+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_barang_dari_kayu.md",
+      "title": "Luncuran Gelondongan Gila",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.880981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_barang_sekali_pakai.md",
+      "title": "Kereta Cepat Buang Langsung",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.880981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_baterai.md",
+      "title": "Getaran Tak Terduga di Lembah Euforia",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.882246+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_batu_karang.md",
+      "title": "Pencarian Keseimbangan di Lereng Vertikal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.882246+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_batu_permata.md",
+      "title": "Insiden Gemerlap di Tanjakan Terakhir",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.883601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bayam.md",
+      "title": "Wahana Vitamin Besi Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.884113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_belajar_sistem_flashcard.md",
+      "title": "Belajar Cepat Ala Lintasan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.884676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_benih.md",
+      "title": "Wahana Takdir Berbiji Aneh",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.885187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_berburu.md",
+      "title": "Manual Penangkapan Gema di Tikungan Tajam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.885694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_beton.md",
+      "title": "BetonBerg Bukti Gravitasi Itu Nggak Buru Buru",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.885694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bilangan_tak_berhingga.md",
+      "title": "Kereta Gila Menuju Angka Aneh",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.885694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bintang_laut.md",
+      "title": "Wahana Bawah Laut Paling Tidak Direkomendasikan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.887125+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_bis_kota.md",
+      "title": "Lintasan Gila Rute 77",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.887125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_bola_kristal.md",
+      "title": "Ketika Takdir Bergulir di Rel yang Salah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.888288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bonsai.md",
+      "title": "Miniatur Melawan Momentum",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.888887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_botol_susu_bayi.md",
+      "title": "Wahana Susu Bergejolak",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.888887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_branding_produk.md",
+      "title": "Loyalitas Prime Melaju Tanpa Tujuan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.889896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_brownies_coklat.md",
+      "title": "Revolusi Perut di Rel Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.889896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_buah_apukat.md",
+      "title": "Manuver Vertikal Alpukat Sentimentil",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.890981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bubur_(konteks__makanan).md",
+      "title": "Gejolak Gastronomi Gravitasi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.890981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_buket_bunga.md",
+      "title": "Lintasan Krisan Tujuh Belas",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.891998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_buku_bergambar.md",
+      "title": "Lintasan Ilustrasi Yang Memusingkan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.891998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_buku_mewarnai.md",
+      "title": "Lintasan Kelabu dan Spektrum Kecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.893234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_buku_pelajaran_bahasa_inggris.md",
+      "title": "Lintasan Gila Menuju Kalimat Pasif",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.893809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_buku_tahunan.md",
+      "title": "Gravitasi dan Kenangan yang Memalukan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.894324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_buku_teka-teki_silang.md",
+      "title": "Lintasan Logika Empat Huruf Menurun",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.894938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_buku_tulis.md",
+      "title": "Kereta Luncur Menggelinding Kanan Kiri Catatan Tetap Lurus",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.895480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_bumper_cars.md",
+      "title": "Gravitasi Opsi Pembayaran",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.896120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bunga_bangkai.md",
+      "title": "Wahana Pengharum Ruangan Raksasa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.896120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_bunga_matahari.md",
+      "title": "Gravitasi Kuning Menggelitik",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.897232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_burung_dodo.md",
+      "title": "Kiamat Miniatur di Rel Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.897742+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_cacing_tanah.md",
+      "title": "Tikungan Terakhir Sang Annelida",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.898315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_cahaya_bulan.md",
+      "title": "Kereta Mengguncang Rembulan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.898885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_capybara.md",
+      "title": "Mamalia Mengantuk Mengubah Momentum",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.899458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_cat_air.md",
+      "title": "Lintasan Seni Tujuh Turunan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.900050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_caviar.md",
+      "title": "Santapan Sentrifugal Superior Sirkus Setempat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.900050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_cawan_mangkok.md",
+      "title": "Guncangan Porselen di Ketinggian Absurd",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.901235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_celengan.md",
+      "title": "Guncangan Fulus di Rel Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.901674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_cengkeh.md",
+      "title": "Wahana Aroma Pala Takdir",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.902247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_centaur.md",
+      "title": "Empat Kaki Di Atas Angin",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.902789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_challenge_yg_viral.md",
+      "title": "Gelombang Adrenalin Rasa Keju Parut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.903328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_cheat_game.md",
+      "title": "Operasi Rahasia Menaklukkan Gravitasi Lokal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.903897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_cosplay.md",
+      "title": "Wahana Goyang Dompet Kostum Aneh",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.903897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_cryptozoology.md",
+      "title": "Wahana Pemburu Ngengat Klip Kertas",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.903897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_cumi-cumi.md",
+      "title": "Logika Tentakel Di Lintasan Tertinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.905238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_dadu.md",
+      "title": "Probabilitas Prime dan Misteri Baut Hilang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.905238+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_daerah_kutub.md",
+      "title": "Tiket Menuju Hipotermia Tawa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.906291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Lintasan Lambung Lintir Maksimal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.907628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Analisis Komposisi di Ketinggian Ekstrem",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.908240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_dasar_palung_mariana.md",
+      "title": "Turunan Terdalam Tergila",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.908847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_daun_kering.md",
+      "title": "Tikungan Tajam Menuju Pensiun Dini",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.908847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_deja_vu.md",
+      "title": "SensasiPutarUlangTakTerhindarkan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.908847+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_dendeng.md",
+      "title": "Sensasi Lintasan Berdaging",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.910515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_di_atas_meja_makan.md",
+      "title": "Hidangan Utama Naik Turun",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.911060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_diet_keto.md",
+      "title": "Pergulatan Lemak di Lintasan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.911614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_diet_paleo.md",
+      "title": "Menggelinding Tanpa Karbo",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.912191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_dispenser.md",
+      "title": "Logika Cair di Rel Berliku",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.912699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_dodecahedron.md",
+      "title": "Geometri Goyang Perut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.912699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_dramatic_entrance.md",
+      "title": "Lintasan Sambutan Paling Lancar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.912699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_dramatic_exit.md",
+      "title": "Evakuasi Emosional Kecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.914138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_dungeon_gelap.md",
+      "title": "Tergelincir Menuju Kegelapan yang Mengecewakan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.914138+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_efek_placebo.md",
+      "title": "Getaran Gembira Pengusir Gatal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.915447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_ekspresi_wajah.md",
+      "title": "Mesin Pencetak Grimace Tercepat di Belahan Bumi Selatan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.915447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_emas_sepuhan.md",
+      "title": "Gravitasi Berlapis Kuning Pudar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.916445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_emoji_dan_atau_emoticon.md",
+      "title": "Ekspresi Wajah Resmi Kereta Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.916982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_ending_alternatif.md",
+      "title": "Melintir Melewati Batas Nalar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.917526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_flash_disk.md",
+      "title": "Perangkat Penyimpanan Data di Ketinggian Membahayakan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.917526+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_food_court.md",
+      "title": "Gravitasi Rasa dan Kentang Goreng Lembek",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.918577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_foto_orang_penting_di_dinding.md",
+      "title": "Mesin Gelinding Penyembah Potret",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.918577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_fotokopi.md",
+      "title": "Dokumen yang Terlalu Cepat Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.919887+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_game_RPG.md",
+      "title": "Lintasan Logika Tergelincir",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.920900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_game_bajakan.md",
+      "title": "Wahana Getar Jiwa Dan Cakram Curian",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.920900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_ganggang.md",
+      "title": "Sensasi Hijau di Rel Melintir",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.921916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_garansi.md",
+      "title": "Kereta Maut Klausul Mikro",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.922947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_gaya_dramatis.md",
+      "title": "Kemerosotan Dramatis di Lintasan Baja",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.924014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_gayung_air.md",
+      "title": "Perjalanan Menuju Kebahagiaan Berair",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.925037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_genangan.md",
+      "title": "Wahana Basah Paling Tidak Perlu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.927119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_gergaji.md",
+      "title": "Wahana Potong Kayu Ekstrem",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.931226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_gorong-gorong_kota.md",
+      "title": "Lintasan Bawah Tanah Berliku Tak Terduga",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.934213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_grafika_komputer.md",
+      "title": "Lintasan Piksel Menuju Kepanikan Murni",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.936257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_gramafon.md",
+      "title": "Nada Tinggi di Tikungan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.946550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_green_energy.md",
+      "title": "Revolusi Kubis di Rel Sensasi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.948753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_gula_pasir.md",
+      "title": "Gelegar Kristal Pemanis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.949756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_gulai_kambing.md",
+      "title": "Sensasi Vertigo Berbumbu Kental",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.951976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_gurita.md",
+      "title": "Gelombang Tentakel di Lintasan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.952990+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_hadiah_promo.md",
+      "title": "Sensasi Tikungan Maut dan Kupon Seumur Hidup",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.952990+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_halloween.md",
+      "title": "Gravitasi Adalah Lelucon Kejam di Malam Para Hantu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.953995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_handuk_mandi.md",
+      "title": "Pusaran Lavender di Langit Ketujuh",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.953995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_happily_ever_after.md",
+      "title": "Prosedur Standar Operasional Kebahagiaan Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.955309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_hiasan_dinding.md",
+      "title": "Gerbong Terakhir Menuju Kebingungan Estetis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.955309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_higienitas.md",
+      "title": "Gelombang Kebersihan Pembawa Mual",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.956518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_hitungan_1+1=2.md",
+      "title": "Kalkulasi Terakhir Sebelum Terjungkal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.956518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_hompimpa.md",
+      "title": "Keputusan Penting Diatas Rel Melingkar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.956518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_idle_game.md",
+      "title": "Gravitasi Dan Geraham Emas Galaksi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.957999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_igloo.md",
+      "title": "Eskimo Kecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.957999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_ikan_bandeng.md",
+      "title": "Deru Rel dan Dendeng Kejut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.959203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_ilalang_(alang-alang).md",
+      "title": "Kereta Luncur Melintasi Padang Rumput Abadi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.959875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_info_genetik_DNA.md",
+      "title": "Wahana Pemurnian Leluhur",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.960440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_interpretive_dance.md",
+      "title": "Gravitasi Itu Sekadar Opini",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.960999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Gravitasi Bukan Masalah Utama",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.961578+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_irigasi.md",
+      "title": "Proyek Pengairan Berkecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.962163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_jadwal_mendadak.md",
+      "title": "Lintasan Logika Korporat yang Melingkar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.962163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_jagung.md",
+      "title": "Lintasan Berondong Penuh Kepanikan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.963206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_jahe.md",
+      "title": "Wahana Penyembuh Mual Paling Ekstrem",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.963837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_jaket.md",
+      "title": "Gravitasi Itu Cuma Opini",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.964361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_jaket_hujan.md",
+      "title": "Sensasi Sintetis Sirkuit Sengsara",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.964361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_jam_saku.md",
+      "title": "Gravitasi Punya Agendanya Sendiri",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.965365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_jamu_tradisional.md",
+      "title": "Wahana Jamu Pelancar Adrenalin",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.965938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_jamur_truffle.md",
+      "title": "Sensasi Vertigo Umami",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.965938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_jaringan_server.md",
+      "title": "Jeda Logika di Lintasan Tertinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.967210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_jebakan_perangkap.md",
+      "title": "Tiket Terusan Menuju Ketidaknyamanan Tertinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.967210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_jembatan_gantung.md",
+      "title": "Terapi Ketinggian Metode Goyang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.967210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_jepit_rambut.md",
+      "title": "Wahana Pengumpul Benda Hilang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.968827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_jepitan_baju.md",
+      "title": "Prosedur Penjepitan Demi Kesenangan Vertikal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.969490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_jimat_keberuntungan.md",
+      "title": "Konspirasi Ketinggian dan Kancing Keberuntungan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.969490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kaca_pembesar.md",
+      "title": "Wahana Goyah dan Lensa Pembawa Wahyu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.970477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kafein.md",
+      "title": "Mesin Pengguncang Jiwa Berbahan Bakar Kopi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.970477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kain_lap.md",
+      "title": "Wahana Pembersih Langit Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.971489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kain_sutra.md",
+      "title": "Lintasan Licin Menuju Mual Maksimal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.971489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kaktus.md",
+      "title": "Insiden Lengket di Puncak Euforia",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.971489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kalender_meja.md",
+      "title": "Jadwal Riang Lintasan Gila",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.973129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kalkun.md",
+      "title": "Perdebatan Unggas Diatas Ketinggian Tertentu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.973129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kamera_film.md",
+      "title": "Gulungan Gelinding Menggapai Absurditas",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.974188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kamera_pinhole.md",
+      "title": "Gravitasi Kardus dan Jeritan Setengah Hati",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.974188+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kamera_polaroid.md",
+      "title": "Ekspresi Spontan di Ketinggian Absurd",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.975226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kaos_sablon.md",
+      "title": "Wahana Cetak Kaos Berkecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.975762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kapak_batu.md",
+      "title": "Eskapisme Batu di Rel Berliku",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.975762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kapsul_obat.md",
+      "title": "Tikungan Tajam Menuju Pencernaan Lancar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.976834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kapur.md",
+      "title": "Lintasan Putih Menuju Pencerahan Paksa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.976834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kapur_barus_(camphor).md",
+      "title": "Lintasan Bau Apek Menuju Kegembiraan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.978229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_karaoke.md",
+      "title": "Nada Tinggi di Tikungan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.978812+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "roller_coaster_karat_logam.md",
+      "title": "Tikungan Maut Menuju Karir Pustakawan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.978812+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_karet_gelang.md",
+      "title": "Lintasan Elastis Menuju Entah Berantah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.980288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_karnaval.md",
+      "title": "Wahana Ini Mungkin Memiliki Pendapatnya Sendiri",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.981078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kartu_koleksi.md",
+      "title": "Gelombang Mual Pengumpul Gambar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.981078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kartu_kredit.md",
+      "title": "Mesin Adrenalin Berbayar Cicilan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.982198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kartu_remi.md",
+      "title": "Kepastian Adalah Konsep yang Terlalu Mahal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.982198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_karung_goni.md",
+      "title": "Gelombang Goni di Puncak Ngeri",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.983360+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kastil_kuno.md",
+      "title": "Kereta Ngeri Lintasi Zaman",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.984475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kata-kata_motivasi.md",
+      "title": "Perjalanan Puncak Motivasi Berputar 360 Derajat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.985188+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kayu_bakar.md",
+      "title": "Ratapan Mesin Berbahan Bakar Cemara",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.985188+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "roller_coaster_keamanan_siber.md",
+      "title": "Kegelisahan Kinetik di Lembah Keriaan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.986201+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kebun_buah.md",
+      "title": "Lintasan Maut Menuju Pencernaan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.986201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kecap_manis.md",
+      "title": "Lintasan Lengket Menuju Pencerahan Kedelai",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.987418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kecepatan_download.md",
+      "title": "Koneksi Kilat atau Usus Terkilir",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.988710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kedelai.md",
+      "title": "Proyek Protein Pusing Tujuh Keliling",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.989353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kelinci.md",
+      "title": "Mengenai Percepatan Vertikal dan Mamalia Berbulu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.989982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kemenyan.md",
+      "title": "Gelombang Guncangan Jiwa Beraroma Dupa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.989982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kenaikan_gaji.md",
+      "title": "Formulir Kinerja Anti Gravitasi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.989982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kenaikan_pangkat.md",
+      "title": "Lintasan Karir Berkecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.991714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kepunahan_dinosaurus.md",
+      "title": "Gegar Otak Mesozoikum",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.992266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_keramba_ikan.md",
+      "title": "Tikungan Tajam Beraroma Terasi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.992815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_keramik_antik.md",
+      "title": "Pecah Belah di Puncak Kegilaan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.993418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_keran_air.md",
+      "title": "Misteri Tekanan Rendah di Tikungan Tajam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.993943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kerang_mutiara.md",
+      "title": "Wahana Pengejar Kerang Yang Hilang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.993943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kerja_part_time.md",
+      "title": "Hari Hari Memutar Kenangan Paruh Waktu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.993943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kertas_kado.md",
+      "title": "Tikungan Tajam Berbungkus Meriah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.995425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_keyboard_komputer.md",
+      "title": "Tekanan Tombol Panik di Lantai Tujuh",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.995425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kincir_angin.md",
+      "title": "Proyek Vertigo Van Holland",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.996458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kloning_makhluk.md",
+      "title": "Tikungan Tajam Duplikat Dinosaurus",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.997003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kolam_hias.md",
+      "title": "Anomali Akuatik di Lintasan Omega",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.997512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kolam_renang.md",
+      "title": "Percepatan Basah Menuju Kebingungan Total",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.998038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kolong_tempat_tidur.md",
+      "title": "Gravitasi Terbalik Di Ruang Tidur",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.998038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_komik_jepang_(manga).md",
+      "title": "Vertigo Komik Cinta Ekstrem",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.998038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kompor.md",
+      "title": "manuver Termal Di Lintasan Melingkar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.999516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_koper.md",
+      "title": "Perjalanan Vertikal Sebuah Bagasi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.999516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kota_obat.md",
+      "title": "Terapi Ketinggian di Kota Segala Obat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.000950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kota_pintar_(smart_city).md",
+      "title": "Manuver Manis Pahit Metronomia",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.001510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kotak_kardus.md",
+      "title": "Wahana Pengguncang Jiwa dan Misteri Persegi Empat Coklat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.002092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kotak_pensil.md",
+      "title": "Gravitasi Alat Tulis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.002620+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kuburan_kapal.md",
+      "title": "Petualangan Karat Spektakuler Pantai Rongsokan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.003216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kuda_nil.md",
+      "title": "Sensasi Sentrifugal Sang Hipopotamus",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.003765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kue_mochi.md",
+      "title": "Sensasi Kenyal di Lintasan Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.003765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kunci_inggris.md",
+      "title": "Logika Gravitasi dan Perkakas Tangan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.004833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kupon_diskon.md",
+      "title": "Sensasi Hemat di Lereng Kecemasan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.004833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_kupu-kupu.md",
+      "title": "Gelombang Gravitasi dan Kepakan Rapuh",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.004833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_kursi_beroda.md",
+      "title": "Puncak Kecepatan Roda Empat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.006300+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_kursi_goyang.md",
+      "title": "Manuver Periwinkle di Pusaran Vertigo",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.006300+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_label_harga.md",
+      "title": "Lintasan Histeris Bertarif Rendah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.007418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_labirin.md",
+      "title": "Lintasan Berputar Menuju Entah Kemana",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.007958+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_lada_hitam.md",
+      "title": "Wahana Goyang Bumbu Dapur",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.008525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_lagu_anak-anak.md",
+      "title": "Wahana Nada Tinggi Melintir Jiwa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.009109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_lagu_jadul.md",
+      "title": "Lintasan Melodi Membahayakan Kepala",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.009109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_lagu_pengantar_tidur.md",
+      "title": "Lintasan Menuju Alam Mimpi yang Bergelombang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.009109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_lampion.md",
+      "title": "Lampion Malapetaka Di Bukit Optimisme",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.010304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_lampu_petromax.md",
+      "title": "Tikungan Tajam Beraroma Parafin",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.011051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_lampu_sorot.md",
+      "title": "Lintasan Menuju Keterangan yang Menyilaukan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.011051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_lampu_tidur.md",
+      "title": "Gulungan Lambat Menuju Terang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.012000+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_layang-layang.md",
+      "title": "Manuver Udara dan Perut yang Terbalik",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.012575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_layout_dark_mode.md",
+      "title": "Lintasan Malam Tanpa Cahaya Mata",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.012575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_lemak_nabati.md",
+      "title": "Tikungan Tajam Beroles Minyak Kelapa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.013578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_lemari_laci.md",
+      "title": "Gravitasi Hanya Opsi di Laci Ketiga",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.013578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_lilin_ulang_tahun.md",
+      "title": "Perayaan Empat Dekade Paling Aerodinamis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.014617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_loket.md",
+      "title": "Terjebak Di Antara Formulir dan Gravitasi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.015793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_lumpur.md",
+      "title": "Perjalanan Tekstur Melalui Kubangan Kebahagiaan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.016983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_mahkota.md",
+      "title": "Mahkota Di Atas Kereta Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.017575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_mahluk_mitologi.md",
+      "title": "Karcis Terusan Menuju Ketidakpastian",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.018578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_main_hujan.md",
+      "title": "Sensasi Vertikal Di Bawah Awan Murung",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.018578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_majalah_fesyen.md",
+      "title": "Lintasan Gaya Paling Ekstrem",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.019731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_makanan_beku.md",
+      "title": "Looping Lasagna yang Lancar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.020478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_makanan_impor.md",
+      "title": "Gravitasi, Gorgonzola, dan Getaran Gila",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.021044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_makanan_manis.md",
+      "title": "Lintasan Lumuran Legitimasi Gula",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.021604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_makanan_mentah.md",
+      "title": "Vertigo dan Vitello Tonnato Versi Mentah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.022170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_manisan.md",
+      "title": "Gravitasi Rasa Karamel",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.022170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_marmer.md",
+      "title": "Lintasan Lengkung Menuju Kegelisahan Kelereng",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.022170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_masker_wajah.md",
+      "title": "Lumpur Terbang di Tikungan Tajam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.023616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_maskot_hewan.md",
+      "title": "Percepatan Fauna Berbulu Tebal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.023616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_mata_kucing.md",
+      "title": "Wahana Vertigo Kucing Oranye",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.024902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_medali.md",
+      "title": "Kecepatan Tinggi Menuju Ambisi Berkilau",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.024902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_medusa.md",
+      "title": "Kepala Batu Di Atas Rel Baja",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.025904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_meja_bundar_ksatria.md",
+      "title": "Wahana Legenda Ksatria Berkarat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.026392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_meme_lucu.md",
+      "title": "Kereta Maut Pembawa Tawa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.026392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_menanam_padi.md",
+      "title": "Revolusi Agraria Berkecepatan Warp",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.027364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_mengukus_(steaming).md",
+      "title": "Lintasan Licin Menuju Kelembutan Sempurna",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.027364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_mercusuar.md",
+      "title": "Reglemen Luncur di Tepi Jurang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.027364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_meriam.md",
+      "title": "Lintasan Nekat Pak Tua Berbaju Ceriam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.028770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_mesin_diesel.md",
+      "title": "Gelegar Diesel di Rel Berkarat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.028770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_mesin_jet.md",
+      "title": "Akselerasi Maksimal Menuju Antah Berantah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.029854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_mesin_tik.md",
+      "title": "Proyek Sastra Vertikal Dengan Komplikasi Mekanis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.030574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_mesin_uap.md",
+      "title": "Kereta Api Langit Pembuat Histeri Massal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.030574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_meteor_jatuh.md",
+      "title": "Hari yang Biasa Saja di Ujung Rel",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.031540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_metode_modern_pesugihan_instan.md",
+      "title": "Wahana Wangsit Warisan Wangi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.032123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_mikrotransaksi.md",
+      "title": "Tikungan Tajam Menuju Paket Premium",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.032123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_minotaur.md",
+      "title": "Gelombang Adrenalin Mitologis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.032123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_minuman_kaleng.md",
+      "title": "Logika Terbalik di Lintasan Tertinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.033607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_minyak_goreng.md",
+      "title": "Gelombang Emas Pengocok Perut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.033607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_mixer_kue.md",
+      "title": "Pusaran Adonan di Rel Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.033607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_monopoli.md",
+      "title": "Wahana Pemutar Nasib Ekonomi Pribadi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.035257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_museum.md",
+      "title": "Perjalanan Memusingkan Melalui Peradaban",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.035257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kereta Maut Bersisik Yang Mungkin Saja Ada",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.036221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_nail_art.md",
+      "title": "Lomba Manikur Mengguncang Semesta Lokal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.036784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_nama_produk.md",
+      "title": "Manuver Vertikal Menggapai Keraguan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.037360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_night_market.md",
+      "title": "Perputaran Lambung Demi Boneka Bebek Salah Cetak",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.037933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_nonton_maraton_(binge_watching).md",
+      "title": "Rekalibrasi Otak Ala Naik Turun",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.037933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_oksigen.md",
+      "title": "Wahana Penguras Udara Pikiran",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.039082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_oli_mesin.md",
+      "title": "Liku Liku Licin Lintasan Langit",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.039082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_oven_(utk_makanan).md",
+      "title": "Wahana Panas Dingin Pak Budi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.040304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pameran_budaya.md",
+      "title": "Pusing Tujuh Keliling Warisan Leluhur",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.040840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_panci_presto.md",
+      "title": "Perihal Keamanan Sirkuit dan Tekanan Uap Domestik",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.040840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_pandangan_alternatif.md",
+      "title": "Mesin Emosi Berputar Liar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.040840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_panel_kontrol.md",
+      "title": "Wahana Kegentingan Eksponensial Pak Broto",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.042311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_papan_tulis.md",
+      "title": "Lintasan Pikiran Memutar Pak Barnaby",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.042864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_paradoks.md",
+      "title": "Tikungan Ini Mungkin Ada Mungkin Tidak",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.042864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pasar_malam.md",
+      "title": "Kereta Gelinding Pemisah Kaus Kaki",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.044095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pasar_ternak.md",
+      "title": "Gravitasi Agrikultural Mengejutkan Semua Pihak",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.044095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pasir_hisap.md",
+      "title": "Turunan Terakhir Menuju Entah Berantah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.044095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_patung_manusia_salju.md",
+      "title": "Logika Mencair di Rel Tertinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.045562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Gravitasi Bukan Lagi Opsi Gratis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.045562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_payung.md",
+      "title": "Lintasan Takdir Berpayung Badai",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.046541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_pejabat_penting.md",
+      "title": "Momentum Vertikal dan Prioritas Protokoler",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.047131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pelapisan_krom.md",
+      "title": "Kilau Maksimal Risiko Optimal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.047759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pelet_makanan_ternak.md",
+      "title": "Petaka Pelet di Puncak Adrenalin",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.048294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pembajakan_(konteks_pertanian).md",
+      "title": "Kereta Gila Penjarah Jagung",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.048294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pemotong_kuku.md",
+      "title": "Potong Kuku Melintasi Batas Suara",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.049565+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_penanda_buku.md",
+      "title": "Lintasan Nasib Secarik Kertas",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.049565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_penghapus_papan_tulis.md",
+      "title": "Lintasan Licin Penghapus Kebenaran",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.049565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_penjilidan.md",
+      "title": "Lintasan Tulang Punggung Dunia Percetakan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.051049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_penyeberangan_jalan.md",
+      "title": "Menaklukkan Aspal Dengan Adrenalin Berlebih",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.051523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pepaya.md",
+      "title": "Prosedur Operasional Standar Pepaya",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.052120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_percetakan.md",
+      "title": "Lintasan Tinta Menanjak Turun",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.052700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pergerakan_saham.md",
+      "title": "Sensasi Naik Turun Kapitalisme Riil",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.053272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_perhiasan_imitasi.md",
+      "title": "Uji Nyali Gelang Plastik",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.053852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_permainan_bekel.md",
+      "title": "Getaran Bekel Lintasan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.053852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_permainan_roguelike.md",
+      "title": "Lintasan Logaritma dan Jeritan Acak",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.055052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_perpustakaan.md",
+      "title": "Perpustakaan Gravitasi Nol Opsional",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.055052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_persediaan.md",
+      "title": "Lintasan Logistik Lunatik",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.055052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_piala_kemenangan.md",
+      "title": "Piala Paling Tidak Berguna Sedunia",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.056577+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Operasi Pencarian Warna Yang Hilang Ingatan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.057174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pintu_keluar.md",
+      "title": "Perjalanan Dinas Menuju Entah Berantah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.057751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pipa_pvc.md",
+      "title": "Pipa PVC Peluncur Jiwa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.058301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pipa_rokok.md",
+      "title": "Tikungan Tajam dan Kepulan Tembakau",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.058301+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_piramid.md",
+      "title": "Proyek Piramida Pusing Tujuh Keliling",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.059282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_plot_twist.md",
+      "title": "Sensasi Vertikal Menuju Entah Berantah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.059282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_pohon_sakura.md",
+      "title": "Wahana Kelopak Terbang dan Logika Miring",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.060485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_pompa_vakum.md",
+      "title": "Proyek Aerodinamika Rumah Tangga Pak Barnaby",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.060485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_popcorn.md",
+      "title": "Insiden Kernal Melayang di Tikungan Terakhir",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.060485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_powerbank.md",
+      "title": "Adrenalin Bertenaga Baterai Cadangan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.061893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_prasasti.md",
+      "title": "Lintasan Bersejarah Wahana Ambyar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.061893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_printer_dot_matrix.md",
+      "title": "Prosedur Operasional Standar Menuju Puncak",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.063251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_proposal_bisnis.md",
+      "title": "manuver keuntungan menanjak menukik tajam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.063251+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_prosotan.md",
+      "title": "Percepatan Vertikal Yang Meragukan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.064401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_proyektor_presentasi.md",
+      "title": "Laporan Kuartalan Di Atas Rel Neraka",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.064401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pulau_terpencil.md",
+      "title": "Gravitasi Asmara Pulau Terpencil",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.065424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_pusat_oleh-oleh_khas.md",
+      "title": "Sensasi Kecepatan Siput di Pusat Cinderamata Aneh",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.065424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_raja_midas.md",
+      "title": "Logam Berat di Taman Ria",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.066648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_rak_buku.md",
+      "title": "Sensasi Literer Berkecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.066648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_ramalan_bintang.md",
+      "title": "Wahana Takdir Berputar Tujuh Keliling",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.067650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_rautan_pensil.md",
+      "title": "Inspeksi Tujuh Keliling Menuju Ketajaman Tertinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.068090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_roda_keberuntungan.md",
+      "title": "Hidup Itu Naik Turun Lalu Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.068686+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_rolling_pin_kayu.md",
+      "title": "Gema Gulung di Pusaran Perut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.069253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_ruang_guru.md",
+      "title": "Vertigo Vertikal Pendidikan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.069253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_ruang_istirahat.md",
+      "title": "Tikungan Tajam Menuju Ketenangan Absolut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.069253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_rumput.md",
+      "title": "Lintasan Maut Penikmat Vegetasi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.070859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sabuk_pengaman.md",
+      "title": "Riwayat Singkat Sabuk Yang Terlalu Setia",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.071452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sabun_cuci_tangan.md",
+      "title": "Gravitasi Bukan Masalah Utama",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.071984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_saham.md",
+      "title": "Goyangan Keuangan Menuju Puncak Kebangkrutan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.072582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_salon_kecantikan.md",
+      "title": "Terapi Sentrifugal Untuk Pori Pori Tersumbat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.073172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_saluran_got.md",
+      "title": "Sensasi Vertikal dan Aroma Horizontal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.073172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_saos_tomat.md",
+      "title": "Likuiditas Merah di Ketinggian Absurd",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.073172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_saripati.md",
+      "title": "Sensasi Terkuras di Rel Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.074581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_scrabble.md",
+      "title": "Adu Kata di Tikungan Tajam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.074581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_script_otomatis.md",
+      "title": "Percepatan Tak Terduga Menuju Makan Siang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.075848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_seafood.md",
+      "title": "Sensasi Gurih di Lintasan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.075848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Menuju Keutuhan Mekanis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.076850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_sebatang_bambu.md",
+      "title": "Simfoni Vertikal Bambu Penghalau Gundah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.076850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sekolah_hewan_peliharaan.md",
+      "title": "Lembah Jeritan Roda Gigi Berbulu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.078128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_semir_sepatu.md",
+      "title": "Kilau Sepatu di Ujung Jurang Logika",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.078128+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_semprotan_serangga.md",
+      "title": "Insiden Semprotan di Turunan Tercuram Sejagat Raya",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.079130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Paduan Paling Tidak Mungkin Sejagat Raya Lokal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.079130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_serat_optik.md",
+      "title": "Lintasan Cahaya Pencabut Sarapan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.080308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_serbet_meja.md",
+      "title": "Lintasan Linen Misterius",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.080308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_serbuk_gergaji.md",
+      "title": "Simfoni Serpihan di Ketinggian",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.081371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_seruling.md",
+      "title": "Nyanyian Bambu di Puncak Kengerian",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.081947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_servis_online_berbayar.md",
+      "title": "Tiket Menuju Entah Berantah Lewat Jalur Cepat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.082691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_shower_gel.md",
+      "title": "Tragedi Busa Aroma Pegunungan Alpen",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.082691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_sinar_matahari.md",
+      "title": "Pergulatan Vertikal Melawan Fotosintesis",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.083693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_singgasana.md",
+      "title": "Tahta Berputar Tujuh Keliling",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.083693+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_sisa_makanan.md",
+      "title": "Wahana Pencernaan Mekanis Raksasa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.085304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sistem_gacha.md",
+      "title": "Tiket Emas Menuju Mual Tak Terduga",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.085840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sistem_operasi_komputer.md",
+      "title": "Wahana Pembaruan Logika",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.086432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_sistem_penanggalan.md",
+      "title": "Wahana Penentu Hari Esok",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.086432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_slow_cooking.md",
+      "title": "Manuver Daging Sapi dan Kegelisahan Vertikal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.087405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sol_sepatu.md",
+      "title": "Mengorbit Alas Kaki",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.087991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_sop_ayam.md",
+      "title": "Wahana Pencernaan Tingkat Lanjut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.087991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sop_buntut.md",
+      "title": "Goyangan Maut Penyedap Kaldu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.089001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_spesimen_yang_diawetkan.md",
+      "title": "Percepatan Pengawetan Melalui Adrenalin",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.089656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_spons_cuci_piring.md",
+      "title": "Goyangan Higienis Mematikan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.089656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Pengoperasian Ketakutan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.090659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Logika Jepret Taman Hiburan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.090659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_stasiun_kereta_api.md",
+      "title": "Insiden Infra Struktur Hiburan Spontan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.091568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_stempel.md",
+      "title": "Prosedur Standar Operasional Ketakutan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.091568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_stiker_anak-anak.md",
+      "title": "Lintasan Takdir Berkilauan di Atas Aspal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.091568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_stiker_di_medsos.md",
+      "title": "Sensasi Digital Di Ketinggian Absurd",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.093004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_stop_kontak_listrik.md",
+      "title": "Wahana Getar Jiwa Colokan Tiga",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.093004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_suara_pengumuman.md",
+      "title": "Sensasi Vertikal dan Vokal Otoritatif",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.094273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sumur_tua.md",
+      "title": "Tikungan Takdir di Rel Berkarat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.095143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_surat_jalan_logistik.md",
+      "title": "Prosedur Standar Getaran Jiwa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.095143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_sushi_sashimi.md",
+      "title": "Sensasi Gulung di Atas Rel Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.096120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_taksi.md",
+      "title": "Kendaraan Umum Ekstrem Kota Megapolitan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.096120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_tali_rafia.md",
+      "title": "Tarikan Terakhir Wahana Kebetulan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.097060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_tali_untuk_loncat_tali.md",
+      "title": "Pusaran Kepala Tujuh dan Senam Pagi yang Keliru",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.097060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_taman_bermain.md",
+      "title": "Kincir Ria Kebetulan Kosmik",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.097060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_taman_kota.md",
+      "title": "Kereta Gila Pelipur Lara Kota",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.098276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_taman_safari.md",
+      "title": "Lintasan Liar Logika Langka",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.098276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_tanda_seru.md",
+      "title": "Sensasi Vertikal Tanda Baca",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.099919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_tanda_tanya.md",
+      "title": "Lintasan Logika yang Melingkar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.100455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_tanduk_rusa.md",
+      "title": "Kiamat Kecil di Rel Berputar",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.101029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Memutar Perut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.101637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_taplak_meja.md",
+      "title": "Kereta Guncang Kain Tenang",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.102215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_teko_minuman.md",
+      "title": "Proyek Zenit Kebosanan Total",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.102215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_telenan_(alas_memotong).md",
+      "title": "Wahana Iris Tipis Keberanian Anda",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.102215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_telur_(hasil_unggas_piaraan).md",
+      "title": "Omelet Di Ketinggian Tertentu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:10.103631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_tenaga_surya.md",
+      "title": "Lintasan Surya Kebahagiaan Tertunda",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.103631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_tepung_tapioka.md",
+      "title": "Gravitasi Dan Pati Singkong",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.105042+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_tepung_terigu.md",
+      "title": "Lintasan Gurih Menuju Jeritan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.105042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_termometer.md",
+      "title": "Sensasi Suhu Vertikal",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.106014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_termos.md",
+      "title": "Insiden Termal di Rel Berpilin",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.106594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_terowongan.md",
+      "title": "Lintasan Logika Sirkuit Tertutup",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.107197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_terumbu_karang.md",
+      "title": "Wahana Omega Terumbu",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.107771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_tikar_anyaman.md",
+      "title": "Lintasan Anyam di Ambang Batas Kewarasan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.107771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_tiket_konser.md",
+      "title": "Gravitasi Terbalik dan Tiket yang Lebih Langka dari Akal Sehat",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.108915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_timbangan_badan.md",
+      "title": "Lintasan Massa Maksimum",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.108915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_tirai_jendela.md",
+      "title": "Drama Beige di Ketinggian Tiga Meter",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.108915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_tisu_toilet.md",
+      "title": "Gravitasi dan Serat Selulosa",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.110664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_topi_fedora.md",
+      "title": "Insiden Topi Terbang di Pusaran Perut Mulas",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.111234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_topi_timah.md",
+      "title": "Kereta Guncang Pikiran Logam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.111806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_tornado.md",
+      "title": "Gravitasi dan Akal Sehat Itu Opsional",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.111806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_tupai.md",
+      "title": "Pusaran Kacang dan Gravitasi Buatan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.112919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_uang_mainan.md",
+      "title": "Wahana Vertigo Finansial",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.113373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_ubin_lantai.md",
+      "title": "Lintasan Liku Lantai Licin",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.113917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_ukuran_spasi.md",
+      "title": "Tipografi Tikungan Tajam",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.114436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_video_VHS.md",
+      "title": "Mesin Nostalgia Pencabut Nyali",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.114969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_visual_novel.md",
+      "title": "Lintasan Puncak Piksel Pecah",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.115492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_voucher_belanja.md",
+      "title": "Tikungan Tajam Menuju Hemat Pangkal Kaya",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.115492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_wahana_rumah_hantu.md",
+      "title": "Tikungan Mengerikan dan Hantu yang Butuh Liburan",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.115492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_wajan_penggorengan.md",
+      "title": "Wahana Wajan Panas Mengejar Adrenalin",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.116923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster_waterpark.md",
+      "title": "Sirkus Cair Berkecepatan Tinggi",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.116923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster_writer_s_block.md",
+      "title": "Inspirasi Lintasan Maut",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.118085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "roller_coaster_zat_besi.md",
+      "title": "Wahana Besi Berputar Aneh",
+      "path": "gemini/benda/340 Roller Coaster/roller_coaster_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:10.118737+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 426,
+  "readingTimeMinutes": 2113,
+  "totalFileCount": 426,
+  "totalReadingTimeMinutes": 2113,
+  "lastUpdated": "2025-05-09T03:37:30.058518+00:00"
+}

@@ -1,0 +1,3113 @@
+{
+  "name": "218 Voucher Belanja",
+  "path": "gemini/benda/218 Voucher Belanja",
+  "files": [
+    {
+      "name": "voucher_belanja_CSS_di_html.md",
+      "title": "Margin Negatif Menuju Kebahagiaan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.717813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_DLC_(Downloadable_Content).md",
+      "title": "Episode Voucher dan Konten Tambahan yang Meragukan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.717813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_GPU_terbaru.md",
+      "title": "Perburuan Grafis Tingkat Dewa di Lorong Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.719031+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_Highlighter_warna-warni.md",
+      "title": "Kegemparan Fluoresens di Rak Promosi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.719031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_Mesin_Babbage.md",
+      "title": "Prosedur Pengklaiman Diskon Zaman Uap",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.719031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_TV_hitam_putih.md",
+      "title": "Hadiah Terbaik Adalah yang Membuatmu Bingung",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.720446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_abominable_snowman.md",
+      "title": "Kupon Diskon di Puncak Dunia Beku",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.720446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_acara_17_agustusan.md",
+      "title": "Kupon Keramat dan Kegaduhan Tahunan Kompleks",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.720446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_acara_sains_populer_di_tv.md",
+      "title": "Hadiah Nobel Dari Minimarket",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.721448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_acara_tv_jadul.md",
+      "title": "Kupon Kosmik Pembawa Kekacauan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.722235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_adonan_semen.md",
+      "title": "Diskon Spektakuler Pembangunan Karakter",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.722235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_air_kelapa.md",
+      "title": "Kupon Kosmik Kelapa Kopyor",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.723237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_alat_dapur.md",
+      "title": "Voucher Terakhir Sebelum Ledakan Panci",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.723237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_alat_kantor.md",
+      "title": "Stapler Menuju Kebahagiaan Fana",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.724237+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_alat_medis.md",
+      "title": "Kupon Kesehatan Planetarium Pribadi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.724237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_alat_olahraga.md",
+      "title": "Kupon Kosmik dan Sepeda Statis Paradoks",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.725616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_alat_pel.md",
+      "title": "Petaka Kupon Pel Lantai Tiga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.725616+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_alat_pembuka_botol.md",
+      "title": "Odisi Pembuka Sumbat di Lorong Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.726716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_alat_pembuka_kaleng.md",
+      "title": "Kupon Penentu Nasib Kaleng Duniawi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.726716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_alat_peraga.md",
+      "title": "Pergulatan Filantropis Berujung Kekacauan Formulir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.727719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_alat_rumah_tangga.md",
+      "title": "Kupon Kosmik dan Kekacauan Kopi Pagi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.727719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_alat_sekolah.md",
+      "title": "Kertas Keramat Penguasa Alat Tulis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.727719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_aliran_minimalis.md",
+      "title": "Kupon Keramat Perusak Ketenangan Jiwa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.729020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_amuba.md",
+      "title": "Kupon Kiamat Mikroorganisme",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.729020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_anak_magang.md",
+      "title": "Balada Kertas Berharga dan Pemuda Penuh Semangat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.730514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_angin_sepoi-sepoi.md",
+      "title": "Kupon Keramat dan Badai Miniatur",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.731123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_angka_keberuntungan.md",
+      "title": "Riwayat Ganjil Selembar Kertas dan Angka Keramat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.731123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_angka_sial.md",
+      "title": "Perhitungan Akhir Zaman Belanja",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.732157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_animatronik.md",
+      "title": "Kupon Seribu Syarat Maximilian",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.732157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_api_unggun.md",
+      "title": "Kupon Kosmik dan Kemah Kebingungan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.733180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_apokalips_zombie.md",
+      "title": "Promo Akhir Zaman yang Tak Boleh Dilewatkan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.733180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_aromaterapi.md",
+      "title": "Aroma Diskon Seratus Persen",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.733180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_asap_tebal.md",
+      "title": "Kupon Impian Di Tengah Kabut Kebingungan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.734206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_asinan_acar.md",
+      "title": "Odissey Acar dan Kupon Kuantum",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.734206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_aspirin.md",
+      "title": "Kepala Pecah Harga Miring",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.735232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_atap_genteng.md",
+      "title": "Kupon Keramik Pembawa Petaka",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.735232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_babi_hutan.md",
+      "title": "Perburuan Diskon di Rimba Beton",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.736284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_baca_pidato.md",
+      "title": "Hadiah Publik yang Menggelitik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.736284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bahasa_hewan.md",
+      "title": "Kupon Keju dan Konversasi Canidae",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.737310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bahasa_non-verbal.md",
+      "title": "Kupon Kiamat Alis Mata",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.737310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_baju_selam.md",
+      "title": "Kupon Kosmik dan Klorin Kamar Mandi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.738338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_baking_soda.md",
+      "title": "Insiden Serbuk Berdesis dan Kupon Kertas Keramat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.738338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_balai_kota.md",
+      "title": "Perburuan Diskon Tingkat Kotamadya",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.739364+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_balapan_karung.md",
+      "title": "Manual Karung untuk Pemburu Diskon Antar Kampung",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.739364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_balon_udara_mainan.md",
+      "title": "Kupon Terbang Pembawa Sengsara",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.739364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bambu.md",
+      "title": "Kupon Keberuntungan Bambu Universal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.740398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bandara.md",
+      "title": "Kupon Penukar Kewarasan Terminal Tiga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.740398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bangku_sekolah.md",
+      "title": "Kursi Keramat dan Kupon Kebahagiaan Fana",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.741425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_bantal_leher.md",
+      "title": "Protokol Kenyamanan Leher Hemat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.741425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_barang_KW_imitasi.md",
+      "title": "Voucher Penukar Nasib Edisi Terbatas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.742438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_barang_dari_kayu.md",
+      "title": "Voucher Ini Agak Gatal Rasanya",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.742438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_barang_sekali_pakai.md",
+      "title": "Kupon Kerajaan Plastik Sekali Sentuh",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.743461+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_baterai.md",
+      "title": "Perburuan Kupon Supernova Elektronik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.743461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_batu_karang.md",
+      "title": "Saga Kalsium Karbonat Promosi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.743461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_batu_permata.md",
+      "title": "Artefak Diskon Batu Akik Warisan Nenek",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.744484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_batu_sungai.md",
+      "title": "Nasib Sebuah Kerikil Promosi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.745532+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_bayam.md",
+      "title": "Drama Daun Hijau di Lorong Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.745532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_belajar_sistem_flashcard.md",
+      "title": "Kupon Emas dan Seni Kertas Kecil",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.746530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_bengkel_servis_perbaikan.md",
+      "title": "Servis Spektakuler Krakat Crunch",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.746530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_benih.md",
+      "title": "Insentif Klorofil Barnaby",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.747692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_berburu.md",
+      "title": "Kupon Kiamat Kecil Di Supermarket Lokal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.747692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_beton.md",
+      "title": "Kupon Pamungkas Konstruksi Ringkih",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.748720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bilangan_tak_berhingga.md",
+      "title": "Kupon Menuju Kekacauan Kuantum",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.748720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_bintang_laut.md",
+      "title": "Lautan Diskon Lima Kaki",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.749747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bis_kota.md",
+      "title": "Kupon Keramat dan Roda Berputar Aneh",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.749747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_blender_dapur.md",
+      "title": "Saga Pencarian Potongan Harga Piranti Pelumat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.750774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bola_kristal.md",
+      "title": "Nasib di Dasar Keranjang Belanja",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.750774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bonsai.md",
+      "title": "Kupon Keramat dan Pohon Kerdil yang Mencurigakan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.751824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_botol_susu_bayi.md",
+      "title": "Ekspedisi Kupon di Lorong Kebutuhan Primer",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.751824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_branding_produk.md",
+      "title": "Ketika Diskon Mengguncang Fondasi Realitas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.751824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_brownies_coklat.md",
+      "title": "Transaksi Cokelat Paling Rumit Sedunia",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.752856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_buah_apukat.md",
+      "title": "Kupon Buah Penuh Konspirasi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.752856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bubur_(konteks__makanan).md",
+      "title": "Kupon Penyelamat Perut Semesta",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.753883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_buket_bunga.md",
+      "title": "Kekacauan Kupon Kosmik Lokal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.753883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_buku_bergambar.md",
+      "title": "Kupon Kosmik dan Kitab Kebahagiaan Klorofil",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.754909+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_buku_mewarnai.md",
+      "title": "Eskatologi Kupon dan Spektrum Krayon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.754909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kupon Kebahasaan Berujung Kekacauan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.755936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_buku_tahunan.md",
+      "title": "Kupon Kertas Mengubah Segalanya",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.755936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_buku_teka-teki_silang.md",
+      "title": "Riwayat Ganjil Selembar Kertas Diskon dan Teka-Teki Kusut",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.756969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_buku_tulis.md",
+      "title": "Kupon Kiamat dan Agenda Belanja Semesta",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.756969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bumper_cars.md",
+      "title": "Tabrakan Hemat Menuju Kebahagiaan Buatan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.756969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_bunga_bangkai.md",
+      "title": "Aroma Diskon Sembilan Puluh Sembilan Persen",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.757996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_bunga_matahari.md",
+      "title": "Voucher Berbunga Emas Konyol",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.757996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_bungkus_dari_daun_pisang.md",
+      "title": "Rezeki Tergulung Serat Nabati",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.759022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_burung_dodo.md",
+      "title": "Kupon Kepunahan Bernilai Fantastis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.759022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_cacing_tanah.md",
+      "title": "Keajaiban Pupuk Lumbricus Senilai Setengah Juta",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.760049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_cahaya_bulan.md",
+      "title": "Kupon Kosmik Kuantitas Kuaci",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.760049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_capybara.md",
+      "title": "Kupon Diskon Hewan Pengerat Raksasa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.761128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_cara_baru_pengawetan_makanan.md",
+      "title": "Kupon Setengah Harga Menuju Keabadian Pastri",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.761128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_cawan_mangkok.md",
+      "title": "Cawan Keramat dan Diskon Akhirat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.762724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_celengan.md",
+      "title": "Transaksi Kliwon di Lorong Deterjen",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.762724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_cengkeh.md",
+      "title": "Kiamat Kecil di Lorong Diskon Supermarket",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.762724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_centaur.md",
+      "title": "Kupon Kuda Kertas Kusut",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.764062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_cerita_versi_revisionis.md",
+      "title": "Riwayat Singkat Sebuah Potongan Harga Global",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.764062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_cosplay.md",
+      "title": "Perang Kostum Demi Potongan Harga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.765090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_cumi-cumi.md",
+      "title": "Promosi Gurita Paling Absurd",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.765090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_dadu.md",
+      "title": "Kupon Peruntungan Tujuh Sisi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.766145+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_daerah_kutub.md",
+      "title": "Kupon Diskon di Negeri Es Abadi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.766145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Kode Rahasia Biskuit Gandum",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.767173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_dasar_palung_mariana.md",
+      "title": "Promo Laut Dalam Tak Terduga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.767842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_daun_kering.md",
+      "title": "Riwayat Gugur Selembar Kupon Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.767842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_debu.md",
+      "title": "Kupon Partikel Higienis Terakhir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.769093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_deja_vu.md",
+      "title": "Kupon Kosmik Ketidakpastian",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.789754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_dendeng.md",
+      "title": "Kupon Daging Kering Menuju Entah Berantah",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.790755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_di_atas_meja_makan.md",
+      "title": "Kupon Peradaban Meja Makan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.790755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_diet_keto.md",
+      "title": "Pergulatan Epik Melawan Kupon dan Kolesterol",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.792134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_diet_paleo.md",
+      "title": "Pergulatan Prasejarah di Lorong Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.792134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_dispenser.md",
+      "title": "Kupon Keramat Mesin Ajaib",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.793136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_dodecahedron.md",
+      "title": "Bentuk Aneh Harga Mati",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.793136+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_dramatic_entrance.md",
+      "title": "Kupon Legendaris Dan Invasi Tak Diundang",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.794032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_dramatic_exit.md",
+      "title": "Insiden Kupon Pembawa Malapetaka",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.794032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_dungeon_gelap.md",
+      "title": "Kupon Diskon Penakluk Kegelapan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.795035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Kupon Pusat Perbelanjaan Superlatif",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.795035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_efek_placebo.md",
+      "title": "Kupon Kosmik Warung Kelontong",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.795035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_ekspresi_wajah.md",
+      "title": "Kupon Penyebab Wajah Kaku Nasional",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.796505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_emas_sepuhan.md",
+      "title": "Perihal Bros Nanas dan Tarikan Gravitasi yang Meragukan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.796505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_emoji_dan_atau_emoticon.md",
+      "title": "Misteri Kupon Pikir Keras",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.797506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_ending_alternatif.md",
+      "title": "Balada Selembar Kertas Ajaib Pengundang Bencana",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.797856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_es_campur.md",
+      "title": "Kupon Kosmik Rasa Kelapa Muda",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.797856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_flash_disk.md",
+      "title": "Hari Selasa yang Terlalu Spesifik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.798858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_font_pairing.md",
+      "title": "Huruf Hemat Mengejar Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.798858+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_food_court.md",
+      "title": "Kupon Kiamat Kuliner Kecil",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.798858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_foto_orang_penting_di_dinding.md",
+      "title": "Prosedur Standar Pengakuan Tulus",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.800190+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_fotokopi.md",
+      "title": "Voucher Abadi Mesin Pengganda Kertas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.800190+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_gado-gado.md",
+      "title": "Kupon Keramat Saus Kacang Kosmik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.801193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_game_RPG.md",
+      "title": "Kupon Penakluk Naga Kasir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.801628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_game_bajakan.md",
+      "title": "Kupon Kiamat Keuangan Pribadi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.801628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_game_open_world.md",
+      "title": "Kupon Penentu Nasib Alam Semesta Digital",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.802630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_ganggang.md",
+      "title": "Kupon Keberuntungan Alga Biru",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.802630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_gantungan_baju.md",
+      "title": "Misi Mustahil Menjaring Diskon Melayang",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.803551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_garansi.md",
+      "title": "Nasib Sial Pemanggang Roti Antimateri",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.803551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_gaya_dramatis.md",
+      "title": "Ode Agung untuk Sehelai Kupon di Ambang Kedaluwarsa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.804553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_genangan.md",
+      "title": "Saga Air Tergenang dan Potongan Harga Maksimal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.804553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_gergaji.md",
+      "title": "Kupon Pembawa Petaka Logam",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.804553+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_gorong-gorong_kota.md",
+      "title": "Kupon Diskon Menuju Peradaban Selokan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.805860+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_grafika_komputer.md",
+      "title": "Diskon Digital Dimensional",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.805860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_gramafon.md",
+      "title": "Melodi Murah Meriah Sebuah Mesin Waktu",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.806862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_green_energy.md",
+      "title": "Kupon Hijau Menuju Kegelapan Minimarket",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.807410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_gula_pasir.md",
+      "title": "Manifesto Kristal di Keranjang Belanja",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.807410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_gulai_kambing.md",
+      "title": "Kurban Kupon Khas Nusantara",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.808411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_gurita.md",
+      "title": "Cephalopoda Pembawa Berkah (atau Kutukan?)",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.808815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_hadiah_promo.md",
+      "title": "Perkara Secarik Kertas dan Harapan yang Berlebihan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.808815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_halloween.md",
+      "title": "Perburuan Kupon di Ambang Kewarasan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.809862+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_handuk_mandi.md",
+      "title": "Saga Handuk Lusuh dan Kupon Kosmik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.809862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_happily_ever_after.md",
+      "title": "Kuitansi Menuju Nirwana Atau Sekitarnya",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.809862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_hiasan_dinding.md",
+      "title": "Seni Diskon Menggantung di Tembok",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.811257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_hidroponik.md",
+      "title": "Balada Kupon Selada Supra-Nutrisi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.811257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_higienitas.md",
+      "title": "Kupon Pembawa Petaka Kebersihan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.812258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_hitungan_1+1=2.md",
+      "title": "Logika Pembelian Ganda Megah Mart",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.812258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_idle_game.md",
+      "title": "Kupon Kosong Penguasa Koin",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.813067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_igloo.md",
+      "title": "Kupon Kutub di Khatulistiwa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.813067+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_ikan_kepala.md",
+      "title": "Voucher Amis Pak Barnaby",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.814069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_ikan_sidat.md",
+      "title": "Prosedur Perolehan Pemanggang Roti",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.814069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_ilalang_(alang-alang).md",
+      "title": "Kupon Keramat Padang Rumput Liar",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.814069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_info_genetik_DNA.md",
+      "title": "Kode Promo Nenek Moyang",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.815383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_interpretive_dance.md",
+      "title": "Kupon Kinetik Krisis Konsumsi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.815383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Absurd Kupon Diskon Alpukat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.815383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_irigasi.md",
+      "title": "Balada Bambu Berair dan Kupon Kertas Ajaib",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.816713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_jadwal_mendadak.md",
+      "title": "Kupon Penyelamat Peradaban Pasar Swalayan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.816713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jahe.md",
+      "title": "Implikasi Aromatik Secarik Kertas Berharga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.817715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jaket.md",
+      "title": "Misteri Diskon Serat Sintetis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.817715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jaket_hujan.md",
+      "title": "Perburuan Hadiah di Tengah Guyuran Aneh",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.817715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_jam_pasir.md",
+      "title": "Riwayat Singkat Sebutir Pasir Pemberi Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.819032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jam_saku.md",
+      "title": "Kupon Kosmik di Lorong Sereal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.819032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jamu_tradisional.md",
+      "title": "Kupon Kesehatan Kuantum",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.820035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_jamur.md",
+      "title": "Kupon Kosmik dan Konsekuensi Kulinernya",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.820035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jamur_truffle.md",
+      "title": "Truffle Tersebut Harus Dipindai",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.820035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jaring_laba-laba.md",
+      "title": "Kupon Sutra Pembawa Petaka",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.821395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_jaring_nelayan.md",
+      "title": "Kupon Laut Dalam Departemen Store",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.821395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jaringan_server.md",
+      "title": "Malapetaka Kupon Diskon Digital SerbaAda",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.823414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jebakan_perangkap.md",
+      "title": "Kupon Keberuntungan yang Agak Lengket",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.824413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jembatan_gantung.md",
+      "title": "Kupon Kiamat di Atas Jurang Kebingungan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.824413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_jepit_rambut.md",
+      "title": "Hari Keberuntungan yang Dipertanyakan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.825414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jepitan_baju.md",
+      "title": "Rejeki Nomplok Berbentuk Jepitan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.826414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_jimat_keberuntungan.md",
+      "title": "Potongan Harga Membawa Petaka",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.827417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_jump_scare.md",
+      "title": "Kupon Kegemparan Kuantum Komersial",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.828416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kaca_pembesar.md",
+      "title": "Perburuan Diskon Skala Mikro",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.829417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kafein.md",
+      "title": "Misi Penukaran Kupon Kopi Kosmik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.830808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kain_sutra.md",
+      "title": "Potongan Harga Presisi Kain Licin",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.830808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kaldu.md",
+      "title": "Seni Memasak Dengan Diskon Maksimal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.831833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kalender_meja.md",
+      "title": "Tarikh Kedaluwarsa Kebahagiaan Parsial",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.831833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_kalkun.md",
+      "title": "Perburuan Unggas Berhadiah Diskon Sabun",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.832840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kamera_film.md",
+      "title": "Potret Pengeluaran yang Meragukan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.832840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kamera_pinhole.md",
+      "title": "Rejeki Nomplok Optik Minimalis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.833848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kamera_polaroid.md",
+      "title": "Voucher Perburuan Kenangan Instan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.834863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kaos_sablon.md",
+      "title": "Kupon Bekantan Penentu Nasib Teh Hangat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.835873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kapak_batu.md",
+      "title": "Artefak Potongan Harga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.836882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kapsul_obat.md",
+      "title": "Obligasi Diskon Lima Persen",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.836882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kapur.md",
+      "title": "Saga Kapur Diskon Tengah Malam",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.838020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kapur_barus_(camphor).md",
+      "title": "Manifesto Ngengat dan Kupon Kertas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.840867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_karaoke.md",
+      "title": "Kupon Keramat dan Nada Sumbang Kehidupan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.841904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_karat_logam.md",
+      "title": "Insiden Pelik Kupon Korosif",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.842936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kari_ayam.md",
+      "title": "Kupon Pelipur Lara Rasa Unggas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.844925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_kartu_koleksi.md",
+      "title": "Kupon Kosmik dan Kartu Kriptik Pak Karyo",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.845726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kartu_kredit.md",
+      "title": "Riwayat Kredit Sang Kolektor Kupon Absurd",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.845726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kartu_remi.md",
+      "title": "Perburuan Kartu Yang Sedikit Miring",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.846729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kastil_kuno.md",
+      "title": "Kupon Kastil Kadaluarsa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.846729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kata-kata_motivasi.md",
+      "title": "Keseimbangan Fiskal Seekor Alpaka",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.846729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kayu_bakar.md",
+      "title": "Transaksi Termal Paling Ganjil",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.848146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_keamanan_siber.md",
+      "title": "Operasi Kripto-Kupon Kentang Goreng",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.848146+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_kebun_buah.md",
+      "title": "Drama Dermatologis di Kebun Durian",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.849148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_kecap_manis.md",
+      "title": "Opera Sabun Kedelai dan Kupon Kegelisahan Universal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.849538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kecepatan_download.md",
+      "title": "Kode Diskon di Ujung Spektrum Kecepatan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.849538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kedelai.md",
+      "title": "Perburuan Legum Paling Absurd Sedunia",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.850540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kelinci.md",
+      "title": "Kupon Keramat dan Konspirasi Kapas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.850540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kembang_api.md",
+      "title": "Kupon Kosmik Kembang Kelap Kelip",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.850540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kemenyan.md",
+      "title": "Transaksi Tersuci di Lorong Sembako",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.851892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kenaikan_gaji.md",
+      "title": "Pemberian Penghargaan Divisi Peningkat Semangat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.851892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kenaikan_pangkat.md",
+      "title": "Kupon Karier Kertas Kusut",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.851892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_kepadatan_penduduk.md",
+      "title": "Kupon Diskon Membelah Kota",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.853694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_kepunahan_dinosaurus.md",
+      "title": "Kupon Akhir Zaman Supermarket",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.853694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_keramba_ikan.md",
+      "title": "Riwayat Tiket Diskon dan Ikan Mas Berfilsafat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.854697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_keramik_antik.md",
+      "title": "Ganjaran Guci Ganjil Pak Gatot",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.854697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_keran_air.md",
+      "title": "Pergolakan Hidrolik dan Penghematan Dramatis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.855603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kerang_mutiara.md",
+      "title": "Risiko Rendah Profit Remis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.855603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kerja_part_time.md",
+      "title": "Kupon Penukar Jiwa Setengah Hari",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.856605+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kertas_kado.md",
+      "title": "Insiden Pembungkus Filantropis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.856605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kertas_karbon.md",
+      "title": "Riwayat Mujur Kertas Karbon Kedaluwarsa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.856605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kincir_angin.md",
+      "title": "Kupon Udara Dataran Angin",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.858080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kloning_makhluk.md",
+      "title": "Gandakan Saja Semuanya Kalau Begitu",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.858080+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_klub_debat.md",
+      "title": "Kupon Keramat Klub Adu Argumen",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.859082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_kolam_hias.md",
+      "title": "Konsekuensi Kuantum Kupon Kertas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.859551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kolam_renang.md",
+      "title": "Kupon Klorin Konspirasi Kolam",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.859551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kolong_tempat_tidur.md",
+      "title": "Ekspedisi Sub-Ranjang Menuju Entropi Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.860650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_komik_jepang_(manga).md",
+      "title": "Kupon Kebahagiaan yang Terlipat Salah",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.860650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kompor.md",
+      "title": "Hari Ketika Kompor Mengatur Ulang Jadwal Arisan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.860650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_koper.md",
+      "title": "Warisan Koper Berisi Keberuntungan Bersyarat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.862083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kota_obat.md",
+      "title": "Pil Paling Murah Sedunia",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.862083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kota_pintar_(smart_city).md",
+      "title": "Kupon Kebahagiaan Kota Kuantum",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.863086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_kotak_kardus.md",
+      "title": "Keajaiban Kartonografis dan Kupon Kebetulan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.863632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kotak_pensil.md",
+      "title": "Revolusi Alat Tulis di Lorong Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.863632+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "voucher_belanja_kristal_salju.md",
+      "title": "Perburuan Serpihan Diskon Membeku",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.864634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_kubus_rubik.md",
+      "title": "Kegaduhan Kubik di Kasir Tiga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.864634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kuda_nil.md",
+      "title": "Diskon Membingungkan Untuk Hewan Besar Yang Basah",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.865589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kue_macaron.md",
+      "title": "Perburuan Manisan Merkurius Mundur",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.865589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_kue_mochi.md",
+      "title": "Kupon Kenyal Penghilang Akal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.865589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kunci_inggris.md",
+      "title": "Peristiwa Pelikan Tujuh Giga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.867090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kupon_diskon.md",
+      "title": "Voucher Untuk Esok Yang Sedikit Kurang Buruk",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.867594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kursi_beroda.md",
+      "title": "Perburuan Tiket Emas Menuju Lorong Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.867594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_kursi_goyang.md",
+      "title": "Balada Kupon dan Kursi Berkaki Empat yang Gelisah",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.868598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_label_harga.md",
+      "title": "Pergulatan Termal di Lorong Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.869733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_labirin.md",
+      "title": "Kupon Itu Menuju Entah Kemana",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.869733+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_lada_hitam.md",
+      "title": "Insiden Rempah Hitam dan Kupon Kertas Keramat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.870817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_lagu_jadul.md",
+      "title": "Kupon Nada Masa Lalu",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.870817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_lagu_pengantar_tidur.md",
+      "title": "Konspirasi Selimut Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.871820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_lampion.md",
+      "title": "Kertas Berharga Cahaya Redup",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.871820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_lampu_petromax.md",
+      "title": "Hikayat Terang Yang Menggelapkan Dompet",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.871820+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_lampu_sorot.md",
+      "title": "Peristiwa Optik di Departemen Selai",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.873283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_lampu_tidur.md",
+      "title": "Kupon Kosmik Penghalau Kegelapan Kantong",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.873283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_latihan_kebugaran.md",
+      "title": "Demi Kupon Keringat Terakhir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.873283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_layang-layang.md",
+      "title": "Angin Membawa Diskon Aneh",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.874679+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_layout_dark_mode.md",
+      "title": "Perburuan Kupon di Kegelapan Abadi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.874679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_lemak_nabati.md",
+      "title": "Saga Mentega Sintetis di Hari Selasa Ketiga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.875681+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_lilin_ulang_tahun.md",
+      "title": "Hadiah Yang Lebih Rumit Dari Instruksi Merakit Pesawat Luar Angkasa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.875681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_loket.md",
+      "title": "Riwayat Singkat Secarik Kertas Bernilai Ambigu",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.876993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_mahkota.md",
+      "title": "Keagungan Potongan Harga Kerajaan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.876993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_mahluk_mitologi.md",
+      "title": "Kupon Diskon Pembawa Petaka Mistis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.877993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_main_hujan.md",
+      "title": "Kupon Itu Hanya Suka Air Deras",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.877993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_majalah_fesyen.md",
+      "title": "Kupon Kosmik Kaus Kaki Kanan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.877993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_makanan_impor.md",
+      "title": "Kupon Menuju Kenyang Atau Hilang",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.879440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_makanan_manis.md",
+      "title": "Konsekuensi Gula-Gula Tingkat Lanjut",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.879440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_makanan_mentah.md",
+      "title": "Kupon Kosmik Kesegaran Absolut",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.879440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_manisan.md",
+      "title": "Kupon Manis Penyelamat Dompet Tipis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.880775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_map_folder.md",
+      "title": "Agenda Rahasia Folder Coklat Pucat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.880775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_marmer.md",
+      "title": "Kupon Kosmik Batu Keberuntungan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.881777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_masker_wajah.md",
+      "title": "Kupon Kosmik dan Konsekuensi Kulit Wajah",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.882173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_maskot_hewan.md",
+      "title": "Perihal Trenggiling dan Teh Suam Kuku",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.882173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_mata_kucing.md",
+      "title": "Kupon Diskon Penghilang Ingatan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.883175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_medusa.md",
+      "title": "Reptilia Rabat Ritel Rumit",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.883175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_meja_bundar_ksatria.md",
+      "title": "Dekrit Diskon Ayam Panggang Suci",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.884467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_meme_lucu.md",
+      "title": "Algoritma Tawa Berhadiah Diskon Setengah Hati",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.884467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_mengukus_(steaming).md",
+      "title": "Kupon Uap Pemurni Alas Kaki",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.884467+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "voucher_belanja_mercusuar.md",
+      "title": "Mercusuar Diskon Terakhir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.885780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_meriam.md",
+      "title": "Balada Ledakan Diskon Akhir Pekan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.885780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_mesin_diesel.md",
+      "title": "Pak Tua Diesel Dan Voucher Terakhir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.886878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_mesin_jet.md",
+      "title": "Transaksi Pendorong Beraroma Jeruk",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.886878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_mesin_tik.md",
+      "title": "Perburuan Magenta di Lorong Tiga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.887880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_mesin_uap.md",
+      "title": "Gerilya Kupon di Bawah Lantai Berkilau",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.888294+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_meteor_jatuh.md",
+      "title": "Promo Penghabisan Angkasa Luar",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.888294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_metode_modern_pesugihan_instan.md",
+      "title": "Kupon Kosmik dan Krisis Kredit Kehidupan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.889298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_minotaur.md",
+      "title": "Masalah Tanduk di Lorong Promo",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.889298+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_minuman_kaleng.md",
+      "title": "Kupon Kosmik dan Soda Kepuasan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.890410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_monopoli.md",
+      "title": "Panduan Bertahan Hidup di Ekosistem Ritel Tunggal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.890410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_monumen.md",
+      "title": "Tugu Sesat Pikir Diskon Akhir Zaman",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.891634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_museum.md",
+      "title": "Kupon Penyelamat Atau Sekadar Diskon Sepatu Roda",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.891634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kupon Legendaris Dan Reptil Yang Diragukan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.892766+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_nail_art.md",
+      "title": "Manikur Diskon Mengubah Segalanya",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.892766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_night_market.md",
+      "title": "Diskon Besar Untuk Kesia Siaan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.893768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_nitrogen_cair.md",
+      "title": "Kupon Beku Menuju Kekecewaan Kuantum",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.893768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_nonton_maraton_(binge_watching).md",
+      "title": "Kupon Kebahagiaan Parsial dan Efek Samping Sofa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.894621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_oksigen.md",
+      "title": "Udara Gratis Yang Mahal Harganya",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.894621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_oli_mesin.md",
+      "title": "Ekspedisi Penyelamatan Kupon Kertas Keramat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.895638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_oven_(utk_makanan).md",
+      "title": "Kupon Kosmik dan Kerakusan Karbohidrat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.895638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pameran_budaya.md",
+      "title": "Karcis Emas Menuju Entah Berantah",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.895638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_panci_presto.md",
+      "title": "Voucher Maut Menuju Dapur Impian",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.896987+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_pandangan_alternatif.md",
+      "title": "Diskon Dramatis di Lorong Tiga Belas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.896987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_panel_kontrol.md",
+      "title": "Kupon Diskon Pengendali Nasib",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.897990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_papan_tulis.md",
+      "title": "Kupon Kosmik Pembersih Lantai",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.898405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_paradoks.md",
+      "title": "Kupon Kosmik Koperasi Karyawan Konfusius",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.898405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_partikel_subatomik.md",
+      "title": "Kupon Kuantum Koperasi Karyawan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.899407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pasar_malam.md",
+      "title": "Kupon Ajaib Pasar Malam Pinggir Kuburan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.899407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_pasar_ternak.md",
+      "title": "Kertas Keramat di Kerajaan Kaki Empat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.900407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_pasir_hisap.md",
+      "title": "Pergulatan Finansial Di Tengah Sedotan Geologis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.900407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_patung_manusia_salju.md",
+      "title": "Salju Diskon Beku Abadi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.901799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manifesto Kupon Kertas Kecil",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.901799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_payung.md",
+      "title": "Kupon Keramat Payung Semesta",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.902705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_pejabat_penting.md",
+      "title": "Pejabat dan Perburuan Kupon Keramat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.902705+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_pelapisan_krom.md",
+      "title": "Kilau Abadi Pembungkus Sosis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.903707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_pelet_makanan_ternak.md",
+      "title": "Kupon Kosmik Pakan Ayam Probiotik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.903707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pembajakan_(konteks_pertanian).md",
+      "title": "Voucher Senilai Petaka Lobak",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.904586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_pemotong_kuku.md",
+      "title": "Kupon Kuku Kanan Kiri",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.904586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_penanda_buku.md",
+      "title": "Riwayat Singkat Selembar Kertas dan Kekacauan Hortikultura",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.904586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_penghapus_papan_tulis.md",
+      "title": "Promosi Berbahan Dasar Serat Kapas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.905802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_penimbunan_(hoarding_disorder).md",
+      "title": "Potensi Hemat yang Menggunung",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.906432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_penjilidan.md",
+      "title": "Voucher yang Mengikat Takdir Secara Literal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.907061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_penumbuh_rambut.md",
+      "title": "Kupon Ajaib Penghilang Garis Rambut Mundur",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.907061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_penyeberangan_jalan.md",
+      "title": "Perjuangan Trotoar demi Diskon Parsial",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.908063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pepaya.md",
+      "title": "Konspirasi Kupon Raja Buah Tropis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.908658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_percetakan.md",
+      "title": "Kupon Kiamat Kertas Karbon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.908658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_pergerakan_saham.md",
+      "title": "Kejatuhan Spektakuler Kupon Alfamaret",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.908658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_perhiasan_imitasi.md",
+      "title": "Kilau Palsu Pengundang Petaka Fiskal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.909806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_permainan_bekel.md",
+      "title": "Manuver Lima Biji Logam di Lorong Tiga Belas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.909806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_permainan_roguelike.md",
+      "title": "Kupon Kiamat Kecil di Lorong Sembako",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.911028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_permainan_tebak_kata.md",
+      "title": "Kupon Kata Pengubah Nasib",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.911028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_perpustakaan.md",
+      "title": "Voucher Valhalla Van Java",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.912030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_persediaan.md",
+      "title": "Kupon Keramat Penguras Gudang",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.912423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_piala_kemenangan.md",
+      "title": "Piala Paling Tidak Berguna Se-Kecamatan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.912423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Persekongkolan Warna Muram Tak Berujung",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.913424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pintu_keluar.md",
+      "title": "Kupon Menuju Entah Berantah",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.913424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pipa_pvc.md",
+      "title": "Misteri Pipa Penukar Kebaikan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.914659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_piramid.md",
+      "title": "Diskon Puncak Keputusasaan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.914659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_plat_nomer_kendaraan.md",
+      "title": "Undian Pelat Nomor Paling Sia-sia Sejagat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.915708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_plot_twist.md",
+      "title": "Kupon Keramat Penyelamat Kantong Kering",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.915708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pohon_sakura.md",
+      "title": "Bunga Merah Jambu Pembawa Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.916792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pojok_terpencil_kota.md",
+      "title": "Kupon Menuju Ketidakjelasan Urban",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.916792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_pompa_vakum.md",
+      "title": "Kupon Hampa Udara",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.917794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_popcorn.md",
+      "title": "Potongan Harga Aroma Jagung Letup",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.917794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_powerbank.md",
+      "title": "Nasib Terbungkus Plastik dan Diskon Gila",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.918795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_prasasti.md",
+      "title": "Batu Diskon Abadi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.918795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_printer_dot_matrix.md",
+      "title": "Artefak Diskon dan Simfoni Ketukan Kertas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.919933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_proposal_bisnis.md",
+      "title": "Proyeksi Profitabilitas Aroma Kaki Sintetis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.919933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_prosotan.md",
+      "title": "Tiket Menuju Diskon Atau Malapetaka Vertikal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.919933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_proyektor_presentasi.md",
+      "title": "Voucher Pamungkas Proyektor Laknat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.921362+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_pulau_terpencil.md",
+      "title": "Promosi Pantai Paling Akhir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.921362+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_pusat_oleh-oleh_khas.md",
+      "title": "Kupon Kosong Menuju Kegemilangan Gagal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.922805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_raja_midas.md",
+      "title": "Sentuhan Emas Kertas Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.922805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_rak_buku.md",
+      "title": "Anomali Bibliografi Departemen Rumah Tangga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.923950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_ramalan_bintang.md",
+      "title": "Perburuan Diskon Kosmik yang Sedikit Menyebalkan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.923950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_rautan_pensil.md",
+      "title": "Kupon Keramat dan Pusaran Grafit",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.924953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Kado dari Koperasi Genetik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.925492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_rice_cooker.md",
+      "title": "Konspirasi Kupon di Dasar Panci",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.925492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_roda_keberuntungan.md",
+      "title": "Manifestasi Kupon Yang Meragukan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.926495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_roller_coaster.md",
+      "title": "Tikungan Tajam Menuju Potongan Harga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.926495+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_rolling_pin_kayu.md",
+      "title": "Pergulatan Serat Kayu dan Kupon Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.927495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_ruang_istirahat.md",
+      "title": "Kode Kupon Keramat dan Ketenangan yang Terusik",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.927495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_rumah_kaca.md",
+      "title": "Kupon Kiamat Kebun Miniatur",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.928734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_rumput.md",
+      "title": "Perlombaan Membasmi Flora Pemberontak",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.928734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sabuk_pengaman.md",
+      "title": "Perjalanan Gesper Menuju Roti Panggang",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.929742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sabun_cuci_tangan.md",
+      "title": "Sabun Aroma Birokrasi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.930941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_saham.md",
+      "title": "Investasi Kertas Kecil Bernilai Besar",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.930941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_salon_kecantikan.md",
+      "title": "Kupon Kosmik dan Kutikula Kritis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.931943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_saluran_got.md",
+      "title": "Kupon Kumuh Mengubah Segalanya",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.931943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_santan_kelapa.md",
+      "title": "Drama Susu Kacang Tropis yang Tidak Perlu",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.933186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_scrabble.md",
+      "title": "Voucher Impian Permainan Kata",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.933186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_script_otomatis.md",
+      "title": "Mesin Penukar Kupon Semesta",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.934186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_seafood.md",
+      "title": "Hidangan Laut Atlantis Atau Setidaknya Hampir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.934860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Karcis Keramat dan Musim Pembelian yang Tak Kunjung Usai",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.934860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sebatang_bambu.md",
+      "title": "Bambu Berharga Senilai Sabun Cuci",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.935862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sekolah_hewan_peliharaan.md",
+      "title": "Hadiah Tikus Berpendidikan Tinggi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.935862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_seledri.md",
+      "title": "Seledri Senilai Seribu Sesal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.935862+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_semir_sepatu.md",
+      "title": "Perburuan Kupon Kusam Menuju Kilau Absolut",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.937257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_semprotan_serangga.md",
+      "title": "Kupon Kosmik dan Invasi Kaki Enam",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.937257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Transaksi Terakhir di Alfamart Pinggir Semesta",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.938260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_serat_optik.md",
+      "title": "Transmisi Kuponik Kuantum Melalui Kabel",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.938990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_serbet_meja.md",
+      "title": "Transaksi Tekstil dan Terapi Ritel",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.938990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_serbuk_gergaji.md",
+      "title": "Kupon Partikel Kayu Paling Dicari",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.939992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_seruling.md",
+      "title": "Nada Sumbang Diskon Akhir Pekan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.939992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_servis_online_berbayar.md",
+      "title": "Kupon Penukar Nasib Setengah Harga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.940879+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_shower_gel.md",
+      "title": "Sabun Ajaib Pembawa Petaka Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.940879+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_sinar_matahari.md",
+      "title": "Kupon Penyinaran Total Hampir Gratis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.940879+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_singgasana.md",
+      "title": "Diskon Kerajaan yang Menyesatkan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.942264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sisa_makanan.md",
+      "title": "Kupon Kehormatan Kuliner Kadaluarsa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.942753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sistem_gacha.md",
+      "title": "Kupon Kosmik Ketidakpastian Konsumsi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.942753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sistem_operasi_komputer.md",
+      "title": "Transaksi Tak Terduga di Ranah Digital",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.943754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sistem_penanggalan.md",
+      "title": "Kupon Kosmis Koperasi Kelurahan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.943754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_skuter.md",
+      "title": "Perburuan Roda Dua Demi Selembar Kertas Keramat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.944581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_slow_cooking.md",
+      "title": "Kupon Pelunak Daging Skala Industri",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.944581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_sol_sepatu.md",
+      "title": "Perjuangan Mendapatkan Diskon Alas Kaki Esoteris",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.945583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_sop_ayam.md",
+      "title": "Kupon Kaldu Kosmik Kebingungan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.945583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sop_buntut.md",
+      "title": "Voucher Ganjil Memanggil Perut",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.946999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_spons_cuci_piring.md",
+      "title": "Perburuan Spons Demi Kebahagiaan Abadi Yang Tertunda",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.946999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Transaksi Terakhir Sebelum Kehabisan Tenaga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.948001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Perebutan Kupon Pengubah Nasib",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.948001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_stasiun_kereta_api.md",
+      "title": "Perjalanan Menuju Diskon Palu Godam Terakhir",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.948991+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_stempel.md",
+      "title": "Perang Cap Jempol di Lorong Tiga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.948991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_stiker_anak-anak.md",
+      "title": "Perburuan Diskon Demi Kedamaian Galaksi Miniatur",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.949994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_stiker_di_medsos.md",
+      "title": "Pertukaran Nasib Berbasis Kupon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.949994+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_stop_kontak_listrik.md",
+      "title": "Promo Energi Paling Mengejutkan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.949994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_suara_pengumuman.md",
+      "title": "Simfoni Diskon Minor di Pusat Perbelanjaan Agung",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.951339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_sumur_tua.md",
+      "title": "Rezeki Nomplok Beraroma Kapur Barus",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.951339+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_t-rex.md",
+      "title": "Insiden Lorong Daging Beku",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.952342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_taksi.md",
+      "title": "Odissey Penggaruk Lavender",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.952730+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_tali_jemuran.md",
+      "title": "Perburuan Kupon Kering Udara",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.952730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tali_rafia.md",
+      "title": "Kupon Penentu Nasib Kelurahan Suka Bingung",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.953732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tali_tambang.md",
+      "title": "Perburuan Gulungan Tak Terduga",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.954232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Filantropis Menuju Departemen Kupon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.954232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_taman_bermain.md",
+      "title": "Kupon Kebahagiaan Kedaluwarsa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.955234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_taman_kota.md",
+      "title": "Kupon Kosmik di Kebun Kota Kusam",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.955234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_taman_safari.md",
+      "title": "Kupon Kosmik Kebun Binatang",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.956234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tanda_seru.md",
+      "title": "Kupon Penanda Kiamat Kecil",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.956798+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_tanda_tanya.md",
+      "title": "Nasib Sebuah Kupon Interogatif",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.956798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_tanduk_rusa.md",
+      "title": "Kegaduhan Filantropis Tanduk Rusa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.957799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tanggal_merah_di_kalender.md",
+      "title": "Kupon Keramat Kalender Kelabu",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.957799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_taplak_meja.md",
+      "title": "Perjuangan Serat Kain Paling Penting Sejagat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.958609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_teknik_sampling.md",
+      "title": "Kupon Keabadian dan Seni Mencicipi Ketidakpastian",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.958609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_teko_minuman.md",
+      "title": "Odisei Teko Air Diskon Maksimal",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.959611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_telenan_(alas_memotong).md",
+      "title": "Keputusan Memotong Di Persimpangan Diskon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.959611+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "voucher_belanja_teleskop.md",
+      "title": "Kupon Kosmik Departemen Keperluan Ganjil",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.959611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_telur_(hasil_unggas_piaraan).md",
+      "title": "Perburuan Kupon Unggas Paling Absurd",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:15.961023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tenaga_surya.md",
+      "title": "Energi Alternatif untuk Dompet Tipis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.961023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tepung_tapioka.md",
+      "title": "Hari Paling Lengket Sedunia",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.962374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tepung_terigu.md",
+      "title": "Hari Pembebasan Karbohidrat Nasional",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.962828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_termometer.md",
+      "title": "Perjuangan Suhu Demi Sebungkus Biskuit",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.962828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_termos.md",
+      "title": "Konspirasi Cairan Panas dan Kupon Keramat",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.963830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_terowongan.md",
+      "title": "Perburuan Satu Rupiah Di Bawah Tanah",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.963830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_terumbu_karang.md",
+      "title": "Kupon Karang Keju Kadaluwarsa",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.963830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tikar_anyaman.md",
+      "title": "Nasib Selembar Kupon Anyaman Ajaib",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.965168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tiket_konser.md",
+      "title": "Kupon Diskon Mengguncang Orkestra",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.965168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_timbangan_badan.md",
+      "title": "Beratnya Sebuah Diskon Tujuh Koma Tiga Empat Kilo",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.966171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_tirai_jendela.md",
+      "title": "Keputusan Gorden dan Konsekuensi Kupon",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.966536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_tisu_toilet.md",
+      "title": "Kupon Kemewahan Penggulung Kertas",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.966536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_topi_fedora.md",
+      "title": "Kupon Keramat Fedora Terkutuk",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.967538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_topi_timah.md",
+      "title": "Potongan Harga Melindungi Pikiran",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.967538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_tornado.md",
+      "title": "Angin Ribut Diskon Penghabisan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.967538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_travel_murah.md",
+      "title": "Kupon Kebahagiaan Menuju Ketiadaan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.968874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_uang_mainan.md",
+      "title": "Kupon Kertas dan Logika Monopoli",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.968874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_ubin_lantai.md",
+      "title": "Kupon Keramik Kosmik Koperasi Kompleks",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.968874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_ukuran_spasi.md",
+      "title": "Kegemparan Filatelis Tipografi Di Supermarket",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.970211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_visual_novel.md",
+      "title": "Kupon Kosmik Kasir Kesayangan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.970211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_wahana_rumah_hantu.md",
+      "title": "Kupon Kegelapan dan Kebosanan Birokratis",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.971437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja_wajan_penggorengan.md",
+      "title": "Keajaiban Kuliner Pinggir Jalan",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.971437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja_writer_s_block.md",
+      "title": "Kupon Keramat Penghilang Buntu",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.972321+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja_zat_besi.md",
+      "title": "Kupon Logam Keberuntungan Abadi",
+      "path": "gemini/benda/218 Voucher Belanja/voucher_belanja_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:15.972321+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 443,
+  "readingTimeMinutes": 2290,
+  "totalFileCount": 443,
+  "totalReadingTimeMinutes": 2290,
+  "lastUpdated": "2025-05-09T03:35:16.974856+00:00"
+}

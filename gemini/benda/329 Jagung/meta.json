@@ -1,0 +1,2658 @@
+{
+  "name": "329 Jagung",
+  "path": "gemini/benda/329 Jagung",
+  "files": [
+    {
+      "name": "jagung_CSS_di_html.md",
+      "title": "Ladang Jagung Dengan Kode Warna Heksadesimal",
+      "path": "gemini/benda/329 Jagung/jagung_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.623841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_DLC_(Downloadable_Content).md",
+      "title": "Tongkol Digital Mengguncang Desa",
+      "path": "gemini/benda/329 Jagung/jagung_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.623841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_Highlighter_warna-warni.md",
+      "title": "Tongkol Berpendar di Kegelapan Birokrasi",
+      "path": "gemini/benda/329 Jagung/jagung_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.635416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_Mesin_Babbage.md",
+      "title": "Mesin Uap Pengupas Jagung Berpikir",
+      "path": "gemini/benda/329 Jagung/jagung_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.636659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_TV_hitam_putih.md",
+      "title": "Perangkat Optik Monokrom dan Obsesi Agrikultural",
+      "path": "gemini/benda/329 Jagung/jagung_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.637323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_abominable_snowman.md",
+      "title": "Insiden Jagung Berbulu di Lereng Absurditas",
+      "path": "gemini/benda/329 Jagung/jagung_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.637323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_acara_sains_populer_di_tv.md",
+      "title": "Misteri Manis Tongkol Keemasan",
+      "path": "gemini/benda/329 Jagung/jagung_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.640529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_adonan_semen.md",
+      "title": "Jagung Beton Kebanggaan Desa",
+      "path": "gemini/benda/329 Jagung/jagung_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.640529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_air_kelapa.md",
+      "title": "Eliksir Epidemi Jagung Kelapa",
+      "path": "gemini/benda/329 Jagung/jagung_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.647564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_alat_dapur.md",
+      "title": "Revolusi Peralatan Makan Malam",
+      "path": "gemini/benda/329 Jagung/jagung_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.647564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_alat_kantor.md",
+      "title": "Manual Operasional Mesin Stensil Berbasis Tongkol",
+      "path": "gemini/benda/329 Jagung/jagung_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.649599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_alat_medis.md",
+      "title": "Prosedur Popcorn Protokol Pembedahan",
+      "path": "gemini/benda/329 Jagung/jagung_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.650234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_alat_olahraga.md",
+      "title": "Misteri Kebugaran Bertongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.650234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_alat_pembuka_botol.md",
+      "title": "Butir Emas Pembuka Segala Baut",
+      "path": "gemini/benda/329 Jagung/jagung_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.651569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_alat_pembuka_kaleng.md",
+      "title": "Hari Ketika Tongkol Berbicara Tanpa Suara",
+      "path": "gemini/benda/329 Jagung/jagung_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.651569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_alat_peraga.md",
+      "title": "Kegemilangan Tongkol Demonstrasi Terakhir",
+      "path": "gemini/benda/329 Jagung/jagung_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.653199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_alat_rumah_tangga.md",
+      "title": "Mesin Penyelaras Kehidupan Berbahan Dasar Pati",
+      "path": "gemini/benda/329 Jagung/jagung_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.654367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_alat_sekolah.md",
+      "title": "Ensiklopedia Jagung dan Jangka Sorong Kacau",
+      "path": "gemini/benda/329 Jagung/jagung_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.654367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_aliran_minimalis.md",
+      "title": "Simfoni Sebiji Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.658565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_anak_magang.md",
+      "title": "Kredo Kernel Klandestin",
+      "path": "gemini/benda/329 Jagung/jagung_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.659733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_angin_sepoi-sepoi.md",
+      "title": "Pertanian Angin Dan Jagung Yang Sopan",
+      "path": "gemini/benda/329 Jagung/jagung_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.660746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_angka_keberuntungan.md",
+      "title": "Petualangan Numerik Biji Emas",
+      "path": "gemini/benda/329 Jagung/jagung_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.661761+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_angka_sial.md",
+      "title": "Petaka Polong Pilihan",
+      "path": "gemini/benda/329 Jagung/jagung_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.677104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_animatronik.md",
+      "title": "Tongkol Mekanis Pengguncang Jiwa",
+      "path": "gemini/benda/329 Jagung/jagung_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.677104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_api_unggun.md",
+      "title": "Operasi Jagung Berpijar",
+      "path": "gemini/benda/329 Jagung/jagung_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.681310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_apokalips_zombie.md",
+      "title": "Kepentingan Utama Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.683004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_aromaterapi.md",
+      "title": "Konsensus Kernel Ketenangan",
+      "path": "gemini/benda/329 Jagung/jagung_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.686264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_asinan_acar.md",
+      "title": "Bonggol Suci Kontra Cuka Sengit",
+      "path": "gemini/benda/329 Jagung/jagung_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.687268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_aspirin.md",
+      "title": "Biji Biru dan Sakit Kepala Para Gnome",
+      "path": "gemini/benda/329 Jagung/jagung_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.687268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_atap_genteng.md",
+      "title": "Ketika Kernel Bertemu Keramik",
+      "path": "gemini/benda/329 Jagung/jagung_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.688266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_babi_hutan.md",
+      "title": "Kebun Jagung Menggugat Nasib",
+      "path": "gemini/benda/329 Jagung/jagung_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.696910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_baca_pidato.md",
+      "title": "Protokol Pembacaan Seremonial Agrikultural",
+      "path": "gemini/benda/329 Jagung/jagung_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.697916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_bahasa_buatan.md",
+      "title": "Manual Membingungkan Mesin Pemipil Biru",
+      "path": "gemini/benda/329 Jagung/jagung_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.699412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_bahasa_hewan.md",
+      "title": "Misteri Tongkol Emas Berbisik",
+      "path": "gemini/benda/329 Jagung/jagung_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.701394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_baju_selam.md",
+      "title": "Biji Kuning Berbalut Karet",
+      "path": "gemini/benda/329 Jagung/jagung_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.703595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_baking_soda.md",
+      "title": "Regulasi Karbohidrat dan Alkali Desa Sukasari",
+      "path": "gemini/benda/329 Jagung/jagung_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.703595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_balai_kota.md",
+      "title": "Prosedur Operasional Standar Polong Emas",
+      "path": "gemini/benda/329 Jagung/jagung_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.704528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_balapan_karung.md",
+      "title": "Ketika Karung Bertemu Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.705539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_bambu.md",
+      "title": "Standarisasi Seruling Dan Tongkol",
+      "path": "gemini/benda/329 Jagung/jagung_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.705539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_banana_split.md",
+      "title": "Saga Serat Manis Tak Terduga",
+      "path": "gemini/benda/329 Jagung/jagung_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.706992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_bantal_leher.md",
+      "title": "Opera Sabut Jagung Sang Profesor",
+      "path": "gemini/benda/329 Jagung/jagung_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.706992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_barang_KW_imitasi.md",
+      "title": "Kebenaran Kuning Berkilau dari Desa Sukamaju",
+      "path": "gemini/benda/329 Jagung/jagung_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.707995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_barang_sekali_pakai.md",
+      "title": "Anomali Agrikultural Sekali Buang",
+      "path": "gemini/benda/329 Jagung/jagung_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.707995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_baterai.md",
+      "title": "Tanaman Yang Mengisi Ulang Dirinya Sendiri",
+      "path": "gemini/benda/329 Jagung/jagung_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.709147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_batu_karang.md",
+      "title": "Rahasia Resep Karang Berondong",
+      "path": "gemini/benda/329 Jagung/jagung_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.709147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_batu_permata.md",
+      "title": "Biji Emas dan Permata Popcorn",
+      "path": "gemini/benda/329 Jagung/jagung_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.710149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_batu_sungai.md",
+      "title": "Aroma Mineral Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.710598+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_bayam.md",
+      "title": "Polemik Polong Hijau",
+      "path": "gemini/benda/329 Jagung/jagung_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.710598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_belajar_sistem_flashcard.md",
+      "title": "Proyeksi Pencerahan Pertanian Popcorn",
+      "path": "gemini/benda/329 Jagung/jagung_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.711716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_bengkel_servis_perbaikan.md",
+      "title": "Frekuensi Aneh di Kilometer Tujuh Belas",
+      "path": "gemini/benda/329 Jagung/jagung_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.711716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_benih.md",
+      "title": "Protokol Kernel Krusial",
+      "path": "gemini/benda/329 Jagung/jagung_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.712729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_berburu.md",
+      "title": "Pesta Panen Batang Emas Pemarah",
+      "path": "gemini/benda/329 Jagung/jagung_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.713735+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_bilangan_tak_berhingga.md",
+      "title": "Angka Aneh di Ladang Pak Sobirin",
+      "path": "gemini/benda/329 Jagung/jagung_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.714173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_bintang_laut.md",
+      "title": "Panen Berduri Tak Terduga",
+      "path": "gemini/benda/329 Jagung/jagung_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.714173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_bis_kota.md",
+      "title": "Anomali Popkorn Rute Tujuh Puluh Tujuh B",
+      "path": "gemini/benda/329 Jagung/jagung_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.715259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_bola_kristal.md",
+      "title": "Nubuat Kernel Berkilauan",
+      "path": "gemini/benda/329 Jagung/jagung_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.715819+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_botol_susu_bayi.md",
+      "title": "Proyeksi Pangan Pokok Peradaban Popok",
+      "path": "gemini/benda/329 Jagung/jagung_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.715819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_brownies_coklat.md",
+      "title": "Misteri Biji Kuning dan Gula Cokelat Terlarang",
+      "path": "gemini/benda/329 Jagung/jagung_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.716821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_buah_apukat.md",
+      "title": "Serenada Serbuk Sari dan Misteri Biji Hijau",
+      "path": "gemini/benda/329 Jagung/jagung_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.716821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_bubur_(konteks__makanan).md",
+      "title": "Jagung Berbisik Bubur Menjawab",
+      "path": "gemini/benda/329 Jagung/jagung_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.716821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_buku_bergambar.md",
+      "title": "Legenda Jagung Pembaca Puisi",
+      "path": "gemini/benda/329 Jagung/jagung_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.718198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_buku_mewarnai.md",
+      "title": "Saga Serat Emas dan Spektrum Krayon",
+      "path": "gemini/benda/329 Jagung/jagung_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.718763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Komunikasi Antarspesies Edisi Kedaluwarsa",
+      "path": "gemini/benda/329 Jagung/jagung_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.718763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_buku_tahunan.md",
+      "title": "Almanak Jagung Menggugat Akal Sehat",
+      "path": "gemini/benda/329 Jagung/jagung_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.719766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_buku_teka-teki_silang.md",
+      "title": "Enigma Kernel Kertas",
+      "path": "gemini/benda/329 Jagung/jagung_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.719766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_buku_tulis.md",
+      "title": "Regulasi Tongkol Titik Polka",
+      "path": "gemini/benda/329 Jagung/jagung_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.720882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_bunga_bangkai.md",
+      "title": "Misteri Aroma Ladang Pak Barjo",
+      "path": "gemini/benda/329 Jagung/jagung_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.720882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_bunga_matahari.md",
+      "title": "Anomali Agronomi Antah Berantah",
+      "path": "gemini/benda/329 Jagung/jagung_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.721883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_bungkus_dari_daun_pisang.md",
+      "title": "Kemelut Agraris dan Lipatan yang Salah Kaprah",
+      "path": "gemini/benda/329 Jagung/jagung_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.721883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_cacing_tanah.md",
+      "title": "Revolusi Renyah di Bawah Tanah",
+      "path": "gemini/benda/329 Jagung/jagung_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.721883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_cahaya_bulan.md",
+      "title": "Manifesto Jagung Cahaya Malam",
+      "path": "gemini/benda/329 Jagung/jagung_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.723298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_capybara.md",
+      "title": "Saga Serat Emas dan Hewan Pengerat Stoik",
+      "path": "gemini/benda/329 Jagung/jagung_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.724060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_cara_baru_pengawetan_makanan.md",
+      "title": "Butir Kuning Pembeku Kenangan",
+      "path": "gemini/benda/329 Jagung/jagung_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.724703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_cat_air.md",
+      "title": "Konspirasi Kernel Berwarna",
+      "path": "gemini/benda/329 Jagung/jagung_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.724703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_caviar.md",
+      "title": "Rebusan Tongkol dan Telur Ikan yang Rumit",
+      "path": "gemini/benda/329 Jagung/jagung_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.725705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_celengan.md",
+      "title": "Operasi Kernel Keramik Kolosal",
+      "path": "gemini/benda/329 Jagung/jagung_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.725705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_centaur.md",
+      "title": "Misteri Tongkol Berkilau dan Birokrat Berkaki Empat",
+      "path": "gemini/benda/329 Jagung/jagung_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.725705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_cerita_versi_revisionis.md",
+      "title": "Kebenaran Sesungguhnya Tentang Biji Emas Itu",
+      "path": "gemini/benda/329 Jagung/jagung_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.727058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_cosplay.md",
+      "title": "Tongkol Emas Berkilau Aneh",
+      "path": "gemini/benda/329 Jagung/jagung_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.727058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_cryptozoology.md",
+      "title": "Misteri Tongkol Berjalan Dari Cipeujeuh",
+      "path": "gemini/benda/329 Jagung/jagung_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.728383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_cumi-cumi.md",
+      "title": "Dekrit Cephalopoda Jagung Raya",
+      "path": "gemini/benda/329 Jagung/jagung_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.728936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_dadu.md",
+      "title": "Guliran Ganjil di Guludan Gandum",
+      "path": "gemini/benda/329 Jagung/jagung_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.728936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_daerah_kutub.md",
+      "title": "Proyeksi Agrikultural Arktik",
+      "path": "gemini/benda/329 Jagung/jagung_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.729938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Biji Emas Penyebab Kerunyaman Pikiran",
+      "path": "gemini/benda/329 Jagung/jagung_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.729938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_dasar_palung_mariana.md",
+      "title": "Operasi Kernel Bawah Laut",
+      "path": "gemini/benda/329 Jagung/jagung_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.730836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_debu.md",
+      "title": "Serbuk Kuning Pembawa Kekacauan Kosmik",
+      "path": "gemini/benda/329 Jagung/jagung_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.730836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_di_atas_meja_makan.md",
+      "title": "Problematika Biji Kuning di Atas Formika",
+      "path": "gemini/benda/329 Jagung/jagung_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.730836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_diet_keto.md",
+      "title": "Misteri Karbohidrat Kuning Merajalela",
+      "path": "gemini/benda/329 Jagung/jagung_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.732064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_diet_paleo.md",
+      "title": "Butir Emas Melawan Tulang Belulang",
+      "path": "gemini/benda/329 Jagung/jagung_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.732064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_dispenser.md",
+      "title": "Biji Emas Cairan Kantor",
+      "path": "gemini/benda/329 Jagung/jagung_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.733206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_dodecahedron.md",
+      "title": "Geometri Janggal di Kebun Pak Bejo",
+      "path": "gemini/benda/329 Jagung/jagung_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.733206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_dramatic_entrance.md",
+      "title": "Fenomena Emas Cikondang",
+      "path": "gemini/benda/329 Jagung/jagung_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.733206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_dramatic_exit.md",
+      "title": "Tongkol Terakhir di Sumber Rejeki",
+      "path": "gemini/benda/329 Jagung/jagung_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.734606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_dungeon_gelap.md",
+      "title": "Ekspedisi Subterania Agrikultural Tak Terduga",
+      "path": "gemini/benda/329 Jagung/jagung_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.734606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_durian.md",
+      "title": "Operasi Buah Berduri di Pasar Malam Minggu",
+      "path": "gemini/benda/329 Jagung/jagung_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.735608+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Panen Kejutan di Ladang Pak Bronto",
+      "path": "gemini/benda/329 Jagung/jagung_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.735608+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_ekspresi_wajah.md",
+      "title": "Proyeksi Perasaan Jagung Hibrida",
+      "path": "gemini/benda/329 Jagung/jagung_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.735608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_emas_sepuhan.md",
+      "title": "Panen Berkilau Desa Sukamundur",
+      "path": "gemini/benda/329 Jagung/jagung_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.737024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_emoji_dan_atau_emoticon.md",
+      "title": "Simbolisme Sereal Sang Ilmuwan",
+      "path": "gemini/benda/329 Jagung/jagung_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.738127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_ending_alternatif.md",
+      "title": "Biji Emas yang Membawa Petaka",
+      "path": "gemini/benda/329 Jagung/jagung_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.738127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_es_campur.md",
+      "title": "Dekrit Jagung Manis dan Problematika Es Serut",
+      "path": "gemini/benda/329 Jagung/jagung_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.739253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_flash_disk.md",
+      "title": "Biji Digital Di Bonggol Takdir",
+      "path": "gemini/benda/329 Jagung/jagung_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.739253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_font_pairing.md",
+      "title": "Revolusi Serif di Ladang Pak Suparjo",
+      "path": "gemini/benda/329 Jagung/jagung_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.740256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_food_court.md",
+      "title": "Saga Emas di Pusat Jajanan Serba Ada",
+      "path": "gemini/benda/329 Jagung/jagung_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.740256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_foto_orang_penting_di_dinding.md",
+      "title": "Kisah Kernel Kolosal dan Potret Papan Atas",
+      "path": "gemini/benda/329 Jagung/jagung_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.741199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_fotokopi.md",
+      "title": "Misteri Mesin Pengganda Berondong",
+      "path": "gemini/benda/329 Jagung/jagung_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.742296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_game_open_world.md",
+      "title": "Ladang Piksel Pak Barjo",
+      "path": "gemini/benda/329 Jagung/jagung_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.742296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_ganggang.md",
+      "title": "Jagung Yang Menginginkan Lautan Lepas",
+      "path": "gemini/benda/329 Jagung/jagung_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.743295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_gantungan_baju.md",
+      "title": "Operasi Senyap Gantungan Pakaian",
+      "path": "gemini/benda/329 Jagung/jagung_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.743715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_gaya_dramatis.md",
+      "title": "Kisah Kolosal Kudapan Kuning",
+      "path": "gemini/benda/329 Jagung/jagung_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.743715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_gergaji.md",
+      "title": "Presisi Adalah Koentji Atau Bukan",
+      "path": "gemini/benda/329 Jagung/jagung_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.744717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_gorong-gorong_kota.md",
+      "title": "Kronik Kornelius di Kanal Kota",
+      "path": "gemini/benda/329 Jagung/jagung_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.744717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_grafika_komputer.md",
+      "title": "Kode Kernel Kolosal",
+      "path": "gemini/benda/329 Jagung/jagung_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.744717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_gramafon.md",
+      "title": "Konser Tunggal Tongkol Tua",
+      "path": "gemini/benda/329 Jagung/jagung_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.746039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_green_energy.md",
+      "title": "Ledakan Aroma Mentega di Puncak Popcorn",
+      "path": "gemini/benda/329 Jagung/jagung_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.746039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_gula_pasir.md",
+      "title": "Reaktor Popcorn Pelipur Lara Birokrasi",
+      "path": "gemini/benda/329 Jagung/jagung_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.746039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_gulai_kambing.md",
+      "title": "Pertemuan Ganjil Tongkol dan Paha",
+      "path": "gemini/benda/329 Jagung/jagung_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.747612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_gurita.md",
+      "title": "Dilema Biji Emas Berlendir",
+      "path": "gemini/benda/329 Jagung/jagung_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.747612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_hadiah_promo.md",
+      "title": "Konspirasi Manis di Balik Serat Emas",
+      "path": "gemini/benda/329 Jagung/jagung_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.747612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_halloween.md",
+      "title": "Balada Tongkol Raksasa di Ambang Kengerian",
+      "path": "gemini/benda/329 Jagung/jagung_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.748614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_handuk_mandi.md",
+      "title": "Pencerahan Aroma Mentega",
+      "path": "gemini/benda/329 Jagung/jagung_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.749417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_happily_ever_after.md",
+      "title": "Biji Emas Menuju Surga Duniawi",
+      "path": "gemini/benda/329 Jagung/jagung_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.749417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_hiasan_dinding.md",
+      "title": "Konspirasi Biji Emas di Dinding Ruang Tamu",
+      "path": "gemini/benda/329 Jagung/jagung_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.750419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_hidroponik.md",
+      "title": "Jagung Berdiri di Atas Air",
+      "path": "gemini/benda/329 Jagung/jagung_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.750419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_hompimpa.md",
+      "title": "Keputusan Agung Di Bawah Tongkol Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.750419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_idle_game.md",
+      "title": "Protokol Penanaman Jagung Berbasis Ketukan Jari",
+      "path": "gemini/benda/329 Jagung/jagung_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.751751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_igloo.md",
+      "title": "Proyek Kubah Kuning Lembek",
+      "path": "gemini/benda/329 Jagung/jagung_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.751751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_ikan_sidat.md",
+      "title": "Duel Belut Di Ladang Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.751751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_ilalang_(alang-alang).md",
+      "title": "Simfoni Tak Harmonis Antara Tongkol dan Belukar",
+      "path": "gemini/benda/329 Jagung/jagung_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.753279+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Regulasi Popcorn Nasional",
+      "path": "gemini/benda/329 Jagung/jagung_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.753279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_irigasi.md",
+      "title": "Manual Pengairan Jagung yang Mungkin Sedikit Rumit",
+      "path": "gemini/benda/329 Jagung/jagung_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.754352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_jahe.md",
+      "title": "Ketika Sayuran Bertukar Jiwa",
+      "path": "gemini/benda/329 Jagung/jagung_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.754352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_jajanan_pasar.md",
+      "title": "Rahasia Resep Jagung Nenek Lampir",
+      "path": "gemini/benda/329 Jagung/jagung_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.764174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_jaket.md",
+      "title": "Prosedur Serat Kuning dan Tekstil Gatal",
+      "path": "gemini/benda/329 Jagung/jagung_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.765162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_jaket_hujan.md",
+      "title": "Ritual Pelindung Tongkol Dari Terik",
+      "path": "gemini/benda/329 Jagung/jagung_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.766192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_jam_pasir.md",
+      "title": "Butir Kuning Penghitung Entah Apa",
+      "path": "gemini/benda/329 Jagung/jagung_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.766192+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_jam_saku.md",
+      "title": "Polemik Popcorn Presisi Pukul Tujuh",
+      "path": "gemini/benda/329 Jagung/jagung_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.770212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_jamu_tradisional.md",
+      "title": "Fenomena Linguistik Ladang Pak Bejo",
+      "path": "gemini/benda/329 Jagung/jagung_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.770212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_jamur.md",
+      "title": "Insiden Miselium di Ladang Emas",
+      "path": "gemini/benda/329 Jagung/jagung_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.771368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_jamur_truffle.md",
+      "title": "Fenomena Fungi di Ladang Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.772389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_jaring_laba-laba.md",
+      "title": "Panen Lengket di Desa Sumber Makmur",
+      "path": "gemini/benda/329 Jagung/jagung_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.773193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_jaringan_server.md",
+      "title": "Biji Emas di Belantara Kabel",
+      "path": "gemini/benda/329 Jagung/jagung_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.773193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_jebakan_perangkap.md",
+      "title": "Misteri Manis Biji Emas Kantor",
+      "path": "gemini/benda/329 Jagung/jagung_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.773193+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_jepit_rambut.md",
+      "title": "Benda Itu Mengganggu Hitungan Biji",
+      "path": "gemini/benda/329 Jagung/jagung_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.774342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_jepitan_baju.md",
+      "title": "Nasib Penjepit Kuning di Era Panen Raya",
+      "path": "gemini/benda/329 Jagung/jagung_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.774342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_jimat_keberuntungan.md",
+      "title": "Manifesto Biji Emas Anti-Sial",
+      "path": "gemini/benda/329 Jagung/jagung_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.775556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_jump_scare.md",
+      "title": "Popcorn Takdir Mengintai",
+      "path": "gemini/benda/329 Jagung/jagung_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.775556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kaca_pembesar.md",
+      "title": "Misteri Mikroskopis Biji Jagung Pusaka",
+      "path": "gemini/benda/329 Jagung/jagung_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.775556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kafein.md",
+      "title": "Kopi Jagung Pelarian Terakhir Para Pengantuk",
+      "path": "gemini/benda/329 Jagung/jagung_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.776958+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kain_lap.md",
+      "title": "Kegemilangan Serat Mikro di Ladang Emas",
+      "path": "gemini/benda/329 Jagung/jagung_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.776958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kain_sutra.md",
+      "title": "Balada Serat Nabati Kelas Atas",
+      "path": "gemini/benda/329 Jagung/jagung_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.777961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kalender_meja.md",
+      "title": "Hari Penghitungan Biji Nasional",
+      "path": "gemini/benda/329 Jagung/jagung_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.777961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kalkun.md",
+      "title": "Misteri Unggas dan Biji Emas Klempokeng",
+      "path": "gemini/benda/329 Jagung/jagung_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.777961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kamera_film.md",
+      "title": "Biji Emas Optik yang Terlupakan",
+      "path": "gemini/benda/329 Jagung/jagung_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.779284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kamera_pinhole.md",
+      "title": "Misteri Optik Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.779284+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "jagung_kamera_polaroid.md",
+      "title": "Misteri Optik Tongkol Jaya",
+      "path": "gemini/benda/329 Jagung/jagung_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.780287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kaos_sablon.md",
+      "title": "Manifesto Butir Emas di Dada",
+      "path": "gemini/benda/329 Jagung/jagung_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.780826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kapak_batu.md",
+      "title": "Artefak Tongkol Penyebab Keruntuhan",
+      "path": "gemini/benda/329 Jagung/jagung_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.780826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kapsul_obat.md",
+      "title": "Panen Pikiran Popcorn",
+      "path": "gemini/benda/329 Jagung/jagung_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.782010+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "jagung_kapur.md",
+      "title": "Misteri Tepung Jagung Berkapur",
+      "path": "gemini/benda/329 Jagung/jagung_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.782010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kapur_barus_(camphor).md",
+      "title": "Aroma Menyegarkan dari Ladang Kesayangan",
+      "path": "gemini/benda/329 Jagung/jagung_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.783011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_karat_logam.md",
+      "title": "Logam Luluh Jagung Bertumbuh",
+      "path": "gemini/benda/329 Jagung/jagung_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.783011+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_karet_gelang.md",
+      "title": "Revolusi Karet di Kebun Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.784326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kari_ayam.md",
+      "title": "Kejadian Kuliner Langit di Kampung Sebelah",
+      "path": "gemini/benda/329 Jagung/jagung_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.784326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_karnaval.md",
+      "title": "Pesta Panen Paling Janggal Sedunia",
+      "path": "gemini/benda/329 Jagung/jagung_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.785472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kartu_koleksi.md",
+      "title": "Perburuan Pusaka Agrikultural Holografik",
+      "path": "gemini/benda/329 Jagung/jagung_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.785472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kartu_remi.md",
+      "title": "Strategi Tongkol Menuju Kehancuran Finansial",
+      "path": "gemini/benda/329 Jagung/jagung_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.786491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_karung_goni.md",
+      "title": "Algoritma Kebahagiaan Karung Goni",
+      "path": "gemini/benda/329 Jagung/jagung_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.787048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kastil_kuno.md",
+      "title": "Legenda Jagung Penunggu Istana Berdebu",
+      "path": "gemini/benda/329 Jagung/jagung_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.787048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kata-kata_motivasi.md",
+      "title": "Panen Inspirasi di Kebun Optimisme",
+      "path": "gemini/benda/329 Jagung/jagung_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.787048+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kayu_bakar.md",
+      "title": "Polemik Pangan Berasap",
+      "path": "gemini/benda/329 Jagung/jagung_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.788329+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "jagung_keamanan_siber.md",
+      "title": "Tongkol Digital Melawan Balik",
+      "path": "gemini/benda/329 Jagung/jagung_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.788329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kebun_buah.md",
+      "title": "Panen Pikiran Emas Berduri",
+      "path": "gemini/benda/329 Jagung/jagung_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.789542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kecap_manis.md",
+      "title": "Misteri Manis di Ladang Beraroma Kecap",
+      "path": "gemini/benda/329 Jagung/jagung_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.789542+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kecepatan_download.md",
+      "title": "Perang Salib Demi Paket Data",
+      "path": "gemini/benda/329 Jagung/jagung_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.790552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kedelai.md",
+      "title": "Kronik Pertikaian Tongkol dan Polong",
+      "path": "gemini/benda/329 Jagung/jagung_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.791099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kelinci.md",
+      "title": "Anomali Agrikultural Berbulu Halus",
+      "path": "gemini/benda/329 Jagung/jagung_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.791099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kemenyan.md",
+      "title": "Aroma Krispi Ritual Pagi",
+      "path": "gemini/benda/329 Jagung/jagung_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.792101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kenaikan_gaji.md",
+      "title": "Pipilan Emas di Slip Gaji",
+      "path": "gemini/benda/329 Jagung/jagung_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.792101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kenaikan_pangkat.md",
+      "title": "Ambisi Sebongkol Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.792101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kepunahan_dinosaurus.md",
+      "title": "Rejeki Nomplok Zaman Batu",
+      "path": "gemini/benda/329 Jagung/jagung_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.793183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_keramba_ikan.md",
+      "title": "Peristiwa Jagung Akuatik dan Lele Filosofis",
+      "path": "gemini/benda/329 Jagung/jagung_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.793183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_keramik_antik.md",
+      "title": "Vas Zhou dan Misteri Resep Gorengan",
+      "path": "gemini/benda/329 Jagung/jagung_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.794367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kerja_part_time.md",
+      "title": "Ladang Gemerlap di Waktu Subuh yang Janggal",
+      "path": "gemini/benda/329 Jagung/jagung_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.794367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kertas_kado.md",
+      "title": "Administrasi Tongkol Berperasaan",
+      "path": "gemini/benda/329 Jagung/jagung_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.795320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kertas_karbon.md",
+      "title": "Manual Duplikasi Agrikultur",
+      "path": "gemini/benda/329 Jagung/jagung_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.795835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_keyboard_komputer.md",
+      "title": "Kiamat Mini di Petak Tiga Belas",
+      "path": "gemini/benda/329 Jagung/jagung_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.795835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_kincir_angin.md",
+      "title": "Ledakan Sereal Raksasa Desa Nganginan",
+      "path": "gemini/benda/329 Jagung/jagung_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.796773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kloning_makhluk.md",
+      "title": "Kronik Kernel Kolosal Kloningan",
+      "path": "gemini/benda/329 Jagung/jagung_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.796773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_klub_debat.md",
+      "title": "Anomali Argumen Berondong Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.796773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kolam_hias.md",
+      "title": "Turbulensi Tongkol di Tepi Tirta Tenang",
+      "path": "gemini/benda/329 Jagung/jagung_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.798219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kolam_renang.md",
+      "title": "Keajaiban Kernel Kolam Kemilau",
+      "path": "gemini/benda/329 Jagung/jagung_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.799437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kolong_tempat_tidur.md",
+      "title": "Misteri Tongkol Emas Ranjang Reyot",
+      "path": "gemini/benda/329 Jagung/jagung_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.800113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kompor.md",
+      "title": "Insiden Termodinamika Jagung di Lorong Buntu",
+      "path": "gemini/benda/329 Jagung/jagung_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.800829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_koper.md",
+      "title": "Insiden Bonggol Emas di Peron Tiga",
+      "path": "gemini/benda/329 Jagung/jagung_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.801397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kota_obat.md",
+      "title": "Biji Emas Resep Farmasi",
+      "path": "gemini/benda/329 Jagung/jagung_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.801397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kota_pintar_(smart_city).md",
+      "title": "Kota Ini Sungguh Matang Dalam Perencanaan",
+      "path": "gemini/benda/329 Jagung/jagung_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.802390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kotak_pensil.md",
+      "title": "Misteri Tongkol dalam Wadah Grafit",
+      "path": "gemini/benda/329 Jagung/jagung_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.802390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kuburan_kapal.md",
+      "title": "Saga Besi Tua dan Biji Emas",
+      "path": "gemini/benda/329 Jagung/jagung_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.803440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kubus_rubik.md",
+      "title": "Algoritma Jagung Pemecah Kebekuan Logika",
+      "path": "gemini/benda/329 Jagung/jagung_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.803440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kuda_nil.md",
+      "title": "Misteri Bonggol Emas Lembah Tenang",
+      "path": "gemini/benda/329 Jagung/jagung_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.804442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kue_macaron.md",
+      "title": "Ekspedisi Gula Jagung yang Keliru",
+      "path": "gemini/benda/329 Jagung/jagung_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.804442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_kue_mochi.md",
+      "title": "Opera Sabun Berondong Kenyal",
+      "path": "gemini/benda/329 Jagung/jagung_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.805239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_kupu-kupu.md",
+      "title": "Ledakan Popcorn Mengubah Segalanya",
+      "path": "gemini/benda/329 Jagung/jagung_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.805239+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_kursi_goyang.md",
+      "title": "Goyangan Kernel Kebingungan",
+      "path": "gemini/benda/329 Jagung/jagung_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.806268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_label_harga.md",
+      "title": "Saga Stiker Pemberontak Jagung Kuning",
+      "path": "gemini/benda/329 Jagung/jagung_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.806268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_lada_hitam.md",
+      "title": "Operasi Bonggol Emas dan Konspirasi Merica",
+      "path": "gemini/benda/329 Jagung/jagung_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.807443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_lagu_anak-anak.md",
+      "title": "Konser Tongkol Berdendang Peraturan",
+      "path": "gemini/benda/329 Jagung/jagung_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.807443+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_lagu_pengantar_tidur.md",
+      "title": "Orkestra Kernel di Negeri Ngantuk",
+      "path": "gemini/benda/329 Jagung/jagung_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.807443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_lampion.md",
+      "title": "Peraturan Kernel Dan Cahaya Kertas",
+      "path": "gemini/benda/329 Jagung/jagung_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.808862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_lampu_petromax.md",
+      "title": "Misteri Lentera Pembakar Tongkol",
+      "path": "gemini/benda/329 Jagung/jagung_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.808862+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_lampu_sorot.md",
+      "title": "Insiden Iluminasi Agrikultural",
+      "path": "gemini/benda/329 Jagung/jagung_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.809994+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_latihan_kebugaran.md",
+      "title": "Perut Sempurna Berbiji Rapi",
+      "path": "gemini/benda/329 Jagung/jagung_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.809994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_layang-layang.md",
+      "title": "Operasi Angin Jagung Rahasia",
+      "path": "gemini/benda/329 Jagung/jagung_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.811008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_lemak_nabati.md",
+      "title": "Manifesto Mentega Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.811916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_lemari_laci.md",
+      "title": "Jangan Tanya Soal Jagung Itu",
+      "path": "gemini/benda/329 Jagung/jagung_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.812866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_lilin_ulang_tahun.md",
+      "title": "Tongkol Perayaan Menyala Sendiri",
+      "path": "gemini/benda/329 Jagung/jagung_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.812866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_loket.md",
+      "title": "Perihal Regulasi Tongkol dan Kesabaran yang Menipis",
+      "path": "gemini/benda/329 Jagung/jagung_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.813877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_lumpur.md",
+      "title": "Kisah Tongkol Emas dan Kolam Cokelat Abadi",
+      "path": "gemini/benda/329 Jagung/jagung_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.814385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_mahkota.md",
+      "title": "Pusaka Tongkol Paling Agung",
+      "path": "gemini/benda/329 Jagung/jagung_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.814385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mahluk_mitologi.md",
+      "title": "Musim Panen Keanehan Agraris",
+      "path": "gemini/benda/329 Jagung/jagung_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.815447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_main_hujan.md",
+      "title": "Ritual Basah Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.816504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_majalah_fesyen.md",
+      "title": "Serat Sutra dan Tongkol Keemasan",
+      "path": "gemini/benda/329 Jagung/jagung_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.816504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_makanan_beku.md",
+      "title": "Popcorn Pikiran Dingin",
+      "path": "gemini/benda/329 Jagung/jagung_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.816504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_makanan_manis.md",
+      "title": "Fenomena Tongkol Manis Mengguncang Birokrasi",
+      "path": "gemini/benda/329 Jagung/jagung_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.817517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_makanan_mentah.md",
+      "title": "Misteri Tongkol Emas Abadi",
+      "path": "gemini/benda/329 Jagung/jagung_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.818332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_map_folder.md",
+      "title": "Misteri Tongkol Berbisik dan Folder Warna Pudar",
+      "path": "gemini/benda/329 Jagung/jagung_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.818332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_masker_wajah.md",
+      "title": "Kredo Kuning Kosmetik Kolosal",
+      "path": "gemini/benda/329 Jagung/jagung_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.819334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_maskot_hewan.md",
+      "title": "Saga Epik Tongkol Emas Jagungrejo",
+      "path": "gemini/benda/329 Jagung/jagung_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.819334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mata_kucing.md",
+      "title": "Insiden Mengeong di Hamparan Emas",
+      "path": "gemini/benda/329 Jagung/jagung_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.820160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_medali.md",
+      "title": "Medali Emas Untuk Popcorn Tercepat",
+      "path": "gemini/benda/329 Jagung/jagung_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.820160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_medusa.md",
+      "title": "Kepala Ular Penggemar Popcorn",
+      "path": "gemini/benda/329 Jagung/jagung_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.820160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_meja_bundar_ksatria.md",
+      "title": "Dekrit Tongkol Agung dan Dilema Mentega",
+      "path": "gemini/benda/329 Jagung/jagung_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.821582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_meme_lucu.md",
+      "title": "Jagung Yang Terlalu Update",
+      "path": "gemini/benda/329 Jagung/jagung_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.821582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_menanam_padi.md",
+      "title": "Agrikultur Aneh Atau Mungkin Hanya Angin",
+      "path": "gemini/benda/329 Jagung/jagung_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.821582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mengukus_(steaming).md",
+      "title": "Tongkol Emas Menuju Nirwana Uap",
+      "path": "gemini/benda/329 Jagung/jagung_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.822671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_mentega.md",
+      "title": "Misteri Lelehan Emas Di Ladang Hijau",
+      "path": "gemini/benda/329 Jagung/jagung_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.822671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mercusuar.md",
+      "title": "Fenomena Fotosintesis di Puncak Menara",
+      "path": "gemini/benda/329 Jagung/jagung_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.823703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_meriam.md",
+      "title": "Balada Biji Emas dan Ledakan Kaleng Biskuit",
+      "path": "gemini/benda/329 Jagung/jagung_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.823703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_mesin_diesel.md",
+      "title": "Mesin Pemipil Jiwa yang Terlalu Bersemangat",
+      "path": "gemini/benda/329 Jagung/jagung_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.824728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mesin_jet.md",
+      "title": "Proyeksi Panen Berkecepatan Suara",
+      "path": "gemini/benda/329 Jagung/jagung_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.824728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mesin_tik.md",
+      "title": "Perihal Kibor Karbohidrat",
+      "path": "gemini/benda/329 Jagung/jagung_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.825752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mesin_uap.md",
+      "title": "Mesin Uap Berondong dan Akhir Peradaban Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.826334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_meteor_jatuh.md",
+      "title": "Fenomena Letupan Intergalaktik di Ladang Pak Kades",
+      "path": "gemini/benda/329 Jagung/jagung_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.826334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mikrotransaksi.md",
+      "title": "Panen Dengan Cicilan Per Butir",
+      "path": "gemini/benda/329 Jagung/jagung_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.827336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_minuman_kaleng.md",
+      "title": "Manifesto Maizena Melesat",
+      "path": "gemini/benda/329 Jagung/jagung_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.827764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_mixer_kue.md",
+      "title": "Pesta Bubur Emas",
+      "path": "gemini/benda/329 Jagung/jagung_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.827764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_monumen.md",
+      "title": "Tongkol Emas Kebetulan",
+      "path": "gemini/benda/329 Jagung/jagung_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.828767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_museum.md",
+      "title": "Biji Emas yang Menggemparkan Warisan",
+      "path": "gemini/benda/329 Jagung/jagung_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.828767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kisah Reptil Raksasa Dan Biji Emas Lokal",
+      "path": "gemini/benda/329 Jagung/jagung_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.828767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_nama_produk.md",
+      "title": "Saga Sereal Sintaksis Spektakuler",
+      "path": "gemini/benda/329 Jagung/jagung_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.830124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_neanderthal.md",
+      "title": "Misteri Sereal Batu Prasejarah",
+      "path": "gemini/benda/329 Jagung/jagung_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.830124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_nitrogen_cair.md",
+      "title": "Ledakan Popcorn Kosmik di Sudut Dapur",
+      "path": "gemini/benda/329 Jagung/jagung_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.831558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_nonton_maraton_(binge_watching).md",
+      "title": "Fenomena Kuning di Sofa Empuk",
+      "path": "gemini/benda/329 Jagung/jagung_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.832211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_oksigen.md",
+      "title": "Anomali Oksigen Jagung Kuning",
+      "path": "gemini/benda/329 Jagung/jagung_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.832211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_panci_presto.md",
+      "title": "Biji Emas Menembus Ruang Waktu",
+      "path": "gemini/benda/329 Jagung/jagung_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.833214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pandangan_alternatif.md",
+      "title": "Biji Emas Bukan Sekedar Popcorn",
+      "path": "gemini/benda/329 Jagung/jagung_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.833214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_panel_kontrol.md",
+      "title": "Operasi Kernel Kolosal",
+      "path": "gemini/benda/329 Jagung/jagung_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.833214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_paradoks.md",
+      "title": "Biji Kebingungan Abadi",
+      "path": "gemini/benda/329 Jagung/jagung_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.834634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_pasar_ternak.md",
+      "title": "Tongkol Emas Pasar Kambing Bergoyang",
+      "path": "gemini/benda/329 Jagung/jagung_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.834634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pasir_hisap.md",
+      "title": "Jagung Bukan Sekadar Camilan Bioskop",
+      "path": "gemini/benda/329 Jagung/jagung_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.835604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_patung_manusia_salju.md",
+      "title": "Kompetisi Manusia Salju Jagung Abadi",
+      "path": "gemini/benda/329 Jagung/jagung_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.835604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pertarungan Tongkol Terakhir Puncak Pipil",
+      "path": "gemini/benda/329 Jagung/jagung_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.836621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_payung.md",
+      "title": "Manual Pemayungan Tanaman Strategis",
+      "path": "gemini/benda/329 Jagung/jagung_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.836621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pejabat_penting.md",
+      "title": "Protokol Panik Pangan Pokok",
+      "path": "gemini/benda/329 Jagung/jagung_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.837623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pelapisan_krom.md",
+      "title": "Revolusi Berkilau Yang Agak Merepotkan",
+      "path": "gemini/benda/329 Jagung/jagung_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.837623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pelet_makanan_ternak.md",
+      "title": "Kisah Jagung Unggul dan Unggas Cerdas",
+      "path": "gemini/benda/329 Jagung/jagung_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.837623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pembajakan_(konteks_pertanian).md",
+      "title": "Insiden Tongkol yang Meresahkan",
+      "path": "gemini/benda/329 Jagung/jagung_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.838962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_penanda_buku.md",
+      "title": "Anomali Amilum Perpustakaan",
+      "path": "gemini/benda/329 Jagung/jagung_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.838962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_penghapus_karet.md",
+      "title": "Regulasi Karet Mengguncang Tongkol Nasional",
+      "path": "gemini/benda/329 Jagung/jagung_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.839947+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_penghapus_papan_tulis.md",
+      "title": "Polemik Panen Pikiran",
+      "path": "gemini/benda/329 Jagung/jagung_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.839947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_penimbunan_(hoarding_disorder).md",
+      "title": "Riwayat Emas Berondong yang Tak Pernah Pop",
+      "path": "gemini/benda/329 Jagung/jagung_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.840950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_penjilidan.md",
+      "title": "Ketika Bonggol Bertemu Benang",
+      "path": "gemini/benda/329 Jagung/jagung_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.840950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_pepaya.md",
+      "title": "Buah Pikiran Seorang Ahli Botani Amatir",
+      "path": "gemini/benda/329 Jagung/jagung_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.841773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_percetakan.md",
+      "title": "Maklumat Popcorn Untuk Publik",
+      "path": "gemini/benda/329 Jagung/jagung_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.841773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_perhiasan_imitasi.md",
+      "title": "Kilau Sintetis dari Ladang Pak Broto",
+      "path": "gemini/benda/329 Jagung/jagung_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.841773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_permainan_bekel.md",
+      "title": "Ketika Bekel Menguasai Ladang",
+      "path": "gemini/benda/329 Jagung/jagung_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.842966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_permainan_roguelike.md",
+      "title": "Ekspedisi Jagung Tanpa Undo",
+      "path": "gemini/benda/329 Jagung/jagung_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.842966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_perpustakaan.md",
+      "title": "Biji Kebijaksanaan di Ruang Senyap",
+      "path": "gemini/benda/329 Jagung/jagung_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.844243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_persediaan.md",
+      "title": "Dilema Tongkol di Tingkat Substrat",
+      "path": "gemini/benda/329 Jagung/jagung_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.844243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_piala_kemenangan.md",
+      "title": "Anomali Agrikultural Memperebutkan Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.845412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Konspirasi Ultramarin di Lantai Produksi",
+      "path": "gemini/benda/329 Jagung/jagung_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.845412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pintu_keluar.md",
+      "title": "Polemik Tongkol dan Portal Pelarian",
+      "path": "gemini/benda/329 Jagung/jagung_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.846656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pipa_pvc.md",
+      "title": "Simfoni Sintetis Tongkol Sempurna",
+      "path": "gemini/benda/329 Jagung/jagung_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.846656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_pipa_rokok.md",
+      "title": "Legenda Pipa Tongkol Terakhir",
+      "path": "gemini/benda/329 Jagung/jagung_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.847675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_plot_twist.md",
+      "title": "Fenomena Tongkol Emas yang Membuat Pusing Tujuh Keliling",
+      "path": "gemini/benda/329 Jagung/jagung_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.847675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pohon_sakura.md",
+      "title": "Operasi Klandestin Tongkol Merah Jambu",
+      "path": "gemini/benda/329 Jagung/jagung_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.848980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_popcorn.md",
+      "title": "Biji Jagung Meletus Sebelum Waktunya",
+      "path": "gemini/benda/329 Jagung/jagung_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.848980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_prasasti.md",
+      "title": "Batu Bertulis Resep Popcorn Purba",
+      "path": "gemini/benda/329 Jagung/jagung_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.850034+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "jagung_proposal_bisnis.md",
+      "title": "Revolusi Butir Kuning Kecil",
+      "path": "gemini/benda/329 Jagung/jagung_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.850034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_prosotan.md",
+      "title": "Biji Emas Meluncur Gembira",
+      "path": "gemini/benda/329 Jagung/jagung_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.851037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_pulau_terpencil.md",
+      "title": "Pulau Popcorn Paksa",
+      "path": "gemini/benda/329 Jagung/jagung_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.851037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_raja_midas.md",
+      "title": "Krisis Kernel Kornelius Kaster",
+      "path": "gemini/benda/329 Jagung/jagung_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.851037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_rak_buku.md",
+      "title": "Bilik Baca Berondong Kekacauan",
+      "path": "gemini/benda/329 Jagung/jagung_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.852305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_ramalan_bintang.md",
+      "title": "Nubuat Tongkol Ketujuh",
+      "path": "gemini/benda/329 Jagung/jagung_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.852305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_rapat_rutin.md",
+      "title": "Agenda Kuning yang Menentukan Segalanya",
+      "path": "gemini/benda/329 Jagung/jagung_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.852305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_rautan_pensil.md",
+      "title": "Krisis Serutan di Negeri Agrikultur Absolut",
+      "path": "gemini/benda/329 Jagung/jagung_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.853767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Proyek Jagung Aroma Mistis",
+      "path": "gemini/benda/329 Jagung/jagung_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.854203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_rice_cooker.md",
+      "title": "Perang Dingin di Dalam Panci Nasi",
+      "path": "gemini/benda/329 Jagung/jagung_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.854203+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "jagung_roda_keberuntungan.md",
+      "title": "Perputaran Agung Lembah Berondong",
+      "path": "gemini/benda/329 Jagung/jagung_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.855213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_roller_coaster.md",
+      "title": "Lintasan Kernel Kolosal",
+      "path": "gemini/benda/329 Jagung/jagung_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.855213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_rolling_pin_kayu.md",
+      "title": "Perkara Tongkol Emas dan Alat Penggilas Adonan",
+      "path": "gemini/benda/329 Jagung/jagung_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.856215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_ruang_guru.md",
+      "title": "Kronik Kernel Kebijaksanaan Kurikuler",
+      "path": "gemini/benda/329 Jagung/jagung_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.856718+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_rumput.md",
+      "title": "Perang Dingin di Lapangan Hijau Mangkuk Berdengung",
+      "path": "gemini/benda/329 Jagung/jagung_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.856718+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_sabuk_pengaman.md",
+      "title": "Perlombaan Tongkol Terkunci",
+      "path": "gemini/benda/329 Jagung/jagung_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.857770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sabun_cuci_tangan.md",
+      "title": "Prosedur Pembersihan Panikulus Agrikultural",
+      "path": "gemini/benda/329 Jagung/jagung_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.857770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_salon_kecantikan.md",
+      "title": "Rahasia Rambut Berondong",
+      "path": "gemini/benda/329 Jagung/jagung_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.857770+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "jagung_saluran_got.md",
+      "title": "Geger Gerlong Gandum Got",
+      "path": "gemini/benda/329 Jagung/jagung_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.859215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_santan_kelapa.md",
+      "title": "Lahan Basah Harapan Berbutir Aneh",
+      "path": "gemini/benda/329 Jagung/jagung_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.859215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_scrabble.md",
+      "title": "Kontes Kata Kolosal Kebun Karman",
+      "path": "gemini/benda/329 Jagung/jagung_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.860217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_script_otomatis.md",
+      "title": "Rebusan Kode Kernal",
+      "path": "gemini/benda/329 Jagung/jagung_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.860217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_seafood.md",
+      "title": "Misteri Tongkol Berlendir di Pesisir",
+      "path": "gemini/benda/329 Jagung/jagung_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.860217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sebatang_bambu.md",
+      "title": "Episoda Aneh Butir Ungu dan Tongkat Bingung",
+      "path": "gemini/benda/329 Jagung/jagung_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.861593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sekolah_hewan_peliharaan.md",
+      "title": "Jagung Jenius dan Kekacauan Fauna",
+      "path": "gemini/benda/329 Jagung/jagung_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.861593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_seledri.md",
+      "title": "Pertarungan Antar Sayuran di Distrik Lembab",
+      "path": "gemini/benda/329 Jagung/jagung_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.862843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_semir_sepatu.md",
+      "title": "Kilau Jagung Di Ujung Sepatu",
+      "path": "gemini/benda/329 Jagung/jagung_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.862843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_semprotan_serangga.md",
+      "title": "Operasi Biji Emas Anti Ngengat",
+      "path": "gemini/benda/329 Jagung/jagung_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.862843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_serbet_meja.md",
+      "title": "Manual Pelipatan Jagung Universal",
+      "path": "gemini/benda/329 Jagung/jagung_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.864417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_serbuk_gergaji.md",
+      "title": "Kronik Krispi Keseimbangan Kosmis",
+      "path": "gemini/benda/329 Jagung/jagung_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.865048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_seruling.md",
+      "title": "Orkestra Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.865572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_servis_online_berbayar.md",
+      "title": "Manajemen Tongkol Berbasis Awan",
+      "path": "gemini/benda/329 Jagung/jagung_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.865572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_shower_gel.md",
+      "title": "Ambisi Aromatik Barnaby Buttercup",
+      "path": "gemini/benda/329 Jagung/jagung_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.866575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sinar_matahari.md",
+      "title": "Panen Emas di Bawah Pengawasan Ketat",
+      "path": "gemini/benda/329 Jagung/jagung_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.866969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sisa_makanan.md",
+      "title": "Balada Biji Emas dan Sendok Berkarat",
+      "path": "gemini/benda/329 Jagung/jagung_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.866969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sistem_gacha.md",
+      "title": "Rejeki Nomplok dari Ladang Probabilitas",
+      "path": "gemini/benda/329 Jagung/jagung_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.867971+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_sistem_operasi_komputer.md",
+      "title": "Algoritma Emas di Batang Hijau",
+      "path": "gemini/benda/329 Jagung/jagung_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.867971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sistem_penanggalan.md",
+      "title": "Almanak Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.867971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_skuter.md",
+      "title": "Operasi Jengkerik Ungu di Kota Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.869539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_slow_cooking.md",
+      "title": "Perebusan Jagung Paling Tidak Efisien Sedunia",
+      "path": "gemini/benda/329 Jagung/jagung_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.870137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sol_sepatu.md",
+      "title": "Misteri Sol Sepatu Penyelamat Panen",
+      "path": "gemini/benda/329 Jagung/jagung_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.871074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_sop_ayam.md",
+      "title": "Sup Unggas dan Krisis Kernel Kosmik",
+      "path": "gemini/benda/329 Jagung/jagung_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.871074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_spesimen_yang_diawetkan.md",
+      "title": "Insiden Toples Berbintik Kuning",
+      "path": "gemini/benda/329 Jagung/jagung_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.872249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_spons_cuci_piring.md",
+      "title": "Operasi Pembersihan Berondong",
+      "path": "gemini/benda/329 Jagung/jagung_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.872249+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Manual Jepret Biji Emas",
+      "path": "gemini/benda/329 Jagung/jagung_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.873251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_stasiun_kereta_api.md",
+      "title": "Insiden Jagung dan Ketidakpastian Peron",
+      "path": "gemini/benda/329 Jagung/jagung_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.873251+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_stempel.md",
+      "title": "Legitimasi Biji Kuning Berstempel Ungu",
+      "path": "gemini/benda/329 Jagung/jagung_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.873251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_stiker_di_medsos.md",
+      "title": "Kernologi Sebuah Kegemparan Digital",
+      "path": "gemini/benda/329 Jagung/jagung_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.874549+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_stop_kontak_listrik.md",
+      "title": "Biji Emas Sumber Masalah Listrik",
+      "path": "gemini/benda/329 Jagung/jagung_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.874549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_sumur_tua.md",
+      "title": "Sumur Itu Menatapku Aneh",
+      "path": "gemini/benda/329 Jagung/jagung_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.875551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_superfood.md",
+      "title": "Tongkol Ungu Pembawa Kebijaksanaan Terbalik",
+      "path": "gemini/benda/329 Jagung/jagung_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.876009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_surat_jalan_logistik.md",
+      "title": "Kertas Kuning Pembawa Kekacauan",
+      "path": "gemini/benda/329 Jagung/jagung_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.876009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_sushi_sashimi.md",
+      "title": "Sesaji Tuna Untuk Dewi Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.877014+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_t-rex.md",
+      "title": "Dilema Tongkol Berduri",
+      "path": "gemini/benda/329 Jagung/jagung_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.877014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_taksi.md",
+      "title": "Tarif Argo Beraroma Mentega",
+      "path": "gemini/benda/329 Jagung/jagung_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.878085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_tali_rafia.md",
+      "title": "Simpul Takdir di Ladang Emas",
+      "path": "gemini/benda/329 Jagung/jagung_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.879527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_tali_tambang.md",
+      "title": "Manuver Agraris Dalam Simpul Tak Terduga",
+      "path": "gemini/benda/329 Jagung/jagung_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.880240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tali_untuk_loncat_tali.md",
+      "title": "Rutinitas Pagi yang Sedikit Melenting",
+      "path": "gemini/benda/329 Jagung/jagung_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.880240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_taman_bermain.md",
+      "title": "Rebusan Emas di Ayunan Karatan",
+      "path": "gemini/benda/329 Jagung/jagung_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.881250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_taman_kota.md",
+      "title": "Misteri Tongkol Emas Taman Harmoni",
+      "path": "gemini/benda/329 Jagung/jagung_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.881250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_taman_safari.md",
+      "title": "Insiden Jagung dan Mars Tapir",
+      "path": "gemini/benda/329 Jagung/jagung_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.882252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tanda_seru.md",
+      "title": "Kegemparan Gramatikal di Ladang Emas",
+      "path": "gemini/benda/329 Jagung/jagung_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.882252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tanduk_rusa.md",
+      "title": "Panen yang Menanduk Akal Sehat",
+      "path": "gemini/benda/329 Jagung/jagung_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.882252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_taplak_meja.md",
+      "title": "Manual Lipat Universal Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.883615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_teknik_sampling.md",
+      "title": "Manual Lapangan Pengambilan Sampel Tongkol Emas",
+      "path": "gemini/benda/329 Jagung/jagung_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.883615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_telenan_(alas_memotong).md",
+      "title": "Insiden Jagung di Lantai Tiga Setengah",
+      "path": "gemini/benda/329 Jagung/jagung_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.884471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_teleskop.md",
+      "title": "Konstelasi Kernel Emas",
+      "path": "gemini/benda/329 Jagung/jagung_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.884471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tenaga_surya.md",
+      "title": "Pencerahan Karbohidrat Berbasis Silikon",
+      "path": "gemini/benda/329 Jagung/jagung_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.885460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tepung_tapioka.md",
+      "title": "Polemik Butir Kenyal Nasional",
+      "path": "gemini/benda/329 Jagung/jagung_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.885460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_tepung_terigu.md",
+      "title": "Polemik Butir Kuning dan Serbuk Pucat",
+      "path": "gemini/benda/329 Jagung/jagung_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.886414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_termometer.md",
+      "title": "Misteri Suhu Normal Sebonggol Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.886414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_termos.md",
+      "title": "Protokol Panen Dalam Wadah Vakum",
+      "path": "gemini/benda/329 Jagung/jagung_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.886414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_terumbu_karang.md",
+      "title": "Kronik Karang Rasa Mentega",
+      "path": "gemini/benda/329 Jagung/jagung_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.887902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tiket_konser.md",
+      "title": "Biji Emas Menuju Distorsi Nada",
+      "path": "gemini/benda/329 Jagung/jagung_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.887902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_timbangan_badan.md",
+      "title": "Angka Abadi di Papan Penimbangan",
+      "path": "gemini/benda/329 Jagung/jagung_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.888905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tirai_jendela.md",
+      "title": "Polemikus Gorden Berbiji",
+      "path": "gemini/benda/329 Jagung/jagung_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.888905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_topi_fedora.md",
+      "title": "Topi Itu Bukan Milikku Sungguh",
+      "path": "gemini/benda/329 Jagung/jagung_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.889927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_topi_timah.md",
+      "title": "Konspirasi Renyah Dari Ladang Sebelah",
+      "path": "gemini/benda/329 Jagung/jagung_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.889927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tornado.md",
+      "title": "Rotasi Agraris yang Meresahkan",
+      "path": "gemini/benda/329 Jagung/jagung_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.890930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_travel_murah.md",
+      "title": "Manuver Murah Meriah Menembus Medan Bertongkol",
+      "path": "gemini/benda/329 Jagung/jagung_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.891381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_tutup_botol.md",
+      "title": "Opera Tongkol Dalam Tabung Kaca",
+      "path": "gemini/benda/329 Jagung/jagung_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.891381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_uang_mainan.md",
+      "title": "Konspirasi Kernel Kertas",
+      "path": "gemini/benda/329 Jagung/jagung_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.892383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_video_VHS.md",
+      "title": "Riwayat Pita Butir Emas",
+      "path": "gemini/benda/329 Jagung/jagung_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.892383+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_visual_novel.md",
+      "title": "Pilihan Sulit di Ladang Jagung Piksel",
+      "path": "gemini/benda/329 Jagung/jagung_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.892383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_voucher_belanja.md",
+      "title": "Kudeta Tongkol Emas Berujung Diskon",
+      "path": "gemini/benda/329 Jagung/jagung_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.894052+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "jagung_wahana_rumah_hantu.md",
+      "title": "Kengerian Berondong di Rumah Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.894052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_wajan_penggorengan.md",
+      "title": "Perkara Logam Cekung dan Biji Emas Miniatur",
+      "path": "gemini/benda/329 Jagung/jagung_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.895064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jagung_waterpark.md",
+      "title": "Kronik Basah Kuning Berondong",
+      "path": "gemini/benda/329 Jagung/jagung_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.895744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_writer_s_block.md",
+      "title": "Kiamat Kreatif Berondong Jagung",
+      "path": "gemini/benda/329 Jagung/jagung_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.896877+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 378,
+  "readingTimeMinutes": 1922,
+  "totalFileCount": 378,
+  "totalReadingTimeMinutes": 1922,
+  "lastUpdated": "2025-05-09T03:37:18.785903+00:00"
+}

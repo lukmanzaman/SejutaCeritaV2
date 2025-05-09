@@ -1,0 +1,3064 @@
+{
+  "name": "310 Dungeon Gelap",
+  "path": "gemini/benda/310 Dungeon Gelap",
+  "files": [
+    {
+      "name": "dungeon_gelap_CSS_di_html.md",
+      "title": "Penetapan Gaya Bawah Tanah Yang Menyusahkan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.584648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_DLC_(Downloadable_Content).md",
+      "title": "Ekspedisi Hemat Ke Dasar Sumur Kelam",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.585652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_GPU_terbaru.md",
+      "title": "Artefak Piksel Berkilau",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.586397+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "dungeon_gelap_Highlighter_warna-warni.md",
+      "title": "Petunjuk Neon di Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.586397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_Mesin_Babbage.md",
+      "title": "Mesin Hitung di Lorong Tikus",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.586397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_TV_hitam_putih.md",
+      "title": "Penjara Bawah Tanah Dengan Masalah Penerimaan Sinyal",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.587479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_abakus_sempoa.md",
+      "title": "Menghitung Kegelapan Sampai Tuntas",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.588245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_abominable_snowman.md",
+      "title": "Inspeksi Mendadak di Zona Dingin",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.588245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_acara_17_agustusan.md",
+      "title": "Rapat Panitia Perayaan di Relung Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.588245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_acara_sains_populer_di_tv.md",
+      "title": "Menguak Misteri Rembesan Dinding",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.588245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_acara_tv_jadul.md",
+      "title": "Rekaman Ulang di Kedalaman Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.589657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_adonan_semen.md",
+      "title": "Misteri Viskositas di Ruang Bawah Tanah Tanpa Jendela",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.589657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_air_kelapa.md",
+      "title": "Petualangan Lembab Minim Cahaya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.590992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_air_putih.md",
+      "title": "Sumur Tanpa Dasar di Lantai Basement Tiga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.590992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_alat_dapur.md",
+      "title": "Ruang Bawah Tanah Rahasia Pengocok Telur",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.590992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_alat_medis.md",
+      "title": "Ruang Bawah Tanah Sanitasi Maksimal",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.592384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_alat_olahraga.md",
+      "title": "Keringat Dingin di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.592384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_alat_pel.md",
+      "title": "Lorong Licin Menuju Kebosanan Abadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.592384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_alat_pembuka_botol.md",
+      "title": "Audit Basah di Lorong Berkarbonasi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.593835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_alat_peraga.md",
+      "title": "Lorong Kegelapan Kelas Menengah ke Bawah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.593835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_alat_rumah_tangga.md",
+      "title": "Misteri Ruang Penyimpanan Kakek Jajang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.593835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_alat_sekolah.md",
+      "title": "Inventarisasi Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.594837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_aliran_minimalis.md",
+      "title": "Penjara Bawah Tanah Paling Rapi Sedunia",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.594837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_amuba.md",
+      "title": "Ruang Bawah Tanah Lembap Tak Terduga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.596146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_anak_magang.md",
+      "title": "Memo Lembap Dari Lantai Bawah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.596146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_angin_sepoi-sepoi.md",
+      "title": "Terowongan Beraroma Ragi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.596146+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_angka_keberuntungan.md",
+      "title": "Prosedur Operasional Standar Kegelapan Abadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.597526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_angka_sial.md",
+      "title": "Petualangan Setengah Serius di Ruang Tiga Belas Setengah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.597526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_animatronik.md",
+      "title": "Petualangan Karat di Perut Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.598529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_antrian_panjang.md",
+      "title": "Prosedur Operasional Standar Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.598529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_api_unggun.md",
+      "title": "Prosedur Operasional Standar Kegelapan Abadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.599601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_apokalips_zombie.md",
+      "title": "Ketika Ruang Fotokopi Menjadi Benteng Terakhir",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.599601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_aromaterapi.md",
+      "title": "Ruang Relaksasi di Ujung Lorong Maut",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.600613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_asap_tebal.md",
+      "title": "Kegelapan Aroma Keju Asap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.600613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_asinan_acar.md",
+      "title": "Legenda Lobak Bercahaya di Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.601770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_aspirin.md",
+      "title": "Kegelapan Memang Bikin Pening Kepala",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.602371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_atap_genteng.md",
+      "title": "Labirin Lembap di Bawah Rangka Atap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.602371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_baca_pidato.md",
+      "title": "Orasi di Perut Bumi Paling Gulita",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.602371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_bahasa_buatan.md",
+      "title": "Manual Instruksi Gua Basah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.603372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_bahasa_hewan.md",
+      "title": "Ekspedisi Filologis ke Zona Kelembaban Tinggi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.603372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_bahasa_non-verbal.md",
+      "title": "Isyarat Batu Basah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.604673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_baju_selam.md",
+      "title": "Ekspedisi Lembap yang Tak Terduga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.604673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_baking_soda.md",
+      "title": "Ekspedisi Pembersih Lorong Berjamur",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.605520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_balapan_karung.md",
+      "title": "Perlombaan Menuju Ketiadaan Titik Terang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.605520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_balon_udara_mainan.md",
+      "title": "Petualangan Udara Panas di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.606523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_bambu.md",
+      "title": "Manifesto Ruang Bawah Tanah Berbahan Organik",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.606523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_banana_split.md",
+      "title": "Balada Pencarian Es Krim di Kedalaman Terkutuk",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.606523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_bangku_sekolah.md",
+      "title": "Riwayat Lembap Pendidikan Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.607958+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_bantal_leher.md",
+      "title": "Keajaiban Ortopedi di Labirin Keputusasaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.607958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_barang_KW_imitasi.md",
+      "title": "Labirin Gelap Harga Miring",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.608958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_barang_dari_kayu.md",
+      "title": "Kayu Lapuk dan Nasib Malapetaka",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.609486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_barang_sekali_pakai.md",
+      "title": "Panduan Praktis Menavigasi Lorong Gelap Anggaran Terbatas",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.609486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_baterai.md",
+      "title": "Kegelapan, Kelelawar Khayalan, dan Krisis Kapasitor Krusial",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.610488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_batu_permata.md",
+      "title": "Ekspedisi Mineralogi Paling Kurang Menegangkan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.610488+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_batu_sungai.md",
+      "title": "Batu Licin Menuju Entah Kemana",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.611320+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_bayam.md",
+      "title": "Kegelapan Hijau Mengintai",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.611320+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_belajar_sistem_flashcard.md",
+      "title": "Kartu Hafalan Lorong Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.612322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_bengkel_servis_perbaikan.md",
+      "title": "Servis Gelap Gulita Butuh Obeng Plus",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.612322+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_benih.md",
+      "title": "Agenda Tersembunyi Departemen Perkecambahan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.612322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_berburu.md",
+      "title": "Petualangan Filatelis di Wilayah Remang-Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.613751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_beton.md",
+      "title": "Labirin Abu-abu dan Sedikit Kekesalan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.613751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_bintang_laut.md",
+      "title": "Lima Lengan Menuju Entah Kemana",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.614753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_bis_kota.md",
+      "title": "Terminal Ketidakpastian Rute Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.615155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_blender_dapur.md",
+      "title": "Perangkat Dapur Bawah Tanah Paling Tidak Membantu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.615697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_bola_kristal.md",
+      "title": "Administrasi Ruang Bawah Tanah Nomor Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.615697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_bonsai.md",
+      "title": "Pohon Kerdil di Lorong Suram",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.616699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_botol_susu_bayi.md",
+      "title": "Penemuan Fatal di Lorong Popok",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.616699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_branding_produk.md",
+      "title": "Identitas Korporat Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.618432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_brownies_coklat.md",
+      "title": "Penjelajahan Bawah Tanah Demi Kakao Pekat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.618432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_buah_apukat.md",
+      "title": "Ekspedisi Alpukat Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.619434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_bubur_(konteks__makanan).md",
+      "title": "Rahasia Terlezat Di Dasar Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.620039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_buket_bunga.md",
+      "title": "Ekspedisi Floral Ke Kedalaman Birokrasi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.620039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_buku_mewarnai.md",
+      "title": "Formulir Dan Fauna Fantastis",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.621041+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "dungeon_gelap_buku_pelajaran_bahasa_inggris.md",
+      "title": "Labirin Bawah Tanah Sang Pustakawan Pemalu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.621041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_buku_tahunan.md",
+      "title": "Nostalgia Lembap di Lorong Tanpa Wifi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.621041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_buku_teka-teki_silang.md",
+      "title": "Teka-Teki Silang Penghuni Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.622500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_buku_tulis.md",
+      "title": "Lembaran Terselip Di Antara Jamur dan Formulir Kadaluwarsa",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.622500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_bumper_cars.md",
+      "title": "Kegelapan Roda Empat yang Mengejutkan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.623500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_bunga_bangkai.md",
+      "title": "Petualangan Aromatik di Lorong Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.624132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_bunga_matahari.md",
+      "title": "Insiden Floral di Lorong Kelam Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.624132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_bungkus_dari_daun_pisang.md",
+      "title": "Prosedur Operasional Standar Kegelapan Abadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.625134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_burung_dodo.md",
+      "title": "Manual Pemeliharaan Unggas di Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.625134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_cacing_tanah.md",
+      "title": "Tentang Unit Penyimpanan Gelap dan Masalah Kelembaban Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.625134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_cahaya_bulan.md",
+      "title": "Labirin Bawah Tanah Minim Cahaya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.626376+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_capybara.md",
+      "title": "Ekspedisi Menuju Pusat Kebosanan Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.626376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_cat_air.md",
+      "title": "Lorong Lembap Bernuansa Pastel",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.626376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_caviar.md",
+      "title": "Santapan Suram Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.627693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_cawan_mangkok.md",
+      "title": "Ekspedisi Mangkok Kopi Pak Slamet",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.627693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_celengan.md",
+      "title": "Ekspedisi Fiskal ke Perut Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.628695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_cengkeh.md",
+      "title": "Dinding Beraroma Rempah Maut",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.628695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_centaur.md",
+      "title": "Formulir Kegelapan Empat Salinan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.629580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_cerita_versi_revisionis.md",
+      "title": "Lorong Gelap Penuh Kesalahpahaman Administratif",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.629580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_challenge_yg_viral.md",
+      "title": "Kegelapan yang Ngehits Banget",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.630583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_cheat_game.md",
+      "title": "Manual Pintas Menuju Malapetaka Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.630583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_cosplay.md",
+      "title": "Terowongan Tempat Kostum Aneh Bertemu Nasib Sama Anehnya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.630583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_cryptozoology.md",
+      "title": "Penjelajahan Kelam Mencari Mahluk Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.631942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_cumi-cumi.md",
+      "title": "Misteri Lembap di Tingkat Sub-Basement Tiga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.631942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_dadu.md",
+      "title": "Probabilitas Batu Licin dan Enam Sisi Lainnya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.632944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_daerah_kutub.md",
+      "title": "Sandal Hangat dan Stampel Dingin Tak Terhingga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.633490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Sesuatu Tentang Kalori dan Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.633490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Informasi Nilai Gizi di Ujung Keputusasaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.634492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_dasar_palung_mariana.md",
+      "title": "Penjara Basah Di Bawah Sana",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.634492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_daun_kering.md",
+      "title": "Petualangan Aromatik di Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.634492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_debu.md",
+      "title": "Misteri Partikulat di Ruang Penyimpanan 7G",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.635832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_deja_vu.md",
+      "title": "Lorong yang Terlalu Familiar",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.635832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_dendeng.md",
+      "title": "Saga Aroma Daging Asin Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.636835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_di_atas_meja_makan.md",
+      "title": "Santapan Di Relung Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.637272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_diet_keto.md",
+      "title": "Ekspedisi Metabolik di Relung Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.637272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_diet_paleo.md",
+      "title": "Gua Kelaparan Zaman Batu Modern",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.638274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_dispenser.md",
+      "title": "Lorong Keluhan dan Dispenser Pengharapan Palsu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.638274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_dodecahedron.md",
+      "title": "Benda Bersegi Dua Belas Itu Masalahnya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.639204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_dramatic_entrance.md",
+      "title": "Manifesto Penjepit Kertas yang Hilang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.639204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_dramatic_exit.md",
+      "title": "Ekspedisi Tak Terduga Departemen Arsip",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.640206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_durian.md",
+      "title": "Ekspedisi Aroma di Lorong Keenam",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.640206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Labirin Lembap Beraroma Penyesalan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.640206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_ekspresi_wajah.md",
+      "title": "Departemen Pengelolaan Mimik Muka Koridor Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.641574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_emas_sepuhan.md",
+      "title": "Ekspedisi Filateli Menuju Kegagalan Finansial",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.641574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_emoji_dan_atau_emoticon.md",
+      "title": "Simbolisme Ruang Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.642576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_ending_alternatif.md",
+      "title": "Ruangan Ini Butuh Sedikit Penerangan Lagi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.643048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_es_campur.md",
+      "title": "Inspeksi Manis di Perut Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.643048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_flash_disk.md",
+      "title": "Kegelapan Ini Membutuhkan Colokan USB",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.644050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_font_pairing.md",
+      "title": "Tipografi Maut di Lorong Basalt",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.644050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_food_court.md",
+      "title": "Penjara Bawah Tanah Dengan Pilihan Saus Terbatas",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.644050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_foto_orang_penting_di_dinding.md",
+      "title": "Ekspedisi Pengecatan Ulang Interior Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.645386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_fotokopi.md",
+      "title": "Departemen Penggandaan Dokumen Tingkat Neraka",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.645386+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_gado-gado.md",
+      "title": "Rahasia Bumbu di Balik Kegelapan Purba",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.646388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_game_RPG.md",
+      "title": "Petualangan Mencari Colokan Listrik",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.646830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_ganggang.md",
+      "title": "Ekspedisi Alga di Lubang Terlupakan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.646830+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_gantungan_baju.md",
+      "title": "Petualangan Lembap Sang Jubah Malang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.647832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_garansi.md",
+      "title": "Formulir Garansi Neraka Lantai Dasar",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.647832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_gaya_dramatis.md",
+      "title": "Kegelapan Yang Sebenarnya Hanya Kurang Bohlam",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.648729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_gayung_air.md",
+      "title": "Misteri Plastik di Kedalaman Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.648729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_genangan.md",
+      "title": "Panduan Menjelajah Lantai Basah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.649731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_gorong-gorong_kota.md",
+      "title": "Kisah Sanitasi Tingkat Sub-Trotoar",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.649731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_grafika_komputer.md",
+      "title": "Algoritma Gelap dan Kesalahan Tekstur",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.649731+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "dungeon_gelap_gramafon.md",
+      "title": "Musik Mencekam Dari Kedalaman Batu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.651106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_green_energy.md",
+      "title": "Audit Energi Bawah Tanah yang Meresahkan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.651980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_gulai_kambing.md",
+      "title": "Petualangan Perut Di Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.651980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_gurita.md",
+      "title": "Memo Lembap dari Tingkat Tiga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.652982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_hadiah_promo.md",
+      "title": "Terowongan Rabat Runcing",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.652982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_halloween.md",
+      "title": "Kisah Kegelapan Yang Agak Lembab dan Sedikit Mengecewakan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.654123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_handuk_mandi.md",
+      "title": "Kegelapan Higienis Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.654123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_happily_ever_after.md",
+      "title": "Terowongan Kelam Menuju Kebahagiaan Abadi yang Agak Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.654123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_hiasan_dinding.md",
+      "title": "Estetika Kegelapan dan Formulir Keluhan Gargoyle",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.655549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_hidroponik.md",
+      "title": "Petualangan Selada di Kedalaman Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.655549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_higienitas.md",
+      "title": "Audit Sanitasi di Kedalaman Kelam",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.656478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_hompimpa.md",
+      "title": "Petualangan Gambreng di Lorong Kelam",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.657001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_igloo.md",
+      "title": "Ekspedisi Interior Es Batu Raksasa",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.657001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_ikan_kepala.md",
+      "title": "Inspeksi Infrastruktur Ikan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.658003+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_ikan_sidat.md",
+      "title": "Kegelapan Licin di Tingkat Minus Tiga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.658003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_ilalang_(alang-alang).md",
+      "title": "Formulir Ilalang dan Ketidakpastian Jam Istirahat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.658003+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_interpretive_dance.md",
+      "title": "Simfoni Kelembapan dan Langkah Canggung",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.659315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Audit di Kedalaman Tak Terduga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.659315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_irigasi.md",
+      "title": "Plumbing Kegelapan Abadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.659315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_jagung.md",
+      "title": "Labirin Kuning di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.660761+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_jahe.md",
+      "title": "Perihal Rimpang dan Lorong Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.660761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_jaket.md",
+      "title": "Kegelapan Basement dan Kepraktisan Sebuah Garmen",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.661764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_jam_saku.md",
+      "title": "Terapi Waktu di Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.661764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_jamu_tradisional.md",
+      "title": "Ekspedisi Pahit di Lorong Berdebu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.662611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_jamur.md",
+      "title": "Risalah Jamur Penghuni Ruang Bawah Tanah Nomor Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.662611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_jamur_truffle.md",
+      "title": "Ekskursi Jamur di Terowongan Tersesat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.663614+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_jaring_laba-laba.md",
+      "title": "Audit di Lorong Berdebu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.663614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_jaring_nelayan.md",
+      "title": "Ekspedisi Basah yang Keliru Arah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.663614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_jaringan_server.md",
+      "title": "Lorong Gelap Penuh Piksel",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.665017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_jebakan_perangkap.md",
+      "title": "Sertifikasi Keselamatan Lorong Sengsara",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.665017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_jembatan_gantung.md",
+      "title": "Prosedur Operasional Standar Penyeberangan Jurang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.665017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_jepit_rambut.md",
+      "title": "Ekspedisi Aksesoris di Lorong Minim Cahaya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.666405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_jepitan_baju.md",
+      "title": "Penjepit Krusial di Lubang Suram",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.666405+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_jimat_keberuntungan.md",
+      "title": "Petualangan Bawah Tanah Yang Seharusnya Tidak Terjadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.667407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kaca_pembesar.md",
+      "title": "Kegelapan yang Membutuhkan Lensa",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.667407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kafein.md",
+      "title": "Ekspedisi Espresso Ekstrem",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.667407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kain_sutra.md",
+      "title": "Labirin Licin Pengusir Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.668711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_kaktus.md",
+      "title": "Operasi Pencarian Duri di Sektor Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.668711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_kaldu.md",
+      "title": "Petualangan Bawah Tanah Berkuah Sedap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.669713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_kalender_meja.md",
+      "title": "Jadwal Kelam Penjadwalan Kelabu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.670120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kalkun.md",
+      "title": "Perihal Unggas dan Kegelapan yang Agak Berlebihan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.670120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kamera_film.md",
+      "title": "Ekspedisi Fotografi Subterranean yang Agak Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.671122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kamera_pinhole.md",
+      "title": "Kegelapan Low Tech dan Misteri Pipa Bocor",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.671122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kamera_polaroid.md",
+      "title": "Dokumentasi Kelembaban Permanen",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.671966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kaos_sablon.md",
+      "title": "Kegelapan Serat dan Kepanikan Cetak",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.671966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kapak_batu.md",
+      "title": "Sedikit Masalah Ventilasi dan Alat Zaman Batu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.672968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_kapsul_obat.md",
+      "title": "Terapi Radikal di Lorong Redup Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.672968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kapur.md",
+      "title": "Strategi Keluar dari Kegelapan yang Mengejutkan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.672968+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kapur_barus_(camphor).md",
+      "title": "Bau Aneh di Kegelapan Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.674303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_karet_gelang.md",
+      "title": "Ruang Bawah Tanah Fleksibel",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.674303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kari_ayam.md",
+      "title": "Lorong Lembab Beraroma Santan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.675306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_karnaval.md",
+      "title": "Audit Gelap Gulita Berhias Gula Kapas",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.675737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kartu_koleksi.md",
+      "title": "Petaka Kartu Di Ruang Bawah Tanah Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.675737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kartu_kredit.md",
+      "title": "Masalah Keanggotaan Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.676740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kartu_remi.md",
+      "title": "Petualangan Kartu di Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.676740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_karung_goni.md",
+      "title": "Misteri Lembap Penyimpanan Arsip Fiskal",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.676740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kastil_kuno.md",
+      "title": "Kegelapan yang Sedikit Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.678069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kayu_bakar.md",
+      "title": "Catatan Harian Seorang Pemasok Energi Termal Alternatif",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.678069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_keamanan_siber.md",
+      "title": "Peretas Paling Lembab Sedunia",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.678069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kebun_buah.md",
+      "title": "Petualangan Termasam di Lorong Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.679071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kecap_manis.md",
+      "title": "Petualangan Di Bawah Saus Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.679986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kecepatan_download.md",
+      "title": "Petualangan Lembab di Server Lokal",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.679986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_kedelai.md",
+      "title": "Kacang Kekacauan Katakombe",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.680988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kelinci.md",
+      "title": "Penilaian Risiko Kelinci Di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.681464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kembang_api.md",
+      "title": "Manual Keselamatan Kembang Api Gua Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.681464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kenaikan_gaji.md",
+      "title": "Memo Internal dari Lubang Neraka",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.682466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kenaikan_pangkat.md",
+      "title": "Lorong Lembap Menuju Kursi Lebih Tinggi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.682466+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kepunahan_dinosaurus.md",
+      "title": "Panduan Praktis Menavigasi Kegelapan Beraroma Kapur Barus",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.682466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_keramba_ikan.md",
+      "title": "Penjara Bawah Tanah Beraroma Amis",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.683801+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_keramik_antik.md",
+      "title": "Riwayat Kelam Porselen Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.683801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_keran_air.md",
+      "title": "Lembabnya Kegelapan Abadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.684803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kerang_mutiara.md",
+      "title": "Labirin Lembap Pencari Indeks Harga Saham Gabungan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.684803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kerja_part_time.md",
+      "title": "Manual Singkat Menggosok Noda Eksistensial",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.684803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kertas_kado.md",
+      "title": "Administrasi Gelap dan Pita Perekatnya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.686286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_keyboard_komputer.md",
+      "title": "Catatan Kaki Dari Lantai Dasar",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.686286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kincir_angin.md",
+      "title": "Putaran Nasib Di Bawah Bilah Raksasa",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.687376+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kloning_makhluk.md",
+      "title": "Gua Basah Tempat Salinan Berkeliaran",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.688381+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_klub_debat.md",
+      "title": "Prosedur Tetap Perdebatan Remang-Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.688381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kolam_hias.md",
+      "title": "Terperosok Diantara Feng Shui Gagal Dan Arsip Kuno",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.689389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_kolam_renang.md",
+      "title": "Relikwi Air Keruh Tanpa Dasar",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.689786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_komik_jepang_(manga).md",
+      "title": "Prosedur Operasional Standar Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.689786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_koper.md",
+      "title": "Kegelapan Administratif dan Koper Beroda Empat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.690800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kota_obat.md",
+      "title": "Pil Penunjuk Arah Kadaluarsa",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.690800+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_kota_pintar_(smart_city).md",
+      "title": "Ketika Lampu Cerdas Berkonspirasi Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.691823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kotak_kardus.md",
+      "title": "Labirin Kertas Coklat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.691823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kotak_pensil.md",
+      "title": "Regulasi Alat Tulis Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.691823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kristal_salju.md",
+      "title": "Panduan Turis ke Lubang Beku Paling Menyesatkan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.692851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kuburan_kapal.md",
+      "title": "Birokrasi Bawah Laut Memang Lebih Basah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.692851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kubus_rubik.md",
+      "title": "Petualangan Kubikal di Terowongan Muram",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.693885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kuda_nil.md",
+      "title": "Anomali Akuatik di Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.693885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_kue_mochi.md",
+      "title": "Ekspedisi Kenyal di Lorong Pengap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.695059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kunci_inggris.md",
+      "title": "Perihal Perawatan Pipa di Tempat yang Tidak Seharusnya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.695059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kupon_diskon.md",
+      "title": "Penawaran Maut Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.696061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kupu-kupu.md",
+      "title": "Taman Riang Bawah Tanah Yang Agak Murung",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.696061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_kursi_beroda.md",
+      "title": "Penjara Bawah Tanah Butuh Kursi Roda Cepat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.696061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_kursi_goyang.md",
+      "title": "Ergonomi Bawah Tanah dan Musibah Lainnya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.697453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_labirin.md",
+      "title": "Cara Salah Membaca Peta di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.697453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lada_hitam.md",
+      "title": "Kegelapan Berbumbu Kebetulan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.698456+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_lagu_anak-anak.md",
+      "title": "Gua Gembira Riang Selalu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.699018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lagu_jadul.md",
+      "title": "Balada Ruang Bawah Tanah yang Agak Sumbang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.699018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lagu_pengantar_tidur.md",
+      "title": "Ninanabobok Penjara Paling Suram",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.700020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lampion.md",
+      "title": "Lorong Remang Warisan Nenek Buyut",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.700020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lampu_petromax.md",
+      "title": "Inspeksi Lumina di Lorong Gulita",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.700020+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_lampu_sorot.md",
+      "title": "Operasi Penyinaran Bawah Tanah Skala Kecil",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.701387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lampu_tidur.md",
+      "title": "Kegelapan Butuh Izin Resmi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.701387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_latihan_kebugaran.md",
+      "title": "Gerbang Neraka Pusat Kebugaran",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.702390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_layang-layang.md",
+      "title": "Ekspedisi Akuntansi Ke Relung Kegelapan Bersama Benda Terbang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.702985+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_layout_dark_mode.md",
+      "title": "Manual Pengoperasian Lorong Redup",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.702985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lemak_nabati.md",
+      "title": "Ekspedisi Mentega Putih",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.703988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lemari_laci.md",
+      "title": "Perihal Kegelapan dan Penyimpanan Arsip",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.703988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_lilin_ulang_tahun.md",
+      "title": "Pergulatan Remang di Labirin Kue",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.703988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_loket.md",
+      "title": "Bianglala Birokrasi Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.705365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_lumpur.md",
+      "title": "Ziarah Basah Kuyup ke Lubang Hitam Daratan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.705365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mahkota.md",
+      "title": "Petualangan Mencari Topi Kebesaran di Lorong Kelupaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.706367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_mahluk_mitologi.md",
+      "title": "Panduan Wisata Gua Remang Paling Direkomendasikan Kementrian Pariwisata Subterranean",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.706863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_main_hujan.md",
+      "title": "Lembap Tak Berkesudahan Nomor Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.706863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_majalah_fesyen.md",
+      "title": "Terowongan Busana Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.707865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_makanan_beku.md",
+      "title": "Perihal Ruang Bawah Tanah dan Unggas Prasejarah Dingin",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.707865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_makanan_mentah.md",
+      "title": "Sesudah Gelap Terbitlah Perut Keroncongan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.708724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_manisan.md",
+      "title": "Ekspedisi Gula ke Perut Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.708724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_map_folder.md",
+      "title": "Laporan Insiden Cahaya Rendah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.709726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_marmer.md",
+      "title": "Lantai Licin Menuju Kelupaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.709726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_masker_wajah.md",
+      "title": "Penjelajahan Lembap Berakhir Cerah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.709726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_maskot_hewan.md",
+      "title": "Prosedur Standar Operasional Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.711049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mata_kucing.md",
+      "title": "Penjaga Malam Berbulu dan Kesalahpahaman Optik",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.711049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_medali.md",
+      "title": "Prestasi Di Bawah Permukaan Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.712052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_medusa.md",
+      "title": "Petualangan Remang Penuh Ular Kepala",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.712500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_meja_bundar_ksatria.md",
+      "title": "Pertemuan Strategis di Sudut Lembab Tak Berpengharapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.712500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_menanam_padi.md",
+      "title": "Sawah Bawah Tanah Solusi Krisis Karbohidrat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.713502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mengukus_(steaming).md",
+      "title": "Misteri Kubis Lembap di Lorong Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.713502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mentega.md",
+      "title": "Mentega Mengalahkan Monster Murung",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.713502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mercusuar.md",
+      "title": "Penjelasan Singkat Mengapa Mercusuar Ada di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.714859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_meriam.md",
+      "title": "Legenda Biskuit Hangus dari Lorong Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.714859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mesin_diesel.md",
+      "title": "Manual Perawatan Monster Mekanis",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.715861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mesin_jet.md",
+      "title": "Lorong Berangin Dengan Turbin",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.715861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mesin_tik.md",
+      "title": "Prosedur Operasional Standar Pengetikan di Lorong Keputusasaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.715861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mesin_uap.md",
+      "title": "Perjalanan Dinas Menuju Perut Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.717245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_meteor_jatuh.md",
+      "title": "Batu Panas yang Mengganggu Jadwal Ngemil Lumut",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.717245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_metode_modern_pesugihan_instan.md",
+      "title": "Basement Itu Ternyata Lebih Dalam Dari Perkiraan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.718640+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_mikrotransaksi.md",
+      "title": "Penjelajahan Berbayar di Ruang Bawah Tanah Paling Gelap (Menurut Brosur)",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.718640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_minotaur.md",
+      "title": "Keluhan Resmi dari Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.719641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_minyak_goreng.md",
+      "title": "Ekspedisi Minyak Jelantah Kerajaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.719641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_mixer_kue.md",
+      "title": "Operasi Pengadukan di Lubang Keluh Kesah Kuliner",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.719641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_monopoli.md",
+      "title": "Penjara Bawah Tanah Perseroan Terbatas",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.721092+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_monumen.md",
+      "title": "Monumen Itu Cuma Numpang Lewat Kok",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.721092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_museum.md",
+      "title": "Peninggalan Gudang Yang Terlupakan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.721092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Prosedur Operasional Standar Penanganan Fauna Subterania",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.722477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_nail_art.md",
+      "title": "Kegelapan yang Dipoles Sempurna",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.722477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_nama_produk.md",
+      "title": "Laporan Akhir di Dasar Keputusasaan Korporat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.723480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_neanderthal.md",
+      "title": "Penjaga Gudang Data Zaman Batu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.723480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_night_market.md",
+      "title": "Terowongan Kenikmatan Tak Terduga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.723480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_oksigen.md",
+      "title": "Prosedur Operasional Standar Pernapasan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.724788+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_oli_mesin.md",
+      "title": "Perawatan Pelumas di Labirin Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.724788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_oven_(utk_makanan).md",
+      "title": "Resep Keluar Dari Lubang Neraka",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.725790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_pameran_budaya.md",
+      "title": "Sebuah Apresiasi Estetika di Bawah Permukaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.726245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_panci_presto.md",
+      "title": "Tekanan Memasak di Lorong Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.726245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_panel_kontrol.md",
+      "title": "Manual Pengoperasian Lubang Hitam Portabel",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.727248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_papan_tulis.md",
+      "title": "Rapat Strategis di Lorong Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.727248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_paradoks.md",
+      "title": "Panduan Praktis Menyesatkan Diri",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.728147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_partikel_subatomik.md",
+      "title": "Lubang Kelam Tempat Fisika Berlibur",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.728147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_pasar_ternak.md",
+      "title": "Tempat Sapi Bertemu Stalaktit",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.729149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_pasir_hisap.md",
+      "title": "Lumpur Lembayung Aroma Liburan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.729149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_patung_manusia_salju.md",
+      "title": "Pedoman Penjelajahan Ruang Bawah Tanah Edisi Ketujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.729149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_payung.md",
+      "title": "Kisah Lembab di Kedalaman Birokrasi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.730477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_pejabat_penting.md",
+      "title": "Inspeksi Mendadak di Lorong Remang Birokrasi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.730477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_pelet_makanan_ternak.md",
+      "title": "Manual Operasional Labirin Pakan Unggas",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.731479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_pembajakan_(konteks_pertanian).md",
+      "title": "Misteri Benih Unggul di Lorong Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.731479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_pemotong_kuku.md",
+      "title": "Ekspedisi Kutikula Tingkat Rendah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.731479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_penanda_buku.md",
+      "title": "Labirin Kelabu Perpustakaan Pribadi Pak Kerto",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.732891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_penghapus_karet.md",
+      "title": "Panduan Penghapusan Prosedural Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.732891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_penimbunan_(hoarding_disorder).md",
+      "title": "Lubang Kegelapan Penuh Perabotan Bekas",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.733891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_penjilidan.md",
+      "title": "Kegelapan Yang Sangat Rapi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.733891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_penumbuh_rambut.md",
+      "title": "Ekspedisi Folikel di Lubang Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.734928+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_penyeberangan_jalan.md",
+      "title": "Petualangan Trotoar Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.734928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_percetakan.md",
+      "title": "Tipografi Kegelapan Abadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.736166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_pergerakan_saham.md",
+      "title": "Indeks Harga Saham Gabungan Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.736166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_perhiasan_imitasi.md",
+      "title": "Kilauan Palsu di Kedalaman Sumpek",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.737910+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_permainan_bekel.md",
+      "title": "Ritual Lima Batu di Lorong Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.737910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_permainan_roguelike.md",
+      "title": "Gua Yang Selalu Butuh Pembaruan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.739202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_permainan_tebak_kata.md",
+      "title": "Teka Teki Silang Di Ujung Lorong Berlumut",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.739202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_perpustakaan.md",
+      "title": "Ruang Baca Redup Dan Regulasi Rumit",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.740205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_persediaan.md",
+      "title": "Ekspedisi Tergelap Tanpa Penerangan Memadai",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.740205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kiamat Berwarna Sepia",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.741177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_pipa_pvc.md",
+      "title": "Ekspedisi Pipa Menuju Inti Kegelapan Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.741177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_pipa_rokok.md",
+      "title": "Ruang Bawah Tanah nan Terang Benderang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.742180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_piramid.md",
+      "title": "Warisan Firaun yang Agak Kecut",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.742180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_plat_nomer_kendaraan.md",
+      "title": "Birokrasi Pelat Besi Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.742180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_plot_twist.md",
+      "title": "Petualangan Roti Lapis di Ruang Bawah Tanah Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.743502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_pohon_sakura.md",
+      "title": "Ruang Bawah Tanah Kelopak Merah Muda",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.743502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_pojok_terpencil_kota.md",
+      "title": "Misteri Sanitasi Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.744504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_pompa_vakum.md",
+      "title": "Petualangan Minim Cahaya Barty Higgins",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.745111+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_popcorn.md",
+      "title": "Petualangan Renyah di Kedalaman Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.745111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_powerbank.md",
+      "title": "Kegelapan Ini Membutuhkan Lebih Banyak USB Port",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.746114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_prasasti.md",
+      "title": "Ruang Bawah Tanah Agak Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.746114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_printer_dot_matrix.md",
+      "title": "Petualangan Mencari Cetakan Kuno",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.746114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_proposal_bisnis.md",
+      "title": "Peluang Pasar di Kegelapan Permanen",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.747492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_prosotan.md",
+      "title": "Perkara Meluncur di Tempat Salah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.747492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_proyektor_presentasi.md",
+      "title": "Rapat Strategis di Tingkat Minus Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.748494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_pulau_terpencil.md",
+      "title": "Petualangan Lembab Mortimer di Pulau Salah Alamat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.748494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_pusat_oleh-oleh_khas.md",
+      "title": "Petualangan Trotoar Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.749664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_raja_midas.md",
+      "title": "Kegelapan Mengkilap Sang Raja",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.749664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_rak_buku.md",
+      "title": "Manual Operasional Standar Penjelajahan Rak Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.750666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_rapat_rutin.md",
+      "title": "Memo Lembab dari Ruang Rapat Bawah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.752372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_rautan_pensil.md",
+      "title": "Kemuraman Koridor Karbon",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.752372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_rice_cooker.md",
+      "title": "Mencari Cahaya di Dasar Panci Listrik",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.753376+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_roda_keberuntungan.md",
+      "title": "Nasib Berputar di Ruang Bawah Tanah Birokrasi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.754375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_roller_coaster.md",
+      "title": "Sensasi Vertigo di Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.755019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_rolling_pin_kayu.md",
+      "title": "Panduan Navigasi Adonan Roti",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.755019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_ruang_guru.md",
+      "title": "Memo Internal Mengenai Efisiensi Ruang Staf",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.756022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_ruang_istirahat.md",
+      "title": "Perihal Pentingnya Kopi Pagi di Lubang Neraka",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.756022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_rumah_kaca.md",
+      "title": "Aula Gelap Preferensi Botani",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.763557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_sabuk_pengaman.md",
+      "title": "Regulasi Keselamatan Subteranean Terkini",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.764709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_sabun_cuci_tangan.md",
+      "title": "Kebersihan Adalah Separuh Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.766037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_saham.md",
+      "title": "Fluktuasi Finansial Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.766037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_santan_kelapa.md",
+      "title": "Ruang Bawah Tanah Rasa Tropis",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.767529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_saos_tomat.md",
+      "title": "Ekspedisi Bumbu Krusial",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.767529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_saripati.md",
+      "title": "Risiko Tersedak di Terowongan Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.768540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_scrabble.md",
+      "title": "Pertandingan Kata Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.768540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_script_otomatis.md",
+      "title": "Prosedur Operasional Standar Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.769553+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_seafood.md",
+      "title": "Penjelajahan Amis Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.769553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Langganan Lorong Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.770567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_sebatang_bambu.md",
+      "title": "Prosedur Evakuasi Batang Hijau",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.770567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_sekolah_hewan_peliharaan.md",
+      "title": "Pendidikan Hewani Tingkat Rubanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.771496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_seledri.md",
+      "title": "Balada Batang Renyah di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.771496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_semir_sepatu.md",
+      "title": "Ekspedisi Sol Licin Menuju Pusat Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.772498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_semprotan_serangga.md",
+      "title": "Ruang Bawah Tanah Nomor Tujuh Ratus Tiga Puluh Empat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.772498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Itu Berkilau Lebih Dari Seharusnya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.773422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_serat_optik.md",
+      "title": "Jalur Cahaya di Perut Bumi yang Agak Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.773422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_serbet_meja.md",
+      "title": "Manual Bertahan Hidup di Tempat Gelap Berbekal Serat Katun",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.773422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_serbuk_gergaji.md",
+      "title": "Debu Kayu Di Bawah Kantor Urusan Remeh Temeh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.774571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_seruling.md",
+      "title": "Simfoni Kesialan Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.774571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_servis_online_berbayar.md",
+      "title": "Tur Gua Gelap Paket Hemat",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.775760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_shower_gel.md",
+      "title": "Aroma Kesegaran di Lorong Kematian",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.775760+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Labirin Kertas Karbon dan Kopi Basi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.776762+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_singgasana.md",
+      "title": "Tempat Duduk Paling Suram di Seluruh Negeri",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.777275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_sisa_makanan.md",
+      "title": "Operasi Sanitasi Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.777275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_sistem_gacha.md",
+      "title": "Petualangan Berhadiah di Lorong Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.778315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_sistem_operasi_komputer.md",
+      "title": "Ruang Bawah Tanah Butuh Pembaruan Sistem",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.778315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_sistem_penanggalan.md",
+      "title": "Penyesuaian Penanggalan Setengah Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.778315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_skuter.md",
+      "title": "Petualangan Roda Dua di Lorong Lembab",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.779764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_sol_sepatu.md",
+      "title": "Alas Kaki Penentu Nasib Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.779764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_sop_ayam.md",
+      "title": "Resep Rahasia di Lorong Pekat Gulita",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.780767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_spesimen_yang_diawetkan.md",
+      "title": "Ruang Bawah Tanah Penuh Acar Aneh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.781243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_spons_cuci_piring.md",
+      "title": "Teror Spons di Labirin Kerak Panci",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.781804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Bawah Tanah Berbekal Meteran Energi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.781804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Prosedur Operasional Standar Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.782878+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_stasiun_kereta_api.md",
+      "title": "Peron Bawah Tanah Nomor Absurd",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.783921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_stempel.md",
+      "title": "Stempel Biru Keputusasaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.783921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_stiker_anak-anak.md",
+      "title": "Penyelarasan Estetika Subterranean",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.784933+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_stiker_di_medsos.md",
+      "title": "Ruang Bawah Tanah Butuh Validasi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.784933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_stop_kontak_listrik.md",
+      "title": "Instalasi Listrik di Lorong Tanpa Harapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.785949+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_suara_pengumuman.md",
+      "title": "Kegelapan Dengan Layanan Pelanggan Buruk",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.785949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_sumur_tua.md",
+      "title": "Misteri Lubang Basah di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.785949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_superfood.md",
+      "title": "Pencernaan Para Petualang Pemberani",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.786983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_surat_jalan_logistik.md",
+      "title": "Bianglala Birokrasi Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.787809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_sushi_sashimi.md",
+      "title": "Santapan Terakhir Sang Penjelajah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.787809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_t-rex.md",
+      "title": "Petualangan Fiskal di Sarang Kertas Purba",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.788811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tali_jemuran.md",
+      "title": "Petualangan di Sudut Terlupakan Departemen Kebersihan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.788811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tali_rafia.md",
+      "title": "Gulungan Takdir di Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.788811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tali_tambang.md",
+      "title": "Ekspedisi Menuju Saklar Lampu Koridor Bawah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.790152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_tali_untuk_loncat_tali.md",
+      "title": "Kegelapan Hakiki dan Senam Irama yang Meragukan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.790152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_taman_bermain.md",
+      "title": "Prahara Birokrasi Taman Riang Gembira",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.791155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_taman_kota.md",
+      "title": "Petualangan di Zona Hijau Nomor Tujuh",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.791634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_taman_safari.md",
+      "title": "Ketika Tapir Mengendus Birokrasi Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.791634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_tanda_seru.md",
+      "title": "Perihal Titik dan Seruannya yang Mengganggu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.792636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tanduk_rusa.md",
+      "title": "Kegelapan Tanduk dan Formulir Tiga Salinan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.792636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_tanggal_merah_di_kalender.md",
+      "title": "Lubang Birokrasi Hari Peringatan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.792636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_taplak_meja.md",
+      "title": "Labirin Lengket di Bawah Lantai Tiga",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.793993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_teknik_sampling.md",
+      "title": "Gema Gema Lembap Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.793993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_teko_minuman.md",
+      "title": "Penjelajahan Lembab dan Masalah Peralatan Minum",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.794996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_telenan_(alas_memotong).md",
+      "title": "Manual Mengiris Bawang di Ruang Bawah Tanah Berhantu",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.794996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_telepon_umum_jadul.md",
+      "title": "Koneksi Buruk di Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.794996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_teleskop.md",
+      "title": "Pandangan Teropong dari Perut Bumi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.796365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_telur_(hasil_unggas_piaraan).md",
+      "title": "Ekspedisi Omelet di Lorong Gulita",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:55.796365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tenaga_surya.md",
+      "title": "Revolusi Fotonik di Ruang Interogasi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.797365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tepung_terigu.md",
+      "title": "Konspirasi Gluten di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.797365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_termometer.md",
+      "title": "Ekspedisi Pengukur Suhu Makhluk Bersisik",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.798452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_termos.md",
+      "title": "Labirin Lembap Tempat Kopi Berpulang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.798452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_terowongan.md",
+      "title": "Terowongan Menuju Entah Mana Tapi Pasti Ada Tiket Pulangnya",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.798452+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_terumbu_karang.md",
+      "title": "Lembah Kelam Koral Berbisik",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.799949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tikar_anyaman.md",
+      "title": "Prosedur Operasional Standar Alas Duduk",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.799949+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dungeon_gelap_tiket_konser.md",
+      "title": "Petualangan Tiket di Lorong Kegelapan Kardus",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.800951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_timbangan_badan.md",
+      "title": "Angka Keramat di Relung Kegelapan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.801526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tisu_toilet.md",
+      "title": "Petaka Lembut di Bawah Kastil Kusam",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.801526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_topi_fedora.md",
+      "title": "Petualangan Fiskal di Lorong Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.802528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_topi_timah.md",
+      "title": "Petualangan Timah di Lorong Redup",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.802528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tornado.md",
+      "title": "Panduan Singkat Menghadapi Angin Ribut di Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.802528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_travel_murah.md",
+      "title": "Eskapisme Ekonomis di Kegelapan Abadi",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.803910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_tupai.md",
+      "title": "Eskapisme Vertikal Beraroma Lumut",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.803910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_tutup_botol.md",
+      "title": "Ekspedisi Penutup Botol Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.804913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_uang_mainan.md",
+      "title": "Investasi Tergelap di Ruang Bawah Tanah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.805361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_ubin_lantai.md",
+      "title": "Petualangan Di Bawah Karpet Kantor",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.805361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dungeon_gelap_ukuran_spasi.md",
+      "title": "Penjara Bawah Tanah dan Problematika Penjarakan Kata",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.806363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_ulat_bulu.md",
+      "title": "Lorong Gatal Tak Berkesudahan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.806363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_visual_novel.md",
+      "title": "Pengalaman Pengguna Di Bawah Standar Kelayakan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.807240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_voucher_belanja.md",
+      "title": "Kupon Kegelapan Departemen Klaim",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.807240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_wahana_rumah_hantu.md",
+      "title": "Petualangan Mencari Saklar di Ujung Keputusasaan",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.808242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dungeon_gelap_wajan_penggorengan.md",
+      "title": "Misteri Dapur Bawah Tanah yang Remang",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.808242+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_waterpark.md",
+      "title": "Perosotan Menuju Keputusasaan Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.808242+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_writer_s_block.md",
+      "title": "Lubang Inspirasi Paling Lembap",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.809570+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dungeon_gelap_zat_besi.md",
+      "title": "Pengelana Besi Karat Ruang Bawah",
+      "path": "gemini/benda/310 Dungeon Gelap/dungeon_gelap_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:55.809570+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 436,
+  "readingTimeMinutes": 2248,
+  "totalFileCount": 436,
+  "totalReadingTimeMinutes": 2248,
+  "lastUpdated": "2025-05-09T03:36:55.740687+00:00"
+}

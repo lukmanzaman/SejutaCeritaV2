@@ -1,0 +1,2826 @@
+{
+  "name": "307 DLC",
+  "path": "gemini/benda/307 DLC",
+  "files": [
+    {
+      "name": "DLC_(Downloadable_Content)_CSS_di_html.md",
+      "title": "Kode Sumber Kehidupan Penuh Bug",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.701765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_GPU_terbaru.md",
+      "title": "Piksel Berbayar dan Pikiran yang Terbakar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.702770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_Highlighter_warna-warni.md",
+      "title": "Stabilo Pembawa Berkah Sekaligus Petaka",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.702770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_Mesin_Babbage.md",
+      "title": "Mesin Itu Menginginkan Topi Baru",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.704110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_TV_hitam_putih.md",
+      "title": "Konten Ekstra yang Memudar di Layar Monokrom",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.705115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_abominable_snowman.md",
+      "title": "Ekspedisi Yeti Digital Pinggir Kota",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.705115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_acara_tv_jadul.md",
+      "title": "Paket Pembaruan Perasaan Lama",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.706116+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_adonan_semen.md",
+      "title": "Tambalan Digital Untuk Retakan Logika",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.706116+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_agenda_kerja.md",
+      "title": "Paket Ekspansi Produktivitas Atau Kiamat Kantor Skala Kecil",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.707155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_air_kelapa.md",
+      "title": "Hidrasi Tingkat Lanjut Atau Sekadar Dehidrasi Ide",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.707155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_air_putih.md",
+      "title": "Ketika Haus Bertemu Ketentuan Pengguna",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.708154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_dapur.md",
+      "title": "Revolusi Rasa Dari Stopkontak Dapur",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.708154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_kantor.md",
+      "title": "Stapler Premium Berbayar Bulanan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.709256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_medis.md",
+      "title": "Spektrum Sentosa yang Sedikit Pudar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.709256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_olahraga.md",
+      "title": "Konten Tambahan Untuk Otot Betis Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.710256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_pel.md",
+      "title": "Nasib Sebuah Alat Pel Di Era Konten Unduhan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.710256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_pembuka_botol.md",
+      "title": "Protokol Pembuka Botol Tingkat Lanjut",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.711428+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_pembuka_kaleng.md",
+      "title": "Kaleng Terakhir Sebelum Pembaruan Sistem",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.711428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_peraga.md",
+      "title": "Pemutakhiran Organ Dalam yang Meragukan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.712428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_rumah_tangga.md",
+      "title": "Episode Tambahan Pemanggang Roti",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.712428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_alat_sekolah.md",
+      "title": "Kisah Seru Pembaruan Paket Pendidikan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.713825+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_aliran_minimalis.md",
+      "title": "Paket Ekspansi Ketenangan Jiwa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.713825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_amuba.md",
+      "title": "Kredo Organisme Sel Tunggal Pascamodern",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.714823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_angin_sepoi-sepoi.md",
+      "title": "Kisah Angin yang Perlu Diunduh",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.714823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_angka_keberuntungan.md",
+      "title": "Paket Tambahan Keberuntungan Edisi Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.716212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_angka_sial.md",
+      "title": "Pembaruan Nasib Buruk Berikutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.716212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_animatronik.md",
+      "title": "Boni Beruang Bukan Sembarang Beruang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.717214+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_api_unggun.md",
+      "title": "Paket Peningkatan Kehangatan Malam",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.718491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_apokalips_zombie.md",
+      "title": "Paket Peningkatan Kiamat Edisi Premium",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.718491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_aromaterapi.md",
+      "title": "Aroma Pembaharuan Perangkat Lunak Jiwa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.719490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_asap_tebal.md",
+      "title": "Konten Unduhan Kabut Roti Panggang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.719490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_aspirin.md",
+      "title": "Sakit Kepala Membutuhkan Konten Unduhan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.720733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_atap_genteng.md",
+      "title": "Pembaruan Realitas Atap Rumah Bapak Jumadi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.720733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_baca_pidato.md",
+      "title": "Efisiensi Kertas Klip Ternyata Rumit",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.721739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bahasa_hewan.md",
+      "title": "Paket Ekstra Kucing Mengeong Beda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.721739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bahasa_non-verbal.md",
+      "title": "Ekspresi Unduhan Edisi Korporat",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.723089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_baking_soda.md",
+      "title": "Soda Berfitur Bukanlah Soda Biasa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.723089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_balapan_karung.md",
+      "title": "Konten Ekstra Lompatan Karung",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.724095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_balon_udara_mainan.md",
+      "title": "Udara Premium dan Utas Opsional",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.724095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bambu.md",
+      "title": "Bambu Butuh Pembaruan Tambahan Rupanya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.725441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_banana_split.md",
+      "title": "Konten Tambahan Pencuci Mulut",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.726442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_barang_KW_imitasi.md",
+      "title": "Pembaruan Perangkat Lunak Pemanggang Roti Anda Mungkin Sedikit Gosong",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.726442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_barang_dari_kayu.md",
+      "title": "Konten Tambahan Kursi Goyang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.726442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_baterai.md",
+      "title": "Energi Ekstra Berbayar Bulanan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.727903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_batu_karang.md",
+      "title": "Terumbu Karang Membutuhkan Pembaruan Sistem Operasi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.727903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_batu_permata.md",
+      "title": "Permata Terunduh yang Tak Pernah Dijanjikan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.728908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_batu_sungai.md",
+      "title": "Paket Pembaruan Batu Kali Berikutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.728908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bayam.md",
+      "title": "Insiden Hijau di Hari Selasa Biasa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.730218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_belajar_sistem_flashcard.md",
+      "title": "Paket Peningkat Pengetahuan Premium Plus",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.731526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bengkel_servis_perbaikan.md",
+      "title": "Otak Perlu Pembaruan Firmware",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.731526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_benih.md",
+      "title": "Operasi Benih Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.732532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_berburu.md",
+      "title": "Burung Pegar Hanya Muncul Hari Selasa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.732532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bilangan_tak_berhingga.md",
+      "title": "Kuitansi Pembelian Rasa Puas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.733577+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bintang_laut.md",
+      "title": "Strategi Ekspansi Pasar Bagi Makhluk Berduri",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.733577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bis_kota.md",
+      "title": "Unduhan Konten Khusus Rute Empat Puluh Dua Bravo",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.734578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_blender_dapur.md",
+      "title": "Konten Unduhan Untuk Jus Alpukat Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.735876+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bonsai.md",
+      "title": "Cabang Tambahan Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.735876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bor_tanah.md",
+      "title": "Perangkat Tambahan Pengeboran Peradaban",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.736897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_botol_susu_bayi.md",
+      "title": "Manual Mengunduh Ketenangan Bayi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.737905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_branding_produk.md",
+      "title": "Revolusi Kutleri Di Ujung Jari Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.737905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_buah_apukat.md",
+      "title": "Musim Panen Digital Pak Bejo",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.738909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bubur_(konteks__makanan).md",
+      "title": "Ekspansi Bubur Digital Terakhir",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.738909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_buket_bunga.md",
+      "title": "Bunga Ini Memerlukan Unduhan Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.740196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_buku_mewarnai.md",
+      "title": "Pensil Warna Pun Perlu Pembaruan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.740196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_buku_tahunan.md",
+      "title": "Piksel Piksel Masa SMA",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.741495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_buku_teka-teki_silang.md",
+      "title": "Misteri Kosong di Kolom Menurun",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.742495+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_buku_tulis.md",
+      "title": "Konten Ekstra Untuk Catatan Harian Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.742495+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bumper_cars.md",
+      "title": "Kegemparan Konten Ekstra Roda Empat",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.743676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bunga_bangkai.md",
+      "title": "Florikultura Digital Berbayar Tingkat Lanjut",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.743676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bunga_matahari.md",
+      "title": "Matahari Yang Membutuhkan Dompet Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.744683+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_bungkus_dari_daun_pisang.md",
+      "title": "Aroma Digital Daun Surga",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.745687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cacing_tanah.md",
+      "title": "Pembaruan Perangkat Gembur",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.745687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cahaya_bulan.md",
+      "title": "Perkara Lunatik Digital dan Roti Tawar Beraroma Melati",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.746828+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_capybara.md",
+      "title": "Mamalia Mengunduh Maklumat",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.746828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cara_baru_pengawetan_makanan.md",
+      "title": "Makanan Abadi Cukup Unduh Saja",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.747827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cat_air.md",
+      "title": "Spektrum Surat Tercatat Tujuh Lapis",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.747827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_caviar.md",
+      "title": "Upgrade Ikan Demi Santapan Elit",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.749178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cawan_mangkok.md",
+      "title": "Mangkok Pembawa Berita Tak Diundang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.749178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_celengan.md",
+      "title": "Babi Ungu Penuntut Koin",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.750179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cengkeh.md",
+      "title": "Konten Unduhan Kembang Lawang Kontinental",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.750179+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_centaur.md",
+      "title": "Transformasi Selasa Pagi Yang Agak Merepotkan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.751569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cerita_versi_revisionis.md",
+      "title": "Paket Pembaruan Zaman Batu",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.752569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_challenge_yg_viral.md",
+      "title": "Paket Pembaruan Pribadi Edisi Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.752569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cosplay.md",
+      "title": "Konten Kostum Kosmik Kurang Kooperatif",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.753641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cryptozoology.md",
+      "title": "Paket Ekspansi Satwa Liar Paling Tidak Masuk Akal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.753641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_cumi-cumi.md",
+      "title": "Koneksi Kraken Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.754888+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_daerah_kutub.md",
+      "title": "Paket Ekspansi Kutub Paling Dingin Sepanjang Masa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.754888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Nutrisi Ekstra Harga Terpisah",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.756109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Puding Dengan Konten Unduhan Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.756109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_dasar_palung_mariana.md",
+      "title": "Ekspedisi Berbayar ke Kedalaman Jiwa Samudera",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.757115+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_debu.md",
+      "title": "Debu Edisi Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.757115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_deja_vu.md",
+      "title": "Manual Perbaikan Memori Bocor",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.758437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_dendeng.md",
+      "title": "Daging Kering Masa Depan Hari Ini",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.758437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_di_atas_meja_makan.md",
+      "title": "Santapan Sore Berbayar Berikutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.759442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_diet_paleo.md",
+      "title": "Evolusi Perut Buncit Menuju Purba",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.759442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_dispenser.md",
+      "title": "Mesin Air Ajaib dan Konspirasi Kucing Kantor",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.760779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_dodecahedron.md",
+      "title": "Paket Ekspansi Realitas Kantor",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.761785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_dramatic_entrance.md",
+      "title": "Paket Pembaruan Personalitas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.761785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_dramatic_exit.md",
+      "title": "Manual Keluar Paling Heboh Se-Jabodetabek",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.762784+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pembaruan Tambalan Kehidupan Rutin",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.762784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_efek_placebo.md",
+      "title": "Paket Peningkatan Jiwa Editan Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.763839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_ekspresi_wajah.md",
+      "title": "Ekspresi Baru Berbayar Bulanan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.763839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_emas_sepuhan.md",
+      "title": "Ekspansi Kemilau Murahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.764840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_emoji_dan_atau_emoticon.md",
+      "title": "Ekstra Ekspresi Dengan Sedikit Biaya Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.764840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_ending_alternatif.md",
+      "title": "Kehidupan Setelah Kredit Berakhir",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.766140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_es_campur.md",
+      "title": "Petualangan Rasa Digital di Warung Pak Kumis",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.767489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_flash_disk.md",
+      "title": "Roti Bakar Untuk Republik",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.767489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_font_pairing.md",
+      "title": "Drama Tambahan di Dunia Perhurufan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.768537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_food_court.md",
+      "title": "Santapan Digital Dengan Efek Samping Mengejutkan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.768537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_foto_orang_penting_di_dinding.md",
+      "title": "Bingkai Digital Berbayar Bapak Pendiri",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.769538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gado-gado.md",
+      "title": "Konten Unduhan Saus Kacang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.769538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_game_RPG.md",
+      "title": "Petualangan Tambahan Yang Seharusnya Tinggal Di Layar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.770970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_game_open_world.md",
+      "title": "Tagihan Tambahan Untuk Sekadar Ada",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.770970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_ganggang.md",
+      "title": "Ganggang Premium Dan Konsekuensi Ringan Lainnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.771976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gantungan_baju.md",
+      "title": "Ekstensi Kehidupan Sebuah Hanger",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.771976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_garansi.md",
+      "title": "Perihal Pendinginan dan Penyesalan Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.773165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gaya_dramatis.md",
+      "title": "Ekspansi Emosi Ekstra Edisi Ekonomi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.773165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gayung_air.md",
+      "title": "Era Baru Penyiraman Jiwa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.774169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_genangan.md",
+      "title": "Keterampilan Tambahan Dari Kubangan Kejutan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.774169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gergaji.md",
+      "title": "Perkara Konten Tambahan dan Bilah Tajam",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.775446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gorong-gorong_kota.md",
+      "title": "Konten Tambahan Saluran Pembuangan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.775446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_grafika_komputer.md",
+      "title": "Piksel yang Meminta Lebih",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.776449+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gula_pasir.md",
+      "title": "Manisan Pikiran Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.777597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gulai_kambing.md",
+      "title": "Konten Unduhan Kuliner Kambing Kosmik",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.777597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_gurita.md",
+      "title": "Tentakel Tentakel Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.779005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_hadiah_promo.md",
+      "title": "Fenomena Sereal dan Keseimbangan Semesta",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.780010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_handuk_mandi.md",
+      "title": "Revolusi Serat Optik Kamar Mandi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.780010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_happily_ever_after.md",
+      "title": "Garansi Senyum Sampai Mati Versi Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.780010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_hiasan_dinding.md",
+      "title": "Fenomena Faded Floral dan Frekuensi Fiksi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.781466+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_hidroponik.md",
+      "title": "Panen Digital Tak Pernah Semudah Ini",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.781466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_higienitas.md",
+      "title": "Ekspansi Kebersihan yang Menggelitik",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.792005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_hitungan_1+1=2.md",
+      "title": "Ekspansi Aritmatika Opsional yang Wajib",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.793008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_hompimpa.md",
+      "title": "Pembaruan Konten Opsional Permainan Tangan Tradisional",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.793008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_idle_game.md",
+      "title": "Seni Mengabaikan Tumpukan Kertas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.794007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_ikan_bandeng.md",
+      "title": "Evolusi Tambak Ikan Babak Unduhan Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.797129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_info_genetik_DNA.md",
+      "title": "Cetak Biru Pribadi Versi Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.797129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_interpretive_dance.md",
+      "title": "Gerakan Jiwa Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.798550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Konten Tambahan Takdir Murahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.799567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_irigasi.md",
+      "title": "Operasi Saluran Air Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.800107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jagung.md",
+      "title": "Era Baru Pertanian Bertongkol Premium",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.800107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jaket.md",
+      "title": "Manual Tambahan Untuk Sebuah Garmen",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.801109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jaket_hujan.md",
+      "title": "Garmen Basah Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.801109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jam_pasir.md",
+      "title": "Paket Hemat Menuju Kemarin Sore",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.802043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jam_saku.md",
+      "title": "Kronometer Kurang Ajar dan Kontennya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.802043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jamu_tradisional.md",
+      "title": "Pembaruan Kebugaran Yang Agak Gatal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.803045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jamur.md",
+      "title": "Jamur Digital Atau Kiamat Kripto Fungi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.803045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jamur_truffle.md",
+      "title": "Paket Penderitaan Premium Rasa Umami",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.803045+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jaring_laba-laba.md",
+      "title": "Paket Ekspansi Sutra Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.804425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jaring_nelayan.md",
+      "title": "Angin Laut Membawa Pembaruan Atau Cuma Angin",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.804425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jaringan_server.md",
+      "title": "Konten Unduhan Yang Menggigit Jari Sendiri",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.805427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jembatan_gantung.md",
+      "title": "Akses Premium Melintasi Jurang Kebosanan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.805852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jepit_rambut.md",
+      "title": "Paku Aksesori Pemancar Kualitas Diri",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.805852+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jepitan_baju.md",
+      "title": "Jepitan Generasi Berikutnya Telah Tiba",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.806854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jimat_keberuntungan.md",
+      "title": "Paket Peningkatan Probabilitas Pribadi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.806854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_jump_scare.md",
+      "title": "Konten Tambahan Untuk Ketenangan Jiwa Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.806854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kaca_pembesar.md",
+      "title": "Tambalan Realitas Barnaby yang Agak Bocor",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.808223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kafein.md",
+      "title": "Kopi Pembaruan Sistem Saraf",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.808223+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kain_lap.md",
+      "title": "Debu Digital Kain Lap Legendaris",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.808223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kain_sutra.md",
+      "title": "Konten Tambahan Kelembutan Sutra",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.809615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kaldu.md",
+      "title": "Manual Rasa Masa Depan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.809615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kalender_meja.md",
+      "title": "Hari Hari Absurditas Terjadwal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.810617+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kalkun.md",
+      "title": "Kesalahan Unduh Berparuh Bengkok",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.810617+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kamera_film.md",
+      "title": "Ketika Lensa Meminta Konten Unduhan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.811541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kamera_pinhole.md",
+      "title": "Dunia Sedikit Buram Di Tepi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.811541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kamera_polaroid.md",
+      "title": "Foto Kilat dengan Sedikit Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.811541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kaos_sablon.md",
+      "title": "Kaus Katun Penyebab Kekacauan Kosmik Lokal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.812624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kapak_batu.md",
+      "title": "Pembaruan Perangkat Keras Purba",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.813858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kapsul_obat.md",
+      "title": "Paket Peningkatan Pribadi Yang Meragukan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.814884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kapur.md",
+      "title": "Paket Peningkatan Kapabilitas Karbonat",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.814884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kapur_barus_(camphor).md",
+      "title": "Upgrade Aroma Lemari Budi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.815902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_karat_logam.md",
+      "title": "Prosedur Penghilangan Noda Coklat Kemerahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.816926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kari_ayam.md",
+      "title": "Instalasi Kari Gagal Total",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.816926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_karnaval.md",
+      "title": "Wahana Bayar Lagi di Pasar Malam Kelabu",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.817952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kartu_kredit.md",
+      "title": "Limit Kredit Tak Terhingga Mungkin Sedikit Berlebihan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.817952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_karung_goni.md",
+      "title": "Paket Unduhan Karung Terakhir",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.818988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kastil_kuno.md",
+      "title": "Kastil Itu Membutuhkan Pembaruan Tambalan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.818988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kata-kata_motivasi.md",
+      "title": "Paket Peningkatan Jiwa Edisi Beta",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.820007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_keamanan_siber.md",
+      "title": "Ekspansi Kuda Poni dan Krisis Eksistensi Digital Pak Budi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.820007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kebun_buah.md",
+      "title": "Panen Berbayar Berikutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.821033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kecap_manis.md",
+      "title": "Ritual Pagi Penuh Teka Teki Rasa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.821033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kecepatan_download.md",
+      "title": "Perkara Gigabita yang Menguji Iman",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.822061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kedelai.md",
+      "title": "Petaka Polong Piksel",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.822061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kelinci.md",
+      "title": "Konten Ekstra yang Mengunyah Kabel",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.823100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kembang_api.md",
+      "title": "Operasi Pembaruan Pesta Kembang Api Tahunan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.823100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kemenyan.md",
+      "title": "Aroma Pembaharuan Sistem Terkini",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.823100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kenaikan_gaji.md",
+      "title": "Ekspansi Dompet Digital Unduhan Opsional",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.824129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kenaikan_pangkat.md",
+      "title": "Tambalan Kinerja Teranyar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.824129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kepadatan_penduduk.md",
+      "title": "Konten Unduhan Untuk Ruang Gerak",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.825155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kepunahan_dinosaurus.md",
+      "title": "Kesalahan Klik Di Akhir Zaman Reptil",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.825155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_keramba_ikan.md",
+      "title": "Manifesto Akuatik Digital Pak Sobirin",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.826208+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_keran_air.md",
+      "title": "Air Mengalir Tapi Bayar Dulu",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.827241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kerang_mutiara.md",
+      "title": "Debarkasi Digital di Dasar Laut Dangkal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.827241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kertas_kado.md",
+      "title": "Gulungan Kebahagiaan Digital Berpola Rumit",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.828259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kincir_angin.md",
+      "title": "Konten Unduhan Untuk Baling Baling",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.828259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kloning_makhluk.md",
+      "title": "Paket Ekspansi Kehidupan yang Agak Kacau",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.829364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_klub_debat.md",
+      "title": "Argumen Ekstra Setelah Pembelian",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.829364+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kolam_hias.md",
+      "title": "Reginald Membutuhkan Patch Mendesak",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.830386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kolam_renang.md",
+      "title": "Manual Tambahan Untuk Mengapung",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.831400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kolong_tempat_tidur.md",
+      "title": "Ekspansi Ruang Bawah Ranjang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.831400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_komik_jepang_(manga).md",
+      "title": "Paket Tambahan Realitas Pak Budi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.832400+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kompor.md",
+      "title": "Epik Pemasangan Paket Ekspansi Perapian",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.832400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kota_obat.md",
+      "title": "Tambalan Terbaru Untuk Keseharian Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.833774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kotak_kardus.md",
+      "title": "Kotak Pandora Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.833774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kotak_pensil.md",
+      "title": "Investasi Alat Tulis Masa Depan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.834788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kristal_salju.md",
+      "title": "Konten Unduhan Musim Dingin Pribadi Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.834788+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kuburan_kapal.md",
+      "title": "Paket Unduhan Pasir dan Besi Tua",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.835814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kubus_rubik.md",
+      "title": "Pembaruan Jiwa Kotak Berwarna",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.836838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kuda_nil.md",
+      "title": "Hewan Peliharaan Berbayar Berikutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.836838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kue_macaron.md",
+      "title": "Kode Unduhan Rasa Almond",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.837863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kunci_inggris.md",
+      "title": "Perangkat Keras Membutuhkan Perangkat Lunak Ekstra",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.838888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kupon_diskon.md",
+      "title": "Konten Tambahan Untuk Kaus Kaki yang Hilang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.838888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kupu-kupu.md",
+      "title": "Konten Tambahan untuk Kepompong Kesayangan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.839918+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kursi_beroda.md",
+      "title": "Paket Peningkatan Roda Kehidupan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.839918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_kursi_goyang.md",
+      "title": "Kursi Goyang Ini Membutuhkan Sedikit Unduhan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.840949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_label_harga.md",
+      "title": "Kehidupan Ekstra Dijual Eceran",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.840949+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_labirin.md",
+      "title": "Paket Ekspansi Ketidakpastian Abadi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.842003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lagu_anak-anak.md",
+      "title": "Rencana Reptil Premium Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.842003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lagu_jadul.md",
+      "title": "Ratapan Digital Hari Selasa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.843028+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lagu_pengantar_tidur.md",
+      "title": "Konten Tidur Tambahan Untuk Si Kecil Penghisap Jiwa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.844059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lampu_petromax.md",
+      "title": "Konten Terang Yang Bisa Dibeli",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.844059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lampu_sorot.md",
+      "title": "Paket Unduhan Ketenangan Lampu Sorot",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.845125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lampu_tidur.md",
+      "title": "Mimpi Buruk Mikrotransaksi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.845125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_latihan_kebugaran.md",
+      "title": "Otot Perut Atau Teori String Sama Saja",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.846142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lemak_nabati.md",
+      "title": "Krisis Minyak Wombat Galaksi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.847149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lemari_laci.md",
+      "title": "Misteri Laci Berbayar dan Kaus Kaki Beku",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.847149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lilin_ulang_tahun.md",
+      "title": "Nyala Api Tambahan Dijual Terpisah",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.848204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_lumpur.md",
+      "title": "Manual Pengunduhan Materi Lembek",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.848204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mahkota.md",
+      "title": "Mahkota Yang Butuh Patch Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.849210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mahluk_mitologi.md",
+      "title": "Komplain Garuda di Era Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.850233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_main_hujan.md",
+      "title": "Tambalan Cuaca Lokal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.850233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_majalah_fesyen.md",
+      "title": "Algoritma Lemari Pakaian",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.851273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_makanan_beku.md",
+      "title": "Santap Malam yang Memerlukan Pembaruan Perangkat Lunak",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.851273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_makanan_impor.md",
+      "title": "Konten Kuliner Tambahan Kini Tersedia",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.852289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_makanan_manis.md",
+      "title": "Konten Manis Harus Didapat Secara Terpisah",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.853302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_makanan_mentah.md",
+      "title": "Perkara Perut Kosong dan Konten Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.853302+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_map_folder.md",
+      "title": "Episode Tragis Direktori yang Lenyap",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.854308+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_masker_wajah.md",
+      "title": "Konten Ekstra Untuk Kulit Kendur",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.854308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_maskot_hewan.md",
+      "title": "Konten Unduhan Kehidupan Pak Bekicot",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.855314+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mata_kucing.md",
+      "title": "Instalasi Pandangan Kucing Kosmik",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.856347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_medali.md",
+      "title": "Medali Perunggu Untuk Kesabaran Tingkat Dewa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.856347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_medusa.md",
+      "title": "Tambalan Mitos Versi Beta",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.857349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_meja_bundar_ksatria.md",
+      "title": "Kuda Troya Konten Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.857349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_meme_lucu.md",
+      "title": "Kegagalan Unduhan Paket Kebahagiaan Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.859356+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_menanam_padi.md",
+      "title": "Panen Piksel di Petak Progresif",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.860429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mengukus_(steaming).md",
+      "title": "Perangkat Pengukus Konten Digital Yang Mengejutkan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.860429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mercusuar.md",
+      "title": "Lampu Itu Butuh Konten Tambahan Rupanya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.861542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_meriam.md",
+      "title": "Konten Unduhan Kebun Belakang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.861542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mesin_diesel.md",
+      "title": "Mesin Legendaris Idaman Mertua",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.862550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mesin_jet.md",
+      "title": "Perihal Percepatan Petunia yang Problematis",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.862550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mesin_tik.md",
+      "title": "Mesin Ketik Yang Menuntut Konten Ekstra",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.863579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mesin_uap.md",
+      "title": "Unduhan Besi Berasap",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.863579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_meteor_jatuh.md",
+      "title": "Paket Ekspansi Akhir Zaman",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.864609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_metode_modern_pesugihan_instan.md",
+      "title": "Aplikasi Mujur Tanpa Tumbal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.864609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mikrotransaksi.md",
+      "title": "Konten Kehidupan Yang Harus Diunduh",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.865602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_minotaur.md",
+      "title": "Petualangan Tanduk Setengah Hati",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.865602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_minuman_kaleng.md",
+      "title": "Paket Tambahan Kaleng Soda Kehidupan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.866604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_minyak_goreng.md",
+      "title": "Minyak Goreng Berbayar Selanjutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.866604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_mixer_kue.md",
+      "title": "Rencana Terakhir Nenek atau Bagaimana Mixer Itu Mengunduh Resep Intergalaksi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.866604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_monopoli.md",
+      "title": "Ekspansi Paket Kehidupan Esensial",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.867982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Paket Unduhan Ekstra Dan Masalah Kadal Raksasa Bersayap",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.867982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_nail_art.md",
+      "title": "Dekret Digital untuk Jari Manis Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.868987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_nitrogen_cair.md",
+      "title": "Perkara Pendinginan Paket Ekstra",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.869691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_nonton_maraton_(binge_watching).md",
+      "title": "Ekspansi Kehidupan Yang Tak Perlu Tapi Adiktif",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.869691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_oksigen.md",
+      "title": "Paket Udara Segar Edisi Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.870693+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_oven_(utk_makanan).md",
+      "title": "Panggang Pembaruan Berikutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.870693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pabrik.md",
+      "title": "Paket Pembaruan Untuk Kehidupan Yang Agak Lepek",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.870693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pameran_budaya.md",
+      "title": "Ekspansi Warisan Tak Terduga",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.872186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pandangan_alternatif.md",
+      "title": "Hidup Adalah Tambalan Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.872186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_panel_kontrol.md",
+      "title": "Konten Tambahan Untuk Mengendalikan Hari Senin",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.872186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_paradoks.md",
+      "title": "Pembaruan Jiwa Dan Masalah Garansi Lainnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.873606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_partikel_subatomik.md",
+      "title": "Realitas Membutuhkan Pembaruan Mendesak",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.873606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pasar_malam.md",
+      "title": "Pasar Malam Jiwa Tambal Sulam",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.874608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pasir_hisap.md",
+      "title": "Menuju Kesenangan Lengket Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.874608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_patung_manusia_salju.md",
+      "title": "Konten Unduhan Paling Dingin Sedunia",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.875609+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kehidupan Versi Tambalan Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.875609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_payung.md",
+      "title": "Konten Unduhan Cuaca Berbayar Mungkin Memiliki Efek Samping",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.876801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pelapisan_krom.md",
+      "title": "Logam Mengkilap Berbayar Bulanan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.876801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pelet_makanan_ternak.md",
+      "title": "Unggas Pun Butuh Pembaruan Sistem",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.876801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pembajakan_(konteks_pertanian).md",
+      "title": "Ekspansi Benih Bajakan Terakhir",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.878234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pemotong_kuku.md",
+      "title": "Manifesto Pemangkasan Kuku Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.878234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_penanda_buku.md",
+      "title": "Bookmark Digital dan Nasib Semesta Sastra",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.879236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_penghapus_karet.md",
+      "title": "Konten Unduhan Yang Menghapus Akal Sehat",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.879236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_penghapus_papan_tulis.md",
+      "title": "Penghapus Premium Tak Terduga",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.880249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_penimbunan_(hoarding_disorder).md",
+      "title": "Piksel Penimbun Konten Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.880249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_penjilidan.md",
+      "title": "Panduan Lengkap Mengikat Konten Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.881251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_penumbuh_rambut.md",
+      "title": "Rambut Revolusioner Sekali Unduh",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.881251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pepaya.md",
+      "title": "Buah Tropis Dengan Konten Tambahan Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.881251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_perhiasan_imitasi.md",
+      "title": "Tambalan Kemewahan yang Gagal Dimuat",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.882690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_permainan_bekel.md",
+      "title": "Fenomena Konten Unduhan Bola Karet",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.882690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_permainan_roguelike.md",
+      "title": "Pembaruan Kehidupan Versi 1 koma Entahlah",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.883690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_permainan_tebak_kata.md",
+      "title": "Paket Ekspansi Kata yang Meresahkan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.883690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_perpustakaan.md",
+      "title": "Pembaruan Jiwa Edisi Perpustakaan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.884733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Riwayat Ganjil Si Warna Bunglon",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.884733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pintu_keluar.md",
+      "title": "Ekspansi Wajib Keluar Gedung",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.884733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pipa_pvc.md",
+      "title": "Konten Unduhan Saluran Air Rumah Tangga",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.885908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pipa_rokok.md",
+      "title": "Paket Ekspansi Hembusan Nafas Terakhir",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.885908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_piramid.md",
+      "title": "Paket Ekspansi Warisan Firaun",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.886911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_plat_nomer_kendaraan.md",
+      "title": "Plat Nomor Edisi Unduhan Pamungkas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.886911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_plot_twist.md",
+      "title": "Konten Unduhan yang Agak Meresahkan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.888140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pohon_sakura.md",
+      "title": "Mekar Bayar Nanti",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.888140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pojok_terpencil_kota.md",
+      "title": "Paket Peningkatan Realitas Warung Pojok",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.889143+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pompa_vakum.md",
+      "title": "Teh Zen Dan Seni Perawatan Vakum",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.889143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_popcorn.md",
+      "title": "Ledakan Mentega di Otak Biasa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.890175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_powerbank.md",
+      "title": "Upgrade Jiwa Tinggal Satu Persen",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.890175+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_prasasti.md",
+      "title": "Batu Bertuah Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.891493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_printer_dot_matrix.md",
+      "title": "Riwayat Rilis Tambalan Realitas Cetak",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.892472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_proposal_bisnis.md",
+      "title": "Menjual Udara Dalam Kemasan Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.892472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_prosotan.md",
+      "title": "Algoritma Turun Bukit",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.893506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_proyektor_presentasi.md",
+      "title": "Nasib Malang Proyektor Berkonten Unduhan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.893506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pulau_terpencil.md",
+      "title": "Paket Peningkatan Pantai Pasir Putih",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.894529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_pusat_oleh-oleh_khas.md",
+      "title": "Pembaruan Kenang-kenangan Berikutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.894529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_raja_midas.md",
+      "title": "Sentuhan Emas Membutuhkan Pembaruan Sistem",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.894529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_rak_buku.md",
+      "title": "Rakitan Realitas Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.895564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_ramalan_bintang.md",
+      "title": "Algoritma Takdir yang Perlu Diperbarui",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.896591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_rapat_rutin.md",
+      "title": "Konten Ekstra Untuk Ekspektasi Minimal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.896591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_rautan_pensil.md",
+      "title": "Panduan Pemecahan Masalah Serutan Mahoni",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.896591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Paket Tambahan Bulu Merak Edisi Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.897617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_rice_cooker.md",
+      "title": "Perdebatan Sengit Soal Konten Tambahan Penanak Nasi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.897617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_roller_coaster.md",
+      "title": "Paket Pembaruan Sensasi Putar Balik",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.898643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_rolling_pin_kayu.md",
+      "title": "Penggilas Adonan Yang Terlalu Berlangganan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.898643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_ruang_guru.md",
+      "title": "Paket Peningkatan Kesabaran",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.899677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_ruang_istirahat.md",
+      "title": "Oase Digital di Lantai Tujuh",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.899677+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_rumah_kaca.md",
+      "title": "Konten Tambahan Untuk Kembang Kol Kesayangan Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.900704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_rumput.md",
+      "title": "Hijau Bukan Sekadar Warna Lagi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.900704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sabuk_pengaman.md",
+      "title": "Pembaruan Perangkat Lunak Keselamatan yang Sedikit Merepotkan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.901751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sabun_cuci_tangan.md",
+      "title": "Pembaruan Perangkat Lunak Tangan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.901751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_saham.md",
+      "title": "Algoritma Aspirasi Finansial Acak",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.902770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_salon_kecantikan.md",
+      "title": "Estetika Ekstra Edisi Unduhan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.902770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_saluran_got.md",
+      "title": "Pembaruan Perkotaan Bawah Tanah",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.902770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_santan_kelapa.md",
+      "title": "Konspirasi Santan Digital Terakhir",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.903800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_saos_tomat.md",
+      "title": "Tambalan Rasa Edisi Definitif",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.903800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_scrabble.md",
+      "title": "Kontroversi Kosakata Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.904829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_seafood.md",
+      "title": "Kepiting Itu Membutuhkan Paket Ekspansi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.904829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Langit Kini Berbayar Rupanya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.905856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sebatang_bambu.md",
+      "title": "Bambu Premium Edisi Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.907054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_semir_sepatu.md",
+      "title": "Konten Kilap Tambahan Sepatu Barnaby",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.907054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_semprotan_serangga.md",
+      "title": "Kecoak Kosmik dan Konten Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.907054+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Konten Unduhan Berbahan Dasar Kebimbangan Logam",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.908722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_serbet_meja.md",
+      "title": "Ekspansi Kain Lap Meja Makan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.908722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_serbuk_gergaji.md",
+      "title": "Revolusi Serbuk Berikutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.909724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_seruling.md",
+      "title": "Instrumen Bambu Berkonten Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.909724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_servis_online_berbayar.md",
+      "title": "Hari Ketika Kulkas Meminta Uang Jajan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.909724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_shower_gel.md",
+      "title": "Pembaruan Mandi Opsional",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.911183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Paket Peningkatan Kehidupan Edisi Krem",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.911183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sinar_matahari.md",
+      "title": "Mentari Berbayar Datang Juga Akhirnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.912185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sisa_makanan.md",
+      "title": "Santapan Semalam yang Membutuhkan Pembaruan Perangkat Lunak",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.912648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sistem_operasi_komputer.md",
+      "title": "Komputer Minta Kopi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.912648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sistem_penanggalan.md",
+      "title": "Rabu yang Membutuhkan Pembaruan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.913650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_slow_cooking.md",
+      "title": "Pembaruan Perangkat Lunak Untuk Semur Daging Anda",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.913650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sol_sepatu.md",
+      "title": "Tambalan Alas Kaki dan Tragedi Puding Mangga",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.913650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sop_ayam.md",
+      "title": "Hidangan Digital Edisi Kehangatan Unggas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.915004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_spesimen_yang_diawetkan.md",
+      "title": "Pembaruan Perangkat Lunak Cumi Cumi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.915004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_spons_cuci_piring.md",
+      "title": "Paket Ekspansi Kebersihan Dapur",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.916006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Definitif Mengatasi Batang Energi Personal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.916006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Riwayat Isi Ulang Yang Membingungkan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.916006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_stasiun_kereta_api.md",
+      "title": "Peron Tambahan yang Mungkin Tak Pernah Ada",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.917475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_stempel.md",
+      "title": "Stempel Pengesahan Konten Unduhan Digital Opsional",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.917475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_stiker_anak-anak.md",
+      "title": "Hidup Tambah Seru Berkat Stiker Baru",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.918433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_stiker_di_medsos.md",
+      "title": "Panduan Praktis Mengunduh Perasaan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.918433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_stop_kontak_listrik.md",
+      "title": "Lubang Daya Berbayar Selanjutnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.919435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_suara_pengumuman.md",
+      "title": "Pembaruan Hidup Edisi Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.919435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sumur_tua.md",
+      "title": "Sumur Situ Bisa Diunduh",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.919435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_surat_jalan_logistik.md",
+      "title": "Operasi Penyelamatan Tambalan Kopi",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.920763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_sushi_sashimi.md",
+      "title": "Gulungan Pembaruan Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.920763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_taksi.md",
+      "title": "Perjalanan Anda Kini Lebih Berwarna Mungkin",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.920763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tali_jemuran.md",
+      "title": "Balada Tali Kering Konten Ekstra",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.922887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tali_untuk_loncat_tali.md",
+      "title": "Misteri Piksel di Ujung Tambang",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.922887+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_taman_bermain.md",
+      "title": "Konten Tambahan di Tikungan Komidi Putar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.924079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_taman_safari.md",
+      "title": "Hewan Unduhan Paket Wah",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.924079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tanda_seru.md",
+      "title": "Konten Tambahan Yang Cukup Mengejutkan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.925083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tanda_tanya.md",
+      "title": "Nasib Sebuah Tanda Tanya dan Konten Tambahan Lainnya",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.926092+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tanduk_rusa.md",
+      "title": "Tanduk Opsional Rudolph",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.926092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tanggal_merah_di_kalender.md",
+      "title": "Konten Tambahan Untuk Kemalasan Nasional",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.927091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_taplak_meja.md",
+      "title": "Kudeta Digital di Atas Meja Makan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.927091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_telenan_(alas_memotong).md",
+      "title": "Potongan Harga Konten Dapur",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.928431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_telepon_umum_jadul.md",
+      "title": "Sambungan Premium ke Masa Silam",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.928431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_teleskop.md",
+      "title": "Pandangan Berbayar Langit Malam",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.929431+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_telur_(hasil_unggas_piaraan).md",
+      "title": "Pembaruan Cangkang Yang Agak Berlebihan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:54.930431+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tenaga_surya.md",
+      "title": "Ketika Langit Mengirim Tagihan Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.931489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tepung_tapioka.md",
+      "title": "Konten Unduhan Kenyal",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.931489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tepung_terigu.md",
+      "title": "Perihal Ragi Digital dan Tepung Fana",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.932493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_termometer.md",
+      "title": "Perihal Suhu Tubuh dan Perangkat Lunak Tambahan yang Meragukan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.933497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_termos.md",
+      "title": "Ekspansi Termos Tak Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.933497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_terowongan.md",
+      "title": "Paket Ekspansi Terowongan yang Agak Mengecewakan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.934498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tikar_anyaman.md",
+      "title": "Serat Optik di Bawah Pantat",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.934498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tiket_konser.md",
+      "title": "Pengalaman Pengguna Tingkat Lanjut",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.935941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_timbangan_badan.md",
+      "title": "Neraka Digital Di Bawah Telapak Kaki",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.935941+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tirai_jendela.md",
+      "title": "Hidup Premium Di Balik Gorden Digital",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.937108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tisu_toilet.md",
+      "title": "Krisis Gulungan Kehidupan Ekstra",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.938109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_topi_timah.md",
+      "title": "Pembaruan Jiwa Versi Beta",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.938109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tornado.md",
+      "title": "Angin Puyuh Tambahan Berbayar",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.939138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_travel_murah.md",
+      "title": "Destinasi Tambahan Edisi Terbatas",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.939138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tupai.md",
+      "title": "Fauna Firmware Fiasco",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.940143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_tutup_botol.md",
+      "title": "Konten Unduhan Penutup Kehidupan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.940143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_ubin_lantai.md",
+      "title": "Ubin Itu Membutuhkan Pembaruan Perangkat Lunak Mendesak",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.941483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_video_VHS.md",
+      "title": "Riwayat Ganjil Pemutar Pita Kuno",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.941483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_visual_novel.md",
+      "title": "Perangkat Lunak Perasaan Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.942487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_voucher_belanja.md",
+      "title": "Prosedur Standar Departemen Konten Tambahan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.943488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_wahana_rumah_hantu.md",
+      "title": "Pembaruan Perangkat Lunak Arwah Gentayangan",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.943488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_wajan_penggorengan.md",
+      "title": "Wajan Nenek dan Paradoks Piksel Telur",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.944601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_waterpark.md",
+      "title": "Hidrasi Opsional di Laguna Lupa-Lupa",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.945600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "DLC_(Downloadable_Content)_writer_s_block.md",
+      "title": "Inspirasi Berbayar Datang Menyergap",
+      "path": "gemini/benda/307 DLC/DLC_(Downloadable_Content)_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:54.945600+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 402,
+  "readingTimeMinutes": 2063,
+  "totalFileCount": 402,
+  "totalReadingTimeMinutes": 2063,
+  "lastUpdated": "2025-05-09T03:36:53.996238+00:00"
+}

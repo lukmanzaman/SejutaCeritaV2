@@ -1,0 +1,3281 @@
+{
+  "name": "416 Bahasa Hewan",
+  "path": "gemini/benda/416 Bahasa Hewan",
+  "files": [
+    {
+      "name": "bahasa_hewan_CSS_di_html.md",
+      "title": "Struktur Suara Satwa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.534181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_DLC_(Downloadable_Content).md",
+      "title": "Komunikasi Tingkat Rendah yang Mahal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.535200+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_GPU_terbaru.md",
+      "title": "Keajaiban Komputasi Kucing Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.535200+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_Highlighter_warna-warni.md",
+      "title": "Nota Dinas Tentang Neon dan Ngingusan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.536285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_Mesin_Babbage.md",
+      "title": "Mesin Penggerutu Berbulu Itu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.537291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_TV_hitam_putih.md",
+      "title": "Dunia Monokrom Si Meong Filosofis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.537291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_abakus_sempoa.md",
+      "title": "Kalkulator Fauna dan Problematika Komunikasi Hewani",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.537291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_abominable_snowman.md",
+      "title": "Makhluk Bersalju Penyuka Biskuit",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.538795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_acara_17_agustusan.md",
+      "title": "Kudeta Kecil Kaum Berbulu dan Bersisik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.538795+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_acara_sains_populer_di_tv.md",
+      "title": "Sains Memang Paling Seru Jika Tidak Benar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.540012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_acara_tv_jadul.md",
+      "title": "Frekuensi Kucing dan Firasat Frekuensi Radio",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.540012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_adonan_semen.md",
+      "title": "Misteri Frekuensi Pengeras Beton",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.540012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_agenda_kerja.md",
+      "title": "Jadwal Rapat Dengan Seekor Hamster",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.541294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_air_kelapa.md",
+      "title": "Protokol Percakapan Kelapa Kucing",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.541294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_air_putih.md",
+      "title": "Misteri Botol Bening dan Keluhan Seekor Cicak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.542409+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_alat_dapur.md",
+      "title": "Manual Pemanggang Pikiran Hewani",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.542409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_alat_kantor.md",
+      "title": "Memo Interspesies Departemen Arsip",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.543273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_alat_medis.md",
+      "title": "Stetoskop Yang Salah Mengerti Segalanya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.543767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_alat_olahraga.md",
+      "title": "Kucing Menggerutu Tentang Otot Trisep",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.543767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_alat_pel.md",
+      "title": "Alat Pel Pengungkap Isi Hati Serangga",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.544770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_alat_pembuka_botol.md",
+      "title": "Manual Penerjemahan Fauna Lokal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.544770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_alat_pembuka_kaleng.md",
+      "title": "Konspirasi Logam Pipih di Atas Trotoar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.544770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_alat_peraga.md",
+      "title": "Manual Terjemahan Satwa Yang Nyaris Benar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.546006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_alat_rumah_tangga.md",
+      "title": "Konspirasi Serutan Keju Elektrik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.546006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_alat_sekolah.md",
+      "title": "Simfoni Sunyi dari Sudut Laboratorium",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.547074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_aliran_minimalis.md",
+      "title": "Komunikasi Esensial Nirkata",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.547074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_amuba.md",
+      "title": "Protozoa Pun Berpuisi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.548076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_anak_magang.md",
+      "title": "Laporan Audit Perkutut dan Ambisi Karir",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.548076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_angin_sepoi-sepoi.md",
+      "title": "Kucing Berbisik Di Hembusan Biskuit",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.548868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_angka_keberuntungan.md",
+      "title": "Manual Komunikasi Fauna dan Angka Mujur yang Meragukan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.548868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_angka_sial.md",
+      "title": "Kucing Oranye Angka Tiga Belas dan Teori Konspirasi Kulkas",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.549875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_animatronik.md",
+      "title": "Risalah Fauna dan Logam Berderit",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.549875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_antrian_panjang.md",
+      "title": "Nasib Antropomorfik di Antrean Birokrasi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.549875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_api_unggun.md",
+      "title": "Manual Menerjemahkan Gerutuan Tupai",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.550877+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_apokalips_zombie.md",
+      "title": "Kucing Bicara Zombie Datang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.550877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_aromaterapi.md",
+      "title": "Dialog Empat Kaki Berbau Melati",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.552324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_asap_tebal.md",
+      "title": "Operasi Fauna Berkabut Pekat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.553516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_asinan_acar.md",
+      "title": "Rahasia Obrolan Berendam Cuka",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.553516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_aspirin.md",
+      "title": "Bisikan Burung dan Sakit Kepala Birokrasi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.554650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_atap_genteng.md",
+      "title": "Resonansi Atap Merah Marun",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.554650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_babi_hutan.md",
+      "title": "Grunthing Demi Kehormatan Akademis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.555652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bahasa_buatan.md",
+      "title": "Menara Babel Hewani",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.555652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bahasa_non-verbal.md",
+      "title": "Kode Kibasan Ekor dan Misteri Anggukan Tetangga",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.555652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_baking_soda.md",
+      "title": "Resonansi Karbonat Fauna Lokal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.557010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_balai_kota.md",
+      "title": "Departemen Keluhan Fauna Kota Praja",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.557010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_balapan_karung.md",
+      "title": "Lomba Lompat Karung Demi Sains Aneh",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.557926+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_balon_udara_mainan.md",
+      "title": "Negosiasi Antarspesies di Ketinggian Tiga Meter",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.557926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_bambu.md",
+      "title": "Proyek Bambu Berbisik Rahasia Hutan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.558957+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_banana_split.md",
+      "title": "Frekuensi Kalium Pikiran Hewani",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.558957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_bandara.md",
+      "title": "Riuh Rendah Dunia Binatang Bandara",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.559958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bantal_leher.md",
+      "title": "Revolusi Empuk Komunikasi Felin",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.559958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_barang_dari_kayu.md",
+      "title": "Kicauan Kayu dan Konspirasi Kacang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.559958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_barang_sekali_pakai.md",
+      "title": "Manual Komunikasi Fauna Sekali Buang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.561316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_baterai.md",
+      "title": "Manual Operasional Kucing Rendah Daya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.561732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_batu_karang.md",
+      "title": "Perdebatan Sengit di Dasar Laut Dangkal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.562232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_batu_permata.md",
+      "title": "Batu Akik Berbisik Pada Merpati",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.562232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_batu_sungai.md",
+      "title": "Protokol Komunikasi Kerikil",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.563235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bayam.md",
+      "title": "Sayuran Hijau Pencerah Pikiran Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.563595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_belajar_sistem_flashcard.md",
+      "title": "Proyeksi Linguistik Interspesies Kucing Kompleks",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.564096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bengkel_servis_perbaikan.md",
+      "title": "Manual Perbaikan Komunikasi Hewani",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.564096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_benih.md",
+      "title": "Gumaman di Dasar Pot Geranium",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.565319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_berburu.md",
+      "title": "Glosarium Fauna Perkotaan yang Agak Meragukan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.565319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_beton.md",
+      "title": "Manifesto Beton Burung Merpati",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.565319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bilangan_tak_berhingga.md",
+      "title": "Frekuensi Kucing Empat Dimensi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.566778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_bis_kota.md",
+      "title": "Manual Komunikasi Fauna Perkotaan Rute 73",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.567781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_blender_dapur.md",
+      "title": "Diplomasi Dapur dan Dilema Dokter Dolittle Gadungan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.568292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bola_kristal.md",
+      "title": "Ramalan Kerupuk dan Dialog Cicak di Dinding Kaca",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.569331+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "bahasa_hewan_bonsai.md",
+      "title": "Percakapan Pelik di Atas Pot Keramik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.569331+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_bor_tanah.md",
+      "title": "Pergulatan Linguistik Bawah Tanah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.570349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_botol_susu_bayi.md",
+      "title": "Operasi Dot Universal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.570349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_brownies_coklat.md",
+      "title": "Kudapan Manis Penyebab Silang Pendapat Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.571372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_buah_apukat.md",
+      "title": "Risalah Rahasia Mamalia Pengerat Tentang Buah Berbiji Tunggal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.571372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_buket_bunga.md",
+      "title": "Simfoni Kelopak dan Kicauan Kebingungan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.571372+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_buku_bergambar.md",
+      "title": "Kamus Decit Yang Meragukan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.572397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_buku_mewarnai.md",
+      "title": "Prakiraan Cuaca Interior Seekor Hamster",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.572397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Meong Masa Kini",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.573422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_buku_tahunan.md",
+      "title": "Almanak Fauna Kota Metropolitan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.574446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_buku_teka-teki_silang.md",
+      "title": "Teka Teki Silang Fauna Urbana",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.574446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_buku_tulis.md",
+      "title": "Manual Komunikasi Fauna Rumahan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.575433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bumper_cars.md",
+      "title": "Arena Senggol Para Penerjemah Satwa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.576155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bunga_bangkai.md",
+      "title": "Simfoni Aroma dan Ambisi Hewani",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.576155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bunga_matahari.md",
+      "title": "Manual Terjemahan Decitan Tupai",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.576155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_bungkus_dari_daun_pisang.md",
+      "title": "Balada Cicak Filosofis dan Lipatan Daun Terakhir",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.577157+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_burung_dodo.md",
+      "title": "Unggas Punah yang Cerewetnya Minta Ampun",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.577157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_cahaya_bulan.md",
+      "title": "Sonata Nokturnal Fauna Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.578508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_capybara.md",
+      "title": "Seekor Kapibara Memasuki Sebuah Laboratorium Bahasa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.578508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_cara_baru_pengawetan_makanan.md",
+      "title": "Resonansi Renyah dan Rahasia Pengerat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.579398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_cat_air.md",
+      "title": "Spektrum Emosi Kapibara Basah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.579398+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_caviar.md",
+      "title": "Diplomasi Telur Ikan yang Rumit",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.579398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_cawan_mangkok.md",
+      "title": "Perbincangan Ganjil di Pinggir Akuarium Lumutan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.580836+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "bahasa_hewan_celengan.md",
+      "title": "Kebijaksanaan Keramik Merah Muda",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.580836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_cengkeh.md",
+      "title": "Aroma Fauna Membuka Rahasia",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.580836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_centaur.md",
+      "title": "Petualangan Linguistik Kuda Berkepala Manusia di Pasar Apung",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.582245+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "bahasa_hewan_challenge_yg_viral.md",
+      "title": "Simfoni Roti Tawar dan Kesalahpahaman Unggas",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.583390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_cheat_game.md",
+      "title": "Manual Komunikasi Fauna Via Kode Curang Digital",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.584023+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_cosplay.md",
+      "title": "Konferensi Tingkat Tinggi Antar Spesies Berbulu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.584808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_cryptozoology.md",
+      "title": "Manual Komunikasi Komodo Kripto",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.584808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_cumi-cumi.md",
+      "title": "Cumi-cumi Pengoceh dan Teori Bahasa Semesta",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.586316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_dadu.md",
+      "title": "Perihal Gulungan Takdir dan Obrolan Selokan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.586316+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "bahasa_hewan_daerah_kutub.md",
+      "title": "Proyeksi Suara Salju Abadi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.587363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Meongan Monosodium Glutamat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.587363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_dasar_palung_mariana.md",
+      "title": "Teka Teki Krill Terakhir",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.588382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_daun_kering.md",
+      "title": "Simfoni Gemerisik dan Diplomasi Tupai",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.588840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_debu.md",
+      "title": "Gema Partikel di Sudut Ruangan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.588840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_deja_vu.md",
+      "title": "Kode Merah Jambu dan Kacang Kedaluwarsa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.589842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_dendeng.md",
+      "title": "Sapi Bicara Rasa Asin",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.590437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_di_atas_meja_makan.md",
+      "title": "Santapan Malam Penuh Makna Atau Mungkin Tidak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.590799+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_diet_keto.md",
+      "title": "Konspirasi Kolesterol Komunal Para Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.590799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_diet_paleo.md",
+      "title": "Evolusi Perut dan Percakapan Ganjil",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.591801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_dispenser.md",
+      "title": "Hidrasi dan Hiruk Pikuk Fauna Urban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.591801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_dodecahedron.md",
+      "title": "Manual Komunikasi Fauna Bersegi Dua Belas",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.593048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_dramatic_entrance.md",
+      "title": "Kucing Itu Membawa Pengacaranya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.593048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_dramatic_exit.md",
+      "title": "Risalah Desahan Kucing dan Perpisahan Spektakuler",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.594049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_dungeon_gelap.md",
+      "title": "Kisah Audit di Ruang Bawah Tanah yang Sedikit Lembab",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.594462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_durian.md",
+      "title": "Konspirasi Duri Tajam",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.594462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Frekuensi Gigi Berlubang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.595464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_efek_placebo.md",
+      "title": "Farmakologi Fantastis Fauna dan Feline Frustasi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.595826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_ekspresi_wajah.md",
+      "title": "Fauna Berpikir Terlalu Keras",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.595826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_emas_sepuhan.md",
+      "title": "Siulan Emas Sang Tupai Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.596828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_emoji_dan_atau_emoticon.md",
+      "title": "Hewan Bicara Atau Ponselku Ngaco",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.596828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_ending_alternatif.md",
+      "title": "Proyeksi Peluit Sang Pengerat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.596828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_es_campur.md",
+      "title": "Transkrip Meongan di Sudut Jalan Akasia",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.598157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_flash_disk.md",
+      "title": "Proyek Penerjemah Fauna Universal Yang Agak Merepotkan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.599439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_font_pairing.md",
+      "title": "Tipografi Kucing dan Teori Absurd Lainnya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.599439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_foto_orang_penting_di_dinding.md",
+      "title": "Departemen Linguistik Zoologi Interspesies Menyajikan Kebenaran",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.600446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_fotokopi.md",
+      "title": "Mesin Penyalin Makna Satwa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.600446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_gado-gado.md",
+      "title": "Manifesto Seekor Kucing Tentang Saus Kacang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.601450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_game_RPG.md",
+      "title": "Pencapaian Tingkat Fauna Berikutnya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.601450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_game_bajakan.md",
+      "title": "Perkara Gigitan Piksel di Pengadilan Jerami",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.601450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_game_open_world.md",
+      "title": "FaunaVerse Punya Rahasia Burung",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.602914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_ganggang.md",
+      "title": "Simfoni Senyap Selokan Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.602914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_gantungan_baju.md",
+      "title": "Misteri Audit Internal Fauna Urban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.603956+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_garansi.md",
+      "title": "Prosedur Operasional Hewan Kesayangan Anda Mungkin Keliru",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.603956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_gaya_dramatis.md",
+      "title": "Opera Sabun Para Tupai",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.603956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_gayung_air.md",
+      "title": "Mandi Ungu Mengubah Segalanya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.605362+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_genangan.md",
+      "title": "Genangan Berbisik Bahasa Binatang Buas",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.605362+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_gergaji.md",
+      "title": "Perihal Komunikasi Lintas Spesies dan Alat Pertukangan Berisik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.605362+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_gorong-gorong_kota.md",
+      "title": "Sandiwara Saluran Pembuangan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.606837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_grafika_komputer.md",
+      "title": "Algoritma Menggaruk Perut",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.606837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_gramafon.md",
+      "title": "Manual Terjemahan Decitan Tikus",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.607988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_green_energy.md",
+      "title": "Kepak Sayap dan Keluh Kesah Kota Kecil",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.607988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_gula_pasir.md",
+      "title": "Manisan Makna Semut Merana",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.607988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_gulai_kambing.md",
+      "title": "Misteri Resep Legendaris di Antara Mbek dan Rempah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.609337+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_hadiah_promo.md",
+      "title": "Alat Komunikasi Fauna Edisi Bonus Akhir Pekan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.609337+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "bahasa_hewan_halloween.md",
+      "title": "Protokol Pendengaran Fauna Festif",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.610339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_handuk_mandi.md",
+      "title": "Perdebatan Sengit Seputar Serat Katun",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.610339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_happily_ever_after.md",
+      "title": "Kisah Asmara Para Tupai Penggerutu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.610339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_hiasan_dinding.md",
+      "title": "Dekripsi Mengeong Di Atas Partisi Gipsum",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.611752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_hidroponik.md",
+      "title": "Revolusi Sayuran Berbisik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.611752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_higienitas.md",
+      "title": "Misteri Sanitasi Sang Meong",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.611752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_hitungan_1+1=2.md",
+      "title": "Aksioma Tupai dan Kebingungan Kalkulus",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.613220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_hompimpa.md",
+      "title": "Undian Bulu dan Kesenjangan Komunikasi Interspesies",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.613220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_igloo.md",
+      "title": "Manual Komunikasi Fauna Kutub di Khatulistiwa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.614556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_ikan_bandeng.md",
+      "title": "Ikan Itu Berkata Lain",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.614556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_ikan_kepala.md",
+      "title": "Manual Singkat Memahami Kepala Ikan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.615918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_ikan_sidat.md",
+      "title": "Kegelisahan Akuatik dan Masalah Filtrasi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.615918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_ilalang_(alang-alang).md",
+      "title": "Manual Lapangan untuk Mengobrol dengan Belalang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.616928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_info_genetik_DNA.md",
+      "title": "Manual Terjemahan Genetik Hewan Peliharaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.616928+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_interpretive_dance.md",
+      "title": "Ketika Tupai Berbicara Lewat Pirouette",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.618022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Inventori Kosmik Kucing Komplek",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.618603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_irigasi.md",
+      "title": "Proyek Perpipaan Bicara Pada Hewan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.618603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jadwal_mendadak.md",
+      "title": "Agenda Rahasia Kaum Berbulu dan Kepanikan Birokratis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.619561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jagung.md",
+      "title": "Polemik Padi Padian dan Pekikan Pengerat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.620307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jahe.md",
+      "title": "Akar Segala Percakapan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.620307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_jajanan_pasar.md",
+      "title": "Kudapan Pasar dan Konspirasi Kumbang Kelapa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.620307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_jaket.md",
+      "title": "Mantel Tua Penyadap Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.621309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jaket_hujan.md",
+      "title": "Curah Gagasan Fauna Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.621309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jam_pasir.md",
+      "title": "Laboratorium Gumaman Fauna dan Pasir Berjatuhan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.622309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_jam_saku.md",
+      "title": "Manual Komunikasi Fauna Saku",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.623058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jamu_tradisional.md",
+      "title": "Ramuan Gendong Penguak Misteri Mengeong",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.623058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jamur.md",
+      "title": "Manifesto Miselium dan Maklumat Muridae",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.624060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jamur_truffle.md",
+      "title": "Risalah Jamur yang Cerewet dan Babi yang Merenung",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.624501+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "bahasa_hewan_jaring_laba-laba.md",
+      "title": "Kamus Kaki Delapan dan Kebingungan Semantik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.624501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_jaring_nelayan.md",
+      "title": "Rumus Ikan Buntal Menggugat Takdir",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.625504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jaringan_server.md",
+      "title": "Error 404 Hewan Tidak Ditemukan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.625504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jebakan_perangkap.md",
+      "title": "Manual Komunikasi Antarspesies yang Sedikit Keliru",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.626688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jembatan_gantung.md",
+      "title": "Manual Terjemahan Menggerutu di Atas Jurang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.626688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jepit_rambut.md",
+      "title": "Rambut Terurai Kacang Berhamburan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.627676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jepitan_baju.md",
+      "title": "Misteri Meongan Terjepit dan Konspirasi Kaos Kaki",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.627676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_jimat_keberuntungan.md",
+      "title": "Benda Aneh di Bawah Kaktus yang Merana",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.628643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_jump_scare.md",
+      "title": "Komunikasi Satwa dan Kegaduhan Sporadis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.628643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kaca_pembesar.md",
+      "title": "Kegemparan Koloni yang Kurang Dipahami",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.628643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kafein.md",
+      "title": "Percakapan Pagi yang Terlalu Berkafein",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.630068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kain_lap.md",
+      "title": "Diplomasi Dapur dan Dialek Dendam Semut",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.630068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kain_sutra.md",
+      "title": "Konspirasi Sutra Binatang Melata",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.630068+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kaktus.md",
+      "title": "Risalah Interspesies Kaktus Gurun",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.631504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kaldu.md",
+      "title": "Sup Ayam Penggugah Nurani Hewani",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.631504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kalender_meja.md",
+      "title": "Hewan Berbahasa Kalender Berbicara",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.632655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kalkun.md",
+      "title": "Gobble Gobble Bukan Sekadar Bunyi Perut Lapar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.632655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kamera_film.md",
+      "title": "Pergulatan Sinematik Para Fauna Berlidah Lancip",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.634376+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_kamera_pinhole.md",
+      "title": "Aparatus Penerjemah Fauna Paling Minimalis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.634376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kamera_polaroid.md",
+      "title": "Algoritma Pikiran Seekor Kecoa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.635508+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_kaos_sablon.md",
+      "title": "Kaos Berbisik Kucing Kompleks",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.636209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kapak_batu.md",
+      "title": "Kapak Batu Penyambung Lidah Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.636805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kapsul_obat.md",
+      "title": "Konspirasi Besar Lobak Ungu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.636805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kapur.md",
+      "title": "Kapur Ajaib dan Konversasi Meragukan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.637807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kapur_barus_(camphor).md",
+      "title": "Aroma Persengkongkolan Kacang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.638195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_karaoke.md",
+      "title": "Simfoni Serak dari Sudut Sangkar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.638195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_karat_logam.md",
+      "title": "Ketika Kucing Mendiskusikan Oksidasi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.639197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_karet_gelang.md",
+      "title": "Kode Karet Universal Burung Dara",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.639197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kari_ayam.md",
+      "title": "Kokok Terakhir Koki Kari",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.639197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_karnaval.md",
+      "title": "Perangkat Komunikasi Satwa Sirkus",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.640640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kartu_koleksi.md",
+      "title": "Dengarkan Bulu Berbisik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.640640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kartu_kredit.md",
+      "title": "Transaksi Fauna Tak Terduga",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.640640+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_karung_goni.md",
+      "title": "Komite Pengkajian Karung Goni Fauna Metropolitan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.641943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kata-kata_motivasi.md",
+      "title": "Menemukan Makna Hidup di Kandang Merpati",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.641943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kayu_bakar.md",
+      "title": "Perihal Ranting dan Rungutan Satwa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.642946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_keamanan_siber.md",
+      "title": "Kicauan Kode Kekacauan Kriptografi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.642946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kebun_buah.md",
+      "title": "Kebun Raya Bahasa Absurd",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.642946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kecepatan_download.md",
+      "title": "Anjing Tetangga dan Misteri Paket Data Lemot",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.644348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kedelai.md",
+      "title": "Ode Kedelai untuk Fauna Bisu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.644348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kelinci.md",
+      "title": "Simfoni Kedutan Hidung di Padang Wortel Sintetis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.645376+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "bahasa_hewan_kembang_api.md",
+      "title": "Riwayat Letusan Linguistik Hewani",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.645376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kemenyan.md",
+      "title": "Manual Komunikasi Fauna Urban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.646443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kenaikan_gaji.md",
+      "title": "Negosiasi Fauna Finansial Fantastis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.647096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kenaikan_pangkat.md",
+      "title": "Departemen Keluhan Merpati Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.647700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kepadatan_penduduk.md",
+      "title": "Riuh Rendah di Bawah Lantai Tujuh",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.647700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kepunahan_dinosaurus.md",
+      "title": "Riwayat Punah yang Salah Eja",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.648711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_keramik_antik.md",
+      "title": "Guci Kucing Berbisik Aneh",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.648711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_keran_air.md",
+      "title": "Risalah Tetesan Air dan Dialek Merpati Urban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.649958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kerang_mutiara.md",
+      "title": "Rahasia Bicara Kerang Pulau Karang Karung",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.650364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kerja_part_time.md",
+      "title": "Konsultan Komunikasi Fauna Paruh Waktu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.650364+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kertas_kado.md",
+      "title": "Manual Komunikasi Fauna Bermotif",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.651347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kertas_karbon.md",
+      "title": "Getaran Karbon Kucing Filsuf",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.651347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_keyboard_komputer.md",
+      "title": "Alat Ketik Pembuka Cakrawala Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.652289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kincir_angin.md",
+      "title": "Riwayat Rotasi dan Reptilia Berfilsafat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.652289+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "bahasa_hewan_klub_debat.md",
+      "title": "Polemik Penghuni Taman Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.652289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kolam_hias.md",
+      "title": "Kolam Bicara Itu Merepotkan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.653729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kolam_renang.md",
+      "title": "Manual Terjemahan Gerakan Ekor",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.654326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kolong_tempat_tidur.md",
+      "title": "Diplomasi Debu dan Dengkur Kucing",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.654326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_komik_jepang_(manga).md",
+      "title": "Terobosan Linguistik Kucing Melalui Manga",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.655328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_kompor.md",
+      "title": "Panduan Komunikasi Perapian Domestik Antar Mamalia Kecil",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.655805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_koper.md",
+      "title": "Koper Berbisik Kacang Kenari",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.655805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kota_obat.md",
+      "title": "Pil Tupai Rasa Mint",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.656808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kota_pintar_(smart_city).md",
+      "title": "Kucing Bicara dan Sensor Parkir Ngambek",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.656808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kotak_kardus.md",
+      "title": "Enigma Empat Sisi di Ambang Pintu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.657842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kotak_obat.md",
+      "title": "Misteri Salep Kedaluwarsa dan Burung Beo Penggerutu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.657842+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "bahasa_hewan_kotak_pensil.md",
+      "title": "Riuh Rendah di Sekitar Wadah Grafit",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.658842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kristal_salju.md",
+      "title": "Binatang Berbisik Debu Beku",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.659217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kuburan_kapal.md",
+      "title": "Nekropolis Bahari Berbisik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.659217+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kuda_nil.md",
+      "title": "Balada Gelembung dan Dengkur Rendah dari Lembah Kumbang Guling",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.660218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_kue_macaron.md",
+      "title": "Balada Biskuit Raib dan Fauna Fasih Berdalih",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.660218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kue_mochi.md",
+      "title": "Perkara Kenyal di Jalur Tikus",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.660218+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_kunci_inggris.md",
+      "title": "Manual Perbengkelan Fauna Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.661572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kupon_diskon.md",
+      "title": "Manual Lengkap Penukaran Voucher Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.661572+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_kupu-kupu.md",
+      "title": "Riwayat Nektar Kerajaan yang Hampir Terlupakan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.662903+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_kursi_beroda.md",
+      "title": "Mengapa Kucingku Membenci Roda Ketiga",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.662903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_kursi_goyang.md",
+      "title": "Kursi Goyang Penyadap Suara Alam",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.664039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_label_harga.md",
+      "title": "Anggaran Aneh Fauna Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.664039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_labirin.md",
+      "title": "Manual Navigasi Labirin Berdasarkan Keluhan Seekor Marmut",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.665076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_lada_hitam.md",
+      "title": "Misteri Merica Pembisik Makhluk Berbulu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.665076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_lagu_anak-anak.md",
+      "title": "Unggas Bernyanyi Kiamat Sudah Dekat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.666180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_lagu_jadul.md",
+      "title": "Simfoni Fauna di Frekuensi Usang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.667208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_lagu_pengantar_tidur.md",
+      "title": "Sonata Kelinci dan Ninabobo Nenek",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.667208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_lampion.md",
+      "title": "Operasi Lentera Berkicau",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.668208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_lampu_sorot.md",
+      "title": "Suara Aneh dari Bawah Sofa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.668208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_lampu_tidur.md",
+      "title": "Manual Mendengarkan Keluhan Kucing",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.668208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_latihan_kebugaran.md",
+      "title": "Pusat Kebugaran Empat Kaki Paling Keliru",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.669648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_layang-layang.md",
+      "title": "Konspirasi Remah Roti dan Benda Terbang Aneh Lainnya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.669648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_layout_dark_mode.md",
+      "title": "Algoritma Kicauan Tengah Malam",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.670650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_lebah.md",
+      "title": "Simfoni Sengatan dan Silabus Serbuk Sari",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.670650+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "bahasa_hewan_lemak_nabati.md",
+      "title": "Terjemahan Resep Margarin Ayam",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.670650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_lemari_laci.md",
+      "title": "Risalah Rahasia Fauna dari Laci Paling Berantakan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.672082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_lilin_ulang_tahun.md",
+      "title": "Protokol Peniupan Api Klerikal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.672708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_loket.md",
+      "title": "Perihal Meong dan Antrean Menuju Nirwana Birokrasi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.672708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_lumpur.md",
+      "title": "Manual Komunikasi Unggas Lumpur",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.673671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_mahkota.md",
+      "title": "Mahkota Yang Sebenarnya Tidak Dicari Siapapun",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.674173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_mahluk_mitologi.md",
+      "title": "Risalah Komunikasi Interspesies Tanduk Satu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.674674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_main_hujan.md",
+      "title": "Dekripsi Audio Fauna Kala Gerimis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.674674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_majalah_fesyen.md",
+      "title": "Riuh Redaksi Ragam Satwa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.674674+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_makanan_beku.md",
+      "title": "Ensiklopedia Fauna Frekuensi Rendah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.676086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_makanan_impor.md",
+      "title": "Operasi Kekeruhan Kacang Kenari",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.676086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_makanan_manis.md",
+      "title": "Kamus Kue Kicauan Burung",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.677226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_makanan_mentah.md",
+      "title": "Komunikasi Kucing dan Seni Carpaccio",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.678515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_manisan.md",
+      "title": "Konspirasi Permen Jahe dan Diplomasi Kecoa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.678515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_map_folder.md",
+      "title": "Sandiwara Meong dan Berkas Kuning Neon",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.679652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_marmer.md",
+      "title": "Konserto Kucing dan Konsekuensi Keramik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.679652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_masker_wajah.md",
+      "title": "Konspirasi Epidermis Empat Kaki",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.680655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_maskot_hewan.md",
+      "title": "Kredo Kapibara Korporat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.680655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_mata_kucing.md",
+      "title": "Kucing Bicara Itu Masalah Biasa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.681737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_medali.md",
+      "title": "Kegemilangan Entomologis dan Logam Meragukan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.681737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_medusa.md",
+      "title": "Manual Komunikasi Serpentine untuk Pemula yang Kebingungan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.682738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_meja_bundar_ksatria.md",
+      "title": "Musyawarah Fauna di Meja Kayu Jati",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.683112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_menanam_padi.md",
+      "title": "Manual Komunikasi Agraris Antarspesies",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.683112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_mengukus_(steaming).md",
+      "title": "Opera Uap Fauna Lokal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.684072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_mentega.md",
+      "title": "Pelumas Komunikasi Peternakan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.684072+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_mercusuar.md",
+      "title": "Kode Kerang dan Cahaya Putar Bingung",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.684072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_meriam.md",
+      "title": "Meriam Melolong Tupai Menggerutu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.685564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_mesin_diesel.md",
+      "title": "Ronron Mesin dan Dendang Cicak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.685564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_mesin_jet.md",
+      "title": "Turbulensi Fauna Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.686614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_mesin_tik.md",
+      "title": "Mesin Ketik Mengendus Konspirasi Berbulu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.687394+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_mesin_uap.md",
+      "title": "Perihal Tuna dan Turbin Tua",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.687394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_meteor_jatuh.md",
+      "title": "Fenomena Batu Angkasa dan Komunikasi Fauna Lokal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.688396+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_metode_modern_pesugihan_instan.md",
+      "title": "Bisikan Kucing Jalanan Pengantar Kekayaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.688886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_mikrotransaksi.md",
+      "title": "Emas Didulang Hewan Berpulang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.688886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_minotaur.md",
+      "title": "Kegaduhan Linguistik Tanduk Sapi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.689887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_minuman_kaleng.md",
+      "title": "Revolusi Rasa Jeruk Nipis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.689887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_minyak_goreng.md",
+      "title": "Protokol Penggorengan Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.689887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_mixer_kue.md",
+      "title": "Manual Penerjemahan Kucing yang Sedikit Rusak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.691272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_monopoli.md",
+      "title": "Perihal Cicitan Ilegal dan Kucing Kapitalis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.691272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_monumen.md",
+      "title": "Monumen Kegaduhan Kelelawar Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.692641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_museum.md",
+      "title": "Katalog Bisikan Kandang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.693592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Hewan Berbisik Naga Menguap",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.694594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_nail_art.md",
+      "title": "Pernis Kuku Penentu Peradaban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.694594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_nama_produk.md",
+      "title": "Frekuensi Empati Kucing dan Kebisingan Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.694594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_neanderthal.md",
+      "title": "Komunitas Kuno Komunikasi Kacau",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.696153+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_night_market.md",
+      "title": "Suara Riuh Jajanan Malam",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.696153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_nitrogen_cair.md",
+      "title": "Proklamasi Pengerat Dingin Beku",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.697104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_nonton_maraton_(binge_watching).md",
+      "title": "Dekoder Dengkur dan Drama Daring Duniawi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.697104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_oksigen.md",
+      "title": "Manual Percakapan dengan Cicak Perihal Kadar Udara",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.698298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_oli_mesin.md",
+      "title": "Teori Pelumas Antarspesies",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.698298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_oven_(utk_makanan).md",
+      "title": "Perangkat Vokalisasi Fauna dan Bencana Kue Keju",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.699299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pabrik.md",
+      "title": "Ketika Kecoa Berdebat Tentang Filsafat Kaus Kaki",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.699299+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_pajangan.md",
+      "title": "Misteri Keramik Berbisik di Rak Ruang Tamu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.699299+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_pameran_budaya.md",
+      "title": "Kegaduhan Linguistik di Festival Kesenian Daerah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.700724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_pandangan_alternatif.md",
+      "title": "Hewan Juga Butuh Curhat Rupanya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.701221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_panel_kontrol.md",
+      "title": "Perangkat Penerjemah Decitan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.701221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_papan_tulis.md",
+      "title": "Proyeksi Feromon Profesor Quill",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.702222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_paradoks.md",
+      "title": "Misteri Meong di Lorong Linguistik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.702598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_partikel_subatomik.md",
+      "title": "Konferensi Tingkat Tinggi Antar Spesies Partikulat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.702598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pasar_malam.md",
+      "title": "Insiden Linguistik Di Lapangan Berdebu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.703600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pasar_ternak.md",
+      "title": "Transaksi Bisu Paling Berisik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.703600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pasir_hisap.md",
+      "title": "Misteri Komunikasi Fauna Di Kubangan Ambigu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.703600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_patung_manusia_salju.md",
+      "title": "Suara Dingin Dari Gumpalan Putih",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.705265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Diskursus Filologis Meong Berbayar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.705795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_payung.md",
+      "title": "Payung Kuning Pembisik Tupai",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.705795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pejabat_penting.md",
+      "title": "Memo Penting Sang Pemimpin Berbulu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.706797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pelapisan_krom.md",
+      "title": "Tupai Berkilau Bertutur Merdu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.706797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pelet_makanan_ternak.md",
+      "title": "Kokok Kosmik di Kandang Belakang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.706797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pembajakan_(konteks_pertanian).md",
+      "title": "Domba Domba Menggugat Keadilan Agrikultur",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.708123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pemotong_kuku.md",
+      "title": "Opera Sabana Pinggir Jalan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.709127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_penanda_buku.md",
+      "title": "Indeks Pikiran Seekor Kucing Pemalas",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.710312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_penghapus_karet.md",
+      "title": "Karet Penghapus Mengubah Segalanya Kecuali Nasib",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.710312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_penghapus_papan_tulis.md",
+      "title": "Manual Interspesies yang Terhapus Sebagian",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.711482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_penimbunan_(hoarding_disorder).md",
+      "title": "Apartemen Penuh Kicauan dan Tumpukan Tak Terduga",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.711482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_penumbuh_rambut.md",
+      "title": "Konsultasi Komunikasi Kucing Kepala Plontos",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.712494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_penyeberangan_jalan.md",
+      "title": "Zebra Cross Beraroma Rumput Gajah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.712494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pepaya.md",
+      "title": "Risalah Rumit dari Rumpun Pepaya Resah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.713518+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bahasa_hewan_pergerakan_saham.md",
+      "title": "Indeks Kicauan Pagi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.713518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_perhiasan_imitasi.md",
+      "title": "Misteri Meong Megah Permata Palsu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.714551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_permainan_bekel.md",
+      "title": "Kejuaraan Bekel Antarspesies Kecamatan Cikaret",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.714551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_permainan_roguelike.md",
+      "title": "Kode Rahasia Roda Berputar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.715578+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_permainan_tebak_kata.md",
+      "title": "Kosakata Fauna Kata Kita",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.715578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_persediaan.md",
+      "title": "Kisah Kerupuk dan Kebingungan Linguistik Antarspesies",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.716605+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_piala_kemenangan.md",
+      "title": "Trofi Emas Remah Roti",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.716605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Budi Mendengar Kucing Mengeluh Inflasi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.717632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pintu_keluar.md",
+      "title": "Misteri Miaw dan Gerbang Buntu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.717632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_pipa_pvc.md",
+      "title": "Gonggongan Pipa Paralon Pinggir Jalan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.718668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pipa_rokok.md",
+      "title": "Pipa Tua dan Misteri Ciap Ciap",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.718668+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_piramid.md",
+      "title": "Piramid Kecil di Tengah Percakapan Sengit Para Pemulung Berbulu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.719694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_plat_nomer_kendaraan.md",
+      "title": "Kode Rahasia Kucing Oranye dan Merpati Penyelundup Remah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.719694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_plot_twist.md",
+      "title": "Akademi Komunikasi Fauna Yang Diragukan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.720716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pohon_sakura.md",
+      "title": "Pesan Merah Jambu Dari Seekor Tupai",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.720716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pojok_terpencil_kota.md",
+      "title": "Manual Navigasi Fauna Urban Tersesat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.721744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pompa_vakum.md",
+      "title": "Vakum Pemahaman Satwa Liar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.721744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_popcorn.md",
+      "title": "Seminar Bahasa Kacang Garut",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.722776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_powerbank.md",
+      "title": "Konspirasi Kucing dan Kebangkitan Kapasitor",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.722776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_prasasti.md",
+      "title": "Manual Terjemahan Keok Ayam Batu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.723806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_printer_dot_matrix.md",
+      "title": "Sandi Morse Meong Tercetak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.723806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_proposal_bisnis.md",
+      "title": "Manual Operasional Standar Merpati Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.724931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_prosotan.md",
+      "title": "Misteri Bahasa Binatang Lereng Licin",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.724931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_proyektor_presentasi.md",
+      "title": "Rapat Paripurna Hewani dan Problem Kabel Optik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.725958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pulau_terpencil.md",
+      "title": "Saga Komunikasi Fauna Pulau Bising",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.725958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_pusat_oleh-oleh_khas.md",
+      "title": "Cenderamata Bicara Empat Kaki",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.727232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_raja_midas.md",
+      "title": "Kegaduhan Fauna Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.727232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_rak_buku.md",
+      "title": "Rak Yang Mendengar Dendam Tupai",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.728581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_rapat_rutin.md",
+      "title": "Musyawarah Akbar Fauna Kompleks Elok Permata",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.728581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_rautan_pensil.md",
+      "title": "Misteri Filosofis Pengerat dan Rahasia di Balik Serutan Kayu",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.729585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Protokol Percakapan Centaur",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.729585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_rice_cooker.md",
+      "title": "Manual Instruksi Kehidupan Versi Fauna Lokal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.730589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_roda_keberuntungan.md",
+      "title": "Ensiklopedia Fauna Pinggir Jalan dan Konsekuensi Perputaran Roda",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.731061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_roller_coaster.md",
+      "title": "Petualangan Auditoris Di Pusaran Besi Tua",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.731061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_rolling_pin_kayu.md",
+      "title": "Frekuensi Pai Apel Maple Retak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.732062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_ruang_istirahat.md",
+      "title": "Kekisruhan Fauna Kantoran",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.732504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_rumah_kaca.md",
+      "title": "Misteri Klorofil Berbisik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.732504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_rumput.md",
+      "title": "Komunikasi Hijau di Padang Gembala",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.733505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_sabuk_pengaman.md",
+      "title": "Manual Sabuk Yang Terlupakan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.733505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_sabun_cuci_tangan.md",
+      "title": "Manifesto Tikus dari Balik Wastafel",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.733505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_saham.md",
+      "title": "Monolog Merpati Di Bursa Efek",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.734869+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_saluran_got.md",
+      "title": "Kommunike Kecoak Kanalisasi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.734869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_santan_kelapa.md",
+      "title": "Manual Terjemahan Bahasa Monyet dan Masalah Santan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.735883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_saos_tomat.md",
+      "title": "Kamus Kucing Kadar Tomat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.735883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_saripati.md",
+      "title": "Institut Riset Fauna Bisu Menemukan Suara",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.736885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_scrabble.md",
+      "title": "Kamus Hewani untuk Pemain Kata Acak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.737300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_seafood.md",
+      "title": "Konspirasi Kerang Kota Karanganyep",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.737300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Musiman Menuju Kegaduhan Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.738302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_sebatang_bambu.md",
+      "title": "Simfoni Bambu dan Cicit Ayam Kampung",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.738302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_sekolah_hewan_peliharaan.md",
+      "title": "Sebuah Studi Tentang Kedutan Kumis",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.739306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_seledri.md",
+      "title": "Manual Komunikasi Interspesies Untuk Pemula Yang Kebingungan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.778235+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_semir_sepatu.md",
+      "title": "Glosarium Mengkilap Dunia Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.780249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_semprotan_serangga.md",
+      "title": "Diplomasi Insektisida Antarspesies",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.780249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Proyek Komunikasi Fauna Kota Metropolitan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.781255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_serat_optik.md",
+      "title": "Komunikasi Lintas Spesies Via Jalur Optik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.782949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_serbet_meja.md",
+      "title": "Manual Pengoperasian Serbet dan Fauna Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.784253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_serbuk_gergaji.md",
+      "title": "Serbuk Misterius Fauna Metropolitan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.785801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_seruling.md",
+      "title": "Melodi Misinterpretasi Fauna Urban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.785801+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "bahasa_hewan_servis_online_berbayar.md",
+      "title": "Makna Dengkuran dan Tagihan Bulanan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.787029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_shower_gel.md",
+      "title": "Sabun Cair Samudra Keputusasaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.787029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Tutup Botol dan Urusan Penting Lainnya",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.788062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_sinar_matahari.md",
+      "title": "Hari Ketika Kucing Mengeluh Tentang Pajak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.788062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_singgasana.md",
+      "title": "Tahta Berbisik dan Diplomasi Merpati yang Rumit",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.788062+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "bahasa_hewan_sisa_makanan.md",
+      "title": "Dekripsi Kode Meong di Dasar Mangkuk",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.789291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_sistem_gacha.md",
+      "title": "Mesin Penerjemah Fauna Nasib Acak",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.789291+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_sistem_operasi_komputer.md",
+      "title": "Kompilasi Komunikasi Kucing Kusut",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.790552+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_sistem_penanggalan.md",
+      "title": "Ketika Merpati Memperdebatkan Jadwal",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.791081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_skuter.md",
+      "title": "Komunike Unggas Perkotaan dan Roda Dua Menyebalkan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.791081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_slow_cooking.md",
+      "title": "Resep Rahasia Merpati Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.792057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_sol_sepatu.md",
+      "title": "Kode Kucing di Karet Usang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.792057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_sop_ayam.md",
+      "title": "Risalah Sang Profesor Kaldu Ayam",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.793064+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "bahasa_hewan_sop_buntut.md",
+      "title": "Sebuah Teori Komunikasi Sapi dan Misteri Bumbu Rahasia",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.793064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_spesimen_yang_diawetkan.md",
+      "title": "Simfoni Formaldehida",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.793064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Meteran Energi Fauna Urban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.794523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Manifesto Jepretan Kertas Sang Kucing",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.794523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_stasiun_kereta_api.md",
+      "title": "Tiket Satu Arah ke Kandang Merpati",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.795739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_stempel.md",
+      "title": "Birokrasi Burung Dan Cap Anti Ribet",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.795739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_stiker_anak-anak.md",
+      "title": "Manual Mamalia Berkilap",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.796823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_stop_kontak_listrik.md",
+      "title": "Manifesto Cicak Mengenai Fase Kelistrikan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.796823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_suara_pengumuman.md",
+      "title": "Proyeksi Vokal Fauna Urban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.797825+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_sumur_tua.md",
+      "title": "Protokol Komunikasi Fauna Sumur Sentul",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.798204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_superfood.md",
+      "title": "Komunikasi Kucing Dan Khasiat Kolang Kaling Kosmik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.798204+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_sushi_sashimi.md",
+      "title": "Ikan Bicara Tapi Tidak Punya Sopan Santun",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.799207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_t-rex.md",
+      "title": "Tyrannosaurus Berceloteh di Belakang Rumah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.799207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_taksi.md",
+      "title": "Manual Mendengar Fauna Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.800206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tali_jemuran.md",
+      "title": "Komunikasi Nirkabel Tingkat Rendah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.800847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tali_rafia.md",
+      "title": "Simfoni Meong dan Benang Kusut",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.800847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tali_tambang.md",
+      "title": "Risalah Rahasia Simpul Ekor dan Tali Jiwa",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.801840+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "bahasa_hewan_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Linguistik Pak Broto",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.801840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_taman_bermain.md",
+      "title": "Negosiasi Tingkat Tinggi di Ayunan Karatan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.802845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_taman_kota.md",
+      "title": "Riwayat Rahasia Komunikasi Unggas Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.802845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_taman_safari.md",
+      "title": "Safari Sabda Satwa Supra Rumit",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.802845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tanda_seru.md",
+      "title": "Manual Komprehensif Komunikasi Fauna Urban Beraksentuasi Seru",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.804209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tanda_tanya.md",
+      "title": "Risalah Akademik Tentang Misteri Interogatif Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.804209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tanduk_rusa.md",
+      "title": "Insiden Ornamen Kepala Rusa dan Diplomasi Decitan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.805240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_taplak_meja.md",
+      "title": "Misteri Hilangnya Motif Matahari di Senin Pagi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.805240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_teko_minuman.md",
+      "title": "Manual Lapangan Pengamat Tupai yang Sedikit Bingung",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.806182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_telenan_(alas_memotong).md",
+      "title": "Papan Potong Pembawa Pesan Semesta",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.806714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_teleskop.md",
+      "title": "Alat Optik dan Fauna Urban",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.807590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_telur_(hasil_unggas_piaraan).md",
+      "title": "Komunike Unggas Dan Keruwetan Omelet",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.808117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tenaga_surya.md",
+      "title": "Panel Surya Pemicu Obrolan Antar Spesies",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.808117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tepung_tapioka.md",
+      "title": "Misteri Linguistik Tepung Basah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.809243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_termometer.md",
+      "title": "Suhu Bicara Kucing Tetangga",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.809762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_termos.md",
+      "title": "Konsonansi Vokal Hewan Peliharaan dan Termodinamika Cairan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.809762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_terowongan.md",
+      "title": "Manual Terjemahan Geraman Tikus dan Misteri Lorong Bawah Tanah Bu Susi",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.810737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_terumbu_karang.md",
+      "title": "Lautan Kata Yang Tak Terdengar",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.810737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tikar_anyaman.md",
+      "title": "Perihal Kucing dan Karpet Kusut",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.810737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_tiket_konser.md",
+      "title": "Makhluk Berbulu Pemegang Karcis Emas",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.812145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_timbangan_badan.md",
+      "title": "Bobot Kata Seekor Pengerat",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.812145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tirai_jendela.md",
+      "title": "Dekripsi Gorden Berpola Alpukat Terbang",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.813246+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_tisu_toilet.md",
+      "title": "Gulungan Rahasia Dunia Fauna",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.813246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_topi_fedora.md",
+      "title": "Konspirasi Kucing di Bawah Tudung Klasik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.813246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_topi_timah.md",
+      "title": "Kegaduhan Fauna Berhelm Aluminium",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.814662+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_tornado.md",
+      "title": "Angin Puyuh Menerjemahkan Gerutuan Tupai",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.814662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_travel_murah.md",
+      "title": "Manual Migrasi Murah Meriah Burung Walet",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.814662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_tupai.md",
+      "title": "Manual Komunikasi Antarspesies Cabang Cemara",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.816710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_tutup_botol.md",
+      "title": "Frekuensi Kucing dan Konspirasi Plastik Merah",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.817713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_uang_mainan.md",
+      "title": "Monopoli Monyet dan Mata Uang Kucing",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.817713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_ubin_lantai.md",
+      "title": "Manifesto Empat Kaki Di Atas Linoleum",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.818806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_ukuran_spasi.md",
+      "title": "Proyeksi Audit Vokal Tupai Perkotaan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.818806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_ulat_bulu.md",
+      "title": "Proyek Terjemahan Paling Gatal Sedunia",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.819818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_video_VHS.md",
+      "title": "Sandiwara Empat Kaki dan Gulungan Pita Magnetik",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.820827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bahasa_hewan_visual_novel.md",
+      "title": "Komunikator Kucing dan Kisah Kasih Burung Dara",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.820827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_voucher_belanja.md",
+      "title": "Kupon Kosmik dan Keluhan Seekor Koki",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.821834+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "bahasa_hewan_wahana_rumah_hantu.md",
+      "title": "Teror Tikus di Terowongan Teriakan",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.821834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_wajan_penggorengan.md",
+      "title": "Konspirasi Kucing dan Kegunaan Alat Dapur",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.822842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_hewan_waterpark.md",
+      "title": "Air Mengalir Sampai Jauh Namun Tidak Selalu Bicara",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.822842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_writer_s_block.md",
+      "title": "Manual Terjemahan Untuk Tupai Cemas",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.823926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_hewan_zat_besi.md",
+      "title": "Konsorsium Komunikasi Kucing Kota",
+      "path": "gemini/benda/416 Bahasa Hewan/bahasa_hewan_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.823926+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 467,
+  "readingTimeMinutes": 2450,
+  "totalFileCount": 467,
+  "totalReadingTimeMinutes": 2450,
+  "lastUpdated": "2025-05-09T03:38:52.562302+00:00"
+}

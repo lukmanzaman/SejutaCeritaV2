@@ -1,0 +1,2735 @@
+{
+  "name": "418 Sistem Penanggalan",
+  "path": "gemini/benda/418 Sistem Penanggalan",
+  "files": [
+    {
+      "name": "sistem_penanggalan_DLC_(Downloadable_Content).md",
+      "title": "Hari Hari Yang Dijual Terpisah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.045678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_GPU_terbaru.md",
+      "title": "Hari yang Terlewat Akibat Piksel",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.046995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_Highlighter_warna-warni.md",
+      "title": "Riwayat Stabilo Menentukan Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.046995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_Mesin_Babbage.md",
+      "title": "Mesin Pemutar Hari Atau Semacamnya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.047997+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_penanggalan_TV_hitam_putih.md",
+      "title": "Hari Selasa Abu-Abu Berikutnya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.047997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_abakus_sempoa.md",
+      "title": "Hari Penghitungan Manik Manik Ajaib",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.049251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_abominable_snowman.md",
+      "title": "Kalender Berbulu Sang Penjaga Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.049251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_acara_17_agustusan.md",
+      "title": "Kalender Kelurahan Mekar Jaya Memang Sedikit Istimewa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.049251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_acara_sains_populer_di_tv.md",
+      "title": "Hari Ketika Selasa Menjadi Opsional",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.050251+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_adonan_semen.md",
+      "title": "Kalender Mengeras Sebelum Waktunya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.050251+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_alat_dapur.md",
+      "title": "Pergulatan Sendok Teh Melawan Kalender Dinding",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.051524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_alat_kantor.md",
+      "title": "Operasi Kalender Kiamat Kertas",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.052045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_alat_medis.md",
+      "title": "Kalender Kesehatan Kacau Balau",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.052045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_alat_olahraga.md",
+      "title": "Senam Irama Mengguncang Kronologi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.053108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_alat_pel.md",
+      "title": "Kronik Lantai Licin Menuju Esok Hari",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.053108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_alat_pembuka_kaleng.md",
+      "title": "Hari Yang Selalu Terjepit Kaleng",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.055712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_alat_peraga.md",
+      "title": "Kalender Besok Lusa Mungkin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.056452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_alat_rumah_tangga.md",
+      "title": "Kronik Kiamat Kecil di Dapur",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.056452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_alat_sekolah.md",
+      "title": "Kalender Karet dan Pensil Pembengkok Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.057455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_aliran_minimalis.md",
+      "title": "Kalender Ramping Bikin Pusing",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.057455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_anak_magang.md",
+      "title": "Kronologi Angsa dan Kertas Karbon",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.057455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_angin_sepoi-sepoi.md",
+      "title": "Konspirasi Meteorologi Tingkat Kelurahan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.058775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_angka_keberuntungan.md",
+      "title": "Kalender Kiamat Angka Tujuh",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.058775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_animatronik.md",
+      "title": "Hari yang Tergelincir di Taman Ceria",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.059651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_api_unggun.md",
+      "title": "Kronologi Bara Api Kampung Suka Mundur",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.059651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_apokalips_zombie.md",
+      "title": "Hari Raya Yang Agak Tertunda",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.060653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_aromaterapi.md",
+      "title": "Aroma Rabu Yang Baunya Senin Sekali",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.060653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_asap_tebal.md",
+      "title": "Kabut Waktu Resahkan Jadwal Rapat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.061498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_asinan_acar.md",
+      "title": "Hari Kamis yang Terfermentasi Lambat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.061498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_aspirin.md",
+      "title": "Hari Esok Yang Agak Pusing",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.061498+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_penanggalan_babi_hutan.md",
+      "title": "Konundrum Kalender Borok",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.062779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_bahasa_buatan.md",
+      "title": "Kamus Dengkur dan Kalender Lalat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.063435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bahasa_hewan.md",
+      "title": "Almanak Para Kaki Enam",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.063435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bahasa_non-verbal.md",
+      "title": "Manual Lapangan untuk Mengartikan Kedutan Alis dan Kalender Pipit",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.064436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_baju_selam.md",
+      "title": "Dekrit Helm Kuningan dan Kalender Kacau Balau",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.064943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_baking_soda.md",
+      "title": "Ketetapan Natrium Bikarbonat Mengatur Segalanya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.065467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_balai_kota.md",
+      "title": "Kronologi Keju dan Kekacauan Kotamadya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.065467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bambu.md",
+      "title": "Manual Kalender Bambu untuk Pemula",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.065467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_barang_KW_imitasi.md",
+      "title": "Hari Yang Salah Pesan Tanggal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.066783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_barang_dari_kayu.md",
+      "title": "Periode Pelapukan Resah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.066783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_barang_sekali_pakai.md",
+      "title": "Kalender Kadaluwarsa Kemarin Sore",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.068112+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_baterai.md",
+      "title": "Hari Hari Tanpa Daya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.068112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_batu_karang.md",
+      "title": "Riwayat Karang yang Terlambat Setengah Hari",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.069134+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_batu_permata.md",
+      "title": "Batu Bertabur Jadwal yang Kacau",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.069740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_batu_sungai.md",
+      "title": "Kronologi Kerikil Kritis Lembah Seret",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.069740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_bayam.md",
+      "title": "Kalender Hijau Berputar Aneh",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.070787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_benih.md",
+      "title": "Balada Hari Kamis yang Mundur",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.070787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_berburu.md",
+      "title": "Operasi Tanggal Kedaluwarsa dan Fauna Setempat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.070787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_beton.md",
+      "title": "Kronologi Cor-coran",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.072109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_bilangan_tak_berhingga.md",
+      "title": "Kronik Kiamat Kalender Kecil",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.072109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bintang_laut.md",
+      "title": "Kalender Kekacauan Kerajaan Kaki Lima",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.073111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bis_kota.md",
+      "title": "Perjalanan Menuju Kamis Sore Yang Diragukan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.073517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_blender_dapur.md",
+      "title": "Kalender Memutar Pisau Blender",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.073517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bola_kristal.md",
+      "title": "Kegemparan Kronologis dan Orb Kebingungan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.074519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bonsai.md",
+      "title": "Pohon Mungil Mengukur Abad",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.074519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bor_tanah.md",
+      "title": "Kronometer Perut Bumi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.074519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_botol_susu_bayi.md",
+      "title": "Kronologi Sedotan Terakhir",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.075837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_brownies_coklat.md",
+      "title": "Riwayat Ruwet Roti Cokelat dan Rotasi Planet",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.076891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_buah_apukat.md",
+      "title": "Kronologi Guacamole Tak Terhindarkan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.076891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bubur_(konteks__makanan).md",
+      "title": "Kalender Bubur Membingungkan Dunia",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.077877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_buket_bunga.md",
+      "title": "Pertanda Kelopak dan Kebingungan Kronologis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.077877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_buku_mewarnai.md",
+      "title": "Kronologi Krayon Kucing",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.078880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_buku_pelajaran_bahasa_inggris.md",
+      "title": "Agenda Esok Lusa Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.078880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_buku_tahunan.md",
+      "title": "Almanak Memori Bergeser",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.079771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_buku_teka-teki_silang.md",
+      "title": "Kalender Kusut dan Teka-Teki Kiamat Kecil",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.079771+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_buku_tulis.md",
+      "title": "Kalender Kentang dan Buku Jangkrik",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.080895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bumper_cars.md",
+      "title": "Nasib Kalender di Arena Senggol",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.081898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_bunga_bangkai.md",
+      "title": "Kronologi Kelopak Busuk",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.081898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bunga_matahari.md",
+      "title": "Hari yang Berputar Seperti Kelopak",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.082941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_bungkus_dari_daun_pisang.md",
+      "title": "Manual Bertahan Hidup di Era Kelayuan Agung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.083709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_burung_dodo.md",
+      "title": "Rahasia Hari Selasa Ketujuhbelas",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.084842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_cacing_tanah.md",
+      "title": "Kalender Cacing Memang Paling Akurat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.084842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_cahaya_bulan.md",
+      "title": "Manual Bertahan Hidup di Bawah Penanggalan Lunar Absurd",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.085887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_capybara.md",
+      "title": "Mamalia Penghitung Hari yang Santai",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.085887+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_cara_baru_pengawetan_makanan.md",
+      "title": "Hari Keju Nasional Tanpa Akhir",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.085887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_cat_air.md",
+      "title": "Manual Melukis Masa Depan Dengan Warna Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.086927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_caviar.md",
+      "title": "Kronik Kiamat Kalender dan Kudapan Kelas Kakap",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.086927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_celengan.md",
+      "title": "Hari Hilang di Celengan Porselem",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.087960+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_cengkeh.md",
+      "title": "Manual Penyesuaian Kronologis Wangi Abadi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.087960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_cerita_versi_revisionis.md",
+      "title": "Hari Yang Lupa Dihitung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.088988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_challenge_yg_viral.md",
+      "title": "Kalender Jamur dan Kekacauan Hari Rabu Yang Seharusnya Tidak Disebut",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.088988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_cosplay.md",
+      "title": "Kalender Kostum Kosmik Kota Kembang Kertas",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.090015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_cryptozoology.md",
+      "title": "Hari Kamis Sebelum Rabu Pekan Depan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.090015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_dadu.md",
+      "title": "Hari Ini Mungkin Selasa Atau Seekor Badak",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.091043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_daerah_kutub.md",
+      "title": "Hari yang Selalu Kemarin Lusa di Kutub",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.091043+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_penanggalan_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Kronologi Keripik Kentang yang Membingungkan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.092077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Kronologi Renyah Berbungkus Kebingungan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.092077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_dasar_palung_mariana.md",
+      "title": "Kalender Kepiting Atau Sesuatu Semacam Itu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.093105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_daun_kering.md",
+      "title": "Kalender Gugur atau Kekacauan Kronologis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.093105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_debu.md",
+      "title": "Riwayat Partikel Udara Versus Hari Libur Nasional",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.094131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_dendeng.md",
+      "title": "Kronologi Kering Kota Kecipir",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.094131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_di_atas_meja_makan.md",
+      "title": "Kronologi Makan Malam yang Membingungkan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.094131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_diet_keto.md",
+      "title": "Kekacauan Krono-Ketogenik",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.095159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_diet_paleo.md",
+      "title": "Waktu Nenek Moyang Perut Kenyang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.095159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_dodecahedron.md",
+      "title": "Benda Aneh Itu Menentukan Hari Libur",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.096193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_dramatic_entrance.md",
+      "title": "Kekacauan Kronologis Pintu Depan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.096193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_dramatic_exit.md",
+      "title": "Kronometer Ganjil dan Pintu Keluar Spektakuler",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.097219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_dungeon_gelap.md",
+      "title": "Kalender Kadaluwarsa di Gua Gulita",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.097219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_ekspresi_wajah.md",
+      "title": "Senin yang Terjebak di Pipi Kiri",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.098454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_emoji_dan_atau_emoticon.md",
+      "title": "Hari Hari Penuh Wajah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.098454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_es_campur.md",
+      "title": "Hari Hari Es Serut Global",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.099478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_flash_disk.md",
+      "title": "Tanggal Kedaluwarsa Piksel Merah Jambu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.099478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_font_pairing.md",
+      "title": "Hari Ketika Huruf Mengatur Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.100511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_food_court.md",
+      "title": "Kronologi Ayam Geprek Membingungkan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.101047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_foto_orang_penting_di_dinding.md",
+      "title": "Algoritma Hari Raya dan Potret Para Pelupa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.101047+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_penanggalan_fotokopi.md",
+      "title": "Hari Ketika Kalender Menggandakan Dirinya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.102037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_gado-gado.md",
+      "title": "Almanak Kacang Panjang Nasional",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.102037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_game_RPG.md",
+      "title": "Almanak Amburadul dan Ksatria Keyboard",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.102037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_game_bajakan.md",
+      "title": "Algoritma Asmara Mamalia Mengganggu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.103510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_game_open_world.md",
+      "title": "Besok Mungkin Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.104023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_gaya_dramatis.md",
+      "title": "Kalender Emosional Kota Kecil",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.104023+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_gayung_air.md",
+      "title": "Masalah Genting Akibat Perkakas Mandi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.104977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_genangan.md",
+      "title": "Kronologi Cair Kota Lembap Sentosa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.104977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_gorong-gorong_kota.md",
+      "title": "Manual Waktu dari Dasar Selokan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.105979+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_grafika_komputer.md",
+      "title": "Kalender yang Sedikit Keliru dan Konsekuensi Visualnya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.106375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_gramafon.md",
+      "title": "Gramofon Pengatur Selasa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.106375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_green_energy.md",
+      "title": "Energi Cinta Butuh Kalender Rumit",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.107377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_gula_pasir.md",
+      "title": "Anomali Kristal Manis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.107377+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_gulai_kambing.md",
+      "title": "Kalender Kambing Kiamat Kecil",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.107377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_hadiah_promo.md",
+      "title": "Kalender Kiamat Kupon Kopi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.108697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_handuk_mandi.md",
+      "title": "Kronologi Kapas Kusut Kalender Katun",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.108697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_hiasan_dinding.md",
+      "title": "Waktu Berjalan Menurut Keinginan Tembok",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.109590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_hidroponik.md",
+      "title": "Hari Seratus Detak Agung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.110120+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_higienitas.md",
+      "title": "Jadwal Gosok Gigi Menentukan Nasib Bangsa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.110120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_hitungan_1+1=2.md",
+      "title": "Kronik Lompatan Selasa yang Agak Membingungkan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.111273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_hompimpa.md",
+      "title": "Kalender Batu Gunting Kertas",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.111273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_igloo.md",
+      "title": "Manual Perbaikan Kalender Beku",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.112275+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_ikan_bandeng.md",
+      "title": "Hari Rabu Jatuh Pada Sirip Kiri",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.112275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_ikan_kepala.md",
+      "title": "Kronologi Kacau Kalender Kepala Kodok",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.112275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_ikan_sidat.md",
+      "title": "Kalender Licin Rawa Lumpur",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.113884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_ilalang_(alang-alang).md",
+      "title": "Kalender Rumput Goyang Sukamaju Mundur",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.113884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_info_genetik_DNA.md",
+      "title": "Kalender Kode Genetik dan Insiden Mi Ayam",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.114933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kisah Kalender Burung Dara dan Gudang Amnesia",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.114933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_irigasi.md",
+      "title": "Kalender Lembah Katak Berkuak",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.116145+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_jadwal_mendadak.md",
+      "title": "Kalender Yang Sedang Tidak Mood",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.117147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_jagung.md",
+      "title": "Konspirasi Tongkol Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.117147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jahe.md",
+      "title": "Kalender Jahe Peramal Cuaca Kota Bandung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.118151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_jajanan_pasar.md",
+      "title": "Hari Tergantung OndeOnde",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.118151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_jaket.md",
+      "title": "Almanak Salah Jahit",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.119249+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_jaket_hujan.md",
+      "title": "Konkordansi Krono Higrometrik",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.119249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jam_saku.md",
+      "title": "Arloji Pengatur Jadwal Lupa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.120250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jamu_tradisional.md",
+      "title": "Senin Berikutnya Mungkin Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.120714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jamur.md",
+      "title": "Almanak Miselium Melintir Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.120714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jaring_laba-laba.md",
+      "title": "Kronologi Benang Kusut Departemen Arachno",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.121716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jaringan_server.md",
+      "title": "Algoritma Selasa Tak Berujung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.121716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jebakan_perangkap.md",
+      "title": "Kronologi Lubang Lantai",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.122717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jembatan_gantung.md",
+      "title": "Misteri Hari Rabu Yang Tergantung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.123336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jepitan_baju.md",
+      "title": "Hari Terjepit di Kalender Binatu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.123336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_jimat_keberuntungan.md",
+      "title": "Manual Waktu Bengkok dan Sendok Teh Pelindung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.124352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_jump_scare.md",
+      "title": "Rentetan Kejutan Di Hari Rabu Yang Kelabu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.124352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kaca_pembesar.md",
+      "title": "Kalender Jamur Hari Kiamat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.125355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kafein.md",
+      "title": "Revolusi Cangkir Demi Cangkir",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.125355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kalender_meja.md",
+      "title": "Hari Yang Lupa Datang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.126699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kalkun.md",
+      "title": "Unggas Pencatat Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.126699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kamera_film.md",
+      "title": "Revisi Kalender Akibat Lensa Retak",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.127705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kamera_pinhole.md",
+      "title": "Hari Kamis Yang Agak Goyah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.128743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kamera_polaroid.md",
+      "title": "Hari Ketujuh Belas Sebelum Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.129867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_kaos_sablon.md",
+      "title": "Hari Selasa Yang Terlalu Panjang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.129867+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_penanggalan_kapak_batu.md",
+      "title": "Revolusi Kalender Berujung Pusing Tujuh Keliling",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.129867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kapsul_obat.md",
+      "title": "Pil Pengingat Jadwal yang Mungkin Salah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.131227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kapur.md",
+      "title": "Kronik Kapur dan Kekacauan Kalender",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.131227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_karaoke.md",
+      "title": "Kronologi Nada Sumbang Kota Pringkasap",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.131227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_karat_logam.md",
+      "title": "Fenomena Oksidasi Penanggalan Lokal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.132588+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_karet_gelang.md",
+      "title": "Elastisitas Waktu di Sudut Dunia",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.132588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kartu_koleksi.md",
+      "title": "Kalender Kaus Kaki Hilang dan Konspirasi Lainnya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.132588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kartu_kredit.md",
+      "title": "Hari Ketika Cicilan Terasa Sangat Relatif",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.134016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_kartu_remi.md",
+      "title": "Hari Terakhir Bulan Sekop",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.134016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_karung_goni.md",
+      "title": "Algoritma Asmara Anyaman Goni",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.134016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kastil_kuno.md",
+      "title": "Perihal Lumut dan Hari Selasa yang Tertunda",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.135439+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_kata-kata_motivasi.md",
+      "title": "Hari Esok Yang Selalu Tertunda Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.135439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kebun_buah.md",
+      "title": "Hari Buah Nasional yang Terlupakan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.135439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kecap_manis.md",
+      "title": "Kalender Kedelai Hitam Legam",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.136442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kecepatan_download.md",
+      "title": "Ketika Hari Esok Datang Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.137626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kelinci.md",
+      "title": "Masalah Berbulu Dengan Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.137626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kenaikan_pangkat.md",
+      "title": "Algoritma Rabu Abu-abu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.137626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kepunahan_dinosaurus.md",
+      "title": "Masalah Kecil dengan Hari Selasa Zaman Kapur",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.138996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_keramba_ikan.md",
+      "title": "Kronik Akuatik Kalender Kikuk",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.138996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_keramik_antik.md",
+      "title": "Kegemparan Guci Penanggalan Aprikot",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.140083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_keran_air.md",
+      "title": "Debit Nol Koma Konseptual",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.140083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kerang_mutiara.md",
+      "title": "Manual Praktis Mengukur Kemarin dengan Kerang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.140083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kerja_part_time.md",
+      "title": "Manual Pengaturan Hari Esok yang Sedikit Meleset",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.141529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_kertas_karbon.md",
+      "title": "Hari Yang Tersalin Ganda",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.141529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_keyboard_komputer.md",
+      "title": "Hari Yang Selalu Terasa Seperti Selasa Siang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.142527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_kloning_makhluk.md",
+      "title": "Hari Kamis Setelah Selasa Yang Aneh",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.142527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_klub_debat.md",
+      "title": "Kalender Kacau Balau Hari Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.142527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_kolam_hias.md",
+      "title": "Kalender Koi Kacau Balau",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.143886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kolam_renang.md",
+      "title": "Hari Salah untuk Basah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.143886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kolong_tempat_tidur.md",
+      "title": "Hari Rabu Sebelum Kemarin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.143886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_komik_jepang_(manga).md",
+      "title": "Kronologi Komik Kacau Kota Kita",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.145380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_koper.md",
+      "title": "Kronometer Koper Kosong",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.145380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kota_obat.md",
+      "title": "Kalender Kedaluwarsa Kasih Sayang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.146573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kotak_kardus.md",
+      "title": "Pergulatan Rabu Keempat Yang Hilang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.146573+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_kotak_pensil.md",
+      "title": "Kalender Kusut dan Misteri Penghapus Merah Muda",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.147573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kristal_salju.md",
+      "title": "Hari Kamis Mungkin Jatuh Pada Hari Salju",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.148168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kuburan_kapal.md",
+      "title": "Kalender Karam Dan Pasang Surut Pikiran",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.148168+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_kuda_nil.md",
+      "title": "Kapan Harold Menguap Lagi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.149153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kue_mochi.md",
+      "title": "Kalender Manisan Lengket",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.149153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kunci_inggris.md",
+      "title": "Hari Ketika Rabu Sedikit Goyah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.149153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kupon_diskon.md",
+      "title": "Hari Selasa Ketiga Setelah Entah Kapan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.150576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kupu-kupu.md",
+      "title": "Kepakan Sayap Menentukan Hari Libur Nasional",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.150576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kursi_beroda.md",
+      "title": "Hari Penyelarasan Kursi Temporal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.151580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_kursi_goyang.md",
+      "title": "Goyangan Kronologis Kursi Rotan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.151959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_label_harga.md",
+      "title": "Besok Tergantung Diskon Kerupuk",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.151959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_labirin.md",
+      "title": "Kalender Kadaluarsa dan Koridor Kebingungan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.152965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_lagu_anak-anak.md",
+      "title": "Sinkronisasi Nada Sumbang Kalender Gila",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.153970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_lagu_jadul.md",
+      "title": "Kalender Kiamat Kecil dan Lagu Lama yang Lupa Lirik",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.153970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_lagu_pengantar_tidur.md",
+      "title": "Kalender Itu Relatif Kecuali Saat Gajian",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.153970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_lampion.md",
+      "title": "Kalender Lampion Kota Kabut",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.155448+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "sistem_penanggalan_lampu_petromax.md",
+      "title": "Ketika Waktu Goyah Karena Minyak Tanah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.155448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_lampu_sorot.md",
+      "title": "Hari Esok Menurut Sudut Cahaya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.156446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_latihan_kebugaran.md",
+      "title": "Lompatan Kebugaran Lintas Tanggal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.156446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_layang-layang.md",
+      "title": "Manuver Udara di Selasa Yang Meragukan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.157406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_layout_dark_mode.md",
+      "title": "Ketika Kalender Memilih Gelap",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.158172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_lilin_ulang_tahun.md",
+      "title": "Almanak Aromatik dan Anomali Angka",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.158172+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_loket.md",
+      "title": "Loket Penjodohan Lintas Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.159175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_lumpur.md",
+      "title": "Kronologi Kekacauan Sedimen Harian",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.159175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_mahkota.md",
+      "title": "Kapan Sebenarnya Hari Selasa Ini",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.160772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_mahluk_mitologi.md",
+      "title": "Hari Selasa Terjebak di Kamis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.160772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_main_hujan.md",
+      "title": "Kalender Berbasis Kebasahan Paling Akurat Sedunia",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.161806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_makanan_beku.md",
+      "title": "Hari Ketika Nugget Menggugat Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.162594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_makanan_impor.md",
+      "title": "Keju Swiss Penyebab Krisis Kalender Nasional",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.162594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_makanan_manis.md",
+      "title": "Kronik Manis Kalenderius Absurdus",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.162594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_makanan_mentah.md",
+      "title": "Pencernaan Penanggalan Prigel Panganan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.164058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_map_folder.md",
+      "title": "Folder Merah Muda Penentu Nasib Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.164058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_marmer.md",
+      "title": "Batu Pencatat Waktu Yang Membingungkan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.165117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_masker_wajah.md",
+      "title": "Anomali Tanggal dan Lumpur Pencerah Wajah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.165117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_maskot_hewan.md",
+      "title": "Almanak Tapir Melankolis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.166030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_medali.md",
+      "title": "Kiamat Kalender di Tikungan Ketiga",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.166548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_medusa.md",
+      "title": "Reformasi Kalender Berambut Ular",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.167062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_meme_lucu.md",
+      "title": "Hari Ketika Rabu Lupa Dirinya Sendiri",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.167062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_mengukus_(steaming).md",
+      "title": "Kronologi Brokoli Kukus Kosmik",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.168043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_mentega.md",
+      "title": "Konspirasi Kalender dan Krisis Krim",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.168043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_mercusuar.md",
+      "title": "Kronologi Mercusuar Kabut Abadi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.169120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_meriam.md",
+      "title": "Dentuman Presisi Lembah Lupa Hari",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.169520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_mesin_diesel.md",
+      "title": "Mesin Waktu Beraroma Solar",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.170582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_mesin_jet.md",
+      "title": "Rabu yang Lenyap Ditelan Turbin",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.171102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_mesin_tik.md",
+      "title": "Mesin Waktu Yang Rewel Di Balai Kota",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.171102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_mesin_uap.md",
+      "title": "Ketel Yang Mengacaukan Kalender",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.172104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_metode_modern_pesugihan_instan.md",
+      "title": "Almanak Absurditas Moneter",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.172104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_mikrotransaksi.md",
+      "title": "Kalender Bayar Per Klik",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.172104+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_minotaur.md",
+      "title": "Birokrasi Tanduk dan Kekacauan Temporal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.173532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_minyak_goreng.md",
+      "title": "Anomalokronologi Minyak Jelantah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.173532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_mixer_kue.md",
+      "title": "Regulasi Roti Retrograde",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.174558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_monopoli.md",
+      "title": "Hari Yang Lupa Dihitung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.175675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_monumen.md",
+      "title": "Patung Itu Ternyata Bukan Untuk Burung",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.176311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kronologi Kadal Raksasa Lokal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.176311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_nail_art.md",
+      "title": "Hari Terakhir di Ujung Jari",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.176311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_nama_produk.md",
+      "title": "Kalender Kedaluwarsa Abadi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.177535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_neanderthal.md",
+      "title": "Kalender Kiamat Batu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.177535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_night_market.md",
+      "title": "Waktu Adalah Konsep yang Licin Terutama Setelah Jam Makan Malam",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.178873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_nonton_maraton_(binge_watching).md",
+      "title": "Revolusi Remote Control Distrik Tujuh Belas",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.179435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_oven_(utk_makanan).md",
+      "title": "Hari Ketika Apel Menentukan Segalanya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.179967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pabrik.md",
+      "title": "Hari Selasa Yang Terlalu Dini",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.180524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_panci_presto.md",
+      "title": "Panci Keramat Berhenti Berdendang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.180524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_pandangan_alternatif.md",
+      "title": "Kalender Sendok Teh Profesor Putterworth",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.181525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_papan_tulis.md",
+      "title": "Hari Ketika Kemarin Datang Terlambat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.181525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_paradoks.md",
+      "title": "Almanak Asmara Amburadul",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.181525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_partikel_subatomik.md",
+      "title": "Hari Kamis Yang Terlalu Antusias",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.182878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pasar_malam.md",
+      "title": "Hari Yang Lupa Dirinya Sendiri",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.182878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_pasar_ternak.md",
+      "title": "Almanak Sapi Lembah Kalender",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.184198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_patung_manusia_salju.md",
+      "title": "Hari Raya Salju Yang Terlewat Entah Kemana",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.184764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kronik Kekacauan Kronologis Kota Kecil",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.184764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_payung.md",
+      "title": "Almanak Anti Air Ala Pemerintah Kota",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.185751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pejabat_penting.md",
+      "title": "Manual Penggunaan Kamis Mundur",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.185751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pelet_makanan_ternak.md",
+      "title": "Ayam Lupa Waktu dan Kalender Yang Sedikit Miring",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.186753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pembajakan_(konteks_pertanian).md",
+      "title": "Kalender Pencuri Ubi Jalar",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.186753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pemotong_kuku.md",
+      "title": "Riwayat Ganjil Pemangkas Kuku",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.187753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_penanda_buku.md",
+      "title": "Penanda Halaman Penyelamat Kalender",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.187753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_penghapus_karet.md",
+      "title": "Ketika Waktu Tergelincir di Puddlewick",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.188773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_penghapus_papan_tulis.md",
+      "title": "Kronik Kapur dan Kekacauan Kalender",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.188773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_penjilidan.md",
+      "title": "Mengikat Waktu dengan Benang Ganjil",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.190068+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_penumbuh_rambut.md",
+      "title": "Kalender Kusut Rambut Berdiri",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.191070+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_pepaya.md",
+      "title": "Pepaya Penyebab Kekacauan Kronologis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.191767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_percetakan.md",
+      "title": "Ketika Rabu Menolak Dicetak",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.191767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pergerakan_saham.md",
+      "title": "Almanak Keberuntungan Aroma Disinfektan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.192785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_perhiasan_imitasi.md",
+      "title": "Insiden Kalender Zirkonia",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.192785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_permainan_bekel.md",
+      "title": "Dekrit Bekel Kalender Nasional",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.193914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_permainan_roguelike.md",
+      "title": "Hari Selasa Terburuk yang Terus Datang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.193914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_permainan_tebak_kata.md",
+      "title": "Hari Selasa yang Menjadi Rabu Sebelum Sarapan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.194927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_perpustakaan.md",
+      "title": "Kalender Kadaluarsa Perpustakaan Kabupaten",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.194927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_piala_kemenangan.md",
+      "title": "Manual Pengaturan Ulang Kalender Kumbang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.195951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Skema Agung Spektrum Kesia-siaan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.195951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pintu_keluar.md",
+      "title": "Hari Kabur Yang Tak Kunjung Tiba",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.196978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pipa_pvc.md",
+      "title": "Cobalah Ingat Ini Bukan Selasa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.196978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_pipa_rokok.md",
+      "title": "Hari Yang Hilang Atau Cuma Salah Taruh",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.198003+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_pojok_terpencil_kota.md",
+      "title": "Kronologi Kelurahan Kucing Menguap",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.198003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_popcorn.md",
+      "title": "Insiden Popkorn Penentu Milenium",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.198003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_powerbank.md",
+      "title": "Energi Hari Esok Kemarin Lusa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.199037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_prasasti.md",
+      "title": "Ketika Kamis Terjebak di Hari Selasa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.199037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_printer_dot_matrix.md",
+      "title": "Riwayat Renta Mesin Pencetak Hari",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.200064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_proposal_bisnis.md",
+      "title": "Kalender Kiamat yang Terlambat Dijual",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.200064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_prosotan.md",
+      "title": "Turun Kelas Percintaan Gravitasi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.201090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_raja_midas.md",
+      "title": "Sentuhan Kronologis Sang Penguasa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.201090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_rak_buku.md",
+      "title": "Kekacauan Kronologis di Lorong Ketujuh",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.202117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_rapat_rutin.md",
+      "title": "Manual Operasional Pekan Apresiasi Stapler",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.202117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_rautan_pensil.md",
+      "title": "Kalender Kumbang Kiamat Kecil",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.203153+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Manual Sinkronisasi Makhluk Gaib",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.203153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_rice_cooker.md",
+      "title": "Kalender Karbon Berasap",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.204181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_roda_keberuntungan.md",
+      "title": "Hari Bergulir Sesuka Hati",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.204181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_roller_coaster.md",
+      "title": "Kronologi Wahana Kebingungan Massal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.205209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_rolling_pin_kayu.md",
+      "title": "Hari yang Digilas Roti",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.205209+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_ruang_guru.md",
+      "title": "Kalender Kebingungan Kronis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.206446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_ruang_istirahat.md",
+      "title": "Kalender Kiamat Kopi Pagi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.206446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_rumah_kaca.md",
+      "title": "Kronometer Kembang Kertas",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.207366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_rumput.md",
+      "title": "Rumput Tak Pernah Berbohong Kecuali Hari Selasa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.207366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_sabuk_pengaman.md",
+      "title": "Kronologi Klik yang Ketinggalan Zaman",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.208476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_sabun_cuci_tangan.md",
+      "title": "Hari Selasa yang Terlalu Bersih",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.209365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_saham.md",
+      "title": "Ketika Waktu adalah Uang Secara Literal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.209365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_salon_kecantikan.md",
+      "title": "Kalender Keriting Permanen",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.210449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_saluran_got.md",
+      "title": "Ketika Waktu Mengalir di Bawah Aspal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.210860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_santan_kelapa.md",
+      "title": "Hari Raya Santan Kental",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.210860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_saos_tomat.md",
+      "title": "Kalender Merah Keasam-asaman",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.211863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_saripati.md",
+      "title": "Almanak Esensi Lobak Raksasa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.212253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_scrabble.md",
+      "title": "Perhitungan Waktu Papan Kata",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.212810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_script_otomatis.md",
+      "title": "Hari yang Hilang di Departemen Ketujuh",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.213338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_seafood.md",
+      "title": "Manual Rumit Memesan Hidangan Laut",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.213338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Waktu Adalah Uang Kecuali Saat Diskon Musiman",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.213338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_sebatang_bambu.md",
+      "title": "Tongkat Waktu Desa Atau Penyangga Jemuran",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.214761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_seledri.md",
+      "title": "Jadwal Renyah Departemen Sayuran",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.214761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_semir_sepatu.md",
+      "title": "Insiden Kilap di Luar Garis Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.215763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_semprotan_serangga.md",
+      "title": "Invasi Temporal Kumbang Gemplong",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.216178+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Hari Esok Tergantung Usus Besar",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.216178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_serat_optik.md",
+      "title": "Kalender Kusut dan Kabel Kilat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.217180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_serbet_meja.md",
+      "title": "Prosedur Operasional Standar Lipatan Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.217180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_serbuk_gergaji.md",
+      "title": "Hari Setelah Kemarin Tapi Sebelum Besoknya Lagi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.217180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_servis_online_berbayar.md",
+      "title": "Hari Esok Ternyata Kemarin Lusa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.218635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_shower_gel.md",
+      "title": "Hari Ketika Senin Kehabisan Sabun",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.219056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_sinar_matahari.md",
+      "title": "Kronologi Warna Cahaya Desa Kami",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.219056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_singgasana.md",
+      "title": "Tahta Goyah Kalender Payah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.220057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_sistem_gacha.md",
+      "title": "Kalender Berputar Keberuntungan Menipis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.220057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_sistem_operasi_komputer.md",
+      "title": "Hari Yang Lupa Hari Apa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.221359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_skuter.md",
+      "title": "Skuter Penakluk Hari Aneh",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.221359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_slow_cooking.md",
+      "title": "Hari Raya Yang Tertunda Selamanya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.222361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_sol_sepatu.md",
+      "title": "Almanak Alas Kaki dan Ambiguitas Hari Selasa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.223365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_sop_buntut.md",
+      "title": "Kronologi Kuah Kaldu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.223365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_spesimen_yang_diawetkan.md",
+      "title": "Kalender Kacau dan Koleksi Aneh Pak Broto",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.225503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_spons_cuci_piring.md",
+      "title": "Kalender Kiamat Karet Busa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.225503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kalender Kiamat Kecil Setiap Selasa Kedua",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.226507+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_penanggalan_stempel.md",
+      "title": "Biro Hari Absolut Meresmikan Esok",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.226507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_stiker_anak-anak.md",
+      "title": "Hari Yang Lupa Diri",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.227692+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_stop_kontak_listrik.md",
+      "title": "Kebingungan Kronologis Colokan Dinding",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.227692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_suara_pengumuman.md",
+      "title": "Hari Ini Adalah Kemarin Lusa Kalau Tidak Salah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.228634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_sumur_tua.md",
+      "title": "Revolusi Tanggal Sumur Buntu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.228634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_superfood.md",
+      "title": "Manual Menghadapi Selasa yang Terlalu Bersemangat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.229589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_sushi_sashimi.md",
+      "title": "Kalender Kedaluwarsa dan Kegelisahan Ikan Mentah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.230101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_t-rex.md",
+      "title": "Kalender Kadal Kolosal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.230695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_taksi.md",
+      "title": "Argo Tak Terduga di Siklus Purnabintang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.230695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_tali_rafia.md",
+      "title": "Manual Pengikat Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.231708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_tali_tambang.md",
+      "title": "Menggulung Hari Dengan Tepat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.231708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_tali_untuk_loncat_tali.md",
+      "title": "Departemen Penanggalan Dan Masalah Lompat Tali",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.232710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_taman_bermain.md",
+      "title": "Hari Yang Lupa Tanggalnya",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.233179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_taman_kota.md",
+      "title": "Ritme Rumput yang Terlupakan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.233713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_taman_safari.md",
+      "title": "Ketika Rabu Kehabisan Stok",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.234233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_tanda_seru.md",
+      "title": "Hari Ketika Kalender Bersin dan Tanda Seru Merajalela",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.234233+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_tanda_tanya.md",
+      "title": "Misteri Hari Rabu Yang Hilang Atau Tidak",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.234233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_tanggal_merah_di_kalender.md",
+      "title": "Misteri Kronologis Birokrasi Lokal",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.235712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_taplak_meja.md",
+      "title": "Almanak Alas Meja Makan Siang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.235712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_teknik_sampling.md",
+      "title": "Hari Ketika Rabu Menjadi Sedikit Kamis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.236887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_teko_minuman.md",
+      "title": "Misteri Seduhan Kronologis",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.237462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_telenan_(alas_memotong).md",
+      "title": "Hari Ketika Kamis Tergelincir Dari Telenan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.237462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_telepon_umum_jadul.md",
+      "title": "Fenomena Hari Rabu Keempat yang Bergeser",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.239035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_teleskop.md",
+      "title": "Observatorium Ketepatan Waktu Paralaks",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.240689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_telur_(hasil_unggas_piaraan).md",
+      "title": "Kronometer Unggas dan Kegemparan Hari Selasa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.240689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_tepung_tapioka.md",
+      "title": "Ambiguitas Aci di Bulan Sabit",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.240689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_tepung_terigu.md",
+      "title": "Debat Sengit Roti Gandum Kalender",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.241927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_termometer.md",
+      "title": "Hari Ketika Selasa Terasa Seperti Kamis yang Kedinginan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.241927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_termos.md",
+      "title": "Kronik Kacau Kalender dan Termos Keramat",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.242963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_terumbu_karang.md",
+      "title": "Hari Selasa Menurut Kumpulan Polip",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.242963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_tikar_anyaman.md",
+      "title": "Petualangan Kronologis di Atas Serat Pandan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.243990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_tiket_konser.md",
+      "title": "Konser Hari Kamis Mungkin Rabu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.243990+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_timbangan_badan.md",
+      "title": "Nasib Dunia di Ujung Jarum Timbangan dan Kalender Usang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.245018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_tirai_jendela.md",
+      "title": "Kronologi Gorden Kusam",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.245018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_tisu_toilet.md",
+      "title": "Hari yang Tergulung Rapi",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.246045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_topi_fedora.md",
+      "title": "Almanak Topi Miring dan Hari Rabu yang Labil",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.246045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_topi_timah.md",
+      "title": "Hari Ini Mungkin Kemarin Lusa",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.247079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_tornado.md",
+      "title": "Riwayat Angin Pencatat Waktu",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.247079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_travel_murah.md",
+      "title": "Hari Selasa Yang Sangat Panjang",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.248106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_tupai.md",
+      "title": "Kronologi Kacang Kacauan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.248106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_penanggalan_tutup_botol.md",
+      "title": "Menghitung Hari Dengan Cara Menggelinding",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.249133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_uang_mainan.md",
+      "title": "Tarikh Tak Tentu dan Rupiah Rasa Mainan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.249133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_ubin_lantai.md",
+      "title": "Revolusi Ubin dan Kalender yang Kebablasan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.250148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_ukuran_spasi.md",
+      "title": "Ruang Antara Kemarin dan Esok",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.250148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_video_VHS.md",
+      "title": "Kalender Kaset Kusut",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.251201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_visual_novel.md",
+      "title": "Kalender Kumbang Cinta Jupiter",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.251201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_voucher_belanja.md",
+      "title": "Tanggal Kadaluarsa Yang Fleksibel",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.252229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_wahana_rumah_hantu.md",
+      "title": "Manifesto Lembab Nenek Gayung dan Rumitnya Penanggalan",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.252229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_wajan_penggorengan.md",
+      "title": "Hari Rabu Yang Terlalu Renyah",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.253211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_penanggalan_waterpark.md",
+      "title": "Selasa Basah Yang Tak Terduga",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.253211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_penanggalan_writer_s_block.md",
+      "title": "Rentetan Hari Buruk di Bulan Produktif",
+      "path": "gemini/benda/418 Sistem Penanggalan/sistem_penanggalan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.254527+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 389,
+  "readingTimeMinutes": 2015,
+  "totalFileCount": 389,
+  "totalReadingTimeMinutes": 2015,
+  "lastUpdated": "2025-05-09T03:38:53.654422+00:00"
+}

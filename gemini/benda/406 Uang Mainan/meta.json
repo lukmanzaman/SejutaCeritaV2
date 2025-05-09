@@ -1,0 +1,3274 @@
+{
+  "name": "406 Uang Mainan",
+  "path": "gemini/benda/406 Uang Mainan",
+  "files": [
+    {
+      "name": "uang_mainan_CSS_di_html.md",
+      "title": "Kode Moneter Kelurahan Mekar Jaya",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.233541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_DLC_(Downloadable_Content).md",
+      "title": "Manifesto Moneter Kelinci Melompat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.234499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_GPU_terbaru.md",
+      "title": "Kekeliruan Moneter Piksel Tinggi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.234499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_Highlighter_warna-warni.md",
+      "title": "Spektrum Kekayaan Semu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.235533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_Mesin_Babbage.md",
+      "title": "Logika Mekanis Lembaran Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.235533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_TV_hitam_putih.md",
+      "title": "Monopoli Moneter Monokrom",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.236567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_abakus_sempoa.md",
+      "title": "Perhitungan Besar Di Kota Kecil Yang Aneh",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.236567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_abominable_snowman.md",
+      "title": "Salju Himalaya dan Resesi Mainan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.237594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_acara_17_agustusan.md",
+      "title": "Inflasi Moneter Skala Mikro di Gang Melati",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.237594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_acara_sains_populer_di_tv.md",
+      "title": "Monopoli Realitas Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.238621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_adonan_semen.md",
+      "title": "Investasi Semen Bernilai Fantasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.238621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_agenda_kerja.md",
+      "title": "Konferensi Strategis Kertas Warna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.239648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_air_putih.md",
+      "title": "Ketika Air Tawar Menjadi Mata Uang Kapibara Tersenyum",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.239648+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_alat_dapur.md",
+      "title": "Krisis Moneter di Laci Peralatan Makan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.240682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_alat_kantor.md",
+      "title": "Monopoli Prioritas di Distrik Perkantoran Ganjil",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.240682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_alat_medis.md",
+      "title": "Terapi Fiskal Fantastis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.240682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_alat_olahraga.md",
+      "title": "Hari Ketika Karung Goni Lebih Berharga Dari Emas Batangan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.241731+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_alat_pel.md",
+      "title": "Monopoli Pel Pembersih Lantai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.241731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_alat_pembuka_botol.md",
+      "title": "Monopoli Membuka Segalanya",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.242758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_alat_pembuka_kaleng.md",
+      "title": "Misteri Inflasi Kertas Warna Warni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.242758+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_alat_peraga.md",
+      "title": "Moneter Parodi Skala Perbankan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.243784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_alat_rumah_tangga.md",
+      "title": "Manifesto Moneter Mesin Cuci",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.244817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_alat_sekolah.md",
+      "title": "Krisis Moneter Pensil 2B",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.244817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_amuba.md",
+      "title": "Amuba Pemburu Diskon",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.244817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_anak_magang.md",
+      "title": "Monopoli Motivasi Korporat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.245845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_angin_sepoi-sepoi.md",
+      "title": "Krisis Moneter Miniatur Melanda Desa Pinggir Laut",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.246960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_angka_keberuntungan.md",
+      "title": "Regulasi Rupiah Replika Resahkan Republik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.246960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_angka_sial.md",
+      "title": "Rezeki Nomplok Beraroma Kapur Barus",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.247985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_animatronik.md",
+      "title": "Balada Barista Bermesin dan Uang Kertas Origami",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.247985+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_antrian_panjang.md",
+      "title": "Regulasi Moneter Fauna Fantastis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.248904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_api_unggun.md",
+      "title": "Api Suci Mata Uang Imajinatif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.249441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_apokalips_zombie.md",
+      "title": "Pecunia Non Olet Kecuali Kalau Dicetak Anak Kecil",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.249441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_aromaterapi.md",
+      "title": "Aroma Transaksi Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.250365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_asinan_acar.md",
+      "title": "Dilema Acar dan Depresiasi Moneter Palsu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.250365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_aspirin.md",
+      "title": "Aspirin Kuda Nil dan Krisis Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.250365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_atap_genteng.md",
+      "title": "Langit Meludah Rupiah Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.251782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_babi_hutan.md",
+      "title": "Kronik Moneter Hutan Jati Unggul",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.251782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_baca_pidato.md",
+      "title": "Monopoli Podium Merpati",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.253234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bahasa_buatan.md",
+      "title": "Krisis Kafein di Negeri Kertas Warna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.253234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bahasa_hewan.md",
+      "title": "Monopoli Moneter Fauna Kompleks Perumahan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.254397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bahasa_non-verbal.md",
+      "title": "Ekspresi Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.255402+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_baju_selam.md",
+      "title": "Transaksi Amfibi Yang Meragukan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.256444+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_baking_soda.md",
+      "title": "Fenomena Finansial Bubuk Putih",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.256444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_balapan_karung.md",
+      "title": "Perlombaan Mengantongi Angin",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.257566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_balon_udara_mainan.md",
+      "title": "Legenda Moneter Kampung Karet Kelingking",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.257566+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_bambu.md",
+      "title": "Melodi Bambu dan Misteri Uang Kertas Tak Bernilai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.258713+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_banana_split.md",
+      "title": "Regulasi Pisang Terbelah Tujuh",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.258713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bangku_sekolah.md",
+      "title": "Monopoli Moneter Meja Belajar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.259714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bantal_leher.md",
+      "title": "Departemen Validasi Vertebra dan Valuta Mainan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.259714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_barang_KW_imitasi.md",
+      "title": "Dunia Paralel Pasar Senggol",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.260969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_barang_dari_kayu.md",
+      "title": "Mebel Jati Dibayar Ilusi Optik Moneter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.260969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_barang_sekali_pakai.md",
+      "title": "Fenomena Fulus Fantasi dan Faedah Fana",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.262105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_baterai.md",
+      "title": "Kisah Pilu Pecahan Seratus Ribu Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.262105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_batu_karang.md",
+      "title": "Filantropi Filatelis Fiktif Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.263382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_batu_permata.md",
+      "title": "Konspirasi Renyah di Lorong Porselen",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.264420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_batu_sungai.md",
+      "title": "Ketika Kerikil Mengguncang Keuangan Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.264420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bayam.md",
+      "title": "Monopoli Hijau Menguntungkan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.264420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_belajar_sistem_flashcard.md",
+      "title": "Monopoli Makroekonomi Garasi Brenda",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.265421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_benih.md",
+      "title": "Monopoli Tumbuh di Pekarangan Belakang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.265421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_berburu.md",
+      "title": "Safari Kertas Warna-Warni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.266675+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_beton.md",
+      "title": "Monumen Sendokgarpu Abu-Abu Kebanggaan Bersama",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.266675+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_bilangan_tak_berhingga.md",
+      "title": "Saga Sempoa Tak Terhingga di Gang Sempit Sekali",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.267812+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_bis_kota.md",
+      "title": "Perjalanan Finansial Fantastis Pak Budi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.267812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_blender_dapur.md",
+      "title": "Operasi Blenderisasi Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.268836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bola_kristal.md",
+      "title": "Warisan Monopoli dan Visi Berdebu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.268836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bonsai.md",
+      "title": "Manual Bertahan Hidup di Negeri Bonsai Bermata Uang Fantasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.268836+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_bor_tanah.md",
+      "title": "Misteri Penggalian Halaman Belakang Pak Bronto",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.270098+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_botol_susu_bayi.md",
+      "title": "Transaksi Ganjil Dot Firaun",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.270098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_brownies_coklat.md",
+      "title": "Krisis Moneter Rasa Coklat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.271591+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_buah_apukat.md",
+      "title": "Manual Darurat Menghadapi Krisis Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.271591+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_bubur_(konteks__makanan).md",
+      "title": "Insiden Monopoli Bubur Ayam Nasional",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.272416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_buket_bunga.md",
+      "title": "Bunga Kertas yang Tak Ternilai Harganya",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.272416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_buku_bergambar.md",
+      "title": "Fenomena Filateli Fiktif Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.273378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_buku_mewarnai.md",
+      "title": "Kiamat Monokrom di Laci Meja Belajar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.273378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kurs Valuta Asing Bab Lima",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.274297+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_buku_tahunan.md",
+      "title": "Riwayat Aroma Kertas Tak Bernilai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.274297+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_buku_teka-teki_silang.md",
+      "title": "Monopoli Nasib Moneter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.275709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_buku_tulis.md",
+      "title": "Birokrasi Bermain Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.275709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bumper_cars.md",
+      "title": "Perlombaan Senggol Demi Selembar Senyuman",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.275709+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_bunga_bangkai.md",
+      "title": "Bunga Bau Duit Kertas Warna Warni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.276711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_bunga_matahari.md",
+      "title": "Republik Petal Moneter Nan Aneh",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.276711+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_bungkus_dari_daun_pisang.md",
+      "title": "Transaksi Hijau Sang Badut",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.278027+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_burung_dodo.md",
+      "title": "Inflasi Moneter Skala Unggas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.279223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_cahaya_bulan.md",
+      "title": "Fenomena Fiskal di Bawah Sinar Rembulan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.279223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_capybara.md",
+      "title": "Skema Rodentia Moneter Lokal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.280442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_cara_baru_pengawetan_makanan.md",
+      "title": "Monopoli Mentimun Abadi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.280442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_cat_air.md",
+      "title": "Krisis Pigmen di Negeri Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.281703+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_caviar.md",
+      "title": "Monopoli Telur Ikan Mahal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.281703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_cawan_mangkok.md",
+      "title": "Perkara Filateli Fiktif dan Porselen Pagi Hari",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.281703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_celengan.md",
+      "title": "Riwayat Finansial Porselen Merah Jambu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.282706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_centaur.md",
+      "title": "Transaksi Empat Kaki Tanpa Nilai Tukar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.282706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_cerita_versi_revisionis.md",
+      "title": "Legenda Moneter Kampung Sebelah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.283966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_challenge_yg_viral.md",
+      "title": "Fenomena Fiskal Fantasi Fulus Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.283966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_cheat_game.md",
+      "title": "Inflasi Fiktif Moneter Virtual",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.285038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_cosplay.md",
+      "title": "Mata Uang Fantasi Krisis Realitas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.285821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_cryptozoology.md",
+      "title": "Monopoli Makhluk Mitologis Lokal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.285821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_cumi-cumi.md",
+      "title": "Saga Pembayaran Tinta Dingin",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.287151+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "uang_mainan_dadu.md",
+      "title": "Krisis Moneter Kertas Warna Warni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.287151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_daerah_kutub.md",
+      "title": "Ketika Jangkrik Menguasai Arktika",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.288153+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Monopoli Moneter Makanan Ringan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.288153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_dasar_palung_mariana.md",
+      "title": "Ekspedisi Moneter Terdalam Sedunia",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.288153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_daun_kering.md",
+      "title": "Folio Fiskal Fauna Gugur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.289741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_debu.md",
+      "title": "Operasi Pembersihan Partikel Mikro Moneter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.289741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_deja_vu.md",
+      "title": "Rupiah Plastik dari Kemarin yang Terulang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.290636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_dendeng.md",
+      "title": "Perihal Serat Daging dan Nilai Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.291160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_di_atas_meja_makan.md",
+      "title": "Mata Uang Makan Malam",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.291160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_diet_keto.md",
+      "title": "Kekayaan Minus Gula",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.291160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_diet_paleo.md",
+      "title": "Perburuan Steak Mamut Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.292162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_dispenser.md",
+      "title": "Keuangan Cair yang Meragukan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.292162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_dodecahedron.md",
+      "title": "Kemelut Dua Belas Sisi Rupiah Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.293499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_dramatic_entrance.md",
+      "title": "Invasi Spektakuler di Konferensi Filateli Moneter Minor",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.293499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_dramatic_exit.md",
+      "title": "Monopoli Moralitas Moneter Reginald",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.293499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_dungeon_gelap.md",
+      "title": "Transaksi Monopoli Di Bawah Tanah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.294921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_durian.md",
+      "title": "Panduan Pembayaran Beraroma Tajam",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.296237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manifesto Moneter Penguin Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.296237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_efek_placebo.md",
+      "title": "Klinik Harapan Kertas Warna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.297295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ekspresi_wajah.md",
+      "title": "Monopoli Emosi Kertas Kecil",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.297295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_emas_sepuhan.md",
+      "title": "Invasi Moneter Kertas Toilet Merah Jambu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.298319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ending_alternatif.md",
+      "title": "Monopoli Realitas Barnaby",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.298319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_es_campur.md",
+      "title": "Saga Es Campur Moneter Absurd",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.299342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_flash_disk.md",
+      "title": "Insiden Moneter di Lorong Tujuh Belas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.299342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_font_pairing.md",
+      "title": "Tipografi Tunai Tak Terduga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.299342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_food_court.md",
+      "title": "Pergulatan Sengit Demi Semangkuk Mi di Zona Moneter Absurd",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.300377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_foto_orang_penting_di_dinding.md",
+      "title": "Monopoli Moneter Monumen Minimalis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.300377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_fotokopi.md",
+      "title": "Presisi Monokromatik yang Meresahkan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.301425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_gado-gado.md",
+      "title": "Krisis Moneter Kacang Tanah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.301425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_game_RPG.md",
+      "title": "Kronik Kertas Warna-Warni dan Keputusasaan Kuartalan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.302452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_game_bajakan.md",
+      "title": "Rupiah Khayalan Menginvasi Realitas Digital",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.302452+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_game_open_world.md",
+      "title": "Ekonomi Mikro Lingkup Rukun Tetangga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.303478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ganggang.md",
+      "title": "Manual Pengoperasian Ganggang dan Kebijakan Moneter Imajinatif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.304715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_gantungan_baju.md",
+      "title": "Monopoli Moneter dan Histeria Hanger",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.304715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_gaya_dramatis.md",
+      "title": "Monopoli Monokrom Moneter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.304715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_gayung_air.md",
+      "title": "Regulasi Ciduk Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.305974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_genangan.md",
+      "title": "Balada Koin Kertas dan Kubangan Kosmik Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.305974+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_gergaji.md",
+      "title": "Prosedur Penghilangan Gnome Presisi Tinggi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.306976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_gorong-gorong_kota.md",
+      "title": "Perihal Arus Kas dan Aroma Tak Sedap",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.306976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_grafika_komputer.md",
+      "title": "Kekacauan Moneter Pikselated",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.306976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_gramafon.md",
+      "title": "Rekaman Kenangan Tujuh Belas Setengah Rupiah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.308379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_green_energy.md",
+      "title": "Monopoli Energi Ramah Anak",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.308379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_gula_pasir.md",
+      "title": "Krisis Moneter Skala Kecil di Pojok Dapur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.308379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_gulai_kambing.md",
+      "title": "Dilema Moneter Beraroma Rempah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.309943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_gurita.md",
+      "title": "Negosiasi Tentakel di Atas Meja Formika",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.309943+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_hadiah_promo.md",
+      "title": "Kegemparan Filateli Monopoli Moneter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.311075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_halloween.md",
+      "title": "Kekacauan Fiskal di Malam Para Hantu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.311840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_handuk_mandi.md",
+      "title": "Warisan Kertas dan Benang Kusut",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.311840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_happily_ever_after.md",
+      "title": "Kebahagiaan Dicetak di Kertas Tipis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.312842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_hiasan_dinding.md",
+      "title": "Moneter Miniatur Mengguncang Dekorasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.312842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_hidroponik.md",
+      "title": "Balada Kale Berbisik dan Mata Uang Mainan Magenta",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.313775+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "uang_mainan_higienitas.md",
+      "title": "Ketika Kuman Menuntut Upah Kelayakan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.313775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_hitungan_1+1=2.md",
+      "title": "Balada Ekonomi Kertas dan Angka yang Fleksibel",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.314777+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_idle_game.md",
+      "title": "Fenomena Finansial Badak Cengengesan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.315207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_igloo.md",
+      "title": "Monopoli Dingin di Khatulistiwa",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.315207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_ikan_bandeng.md",
+      "title": "Transaksi Finansial Amis di Rabu Pagi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.316209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_ikan_kepala.md",
+      "title": "Kegemparan Finansial Fauna Laut",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.316209+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_ikan_sidat.md",
+      "title": "Krisis Moneter Skala Akuarium",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.316209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ilalang_(alang-alang).md",
+      "title": "Laporan Keuangan Padang Ilalang yang Mengejutkan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.317635+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_info_genetik_DNA.md",
+      "title": "Perkara Pecahan Kertas dan Pilinan Ganda",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.318399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_interpretive_dance.md",
+      "title": "Gerakan Moneter Tak Berwujud",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.318399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Nota Kredit Mainan dan Ruang Penyimpanan Sub-Eter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.319402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_irigasi.md",
+      "title": "Revolusi Hidrolik Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.319805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_jadwal_mendadak.md",
+      "title": "Monopoli Moneter Mendadak Mengguncang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.319805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jahe.md",
+      "title": "Krisis Moneter Rimpang Wangi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.320753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_jajanan_pasar.md",
+      "title": "Kudapan Kertas dan Krisis Keuangan Mikro",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.320753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jaket.md",
+      "title": "Transaksi Tuna Rungu Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.320753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jaket_hujan.md",
+      "title": "Hujan Rupiah Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.322153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jam_pasir.md",
+      "title": "Kronik Moneter Gempor dan Dilema Pasir Waktu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.322153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jam_saku.md",
+      "title": "Valuasi Fantastis Fulus Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.323104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jamu_tradisional.md",
+      "title": "Resep Makmur Salah Sambung",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.323104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_jamur.md",
+      "title": "Misteri Fluktuasi Fungi Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.324106+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_jamur_truffle.md",
+      "title": "Aroma Kekayaan Dari Tempat Sampah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.324106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_jaring_laba-laba.md",
+      "title": "Rumah Warisan Benang Kusut",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.324106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jaring_nelayan.md",
+      "title": "Fiskal Fantasi Pesisir Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.325399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jaringan_server.md",
+      "title": "Monopoli Jaringan yang Goyah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.325399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jebakan_perangkap.md",
+      "title": "Misteri Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.325399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jembatan_gantung.md",
+      "title": "Perihal Inflasi Lintas Celah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.327016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jepit_rambut.md",
+      "title": "Perihal Kelangkaan Moneter Artifisial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.328030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jepitan_baju.md",
+      "title": "Fenomena Fiskal Jemuran Lavender",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.328030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_jimat_keberuntungan.md",
+      "title": "Kisah Setumpuk Kertas Bergambar dan Jimat Beraroma Kacang Mete",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.328972+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_jump_scare.md",
+      "title": "Fenomena Fiskal yang Bikin Jantungan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.328972+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kaca_pembesar.md",
+      "title": "Krisis Moneter Miniatur Mengguncang Negeri",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.330076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kafein.md",
+      "title": "Transaksi Gemetar Kopi Pagi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.331091+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kain_lap.md",
+      "title": "Monopoli Kapten Pel dan Krisis Serbet Suci",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.331697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kain_sutra.md",
+      "title": "Paradoks Fiskal Fauna Purba",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.332307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kaktus.md",
+      "title": "Moneter Kering di Gurun Kebosanan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.332307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kaldu.md",
+      "title": "Audit Aroma dan Angka Artifisial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.333946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kalender_meja.md",
+      "title": "Riwayat Pecahan Riang dari Meja Pak Juminten",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.333946+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_kamera_film.md",
+      "title": "Gulungan Film Pembawa Petaka Moneter Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.335094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kamera_pinhole.md",
+      "title": "Fotografi Fulus Fantasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.335094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kamera_polaroid.md",
+      "title": "Potret Kekayaan yang Kurang Meyakinkan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.335094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kaos_sablon.md",
+      "title": "Kaos Tunai Yang Membingungkan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.336495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kapak_batu.md",
+      "title": "Moneter Mayhem di Lembah Menguap",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.336495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kapsul_obat.md",
+      "title": "Pil Prospek Palsu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.337484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kapur.md",
+      "title": "Saga Sepotong Kapur dan Inflasi Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.337999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kapur_barus_(camphor).md",
+      "title": "Mata Uang Wangi Kamper",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.337999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_karaoke.md",
+      "title": "Nada Sumbang Bernilai Fantastis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.337999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_karat_logam.md",
+      "title": "Krisis Moneter Mikro di Kolong Sofa",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.339097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_karet_gelang.md",
+      "title": "Nasib Elastis Sebuah Kekeliruan Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.339097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kari_ayam.md",
+      "title": "Perihal Monopoli Unggas Moneter dan Semangkuk Supremasi Kuliner",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.340308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_karnaval.md",
+      "title": "Keriangan Sirkuler Moneter Pinggiran",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.340308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kartu_koleksi.md",
+      "title": "Monopoli Nasib Pecinta Kertas Bergambar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.340308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kartu_kredit.md",
+      "title": "Krisis Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.341725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kartu_remi.md",
+      "title": "Monopoli Nasib di Meja Lipat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.342267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_karung_goni.md",
+      "title": "Fenomena Fiskal Fiktif Karung Goni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.342267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kastil_kuno.md",
+      "title": "Ekonomi Aneh Puri Tua",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.343286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kata-kata_motivasi.md",
+      "title": "Fenomena Fiskal Fruktosa",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.343286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kayu_bakar.md",
+      "title": "Transaksi Termal Termasyhur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.344302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_kebun_buah.md",
+      "title": "Transaksi Ganjil di Kebun Apel Beraroma Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.344302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kecap_manis.md",
+      "title": "Krisis Moneter Rasa Kedelai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.345315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kecepatan_download.md",
+      "title": "Megabit Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.345315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kedelai.md",
+      "title": "Krisis Moneter Miniatur Kedelai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.346351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kelinci.md",
+      "title": "Misteri Fluktuasi Moneter Para Hewan Pengerat Berbulu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.346351+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_kembang_api.md",
+      "title": "Operasi Monetaria Kembang Goyang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.347609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kemenyan.md",
+      "title": "Dekrit Kemenyan dan Krisis Moneter Mainan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.348021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kenaikan_gaji.md",
+      "title": "Cetakan Monopoli Penghargaan Loyalitas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.348021+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kenaikan_pangkat.md",
+      "title": "Monopoli Nasib Di Meja Kerja",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.348021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kepadatan_penduduk.md",
+      "title": "Kiamat Fiskal Ayam Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.349442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kepunahan_dinosaurus.md",
+      "title": "Reptil Rupiah Rancu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.349939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_keramba_ikan.md",
+      "title": "Inflasi Skala Kecil di Tepian Kolam",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.349939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_keramik_antik.md",
+      "title": "Seni Retak dan Dolar Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.351170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_keran_air.md",
+      "title": "Monopoli Kelembaban Moneter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.351170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kerang_mutiara.md",
+      "title": "Ekonomi Pantai Pasir Putih yang Agak Lembab",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.352173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kerja_part_time.md",
+      "title": "Monopoli Moneter di Meja Makan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.352173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kertas_kado.md",
+      "title": "Balada Struktur Lepek dan Monopoli Moneter Kaktus",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.352173+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_kertas_karbon.md",
+      "title": "Departemen Validasi Fulus Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.353546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_keyboard_komputer.md",
+      "title": "Monopoli Font dan Krisis Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.353546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kincir_angin.md",
+      "title": "Manifesto Moneter Kincir Miring",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.354422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kloning_makhluk.md",
+      "title": "Proyek Ekonomi Hewan Peliharaan Purba",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.354422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_klub_debat.md",
+      "title": "Monopoli Argumen Marmut Bersepeda",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.355424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kolam_hias.md",
+      "title": "Ikan Koi dan Krisis Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.355424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kolam_renang.md",
+      "title": "Proyek Perendaman Moneter Massa",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.355424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kolong_tempat_tidur.md",
+      "title": "Misteri Monopoli di Bawah Ranjang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.356723+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_komik_jepang_(manga).md",
+      "title": "Perburuan Lembaran Kertas Bernilai Absurd",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.356723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kompor.md",
+      "title": "Perihal Pemanasan Roti Dan Kelayakan Finansial Artifisial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.357733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_koper.md",
+      "title": "Koper Penuh Keberuntungan Semu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.357733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kota_obat.md",
+      "title": "Manual Penggunaan Pil Kertas Bergambar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.358741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kotak_kardus.md",
+      "title": "Kisruh Moneter di Gang Senggol Kardus",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.358741+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_kotak_pensil.md",
+      "title": "Krisis Fiskal Miniatur di Meja Kerja Pak Budi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.360010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kristal_salju.md",
+      "title": "Mesin Ajaib dan Kemelut Moneter Serpihan Es",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.361209+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_kuburan_kapal.md",
+      "title": "Misteri Moneter di Lautan Sendawa Karat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.361209+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_kubus_rubik.md",
+      "title": "Kepanikan Polikromatik Finansial Bambang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.362211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kuda_nil.md",
+      "title": "Krisis Moneter Hewani di Pinggiran Kota",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.362211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kunci_inggris.md",
+      "title": "Sebuah Transaksi Mekanis yang Tak Ternilai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.362211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_kupon_diskon.md",
+      "title": "Filsafat Filatelis Fiskal Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.363841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_kupu-kupu.md",
+      "title": "Riwayat Moneter Sayap Berkedip",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.363841+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_kursi_beroda.md",
+      "title": "Akselerasi Moneter Roda Empat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.364861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_kursi_goyang.md",
+      "title": "Guncangan Moneter Kursi Antik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.365782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_label_harga.md",
+      "title": "Transaksi Absurd Di Kota Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.366298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_labirin.md",
+      "title": "Deduksi Denominasi Delusi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.366298+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_lada_hitam.md",
+      "title": "Misteri Butiran Gelap dan Lembaran Berwarna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.367300+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_lagu_anak-anak.md",
+      "title": "Nada Sumbang Kertas Bergambar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.367300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_lagu_jadul.md",
+      "title": "Monopoli Melodi Masa Lalu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.367300+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_lagu_pengantar_tidur.md",
+      "title": "Balada Fiskal Kertas Warna Warni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.368735+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_lampion.md",
+      "title": "Kegemparan Finansial Lentera Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.368735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_lampu_petromax.md",
+      "title": "Konspirasi Filamen dan Fulus Fantasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.369772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_lampu_sorot.md",
+      "title": "Monopoli Cahaya dan Mata Uang Imajinatif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.369772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_lampu_tidur.md",
+      "title": "Monopoli Terang Redup Di Sudut Kota",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.370709+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_latihan_kebugaran.md",
+      "title": "Otot Dicetak Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.370709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_layang-layang.md",
+      "title": "Angin Membawa Kabar Kertas Berwarna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.371711+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_layout_dark_mode.md",
+      "title": "Gelapnya Nilai Rupiah Digital Analog",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.371711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_lebah.md",
+      "title": "Misteri Moneter di Sarang Kembang Goyang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.372937+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_lemak_nabati.md",
+      "title": "Transaksi Ganjil Di Lorong Margarin",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.372937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_lemari_laci.md",
+      "title": "Misteri Moneter Lemari Warisan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.374121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_lilin_ulang_tahun.md",
+      "title": "Logika Lilin dan Lembaran Ceria",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.374121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_loket.md",
+      "title": "Transaksi Warna-Warni di Meja Kebingungan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.375126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_lumpur.md",
+      "title": "Monopoli Lumpur Warisan Leluhur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.376355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_mahluk_mitologi.md",
+      "title": "Manual Pembayaran Pajak Alam Gaib",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.376355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_main_hujan.md",
+      "title": "Moneter Tropis di Tengah Hujan Deras",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.377358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_majalah_fesyen.md",
+      "title": "Riwayat Tak Terduga Selembar Rupiah Mainan Rasa Vanila",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.377358+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_makanan_beku.md",
+      "title": "Saga Moneter Nuget Ayam Beku",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.378692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_makanan_impor.md",
+      "title": "Opera Sabun Selembar Seratus Ribu Palsu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.378692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_makanan_manis.md",
+      "title": "Monopoli Manisan Mengguncang Kota",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.378692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_makanan_mentah.md",
+      "title": "Inflasi Ikan Fillet Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.380121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_manisan.md",
+      "title": "Transaksi Terlarut Gula",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.380121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_map_folder.md",
+      "title": "Pertukaran Filateli Paling Absurd di Tepi Jurang Kewarasan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.381130+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_marmer.md",
+      "title": "Inflasi Kelereng dan Krisis Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.381130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_masker_wajah.md",
+      "title": "Bank Sentral Aroma Mentimun",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.382360+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_maskot_hewan.md",
+      "title": "Monopoli Fauna Fiktif Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.382360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_mata_kucing.md",
+      "title": "Kilau Reflektor Mengguncang Neraca",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.382360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_medali.md",
+      "title": "Prestise Plastik dan Logam Meragukan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.383708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_medusa.md",
+      "title": "Monopoli Mengerikan Nyonya Periwinkle",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.383708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_meja_bundar_ksatria.md",
+      "title": "Pertemuan Agung Penjaga Stabilitas Kertas Bergambar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.383708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_menanam_padi.md",
+      "title": "Manual Bertani Kertas Bernilai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.385102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_mengukus_(steaming).md",
+      "title": "Prosedur Pelunakan Aset Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.385102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_mentega.md",
+      "title": "Tragedi Mentega dan Konspirasi Moneter Mainan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.386114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_mercusuar.md",
+      "title": "Majalah Monopoli Mercusuar Melarat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.386114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_meriam.md",
+      "title": "Balada Koin Cokelat dan Dentuman Kardus",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.386114+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_mesin_diesel.md",
+      "title": "Lokomotif Penghasil Laba Kertas Tipis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.387503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_mesin_jet.md",
+      "title": "Monopoli Melaju Kencang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.387503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_mesin_tik.md",
+      "title": "Mesin Tik Pengabul Keuangan Fantasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.387503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_mesin_uap.md",
+      "title": "Keajaiban Fiskal Mesin Penguap Nomor Tujuh",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.388952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_meteor_jatuh.md",
+      "title": "Kejatuhan Finansial dari Langit Secara Harfiah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.388952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_metode_modern_pesugihan_instan.md",
+      "title": "Cetak Duit Versi Spiritual Digital",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.389953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_mikrotransaksi.md",
+      "title": "Perburuan Kertas Bergambar Badak Ngesot Edisi Terbatas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.391244+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_minotaur.md",
+      "title": "Kepanikan Fiskal di Koridor Keenam",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.391244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_minyak_goreng.md",
+      "title": "Minyak Langka dan Uang Kertas Tak Berguna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.392518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_mixer_kue.md",
+      "title": "Monopoli Dapur Sang Maestro Adonan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.392518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_monopoli.md",
+      "title": "Balada Selembar Uang Jingga di Kota Polimoni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.393625+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "uang_mainan_monumen.md",
+      "title": "Patung Kertas Warna Warni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.393625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_museum.md",
+      "title": "Galeri Kertas Tanpa Harga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.394642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Monopoli Kadal Raksasa",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.394642+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_nail_art.md",
+      "title": "Kuku Cantik Mata Uang Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.394642+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_neanderthal.md",
+      "title": "Opera Sabun Zaman Batu dan Kertas Bergambar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.395766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_night_market.md",
+      "title": "Mata Uang Pasar Malam",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.396774+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_nitrogen_cair.md",
+      "title": "Monopoli Dingin di Neraka Beku Birokrasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.396774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_nonton_maraton_(binge_watching).md",
+      "title": "Pertukaran Moneter di Ambang Kegilaan Televisual",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.397952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_oli_mesin.md",
+      "title": "Perihal Filantropi Fiktif dan Pelumas Birokrasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.398510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_oven_(utk_makanan).md",
+      "title": "Krisis Finansial Skala Rumah Tangga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.399075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pabrik.md",
+      "title": "Pabrik Fulus Fantasi Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.399075+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_pajangan.md",
+      "title": "Misteri Kilau Luntur di Kota Karduslipat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.399075+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "uang_mainan_pameran_budaya.md",
+      "title": "Perputaran Fulus Plastik Nusantara Raya",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.400568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_panci_presto.md",
+      "title": "Logam Lunak dan Lembaran Berharga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.400568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pandangan_alternatif.md",
+      "title": "Kertas Bergambar Raja Monopoli Lebih Berharga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.400568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_panel_kontrol.md",
+      "title": "Kekeliruan Moneter di Tingkat Tujuh Setengah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.402068+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_papan_tulis.md",
+      "title": "Monopoli Moneter Tanjung Seribu Ilusi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.402800+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_paradoks.md",
+      "title": "Krisis Moneter Monopoli Kota Kecil",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.402800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_partikel_subatomik.md",
+      "title": "Rupiah Plastik Bertingkah Aneh",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.402800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pasar_malam.md",
+      "title": "Kegemparan Monopoli di Pasar Comberan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.404802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pasar_ternak.md",
+      "title": "Neraca Ganjil Pasar Hewan Khayal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.404802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pasir_hisap.md",
+      "title": "Rekening Nihil Di Lumpur Kolosal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.405803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_patung_manusia_salju.md",
+      "title": "Investasi Beku di Musim Kemarau",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.406802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_payung.md",
+      "title": "Hujan Rupiah Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.406802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pejabat_penting.md",
+      "title": "Insiden Moneter Skala Mikro di Departemen Makro",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.407803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pelapisan_krom.md",
+      "title": "Kilau Palsu di Bank Sentral Mainan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.407803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pelet_makanan_ternak.md",
+      "title": "Balada Kwitansi Warna Pelangi dan Bebek Pecinta Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.408803+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_pembajakan_(konteks_pertanian).md",
+      "title": "Misteri Ladang Kentang Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.409803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_pemotong_kuku.md",
+      "title": "Monopoli Kuku Jari Kelingking",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.409803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_penanda_buku.md",
+      "title": "Keajaiban Fiskal Pembatas Halaman",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.409803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_penghapus_papan_tulis.md",
+      "title": "Krisis Fiskal Ruang Pelatihan Tiga Belas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.411053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_penimbunan_(hoarding_disorder).md",
+      "title": "Tumpukan Kertas Berharga Tanpa Harga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.411053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_penjilidan.md",
+      "title": "Monopoli Moneter Mengikat Dunia",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.412057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_penyeberangan_jalan.md",
+      "title": "Transaksi Lintasan Fatal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.412057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pepaya.md",
+      "title": "Krisis Moneter Aroma Tropis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.414177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_percetakan.md",
+      "title": "Monopoli Moneter Skala Mikro",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.415184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_pergerakan_saham.md",
+      "title": "Monopoli Para Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.416328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_perhiasan_imitasi.md",
+      "title": "Hikayat Monopoli Moneter Meriah Merona",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.416328+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "uang_mainan_permainan_bekel.md",
+      "title": "Kompleks Ini Memang Agak Lain",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.417327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_permainan_roguelike.md",
+      "title": "Monopoli Realitas Rendah Resolusi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.417327+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_permainan_tebak_kata.md",
+      "title": "Inflasi Imajinasi di Distrik Alfabet",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.418409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_perpustakaan.md",
+      "title": "Monopoli Moneter di Lorong Fiksi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.418409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_persediaan.md",
+      "title": "Neraca Akhir Zaman Skala Rumahan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.419508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_piala_kemenangan.md",
+      "title": "Piala Debu dan Duit Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.419508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kromatik Kiamat Kecil di Kelurahan Kemuning",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.421244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_pintu_keluar.md",
+      "title": "Valuta Plastik Pintu Pamungkas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.421244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_pipa_pvc.md",
+      "title": "Kisah Pipa dan Uang Kertas Warna-Warni yang Rumit",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.422744+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_pipa_rokok.md",
+      "title": "Misteri Moneter Mainan dan Pipa Pengundang Perkara",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.423462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_piramid.md",
+      "title": "Cetakan Kemakmuran Kertas Warna Warni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.424891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_plat_nomer_kendaraan.md",
+      "title": "Algoritma Anak Kucing dan Monopoli Aspal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.424891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_plot_twist.md",
+      "title": "Riwayat Singkat Nilai Tukar Fantasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.425910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_pohon_sakura.md",
+      "title": "Operasi Kelopak Merah Jambu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.427137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_pojok_terpencil_kota.md",
+      "title": "Riwayat Aneh Segepok Rupiah Replika di Sudut Kota",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.427137+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_pompa_vakum.md",
+      "title": "Monopoli Moneter Mesin Menderu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.428169+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_popcorn.md",
+      "title": "Monopoli Popcorn Puddlebrook",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.429511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_powerbank.md",
+      "title": "Perburuan Baterai Cadangan Cap Badak Ngamuk di Kota Kembangkuning",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.429511+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "uang_mainan_prasasti.md",
+      "title": "Batu Bertuah Bikin Pusing Tujuh Keliling",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.430523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_printer_dot_matrix.md",
+      "title": "Opera Bising di Departemen Sepele",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.431410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_proposal_bisnis.md",
+      "title": "Valuasi Fantasi Finansial Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.431410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_prosotan.md",
+      "title": "Prosotan Pencetak Duit Kertas Tak Berguna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.432893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_proyektor_presentasi.md",
+      "title": "Proyeksi Kemakmuran Hipotetis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.434644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_pusat_oleh-oleh_khas.md",
+      "title": "Pertukaran Paling Ganjil di Galeri Cinderamata Terlupakan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.434644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_raja_midas.md",
+      "title": "Sentuhan Seratus Ribuan Rupiah Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.435646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_rak_buku.md",
+      "title": "Insiden Moneter Furnitur Perpustakaan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.435646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ramalan_bintang.md",
+      "title": "Nasib di Tangan Plastik Berwarna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.435646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_rapat_rutin.md",
+      "title": "Prosedur Standar Operasional Kertas Bergambar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.436991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_rautan_pensil.md",
+      "title": "Departemen Pertukaran Kertas dan Ketajaman Tak Bermakna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.441423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Monopoli Makhluk Malam",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.442369+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_rice_cooker.md",
+      "title": "Misteri Filamen Nasi dan Pecahan Polimer Berharga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.443485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_roda_keberuntungan.md",
+      "title": "Riang Gembira Menanti Roda Berputar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.444757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_roller_coaster.md",
+      "title": "Perihal Kertas Bergambar dan Rel Melingkar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.444757+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_rolling_pin_kayu.md",
+      "title": "Misteri Adonan dan Ambisi Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.447375+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_ruang_guru.md",
+      "title": "Neraka Fiskal Kertas Lipat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.448847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ruang_istirahat.md",
+      "title": "Monopoli Moneter Ruang Tengah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.448847+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_rumah_kaca.md",
+      "title": "Fotosintesis Finansial di Lorong Belakang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.449849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_rumput.md",
+      "title": "Operasi Moneter Halaman Belakang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.449849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_sabuk_pengaman.md",
+      "title": "Perkara Monopoli dan Traksi Gravitasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.451318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_sabun_cuci_tangan.md",
+      "title": "Protokol Pencucian Kekayaan Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.452317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_salon_kecantikan.md",
+      "title": "Salon Esmeralda Dan Misteri Uang Kertas Tak Berguna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.453177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_saluran_got.md",
+      "title": "Transaksi Lancar di Arus Bawah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.456545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_santan_kelapa.md",
+      "title": "Monopoli Moneter dan Malapetaka Santan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.472830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_saos_tomat.md",
+      "title": "Monopoli Kecap Nasional",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.477192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_saripati.md",
+      "title": "Resep Kekayaan Imajinatif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.477192+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_scrabble.md",
+      "title": "Monopoli Kata Berhadiah Inflasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.478401+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_script_otomatis.md",
+      "title": "Monopoli Moneter di Gang Melati",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.479401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_seafood.md",
+      "title": "Insiden Filateli Fiskal Fauna Laut",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.481883+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekonomi Mikro Eksentrik Pinggir Kota",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.483887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_sebatang_bambu.md",
+      "title": "Balada Tongkat Bambu dan Inflasi Kapibara Bersepeda Roda Satu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.485021+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_sekolah_hewan_peliharaan.md",
+      "title": "Transaksi Tak Terduga di Pusat Pendidikan Empat Kaki",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.485021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_seledri.md",
+      "title": "Krisis Moneter Sayuran Batang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.486048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_semir_sepatu.md",
+      "title": "Operasi Moneter Sepatu Mengkilap",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.486048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_semprotan_serangga.md",
+      "title": "Monopoli Hama dan Semprotan Beraroma Penyesalan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.487118+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Sendok Teh Ungu dan Kepanikan Birokrasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.487118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_serat_optik.md",
+      "title": "Krisis Moneter Miniatur",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.488127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_serbet_meja.md",
+      "title": "Insiden Serbet dan Pergolakan Moneter Lokal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.488127+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_serbuk_gergaji.md",
+      "title": "Ekonomi Serbuk Kayu dan Krisis Moneter Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.488127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_seruling.md",
+      "title": "Transaksi Tuna Nada Berujung Sengsara",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.489608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_servis_online_berbayar.md",
+      "title": "Langganan Genangan Global",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.489608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_shower_gel.md",
+      "title": "Riwayat Singkat Sabun Beraroma Fulus Palsu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.490624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pergulatan Filateli Finansial Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.490624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_sinar_matahari.md",
+      "title": "Matahari Pagi dan Misteri Monopoli Murah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.491684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_singgasana.md",
+      "title": "Monopoli Takhta Kardus",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.491684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_sisa_makanan.md",
+      "title": "Mata Uang Renyah Kemarin Sore",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.492965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_sistem_gacha.md",
+      "title": "Mesin Keberuntungan Penjepit Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.492965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_sistem_operasi_komputer.md",
+      "title": "Produktivitas Nominal Tanpa Nilai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.493899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_sistem_penanggalan.md",
+      "title": "Neraca Ganjil Kalender Sinting",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.493899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_skuter.md",
+      "title": "Kejar-kejaran Monopoli di Jalan Raya",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.494902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_slow_cooking.md",
+      "title": "Misteri Panci Elektrik dan Aroma Kesabaran Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.494902+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "uang_mainan_sol_sepatu.md",
+      "title": "Perburuan Lembar Bergambar dan Alas Kaki Klandestin",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.495795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_sop_ayam.md",
+      "title": "Konspirasi Kaldu di Kantong Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.495795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_sop_buntut.md",
+      "title": "Operasi Rahasia Kuah Bening",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.496798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_spesimen_yang_diawetkan.md",
+      "title": "Kisah Seratus Rupiah Capung Kertas dan Setoples Debu Bundar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.496798+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "uang_mainan_spons_cuci_piring.md",
+      "title": "Monopoli Busa di Tepi Wastafel",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.498009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kiamat Kecil di Divisi Akuntansi Lanjut",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.498009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Konspirasi Jepret Kertas Warna Warni",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.499012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_stasiun_kereta_api.md",
+      "title": "Kekacauan Moneter Di Peron Tiga Setengah",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.499012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_stempel.md",
+      "title": "Regulasi Cap Jempol untuk Rupiah Khayalan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.501343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_stiker_anak-anak.md",
+      "title": "Krisis Moneter Stiker Berkilau",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.501343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_stiker_di_medsos.md",
+      "title": "Monopoli Perasaan Emotikon",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.501343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_stop_kontak_listrik.md",
+      "title": "Fenomena Fulus Plastik dan Voltase Vokal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.502777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_suara_pengumuman.md",
+      "title": "Operasi Senyap di Lorong Pengeras Suara",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.503327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_sumur_tua.md",
+      "title": "Transcendental Currency Dari Dasar Bumi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.503855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_superfood.md",
+      "title": "Kertas Kaya Raya Rasa Kubis",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.503855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_surat_jalan_logistik.md",
+      "title": "Ekspedisi Fiskal Fiktif Melintasi Zona Administratif Abuabu",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.504845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_sushi_sashimi.md",
+      "title": "Transaksi Tuna Dengan Mata Uang Tipuan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.504845+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_t-rex.md",
+      "title": "Valuasi Absurd Hewan Peliharaan Tetangga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.504845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_taksi.md",
+      "title": "Pecahan Kertas Berwarna Cerah Penyelamat Malam",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.506304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tali_jemuran.md",
+      "title": "Saga Benang Kusut dan Uang Kertas Imajinatif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.506304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tali_rafia.md",
+      "title": "Festival Hemat Pangkal Melarat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.506304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_tali_tambang.md",
+      "title": "Monopoli Keuangan di Ujung Simpul",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.508041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tali_untuk_loncat_tali.md",
+      "title": "Kejuaraan Melompati Krisis Fiskal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.508041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_taman_bermain.md",
+      "title": "Balada Sepeser Senyum di Taman Kapital",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.509043+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_taman_kota.md",
+      "title": "Fenomena Fiskal Fantastis di Taman Flora Fauna Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.509436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tanda_seru.md",
+      "title": "Fenomena Fiskal Fauna Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.509436+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "uang_mainan_tanduk_rusa.md",
+      "title": "Transaksi Janggal di Lorong Akasia",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.510439+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_tanggal_merah_di_kalender.md",
+      "title": "Manual Praktis Transaksi Non-Asli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.510916+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_taplak_meja.md",
+      "title": "Monopoli Finansial Kapibara Tersenyum",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.510916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_teknik_sampling.md",
+      "title": "Operasi Serbuk Gergaji Moneter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.511918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_teko_minuman.md",
+      "title": "Transaksi Teko Dengan Tawa Tertahan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.511918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_telenan_(alas_memotong).md",
+      "title": "Balada Serat Kayu dan Lembaran Plastik Berwarna",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.513098+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_telepon_umum_jadul.md",
+      "title": "Logam Usang dan Kertas Imajinatif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.513098+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_teleskop.md",
+      "title": "Fenomena Fiskal Firmamen Lokal",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.514100+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_tenaga_surya.md",
+      "title": "Kronik Cahaya Plastik Puddlewick",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.514100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tepung_tapioka.md",
+      "title": "Krisis Moneter Kanji Paling Serius Abad Ini",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.515143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tepung_terigu.md",
+      "title": "Gandum Mengguncang Gedung",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.515143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_termometer.md",
+      "title": "Kepanikan Finansial di Lorong Tiga",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.515143+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_termos.md",
+      "title": "Suhu Konstan Sebuah Termos dan Kegilaan Moneter Plastik",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.516565+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_terowongan.md",
+      "title": "Jalan Pintas Menuju Kemakmuran Fiktif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.516565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_terumbu_karang.md",
+      "title": "Balada Banknotes Bawah Air",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.516565+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "uang_mainan_tikar_anyaman.md",
+      "title": "Riwayat Tikar dan Mata Uang Fantasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.518021+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_tiket_konser.md",
+      "title": "Fenomena Karcis dan Rupiah Ilusif",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.518592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_timbangan_badan.md",
+      "title": "Skala Fiskal Absurditas Moneter",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.518592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tirai_jendela.md",
+      "title": "Monopoli Visual Pencemar Langit",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.519594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_tisu_toilet.md",
+      "title": "Gulungan Takdir Monopoli",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.520111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_topi_fedora.md",
+      "title": "Inflasi Imajinasi Bertepi Lebar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.520907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_topi_timah.md",
+      "title": "Konspirasi Di Departemen Kertas Tak Bernilai",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.520907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tornado.md",
+      "title": "Pusaran Moneter Miniatur Melanda Pinggiran",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.520907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tupai.md",
+      "title": "Skandal Finansial Hewan Pengerat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.522400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_tutup_botol.md",
+      "title": "Transaksi Aneh di Negeri Limun Pudar",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.522400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ubin_lantai.md",
+      "title": "Lantai Dengan Rencana Finansial",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.523418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ukuran_spasi.md",
+      "title": "Proklamasi Ruang Kosong Antar Kalimat",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.523998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_ulat_bulu.md",
+      "title": "Konspirasi Kutikula Kertas",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.523998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_video_VHS.md",
+      "title": "Riwayat Moneter Monopoli Yang Meresahkan",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.524976+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "uang_mainan_visual_novel.md",
+      "title": "Hidup Adalah Game Dengan Pilihan Ganda Mungkin",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.524976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_voucher_belanja.md",
+      "title": "Krisis Moneter Aroma Acar Bawang",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.524976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "uang_mainan_wahana_rumah_hantu.md",
+      "title": "Monopoli Menakutkan Milik Tuan Gumble",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.526404+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_wajan_penggorengan.md",
+      "title": "Krisis Moneter Miniatur di Atas Kompor",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.526404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "uang_mainan_writer_s_block.md",
+      "title": "Monopoli Monoton Manuskrip",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.527764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "uang_mainan_zat_besi.md",
+      "title": "Magnetisme Moneter dan Defisiensi Determinasi",
+      "path": "gemini/benda/406 Uang Mainan/uang_mainan_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.528151+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 466,
+  "readingTimeMinutes": 2575,
+  "totalFileCount": 466,
+  "totalReadingTimeMinutes": 2575,
+  "lastUpdated": "2025-05-09T03:38:41.731033+00:00"
+}

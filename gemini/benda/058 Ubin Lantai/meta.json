@@ -1,0 +1,2840 @@
+{
+  "name": "058 Ubin Lantai",
+  "path": "gemini/benda/058 Ubin Lantai",
+  "files": [
+    {
+      "name": "ubin_lantai_CSS_di_html.md",
+      "title": "Algoritma Keramik Kantor",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.934151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_DLC_(Downloadable_Content).md",
+      "title": "Operasi Pembebasan Keramik Lantai",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:01.935389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_GPU_terbaru.md",
+      "title": "Krisis Keramik Komputasi Kuantum",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.935389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_Highlighter_warna-warni.md",
+      "title": "Koridor Kemenangan Kromatik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.936401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_TV_hitam_putih.md",
+      "title": "Ubin Abuabu Dan Realitas Yang Agak Pudar",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.937445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_abominable_snowman.md",
+      "title": "Operasi Penyelamatan Ubin Himalaya",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.937920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_acara_sains_populer_di_tv.md",
+      "title": "Teori Konspirasi Keramik Dapur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.937920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_acara_tv_jadul.md",
+      "title": "Konspirasi Pola Lantai dan Sandiwara Layar Kaca",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.938922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_adonan_semen.md",
+      "title": "Saga Abu Abu Sang Perfeksionis",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.938922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_air_putih.md",
+      "title": "Hidrogen Monoksida dan Konspirasi Keramik Persegi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.938922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_alat_medis.md",
+      "title": "Misteri Pola Keramik Yang Bikin Pening",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.940162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_alat_olahraga.md",
+      "title": "Keramik Kosmik dan Kardio Katastropik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.940162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_alat_pel.md",
+      "title": "Lantai Itu Menatap Balik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.940162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_alat_pembuka_botol.md",
+      "title": "Simfoni Retak dan Pembuka Botol yang Hilang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.941164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_alat_pembuka_kaleng.md",
+      "title": "Kronik Keramik Goyah dan Krisis Kaleng",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.942583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_alat_rumah_tangga.md",
+      "title": "Konspirasi Keramik dan Pemberontakan Blender",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.942583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_alat_sekolah.md",
+      "title": "Operasi Jubin Tiga Beta",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.943589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_amuba.md",
+      "title": "Misteri Keramik Berlendir",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.944592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_angka_sial.md",
+      "title": "Teori Konspirasi Lantai Tiga Belas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.944592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_animatronik.md",
+      "title": "Ubin Utopia Untuk Unggas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.944592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_antrian_panjang.md",
+      "title": "Simfoni Keramik Ketidakpastian Birokrasi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.945593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_api_unggun.md",
+      "title": "Lantai Marmer Dan Bara Api Asmara Ruangan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.946220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_apokalips_zombie.md",
+      "title": "Polemik Pola Persegi Empat di Penghujung Zaman",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.946220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_aromaterapi.md",
+      "title": "Ubin Aroma Pencerahan Jiwa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.947222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_asap_tebal.md",
+      "title": "Ubin Ini Agak Berasap Hari Ini",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.947222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_asinan_acar.md",
+      "title": "Kotak Kotak Asam Di Lantai Keberuntungan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.947222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_aspirin.md",
+      "title": "Ubin Itu Menatapku Aku Bersumpah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.948517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_atap_genteng.md",
+      "title": "Anomali Keramik dan Kegelisahan Atap",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.948517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_babi_hutan.md",
+      "title": "Misteri Keramik Berduri di Teras Belakang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.948517+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_baca_pidato.md",
+      "title": "Manifesto Mengkilap Sang Politisi Tersandung",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.949804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_bahasa_buatan.md",
+      "title": "Lantai Yang Berkomunikasi Terlalu Efektif",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.950269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bahasa_hewan.md",
+      "title": "Keramik Berbisik dan Dilema Domestik Lainnya",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.951225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bahasa_non-verbal.md",
+      "title": "Gerakan Kaki yang Mengubah Segalanya",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.951225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_baju_selam.md",
+      "title": "Manifesto Pembersih Sub-Akuatik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.952267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_baking_soda.md",
+      "title": "Kasus Ubin Beraroma Telur Lavender",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.952267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_balai_kota.md",
+      "title": "Perihal Pola Lantai dan Kegelisahan Sipil",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.952267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_balapan_karung.md",
+      "title": "Pergelutan Goni di Lantai Goyah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.953700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_balon_udara_mainan.md",
+      "title": "Fenomena Lantai Kantor dan Balon Pemberontak",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.954233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bambu.md",
+      "title": "Polemik Persegi Panjang dan Silinder Hijau",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.954233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_banana_split.md",
+      "title": "Rahasia Geometris Pencuci Mulut Beku",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.955235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bandara.md",
+      "title": "Nasib Di Bawah Telapak Kaki Terminal Antah Berantah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.955235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_bangku_sekolah.md",
+      "title": "Legenda Keramik Pembisik dan Mimbar Kayu Pelupa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.955235+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_bantal_leher.md",
+      "title": "Ubin Ketujuh Dari Kiri",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.956520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_barang_dari_kayu.md",
+      "title": "Misteri Getaran Lantai Mahoni Palsu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.956520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_barang_sekali_pakai.md",
+      "title": "Ubin Ketujuh Dari Kiri Dan Misteri Cangkir Abadi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.957626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_baterai.md",
+      "title": "Misteri Keramik Berdaya Voltase Tinggi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.957626+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_batu_karang.md",
+      "title": "Revolusi Tak Terduga di Lantai Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.958935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_batu_permata.md",
+      "title": "Misteri Mozaik Zamrud Murah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.958935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_batu_sungai.md",
+      "title": "Misteri Kerikil Penyeimbang Realitas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.960137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_belajar_sistem_flashcard.md",
+      "title": "Keramik Kognitif dan Krisis Karton",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.960137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bengkel_servis_perbaikan.md",
+      "title": "Ubin Retak Penentu Nasib Otomotif",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.960137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_benih.md",
+      "title": "Ambisi di Balik Pola Lantai",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.961636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_berburu.md",
+      "title": "Ekspedisi Ubin Kemerahan yang Meresahkan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.961636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_beton.md",
+      "title": "Ubinisasi Lantai atau Akhir Peradaban",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.962636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_bilangan_tak_berhingga.md",
+      "title": "Insiden Ubin Abadi Perpustakaan Pustaka Prima",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.962636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_bintang_laut.md",
+      "title": "Fenomena Lantai Lembab dan Fauna Berduri",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.963739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_bis_kota.md",
+      "title": "Manifesto Ubin Pecah di Jalur Tiga Belas Setengah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.963739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_blender_dapur.md",
+      "title": "Misteri Keramik Dapur dan Konspirasi Jus Buah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.963739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bola_kristal.md",
+      "title": "Pola Takdir di Kaki Lima Apartemen",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.965015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_botol_susu_bayi.md",
+      "title": "Keramik Kosmik dan Konspirasi Laktosa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.965015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_branding_produk.md",
+      "title": "Merekatkan Citra Satu Persegi Demi Satu Persegi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.965015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_brownies_coklat.md",
+      "title": "Pola Lantai Rasa Coklat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.966303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_buah_apukat.md",
+      "title": "Ubin Itu Goyah Alpukat Pun Resah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.966303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bubur_(konteks__makanan).md",
+      "title": "Lantai Dapur yang Berdansa Bubur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:01.967651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_buket_bunga.md",
+      "title": "Keramik Kembang Takdir Aneh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.967651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_buku_mewarnai.md",
+      "title": "Manual Mewarnai Penentu Nasib Lantai",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.967651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_buku_pelajaran_bahasa_inggris.md",
+      "title": "Pola Lantai Pelik Pendidikan Bahasa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.969045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_buku_teka-teki_silang.md",
+      "title": "Teka Teki Ubin Kantor Pos Lama",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.969045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_buku_tulis.md",
+      "title": "Dilema Persegi dan Prosa Nihil",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.969045+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_bumper_cars.md",
+      "title": "Konspirasi Kotak Kotak Beroda",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.970047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bunga_bangkai.md",
+      "title": "Operasi Lantai dan Aroma Tak Diundang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.970047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bunga_matahari.md",
+      "title": "Ubin Cerdas Bunga Liar",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.971349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_bungkus_dari_daun_pisang.md",
+      "title": "Lantai Licin Menuju Pencerahan Daun",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.971349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_cacing_tanah.md",
+      "title": "Revolusi Keramik Bawah Tanah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.971349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_cahaya_bulan.md",
+      "title": "Konspirasi Keramik Kamar Mandi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.972821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_capybara.md",
+      "title": "Misteri Ubin Berbulu di Apartemen Pak Broto",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.972821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_cat_air.md",
+      "title": "Insiden Kobalt di Keramik Komunal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.973845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_caviar.md",
+      "title": "Ubin Bergetar Telur Ikan Berdendang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.974642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_cawan_mangkok.md",
+      "title": "Harmoni yang Retak di Lantai Dapur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.974642+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_celengan.md",
+      "title": "Operasi Moneter Lantai Dasar",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.975644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_cengkeh.md",
+      "title": "Aroma Lantai Kota Tertib",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.975644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_cerita_versi_revisionis.md",
+      "title": "Pola Keramik Penentu Nasib Bangsa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.976419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_cheat_game.md",
+      "title": "Strategi Pola Lantai Pemenang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.976419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_cosplay.md",
+      "title": "Perang Alas Kaki di Aula Merah Jambu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.976419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_cryptozoology.md",
+      "title": "Spesimen Lantai Nomor Tujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.977848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_cumi-cumi.md",
+      "title": "Konspirasi Oktagonal Apartemen Pak Broto",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.977848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_dadu.md",
+      "title": "Petualangan Heksagonal di Lantai Tujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.977848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Pola Lantai Pencerna Informasi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.979267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Motif Kotak Kotak Penambah Nafsu Makan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.979267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_daun_kering.md",
+      "title": "Polemik Lantai Licin dan Daun Gugur Misterius",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.980419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_deja_vu.md",
+      "title": "Deja Vu Ketukan Sepatu di Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.980419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_dendeng.md",
+      "title": "Riwayat Rumit Remah Daging Kering di Lantai Licin",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.981421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_di_atas_meja_makan.md",
+      "title": "Keramik Menggapai Ketinggian",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.981421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_diet_keto.md",
+      "title": "Lantai Licin Menuju Langsing",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.982548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_diet_paleo.md",
+      "title": "Santapan Siang Lapisan Dasar",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.982548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_dispenser.md",
+      "title": "Saga Lantai Licin dan Hidrasi Arbitrer",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.983550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_dramatic_entrance.md",
+      "title": "Petak Labil dan Kedatangan Spektakuler",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.983550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_dramatic_exit.md",
+      "title": "Elegi Kotak Kotak Keramik Kehidupan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.984339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_dungeon_gelap.md",
+      "title": "Misteri Pola Lantai Bebek Berhelm",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.984929+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_durian.md",
+      "title": "Misteri Aroma di Lantai Marmer",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.984929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_efek_placebo.md",
+      "title": "Pola Lantai Penyembuh Jiwa Raga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.985930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_emoji_dan_atau_emoticon.md",
+      "title": "Ekspresi Keramik yang Membingungkan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.985930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_ending_alternatif.md",
+      "title": "Ubin Itu Mengincar Hidupku",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.985930+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_es_campur.md",
+      "title": "Ubin Dingin Resep Rahasia",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.987293+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ubin_lantai_flash_disk.md",
+      "title": "Misteri Porselen Penyimpanan Digital",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.987293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_font_pairing.md",
+      "title": "Insiden Tipografi Keramik Tak Terduga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.988542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_food_court.md",
+      "title": "Insiden Geometris di Pusat Kuliner Sentosa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.988542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_fotokopi.md",
+      "title": "Petak Ubin dan Mesin Pengganda yang Kelewat Sensitif",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.989545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_gado-gado.md",
+      "title": "Keramik Bergoyang Bumbu Bertuah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.989545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_game_bajakan.md",
+      "title": "Keramik Klandestin dan Piksel Pemberontak",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.990726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_game_open_world.md",
+      "title": "Manifesto Nat Terakhir",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.990726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_gantungan_baju.md",
+      "title": "Operasi Ubin Terbalik dan Hilangnya Penggantung Cedar",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.991728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_garansi.md",
+      "title": "Odisei Ubin Pucat Pasi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.991728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_gaya_dramatis.md",
+      "title": "Opera Sabun di Bawah Kaki",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.992913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_gayung_air.md",
+      "title": "Ubin Itu Merusak Tatanan Semesta",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.992913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_genangan.md",
+      "title": "Konspirasi Cair di Lantai Tiga Belas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.993915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_gergaji.md",
+      "title": "Prosedur Standar Penggantian Keramik Kamar Mandi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.993915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_gramafon.md",
+      "title": "Ritme Keramik dan Simfoni Porselen",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.994711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_green_energy.md",
+      "title": "Langkah Kecil Untuk Manusia Energi Besar Untuk Rumah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.994711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_gulai_kambing.md",
+      "title": "Aroma Lantai Berkuah Domba",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.995731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_hadiah_promo.md",
+      "title": "Ubin Pemberian Yang Membingungkan Jiwa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.995731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_handuk_mandi.md",
+      "title": "Insiden Sanitasi Tingkat Subatomik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.996996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_happily_ever_after.md",
+      "title": "Ubin Penentu Akhir Bahagia",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.996996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_hiasan_dinding.md",
+      "title": "Opera Sabun Keramik dan Konspirasi Kanvas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.997998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_hidroponik.md",
+      "title": "Hijau Royo Royo di Bawah Kaki",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.997998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_higienitas.md",
+      "title": "Ubin Berbisik Revolusi Senyap",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.997998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_hitungan_1+1=2.md",
+      "title": "Lantai Ini Agak Laen",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.999285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_hompimpa.md",
+      "title": "Konsekuensi Kinetik Gestur Tangan di Atas Keramik Persegi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.999285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_igloo.md",
+      "title": "Rumah Es di Tengah Ruang Keluarga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:01.999285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_ikan_bandeng.md",
+      "title": "Konspirasi Keramik dan Balada Bandeng",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.000606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_ikan_kepala.md",
+      "title": "Manifesto Marmer dan Misteri Makarel",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.000606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_ikan_sidat.md",
+      "title": "Manual Migrasi Amfibi Perkotaan Untuk Pemula",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.001608+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_ilalang_(alang-alang).md",
+      "title": "Ubin Rumput Wajib Kota",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.001608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_interpretive_dance.md",
+      "title": "Lantai Itu Berbicara Dengan Kaki Rupanya",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.002459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Fenomena Hilangnya Persegi Keras Berpola",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.002459+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_irigasi.md",
+      "title": "Misteri Lembap Lantai Teras Barnaby",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.003461+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_jadwal_mendadak.md",
+      "title": "Keramik Pembawa Bencana Sebelum Jam Lima",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.003461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_jagung.md",
+      "title": "Pola Sempurna di Bawah Rentetan Emas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.004732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_jahe.md",
+      "title": "Konspirasi Keramik dan Rimpang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.004732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_jaket.md",
+      "title": "Petaka Keramik Bermotif Aneh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.005732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_jaket_hujan.md",
+      "title": "Misteri Motif Keramik yang Meresahkan Jiwa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.005732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_jam_pasir.md",
+      "title": "Kegemparan Geometris Di Bawah Kaki",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.007172+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_jam_saku.md",
+      "title": "Anomali Lantai Lorong Tengah Hari",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.007172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_jamu_tradisional.md",
+      "title": "Manifesto Keramik Mbah Sutini",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.008184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_jamur.md",
+      "title": "Simfoni Sporadis di Atas Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.008184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_jamur_truffle.md",
+      "title": "Misteri Aroma Lantai Atau Konspirasi Mikologi Lokal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.008184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_jaring_laba-laba.md",
+      "title": "Misteri Pola Keramik Kamar Mandi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.009207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_jaring_nelayan.md",
+      "title": "Keramik Emosional Bertemu Benang Kusut",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.009207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_jaringan_server.md",
+      "title": "Ubin Dingin Server Panas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.010241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_jebakan_perangkap.md",
+      "title": "Pedoman Berjalan di Atas Permukaan Horizontal Interior",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.010241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_jembatan_gantung.md",
+      "title": "Misteri Keramik Bergoyang Di Atas Angin Ketinggian",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.011290+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_jepit_rambut.md",
+      "title": "Tragedi Keramik di Lorong Kehidupan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.011290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_jimat_keberuntungan.md",
+      "title": "Keberuntungan Itu Licin Seperti Keramik Basah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.012303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_jump_scare.md",
+      "title": "Misteri Persegi Empat Pemantik Adrenalin",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.012303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_kaca_pembesar.md",
+      "title": "Teka Teki Geometris Koridor Lantai Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.013327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kafein.md",
+      "title": "Lantai Bergetar Karena Kopi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.013327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kain_lap.md",
+      "title": "Protokol Poles Porselen Primer",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.014362+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kaktus.md",
+      "title": "Manifesto Lantai dan Filsafat Sukulen",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.014362+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kaldu.md",
+      "title": "Resonansi Rasa Lantai Dapur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.015389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kalender_meja.md",
+      "title": "Kronik Keramik yang Bergeser Setiap Selasa Ketiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.015389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kalkun.md",
+      "title": "Operasi Ubinasi Suborbital dan Unggas Kompulsif",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.016416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kamera_pinhole.md",
+      "title": "Manual Evakuasi Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.016416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kamera_polaroid.md",
+      "title": "Teka Teki Persepsi Porselen Pagi Hari",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.017426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kaos_sablon.md",
+      "title": "Misteri Pola Keramik dan Kaus Oblong Kebijaksanaan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.017426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_kapak_batu.md",
+      "title": "Konspirasi Keramik di Lantai Tiga Belas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.018426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kapur.md",
+      "title": "Saga Ubin Berkapur di Lorong Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.018426+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kapur_barus_(camphor).md",
+      "title": "Ubin Keramat dan Konspirasi Kapur Barus",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.019425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_karat_logam.md",
+      "title": "Birokrasi Bercorak Keramik Berkarat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.020427+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_karet_gelang.md",
+      "title": "Musibah Elastisitas Lantai Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.021428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kari_ayam.md",
+      "title": "Lantai Beraroma Rempah Rahasia",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.022652+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_karnaval.md",
+      "title": "Ubin Itu Harus Kembali Padaku",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.022652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_kartu_koleksi.md",
+      "title": "Ubin Goyang dan Kartu Berkilauan yang Membingungkan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.022652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kartu_kredit.md",
+      "title": "Transaksi Ubin yang Mengejutkan Jiwa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.024023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kartu_remi.md",
+      "title": "Keramik Mengocok Nasib",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.024023+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_karung_goni.md",
+      "title": "Fenomena Lantai Miring dan Misteri Goni Berdebu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.025288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kastil_kuno.md",
+      "title": "Ubin Bernyanyi Istana Rewel",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.025288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kata-kata_motivasi.md",
+      "title": "Petak Pemberi Pencerahan yang Agak Licin",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.026292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_keamanan_siber.md",
+      "title": "Operasi Penyelamatan Parket Piksel",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.026762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kebun_buah.md",
+      "title": "Peraturan Pertanian Persegi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.026762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kecap_manis.md",
+      "title": "Ubin Terakhir Sebelum Kecap Tumpah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.027776+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kecepatan_download.md",
+      "title": "Perkara Keramik dan Kecepatan Kosmik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.028799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kelinci.md",
+      "title": "Manifesto Keramik Seekor Lepus",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.028799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_kemenyan.md",
+      "title": "Manual Persetujuan Keramik dan Pembakaran Harum",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.029826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kenaikan_gaji.md",
+      "title": "Konspirasi Keramik Korporat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.029826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kepadatan_penduduk.md",
+      "title": "Manifesto Ubin Per Kapita",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.030854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kepunahan_dinosaurus.md",
+      "title": "Teka Teki Keramik Kretaseus",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.031386+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_keramba_ikan.md",
+      "title": "Revolusi Retakan Diagonal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.031386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kerang_mutiara.md",
+      "title": "Invasi Licin Berkilau di Kota Amplas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.032744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kerja_part_time.md",
+      "title": "Simfoni Semen Semrawut Sampingan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.032744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_kertas_kado.md",
+      "title": "Ubin Yang Mencurigakan dan Misteri Kertas Pembungkus Semesta",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.033764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_keyboard_komputer.md",
+      "title": "Balada Jubin Longgar dan Tombol Zeta",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.033764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_klub_debat.md",
+      "title": "Manifesto Lantai Berpola Ganjil",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.034766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kolam_hias.md",
+      "title": "Harmoni Retak di Bawah Teratai",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.034766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kolam_renang.md",
+      "title": "Ubin Licin Keabadian Biru",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.034766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kolong_tempat_tidur.md",
+      "title": "Konspirasi Keramik dan Kegelapan Domestik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.036065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_komik_jepang_(manga).md",
+      "title": "Misteri Pola Lantai Balai Kota",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.036065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_koper.md",
+      "title": "Petak Persegi Penyimpan Barang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.036065+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kota_pintar_(smart_city).md",
+      "title": "Paving Blok Pengkritik Sepatu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.037642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kotak_kardus.md",
+      "title": "Kiamat Kecil di Kuadran Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.038261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kotak_pensil.md",
+      "title": "Lantai Itu Berkonspirasi Melawan Alat Tulisku",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.038261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kuda_nil.md",
+      "title": "Perkara Hippopotamus di Gerai Tegel",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.039272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kue_macaron.md",
+      "title": "Manual Pemasangan Keramik Rasa Almond",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.039272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kue_mochi.md",
+      "title": "Misteri Porselen Kenyal di Lorong Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.040285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kunci_inggris.md",
+      "title": "Senandung Perkakas di Lantai Berpola Aneh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.040285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kupon_diskon.md",
+      "title": "Misteri Rabat Lantai Tujuh Koma Tiga Belas Persen",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.041322+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_kupu-kupu.md",
+      "title": "Konspirasi Keramik Lepidoptera",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.041322+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_kursi_beroda.md",
+      "title": "Epik Pergeseran Keramik dan Konspirasi Karet Hitam",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.042346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_kursi_goyang.md",
+      "title": "Masalah Pelik di Sudut Berpola",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.042346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_label_harga.md",
+      "title": "Riwayat Pecah Belah Keramik Berstiker Mahal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.042346+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_labirin.md",
+      "title": "Terjebak Estetika Keramik Koridor Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.043370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_lagu_jadul.md",
+      "title": "Frekuensi Lantai Memanggil Jiwa Retro",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.043370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_lagu_pengantar_tidur.md",
+      "title": "Simfoni Keramik Koridor Tujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.044395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_lampion.md",
+      "title": "Misteri Pola Keramik Yang Sebaiknya Diabaikan Saja",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.044395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_lampu_petromax.md",
+      "title": "Perkara Keramik Dan Api Abadi Warung Tepi Jalan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.045426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_lampu_tidur.md",
+      "title": "Masalah Ubin Dan Dilema Iluminasi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.045902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_latihan_kebugaran.md",
+      "title": "Konspirasi Ubin Keenam",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.045902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_layang-layang.md",
+      "title": "Manual Terbang Rendah untuk Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.046904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_layout_dark_mode.md",
+      "title": "Konspirasi Keramik Kelabu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.046904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_lemak_nabati.md",
+      "title": "Permukaan Bermasalah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.047985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_lemari_laci.md",
+      "title": "Kasus Pergeseran Keramik Klandestin",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.047985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_loket.md",
+      "title": "Peraturan Tak Kasat Mata Departemen Lantai Berkilau",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.048987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_mahkota.md",
+      "title": "Insiden Keramik dan Krisis Monarki",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.049368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_mahluk_mitologi.md",
+      "title": "Riwayat Lantai yang Terlalu Artistik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.049368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_main_hujan.md",
+      "title": "Misteri Genangan Permanen Pak RT",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.050370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_majalah_fesyen.md",
+      "title": "Petaka Ubin Mengkilap dan Tren Busana Terakhir",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.050370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_makanan_beku.md",
+      "title": "Insiden Termodinamika Heksagonal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.050370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_makanan_impor.md",
+      "title": "Misteri Licin Keju Parmesan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.051711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_makanan_manis.md",
+      "title": "Konspirasi Keramik dan Kudapan Kosmik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.051711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_manisan.md",
+      "title": "Manifesto Permukaan Lengket",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.051711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_map_folder.md",
+      "title": "Kode Rahasia Lantai Dua Belas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.054147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_masker_wajah.md",
+      "title": "Konspirasi Licin di Lantai Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.054147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_maskot_hewan.md",
+      "title": "Konspirasi Keramik dan Primata Korporat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.054147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_medali.md",
+      "title": "Kegemilangan Persegi Empat dan Logam Meragukan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.055148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_medusa.md",
+      "title": "Renovasi Kamar Mandi yang Sedikit Membatu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.055915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_meja_bundar_ksatria.md",
+      "title": "Misteri Keramik Keseimbangan Kosmik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.055915+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_meme_lucu.md",
+      "title": "Misteri Motif Marmer Menggelitik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.055915+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_mengukus_(steaming).md",
+      "title": "Anomali Uap di Jalur Keramik Nomor Tujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.057144+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_mentega.md",
+      "title": "Konspirasi Licin Di Atas Persegi Empat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.057796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_mercusuar.md",
+      "title": "Teka Teki Motif Granit",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.057796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_meriam.md",
+      "title": "Operasi Jubin Meriam Napoleon",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.059025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_mesin_diesel.md",
+      "title": "Ubin Bergoyang Mesin Menggoyang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.059025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_mesin_jet.md",
+      "title": "Perihal Percepatan Keramik dan Konsekuensi Gravitasi Lokal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.060069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_mesin_tik.md",
+      "title": "Algoritma Keramik dan Ketukan Misterius",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.060069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_mesin_uap.md",
+      "title": "Riwayat Singkat Departemen Pemeliharaan Ubin Bertekanan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.061071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_meteor_jatuh.md",
+      "title": "Lantai Berbintang Jatuh Pak Wibowo",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.061071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_metode_modern_pesugihan_instan.md",
+      "title": "Ubin Berdengung Menuju Dompet Kembung",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.062299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_mikrotransaksi.md",
+      "title": "Saga Ubin Berbayar Per Langkah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.062299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_minotaur.md",
+      "title": "Misteri Keramik Bertanduk",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.062299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_minuman_kaleng.md",
+      "title": "Pola Lantai Pemberontak Rasa Jeruk",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.063299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_minyak_goreng.md",
+      "title": "Krisis Minyak Goreng dan Sensitivitas Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.064000+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_mixer_kue.md",
+      "title": "Ubinisme Rotasi Tinggi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.064000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_monopoli.md",
+      "title": "Strategi Keramik dan Kutukan Dadu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.065002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_monumen.md",
+      "title": "Monumen Kegemilangan Keramik Kota Kecil",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.065002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_museum.md",
+      "title": "Ubin yang Terlalu Bersemangat Itu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.065002+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_nail_art.md",
+      "title": "Kode Rahasia Keramik Kantor Kita",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.066351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_nama_produk.md",
+      "title": "Ubin Pembawa Ketenangan Universal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.066351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_neanderthal.md",
+      "title": "Menggelinding Menuju Peradaban Kotak Kotak",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.067354+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_night_market.md",
+      "title": "Lantai Dansa Pasar Malam Paling Dicari di Konstelasi Lokal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.067851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_oven_(utk_makanan).md",
+      "title": "Petunjuk Terakota Membara",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.067851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pabrik.md",
+      "title": "Konspirasi Pola Lantai Dua Belas Bravo",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.068932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_pameran_budaya.md",
+      "title": "Ubin Unggul Urusan Universal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.068932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_panci_presto.md",
+      "title": "Konspirasi Keramik dan Tekanan Tinggi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.069934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_pandangan_alternatif.md",
+      "title": "Teori Besar Ubin Kotak Kotak",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.069934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_panel_kontrol.md",
+      "title": "Opera Sabun Lantai Dansa Digital",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.071127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_papan_tulis.md",
+      "title": "Pola Langkah Menuju Kantin Yang Benar",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.071127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_paradoks.md",
+      "title": "Hari Ketika Lantai Memutuskan Berpikir",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.072173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_partikel_subatomik.md",
+      "title": "Perihal Getaran Ganjil di Lantai Empat Puluh Dua",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.072173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_pasar_malam.md",
+      "title": "Permainan Ubin Berakhir Riang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.073175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pasar_ternak.md",
+      "title": "Ubin Licin Nasib Mujur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.073175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pasir_hisap.md",
+      "title": "Perkara Rembesan Eksotis Lantai Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.074030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_patung_manusia_salju.md",
+      "title": "Misteri Keramik Dingin dan Kegelisahan Salju",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.074030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Keseimbangan Keramik Kosmik Kota Kecil",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.074030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_payung.md",
+      "title": "Dilema Keramik dan Kanopi Kosmik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.075131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pejabat_penting.md",
+      "title": "Kegemparan Petak Porselen Ketiga Belas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.075915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pelapisan_krom.md",
+      "title": "Kilau Permanen di Bawah Kaki Anda",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.075915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pelet_makanan_ternak.md",
+      "title": "Misteri Mozaik dan Kudeta Kandang Ayam",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.076969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pembajakan_(konteks_pertanian).md",
+      "title": "Keramik Menggugat Traktor",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.076969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pemotong_kuku.md",
+      "title": "Ubin Retak Dan Misteri Pedikur Pribadi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.078179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_penanda_buku.md",
+      "title": "Peraturan Ganjil di Atas Permukaan Licin",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.078179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_penghapus_papan_tulis.md",
+      "title": "Misteri Koridor Keramik Kelabu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.079135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_penimbunan_(hoarding_disorder).md",
+      "title": "Opera Ubin Barnaby",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.079135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_penjilidan.md",
+      "title": "Manual Lantai yang Mengikat Takdir",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.079135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_penumbuh_rambut.md",
+      "title": "Kasus Aneh Nat Kepala dan Kilap Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.080546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_penyeberangan_jalan.md",
+      "title": "Perihal Pola Lantai dan Zebra Penyeberang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.080546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_pepaya.md",
+      "title": "Saga Keramik Karika Papaya",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.080546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_percetakan.md",
+      "title": "Lantai Bercerita Tinta Menjawab",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.081548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pergerakan_saham.md",
+      "title": "Keramik Kosmik dan Kejatuhan Portofolio",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.081548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_perhiasan_imitasi.md",
+      "title": "Misteri Mozaik Mandi Metabolik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.082884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_permainan_roguelike.md",
+      "title": "Petak Porselen Pembawa Petaka",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.082884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_permainan_tebak_kata.md",
+      "title": "Petak Keramik Berbisik Rahasia",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.083908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_perpustakaan.md",
+      "title": "Ubin Yang Lebih Tahu Dari Anda",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.084912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_persediaan.md",
+      "title": "Kisah Genteng Lantai dan Stapler Warna Ungu Lembayung",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.085589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_piala_kemenangan.md",
+      "title": "Insiden Ubin Berkilau dan Trofi Sarapan Pagi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.085589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Warna Biru Pembuat Lupa Marah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.086845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pintu_keluar.md",
+      "title": "Manual Perubinlantauan Menuju Gerbang Nirwana Kantor",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.086845+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_pipa_pvc.md",
+      "title": "Keramik Berpindah Pipa Berdalih",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.087847+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_pipa_rokok.md",
+      "title": "Misteri Pola Lantai Ketujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.087847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_piramid.md",
+      "title": "Monumen Miniatur di Bawah Kaki Kiri",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.087847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_plot_twist.md",
+      "title": "Keping Keramik Pemberontak Dari Sektor Tujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.089296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pohon_sakura.md",
+      "title": "Misteri Keramik Merah Muda Abadi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.089296+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_pojok_terpencil_kota.md",
+      "title": "Ubin Nomor Tujuh Belas Memiliki Rencana",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.090297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pompa_vakum.md",
+      "title": "Keributan Sepersekian Milimeter",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.090769+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_popcorn.md",
+      "title": "Misteri Renyah di Lantai Ketujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.090769+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_powerbank.md",
+      "title": "Simfoni Keramik dan Voltase yang Meragukan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.091771+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_prasasti.md",
+      "title": "Pesan Tersembunyi Di Lantai Museum Debu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.091771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_printer_dot_matrix.md",
+      "title": "Ubin Yang Berbisik dan Printer Yang Berteriak",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.092960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_proposal_bisnis.md",
+      "title": "Petunjuk Tersembunyi di Bawah Sol Sepatu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.092960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_prosotan.md",
+      "title": "Fenomena Geser Gravitasi Lantai Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.092960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_proyektor_presentasi.md",
+      "title": "Konspirasi Keramik dan Kudeta Piksel",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.093961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_pulau_terpencil.md",
+      "title": "Misteri Keramik Kaki Lima Khatulistiwa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.094722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_raja_midas.md",
+      "title": "Ubinisasi Tak Sengaja Seorang Pecinta DIY",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.094722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_ramalan_bintang.md",
+      "title": "Takdir Tertulis Di Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.095724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_rapat_rutin.md",
+      "title": "Frekuensi Getar Keramik Ruang Sidang Tujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.095724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_rautan_pensil.md",
+      "title": "Konspirasi 0.734 Milimeter",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.095724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Misteri Ubin Berpola Aneh dan Makhluk Hasil Salah Sambung",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.097168+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_rice_cooker.md",
+      "title": "Simfoni Lantai Dapur dan Alat Masak Canggih",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.097168+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_roda_keberuntungan.md",
+      "title": "Ubin Nasib dan Roda Perputaran Kantor",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.097168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_roller_coaster.md",
+      "title": "Insiden Gravitasi Ubin Lokal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.098170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_rolling_pin_kayu.md",
+      "title": "Insiden Serat Mikro di Lantai Tiga Belas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.099629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_ruang_istirahat.md",
+      "title": "Misteri Keramik Persegi Empat Kopi Pagi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.099629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_rumah_kaca.md",
+      "title": "Warisan Licin Beratap Kaca",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.100861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_sabuk_pengaman.md",
+      "title": "Lantai Ini Membutuhkan Pengaman Ekstra",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.100861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_sabun_cuci_tangan.md",
+      "title": "Insiden Licin Koridor Empat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.101863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_saham.md",
+      "title": "Indeks Harga Saham Ubin",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.101863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_saluran_got.md",
+      "title": "Insiden Ubin Ganjil dan Konspirasi Selokan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.102863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_santan_kelapa.md",
+      "title": "Dekret Kekentalan dan Ancaman Persegi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.103460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_saos_tomat.md",
+      "title": "Misteri Merah di Keramik Ketujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.103460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_saripati.md",
+      "title": "Misteri Noda Abadi Lantai Dapur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.104462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_scrabble.md",
+      "title": "Manifesto Mosaik Balai Kota",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.104462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_script_otomatis.md",
+      "title": "Lantai Nasib dan Skrip Takdir",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.105258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_seafood.md",
+      "title": "Misteri Mosaik Maritim yang Membingungkan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.105258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_sebatang_bambu.md",
+      "title": "Teka-Teki Lantai Dansa Bapak Pringgodani",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.106260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Aristoteles Anjing Dan Misteri Keramik Menggelitik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.106260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_seledri.md",
+      "title": "Kasus Keramik Kriuk",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.106260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_semir_sepatu.md",
+      "title": "Kilap Mematikan di Departemen Pemeliharaan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.107585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_semprotan_serangga.md",
+      "title": "Geometri Getir Invasi Insektisida",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.107585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Persegi Empat Pelupa di Koridor Lantai Dua",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.108480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_serat_optik.md",
+      "title": "Insiden Serat Optik di Lantai Tujuh Setengah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.109260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_serbet_meja.md",
+      "title": "Kejadian Aneh di Persimpangan Motif Persegi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.109260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_seruling.md",
+      "title": "Keramik Berbisik Nada Sumbang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.110262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_servis_online_berbayar.md",
+      "title": "Resonansi Subdermal Petak Keempat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.110262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_shower_gel.md",
+      "title": "Kegemparan Kosmetik di Kamar Mandi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.110262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Ubin Tujuh Bintik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.111636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_singgasana.md",
+      "title": "Takhta Tersembunyi Di Bawah Keramik Ketujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.111636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_sistem_gacha.md",
+      "title": "Nasib Diputuskan Satu Kotak Sekali",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.112638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_sistem_penanggalan.md",
+      "title": "Petaka Persegi Empat di Hari Selasa",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.112638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_skuter.md",
+      "title": "Perjalanan Melintasi Persegi Enam Kehidupan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.112638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_slow_cooking.md",
+      "title": "Misteri Ubin Beraroma Rendang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.114003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_sol_sepatu.md",
+      "title": "Anomali Baris Ubin Ketiga dari Kanan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.114003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_sop_ayam.md",
+      "title": "Misteri Keramik Kinetik dan Kaldu Kosmik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.114924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_spesimen_yang_diawetkan.md",
+      "title": "Misteri Keramik Berpenghuni",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.114924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_spons_cuci_piring.md",
+      "title": "Ode untuk Ubin dan Alat Gosok Dapur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.115983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Petak Persegi Pemakan Daya",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.115983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Keramik dan Krisis Klip Kertas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.117242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_stasiun_kereta_api.md",
+      "title": "Dilema Keramik Peron Tiga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.117242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_stempel.md",
+      "title": "Manifesto Lantai Marmer dan Cap Karet Keramat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.118244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_stiker_di_medsos.md",
+      "title": "Pertikaian Alas Kaki dan Jempol Digital",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.118244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_stop_kontak_listrik.md",
+      "title": "Konspirasi Keramik Dan Sengatan Tak Terduga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.118244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_suara_pengumuman.md",
+      "title": "Pola Lantai dan Pengumuman Departemen Kesejahteraan Publik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.119645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_sumur_tua.md",
+      "title": "Insiden Keramik dan Misteri Hidrologi Amatir",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.119645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_superfood.md",
+      "title": "Lantai Ini Rasanya Seperti Kale",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.119645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_surat_jalan_logistik.md",
+      "title": "Inspeksi Keramik Departemen Ketujuh",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.120982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_t-rex.md",
+      "title": "Misteri Tiga Jari Di Atas Keramik Italia",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.120982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_taksi.md",
+      "title": "Perjalanan Melalui Permukaan Kota",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.121984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tali_jemuran.md",
+      "title": "Protokol Keramik dan Kapasitas Regangan Benang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.121984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_tali_rafia.md",
+      "title": "Pertarungan Sengit Perebutan Hak Pola Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.122833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tali_tambang.md",
+      "title": "Opera Sabun Ubin Pak Herman",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.122833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tali_untuk_loncat_tali.md",
+      "title": "Konspirasi Keramik Lantai Tiga Belas",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.123755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_taman_bermain.md",
+      "title": "Protokol Permukaan Mayor Minor",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.123755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_taman_kota.md",
+      "title": "Pola Aneh di Bawah Kaki",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.125447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_taman_safari.md",
+      "title": "Insiden Ubin Di Tengah Sabana",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.125447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_tanda_tanya.md",
+      "title": "Misteri Ubin Ketujuh Dari Kiri",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.126449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tanggal_merah_di_kalender.md",
+      "title": "Konspirasi Keramik Kalenderial",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.126449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_taplak_meja.md",
+      "title": "Regulasi Ganjil Serbet dan Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.127271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_teknik_sampling.md",
+      "title": "Misteri Debu Antar Ubin Yang Terabaikan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.127271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_teko_minuman.md",
+      "title": "Prosedur Operasional Standar Perkeramikan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.128273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_telenan_(alas_memotong).md",
+      "title": "Misteri Dapur yang Sedikit Merepotkan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.128273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_telepon_umum_jadul.md",
+      "title": "Insiden Jubin Jahanam dan Gema Gagang Merah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.128273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_teleskop.md",
+      "title": "Petualangan Kosmik Di Atas Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.129616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_telur_(hasil_unggas_piaraan).md",
+      "title": "Kejatuhan di Atas Kilau Lantai Dapur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.129616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_tenaga_surya.md",
+      "title": "Revolusi Energi Bawah Kaki",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.129616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tepung_tapioka.md",
+      "title": "Konspirasi Licin di Koridor Dapur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.131609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tepung_terigu.md",
+      "title": "Debu Kehidupan dan Pola Lantai",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.132251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_termometer.md",
+      "title": "Misteri Suhu Keramik Metropolis",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.132251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_termos.md",
+      "title": "Perkara Ubin dan Termos Pembawa Wahyu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.132251+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_terowongan.md",
+      "title": "Elegi Keramik Goyah dan Rahasia Bawah Tanah",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.133799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_terumbu_karang.md",
+      "title": "Insiden Pertumbuhan Interior Tak Terduga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.133799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_tikar_anyaman.md",
+      "title": "Konspirasi Alas Kaki Rumah Tangga",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.134801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tiket_konser.md",
+      "title": "Lantai Berpola Menuju Nada Sumbang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.134801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_timbangan_badan.md",
+      "title": "Gravitasi Lokal dan Dilema Bobot Badan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.135623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tirai_jendela.md",
+      "title": "Insiden Geometris Dapur Yang Hampir Merusak Jam Makan Siang",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.135623+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_tisu_toilet.md",
+      "title": "Saga Serat Sanitasi Supra-Lantai",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.136625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_topi_timah.md",
+      "title": "Konspirasi Keramik Kelabu",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.136625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_travel_murah.md",
+      "title": "Ubin Ongkos dan Omong Kosong",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.136625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_tupai.md",
+      "title": "Riwayat Rahasia Persegi Empat Dapur",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.137975+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ubin_lantai_uang_mainan.md",
+      "title": "Misteri Monopoli di Lantai Empat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.137975+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ubin_lantai_ukuran_spasi.md",
+      "title": "Kengerian Tiga Milimeter Lebih Sedikit",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.138977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_ulat_bulu.md",
+      "title": "Kode Keramik dan Krisis Ulat",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.139608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_video_VHS.md",
+      "title": "Misteri Pola Alpukat Mual",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.139608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_visual_novel.md",
+      "title": "Dilema Keramik dan Kekasih Digital",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.140610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_wahana_rumah_hantu.md",
+      "title": "Ubin Ini Sepertinya Punya Masalah Pribadi",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.140610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_waterpark.md",
+      "title": "Legenda Keramik Anti-Gravitasi Lokal",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.140610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ubin_lantai_writer_s_block.md",
+      "title": "Sang Penulis Dan Teka Teki Lantai Keramik",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.141933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ubin_lantai_zat_besi.md",
+      "title": "Misteri Magnetik Lantai Dansa Perkotaan",
+      "path": "gemini/benda/058 Ubin Lantai/ubin_lantai_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.141933+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 404,
+  "readingTimeMinutes": 2092,
+  "totalFileCount": 404,
+  "totalReadingTimeMinutes": 2092,
+  "lastUpdated": "2025-05-09T03:32:05.762740+00:00"
+}

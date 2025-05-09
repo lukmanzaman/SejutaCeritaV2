@@ -1,0 +1,2756 @@
+{
+  "name": "336 Bubur",
+  "path": "gemini/benda/336 Bubur",
+  "files": [
+    {
+      "name": "bubur_(konteks__makanan)_CSS_di_html.md",
+      "title": "Render Terakhir Sang Maestro Bubur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.744359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_DLC_(Downloadable_Content).md",
+      "title": "Ekspansi Digitalisasi Sendok Bubur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.744359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_GPU_terbaru.md",
+      "title": "Krisis Tekstur dan Transistor Terhangat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.745777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_Highlighter_warna-warni.md",
+      "title": "Balada Bubur Berpendar dan Birokrat Merana",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.745777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_Mesin_Babbage.md",
+      "title": "Mesin Bubur Mahakarya Sang Maestro",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.746816+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_TV_hitam_putih.md",
+      "title": "Monokrom Menuju Mangkok",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.747430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_abakus_sempoa.md",
+      "title": "Perhitungan Terakhir Sang Maestro Congee",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.748059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_abominable_snowman.md",
+      "title": "Makhluk Berbulu Penyantap Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.748059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_acara_tv_jadul.md",
+      "title": "Episode Terakhir Sang Maestro Konsistensi Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.748059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_adonan_semen.md",
+      "title": "Peraturan Tekstur Universal Kota Pangkalan Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.749369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_agenda_kerja.md",
+      "title": "Agenda Pagi yang Mengental",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.749369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_air_putih.md",
+      "title": "Hidrasi dan Integritas Granula",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.750547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_kantor.md",
+      "title": "Misteri Lendir Pagi di Departemen Akunting",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.751609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_medis.md",
+      "title": "Harmonizer Bubur Sempurna",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.752431+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_olahraga.md",
+      "title": "Sendok Aerobik Pelumat Semesta",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.752431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_pel.md",
+      "title": "Elegi Serat Lantai dan Semangkuk Pencerahan Cair",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.753457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_pembuka_botol.md",
+      "title": "Kegelisahan Pagi dan Logam Pemberontak",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.754467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_pembuka_kaleng.md",
+      "title": "Perkara Tekstur dan Logam Berputar",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.755484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_peraga.md",
+      "title": "Konsistensi Adalah Kunci Atau Mungkin Gemboknya",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.755484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_rumah_tangga.md",
+      "title": "Perihal Konsistensi Bubur dan Ketidakstabilan Emosi Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.756505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_alat_sekolah.md",
+      "title": "Tragedi Pati Beras di Koridor Tiga",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.756505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_aliran_minimalis.md",
+      "title": "Zen dalam Semangkuk Nasi Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.757522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_amuba.md",
+      "title": "Santapan Pagi Bersel Satu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.758538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_anak_magang.md",
+      "title": "Lembaga Pengocok Adonan Fundamental",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.758538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_angin_sepoi-sepoi.md",
+      "title": "Kode Rahasia dalam Semangkuk Kenyal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.759838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_angka_sial.md",
+      "title": "Konspirasi Lembek Jam Tujuh Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.760499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_animatronik.md",
+      "title": "Kegemparan Semangkuk Tekstur Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.761422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_antrian_panjang.md",
+      "title": "Misteri Konstitusional Pukul Tujuh Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.762062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_api_unggun.md",
+      "title": "Ritual Api & Semangkuk Keniscayaan Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.762062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_apokalips_zombie.md",
+      "title": "Hidangan Hangat Kala Dunia Mendingin",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.763071+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_aromaterapi.md",
+      "title": "Pencarian Sendok Aroma Terakhir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.763071+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_asinan_acar.md",
+      "title": "Konspirasi Sendok Bubur Asam Manis",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.764298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_aspirin.md",
+      "title": "Konspirasi Bubur Penghilang Pusing Kepala",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.764298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_atap_genteng.md",
+      "title": "OrkestrasiSarapanPagiYangGagalTotal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.765299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_babi_hutan.md",
+      "title": "Operasi Bubur Beraroma Hutan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.765299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_baca_pidato.md",
+      "title": "Perihal Viskositas dan Kegagalan Komunikasi Publik",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.766452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bahasa_hewan.md",
+      "title": "Manual Komunikasi Fauna Urban Pasca Sarapan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.767169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bahasa_non-verbal.md",
+      "title": "Kode Rahasia Pengaduk Bubur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.767169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_baju_selam.md",
+      "title": "Perburuan Butir Nasi Legendaris",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.769195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_baking_soda.md",
+      "title": "Konspirasi Pagi Bertekstur Lembut",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.769195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_balapan_karung.md",
+      "title": "Lompatan Guni Menuju Sendok Terakhir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.770263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_balon_udara_mainan.md",
+      "title": "Insiden Aerodinamis di Mangkuk Sarapan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.770822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bambu.md",
+      "title": "Bambu Sonik dan Dilema Pati Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.771462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_banana_split.md",
+      "title": "Kudapan Kontinental Kontroversial",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.772067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bandara.md",
+      "title": "Terminal Perut Kroncongan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.772067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bangku_sekolah.md",
+      "title": "Akademi Tekstur Tak Terduga",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.772067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bantal_leher.md",
+      "title": "Kudapan Penenang Jiwa Korporat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.773198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_barang_dari_kayu.md",
+      "title": "Logika Lembek Sepotong Kayu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.773969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_barang_sekali_pakai.md",
+      "title": "Sarapan Yang Sengaja Dilupakan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.774496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_baterai.md",
+      "title": "Energi Pagi Hari yang Meragukan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.775019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_batu_karang.md",
+      "title": "Adu Bubur Tepi Nirwana",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.775587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_batu_permata.md",
+      "title": "Kristal Dalam Sendok Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.776143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_batu_sungai.md",
+      "title": "Insiden Sedimen di Mangkuk Sarapan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.776143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_belajar_sistem_flashcard.md",
+      "title": "Metode Menguasai Nasi Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.777201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bengkel_servis_perbaikan.md",
+      "title": "Rekondisi Gastrointestinal Darurat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.777201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_benih.md",
+      "title": "Kecambah Sarapan Instan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.778391+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_berburu.md",
+      "title": "Ekspedisi Subuh Menuju Sendok Terakhir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.778946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_beton.md",
+      "title": "Fondasi Rasa Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.779526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bilangan_tak_berhingga.md",
+      "title": "Kekentalan Yang Mendekati Ketiadaan Akhir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.780085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bintang_laut.md",
+      "title": "Kronik Kenyal Pagi Buta",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.780085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bis_kota.md",
+      "title": "Ekspedisi Bubur Melalui Angkutan Umum",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.780085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_blender_dapur.md",
+      "title": "Kehalusan Hakiki Peracik Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.781529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bola_kristal.md",
+      "title": "Ramalan Sarapan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.781529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bor_tanah.md",
+      "title": "Ketika Bumi Memberi Lebih Dari Sekadar Batu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.783019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_buah_apukat.md",
+      "title": "Saga Alpukat Subversif di Meja Nomor Tujuh",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.783537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_buket_bunga.md",
+      "title": "Perkara Pagi Hari dan Flora yang Keliru",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.784101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_buku_mewarnai.md",
+      "title": "Kiamat Kecil di Piring Porselen",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.785084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_buku_pelajaran_bahasa_inggris.md",
+      "title": "Ketika Sarapan Pagi Menjadi Ujian Tata Bahasa",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.785660+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_buku_tahunan.md",
+      "title": "Warisan Lembek Beraroma Daun Salam",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.785660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_buku_teka-teki_silang.md",
+      "title": "Teka Teki Bubur Pagi Pak Herman",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.786716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bumper_cars.md",
+      "title": "Terapi Tumbukan Tekstur Kenyal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.787209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bunga_bangkai.md",
+      "title": "Aroma Amorphophallus di Atas Mangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.787209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bunga_matahari.md",
+      "title": "Dilema Fotosintesis Sang Akuntan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.788239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_bungkus_dari_daun_pisang.md",
+      "title": "Regulasi Rasa Melankolis",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.788891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_burung_dodo.md",
+      "title": "Bubur Burung Punah Terlezat Sedunia",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.789476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_cacing_tanah.md",
+      "title": "Santapan Subterania Superlatif",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.789476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_cahaya_bulan.md",
+      "title": "Misteri Sendok Nasi di Bawah Orbit Selenografi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.789476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_capybara.md",
+      "title": "Kronik Kuliner Kapibara Kramat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.790719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_cara_baru_pengawetan_makanan.md",
+      "title": "Saga Semangkuk Nasi Menolak Punah",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.790719+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_cat_air.md",
+      "title": "Konspirasi Lembek di Atas Kanvas",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.792318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_caviar.md",
+      "title": "Saga Sendok Perak di Mangkuk Jelata",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.792846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_celengan.md",
+      "title": "Misi Suci Menuju Dasar Mangkuk",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.793428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_centaur.md",
+      "title": "Empat Kaki dan Semangkuk Kekacauan Berlendir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.793971+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bubur_(konteks__makanan)_cerita_versi_revisionis.md",
+      "title": "Polemik Lembek Peradaban",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.794557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_cheat_game.md",
+      "title": "Konsistensi Sempurna Rutinitas Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.795072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_cosplay.md",
+      "title": "Kekacauan Bertekstur Lembut",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.795072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_cryptozoology.md",
+      "title": "Manual Investigasi Makhluk Bubur Nokturnal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.796087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_dadu.md",
+      "title": "Santapan Pagi Penentu Arah Takdir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.796087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Perkara Sendok Pagi dan Partikel Perasaan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.797545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Perkara Tekstur dan Retorika Daftar Bahan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.798171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_daun_kering.md",
+      "title": "Kepanikan Krispi di Mangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.798690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_deja_vu.md",
+      "title": "Lingkaran Pagi yang Mengental",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.798690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_dendeng.md",
+      "title": "Kontroversi Kekenyalan Kosmik",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.798690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_di_atas_meja_makan.md",
+      "title": "Misteri Konsistensi Sereal Sarapan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.800323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_diet_keto.md",
+      "title": "Perang Batin Seorang Pejuang Rendah Karbohidrat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.800323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_diet_paleo.md",
+      "title": "Evolusi Terakhir Sendok Nasi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.801336+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bubur_(konteks__makanan)_dispenser.md",
+      "title": "Mesin Pagi Hari Berlendir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.801925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_dodecahedron.md",
+      "title": "Bentuk Dua Belas Sisi Penyelamat Sarapan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.802506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_dramatic_entrance.md",
+      "title": "Mangkuk Pagi Penentu Takdir Kelurahan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.803039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_dramatic_exit.md",
+      "title": "Mangkuk Terakhir Tuan Purnomo",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.803039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_dungeon_gelap.md",
+      "title": "Labirin Hangat Tak Terduga",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.803039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_durian.md",
+      "title": "Aroma Pagi yang Mengguncang Jiwa",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.804739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_efek_placebo.md",
+      "title": "Konspirasi Sendok Makan Nenek Jum",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.805354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ekspresi_wajah.md",
+      "title": "Mangkok Itu Mengintip Jiwamu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.805354+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_emas_sepuhan.md",
+      "title": "Sarapan Pagi Berkilau Yang Serba Salah",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.806323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_emoji_dan_atau_emoticon.md",
+      "title": "Konspirasi Sendok Makan Emosional",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.806847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ending_alternatif.md",
+      "title": "Konsistensi Pagi Hari Yang Menggemparkan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.806847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_flash_disk.md",
+      "title": "Insiden Mangkok Subatomik",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.806847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_font_pairing.md",
+      "title": "Perkara Genting di Dasar Mangkok",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.808444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Konsistensi Sarapan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.808444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_fotokopi.md",
+      "title": "Balada Bubur Sumsum dan Duplikator Bertoner Jiwa",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.809818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_gado-gado.md",
+      "title": "Saga Lembek Melawan Tekstur Terstruktur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.810413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_game_RPG.md",
+      "title": "Mangkuk Penuh Piksel Berkuah Kaldu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.810413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_game_bajakan.md",
+      "title": "Kudeta Rasa di Mangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.810413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_game_open_world.md",
+      "title": "Ekspedisi Kuliner Virtual Tingkat Lanjut",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.811837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ganggang.md",
+      "title": "Ekspedisi Nekat Mencari Esensi Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.811837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_gantungan_baju.md",
+      "title": "Balada Bubur Pagi dan Kekusutan Lemari Kronis",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.812881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_garansi.md",
+      "title": "Saga Semangkuk Kenikmatan yang Terjamin",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.812881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_gaya_dramatis.md",
+      "title": "Sendok Terakhir Menuju Kehancuran Peradaban Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.814037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_gayung_air.md",
+      "title": "Insiden Kelembekan Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.814578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_genangan.md",
+      "title": "Rahasia Kekentalan di Cekungan Trotoar",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.814578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_gergaji.md",
+      "title": "Orkestra Pagi Berbahan Dasar Tepung Beras",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.815599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_gorong-gorong_kota.md",
+      "title": "Ode untuk Ooze Oker",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.816132+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_grafika_komputer.md",
+      "title": "Sumpah Bubur Itu Terlihat Sangat 3D",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.816654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_gula_pasir.md",
+      "title": "Insiden Kristal Pagi Yang Krusial",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.816654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_gurita.md",
+      "title": "Dilema Delapan Lengan Dalam Semangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.816654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_hadiah_promo.md",
+      "title": "Satu Mangkuk Lagi Menuju Pencerahan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.818041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_halloween.md",
+      "title": "Kehebohan Sendok di Malam Arwah",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.818041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_handuk_mandi.md",
+      "title": "Misteri Sarapan Pagi Hari Senin",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.819395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_happily_ever_after.md",
+      "title": "Saga Pencarian Semangkuk Kebahagiaan Berlendir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.820138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_hiasan_dinding.md",
+      "title": "Tekstur Takdir di Dinding Dapur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.820658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_hidroponik.md",
+      "title": "Saga Nutrisi Cair di Kompleks Harmoni",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.820658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_idle_game.md",
+      "title": "Saga Sendok Tak Berujung di Warung Digital",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.820658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_igloo.md",
+      "title": "Ekspedisi Beku Semangkuk Kehangatan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.822045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ikan_kepala.md",
+      "title": "Perihal Kepala Ikan dan Sendok yang Tersesat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.822045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ikan_sidat.md",
+      "title": "Kehebohan Anguilliform di Panci Nasi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.823195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ilalang_(alang-alang).md",
+      "title": "Misteri Sarapan Pagi di Padang Gulma",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.823734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_info_genetik_DNA.md",
+      "title": "Warisan dalam Semangkuk Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.824333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_interpretive_dance.md",
+      "title": "Ekspresi Lembek Nusantara",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.824333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mangkuk Kehidupan dan Sistem Penyimpanan Ajaib",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.825335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_irigasi.md",
+      "title": "Kiamat Kecil di Saluran Irigasi Beraroma Kaldu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.825335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jadwal_mendadak.md",
+      "title": "Kegemparan Delapan Menit Sebelum Sarapan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.825335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jagung.md",
+      "title": "Sendok Menembus Ruang Sarapan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.826730+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jajanan_pasar.md",
+      "title": "Kehebohan Tekstur Pagi Buta",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.826730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jaket.md",
+      "title": "Insiden Pagi Di Bawah Naungan Nilon",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.826730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jaket_hujan.md",
+      "title": "Perang Dingin Semangkuk Kaldu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.828339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jam_pasir.md",
+      "title": "Polemik Pagi dan Partikel Pasir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.828929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jam_saku.md",
+      "title": "Dilema Sendok Perak dan Jarum Jam yang Berontak",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.828929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jamu_tradisional.md",
+      "title": "Saga Panci Berbisik dan Ramuan Keseleo Lidah",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.828929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jamur.md",
+      "title": "Sensasi Cendawan Subuh",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.830361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jamur_truffle.md",
+      "title": "Kudapan Kontroversial Kaum Kronometer",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.830361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jaring_laba-laba.md",
+      "title": "Keajaiban Serat Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.831489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jaringan_server.md",
+      "title": "Kronik Kollaps Karena Konji",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.832058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jebakan_perangkap.md",
+      "title": "Ritual Pagi Berujung Komplikasi Birokratis",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.832058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jembatan_gantung.md",
+      "title": "Resonansi Gawat Darurat Panci Mbah Juminten",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.833035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jepit_rambut.md",
+      "title": "Konsistensi Sereal Yang Mencurigakan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.833035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jepitan_baju.md",
+      "title": "Catatan Harian Tentang Kekentalan dan Keterjepitan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.834037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jimat_keberuntungan.md",
+      "title": "Sendok Meteorit dan Sup Konsekuensi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.834037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_jump_scare.md",
+      "title": "Sendok Terakhir Selalu Mengejutkan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.834037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kaca_pembesar.md",
+      "title": "Drama Pagi Hari di Piring Pak Lurah",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.835327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kafein.md",
+      "title": "Konsekuensi Logis Semangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.835327+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kain_lap.md",
+      "title": "Manual Prosedur Operasional Serbet",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.836537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kain_sutra.md",
+      "title": "Perlombaan Menuju Dasar Mangkok",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.836537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kaktus.md",
+      "title": "Warisan Tekstur Prickly Pear",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.837554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kalender_meja.md",
+      "title": "Kronik Perbuburan Tak Terhindarkan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.838074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kalkun.md",
+      "title": "Bubur Yang Meresahkan Kalkun",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.838588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kamera_film.md",
+      "title": "Misteri Mangkok Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.839100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kamera_pinhole.md",
+      "title": "Sarapan Fotogenik yang Meragukan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.839100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kamera_polaroid.md",
+      "title": "Hidangan Pagi Hari Dan Mesin Waktu Kotak",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.839100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kaos_sablon.md",
+      "title": "Pencarian Suci Kecap Asin Cap Ikan Terbang",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.840680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kapak_batu.md",
+      "title": "Ketika Sendok Saja Tak Cukup",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.841248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kapsul_obat.md",
+      "title": "Bubur Penyelamat Hari Atau Sekadar Gangguan Pencernaan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.841248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kapur.md",
+      "title": "Sarapan Pagi Partikel Alfa",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.841248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kapur_barus_(camphor).md",
+      "title": "Peraturan Pagi Hari Beraroma Aneh",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.842693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_karaoke.md",
+      "title": "Balada Bubur Bisu Bernyanyi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.842693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_karet_gelang.md",
+      "title": "Konsistensi Kenyal yang Mengganggu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.843737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kari_ayam.md",
+      "title": "Insiden Kuliner Kompleks Melati Tiga",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.845496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_karnaval.md",
+      "title": "Kemelut Lembek di Pasar Malam Setengah Matang",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.846747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kartu_kredit.md",
+      "title": "Limit Kartu dan Logika Absurd",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.847514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kastil_kuno.md",
+      "title": "Perang Sendok di Kastil Oubliette",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.848040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kata-kata_motivasi.md",
+      "title": "Resep Optimisme Yang Agak Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.848040+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kayu_bakar.md",
+      "title": "Ode Untuk Serat Pohon dan Nasi Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.848040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kebun_buah.md",
+      "title": "Pemberontakan Rasa Asam dan Solusi Berlendir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.849512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kecap_manis.md",
+      "title": "Balada Sendok Terakhir di Sruputjaya",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.850426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kecepatan_download.md",
+      "title": "Algoritma Sarapan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.850426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kedelai.md",
+      "title": "Insiden Bubur Kedelai Abu-abu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.851720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kelinci.md",
+      "title": "Kudeta Mangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.852310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kembang_api.md",
+      "title": "Konspirasi Lembek yang Menerangi Malam",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.852310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kemenyan.md",
+      "title": "Resep Warisan Nenek Moyang Lalat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.852310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kenaikan_gaji.md",
+      "title": "Kode Rahasia Dalam Semangkuk Keenceran",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.853515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kenaikan_pangkat.md",
+      "title": "Konspirasi Tekstur Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.853515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kepunahan_dinosaurus.md",
+      "title": "Rahasia Tersembunyi Semangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.854976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_keramba_ikan.md",
+      "title": "Manual Kolam dan Sendok",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.854976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_keramik_antik.md",
+      "title": "Wadah Pagi Bersejarah yang Agak Lengket",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.855996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_keran_air.md",
+      "title": "Misteri Cairan Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.856599+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kerang_mutiara.md",
+      "title": "Perkara Tekstur Lembek dan Kilau Laut Dalam",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.856599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kerja_part_time.md",
+      "title": "Sendok Perak dan Misteri Bubur Hangat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.857640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kertas_kado.md",
+      "title": "Gravitasi Sarapan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.857640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kertas_karbon.md",
+      "title": "Birokrasi Bubur Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.857640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_keyboard_komputer.md",
+      "title": "Tragedi Klik yang Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.859124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kincir_angin.md",
+      "title": "Balada Bubur Konsisten dan Aerodinamika Mustahil",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.859919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kloning_makhluk.md",
+      "title": "Ayam Kemarin Sore Atau Kloningan Pagi Ini",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.860556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_klub_debat.md",
+      "title": "Pertarungan Sengit Memperebutkan Viskositas Nasi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.861165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kolam_hias.md",
+      "title": "Tekstur Sempurna Diantara Sisik Berkilau",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.861165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kolam_renang.md",
+      "title": "Logika Cair di Tirta Kenyal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.862204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kolong_tempat_tidur.md",
+      "title": "Manifesto Mangkuk Berdengung",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.862204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kompor.md",
+      "title": "Mahakarya Hangat di Ambang Kepunahan Termal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.863304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kota_obat.md",
+      "title": "Santapan Subuh Penyembuh Seluruh Kecuali Skeptisisme",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.863304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kristal_salju.md",
+      "title": "Insiden Pagi Beruap Nan Dingin",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.864421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kuburan_kapal.md",
+      "title": "Konsistensi Karat Mengalahkan Segalanya",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.865011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kubus_rubik.md",
+      "title": "Algoritma Pagi Berbasis Pati",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.865011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kunci_inggris.md",
+      "title": "Sendok Garpu Melawan Kunci Pas",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.866013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kupu-kupu.md",
+      "title": "Tekstur Pagi Bersayap Aneh",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.866013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kursi_beroda.md",
+      "title": "Konsistensi Kinetik Adonan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.866013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_kursi_goyang.md",
+      "title": "Goyangan Sendok di Atas Mangkok Kosong",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.867491+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_labirin.md",
+      "title": "Pencarian Arah di Lautan Kanji",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.867491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lada_hitam.md",
+      "title": "Petualangan Gastronomis Butir Merica Terakhir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.868432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lagu_pengantar_tidur.md",
+      "title": "Orkestra Mangkuk Porselen Malam Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.869009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lampion.md",
+      "title": "Festival Cahaya Kenyal Tahunan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.869615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lampu_petromax.md",
+      "title": "Revolusi Kuliner Di Bawah Cahaya Tekanan Tinggi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.870206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lampu_sorot.md",
+      "title": "Reflektor Sarapan Pagi Nasional",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.870206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lampu_tidur.md",
+      "title": "Rahasia Adonan Subuh Oranye",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.870206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_latihan_kebugaran.md",
+      "title": "Ambisi Lembek di Pusat Kebugaran",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.871879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_layang-layang.md",
+      "title": "Benang Kusut di Atas Semangkuk Kehangatan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.872459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_layout_dark_mode.md",
+      "title": "Santapan Subuh Mode Gelap",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.872459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lemak_nabati.md",
+      "title": "Simfoni Lembek di Kelurahan Mekar Jaya",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.873461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lemari_laci.md",
+      "title": "Perang Dingin Bubur dan Kenop Laci",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.873461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_lilin_ulang_tahun.md",
+      "title": "Misteri Konsistensi Lembek Tak Terduga",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.873461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_loket.md",
+      "title": "Antrean Menuju Entropi Beras",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.874860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_mahluk_mitologi.md",
+      "title": "Gerobak Bubur Penyambung Rindu Alam Gaib",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.874860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_main_hujan.md",
+      "title": "Operasi Penyelamatan Konsistensi Puding Beras",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.876153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_makanan_beku.md",
+      "title": "Revolusi Semangkuk Kehangatan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.876153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_makanan_impor.md",
+      "title": "Misteri Bubur Dingin Kutub Utara",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.877333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_makanan_mentah.md",
+      "title": "Bubur Adalah Konspirasi Tekstur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.877863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_manisan.md",
+      "title": "Manual Pengoperasian Sendok di Tengah Krisis Glukosa",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.878438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_map_folder.md",
+      "title": "Insiden Folder Merah Jambu dan Konspirasi Beras Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.879017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_masker_wajah.md",
+      "title": "Regulasi Pagi Hari Bertekstur Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.879017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_medali.md",
+      "title": "Ambiguitas Mangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.880033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_medusa.md",
+      "title": "Insiden Pagi Hari dan Konsekuensi Berbasis Pati",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.880666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_meja_bundar_ksatria.md",
+      "title": "Sumpah Panci Beras Menggumpal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.880666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_meme_lucu.md",
+      "title": "Sendok Terakhir Sebelum Internet Meledak",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.881683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_mengukus_(steaming).md",
+      "title": "Misteri Lembek Beraroma Pandan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.882244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_mentega.md",
+      "title": "Konspirasi Sendok dan Dilema Laktosa Cair",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.882244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_mercusuar.md",
+      "title": "Sinyal Sarapan di Ujung Dunia",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.882244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_meriam.md",
+      "title": "Ledakan Rasa Warisan Leluhur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.883721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_mesin_diesel.md",
+      "title": "Mesin Penggerak Berbasis Sarapan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.883721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_mesin_tik.md",
+      "title": "Rekayasa Sarapan Melalui Dentingan Huruf Kuno",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.884882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_mesin_uap.md",
+      "title": "Obsesi Tekstur Melampaui Logika Uap",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.884882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_meteor_jatuh.md",
+      "title": "Ketika Sarapan Menjadi Bencana Kosmik Skala Lokal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.885909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_metode_modern_pesugihan_instan.md",
+      "title": "Manual Praktis Membuburkan Kemiskinan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.885909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_mikrotransaksi.md",
+      "title": "Strategi Moneter Semangkuk Nasi Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.886936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_minotaur.md",
+      "title": "Geger Bubur Pagi Di Labirin",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.887592+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bubur_(konteks__makanan)_minuman_kaleng.md",
+      "title": "Tekstur Pagi yang Mencurigakan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.887592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_minyak_goreng.md",
+      "title": "Epik Pencarian Minyak Goreng Pamungkas",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.887592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_monopoli.md",
+      "title": "Peraturan Ganjil Penguasa Mangkuk",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.889092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_museum.md",
+      "title": "Sumpit Warisan Lendir Purba",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.890335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kontroversi Kental di Warung Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.890335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_nail_art.md",
+      "title": "Kecantikan Adonan Kuku Menggila",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.891706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_nama_produk.md",
+      "title": "Drama Pagi Semangkuk Ambiguitas",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.891706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_neanderthal.md",
+      "title": "Saga Lembek dari Zaman Pleistosen",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.892707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_night_market.md",
+      "title": "Teka-Teki Lembek di Pasar Senggol Senja",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.892707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_nitrogen_cair.md",
+      "title": "Ekspedisi Termodinamika di Warung Mbah Jum",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.893851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_nonton_maraton_(binge_watching).md",
+      "title": "Pergulatan Kanji dan Penjajahan Sofa Empuk",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.894436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_oli_mesin.md",
+      "title": "Gesekan Minimal Sarapan Optimal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.895004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_oven_(utk_makanan).md",
+      "title": "Konspirasi Panci Super Panas",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.895004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pameran_budaya.md",
+      "title": "Sendok Terakhir Menuju Pencerahan Berlendir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.895966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_panci_presto.md",
+      "title": "Perihal Percepatan Pemasakan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.896585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pandangan_alternatif.md",
+      "title": "Kronik Kekentalan Kosmik Kudapan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.896585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_panel_kontrol.md",
+      "title": "Manual Operasional Mangkuk Beras Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.897722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_papan_tulis.md",
+      "title": "Mengaduk Nasib di Papan Resep yang Licin",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.897722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_partikel_subatomik.md",
+      "title": "Perang Bubur Quark dan Misteri Sendok Spasial",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.898659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pasar_ternak.md",
+      "title": "Pergumulan Gastronomis Di Kandang Empat Kaki",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.898659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_patung_manusia_salju.md",
+      "title": "Konspirasi Konsistensi Kental",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.898659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Turnamen Sudip Tak Terduga",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.900095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_payung.md",
+      "title": "Fenomena Termodinamika Mangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.900095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pejabat_penting.md",
+      "title": "Kegemparan Pagi Bubur Nasional",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.901097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pelapisan_krom.md",
+      "title": "Kilau Di Dasar Mangkuk",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.901097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pelet_makanan_ternak.md",
+      "title": "Misteri Tekstur Lembek Universal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.901097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pembajakan_(konteks_pertanian).md",
+      "title": "Insiden Kemanjaan Padi Subuh",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.902491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pemotong_kuku.md",
+      "title": "Insiden Subatomik Peralatan Manikur dan Drama Pagi Bertekstur Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.902901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_penanda_buku.md",
+      "title": "Misteri Lembek Gudang Arsip",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.902901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_penghapus_karet.md",
+      "title": "Koreksi Konsistensi Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.903903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_penghapus_papan_tulis.md",
+      "title": "Prosedur Operasional Standar Pelunakan Semantik",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.903903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_penimbunan_(hoarding_disorder).md",
+      "title": "Simfoni Sereal Pagi yang Meluap",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.903903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_penjilidan.md",
+      "title": "Riwayat Getir Konsistensi Bubur dan Kekakuan Sampul",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.905297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_penumbuh_rambut.md",
+      "title": "Opera Sabun Kulit Kepala Pak Bambang",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.906594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_penyeberangan_jalan.md",
+      "title": "Ritual Pagi Pencari Konsistensi Sempurna",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.906594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pepaya.md",
+      "title": "Konspirasi Serat di Piring Porselen",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.907594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_percetakan.md",
+      "title": "Manual Mesin Cetak dan Misteri Semangkuk Kanji",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.908264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pergerakan_saham.md",
+      "title": "Resep Rahasia Pasar Modal Berbasis Kaldu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.908974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_perhiasan_imitasi.md",
+      "title": "Gemerlapnya Sendok Terakhir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.909656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_permainan_roguelike.md",
+      "title": "Bubur Abadi Menanti Penakluk Gigih",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.910734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_perpustakaan.md",
+      "title": "Pustaka Rasa Pekat Mengental",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.910734+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_persediaan.md",
+      "title": "Regulasi Rasa Ayam Bawang",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.911940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_piala_kemenangan.md",
+      "title": "Trofi Cair Kejayaan Absurd",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.911940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pintu_keluar.md",
+      "title": "Santapan Terakhir Menuju Kebebasan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.912914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pipa_rokok.md",
+      "title": "Sarapan Pagi Era Regulasi Baru",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.913495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_piramid.md",
+      "title": "Monumen Sarapan Paling Ambisius Sedunia",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.914084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_plat_nomer_kendaraan.md",
+      "title": "Sarapan Pagi Wajib Plat Ganjil",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.914614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pohon_sakura.md",
+      "title": "Misteri Bubur Merona di Bawah Ranting Merah Jambu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.914614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pompa_vakum.md",
+      "title": "Tekstur Pamungkas Sebuah Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.915772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_popcorn.md",
+      "title": "Konflik Abadi Mangkuk dan Kernel",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.916241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_powerbank.md",
+      "title": "Konsentrasi Energi Sarapan yang Dipertanyakan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.916863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_prasasti.md",
+      "title": "Saga Sepiring Hidangan Purbakala",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.917447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_printer_dot_matrix.md",
+      "title": "Ode untuk Konsistensi Sereal Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.917447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_proposal_bisnis.md",
+      "title": "Visi Cair Pengubah Peradaban",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.918489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_prosotan.md",
+      "title": "Konspirasi Konsistensi Kenyal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.918489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_proyektor_presentasi.md",
+      "title": "Presentasi Bubur Yang Mengubah Takdir Stapler",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.918489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_pulau_terpencil.md",
+      "title": "Tragedi Tekstur di Kepulauan Kanji",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.919776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_rak_buku.md",
+      "title": "Klasifikasi Kuliner Pustaka",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.919776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ramalan_bintang.md",
+      "title": "Konstelasi Sarapan Pagi yang Aneh",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.920987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_rapat_rutin.md",
+      "title": "Notulen Lembek Penuh Teka-Teki",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.920987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_rautan_pensil.md",
+      "title": "Konsistensi Adalah Koentji Serutan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.922079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Reptil Rewel Resep Rahasia",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.923082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_rice_cooker.md",
+      "title": "Anomali Tekstur di Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.923587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_rolling_pin_kayu.md",
+      "title": "Perkara Silinder Penentu Takdir Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.923587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ruang_guru.md",
+      "title": "Misteri Tekstur Lembek Hari Kamis",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.923587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ruang_istirahat.md",
+      "title": "Konsistensi Kenyal Pukul Sepuluh Tujuh Belas",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.924990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_rumah_kaca.md",
+      "title": "Drama Lembek di Balik Kaca",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.924990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_rumput.md",
+      "title": "Regulasi Perbuburan dan Pertamanan yang Meresahkan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.926184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_sabun_cuci_tangan.md",
+      "title": "Konspirasi Gelembung di Mangkuk Nasi Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.926184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_saham.md",
+      "title": "Konspirasi Mangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.927227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_salon_kecantikan.md",
+      "title": "Keajaiban Bubur di Ruang Pengering Rambut",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.927805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_saluran_got.md",
+      "title": "Konspirasi Sendok dan Misteri Selokan Beraroma Ayam",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.928325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_saos_tomat.md",
+      "title": "Insiden Kondimen Merah Melanda Kota Bubur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.928894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_saripati.md",
+      "title": "Gerakan Bawah Tanah Pencari Esensi Nasi Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.928894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_seafood.md",
+      "title": "Kelezatan Yang Agak Mencurigakan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.928894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Hidangan Pagi Penuh Regulasi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.930306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_sebatang_bambu.md",
+      "title": "Konsistensi Yang Dipertanyakan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.930306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Sarapan Pagi yang Agak Terlalu Bersemangat",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.931361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_serat_optik.md",
+      "title": "Serat Halus Pengaduk Semesta",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.931361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_serbet_meja.md",
+      "title": "Drama Semangkuk Kelembekan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.932361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_seruling.md",
+      "title": "Konsistensi Konstituen Konsumsi Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.932361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_servis_online_berbayar.md",
+      "title": "Mangkuk Keadilan Digital",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.933364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_shower_gel.md",
+      "title": "Aroma Pagi dan Kekacauan Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.933364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_sinar_matahari.md",
+      "title": "Ritual Pagi Berlumur Gandum",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.933364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_singgasana.md",
+      "title": "Takhta Lembek Pewaris Kekacauan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.934779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_sisa_makanan.md",
+      "title": "Konsistensi Lembek yang Meresahkan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.934779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_sistem_gacha.md",
+      "title": "Perburuan Cakwe Langka di Sudut Kemustahilan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.935781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_skuter.md",
+      "title": "Goncangan Pagi Hari Skuter Beras",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.935781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_slow_cooking.md",
+      "title": "Proyek Keabadian Sebutir Nasi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.936913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_sol_sepatu.md",
+      "title": "Konspirasi Kuliner Karet Gosong",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.937915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_sop_buntut.md",
+      "title": "Saga Sendok Sup Melengkung",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.938918+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_spesimen_yang_diawetkan.md",
+      "title": "Bubur Jumat Pagi dan Dilema Amfibi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.938918+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_spons_cuci_piring.md",
+      "title": "Kota Ini Terlalu Lembek Untukmu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.939923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Pagi Hari dan Pengukur Daya Juang yang Mencurigakan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.940713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Tragedi Tekstur Sarapan Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.941317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_stasiun_kereta_api.md",
+      "title": "Misteri Mangkuk Pagi di Peron Tiga",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.941317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_stempel.md",
+      "title": "Perangko Rasa Ayam Kampung",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.942319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_stiker_di_medsos.md",
+      "title": "Kronik Sendok Melawan Stiker Kedip",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.942796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_stop_kontak_listrik.md",
+      "title": "Konspirasi Kabel dan Kaldu Ayam",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.942796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_surat_jalan_logistik.md",
+      "title": "Keutuhan Semangkuk Tekstur Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.943798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_sushi_sashimi.md",
+      "title": "Perang Dingin Sendok dan Sumpit",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.943798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_taksi.md",
+      "title": "Perjalanan Lamban Menuju Mangkuk Terakhir",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.943798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tali_jemuran.md",
+      "title": "Konsistensi Keseimbangan Kosmik",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.945388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tali_tambang.md",
+      "title": "Simpul Takdir Semangkuk Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.945388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tali_untuk_loncat_tali.md",
+      "title": "Kronik Karbohidrat Kinetik Kelurahan Krapyak",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.946390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_taman_kota.md",
+      "title": "Kegemparan Pagi di Oasis Beton",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.946827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_taman_safari.md",
+      "title": "Operasi Bubur Macan Tutul Harmoni Liar",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.946827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tanda_tanya.md",
+      "title": "Konspirasi Kenyal Tak Bertuan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.947797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tanggal_merah_di_kalender.md",
+      "title": "Hari Ketika Merah Menolak Tampil",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.947797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_taplak_meja.md",
+      "title": "Prahara Tekstur dan Tekstil di Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.947797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_teko_minuman.md",
+      "title": "Misteri Aroma Kaldu di Dasar Porselen Biru",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.949253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_telenan_(alas_memotong).md",
+      "title": "Kontroversi Telenan Penghancur Konsistensi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.949253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_telepon_umum_jadul.md",
+      "title": "Koneksi Lambung Frekuensi Rendah",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.949253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_teleskop.md",
+      "title": "Sajian Pagi Mengintip Galaksi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.950839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_telur_(hasil_unggas_piaraan).md",
+      "title": "Keajaiban Pagi Hari dan Unggas Neurotik",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:08.950839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tenaga_surya.md",
+      "title": "Kronika Kalori Kena Pajak Cahaya",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.951841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tepung_tapioka.md",
+      "title": "Fenomena Viskositas Gunung Purba",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.951841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tepung_terigu.md",
+      "title": "Insiden Tepung di Kedalaman Mangkok",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.951841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_termometer.md",
+      "title": "Konsistensi Suhu Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.953274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_termos.md",
+      "title": "Insiden Termos Pagi Hari Yang Mengguncang Fondasi Birokrasi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.954477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_terowongan.md",
+      "title": "Misteri Sendok Berlumur Kenangan Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.955482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_terumbu_karang.md",
+      "title": "Bubur Karang Penggugah Selera Atau Sekedar Batu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.956504+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tiket_konser.md",
+      "title": "Konsistensi Cair Demi Orkestrasi Vokal",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.957049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_timbangan_badan.md",
+      "title": "Skala Sarapan Semesta",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.957049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tirai_jendela.md",
+      "title": "Konspirasi Sarapan dan Gorden Kantor",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.958083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tisu_toilet.md",
+      "title": "Insiden Serat Optik di Warung Bubur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.958083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tornado.md",
+      "title": "Angin Puyuh Rasa Ayam Kampung",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.959100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_travel_murah.md",
+      "title": "Menjelajahi Dunia Lewat Semangkuk Kenangan Lembek",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.959100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tupai.md",
+      "title": "Saga Konsistensi Kenyal dan Konspirasi Ekor Berbulu",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.960137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_tutup_botol.md",
+      "title": "Operasi Penyelamatan Konsistensi Pagi",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.960722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_uang_mainan.md",
+      "title": "Transaksi Tekstur Lunak dan Nilai Tukar Imajinatif",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.961250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ubin_lantai.md",
+      "title": "Regulasi Sarapan Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.961849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ukuran_spasi.md",
+      "title": "Misteri Viskositas Pagi dan Tipografi yang Meresahkan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.962432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_ulat_bulu.md",
+      "title": "Santapan Pagi Berbulu Halus",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.963057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bubur_(konteks__makanan)_video_VHS.md",
+      "title": "Konsistensi Kental Yang Mencurigakan",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.963057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_visual_novel.md",
+      "title": "Tekstur Narasi Pagi Hari",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.964141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_voucher_belanja.md",
+      "title": "Sarapan Berlendir dan Kupon Malapetaka",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.964602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bubur_(konteks__makanan)_wahana_rumah_hantu.md",
+      "title": "Sendok Terakhir Sang Hantu Bubur",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.965124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_waterpark.md",
+      "title": "Pergulatan Lembek di Pusaran Air Kanji",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.965124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bubur_(konteks__makanan)_writer_s_block.md",
+      "title": "Mangkuk Penyelamat Aksara",
+      "path": "gemini/benda/336 Bubur/bubur_(konteks__makanan)_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:08.966141+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 392,
+  "readingTimeMinutes": 1961,
+  "totalFileCount": 392,
+  "totalReadingTimeMinutes": 1961,
+  "lastUpdated": "2025-05-09T03:37:27.915385+00:00"
+}

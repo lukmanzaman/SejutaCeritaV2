@@ -1,0 +1,3617 @@
+{
+  "name": "346 Ruang Guru",
+  "path": "gemini/benda/346 Ruang Guru",
+  "files": [
+    {
+      "name": "ruang_guru_Balon_Udara.md",
+      "title": "Ketinggian Ganjil di Bilik Para Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Balon_Udara.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.360967+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_Ban_Bekas.md",
+      "title": "Kisah Ban Bekas yang Menggelinding ke Ranah Filosofis Ringan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Ban_Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.360967+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_DLC_(Downloadable_Content).md",
+      "title": "Hari Pertama dan Aroma Kopi Instan Aneh",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.360967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_GPU_terbaru.md",
+      "title": "Insiden Termal di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.362370+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_Gudang.md",
+      "title": "Episentrum Kekacauan Pedagogis dan Kardus Bekas",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.362370+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Halaman_rumah.md",
+      "title": "Pertemuan Senja Para Pendidik Eksentrik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Halaman_rumah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.363842+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_Highlighter_warna-warni.md",
+      "title": "Pertarungan Spektrum di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.363842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_Jendela.md",
+      "title": "Misteri Pemandangan Tak Terduga di Bingkai Kayu Jati",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.364847+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Jeruk.md",
+      "title": "Saga Buah Keemasan di Ruang Istirahat Cempedak Runtuh",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.365683+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "ruang_guru_Kacang.md",
+      "title": "Balada Legum di Bilik Pendidik yang Agak Laen",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.365683+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Kasur.md",
+      "title": "Misteri Empuk di Ruang Rehat Para Cendekia",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.366685+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "ruang_guru_Kebun_binatang.md",
+      "title": "Misteri Stapler Antropomorfik di Kandang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Kebun_binatang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.366685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_Kendi_Tanah_Liat.md",
+      "title": "Benda Pusaka di Sudut Ruang Istirahat Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Kendi_Tanah_Liat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.366685+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_Kentang_Goreng.md",
+      "title": "Harmoni Garing di Tengah Keriuhan Kafein",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Kentang_Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.368148+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "ruang_guru_Keranjang.md",
+      "title": "Kegemparan Anyaman di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.368148+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_Kipas_Angin.md",
+      "title": "Pusaran Takdir di Atas Meja Kopi Pahit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Kipas_Angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.369152+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Kopi_Bubuk.md",
+      "title": "Misteri Ampas Kopi Terakhir di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Kopi_Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.369730+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Korek_Api.md",
+      "title": "Balada Batang Korek Api di Antara Kopi Pahit dan Teori Relativitas",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Korek_Api.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.369730+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_Kunci_Gembok.md",
+      "title": "Misteri Benda Pengaman Pintu Ruang Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Kunci_Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.370795+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Lampu_Minyak.md",
+      "title": "Perdebatan Sengit di Bawah Cahaya Redup Beraroma Mi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Lampu_Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.371840+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Lem_Super.md",
+      "title": "Hikayat Perekat Tak Kasat Mata di Ruang Para Cendekia",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Lem_Super.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.371840+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Lilin.md",
+      "title": "Balada Lilin Pengoreksi Jawaban di Ruang Penuh Asap Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.372882+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Menu_sarapan.md",
+      "title": "Balada Bubur Sumsum dan Kopi Penentu Arah Angin",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Menu_sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.372882+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_Mesin_Babbage.md",
+      "title": "Mesin Penganalisis Teh di Sudut Ruangan Berdebu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.373899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_Pakan_Ternak.md",
+      "title": "Aroma Amis di Antara Rumus Fisika",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Pakan_Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.374620+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_Pelelangan.md",
+      "title": "Lelang Absurditas di Ruang Istirahat Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.374620+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_TV_hitam_putih.md",
+      "title": "Artefak AbuAbu di Ruang Istirahat Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.375623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_Tanaman_hias.md",
+      "title": "Klorofil dan Konspirasi Kafein di Sudut Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_Tanaman_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.375623+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_abakus_sempoa.md",
+      "title": "Hari Perhitungan Terakhir Dengan Sempoa",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.375623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_abominable_snowman.md",
+      "title": "Salju Turun Di Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.376983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_acara_17_agustusan.md",
+      "title": "Kegaduhan Merah Putih di Kandang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.376983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_acara_sains_populer_di_tv.md",
+      "title": "Fenomena Fisika Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.376983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_acara_tv_jadul.md",
+      "title": "Sindrom Siaran Silam Sekolah Sore",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.378376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_adonan_semen.md",
+      "title": "Fondasi Pendidikan yang Agak Terlalu Solid",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.378906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_agenda_kerja.md",
+      "title": "Kiamat Kecil di Meja Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.378906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_air_kelapa.md",
+      "title": "Misteri Kelapa Tak Berujung di Bilik Pengajar Nomor Tujuh",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.379908+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_air_putih.md",
+      "title": "Misteri Embun Pagi Di Dispenser",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.379908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_alat_dapur.md",
+      "title": "Misteri Spatula Penghilang Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.379908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_alat_kantor.md",
+      "title": "Misteri Kertas Kusut Koridor Tiga",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.381340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_alat_medis.md",
+      "title": "Konferensi Kasur Angin di Ruang Istirahat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.381340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_alat_olahraga.md",
+      "title": "Senam Pagi Bersama Mesin Ketik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.382280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_alat_pel.md",
+      "title": "Kontroversi Lembab di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.382280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_alat_pembuka_botol.md",
+      "title": "Ode Untuk Pembuka Tutup Limun yang Hilang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.383283+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_alat_pembuka_kaleng.md",
+      "title": "Logaritma Logistik Kantin Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.383283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_alat_peraga.md",
+      "title": "Balada Benda Bantu Ajar Bermasalah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.383283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_alat_rumah_tangga.md",
+      "title": "Kopi Pagi dan Konspirasi Pemanggang Roti",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.384582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_alat_sekolah.md",
+      "title": "Prosedur Standar Operasional Spidol Permanen",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.384582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_aliran_minimalis.md",
+      "title": "Manifestasi Kekosongan Pedagogis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.385584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_amuba.md",
+      "title": "Kudeta Bersel Tunggal di Ruang Rehat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.386223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_anak_magang.md",
+      "title": "Hierarki Cangkir Kopi Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.386223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_angin_sepoi-sepoi.md",
+      "title": "Protokol Angin Tak Diundang Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.387234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_angka_keberuntungan.md",
+      "title": "Frekuensi Ganjil Stapler Merah Jambu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.387234+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_angka_sial.md",
+      "title": "Numerologi Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.388104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_animatronik.md",
+      "title": "Kegaduhan Mekanis Di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.388104+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_antrian_panjang.md",
+      "title": "Sertifikasi Kelayakan Mengajar Atau Sekadar Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.389106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_api_unggun.md",
+      "title": "Insiden Termal di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.389106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_apokalips_zombie.md",
+      "title": "Rapat Darurat Perihal Kekurangan Biskuit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.389106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_aromaterapi.md",
+      "title": "Kegemparan Wangi Alpukat di Bilik Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.390378+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_asap_tebal.md",
+      "title": "Kehebohan Rabu Pagi yang Mengepul",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.390378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_asinan_acar.md",
+      "title": "Tragedi Wadah Plastik Berembun",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.391381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_aspirin.md",
+      "title": "Farmasi Fantastis Fakultas Fana",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.391790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_atap_genteng.md",
+      "title": "Atap yang Terlalu Peka Perasaan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.391790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_babi_hutan.md",
+      "title": "Borok Birokrasi Berbulu Kasar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.392792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_baca_pidato.md",
+      "title": "Manual Pengoperasian Podium Darurat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.392792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_bahasa_buatan.md",
+      "title": "Kegaduhan Linguistik di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.393756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_bahasa_hewan.md",
+      "title": "Rapat Staf Bersayap Enam",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.393756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_baju_selam.md",
+      "title": "Inspeksi Mendadak di Akuarium Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.394879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_baking_soda.md",
+      "title": "Misteri Natrium Bikarbonat Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.394879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_balai_kota.md",
+      "title": "Perdebatan Sengit Seputar Termos Kopi dan Nasib Perkotaan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.395747+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_balapan_karung.md",
+      "title": "Lompatan Goni Menuju Kenaikan Gaji",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.395747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_balon_udara_mainan.md",
+      "title": "Balada Termodinamika Balon Udara di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.396749+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_bambu.md",
+      "title": "Bambu Merajalela di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.396749+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_banana_split.md",
+      "title": "Misteri Pencernaan Manis di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.397604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bandara.md",
+      "title": "Terminal Pendidikan Kelas Menengah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.397604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bangku_sekolah.md",
+      "title": "Riwayat Kursi Penyerap Kapur",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.397604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bantal_leher.md",
+      "title": "Proklamasi Bantal Ungu Nan Mengguncang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.398884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_barang_KW_imitasi.md",
+      "title": "Invasi Tas Tangan di Ruang Istirahat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.398884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_barang_dari_kayu.md",
+      "title": "Manifesto Meja Jati Pak Kepala Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.399910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_barang_sekali_pakai.md",
+      "title": "Misteri Stapler Plastik Merah Jambu Terakhir",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.399910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_baterai.md",
+      "title": "Saga Baterai Keramat Warisan Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.401136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_batu_karang.md",
+      "title": "Balada Mesin Kopi dan Rumput Laut Kering",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.401136+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_batu_permata.md",
+      "title": "Kronik Kristal Kopi Kusam",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.402347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_batu_sungai.md",
+      "title": "Benda Geologis Pembawa Silang Pendapat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.402347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_belajar_sistem_flashcard.md",
+      "title": "Riuh Rendah Kartu dan Kopi Kedaluwarsa",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.403350+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_bengkel_servis_perbaikan.md",
+      "title": "Bengkel Otak Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.403350+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_benih.md",
+      "title": "Entitas Tak Dikenal di Dispenser Air Galon",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.404355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_berlian.md",
+      "title": "Kisah Gemerlap di Antara Seduhan Kopi Arang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.404355+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_beton.md",
+      "title": "Monolit Abu Abu di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.405356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bilangan_tak_berhingga.md",
+      "title": "Anomali Daftar Hadir Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.405356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bintang_laut.md",
+      "title": "Insiden Echinodermata di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.406548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_bis_kota.md",
+      "title": "Trajektori Tak Lazim Rute Tujuh Puluh Tujuh",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.406548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_blender_dapur.md",
+      "title": "Operasi Senyap di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.407550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_bola_kristal.md",
+      "title": "Kudeta Akademik Berbasis Firasat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.407550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bonsai.md",
+      "title": "Pertarungan Miniatur Di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.407550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bor_tanah.md",
+      "title": "Misteri Getaran di Ruang Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.408966+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_botol_susu_bayi.md",
+      "title": "Misteri Laktosa di Ruang Istirahat Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.408966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_branding_produk.md",
+      "title": "Revolusi Cangkir Kopi Sekolah Harapan Pupus",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.410109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_brownies_coklat.md",
+      "title": "Reaksi Tak Terduga Cokelat Persegi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.410109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_buah_apukat.md",
+      "title": "Apukat Abadi Di Meja Sebelah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.411127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bubur_(konteks__makanan).md",
+      "title": "Sarapan Pagi Para Pahlawan Pendidikan Tanpa Tanda Jasa Tapi Dengan Efek Samping",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.411127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_buket_bunga.md",
+      "title": "Fenomena Floral Tak Terduga di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.411127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_buku_bergambar.md",
+      "title": "Manual Bergambar Menuju Kewarasan Kolektif",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.412428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_buku_mewarnai.md",
+      "title": "Pertarungan Warna di Balik Kopi Mendidih",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.412428+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Pelafalan Nasib di Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.413430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_buku_tahunan.md",
+      "title": "Algoritma Kenangan Tahunan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.413430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_buku_teka-teki_silang.md",
+      "title": "Enigma Kopi Dingin dan Jawaban Horizontal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.413430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_buku_tulis.md",
+      "title": "Kode Etik Penguasa Stapler",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.414810+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_bumper_cars.md",
+      "title": "Balada Bemper dan Bolpoin Lenyap",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.414810+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_bunga_bangkai.md",
+      "title": "Balada Bau dan Bunga di Bilik Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.414810+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_bunga_matahari.md",
+      "title": "Protokol Penyerbukan di Area Steril",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.416183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_bungkus_dari_daun_pisang.md",
+      "title": "Kehebohan Filodendron Akademik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.416183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_burung_dodo.md",
+      "title": "Agenda Hari Ini Ternyata Berbulu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.416183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_cacing_tanah.md",
+      "title": "Operasi Lumbricus di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.418394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_cahaya_bulan.md",
+      "title": "Rapat Kurikulum Fase Purnama",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.418394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_capybara.md",
+      "title": "Mamalia Zen dan Misteri Mesin Fotokopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.418394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_cara_baru_pengawetan_makanan.md",
+      "title": "Misteri Nasi Kotak Abadi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.419395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_cat_air.md",
+      "title": "Kanvas Kekacauan Kolosal Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.420327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_caviar.md",
+      "title": "Kudapan Telur Ikan di Tengah Rapat Evaluasi Kurikulum Merdeka",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.420327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_cawan_mangkok.md",
+      "title": "Hikayat Benda Tumpul di Meja Bundar Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.421329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_celengan.md",
+      "title": "Manifesto Celengan Merah Jambu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.421329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_cengkeh.md",
+      "title": "Kronik Kuncup Kering Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.421329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_centaur.md",
+      "title": "Empat Kaki di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.422395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_cerita_versi_revisionis.md",
+      "title": "Kronik Kopi Dingin dan Konspirasi Koridor",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.422395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_challenge_yg_viral.md",
+      "title": "Gema Krikil di Belantara Kapur Tulis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.423395+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_cheat_game.md",
+      "title": "Kode Rahasia Guru Sejarah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.424408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_cosplay.md",
+      "title": "Konvensi Kostum Konseptual Konoha",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.424408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_cryptozoology.md",
+      "title": "Laporan Lapangan dari Zona Kopi Dingin",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.425410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_cumi-cumi.md",
+      "title": "Delapan Lengan dan Seribu Alasan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.425410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_dadu.md",
+      "title": "Guliran Nasib di Sekolah Pagi Ini",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.425410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_daerah_kutub.md",
+      "title": "Memo Kutub Tentang Kopi dan Penguin",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.426775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Komite Investigasi Nutrisi Keripik Kentang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.426775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Tepung Pengkondisian Pikiran",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.427778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_dasar_palung_mariana.md",
+      "title": "Laporan Rapat Guru di Kedalaman Tujuh Ribu Fatom",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.428211+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_daun_kering.md",
+      "title": "Regulasi Rontok Musiman",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.428211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_debu.md",
+      "title": "Entropi Partikulat Di Sudut Edukasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.429213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_deja_vu.md",
+      "title": "Deja Vu Di Ruang Penuh Kertas Kerja",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.429213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_dendeng.md",
+      "title": "Saga Daging Kering di Pusat Perkumpulan Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.429213+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_di_atas_meja_makan.md",
+      "title": "Kudapan Final Guru Sejarah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.430545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_diet_keto.md",
+      "title": "Lemak Melanda Ruang Istirahat Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.430545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_diet_paleo.md",
+      "title": "Evolusi Aroma Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.430545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_dispenser.md",
+      "title": "Hidrasi Histeris di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.431547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_dodecahedron.md",
+      "title": "Geometri Pelik di Poci Teh",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.431547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_dramatic_entrance.md",
+      "title": "Pintu Reyot dan Penyingkapan Formulir Agung",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.432877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_dramatic_exit.md",
+      "title": "Teorema Merpati dan Pensiun Geometris",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.432877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_dungeon_gelap.md",
+      "title": "Ekspedisi Terakhir Menuju Mesin Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.432877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_durian.md",
+      "title": "Insiden Aromatik di Wilayah Terlarang Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.434296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rahasia Di Balik Noda Kopi Permanen",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.435445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_efek_placebo.md",
+      "title": "Aroma Keyakinan di Bilik Pengajar Setengah Langit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.435445+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_ekspresi_wajah.md",
+      "title": "Ekspresi Ruang Tunggu Guru Yang Rumit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.436466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_emas_sepuhan.md",
+      "title": "Kilau Murahan di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.436466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_emoji_dan_atau_emoticon.md",
+      "title": "Invasi Senyum Digital di Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.437486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_ending_alternatif.md",
+      "title": "Kudeta Senyap di Ruang Fotokopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.437486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_es_campur.md",
+      "title": "Proklamasi Pendingin Ruangan Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.438502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_flash_disk.md",
+      "title": "Kronik Benda Kecil Berkilau di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.438502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_font_pairing.md",
+      "title": "Kronik Stapler Berbisik di Antara Serif dan Sans-Serif",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.439504+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_food_court.md",
+      "title": "Misteri Saus Oranye dan Rapat Tinta Merah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.439504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_foto_orang_penting_di_dinding.md",
+      "title": "Tatapan Abadi Para Petinggi Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.439504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_fotokopi.md",
+      "title": "Elegi Kertas Duplikat dan Misteri Klepon",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.440863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_gado-gado.md",
+      "title": "Kekacauan Kacang di Bilik Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.440863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_game_RPG.md",
+      "title": "Para Ksatria Meja Pudar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.440863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_game_bajakan.md",
+      "title": "Kode Rahasia Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.442275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_game_open_world.md",
+      "title": "Petualangan Piksel di Poci Kopi Pudar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.442275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_ganggang.md",
+      "title": "Kronik Klorofil di Ruang Istirahat Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.443276+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_gantungan_baju.md",
+      "title": "Ode Untuk Sebuah Pengait di Sudut Ruangan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.443894+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_garansi.md",
+      "title": "Riwayat Mesin Air Minum yang Terlalu Bersemangat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.444866+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_gaya_dramatis.md",
+      "title": "Requiem Untuk Sebuah Steker Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.444866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_gayung_air.md",
+      "title": "Operasi Gayung Merah Muda",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.445925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_genangan.md",
+      "title": "Kelembaban Intelektual Tak Terduga",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.445925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_gergaji.md",
+      "title": "Prosedur Operasional Standar Peminjaman Alat Berat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.445925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_gorong-gorong_kota.md",
+      "title": "Evakuasi Darurat Melalui Pipa Saluran",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.447336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_gramafon.md",
+      "title": "Riwayat Piringan Hitam Pembawa Sengkarut",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.447336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_green_energy.md",
+      "title": "Revolusi Kentang dan Ambisi Kincir Angin Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.448455+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_gula_pasir.md",
+      "title": "Butiran Manis di Tengah Riuh Rendah Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.448455+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_gulai_kambing.md",
+      "title": "Insiden Kari Kambing Kuantum",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.449873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_gurita.md",
+      "title": "Memo Inter-Tentakel",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.449873+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_hadiah_promo.md",
+      "title": "Mug Ajaib Pendidikan Progresif",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.450876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_halloween.md",
+      "title": "Misteri Permen Kapas Oranye dan Nasib Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.456028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_handuk_mandi.md",
+      "title": "Misteri Tekstil Penyerap di Sarang Ilmuwan Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.457030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_happily_ever_after.md",
+      "title": "Manual Bertahan Hidup Di Ruang Guru Menjelang Kiamat Kecil",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.458031+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_hiasan_dinding.md",
+      "title": "Ornamen Absurditas Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.458031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_hidroponik.md",
+      "title": "Para Pendidik Berdaun Lebar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.459639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_higienitas.md",
+      "title": "Misteri Noda Kopi Abadi di Meja Kepala Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.459639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_hitungan_1+1=2.md",
+      "title": "Teorema Stapler dan Postulat Galon Air",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.460640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_hompimpa.md",
+      "title": "Nasib Ditentukan Telapak Tangan Kanan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.460640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_idle_game.md",
+      "title": "Ketika Bonsai Digital Mengguncang Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.461964+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_igloo.md",
+      "title": "Kubah Dingin Pendidikan Nasional",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.461964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_ikan_bandeng.md",
+      "title": "Insiden Fauna Licin di Pusat Saraf Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.462969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_ikan_kepala.md",
+      "title": "Aroma Amonia di Antara Tumpukan RPP",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.462969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_ikan_sidat.md",
+      "title": "Laporan Insiden Fauna Tak Terjadwal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.464495+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_ilalang_(alang-alang).md",
+      "title": "Rumput Liar Di Antara Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.464495+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_info_genetik_DNA.md",
+      "title": "Kode Genetik Kopi Pahit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.465497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_interpretive_dance.md",
+      "title": "Tarian Hening di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.465497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Logika Absurd Penyimpanan Abadi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.466698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_irigasi.md",
+      "title": "Balada Pipa Air dan Kopi Pagi di Tunas Mekar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.466698+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_jadwal_mendadak.md",
+      "title": "Pertemuan Senin Pagi yang Sedikit Lancung",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.466698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jagung.md",
+      "title": "Fenomena Popcorn Pendidikan Nasional",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.467971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jahe.md",
+      "title": "Aroma Aneh Pendidikan Modern",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.468750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jajanan_pasar.md",
+      "title": "Riwayat Singkat Kudapan yang Mengguncang Yayasan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.468750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jaket.md",
+      "title": "Epik Jaket Cokelat Sang Penata Ulang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.469751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jaket_hujan.md",
+      "title": "Misteri Lembab Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.469751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jam_pasir.md",
+      "title": "Pasir Waktu dan Kopi Hangus di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.470609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_jam_saku.md",
+      "title": "Kronometer Kopi Basi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.470609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jamu_tradisional.md",
+      "title": "Kronik Cairan Kunyit Pencerah Akal Budi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.470609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_jamur.md",
+      "title": "Polemik Spora di Departemen Pendidikan Primer",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.471974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jamur_truffle.md",
+      "title": "Misteri Umbi Beraroma di Bilik Istirahat Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.471974+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_jaring_laba-laba.md",
+      "title": "Teror Tekstil Delapan Kaki di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.473088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jaring_nelayan.md",
+      "title": "Metafora Maritim di Ruang Staf yang Agak Lembap",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.473088+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_jaringan_server.md",
+      "title": "Insiden Teh Tumpah di Era Digital",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.474090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jebakan_perangkap.md",
+      "title": "Operasi Pengusiran Kertas di Sektor Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.474598+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_jembatan_gantung.md",
+      "title": "Insiden Teh Tumpah dan Infrastruktur Goyah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.474598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jepit_rambut.md",
+      "title": "Insiden Ungu di Zona Demiliterisasi Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.475600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jepitan_baju.md",
+      "title": "Insiden Penjepit Ungu Hari Selasa",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.475600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_jimat_keberuntungan.md",
+      "title": "Kronik Kekacauan Krisopras Klorofil",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.475600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_jump_scare.md",
+      "title": "Kepanikan Partikel Pendidik Profesional",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.476908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kaca_pembesar.md",
+      "title": "Insiden Optik di Zona Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.476908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kafein.md",
+      "title": "Saga Kopi Penyebab Halusinasi Historis di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.477911+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_kain_lap.md",
+      "title": "Misteri Lap Pembersih Kebijaksanaan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.477911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kain_sutra.md",
+      "title": "Kegemparan Tekstil di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.477911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kaldu.md",
+      "title": "Konspirasi Kaldu Jam Istirahat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.479267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kalender_meja.md",
+      "title": "Ketika Senin Menjadi Hari Apresiasi Sedotan Bekas",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.479267+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_kalkun.md",
+      "title": "Kronik Unggas di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.480267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_kamera_film.md",
+      "title": "Mesin Perekam Kejujuran Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.480267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kamera_pinhole.md",
+      "title": "Misteri Optik Dispenser Air Mineral",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.481327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kamera_polaroid.md",
+      "title": "Sindrom Lensa Kejujuran Spontan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.481327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kaos_sablon.md",
+      "title": "Insiden Tekstil di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.481327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kapak_batu.md",
+      "title": "Kapak Prasejarah di Era Fotokopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.482707+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_kapsul_obat.md",
+      "title": "Kekacauan Terstruktur di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.482707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kapur.md",
+      "title": "Perang Serbuk Putih Di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.483709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kapur_barus_(camphor).md",
+      "title": "Invasi Senyap Kristal Pemusnah Ngengat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.484138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_karaoke.md",
+      "title": "Kegaduhan Sonata Suara Sumbang Sekolah Tunas Bangsa",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.484138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_karat_logam.md",
+      "title": "Ketika Teko Mulai Beropini Tentang Kurikulum",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.485141+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_karet_gelang.md",
+      "title": "Revolusi Senyap Benda Kenyal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.485141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kari_ayam.md",
+      "title": "Aroma Nusantara di Ruang Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.486140+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_karnaval.md",
+      "title": "Pertemuan Komite Kurikulum Karnavalik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.486140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kartu_koleksi.md",
+      "title": "Riwayat Kartu Keramat dan Kopi Pagi di Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.487310+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_kartu_kredit.md",
+      "title": "Misteri Plastik Pembawa Petaka Flamingo Pink",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.487310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kartu_remi.md",
+      "title": "Misteri Tujuh Keriting dan Ambisi Mesin Fotokopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.488273+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_karung_goni.md",
+      "title": "Kronik Goni di Institusi Edukasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.488273+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_kastil_kuno.md",
+      "title": "Kurikulum Kuno Kopi Hilang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.489275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kata-kata_motivasi.md",
+      "title": "Hikayat Poster Penyemangat yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.489275+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_kayu_bakar.md",
+      "title": "Logika Pemanasan Ruangan Tingkat Lanjut",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.490292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_keamanan_siber.md",
+      "title": "Operasi Biskuit Digital",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.490292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kebun_buah.md",
+      "title": "Misteri Jeruk Purut Pengubah Gravitasi di Klebet Kidul",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.491314+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_kebun_sayur.md",
+      "title": "Elegi Lobak Berpikir dan Cabai Kuantum",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kebun_sayur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.491314+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_kecap_manis.md",
+      "title": "Konspirasi Botol Hitam di Penghujung Koridor",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.491314+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_kecepatan_download.md",
+      "title": "Saga Bandwidth Zaman Batu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.492784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kedelai.md",
+      "title": "Tragedi Tahu Tumpah Tak Terduga",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.492784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kelinci.md",
+      "title": "Seekor Kelinci dan Seribu Satu Formulir",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.493787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kembang_api.md",
+      "title": "Perihal Ketel Elektrik dan Konsekuensi Pirolisis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.493787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kemenyan.md",
+      "title": "Misteri Wangi Ruang Kolaboratif",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.493787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kenaikan_gaji.md",
+      "title": "Balada Formulir Emas Imitasi di Rumpun Bambu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.495150+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_kenaikan_pangkat.md",
+      "title": "Aroma Kopi Pagi dan Spekulasi Derajat Kepegawaian",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.495150+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_kepadatan_penduduk.md",
+      "title": "Kabinet Sarden Guru Agung",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.496150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kepunahan_dinosaurus.md",
+      "title": "Ketika Kopi Pagi Memprediksi Kiamat Kadal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.496150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_keramba_ikan.md",
+      "title": "Aroma Amis Ambisi Akademis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.497426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_keramik_antik.md",
+      "title": "Vas Bunga Pembawa Sial Atau Sekadar Jelek",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.497426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_keran_air.md",
+      "title": "Keran Itu Menuntut Tata Bahasa",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.499083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kerang_mutiara.md",
+      "title": "Operasi Keong Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.499083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kerja_part_time.md",
+      "title": "Manual Operasional Ketidakwarasan Jam Kerja Parsial",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.500098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kertas_karbon.md",
+      "title": "Misteri Duplikasi Emosi di Bilik Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.500098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_keyboard_komputer.md",
+      "title": "Misteri Tombol Pengganda Kantong Teh Celup",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.501135+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_kincir_angin.md",
+      "title": "Turbulensi Miniatur Mengguncang Institusi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.501135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kloning_makhluk.md",
+      "title": "Manifesto Mesin Fotokopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.501135+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_klub_debat.md",
+      "title": "Polemik Mi Instan di Kantin Pikiran",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.502162+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_kolam_hias.md",
+      "title": "Oase Kecil di Tengah Badai Administrasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.502162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_kolam_renang.md",
+      "title": "Peraturan Renang Untuk Rapat Dewan Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.503195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kolong_tempat_tidur.md",
+      "title": "Agenda Rapat yang Mengungsi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.503195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_komik_jepang_(manga).md",
+      "title": "Krisis Tinta di Ruang Dewan Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.504222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kompor.md",
+      "title": "Ledakan Termal di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.504875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_koper.md",
+      "title": "Balada Aroma Fermentasi Pita Kaset di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.504875+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_kota_obat.md",
+      "title": "Para Pendidik dan Pil Oranye Ajaib",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.505877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kota_pintar_(smart_city).md",
+      "title": "Debat Sengit Dispenser Kopi Digital",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.505877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kotak_kardus.md",
+      "title": "Ekspedisi Kardus di Zona Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.505877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kotak_obat.md",
+      "title": "Epifani Farmasi di Ruang Istirahat Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.507195+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_kotak_pensil.md",
+      "title": "Insiden Kotak Pensil Magenta Terakhir",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.507195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kristal_salju.md",
+      "title": "Manifestasi Dingin Administrasi Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.508196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kuburan_kapal.md",
+      "title": "Rapat Laut Lepas di Ruangan Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.508682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kubus_rubik.md",
+      "title": "Manifesto Geometris Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.508682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kuda_nil.md",
+      "title": "Prosedur Standar Operasional Hewan Besar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.509683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kue_macaron.md",
+      "title": "Balada Benda Bulat Berwarna di Meja Tengah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.509683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kue_mochi.md",
+      "title": "Peristiwa Kenyal di Ruang Rehat Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.509683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kunci_inggris.md",
+      "title": "Babad Perkuncian Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.510983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kupon_diskon.md",
+      "title": "Prosedur Operasional Standar Penghematan Kapur",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.510983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kupu-kupu.md",
+      "title": "Kegemparan Entomologi di Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.511985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_kursi_beroda.md",
+      "title": "Regulasi Pergerakan Lateral dan Ambisi Terpendam",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.511985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_kursi_goyang.md",
+      "title": "Komite Etik Goyangan Kursi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.513210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_label_harga.md",
+      "title": "Misteri Label di Ruang Rehat Para Cendekia",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.513210+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_labirin.md",
+      "title": "Kepanikan Terstruktur di Departemen Edukasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.514212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lada_hitam.md",
+      "title": "Aroma Ganjil di Bilik Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.514755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lagu_anak-anak.md",
+      "title": "Melodi Wajib Belajar di Bilik Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.514755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_lagu_jadul.md",
+      "title": "Harmoni Sumbang di Bilik Istirahat Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.514755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lagu_pengantar_tidur.md",
+      "title": "Melodi Mengantuk Birokrasi Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.515988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lampion.md",
+      "title": "Pendar Cahaya di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.515988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lampu_petromax.md",
+      "title": "Kegelapan Administratif Tingkat Lanjut",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.517235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lampu_sorot.md",
+      "title": "Balada Cahaya Surgawi di Atas Meja Kerja Pak Budi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.517235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lampu_tidur.md",
+      "title": "Cahaya Kelinci Penjaga Ketenangan Jiwa",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.518237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_latihan_kebugaran.md",
+      "title": "Pendidik Berkeringat Dingin",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.518657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_layang-layang.md",
+      "title": "Aerodinamika Wajib di Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.518657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_layout_dark_mode.md",
+      "title": "Kegelapan Edukatif Yang Mencengangkan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.519660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lebah.md",
+      "title": "Pertemuan Tingkat Tinggi di Mesin Kopi Aroma Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.519660+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_lemak_nabati.md",
+      "title": "Misteri Margarin Mengembang di Bilik Para Cendekia",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.519660+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_lemari_laci.md",
+      "title": "Saga Kabinet Kearsipan Ultra-Spesifik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.521135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lilin_ulang_tahun.md",
+      "title": "Perihal Insiden Lilin di Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.521135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_loket.md",
+      "title": "Insiden Formulir dan Filsafat Kaktus",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.521135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_lumpur.md",
+      "title": "Misteri Genangan Cokelat di Lantai Pualam",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.522537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_mahkota.md",
+      "title": "Misteri Permata di Atas Kulkas Kusam",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.522537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_mahluk_mitologi.md",
+      "title": "Dispensasi Khusus Makhluk Legendaris",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.523539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_main_hujan.md",
+      "title": "Prosedur Pembasahan Pedagogis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.523539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_majalah_fesyen.md",
+      "title": "Elegi Batik Kusut dan Ambisi Neoprene",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.524381+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_makanan_beku.md",
+      "title": "Saga Termodinamika Ruang Istirahat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.524381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_makanan_impor.md",
+      "title": "Kekacauan Keju Biru di Bilik Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.525383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_makanan_manis.md",
+      "title": "Balada Gula di Ruang Tunggu Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.525383+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_makanan_mentah.md",
+      "title": "Tragedi Amis Di Bilik Pendingin Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.525383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_manisan.md",
+      "title": "Konspirasi Permen Kenyal di Meja Kopi Basi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.526731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_map_folder.md",
+      "title": "Folder Kuning Keramat dan Kekacauan Teh Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.526731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_marmer.md",
+      "title": "Kilau Lantai Pembawa Petaka",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.527912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_masker_wajah.md",
+      "title": "Laporan Insiden Lumpur Pencerah Pikiran",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.528915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_maskot_hewan.md",
+      "title": "Binatang Sekolah Itu Sungguh Membosankan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.528915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_mata_kucing.md",
+      "title": "Kekacauan Koffein dan Konspirasi Kornea",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.528915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_medali.md",
+      "title": "Misteri Medali Di Tengah Aroma Kopi Basi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.530397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_medusa.md",
+      "title": "Perihal Rambut Keriting dan Krisis Alat Tulis Kantor",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.530397+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_meja_bundar_ksatria.md",
+      "title": "Legenda Meja Kopi Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.531414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_meme_lucu.md",
+      "title": "Panduan Bertahan Hidup di Ekosistem Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.532416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_menanam_padi.md",
+      "title": "Balada Sawah di Sudut Ruang Staf Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.532416+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_mengukus_(steaming).md",
+      "title": "Misteri Uap di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.533417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_mercusuar.md",
+      "title": "Menara Pengawas Kopi Dingin",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.533417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_meriam.md",
+      "title": "Prosedur Operasional Standar Meriam Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.534549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_mesin_diesel.md",
+      "title": "Kegaduhan Mekanis di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.534549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_mesin_jet.md",
+      "title": "Turbin Teh Pagi Hari",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.535698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_mesin_tik.md",
+      "title": "Anomali Akustik Ruang Kolaboratif Edukator",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.535698+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_meteor_jatuh.md",
+      "title": "Catatan Kaki Tentang Kiamat Lokal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.536700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_metode_modern_pesugihan_instan.md",
+      "title": "Kode Kekayaan di Ujung Jari Bapak Ibu Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.537364+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_mikrotransaksi.md",
+      "title": "Anggaran Dasar Kesejahteraan Kopi Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.538101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_minotaur.md",
+      "title": "Tanduk di Antara Tumpukan Kertas",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.538101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_minuman_kaleng.md",
+      "title": "Hidrasi Histeris di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.538101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_minyak_goreng.md",
+      "title": "Saga Minyak Goreng dan Viskositas Paradoksal di Ruang Guru Harapan Semu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.539553+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_mixer_kue.md",
+      "title": "Adonan Pemberontak Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.540526+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_monopoli.md",
+      "title": "Kronik Penguasaan Wilayah Kopi Sachet",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.540526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_monumen.md",
+      "title": "Ode untuk Stapler yang Hilang di Persimpangan Kopi Pahit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.541528+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_museum.md",
+      "title": "Artefak Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.541528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kisruh Reptilia di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.541528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_nail_art.md",
+      "title": "Drama Cat Kuku di Ruang Istirahat Tenaga Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.542899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_nama_produk.md",
+      "title": "Operasi Penamaan Mahluk Edukasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.542899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_neanderthal.md",
+      "title": "Balada Kopi Pagi dan Kapak Batu di Ruang Istirahat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.542899+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_night_market.md",
+      "title": "Ketika Meja Piket Beraroma Arum Manis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.544188+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_nitrogen_cair.md",
+      "title": "Fenomena Pendinginan Spontan Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.544188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_nonton_maraton_(binge_watching).md",
+      "title": "Fenomena Kafein Kronis Di Kantor Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.545560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_oksigen.md",
+      "title": "Sekolah Menengah Atas Udara Segar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.545560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_oli_mesin.md",
+      "title": "Pelumas Pendidikan Penggerak Prestasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.546526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_oven_(utk_makanan).md",
+      "title": "Mesin Penghangat Regulasi Internal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.546526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pabrik.md",
+      "title": "Mesin Kopi Memproduksi Guru Teladan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.547529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_pajangan.md",
+      "title": "Di Balik Bingkai Anatomi Berfilsafat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.547529+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_pameran_budaya.md",
+      "title": "Kegemparan Budaya di Koridor Tiga",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.547529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_panci_presto.md",
+      "title": "Kronik Logam Bertekanan di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.548887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pandangan_alternatif.md",
+      "title": "Kronik Absurditas Mesin Penyeduh Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.548887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_panel_kontrol.md",
+      "title": "Mesin Kopi Penentu Nasib Bangsa",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.549890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_papan_tulis.md",
+      "title": "Konspirasi Kapur di Ruang Keheningan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.550433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_paradoks.md",
+      "title": "Teorema Mesin Kopi yang Selalu Benar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.550433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_partikel_subatomik.md",
+      "title": "Misteri Termodinamika Teko Listrik Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.551435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pasar_malam.md",
+      "title": "Kisah Kopi Dingin dan Komidi Putar Kecemasan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.551435+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_pasar_ternak.md",
+      "title": "Aroma Ambisi Amoniak",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.551435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pasir_hisap.md",
+      "title": "Kegemparan Partikel Subatomik di Ruang Dewan Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.552804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_patung_manusia_salju.md",
+      "title": "Manifestasi Dingin Di Meja Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.552804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manifestasi Kafein Kelas Menengah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.553806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_payung.md",
+      "title": "Insiden Basah di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.554220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_pejabat_penting.md",
+      "title": "Prosedur Operasional Standar Topi Fauna Akuatik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.554220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pelapisan_krom.md",
+      "title": "Kilau Abadi Mesin Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.555222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pelet_makanan_ternak.md",
+      "title": "Seminar Kudapan Tak Sengaja",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.555222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_pembajakan_(konteks_pertanian).md",
+      "title": "Insiden Bibit Unggul di Jam Istirahat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.556096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pemotong_kuku.md",
+      "title": "Insiden Logam Kecil Pelicin Kuku",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.556096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_penanda_buku.md",
+      "title": "Epik Pencarian Kulit Yak Imitasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.557098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_penghapus_karet.md",
+      "title": "Misteri Karet Penyebab Amnesia Senja di Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.557098+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_penghapus_papan_tulis.md",
+      "title": "Krisis Kapur Dan Kosmos Kecil",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.557098+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_penimbunan_(hoarding_disorder).md",
+      "title": "Ekspedisi Menuju Meja Kerja di Negeri Tumpukan Abadi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.558434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_penjilidan.md",
+      "title": "Mesin Penyatu Kertas Berhantu Di Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.559839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_penumbuh_rambut.md",
+      "title": "Riwayat Rambut di Ruang Rehat Para Pendidik Absurditas",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.559839+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_penyeberangan_jalan.md",
+      "title": "Zebra Cross Dalam Ruangan Bukan Ide Buruk",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.560822+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_pepaya.md",
+      "title": "Insiden Buah Tropis di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.560822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_percetakan.md",
+      "title": "Kopitiam Kosmik di Ujung Koridor Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.561857+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_pergerakan_saham.md",
+      "title": "Rahasia Fluktuasi Harga Sambal Terasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.561857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_perhiasan_imitasi.md",
+      "title": "Logika Berkilau dan Kopi Dingin",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.562897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_permainan_bekel.md",
+      "title": "Episentrum Karet di Zona Akademik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.562897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_permainan_roguelike.md",
+      "title": "Kurikulum Kegagalan Berulang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.563933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_permainan_tebak_kata.md",
+      "title": "Saga Sendok Garpu Bekas dan Kopi Penasihat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.563933+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_perpustakaan.md",
+      "title": "Misteri Sendok Teh Kopi Terakhir",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.564895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_piala_kemenangan.md",
+      "title": "Artefak Berkilau di Sarang Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.564895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Riwayat Ganjil Perburuan Magenta Pudar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.566909+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_pintu_keluar.md",
+      "title": "Jalan Keluar yang Agak Rumit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.566909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_pipa_pvc.md",
+      "title": "Saluran Udara Menuju Entah Kemana",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.567947+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_pipa_rokok.md",
+      "title": "Aroma Pemberontakan Di Sudut Pengajaran",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.567947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_piramid.md",
+      "title": "Memorandum Piramida Nomor Tujuh",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.567947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_plat_nomer_kendaraan.md",
+      "title": "Angka Ganjil Kebijakan Ganjal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.568975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_plot_twist.md",
+      "title": "Agenda Rapat yang Menguap",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.569713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pohon_sakura.md",
+      "title": "Fenomena Floral Fotokopi di Foyer Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.569713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pojok_terpencil_kota.md",
+      "title": "Misteri Cangkir Teh dan Noda Ungu Berdenyut",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.570715+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_pompa_vakum.md",
+      "title": "Kekosongan Kreatif Ruang Staf Tujuh Belas",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.570715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_popcorn.md",
+      "title": "Misteri Letupan Jagung di Bilik Istirahat Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.570715+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_powerbank.md",
+      "title": "Energi Cadangan Untuk Kewarasan Yang Menipis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.572102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_prasasti.md",
+      "title": "Monumen Kafein yang Tertunda",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.572102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_printer_dot_matrix.md",
+      "title": "Ratapan Mekanis di Pusat Edukasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.573104+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_proposal_bisnis.md",
+      "title": "Revolusi Rasa Jeruk Nipis di Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.573104+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_prosotan.md",
+      "title": "Gelombang Gravitasi di Ruang Istirahat Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.573104+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_proyektor_presentasi.md",
+      "title": "Pantulan Pikiran di Dinding Putih",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.574466+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_pulau_terpencil.md",
+      "title": "Institusi Edukasi Pulau Ambigu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.574466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_pusat_oleh-oleh_khas.md",
+      "title": "Kudapan Khas Penyebab Kekusutan Logika",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.576574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_raja_midas.md",
+      "title": "Sentuhan Maut Tinta Abadi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.576574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_rak_buku.md",
+      "title": "Kronik Pergeseran Lemari Arsip Yang Meresahkan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.576574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_ramalan_bintang.md",
+      "title": "Konstelasi Kebijaksanaan Kepala Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.577575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_rapat_rutin.md",
+      "title": "Notulensi Kehampaan di Ruang Berdebu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.578450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_rautan_pensil.md",
+      "title": "Kekacauan Kronis di Episentrum Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.578450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Serbuk Kapur Ajaib dan Secangkir Kopi Pahit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.579453+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ruang_guru_rice_cooker.md",
+      "title": "Penanak Nasi Pembawa Petaka Kopi Pagi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.579453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_roda_keberuntungan.md",
+      "title": "Putaran Nasib Di Ruang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.579453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_roller_coaster.md",
+      "title": "Lintasan Kopi Pagi dan Gaya Sentrifugal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.580883+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_rolling_pin_kayu.md",
+      "title": "Pertarungan Adonan Antar Planet",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.580883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_ruang_istirahat.md",
+      "title": "Pertarungan Terakhir Keping Regal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.581885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_rumah_kaca.md",
+      "title": "Menara Kaca di Belantara Kapur Tulis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.582366+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_rumput.md",
+      "title": "Simposium Vegetasi Segitiga",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.582366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sabuk_pengaman.md",
+      "title": "Misteri Gesper di Singgasana Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.583368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sabun_cuci_tangan.md",
+      "title": "Balada Busa Beraroma Melati Sintetis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.583368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_saham.md",
+      "title": "Hari Ketika Kecap Manis Mengguncang Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.583368+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_salon_kecantikan.md",
+      "title": "Operasi Sisir Silabus Kusut",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.584706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_saluran_got.md",
+      "title": "Aroma Amonia dari Poci Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.584706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_santan_kelapa.md",
+      "title": "Dispensasi Absurditas Beraroma Tropis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.585708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_saos_tomat.md",
+      "title": "Misteri Merah Menggemparkan Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.586076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_saripati.md",
+      "title": "Kopi Pagi dan Ekstraksi Esensi Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.586076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_scrabble.md",
+      "title": "Leksikografi Guru yang Agak Meragukan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.587078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_script_otomatis.md",
+      "title": "Mesin Pembuat Guru Repot",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.587078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_seafood.md",
+      "title": "Riwayat Pasang Surut di Ruang Istirahat Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.587931+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Akses Premium Menuju Ruang Istirahat Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.587931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_sebatang_bambu.md",
+      "title": "Insiden Batang Bambu dan Aroma Tak Terduga",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.588934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Hewan Punya Ruang Istirahat Sendiri",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.588934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_seledri.md",
+      "title": "Operasi Senyap Sayuran Hijau Berserat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.588934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_semir_sepatu.md",
+      "title": "Manifesto Mengkilap Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.590301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_semprotan_serangga.md",
+      "title": "Aroma Kopi Pagi dan Konspirasi Kaki Seribu Terbang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.590301+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Termos Merah Jambu Sekolah Menengah Atas Negeri 13",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.591304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_serat_optik.md",
+      "title": "Kabel Kusut Nasib Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.592123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_serbet_meja.md",
+      "title": "Misteri Kain Lap Pembawa Petaka Atau Mungkin Bukan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.592123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_serbuk_gergaji.md",
+      "title": "Teori Konspirasi Partikel Lignin di Institusi Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.593201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_seruling.md",
+      "title": "Harmoni Sumbang Ruang Rehat Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.593201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_servis_online_berbayar.md",
+      "title": "Misteri Algoritma Kopi Pahit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.595991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_shower_gel.md",
+      "title": "Anomali Aroma Subuh di Ruang Istirahat Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.595991+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Mesin Salin dan Ketenangan Batin Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.596996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sinar_matahari.md",
+      "title": "Kilauan Trofi Pembawa Petaka Kertas",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.597993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_singgasana.md",
+      "title": "Perkara Kursi Ukir Jepara di Ruang Istirahat Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.602878+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_sisa_makanan.md",
+      "title": "Saga Pendingin Peninggalan Peradaban",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.603883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sistem_gacha.md",
+      "title": "Akumulasi Poin Prestasi Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.604881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sistem_penanggalan.md",
+      "title": "Kalender Ruang Guru Mengalami Sedikit Gangguan Temporal",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.604881+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_skuter.md",
+      "title": "Misteri Pedal Gas di Ruang Arsip",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.607558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_slow_cooking.md",
+      "title": "Kaserol Kosmik Pak Bambang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.607558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sol_sepatu.md",
+      "title": "Anomali Alas Kaki Di Ruang Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.607558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sop_ayam.md",
+      "title": "Misteri Sup Unggas di Bilik Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.608893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_spesimen_yang_diawetkan.md",
+      "title": "Konferensi Kodok Acar Ketiga",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.614019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_spons_cuci_piring.md",
+      "title": "Kronik Kebersihan Berbusa di Pusat Edukasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.615133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Fenomena Energi Misterius Ruang Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.615133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Jepretan Logam di Kantin Kejujuran",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.616164+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_stempel.md",
+      "title": "Stempel Pelarian Terakhir Birokrasi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.619099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_stiker_anak-anak.md",
+      "title": "Insiden Stikerisme di Bilik Istirahat Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.619099+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_stiker_di_medsos.md",
+      "title": "Pertarungan Sengit Stiker Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.620215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_stop_kontak_listrik.md",
+      "title": "Saga Stop Kontak Sungsang Sekolah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.620215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_suara_pengumuman.md",
+      "title": "Dekrit Interkomik Tak Terduga",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.623348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sumur_tua.md",
+      "title": "Lembaga Pendidikan Vertikal dan Teka Teki Horizontalnya",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.624470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_superfood.md",
+      "title": "Kudeta Brokoli di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.625496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_surat_jalan_logistik.md",
+      "title": "Memo dari Masa Depan atau Sekadar Salah Alamat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.625496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_sushi_sashimi.md",
+      "title": "Aroma Amis di Antara Tumpukan Rapor",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.628676+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_t-rex.md",
+      "title": "Masalah Skala Prioritas dan Kadal Raksasa",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.628676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_taksi.md",
+      "title": "Argo Gila dan Agenda Tersembunyi Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.629703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tali_jemuran.md",
+      "title": "Orde Gantung Sekolah Setengah Waras",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.630715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_tali_rafia.md",
+      "title": "Simfoni Benang Plastik di Ruang Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.632827+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_tali_tambang.md",
+      "title": "Simpul Nasib Di Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.633957+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_tali_untuk_loncat_tali.md",
+      "title": "Episentrum Kesenangan di Bilik Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.633957+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_taman_bermain.md",
+      "title": "Ayunan Stetoskop dan Noda Kopi Abadi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.634955+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_taman_kota.md",
+      "title": "Manual Pelestarian Kewarasan di Tengah Flora Fauna dan Formulir",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.634955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_taman_safari.md",
+      "title": "Rapat Koordinasi Fauna dan Flora Pengajar",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.636230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tanda_seru.md",
+      "title": "Misteri Vertikal Berbintik di Meja Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.636230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tanda_tanya.md",
+      "title": "Teka-teki Tipografi di Ruang Istirahat Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.637233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tanduk_rusa.md",
+      "title": "Ornamen Kopi Pagi yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.637233+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_tanggal_merah_di_kalender.md",
+      "title": "Misteri Pewarna Merah Cap Jempol Kaki",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.638479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_taplak_meja.md",
+      "title": "Insiden Tekstil di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.638479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_teknik_sampling.md",
+      "title": "Balada Probabilitas Biskuit dan Kopi Determinasi Acak",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.639755+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ruang_guru_teko_minuman.md",
+      "title": "Saga Cairan Penyemangat Pagi Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.644000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_telenan_(alas_memotong).md",
+      "title": "Kronik Alas Kayu Pembawa Risalah",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.645049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_telepon_umum_jadul.md",
+      "title": "Logika Lengkung Kabel Telepon Tua Itu",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.646047+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_teleskop.md",
+      "title": "Observatorium Darurat di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.646047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_telur_(hasil_unggas_piaraan).md",
+      "title": "Invasi Oval di Kantor Para Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.647152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tenaga_surya.md",
+      "title": "Operasi Pemantik Semangat Surya",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.647152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_tepung_tapioka.md",
+      "title": "Kronik Substansi Putih di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.648154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tepung_terigu.md",
+      "title": "Insiden Serbuk Putih Di Ruang Istirahat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.648154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_termometer.md",
+      "title": "Riwayat Suhu di Kandang Para Cendekia",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.649318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_termos.md",
+      "title": "Drama Derajat Celsius di Ruang Rehat",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.649318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_terowongan.md",
+      "title": "Misteri Di Balik Lemari Arsip Usang",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.650321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_terumbu_karang.md",
+      "title": "Riwayat Hidup Terumbu Di Meja Kopi",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.650321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_tikar_anyaman.md",
+      "title": "Misteri Alas Duduk Pedagogis",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.651424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tiket_konser.md",
+      "title": "Balada Pendingin Ruangan dan Orkestra Melayu Elektrik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.651424+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ruang_guru_timbangan_badan.md",
+      "title": "Neraka Skala di Bilik Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.652426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_tirai_jendela.md",
+      "title": "Departemen Pergerakan Tirai Divisi Burung Dara",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.652426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tisu_toilet.md",
+      "title": "Gulungan Absurditas di Pusat Pendidikan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.652426+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_topi_fedora.md",
+      "title": "Konspirasi Kopi Pagi dan Aksesori Kepala yang Meresahkan",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.653782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_topi_timah.md",
+      "title": "Kegaduhan Frekuensi Rendah di Sarang Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.653782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_tornado.md",
+      "title": "Anomali Aerodinamis Bilik Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.655080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_travel_murah.md",
+      "title": "Ekspedisi Anggaran Rendah Menuju Fatamorgana",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.655790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_tupai.md",
+      "title": "Kudeta Kecil Berbulu di Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.655790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_tutup_botol.md",
+      "title": "Konspirasi Plastik di Sudut Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.656826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_uang_mainan.md",
+      "title": "Misteri Moneter di Bilik Pendidik Pelangi Senja",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.656826+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ruang_guru_ubin_lantai.md",
+      "title": "Misteri Pola Lantai yang Tak Mau Diam",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.657849+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_ukuran_spasi.md",
+      "title": "Perang Dingin Di Antara Baris",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.657849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_ulat_bulu.md",
+      "title": "Invasi Berbulu di Zona Nyaman Guru",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.657849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_video_VHS.md",
+      "title": "Misteri Kaset Video Yang Membuat Kopi Terasa Lebih Pahit",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.658884+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_visual_novel.md",
+      "title": "Antarmuka Aneh di Akademi Pekalongan Absurd",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.658884+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ruang_guru_voucher_belanja.md",
+      "title": "Kegaduhan Kupon Kesejahteraan Pendidik",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.659910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ruang_guru_wahana_rumah_hantu.md",
+      "title": "Misteri Evaluasi Spektral Ruang Staf",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.659910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_wajan_penggorengan.md",
+      "title": "Logam Dingin di Sarang Intelektual",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.660937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ruang_guru_waterpark.md",
+      "title": "Memo Mengalir Sampai Jauh",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.660937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_writer_s_block.md",
+      "title": "Elegi Mesin Fotokopi dan Krisis Metafora",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.661963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ruang_guru_zat_besi.md",
+      "title": "Seminar Sendok Teh dan Spektrum Feromagnetik Rempeyek",
+      "path": "gemini/benda/346 Ruang Guru/ruang_guru_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.661963+00:00",
+      "readingTimeMinutes": 8
+    }
+  ],
+  "folders": [],
+  "fileCount": 515,
+  "readingTimeMinutes": 2989,
+  "totalFileCount": 515,
+  "totalReadingTimeMinutes": 2989,
+  "lastUpdated": "2025-05-09T03:37:38.585074+00:00"
+}

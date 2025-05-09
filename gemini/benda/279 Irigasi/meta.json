@@ -1,0 +1,2560 @@
+{
+  "name": "279 Irigasi",
+  "path": "gemini/benda/279 Irigasi",
+  "files": [
+    {
+      "name": "irigasi_DLC_(Downloadable_Content).md",
+      "title": "Saluran Premium Desa SungaiKering",
+      "path": "gemini/benda/279 Irigasi/irigasi_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.121588+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_GPU_terbaru.md",
+      "title": "Algoritma Lembab Pematang Digital",
+      "path": "gemini/benda/279 Irigasi/irigasi_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.121588+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_Highlighter_warna-warni.md",
+      "title": "Saluran Air Berwarna Neon",
+      "path": "gemini/benda/279 Irigasi/irigasi_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.122622+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_Mesin_Babbage.md",
+      "title": "Logaritma Padi dan Ratapan Roda Gigi",
+      "path": "gemini/benda/279 Irigasi/irigasi_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.122622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_TV_hitam_putih.md",
+      "title": "Saluran Air Menuju Layar Kelabu",
+      "path": "gemini/benda/279 Irigasi/irigasi_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.123644+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_abakus_sempoa.md",
+      "title": "Misteri Manik Manik Mengairi Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.123644+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_abominable_snowman.md",
+      "title": "Prosedur Standar Operasional Monster Salju Lokal",
+      "path": "gemini/benda/279 Irigasi/irigasi_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.124673+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_acara_sains_populer_di_tv.md",
+      "title": "Air Mengalir Sampai Jauh Namun Kadang Belok Arah",
+      "path": "gemini/benda/279 Irigasi/irigasi_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.124673+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_agenda_kerja.md",
+      "title": "Memo Lembab Dari Departemen Pengairan Imajinatif",
+      "path": "gemini/benda/279 Irigasi/irigasi_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.125679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_air_kelapa.md",
+      "title": "Saluran Nasib Beraroma Tropis",
+      "path": "gemini/benda/279 Irigasi/irigasi_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.125679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_air_putih.md",
+      "title": "Konspirasi Pipa Desa Suka Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.126681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_alat_dapur.md",
+      "title": "Konspirasi Parutan Keju Pengatur Debit Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.126681+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "irigasi_alat_kantor.md",
+      "title": "Proyek Pengairan Stapler Magenta",
+      "path": "gemini/benda/279 Irigasi/irigasi_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.127548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_alat_medis.md",
+      "title": "Saluran Air Sehat Jiwa Raga",
+      "path": "gemini/benda/279 Irigasi/irigasi_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.127548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_alat_pel.md",
+      "title": "Saluran Tersumbat Logika Pel",
+      "path": "gemini/benda/279 Irigasi/irigasi_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.127548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_alat_pembuka_kaleng.md",
+      "title": "Manual Air untuk Lahan Tuna Kalengan",
+      "path": "gemini/benda/279 Irigasi/irigasi_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.128677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_alat_peraga.md",
+      "title": "Maket Miniatur Malapetaka Pertanian",
+      "path": "gemini/benda/279 Irigasi/irigasi_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.128677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_alat_rumah_tangga.md",
+      "title": "Manual Operasi Irigasi Berbasis Setrika",
+      "path": "gemini/benda/279 Irigasi/irigasi_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.129836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_alat_sekolah.md",
+      "title": "Air Mengalir Sampai Jauh Tapi Nyangkut Di Rautan",
+      "path": "gemini/benda/279 Irigasi/irigasi_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.129836+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_aliran_minimalis.md",
+      "title": "Filosofi Tetesan Penghabisan",
+      "path": "gemini/benda/279 Irigasi/irigasi_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.130839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_amuba.md",
+      "title": "Proyek Pengairan Para Protozoa",
+      "path": "gemini/benda/279 Irigasi/irigasi_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.131251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_anak_magang.md",
+      "title": "Lembah Basah Tak Berkesudahan",
+      "path": "gemini/benda/279 Irigasi/irigasi_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.131251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_angin_sepoi-sepoi.md",
+      "title": "Dekrit Lembab Angin Senja",
+      "path": "gemini/benda/279 Irigasi/irigasi_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.131251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_angka_keberuntungan.md",
+      "title": "Hidrolika Harapan dan Heksadesimal Hoki",
+      "path": "gemini/benda/279 Irigasi/irigasi_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.132252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_animatronik.md",
+      "title": "Pancuran Cerdas Pak Sabar Mogok Kerja",
+      "path": "gemini/benda/279 Irigasi/irigasi_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.133259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_antrian_panjang.md",
+      "title": "Ketika Air Menetes Terlalu Lambat",
+      "path": "gemini/benda/279 Irigasi/irigasi_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.133259+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_apokalips_zombie.md",
+      "title": "Saluran Hidup Mati Desa Suka Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.134263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_aromaterapi.md",
+      "title": "Kanal Air Aroma Wangi Sekali",
+      "path": "gemini/benda/279 Irigasi/irigasi_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.134263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_asap_tebal.md",
+      "title": "Misteri Saluran Air Berkabut",
+      "path": "gemini/benda/279 Irigasi/irigasi_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.134263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_aspirin.md",
+      "title": "Kisah Sakit Kepala di Saluran Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.135727+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_atap_genteng.md",
+      "title": "Operasi Penyaluran Air Atap Tetangga",
+      "path": "gemini/benda/279 Irigasi/irigasi_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.135727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_babi_hutan.md",
+      "title": "Kronik Hidrolik Hewan Berkuku",
+      "path": "gemini/benda/279 Irigasi/irigasi_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.136730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_baca_pidato.md",
+      "title": "Manuver Hidrolik Pidato Pak Bambang",
+      "path": "gemini/benda/279 Irigasi/irigasi_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.136730+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_bahasa_buatan.md",
+      "title": "Misteri Saluran Air Berbahasa Asing",
+      "path": "gemini/benda/279 Irigasi/irigasi_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.136730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_bahasa_hewan.md",
+      "title": "Konspirasi Saluran Tujuh",
+      "path": "gemini/benda/279 Irigasi/irigasi_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.138105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_bahasa_non-verbal.md",
+      "title": "Tarian Pelik Saluran Air Desa Lembah Berbisik",
+      "path": "gemini/benda/279 Irigasi/irigasi_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.138105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_baju_selam.md",
+      "title": "Revolusi Akuatik Persawahan Subur Makmur",
+      "path": "gemini/benda/279 Irigasi/irigasi_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.139165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_baking_soda.md",
+      "title": "Operasi Soda Di Saluran Tujuh",
+      "path": "gemini/benda/279 Irigasi/irigasi_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.139165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_balon_udara_mainan.md",
+      "title": "Operasi Gerimis Miniatur",
+      "path": "gemini/benda/279 Irigasi/irigasi_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.140173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_bambu.md",
+      "title": "Saluran Air Penghisap Kesabaran",
+      "path": "gemini/benda/279 Irigasi/irigasi_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.140173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_banana_split.md",
+      "title": "Aliran Coklat Mengguncang Regulasi",
+      "path": "gemini/benda/279 Irigasi/irigasi_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.140173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_bandara.md",
+      "title": "Landasan Basah Bukan Karena Hujan",
+      "path": "gemini/benda/279 Irigasi/irigasi_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.141465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_bangku_sekolah.md",
+      "title": "Saluran Air Menuju Kelulusan",
+      "path": "gemini/benda/279 Irigasi/irigasi_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.141465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_bantal_leher.md",
+      "title": "Ketika Air Mengalir Aneh dan Leher Terasa Nyaman",
+      "path": "gemini/benda/279 Irigasi/irigasi_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.142467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_barang_KW_imitasi.md",
+      "title": "Keajaiban Air Cap Bintang Jatuh",
+      "path": "gemini/benda/279 Irigasi/irigasi_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.142467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_barang_dari_kayu.md",
+      "title": "Proyek Penyiraman Paling Rumit Sedunia",
+      "path": "gemini/benda/279 Irigasi/irigasi_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.142467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_barang_sekali_pakai.md",
+      "title": "Proyek Pengairan Sekali Siram Lalu Lenyap",
+      "path": "gemini/benda/279 Irigasi/irigasi_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.143835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_baterai.md",
+      "title": "Opera Sabotase Saluran Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.143835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_batu_karang.md",
+      "title": "Balada Saluran Air dan Kegigihan Geologis",
+      "path": "gemini/benda/279 Irigasi/irigasi_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.143835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_batu_permata.md",
+      "title": "Kanal Kerikil Kemilau Kencana",
+      "path": "gemini/benda/279 Irigasi/irigasi_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.145089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_bayam.md",
+      "title": "Kegemparan Hidroponik Tingkat Kelurahan",
+      "path": "gemini/benda/279 Irigasi/irigasi_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.145089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_bengkel_servis_perbaikan.md",
+      "title": "Saluran Air Menuju Ketidakpastian Logis",
+      "path": "gemini/benda/279 Irigasi/irigasi_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.146198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_benih.md",
+      "title": "Lembah Subur Para Petani Bingung",
+      "path": "gemini/benda/279 Irigasi/irigasi_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.146198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_bilangan_tak_berhingga.md",
+      "title": "Aliran Air Menuju Titik Lenyap Matematika",
+      "path": "gemini/benda/279 Irigasi/irigasi_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.146198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_blender_dapur.md",
+      "title": "Saluran Air Rasa Alpukat",
+      "path": "gemini/benda/279 Irigasi/irigasi_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.147623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_bonsai.md",
+      "title": "Di Balik Kerumitan Setetes Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.147623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_bor_tanah.md",
+      "title": "Hidrasi Hakiki Persil Sembilan Belas",
+      "path": "gemini/benda/279 Irigasi/irigasi_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.147623+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_botol_susu_bayi.md",
+      "title": "Ketika Saluran Air Sedikit Ngambek",
+      "path": "gemini/benda/279 Irigasi/irigasi_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.148963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_brownies_coklat.md",
+      "title": "Debit Air Bergantung Kadar Gula",
+      "path": "gemini/benda/279 Irigasi/irigasi_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.148963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_buah_apukat.md",
+      "title": "Rahasia Lembah Alpukat Berkilau",
+      "path": "gemini/benda/279 Irigasi/irigasi_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.149965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_buku_bergambar.md",
+      "title": "Pipa Pipa Lupa Jalan Pulang",
+      "path": "gemini/benda/279 Irigasi/irigasi_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.149965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Pengairan untuk Pelajar Bingung",
+      "path": "gemini/benda/279 Irigasi/irigasi_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.149965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_buku_tahunan.md",
+      "title": "Kanal Memori Lembah Genangan",
+      "path": "gemini/benda/279 Irigasi/irigasi_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.151412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_buku_tulis.md",
+      "title": "Balada Lumpur dan Kertas Garis Tiga",
+      "path": "gemini/benda/279 Irigasi/irigasi_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.151412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_bumper_cars.md",
+      "title": "Misteri Saluran Air Beraroma Permen Karet",
+      "path": "gemini/benda/279 Irigasi/irigasi_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.152898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_bunga_bangkai.md",
+      "title": "Ketika Air Bertemu Aroma Menyengat",
+      "path": "gemini/benda/279 Irigasi/irigasi_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.152898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_bunga_matahari.md",
+      "title": "Simfoni Siraman Surya",
+      "path": "gemini/benda/279 Irigasi/irigasi_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.153901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_cacing_tanah.md",
+      "title": "Manuver Cacing Menggoyang Pipa Paralon",
+      "path": "gemini/benda/279 Irigasi/irigasi_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.153901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_cahaya_bulan.md",
+      "title": "Proyek Pengairan Rembulan Desa Sukasinar",
+      "path": "gemini/benda/279 Irigasi/irigasi_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.154676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_capybara.md",
+      "title": "Saluran Air Kehidupan Hewan Pengerat Zen",
+      "path": "gemini/benda/279 Irigasi/irigasi_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.154676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_cara_baru_pengawetan_makanan.md",
+      "title": "Revolusi Lembab dari Desa Sumber Air Agak Seret",
+      "path": "gemini/benda/279 Irigasi/irigasi_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.155678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_cawan_mangkok.md",
+      "title": "Hidrolika Ilahi Mangkuk Keramat",
+      "path": "gemini/benda/279 Irigasi/irigasi_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.155678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_cengkeh.md",
+      "title": "Nyanyian Pipa di Lembah Rempah",
+      "path": "gemini/benda/279 Irigasi/irigasi_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.156546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_centaur.md",
+      "title": "Saluran Air Menyumbat Nalar Kuda",
+      "path": "gemini/benda/279 Irigasi/irigasi_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.156546+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "irigasi_cerita_versi_revisionis.md",
+      "title": "Saluran Air Bernada Sumbang Warisan Leluhur",
+      "path": "gemini/benda/279 Irigasi/irigasi_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.156546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_cheat_game.md",
+      "title": "Pengairan Canggih Kode Tak Lazim",
+      "path": "gemini/benda/279 Irigasi/irigasi_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.157905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_cosplay.md",
+      "title": "Ketika Air Mogok dan Kostum Bicara",
+      "path": "gemini/benda/279 Irigasi/irigasi_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.158400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_cryptozoology.md",
+      "title": "Misteri Lembah Irigasi Menggeliat",
+      "path": "gemini/benda/279 Irigasi/irigasi_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.158400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_dadu.md",
+      "title": "Ketika Saluran Air Bertaruh Nasib",
+      "path": "gemini/benda/279 Irigasi/irigasi_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.159402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_daerah_kutub.md",
+      "title": "Operasi Penyiraman Es Kutub",
+      "path": "gemini/benda/279 Irigasi/irigasi_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.159402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_dasar_palung_mariana.md",
+      "title": "Problem Tekanan Tinggi di Lahan Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.160540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_daun_kering.md",
+      "title": "Saga Pengairan Desa Sukatani Atau Kenapa Daun Maple Tak Pernah Salah",
+      "path": "gemini/benda/279 Irigasi/irigasi_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.160540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_debu.md",
+      "title": "Simfoni Lembab di Tanah Gersang",
+      "path": "gemini/benda/279 Irigasi/irigasi_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.160540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_deja_vu.md",
+      "title": "Riwayat Air Mengulang Hari",
+      "path": "gemini/benda/279 Irigasi/irigasi_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.161909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_di_atas_meja_makan.md",
+      "title": "Air Mengalir Sampai Jauh Ke Mangkuk Sup",
+      "path": "gemini/benda/279 Irigasi/irigasi_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.161909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_diet_keto.md",
+      "title": "Revolusi Hidrasi Rendah Karbohidrat",
+      "path": "gemini/benda/279 Irigasi/irigasi_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.161909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_diet_paleo.md",
+      "title": "Hidrasi Holistik Zaman Batu",
+      "path": "gemini/benda/279 Irigasi/irigasi_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.163371+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_dramatic_entrance.md",
+      "title": "Kanal yang Kehausan Apresiasi",
+      "path": "gemini/benda/279 Irigasi/irigasi_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.163371+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_dramatic_exit.md",
+      "title": "Pintu Keluar Darurat Skala Kabupaten",
+      "path": "gemini/benda/279 Irigasi/irigasi_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.163371+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_dungeon_gelap.md",
+      "title": "Laporan Lembab Dari Kedalaman",
+      "path": "gemini/benda/279 Irigasi/irigasi_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.164773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_durian.md",
+      "title": "Ode Pipa dan Aroma Raja Buah",
+      "path": "gemini/benda/279 Irigasi/irigasi_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.164773+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "irigasi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Saluran Air Desa Suka Siram",
+      "path": "gemini/benda/279 Irigasi/irigasi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.165776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_efek_placebo.md",
+      "title": "Manual Air yang Salah Alamat",
+      "path": "gemini/benda/279 Irigasi/irigasi_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.166345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ekspresi_wajah.md",
+      "title": "Senyum Saluran Primer Mengubah Segalanya",
+      "path": "gemini/benda/279 Irigasi/irigasi_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.166345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_emoji_dan_atau_emoticon.md",
+      "title": "Saluran Air Berwajah Senyum",
+      "path": "gemini/benda/279 Irigasi/irigasi_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.167374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ending_alternatif.md",
+      "title": "Misteri Aliran Air Desa Sukamaju Mundur",
+      "path": "gemini/benda/279 Irigasi/irigasi_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.167374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_es_campur.md",
+      "title": "Manuver Manis di Parit Merah Jambu",
+      "path": "gemini/benda/279 Irigasi/irigasi_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.168376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_flash_disk.md",
+      "title": "Misteri Aliran Air Digital Purba",
+      "path": "gemini/benda/279 Irigasi/irigasi_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.168376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_font_pairing.md",
+      "title": "Petaka Aksara Lahan Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.169600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_food_court.md",
+      "title": "Pipa Bocor Menuju Perut Kenyang",
+      "path": "gemini/benda/279 Irigasi/irigasi_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.169600+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_foto_orang_penting_di_dinding.md",
+      "title": "Ketika Bayangan Mengatur Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.170580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_fotokopi.md",
+      "title": "Saluran Air Bertinta Hitam",
+      "path": "gemini/benda/279 Irigasi/irigasi_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.170580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_gado-gado.md",
+      "title": "Misteri Selokan Rasa Kacang",
+      "path": "gemini/benda/279 Irigasi/irigasi_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.171583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_game_RPG.md",
+      "title": "Panduan Hidrologi Pahlawan Pixel",
+      "path": "gemini/benda/279 Irigasi/irigasi_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.171583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_game_bajakan.md",
+      "title": "Saluran Air yang Sedikit Error",
+      "path": "gemini/benda/279 Irigasi/irigasi_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.171583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_game_open_world.md",
+      "title": "Realitas Basah Pak Broto",
+      "path": "gemini/benda/279 Irigasi/irigasi_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.172847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ganggang.md",
+      "title": "Protokol Pembasmian Flora Fotosintetik Fosforesen",
+      "path": "gemini/benda/279 Irigasi/irigasi_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.172847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_garansi.md",
+      "title": "Manual Pengairan Jeruk Purut",
+      "path": "gemini/benda/279 Irigasi/irigasi_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.173683+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_gaya_dramatis.md",
+      "title": "Balada Pipa Air Mata Dewa",
+      "path": "gemini/benda/279 Irigasi/irigasi_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.174499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_genangan.md",
+      "title": "Balada Basah Persawahan Utara",
+      "path": "gemini/benda/279 Irigasi/irigasi_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.174499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_gergaji.md",
+      "title": "Konser Hidrolik Lembah Gemericik",
+      "path": "gemini/benda/279 Irigasi/irigasi_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.175501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_gramafon.md",
+      "title": "Nada Sumbang Saluran Tersumbat",
+      "path": "gemini/benda/279 Irigasi/irigasi_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.175501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_gula_pasir.md",
+      "title": "Manisnya Aliran Air Lembah Subur Palsu",
+      "path": "gemini/benda/279 Irigasi/irigasi_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.175501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_gulai_kambing.md",
+      "title": "Pertaruhan Saluran Air dan Nasib Kuah Santan",
+      "path": "gemini/benda/279 Irigasi/irigasi_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.176799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_gurita.md",
+      "title": "Proposal Cephalopoda untuk Pengairan Optimal",
+      "path": "gemini/benda/279 Irigasi/irigasi_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.176799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_hadiah_promo.md",
+      "title": "Aliran Rezeki Pipa Tetangga Sebelah",
+      "path": "gemini/benda/279 Irigasi/irigasi_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.177801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_halloween.md",
+      "title": "Saluran Sabat Labu",
+      "path": "gemini/benda/279 Irigasi/irigasi_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.177801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_handuk_mandi.md",
+      "title": "Krisis Kelembapan Handuk Kota Metropolitan",
+      "path": "gemini/benda/279 Irigasi/irigasi_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.178957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_hiasan_dinding.md",
+      "title": "Pipa Penyalur Estetika",
+      "path": "gemini/benda/279 Irigasi/irigasi_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.178957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_higienitas.md",
+      "title": "Skandal Saluran Air Paling Wangi Sedunia",
+      "path": "gemini/benda/279 Irigasi/irigasi_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.180100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_idle_game.md",
+      "title": "Manual Mengairi Sawah Sambil Menunggu Angka Naik",
+      "path": "gemini/benda/279 Irigasi/irigasi_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.180718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_ikan_bandeng.md",
+      "title": "Saluran Air Menuju Kegilaan Ikan",
+      "path": "gemini/benda/279 Irigasi/irigasi_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.180718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ikan_kepala.md",
+      "title": "Kepala Ikan Penentu Nasib Saluran Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.182862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ikan_sidat.md",
+      "title": "Lumpur Licin Mengalir Lancar",
+      "path": "gemini/benda/279 Irigasi/irigasi_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.182862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_info_genetik_DNA.md",
+      "title": "Kode Genetik di Ujung Selang",
+      "path": "gemini/benda/279 Irigasi/irigasi_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.183971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_interpretive_dance.md",
+      "title": "Saluran Menari di Bawah Terik Mentari",
+      "path": "gemini/benda/279 Irigasi/irigasi_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.183971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Air Lembap Manajemen Terpadu",
+      "path": "gemini/benda/279 Irigasi/irigasi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.184974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_jadwal_mendadak.md",
+      "title": "Lembah Sungai Menguap Menuntut Kejelasan Hidrologis",
+      "path": "gemini/benda/279 Irigasi/irigasi_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.184974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_jajanan_pasar.md",
+      "title": "Balada Pipa Pecah dan Onde-Onde Melankolis",
+      "path": "gemini/benda/279 Irigasi/irigasi_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.185868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_jaket.md",
+      "title": "Panen Gaya Saluran Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.185868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_jaket_hujan.md",
+      "title": "Musim Kemarau di Parit Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.185868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_jam_pasir.md",
+      "title": "Lembah Basah Selalu Kering Ide",
+      "path": "gemini/benda/279 Irigasi/irigasi_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.186870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_jam_saku.md",
+      "title": "Siklus Air Kearifan Lokal Setengah Matang",
+      "path": "gemini/benda/279 Irigasi/irigasi_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.187646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_jamur.md",
+      "title": "Tentang Hidrasi Fungal dan Kelembapan Birokratis",
+      "path": "gemini/benda/279 Irigasi/irigasi_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.187646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_jamur_truffle.md",
+      "title": "Kelembaban Presisi dan Hidung Basah Seekor Luak",
+      "path": "gemini/benda/279 Irigasi/irigasi_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.187646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_jaring_laba-laba.md",
+      "title": "Misteri Basah di Ladang Pak Tua",
+      "path": "gemini/benda/279 Irigasi/irigasi_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.188648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_jaring_nelayan.md",
+      "title": "Anomali Saluran Air Berenda",
+      "path": "gemini/benda/279 Irigasi/irigasi_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.189451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_jaringan_server.md",
+      "title": "Pipa Pikir Penyiram Padi",
+      "path": "gemini/benda/279 Irigasi/irigasi_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.189451+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "irigasi_jembatan_gantung.md",
+      "title": "Air Ungu dan Goyangan Fondasi",
+      "path": "gemini/benda/279 Irigasi/irigasi_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.189451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_jepit_rambut.md",
+      "title": "Hidro-Glamor di Sukamundur",
+      "path": "gemini/benda/279 Irigasi/irigasi_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.190873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_jepitan_baju.md",
+      "title": "Balada Pipa Bocor dan Penjepit Warna Pelangi",
+      "path": "gemini/benda/279 Irigasi/irigasi_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.190873+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_jimat_keberuntungan.md",
+      "title": "Rahasia Air Mengalir Mundur Pak Sabar",
+      "path": "gemini/benda/279 Irigasi/irigasi_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.191964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_jump_scare.md",
+      "title": "Ketika Air Mengagetkan Jiwa",
+      "path": "gemini/benda/279 Irigasi/irigasi_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.191964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_kaca_pembesar.md",
+      "title": "Misteri Lembah Air Terlalu Cermat",
+      "path": "gemini/benda/279 Irigasi/irigasi_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.191964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kain_lap.md",
+      "title": "Saluran Air Menuju Antah Berantah",
+      "path": "gemini/benda/279 Irigasi/irigasi_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.192966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kain_sutra.md",
+      "title": "Elegi Saluran Air dan Kepompong Bingung",
+      "path": "gemini/benda/279 Irigasi/irigasi_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.192966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kaktus.md",
+      "title": "Proyek Penyiraman Duri Gurun Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.194292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kalender_meja.md",
+      "title": "Manuver Hidrologi Kalender Lipat",
+      "path": "gemini/benda/279 Irigasi/irigasi_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.194292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kamera_film.md",
+      "title": "Saluran Air Perekam Jejak",
+      "path": "gemini/benda/279 Irigasi/irigasi_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.194292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_kamera_polaroid.md",
+      "title": "Kanal Kanalisasi Kepingan Kenangan",
+      "path": "gemini/benda/279 Irigasi/irigasi_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.195713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kaos_sablon.md",
+      "title": "Sungai Mengering Tapi Sablon Tetap Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.195713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kapsul_obat.md",
+      "title": "Misteri Aliran Deras dan Pil Warna-Warni",
+      "path": "gemini/benda/279 Irigasi/irigasi_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.196715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kapur.md",
+      "title": "Debacle Debet Air dan Drama Debu Putih",
+      "path": "gemini/benda/279 Irigasi/irigasi_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.197256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_kapur_barus_(camphor).md",
+      "title": "Aroma Aneh di Persawahan Cemerlang",
+      "path": "gemini/benda/279 Irigasi/irigasi_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.197256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_karet_gelang.md",
+      "title": "Saluran Karet Pembawa Keajaiban Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.198258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kartu_koleksi.md",
+      "title": "Petak Sawah Paling Berharga Sedunia",
+      "path": "gemini/benda/279 Irigasi/irigasi_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.198653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kartu_kredit.md",
+      "title": "Hidup Basah Berkat Sepotong Plastik",
+      "path": "gemini/benda/279 Irigasi/irigasi_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.199379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_karung_goni.md",
+      "title": "Aliran Takdir Goni Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.199379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kastil_kuno.md",
+      "title": "Misteri Selokan Melodi Kastil Cengeng",
+      "path": "gemini/benda/279 Irigasi/irigasi_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.199379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_kata-kata_motivasi.md",
+      "title": "Manuver Motivasi Kanal Mampet",
+      "path": "gemini/benda/279 Irigasi/irigasi_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.200719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kayu_bakar.md",
+      "title": "Aliran Lamban dan Api Labil",
+      "path": "gemini/benda/279 Irigasi/irigasi_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.200719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_keamanan_siber.md",
+      "title": "Padi Basah Kode Merah",
+      "path": "gemini/benda/279 Irigasi/irigasi_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.201823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kebun_buah.md",
+      "title": "Kebun Jeruk Yang Berpikir Sendiri",
+      "path": "gemini/benda/279 Irigasi/irigasi_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.201823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kedelai.md",
+      "title": "Misteri Saluran Air Pemalu",
+      "path": "gemini/benda/279 Irigasi/irigasi_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.202825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kelinci.md",
+      "title": "Saluran Kelinci Membelah Realitas Pertanian",
+      "path": "gemini/benda/279 Irigasi/irigasi_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.203243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kembang_api.md",
+      "title": "Ledakan Basah di Tengah Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.203243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kenaikan_gaji.md",
+      "title": "Balada Pipa Bocor dan Amplop Tipis",
+      "path": "gemini/benda/279 Irigasi/irigasi_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.204246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_kenaikan_pangkat.md",
+      "title": "Pipa Nasib dan Deru Pompa Promosi",
+      "path": "gemini/benda/279 Irigasi/irigasi_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.204246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kepunahan_dinosaurus.md",
+      "title": "Saluran Air Purba Penyebab Kiamat Kadal Raksasa",
+      "path": "gemini/benda/279 Irigasi/irigasi_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.204246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_keramba_ikan.md",
+      "title": "Operasi Penyiraman Ikan Mas",
+      "path": "gemini/benda/279 Irigasi/irigasi_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.205679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kerja_part_time.md",
+      "title": "Saluran Air Yang Melupakan Tujuannya",
+      "path": "gemini/benda/279 Irigasi/irigasi_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.205679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kincir_angin.md",
+      "title": "Manual Pengairan yang Sedikit Melenceng",
+      "path": "gemini/benda/279 Irigasi/irigasi_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.205679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_klub_debat.md",
+      "title": "Saluran Air dan Seni Berbantah Takdir",
+      "path": "gemini/benda/279 Irigasi/irigasi_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.207346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kolam_renang.md",
+      "title": "Hidro Dinamika Kompleks Komplek Sebelah",
+      "path": "gemini/benda/279 Irigasi/irigasi_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.207346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kolong_tempat_tidur.md",
+      "title": "Proyek Perairan Pribadi Bawah Kasur",
+      "path": "gemini/benda/279 Irigasi/irigasi_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.208348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_komik_jepang_(manga).md",
+      "title": "Legenda Pipa Paralon Ketujuh",
+      "path": "gemini/benda/279 Irigasi/irigasi_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.208348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kompor.md",
+      "title": "Proyek Padi Berbumbu Rendang",
+      "path": "gemini/benda/279 Irigasi/irigasi_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.208348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_koper.md",
+      "title": "Operasi Saluran Air Koper Antik",
+      "path": "gemini/benda/279 Irigasi/irigasi_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.209664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kota_obat.md",
+      "title": "Saluran Sirup Sakit Kepala",
+      "path": "gemini/benda/279 Irigasi/irigasi_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.209664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kotak_kardus.md",
+      "title": "Tirta Dalam Lipatan",
+      "path": "gemini/benda/279 Irigasi/irigasi_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.210666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kotak_pensil.md",
+      "title": "Saluran Air Berujung Runcing",
+      "path": "gemini/benda/279 Irigasi/irigasi_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.211757+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kristal_salju.md",
+      "title": "Manual Pengairan Esensial Untuk Sawah Berpendingin",
+      "path": "gemini/benda/279 Irigasi/irigasi_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.211757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kuburan_kapal.md",
+      "title": "Proyek Penyiraman Bangkai Raksasa",
+      "path": "gemini/benda/279 Irigasi/irigasi_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.211757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kubus_rubik.md",
+      "title": "Manual Memutar Air Desa",
+      "path": "gemini/benda/279 Irigasi/irigasi_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.212759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kuda_nil.md",
+      "title": "Proyek Perairan Amfibi Anti-Kering",
+      "path": "gemini/benda/279 Irigasi/irigasi_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.213505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kue_macaron.md",
+      "title": "Misteri Manis Saluran Sumber Jaya",
+      "path": "gemini/benda/279 Irigasi/irigasi_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.214088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kunci_inggris.md",
+      "title": "Aliran Sesat Menuju Sawah Sebelah",
+      "path": "gemini/benda/279 Irigasi/irigasi_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.214088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_kupon_diskon.md",
+      "title": "Saluran Air Pengantar Hemat",
+      "path": "gemini/benda/279 Irigasi/irigasi_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.215089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_kupu-kupu.md",
+      "title": "Konspirasi Kepompong Lembah Bening",
+      "path": "gemini/benda/279 Irigasi/irigasi_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.215089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kursi_beroda.md",
+      "title": "Air Mengalir Kursi Menggelinding",
+      "path": "gemini/benda/279 Irigasi/irigasi_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.216116+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_kursi_goyang.md",
+      "title": "Revolusi Hidrolik Goyang Kaki",
+      "path": "gemini/benda/279 Irigasi/irigasi_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.216116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_label_harga.md",
+      "title": "Proyek Percontohan Pengairan Presisi Harga",
+      "path": "gemini/benda/279 Irigasi/irigasi_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.217118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_labirin.md",
+      "title": "Saluran Air Paling Rumit Sedunia",
+      "path": "gemini/benda/279 Irigasi/irigasi_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.217560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_lada_hitam.md",
+      "title": "Pipa Perjuangan Pedas",
+      "path": "gemini/benda/279 Irigasi/irigasi_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.217560+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_lampion.md",
+      "title": "Proyek Iluminasi Hidroponik Presisi",
+      "path": "gemini/benda/279 Irigasi/irigasi_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.218561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_lampu_petromax.md",
+      "title": "Ketika Air Mengalir Berkat Api Ribuan Lampu",
+      "path": "gemini/benda/279 Irigasi/irigasi_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.218561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_lampu_sorot.md",
+      "title": "Misteri Cahaya Pembasuh Timun",
+      "path": "gemini/benda/279 Irigasi/irigasi_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.218561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_lampu_tidur.md",
+      "title": "Kegagalan Irigasi Akibat Fotosintesis Nokturnal",
+      "path": "gemini/benda/279 Irigasi/irigasi_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.219888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_layang-layang.md",
+      "title": "Saluran Air Menuju Angkasa",
+      "path": "gemini/benda/279 Irigasi/irigasi_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.219888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_layout_dark_mode.md",
+      "title": "Luminositas Subterranean Saluran Tersier",
+      "path": "gemini/benda/279 Irigasi/irigasi_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.219888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_lemak_nabati.md",
+      "title": "Saluran Tersumbat Akibat Ambisi Nabati",
+      "path": "gemini/benda/279 Irigasi/irigasi_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.221283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_lemari_laci.md",
+      "title": "Hidroponik Kompartemen Sempurna",
+      "path": "gemini/benda/279 Irigasi/irigasi_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.221733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_lilin_ulang_tahun.md",
+      "title": "Pesta Api Unggun Beraroma Harapan",
+      "path": "gemini/benda/279 Irigasi/irigasi_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.221733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_loket.md",
+      "title": "Prosedur Pembasahan Lahan Dengan Metode Birokrasi",
+      "path": "gemini/benda/279 Irigasi/irigasi_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.222735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_mahkota.md",
+      "title": "Saluran Air Raja Bocor",
+      "path": "gemini/benda/279 Irigasi/irigasi_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.223280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_main_hujan.md",
+      "title": "Manuver Lembab di Kampung Sukaasin",
+      "path": "gemini/benda/279 Irigasi/irigasi_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.223280+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_makanan_beku.md",
+      "title": "Kanal Beku Desa Merana",
+      "path": "gemini/benda/279 Irigasi/irigasi_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.224282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_makanan_impor.md",
+      "title": "Ketika Air Menolak Mengalir Sesuai Aturan",
+      "path": "gemini/benda/279 Irigasi/irigasi_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.225335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_makanan_mentah.md",
+      "title": "Lembah Basah Penuh Serat",
+      "path": "gemini/benda/279 Irigasi/irigasi_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.225335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_manisan.md",
+      "title": "Debit Manis Berakhir Tragis",
+      "path": "gemini/benda/279 Irigasi/irigasi_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.226574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_map_folder.md",
+      "title": "Di Mana Air Mengalir ke Arah yang Salah",
+      "path": "gemini/benda/279 Irigasi/irigasi_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.226574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_masker_wajah.md",
+      "title": "Proyek Peremajaan Pak Budi",
+      "path": "gemini/benda/279 Irigasi/irigasi_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.227574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_mata_kucing.md",
+      "title": "Manual Pengairan Berbasis Retina Kucing",
+      "path": "gemini/benda/279 Irigasi/irigasi_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.228129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_medali.md",
+      "title": "Balada Saluran Air Berkilau",
+      "path": "gemini/benda/279 Irigasi/irigasi_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.228129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_meja_bundar_ksatria.md",
+      "title": "Dekrit Air Suci Para Petani",
+      "path": "gemini/benda/279 Irigasi/irigasi_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.228129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_meme_lucu.md",
+      "title": "Air Mengalir Berkat Kucing Viral",
+      "path": "gemini/benda/279 Irigasi/irigasi_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.229338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_mengukus_(steaming).md",
+      "title": "Saluran Air Menuju Langit Ketujuh",
+      "path": "gemini/benda/279 Irigasi/irigasi_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.230353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_mentega.md",
+      "title": "Saluran Gemuk Kuning Desa Sukamaju",
+      "path": "gemini/benda/279 Irigasi/irigasi_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.230353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_mercusuar.md",
+      "title": "Proyek Air Asin Sawah Kering",
+      "path": "gemini/benda/279 Irigasi/irigasi_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.231355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_mesin_tik.md",
+      "title": "Balada Pipa Tersumbat dan Pita Tinta Pudar",
+      "path": "gemini/benda/279 Irigasi/irigasi_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.231355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_mesin_uap.md",
+      "title": "Mesin Tua Berdengung Kosong",
+      "path": "gemini/benda/279 Irigasi/irigasi_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.232231+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_metode_modern_pesugihan_instan.md",
+      "title": "Mantera Air dan Algoritma Rezeki",
+      "path": "gemini/benda/279 Irigasi/irigasi_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.232231+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "irigasi_mikrotransaksi.md",
+      "title": "Tagihan Tetes Terakhir",
+      "path": "gemini/benda/279 Irigasi/irigasi_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.232231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_minotaur.md",
+      "title": "Saluran Air Setengah Sapi",
+      "path": "gemini/benda/279 Irigasi/irigasi_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.233342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_minuman_kaleng.md",
+      "title": "Opera Sabotase Saluran Soda",
+      "path": "gemini/benda/279 Irigasi/irigasi_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.233342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_mixer_kue.md",
+      "title": "Revolusi Hidrolik Adonan Mengembang",
+      "path": "gemini/benda/279 Irigasi/irigasi_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.234595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_monopoli.md",
+      "title": "Saluran Air Menuju Kegilaan Tertata",
+      "path": "gemini/benda/279 Irigasi/irigasi_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.234595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_monumen.md",
+      "title": "Proyek Patung Penyiram Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.234595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Saluran Air dan Makhluk Bersisik yang Mungkin Saja Tidak",
+      "path": "gemini/benda/279 Irigasi/irigasi_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.235934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_nail_art.md",
+      "title": "Revolusi Hidraulik Kutek Desa Sukamundur",
+      "path": "gemini/benda/279 Irigasi/irigasi_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.235934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_nama_produk.md",
+      "title": "Air Mengalir Sampai Jauh Tapi Salah Arah",
+      "path": "gemini/benda/279 Irigasi/irigasi_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.236937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_neanderthal.md",
+      "title": "Proyek Irigasi Zaman Batu Kapur",
+      "path": "gemini/benda/279 Irigasi/irigasi_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.237264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_nitrogen_cair.md",
+      "title": "Sawah Dingin Kepala Pusing",
+      "path": "gemini/benda/279 Irigasi/irigasi_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.237264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_nonton_maraton_(binge_watching).md",
+      "title": "Riwayat Genting Pipa dan Piksel Maraton",
+      "path": "gemini/benda/279 Irigasi/irigasi_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.238266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_oli_mesin.md",
+      "title": "Operasi Pelumasan Saluran Tersumbat",
+      "path": "gemini/benda/279 Irigasi/irigasi_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.238266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_oven_(utk_makanan).md",
+      "title": "Ketika Pipa Bertemu Pemanggang",
+      "path": "gemini/benda/279 Irigasi/irigasi_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.239266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pabrik.md",
+      "title": "Pabrik Penyiram Semesta Skala Kecil",
+      "path": "gemini/benda/279 Irigasi/irigasi_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.239266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pameran_budaya.md",
+      "title": "Ketika Saluran Air Bertemu Simpul Seni",
+      "path": "gemini/benda/279 Irigasi/irigasi_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.240334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_panci_presto.md",
+      "title": "Manifesto Uap Bertekanan di Lembah Subur",
+      "path": "gemini/benda/279 Irigasi/irigasi_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.240334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_paradoks.md",
+      "title": "Mesin Penyiram yang Haus Logika",
+      "path": "gemini/benda/279 Irigasi/irigasi_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.241498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_partikel_subatomik.md",
+      "title": "Sawah Yang Terlalu Bersemangat",
+      "path": "gemini/benda/279 Irigasi/irigasi_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.245791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_pasar_malam.md",
+      "title": "Debit Air dan Debu Gula Kapas",
+      "path": "gemini/benda/279 Irigasi/irigasi_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.246856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pasar_ternak.md",
+      "title": "Dilema Hidrologi dan Hewani Desa Sukamaju",
+      "path": "gemini/benda/279 Irigasi/irigasi_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.246856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pasir_hisap.md",
+      "title": "Saluran Air Menuju Entah Berantah",
+      "path": "gemini/benda/279 Irigasi/irigasi_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.247984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_patung_manusia_salju.md",
+      "title": "Proyek Hidrasi Krio-Statis Lembah Dingin",
+      "path": "gemini/benda/279 Irigasi/irigasi_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.262281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Air Mengalir ke Dompet yang Lebih Tebal",
+      "path": "gemini/benda/279 Irigasi/irigasi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.263287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_pelet_makanan_ternak.md",
+      "title": "Saluran Air Rasa Ayam Goreng",
+      "path": "gemini/benda/279 Irigasi/irigasi_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.264286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pembajakan_(konteks_pertanian).md",
+      "title": "Saga Air Sawah dan Ambisi Dingin",
+      "path": "gemini/benda/279 Irigasi/irigasi_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.265774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pemotong_kuku.md",
+      "title": "Frekuensi Presisi Kuku Jempol Kiri",
+      "path": "gemini/benda/279 Irigasi/irigasi_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.266645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_penanda_buku.md",
+      "title": "Manual Pengairan Sawah Bagi Pecinta Aksesoris Baca",
+      "path": "gemini/benda/279 Irigasi/irigasi_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.266645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_penghapus_karet.md",
+      "title": "Lembah Lembap yang Kian Kering",
+      "path": "gemini/benda/279 Irigasi/irigasi_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.266645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_penimbunan_(hoarding_disorder).md",
+      "title": "Banjir Lokal di Kepala Pak Darno",
+      "path": "gemini/benda/279 Irigasi/irigasi_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.267769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_penjilidan.md",
+      "title": "Manual Pengairan Untuk Penjilid Amatir",
+      "path": "gemini/benda/279 Irigasi/irigasi_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.268579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_penumbuh_rambut.md",
+      "title": "Persoalan Pelik Folikel Jagung",
+      "path": "gemini/benda/279 Irigasi/irigasi_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.268579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_penyeberangan_jalan.md",
+      "title": "Saluran Air Penyebab Antrean Traktor",
+      "path": "gemini/benda/279 Irigasi/irigasi_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.269582+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_pepaya.md",
+      "title": "Kronik Kelembapan Pepaya yang Rumit",
+      "path": "gemini/benda/279 Irigasi/irigasi_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.269582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_percetakan.md",
+      "title": "Manual Mengalir Ke Tempat Tak Terduga",
+      "path": "gemini/benda/279 Irigasi/irigasi_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.270802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pergerakan_saham.md",
+      "title": "Arus Deras Menuju Kepanikan Finansial",
+      "path": "gemini/benda/279 Irigasi/irigasi_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.270802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_perhiasan_imitasi.md",
+      "title": "Perhiasan Mengairi Sawah Pak Bejo",
+      "path": "gemini/benda/279 Irigasi/irigasi_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.271805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_permainan_roguelike.md",
+      "title": "Sawah Berjalan Sendiri Tanpa Izin",
+      "path": "gemini/benda/279 Irigasi/irigasi_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.271805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_permainan_tebak_kata.md",
+      "title": "Saluran Kata Mengalir Deras",
+      "path": "gemini/benda/279 Irigasi/irigasi_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.273156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_perpustakaan.md",
+      "title": "Banjir Senyap di Rak Referensi",
+      "path": "gemini/benda/279 Irigasi/irigasi_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.273156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_persediaan.md",
+      "title": "Saluran Nasib yang Agak Mampet",
+      "path": "gemini/benda/279 Irigasi/irigasi_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.276483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_piala_kemenangan.md",
+      "title": "Hikayat Ikan Emas dan Pipa Bocor",
+      "path": "gemini/benda/279 Irigasi/irigasi_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.276483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Spektrum Serampangan Sang Perfeksionis",
+      "path": "gemini/benda/279 Irigasi/irigasi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.277484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pintu_keluar.md",
+      "title": "Lembah Subur Penuh Teka Teki Hidrolik",
+      "path": "gemini/benda/279 Irigasi/irigasi_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.278668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pipa_pvc.md",
+      "title": "Saluran Air Berbau Kaus Kaki",
+      "path": "gemini/benda/279 Irigasi/irigasi_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.278668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pipa_rokok.md",
+      "title": "Hidrologi Pipa Tua dan Petunia Melankolis",
+      "path": "gemini/benda/279 Irigasi/irigasi_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.279666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_piramid.md",
+      "title": "Skema Pengairan Firaun Paling Efisien Sejagat",
+      "path": "gemini/benda/279 Irigasi/irigasi_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.280711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_plat_nomer_kendaraan.md",
+      "title": "Angka Angka Pemberi Kehidupan",
+      "path": "gemini/benda/279 Irigasi/irigasi_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.280711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_pojok_terpencil_kota.md",
+      "title": "Pipa-Pipa Berbisik di Sudut Tak Terjamah",
+      "path": "gemini/benda/279 Irigasi/irigasi_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.281713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_pompa_vakum.md",
+      "title": "Manakala Selokan Menghisap Kaus Kaki",
+      "path": "gemini/benda/279 Irigasi/irigasi_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.281713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_powerbank.md",
+      "title": "Debit Air dan Daya Cadangan Desa Suka Mundur",
+      "path": "gemini/benda/279 Irigasi/irigasi_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.283723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_prasasti.md",
+      "title": "Batu Basah Berbicara Banyak",
+      "path": "gemini/benda/279 Irigasi/irigasi_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.283723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_printer_dot_matrix.md",
+      "title": "Protokol Bawang di Era Cetak Ketukan",
+      "path": "gemini/benda/279 Irigasi/irigasi_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.283723+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_prosotan.md",
+      "title": "Saluran Air Menuju Entah Ke Mana",
+      "path": "gemini/benda/279 Irigasi/irigasi_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.284847+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_proyektor_presentasi.md",
+      "title": "Operasi Saluran Sinar Gemilang",
+      "path": "gemini/benda/279 Irigasi/irigasi_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.285659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_pusat_oleh-oleh_khas.md",
+      "title": "Balada Saluran Bocor dan Obsesi Ungu",
+      "path": "gemini/benda/279 Irigasi/irigasi_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.287051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_raja_midas.md",
+      "title": "Saluran Emas Rasa Anggur Pak Karto",
+      "path": "gemini/benda/279 Irigasi/irigasi_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.287051+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "irigasi_rak_buku.md",
+      "title": "Pipa Pengetahuan Air Mengalir",
+      "path": "gemini/benda/279 Irigasi/irigasi_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.288052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ramalan_bintang.md",
+      "title": "Ketika Aquarius Mengatur Debit Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.288052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_rapat_rutin.md",
+      "title": "Aliran Deras Menuju Entah Berantah",
+      "path": "gemini/benda/279 Irigasi/irigasi_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.289203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_rautan_pensil.md",
+      "title": "Misteri Saluran Tersumbat dan Alat Peruncing Kayu",
+      "path": "gemini/benda/279 Irigasi/irigasi_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.290206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Sistem Pengairan Lembah Para Kentaur",
+      "path": "gemini/benda/279 Irigasi/irigasi_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.290206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_rice_cooker.md",
+      "title": "Pedoman Pengairan Sawah Via Penanak Nasi",
+      "path": "gemini/benda/279 Irigasi/irigasi_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.291207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_roda_keberuntungan.md",
+      "title": "Debit Air dan Probabilitas Panen",
+      "path": "gemini/benda/279 Irigasi/irigasi_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.292621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_roller_coaster.md",
+      "title": "Gravitasi Mengairi Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.292621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_rolling_pin_kayu.md",
+      "title": "Gulungan Air Tak Terduga",
+      "path": "gemini/benda/279 Irigasi/irigasi_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.293774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ruang_guru.md",
+      "title": "Ketika Pipa Menggurui Para Guru",
+      "path": "gemini/benda/279 Irigasi/irigasi_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.294804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_rumah_kaca.md",
+      "title": "Manual Operasional Genangan Air Mata Kosmik",
+      "path": "gemini/benda/279 Irigasi/irigasi_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.294804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_rumput.md",
+      "title": "Hijau Itu Warna Paling Rumit",
+      "path": "gemini/benda/279 Irigasi/irigasi_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.295825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_sabuk_pengaman.md",
+      "title": "Air Mengalir Sabuk Mengikat",
+      "path": "gemini/benda/279 Irigasi/irigasi_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.295825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_sabun_cuci_tangan.md",
+      "title": "Nasib Subur Tergantung Busa",
+      "path": "gemini/benda/279 Irigasi/irigasi_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.297258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_salon_kecantikan.md",
+      "title": "Gelombang Estetika Saluran Primer",
+      "path": "gemini/benda/279 Irigasi/irigasi_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.298099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_saluran_got.md",
+      "title": "Perihal Aliran Air dan Ketidakpastian Formulir",
+      "path": "gemini/benda/279 Irigasi/irigasi_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.298099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_santan_kelapa.md",
+      "title": "Sawah Rasa Pina Colada",
+      "path": "gemini/benda/279 Irigasi/irigasi_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.299101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_saos_tomat.md",
+      "title": "Ketika Saluran Air Berubah Rasa",
+      "path": "gemini/benda/279 Irigasi/irigasi_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.299101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_seafood.md",
+      "title": "Kanal Kerang Menuju Kejayaan Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.300341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kiamat Kecil Saluran Air Desa Suka Genang",
+      "path": "gemini/benda/279 Irigasi/irigasi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.300341+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_sebatang_bambu.md",
+      "title": "Pipa Harapan Berkarakter Rumit",
+      "path": "gemini/benda/279 Irigasi/irigasi_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.301341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_semprotan_serangga.md",
+      "title": "Air Suci Serangga Mati",
+      "path": "gemini/benda/279 Irigasi/irigasi_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.302145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Yang Ogah Berkilauan",
+      "path": "gemini/benda/279 Irigasi/irigasi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.302145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_serbuk_gergaji.md",
+      "title": "Proyek Air Yang Sedikit Berdebu",
+      "path": "gemini/benda/279 Irigasi/irigasi_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.303147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_seruling.md",
+      "title": "Konserto Kecipratan Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.303147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_servis_online_berbayar.md",
+      "title": "Petani Melawan Algoritma Pengairan",
+      "path": "gemini/benda/279 Irigasi/irigasi_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.303147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_shower_gel.md",
+      "title": "Lembah Wangi Padi Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.304545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_sinar_matahari.md",
+      "title": "Proyek Fotosintesis Skala Plumbing",
+      "path": "gemini/benda/279 Irigasi/irigasi_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.305548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_singgasana.md",
+      "title": "Balada Keran Air dan Kursi Kebesaran",
+      "path": "gemini/benda/279 Irigasi/irigasi_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.305548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_sisa_makanan.md",
+      "title": "Lintasan Cairan dan Legenda Rendang Kemarin Sore",
+      "path": "gemini/benda/279 Irigasi/irigasi_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.307587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_sistem_gacha.md",
+      "title": "Tuah Tuas Pengairan Acak",
+      "path": "gemini/benda/279 Irigasi/irigasi_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.308569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_sistem_operasi_komputer.md",
+      "title": "Operasi Pengairan Sawah Digital Terpadu Yang Agak Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.309616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_sistem_penanggalan.md",
+      "title": "Aliran Tersumbat Kalender Melar",
+      "path": "gemini/benda/279 Irigasi/irigasi_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.310671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_skuter.md",
+      "title": "Sengketa Saluran Air dan Roda Dua",
+      "path": "gemini/benda/279 Irigasi/irigasi_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.311404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_sol_sepatu.md",
+      "title": "Proyek Pengairan Tapak Sepatu",
+      "path": "gemini/benda/279 Irigasi/irigasi_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.311404+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_sop_buntut.md",
+      "title": "Rekayasa Hidrologi Demi Semangkuk Kelezatan Tulang",
+      "path": "gemini/benda/279 Irigasi/irigasi_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.312406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_spesimen_yang_diawetkan.md",
+      "title": "Misteri Saluran Tujuh Belas",
+      "path": "gemini/benda/279 Irigasi/irigasi_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.312406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_spons_cuci_piring.md",
+      "title": "Logika Lembab Penyerap Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.312406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Jangan Ganggu Meteran Giok Kami",
+      "path": "gemini/benda/279 Irigasi/irigasi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.313727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Birokrasi Basah Kuyup Akibat Penjepret",
+      "path": "gemini/benda/279 Irigasi/irigasi_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.313727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_stempel.md",
+      "title": "Cap Basah Penentu Nasib Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.314729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_stiker_anak-anak.md",
+      "title": "Stikerisasi Kanal Utama",
+      "path": "gemini/benda/279 Irigasi/irigasi_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.315477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_stiker_di_medsos.md",
+      "title": "Saluran Tersumbat Piksel",
+      "path": "gemini/benda/279 Irigasi/irigasi_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.315477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_stop_kontak_listrik.md",
+      "title": "Saluran Air Bertegangan Tinggi Anehnya",
+      "path": "gemini/benda/279 Irigasi/irigasi_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.316479+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_suara_pengumuman.md",
+      "title": "Saluran Berbisik Pengumuman Tersesat",
+      "path": "gemini/benda/279 Irigasi/irigasi_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.316479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_surat_jalan_logistik.md",
+      "title": "Birokrasi Saluran Air Berkelok Tiga Belas",
+      "path": "gemini/benda/279 Irigasi/irigasi_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.316479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_sushi_sashimi.md",
+      "title": "Drama Hidrolik Sepotong Ikan Mentah",
+      "path": "gemini/benda/279 Irigasi/irigasi_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.317872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_t-rex.md",
+      "title": "Saluran Air dan Masalah Skala Prasejarah",
+      "path": "gemini/benda/279 Irigasi/irigasi_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.317872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_taksi.md",
+      "title": "Air Mengalir Sampai Jauh Entah Kemana",
+      "path": "gemini/benda/279 Irigasi/irigasi_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.318874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tali_jemuran.md",
+      "title": "Air Mengalir Sampai Jauh Akhirnya ke Cucian Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.318874+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_tali_rafia.md",
+      "title": "Balada Pipa Air dan Simpul Kebahagiaan",
+      "path": "gemini/benda/279 Irigasi/irigasi_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.320043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tali_tambang.md",
+      "title": "Konspirasi Saluran Air dan Kekusutan Tali Universal",
+      "path": "gemini/benda/279 Irigasi/irigasi_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.321176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tali_untuk_loncat_tali.md",
+      "title": "Petaka Saluran Air dan Senam Pagi yang Terlalu Bersemangat",
+      "path": "gemini/benda/279 Irigasi/irigasi_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.322178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_taman_bermain.md",
+      "title": "Riwayat Basah Taman Ceria Mekar Abadi",
+      "path": "gemini/benda/279 Irigasi/irigasi_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.326177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_taman_kota.md",
+      "title": "Misteri Selang Penyiram yang Terlalu Antusias",
+      "path": "gemini/benda/279 Irigasi/irigasi_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.326177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tanda_seru.md",
+      "title": "Aliran Deras Menuju Kesalahpahaman",
+      "path": "gemini/benda/279 Irigasi/irigasi_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.327553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tanda_tanya.md",
+      "title": "Mengapa Petunia Basah Bertanya",
+      "path": "gemini/benda/279 Irigasi/irigasi_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.328566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tanggal_merah_di_kalender.md",
+      "title": "Balada Pintu Air yang Mengerti Kalender",
+      "path": "gemini/benda/279 Irigasi/irigasi_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.331061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_teknik_sampling.md",
+      "title": "Misteri Pipa Ungu Desa Ciprat",
+      "path": "gemini/benda/279 Irigasi/irigasi_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.331061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_teko_minuman.md",
+      "title": "Dekrit Air Deras dari Ceret Bengkok",
+      "path": "gemini/benda/279 Irigasi/irigasi_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.332077+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_telepon_umum_jadul.md",
+      "title": "Balada Saluran Air dan Sambungan Terputus",
+      "path": "gemini/benda/279 Irigasi/irigasi_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.337343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_teleskop.md",
+      "title": "Observatorium Irigasi Desa Sukamundur",
+      "path": "gemini/benda/279 Irigasi/irigasi_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.341524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_telur_(hasil_unggas_piaraan).md",
+      "title": "Sawah Berbisik Telur Berdecit",
+      "path": "gemini/benda/279 Irigasi/irigasi_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.342527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_tenaga_surya.md",
+      "title": "Revolusi Basah Berkilau",
+      "path": "gemini/benda/279 Irigasi/irigasi_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.343528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tepung_tapioka.md",
+      "title": "Opera Sabun Saluran Irigasi",
+      "path": "gemini/benda/279 Irigasi/irigasi_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.343528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tepung_terigu.md",
+      "title": "Saluran Gandum Desa Suka Bingung",
+      "path": "gemini/benda/279 Irigasi/irigasi_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.354162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_termometer.md",
+      "title": "Manual Pengairan Sawah dan Termometer yang Sedikit Sensitif",
+      "path": "gemini/benda/279 Irigasi/irigasi_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.355212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_termos.md",
+      "title": "Proyek Kehangatan Abadi Desa Sukamundur",
+      "path": "gemini/benda/279 Irigasi/irigasi_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.356222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_tikar_anyaman.md",
+      "title": "Manual Perawatan Saluran Pandan",
+      "path": "gemini/benda/279 Irigasi/irigasi_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.356222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_timbangan_badan.md",
+      "title": "Neraca Air Desa Ngangsu Banyu",
+      "path": "gemini/benda/279 Irigasi/irigasi_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.359788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_tirai_jendela.md",
+      "title": "Air Untuk Jamur Tirai Untuk Rakyat",
+      "path": "gemini/benda/279 Irigasi/irigasi_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.360805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_tisu_toilet.md",
+      "title": "Proyek Hidrasi Serat Ungu Lembayung",
+      "path": "gemini/benda/279 Irigasi/irigasi_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.361883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_topi_fedora.md",
+      "title": "Balada Saluran Air dan Topi Bertepi Lebar",
+      "path": "gemini/benda/279 Irigasi/irigasi_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.361883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_travel_murah.md",
+      "title": "Ekspedisi Ekonomis ke Sumber Air Liar",
+      "path": "gemini/benda/279 Irigasi/irigasi_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.363417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_tutup_botol.md",
+      "title": "Hidrasi Hidrolik Hipotetis",
+      "path": "gemini/benda/279 Irigasi/irigasi_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.363417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_uang_mainan.md",
+      "title": "Debit Kredit Debit Air",
+      "path": "gemini/benda/279 Irigasi/irigasi_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.364444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ubin_lantai.md",
+      "title": "Ubinisasi Hidroponik Sub-Basement",
+      "path": "gemini/benda/279 Irigasi/irigasi_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.365458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_ukuran_spasi.md",
+      "title": "Aliran Aksara Membasahi Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.367729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi_video_VHS.md",
+      "title": "Ketika Air Mengalir Membawa Aerobik",
+      "path": "gemini/benda/279 Irigasi/irigasi_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.367729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_visual_novel.md",
+      "title": "Drama Hidrolik Romantis Pinggir Sawah",
+      "path": "gemini/benda/279 Irigasi/irigasi_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.368733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_voucher_belanja.md",
+      "title": "Ketika Air Membawa Potongan Harga",
+      "path": "gemini/benda/279 Irigasi/irigasi_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.369733+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_wahana_rumah_hantu.md",
+      "title": "Ketika Pipa Menjerit Tengah Malam",
+      "path": "gemini/benda/279 Irigasi/irigasi_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.372876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_wajan_penggorengan.md",
+      "title": "Misteri Minyak Jelantah di Aliran Sungai Purba",
+      "path": "gemini/benda/279 Irigasi/irigasi_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.374222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi_waterpark.md",
+      "title": "Saluran Tersumbat Menuju Kebahagiaan Basah",
+      "path": "gemini/benda/279 Irigasi/irigasi_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.374222+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "irigasi_writer_s_block.md",
+      "title": "Saluran Buntu Menuju Ide Brilian",
+      "path": "gemini/benda/279 Irigasi/irigasi_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.375457+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 364,
+  "readingTimeMinutes": 1874,
+  "totalFileCount": 364,
+  "totalReadingTimeMinutes": 1874,
+  "lastUpdated": "2025-05-09T03:36:25.314990+00:00"
+}

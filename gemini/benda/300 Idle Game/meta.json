@@ -1,0 +1,3043 @@
+{
+  "name": "300 Idle Game",
+  "path": "gemini/benda/300 Idle Game",
+  "files": [
+    {
+      "name": "idle_game_CSS_di_html.md",
+      "title": "Markup yang Menganggur Namun Produktif",
+      "path": "gemini/benda/300 Idle Game/idle_game_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.317230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_DLC_(Downloadable_Content).md",
+      "title": "Kehidupan Bisa Diunduh Asal Ada Kuota",
+      "path": "gemini/benda/300 Idle Game/idle_game_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.317230+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_GPU_terbaru.md",
+      "title": "Angka Naik Dunia Runtuh Sedikit",
+      "path": "gemini/benda/300 Idle Game/idle_game_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.318230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_Highlighter_warna-warni.md",
+      "title": "Proyeksi Pendar Stabilo di Kuartal Empat",
+      "path": "gemini/benda/300 Idle Game/idle_game_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.318230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_Mesin_Babbage.md",
+      "title": "Engkol Nasib dan Secangkir Teh",
+      "path": "gemini/benda/300 Idle Game/idle_game_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.318230+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_TV_hitam_putih.md",
+      "title": "Layar Statis Mengumpulkan Poin",
+      "path": "gemini/benda/300 Idle Game/idle_game_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.319683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_abakus_sempoa.md",
+      "title": "Manik Manik Penghasil Angka Entah Apa",
+      "path": "gemini/benda/300 Idle Game/idle_game_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.320683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_abominable_snowman.md",
+      "title": "Perkara Titik Beku dan Royalti Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.320683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_acara_17_agustusan.md",
+      "title": "Algoritma Perayaan Kompleks Merdeka",
+      "path": "gemini/benda/300 Idle Game/idle_game_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.321683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_acara_sains_populer_di_tv.md",
+      "title": "Angka Angka Berdansa di Layar Kaca",
+      "path": "gemini/benda/300 Idle Game/idle_game_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.321683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_acara_tv_jadul.md",
+      "title": "Panduan Antar-Jadul Bagi Pemain Pasif",
+      "path": "gemini/benda/300 Idle Game/idle_game_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.322683+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_adonan_semen.md",
+      "title": "Klik Demi Beton",
+      "path": "gemini/benda/300 Idle Game/idle_game_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.322683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_agenda_kerja.md",
+      "title": "Jadwal Hampa Sang Pengetuk Profesional",
+      "path": "gemini/benda/300 Idle Game/idle_game_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.322683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_air_kelapa.md",
+      "title": "Kerajaan Kelapa Pasif Progresif",
+      "path": "gemini/benda/300 Idle Game/idle_game_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.323825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_air_putih.md",
+      "title": "Ketukan Penghasil Kehausan",
+      "path": "gemini/benda/300 Idle Game/idle_game_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.324824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_alat_dapur.md",
+      "title": "Penghasilan Pasif di Atas Kompor",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.324824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_alat_medis.md",
+      "title": "Monitor Malam Pak Budi Yang Agak Lain",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.325825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_alat_olahraga.md",
+      "title": "Mesin Kebugaran Pemalas Profesional",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.325825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_alat_pel.md",
+      "title": "Lantai Licin Menuju Keabadian Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.326827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_alat_pembuka_botol.md",
+      "title": "Manajemen Mikro Kehidupan dengan Pembuka Botol",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.326827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_alat_pembuka_kaleng.md",
+      "title": "Manual Intervensi Tuna Omega",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.328274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_alat_peraga.md",
+      "title": "Museum Progresif yang Malas",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.328274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_alat_rumah_tangga.md",
+      "title": "Perburuan Poin Pembersih Debu",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.329278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_alat_sekolah.md",
+      "title": "Evolusi Alat Tulis Menuju Keabadian Statistik",
+      "path": "gemini/benda/300 Idle Game/idle_game_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.329278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_aliran_minimalis.md",
+      "title": "Manifesto Piksel Tunggal",
+      "path": "gemini/benda/300 Idle Game/idle_game_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.330279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_amuba.md",
+      "title": "Kehidupan Bersel Satu Di Lantai Tujuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.330279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_anak_magang.md",
+      "title": "Balada Tombol Klik dan Sertifikat Meragukan",
+      "path": "gemini/benda/300 Idle Game/idle_game_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.331652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_angin_sepoi-sepoi.md",
+      "title": "Angin Diam Tak Bergerak",
+      "path": "gemini/benda/300 Idle Game/idle_game_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.331652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_angka_keberuntungan.md",
+      "title": "Angka Tujuh Ratus Tiga Puluh Empat Bukanlah Jawaban Atas Segalanya Mungkin",
+      "path": "gemini/benda/300 Idle Game/idle_game_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.332657+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_angka_sial.md",
+      "title": "Tujuh Belas Klik Menuju Kewarasan",
+      "path": "gemini/benda/300 Idle Game/idle_game_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.332657+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_animatronik.md",
+      "title": "Kegelisahan Jari Telunjuk Mekanis",
+      "path": "gemini/benda/300 Idle Game/idle_game_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.333656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_antrian_panjang.md",
+      "title": "Ekspedisi Menuju Loket Ketujuh Ribu",
+      "path": "gemini/benda/300 Idle Game/idle_game_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.334659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_api_unggun.md",
+      "title": "Kegembiraan Statis di Sekitar Kobaran Api",
+      "path": "gemini/benda/300 Idle Game/idle_game_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.334659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_apokalips_zombie.md",
+      "title": "Manual Bertahan dari Kejadian Kurang Menyenangkan di Selasa Pagi",
+      "path": "gemini/benda/300 Idle Game/idle_game_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.334659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_aromaterapi.md",
+      "title": "Ketenangan Pasif Berbayar",
+      "path": "gemini/benda/300 Idle Game/idle_game_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.336095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_asap_tebal.md",
+      "title": "Birokrasi Berkabut dan Tombol Tak Berguna",
+      "path": "gemini/benda/300 Idle Game/idle_game_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.336095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_atap_genteng.md",
+      "title": "Produktifitas Maksimal Di Atas Loteng",
+      "path": "gemini/benda/300 Idle Game/idle_game_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.337098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_babi_hutan.md",
+      "title": "Saga Pencet Kusut Raja Hutan Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.337098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_baca_pidato.md",
+      "title": "Peningkatan Produktivitas Melalui Penekanan Tombol Tunggal",
+      "path": "gemini/benda/300 Idle Game/idle_game_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.338098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_bahasa_buatan.md",
+      "title": "Prokrastinasi Poliglot Pasif",
+      "path": "gemini/benda/300 Idle Game/idle_game_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.339099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_bahasa_hewan.md",
+      "title": "Pikiran yang Berputar Tanpa Henti",
+      "path": "gemini/benda/300 Idle Game/idle_game_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.339099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_bahasa_non-verbal.md",
+      "title": "Mesin Klik Otomatis Mengguncang Peradaban Alis",
+      "path": "gemini/benda/300 Idle Game/idle_game_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.339099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_baju_selam.md",
+      "title": "Strategi Senyap Dasar Palung Mariana",
+      "path": "gemini/benda/300 Idle Game/idle_game_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.340100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_baking_soda.md",
+      "title": "Saga Pengembangan Adonan Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.341099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_balai_kota.md",
+      "title": "Birokrasi Berputar Tanpa Henti",
+      "path": "gemini/benda/300 Idle Game/idle_game_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.341099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_balapan_karung.md",
+      "title": "Algoritma Karung Goni Generasi Berikutnya",
+      "path": "gemini/benda/300 Idle Game/idle_game_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.341099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bambu.md",
+      "title": "Panduan Praktis Menganggur Dengan Bambu",
+      "path": "gemini/benda/300 Idle Game/idle_game_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.342427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_banana_split.md",
+      "title": "Klik Demi Klik Menuju Pencerahan Pisang",
+      "path": "gemini/benda/300 Idle Game/idle_game_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.343427+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_bandara.md",
+      "title": "Terminal Keabadian Klik",
+      "path": "gemini/benda/300 Idle Game/idle_game_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.343427+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_bangku_sekolah.md",
+      "title": "Panduan Bertahan Hidup di Meta-Game Edukasi Absurd",
+      "path": "gemini/benda/300 Idle Game/idle_game_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.344481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bantal_leher.md",
+      "title": "Servikal Beristirahat Sementara Skor Terus Bertambah",
+      "path": "gemini/benda/300 Idle Game/idle_game_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.345481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_barang_KW_imitasi.md",
+      "title": "Imperium Imitasi Jempolan Barnaby",
+      "path": "gemini/benda/300 Idle Game/idle_game_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.345481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_barang_dari_kayu.md",
+      "title": "Prokrastinasi Materialistis Bermula",
+      "path": "gemini/benda/300 Idle Game/idle_game_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.346482+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_baterai.md",
+      "title": "Perihal Lumut Digital dan Baterai Gamma Tujuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.347483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_batu_karang.md",
+      "title": "Klik Demi Karang Atau Karang Demi Klik",
+      "path": "gemini/benda/300 Idle Game/idle_game_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.348482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_batu_sungai.md",
+      "title": "Revolusi Kerikil Berikutnya",
+      "path": "gemini/benda/300 Idle Game/idle_game_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.348482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bayam.md",
+      "title": "Algoritma Panen Abadi",
+      "path": "gemini/benda/300 Idle Game/idle_game_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.349698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_belajar_sistem_flashcard.md",
+      "title": "Peningkatan Kognitif Tanpa Sengaja",
+      "path": "gemini/benda/300 Idle Game/idle_game_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.349698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bengkel_servis_perbaikan.md",
+      "title": "Bengkel Otomatisasi Keberuntungan Maksimal",
+      "path": "gemini/benda/300 Idle Game/idle_game_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.350698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_benih.md",
+      "title": "Perkecambahan Pasif Agresif",
+      "path": "gemini/benda/300 Idle Game/idle_game_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.350698+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_berburu.md",
+      "title": "Manual Perburuan Tanpa Bergerak Sedikitpun",
+      "path": "gemini/benda/300 Idle Game/idle_game_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.351699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_beton.md",
+      "title": "Monumen Spontanitas Semenanjung",
+      "path": "gemini/benda/300 Idle Game/idle_game_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.351699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bilangan_tak_berhingga.md",
+      "title": "Mesin Hitung Penjaga Ketiadaan",
+      "path": "gemini/benda/300 Idle Game/idle_game_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.352698+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_bintang_laut.md",
+      "title": "Samudera Kesabaran Digital Barnaby",
+      "path": "gemini/benda/300 Idle Game/idle_game_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.353699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bis_kota.md",
+      "title": "Perjalanan Tak Terhingga Menuju Halte Berikutnya",
+      "path": "gemini/benda/300 Idle Game/idle_game_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.353699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_blender_dapur.md",
+      "title": "Kegemparan Penghancur Buah Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.353699+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_bola_kristal.md",
+      "title": "Angka Bertambah Dunia Berubah Sedikit",
+      "path": "gemini/benda/300 Idle Game/idle_game_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.354932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bonsai.md",
+      "title": "Pohon Piksel Penunggu Senja",
+      "path": "gemini/benda/300 Idle Game/idle_game_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.354932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bor_tanah.md",
+      "title": "Sindrom Jari Klik Bumi Runtuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.356432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_botol_susu_bayi.md",
+      "title": "Saga Botol Susu Galaksi Gopher",
+      "path": "gemini/benda/300 Idle Game/idle_game_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.356432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_brownies_coklat.md",
+      "title": "Invasi Manis Tak Terperi Dari Ponsel",
+      "path": "gemini/benda/300 Idle Game/idle_game_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.357606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_buah_apukat.md",
+      "title": "Alpukat Mengklik Dirinya Sendiri",
+      "path": "gemini/benda/300 Idle Game/idle_game_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.357606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bubur_(konteks__makanan).md",
+      "title": "Progres Bubur Menuju Keabadian",
+      "path": "gemini/benda/300 Idle Game/idle_game_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.357606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_buket_bunga.md",
+      "title": "Mekar Tak Terduga di Meja Tiga Belas",
+      "path": "gemini/benda/300 Idle Game/idle_game_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.358611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_buku_bergambar.md",
+      "title": "Debu Diam Buku Bisu",
+      "path": "gemini/benda/300 Idle Game/idle_game_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.358611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_buku_mewarnai.md",
+      "title": "Perlombaan Mengabaikan Pola Paling Rumit Sedunia",
+      "path": "gemini/benda/300 Idle Game/idle_game_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.360097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_buku_pelajaran_bahasa_inggris.md",
+      "title": "Progress Bar Menuju Pemahaman Bahasa",
+      "path": "gemini/benda/300 Idle Game/idle_game_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.360097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_buku_tahunan.md",
+      "title": "Prestasi Pasif Berkat Kenangan Memalukan",
+      "path": "gemini/benda/300 Idle Game/idle_game_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.361098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_buku_teka-teki_silang.md",
+      "title": "Angka Naik Huruf Turun di Meja Nomor Tujuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.362227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_buku_tulis.md",
+      "title": "Menunggu Progres di Lembar Terakhir",
+      "path": "gemini/benda/300 Idle Game/idle_game_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.362227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bumper_cars.md",
+      "title": "Mobil Senggol Tanpa Senggol Demi Angka",
+      "path": "gemini/benda/300 Idle Game/idle_game_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.363225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bunga_bangkai.md",
+      "title": "Pencapaian Terbau Sepanjang Masa",
+      "path": "gemini/benda/300 Idle Game/idle_game_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.363225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_bunga_matahari.md",
+      "title": "Taman Piksel Penghisap Jiwa",
+      "path": "gemini/benda/300 Idle Game/idle_game_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.364226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_bungkus_dari_daun_pisang.md",
+      "title": "Revolusi Rumpun Bambu",
+      "path": "gemini/benda/300 Idle Game/idle_game_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.364226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_burung_dodo.md",
+      "title": "Evolusi di Ujung Jari Telunjuk",
+      "path": "gemini/benda/300 Idle Game/idle_game_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.365484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_cacing_tanah.md",
+      "title": "Perputaran Progresif Para Penggeliat Pasif",
+      "path": "gemini/benda/300 Idle Game/idle_game_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.365484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_cahaya_bulan.md",
+      "title": "Operasi Kubis Ungu di Bawah Sinar Rembulan",
+      "path": "gemini/benda/300 Idle Game/idle_game_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.366491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_capybara.md",
+      "title": "Hewan Pengerat Paling Zen Sedunia",
+      "path": "gemini/benda/300 Idle Game/idle_game_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.366491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_cara_baru_pengawetan_makanan.md",
+      "title": "Menanti Anggur Menggeliat Pelan",
+      "path": "gemini/benda/300 Idle Game/idle_game_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.367494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_cat_air.md",
+      "title": "Pigmen Piksel Penghapus Realita",
+      "path": "gemini/benda/300 Idle Game/idle_game_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.367494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_cawan_mangkok.md",
+      "title": "Penggalian Digital dan Relik Debu",
+      "path": "gemini/benda/300 Idle Game/idle_game_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.368497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_celengan.md",
+      "title": "Nasib Terkunci Dalam Tabungan Porselen",
+      "path": "gemini/benda/300 Idle Game/idle_game_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.368497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_cengkeh.md",
+      "title": "Pohon Rempah Paling Sabar Sedunia",
+      "path": "gemini/benda/300 Idle Game/idle_game_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.369503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_centaur.md",
+      "title": "Empat Kaki Satu Klik",
+      "path": "gemini/benda/300 Idle Game/idle_game_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.369503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_cerita_versi_revisionis.md",
+      "title": "Angka Naik Terus Pahlawan Bengong",
+      "path": "gemini/benda/300 Idle Game/idle_game_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.370502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_cheat_game.md",
+      "title": "Efisiensi Eskatologis Mesin Kopi Virtual",
+      "path": "gemini/benda/300 Idle Game/idle_game_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.370502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_cosplay.md",
+      "title": "Klik Demi Kejayaan Kostum Absurd",
+      "path": "gemini/benda/300 Idle Game/idle_game_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.371502+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "idle_game_cryptozoology.md",
+      "title": "Panduan Praktis Penangkaran Pterodaktil Piksel",
+      "path": "gemini/benda/300 Idle Game/idle_game_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.371502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_cumi-cumi.md",
+      "title": "Cephalopod Klik Kanan Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.372502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_dadu.md",
+      "title": "Kegemparan Enam Sisi di Alam Kemalasan Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.372502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_daerah_kutub.md",
+      "title": "Manajemen Mikro di Tengah Nirwana Beku",
+      "path": "gemini/benda/300 Idle Game/idle_game_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.372502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Algoritma Keripik Kentang",
+      "path": "gemini/benda/300 Idle Game/idle_game_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.373915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Algoritma Keripik Kentang Rasa Peningkatan Diri",
+      "path": "gemini/benda/300 Idle Game/idle_game_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.374918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_dasar_palung_mariana.md",
+      "title": "Menyelam Sambil Mengetik Di Rumah",
+      "path": "gemini/benda/300 Idle Game/idle_game_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.374918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_daun_kering.md",
+      "title": "Kerajaan Rontok yang Menghasilkan Ketiadaan",
+      "path": "gemini/benda/300 Idle Game/idle_game_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.375919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_debu.md",
+      "title": "Imperium Partikel Mikroskopis",
+      "path": "gemini/benda/300 Idle Game/idle_game_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.376919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_deja_vu.md",
+      "title": "Putaran Rutinitas Tanpa Henti",
+      "path": "gemini/benda/300 Idle Game/idle_game_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.376919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_dendeng.md",
+      "title": "Saga Pengeringan Daging Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.377919+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "idle_game_di_atas_meja_makan.md",
+      "title": "Pergerakan Abadi Wadah Garam",
+      "path": "gemini/benda/300 Idle Game/idle_game_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.377919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_diet_keto.md",
+      "title": "Metabolisme Malas Mengklik",
+      "path": "gemini/benda/300 Idle Game/idle_game_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.379054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_diet_paleo.md",
+      "title": "Evolusi Lambat Seorang Manusia Kantoran",
+      "path": "gemini/benda/300 Idle Game/idle_game_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.379054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_dispenser.md",
+      "title": "Mesin Peningkat Moralitas Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.380165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_dodecahedron.md",
+      "title": "Petualangan Geometris Seorang Penambang Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.380165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_dramatic_entrance.md",
+      "title": "Riwayat Singkat Kedatangan yang Berlebihan dan Esensi Ketidakproduktifan",
+      "path": "gemini/benda/300 Idle Game/idle_game_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.381180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_dramatic_exit.md",
+      "title": "Berhenti Mengklik Demi Kewarasan",
+      "path": "gemini/benda/300 Idle Game/idle_game_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.382193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_dungeon_gelap.md",
+      "title": "Efisiensi Maksimal Monster Minimal",
+      "path": "gemini/benda/300 Idle Game/idle_game_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.382193+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "idle_game_durian.md",
+      "title": "Aroma Poin Pasif Tanpa Aplikasi",
+      "path": "gemini/benda/300 Idle Game/idle_game_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.383199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rutinitas Lambat Kota Tanpa Gejolak",
+      "path": "gemini/benda/300 Idle Game/idle_game_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.383199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_efek_placebo.md",
+      "title": "Algoritma Pencerahan Semu",
+      "path": "gemini/benda/300 Idle Game/idle_game_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.384200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_ekspresi_wajah.md",
+      "title": "Angka Naik Muka Masam",
+      "path": "gemini/benda/300 Idle Game/idle_game_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.384200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_emas_sepuhan.md",
+      "title": "Kilau yang Dicuri Satu Klik Sekaligus",
+      "path": "gemini/benda/300 Idle Game/idle_game_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.385491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_emoji_dan_atau_emoticon.md",
+      "title": "Klik Sampai Keriting",
+      "path": "gemini/benda/300 Idle Game/idle_game_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.385491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_ending_alternatif.md",
+      "title": "Balada Tombol Ungu dan Kehampaan Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.386490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_es_campur.md",
+      "title": "Klik Dingin Penambah Angka",
+      "path": "gemini/benda/300 Idle Game/idle_game_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.386490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_flash_disk.md",
+      "title": "Entitas Klik Tanpa Akhir",
+      "path": "gemini/benda/300 Idle Game/idle_game_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.387492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_font_pairing.md",
+      "title": "Menunggu Kombinasi Sempurna",
+      "path": "gemini/benda/300 Idle Game/idle_game_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.387492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_foto_orang_penting_di_dinding.md",
+      "title": "Bingkai Keberuntungan Birokratis",
+      "path": "gemini/benda/300 Idle Game/idle_game_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.388490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_fotokopi.md",
+      "title": "Mesin Salin Penyerap Kewarasan",
+      "path": "gemini/benda/300 Idle Game/idle_game_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.388490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_gado-gado.md",
+      "title": "Sayuran Menganggur Menunggu Kacang",
+      "path": "gemini/benda/300 Idle Game/idle_game_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.389491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_game_RPG.md",
+      "title": "Pahlawan yang Berstrategi dalam Diam",
+      "path": "gemini/benda/300 Idle Game/idle_game_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.389491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_game_bajakan.md",
+      "title": "Angka Angka yang Tak Pernah Tidur",
+      "path": "gemini/benda/300 Idle Game/idle_game_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.390846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_game_open_world.md",
+      "title": "Progres Tanpa Gerak Barnaby",
+      "path": "gemini/benda/300 Idle Game/idle_game_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.390846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_ganggang.md",
+      "title": "Kultivasi Kosmik Kolam Kamar Mandi",
+      "path": "gemini/benda/300 Idle Game/idle_game_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.390846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_garansi.md",
+      "title": "Jaminan Kepuasan Abadi Debu Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.392078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_gaya_dramatis.md",
+      "title": "Riwayat Agung Sang Pengetuk Layar",
+      "path": "gemini/benda/300 Idle Game/idle_game_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.393082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_gayung_air.md",
+      "title": "Simfoni Klik Gayung Tanpa Akhir",
+      "path": "gemini/benda/300 Idle Game/idle_game_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.393082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_genangan.md",
+      "title": "Kubangan Digital Milik Pak Broto",
+      "path": "gemini/benda/300 Idle Game/idle_game_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.394085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_gorong-gorong_kota.md",
+      "title": "Monetisasi Lumpur Perkotaan",
+      "path": "gemini/benda/300 Idle Game/idle_game_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.394085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_gramafon.md",
+      "title": "Mesin Waktu Senggang Pak Kliwon",
+      "path": "gemini/benda/300 Idle Game/idle_game_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.395083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_green_energy.md",
+      "title": "Energi Ketukan Jari Abadi",
+      "path": "gemini/benda/300 Idle Game/idle_game_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.395083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_gula_pasir.md",
+      "title": "Piksel Pemanis Kehidupan",
+      "path": "gemini/benda/300 Idle Game/idle_game_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.396084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_gulai_kambing.md",
+      "title": "Dompet Digital dan Dendam Rempah",
+      "path": "gemini/benda/300 Idle Game/idle_game_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.396084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_gurita.md",
+      "title": "Gurita Itu Mengklik Dirinya Sendiri",
+      "path": "gemini/benda/300 Idle Game/idle_game_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.397084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_hadiah_promo.md",
+      "title": "Tumpukan Ambisi Berwarna Kelabu",
+      "path": "gemini/benda/300 Idle Game/idle_game_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.398084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_halloween.md",
+      "title": "Ketukan Jari dan Kegemparan Permen Jagung",
+      "path": "gemini/benda/300 Idle Game/idle_game_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.398084+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_handuk_mandi.md",
+      "title": "Progres Pasif Penghuni Apartemen Bebek",
+      "path": "gemini/benda/300 Idle Game/idle_game_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.398084+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_happily_ever_after.md",
+      "title": "Manual Pengguna Akhir yang Bahagia",
+      "path": "gemini/benda/300 Idle Game/idle_game_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.399282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_hiasan_dinding.md",
+      "title": "Birokrasi Estetika Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.400285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_hidroponik.md",
+      "title": "Revolusi Hijau Di Layar Sentuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.400285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_higienitas.md",
+      "title": "Operasi Pembasmian Kutu Kasur Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.400285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_hitungan_1+1=2.md",
+      "title": "Angka Angka yang Meresahkan Jiwa",
+      "path": "gemini/benda/300 Idle Game/idle_game_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.401286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_hompimpa.md",
+      "title": "Keputusan Jari Tengah Malam",
+      "path": "gemini/benda/300 Idle Game/idle_game_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.402286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_igloo.md",
+      "title": "Proyek Pendinginan Pribadi Pak Budi",
+      "path": "gemini/benda/300 Idle Game/idle_game_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.402286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_ikan_bandeng.md",
+      "title": "Klik Ikan Demi Ketenangan Jiwa",
+      "path": "gemini/benda/300 Idle Game/idle_game_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.402286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_ikan_kepala.md",
+      "title": "Pertarungan Pikiran Dalam Gelas Piksel",
+      "path": "gemini/benda/300 Idle Game/idle_game_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.403770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_ikan_sidat.md",
+      "title": "Kolam Piksel dan Lendir Keberuntungan",
+      "path": "gemini/benda/300 Idle Game/idle_game_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.403770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_ilalang_(alang-alang).md",
+      "title": "Padang Rumput Tak Berkesudahan yang Anehnya Produktif",
+      "path": "gemini/benda/300 Idle Game/idle_game_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.404771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_info_genetik_DNA.md",
+      "title": "Genom Yang Mengklik Dirinya Sendiri",
+      "path": "gemini/benda/300 Idle Game/idle_game_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.406066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_interpretive_dance.md",
+      "title": "Tarian Umbi Mengguncang Neraca",
+      "path": "gemini/benda/300 Idle Game/idle_game_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.406066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Departemen Pengelolaan Ketiadaan",
+      "path": "gemini/benda/300 Idle Game/idle_game_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.407068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jadwal_mendadak.md",
+      "title": "Algoritma Mendadak Pak Manajer",
+      "path": "gemini/benda/300 Idle Game/idle_game_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.407068+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_jagung.md",
+      "title": "Panen Piksel Pengubah Takdir",
+      "path": "gemini/benda/300 Idle Game/idle_game_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.408095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jahe.md",
+      "title": "Rimpang Digital Penenang Jiwa",
+      "path": "gemini/benda/300 Idle Game/idle_game_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.409118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_jajanan_pasar.md",
+      "title": "Mesin Ketan Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.409118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jaket.md",
+      "title": "Jaket Malas Penghasil Kopi",
+      "path": "gemini/benda/300 Idle Game/idle_game_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.410192+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_jaket_hujan.md",
+      "title": "Proyeksi Kelembapan Pribadi Level Maksimal",
+      "path": "gemini/benda/300 Idle Game/idle_game_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.410192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jam_pasir.md",
+      "title": "Partikel Waktu di Ember Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.411352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jam_saku.md",
+      "title": "Jam Saku Pengumpul Debu Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.411352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_jamu_tradisional.md",
+      "title": "Racikan Piksel Berujung Kesialan",
+      "path": "gemini/benda/300 Idle Game/idle_game_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.412454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jamur.md",
+      "title": "Kerajaan Spora Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.412454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jaring_laba-laba.md",
+      "title": "Produktivitas Oktagonal Tak Berujung",
+      "path": "gemini/benda/300 Idle Game/idle_game_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.413551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jaring_nelayan.md",
+      "title": "Menangkap Artefak Sambil Mengetuk Perahu",
+      "path": "gemini/benda/300 Idle Game/idle_game_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.414586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_jaringan_server.md",
+      "title": "Insiden Keping Keju di Rak Tujuh Gamma",
+      "path": "gemini/benda/300 Idle Game/idle_game_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.414586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_jebakan_perangkap.md",
+      "title": "Algoritma Jebakan Halaman Belakang",
+      "path": "gemini/benda/300 Idle Game/idle_game_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.414586+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "idle_game_jembatan_gantung.md",
+      "title": "Proyek Klik Tak Berujung di Atas Jurang",
+      "path": "gemini/benda/300 Idle Game/idle_game_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.415761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jepit_rambut.md",
+      "title": "Klipokrasi Tak Terbatas",
+      "path": "gemini/benda/300 Idle Game/idle_game_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.415761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_jepitan_baju.md",
+      "title": "Menggantung Nasib di Jemuran Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.416883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_jump_scare.md",
+      "title": "Kepanikan Piksel di Penghujung Keisengan",
+      "path": "gemini/benda/300 Idle Game/idle_game_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.416883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kaca_pembesar.md",
+      "title": "Misteri Pertumbuhan Angka Di Sudut Dinding Keempat",
+      "path": "gemini/benda/300 Idle Game/idle_game_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.417974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kafein.md",
+      "title": "Menaklukkan Kekosongan Dengan Satu Klik dan Segelas Kopi",
+      "path": "gemini/benda/300 Idle Game/idle_game_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.417974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kain_lap.md",
+      "title": "Elegi Sebuah Lap Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.419352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kain_sutra.md",
+      "title": "Kupu Digital Penghasil Benang Khayal",
+      "path": "gemini/benda/300 Idle Game/idle_game_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.419352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kaktus.md",
+      "title": "Kesenangan Berduri Yang Mencurigakan",
+      "path": "gemini/benda/300 Idle Game/idle_game_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.420352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_kaldu.md",
+      "title": "Revolusi Rasa Tingkat Lanjut Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.420352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kalender_meja.md",
+      "title": "Angka Angka Angka Sampai Lupa Hari Apa",
+      "path": "gemini/benda/300 Idle Game/idle_game_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.421352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_kamera_film.md",
+      "title": "Proyeksi Progresif yang Problematis",
+      "path": "gemini/benda/300 Idle Game/idle_game_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.421352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kamera_pinhole.md",
+      "title": "Piksel Lambat Pinhole Pak Bronto",
+      "path": "gemini/benda/300 Idle Game/idle_game_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.422352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kamera_polaroid.md",
+      "title": "Mesin Foto Pemalas Beraksi",
+      "path": "gemini/benda/300 Idle Game/idle_game_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.423352+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "idle_game_kaos_sablon.md",
+      "title": "Ketukan Jari Demi Selembar Katun",
+      "path": "gemini/benda/300 Idle Game/idle_game_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.424426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kapak_batu.md",
+      "title": "Kapak Digital Zaman Batu",
+      "path": "gemini/benda/300 Idle Game/idle_game_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.424426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kapur.md",
+      "title": "Riwayat Bubuk Kapur Pemacu Kinerja",
+      "path": "gemini/benda/300 Idle Game/idle_game_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.425427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kapur_barus_(camphor).md",
+      "title": "Triliunan Bola Putih Aneh",
+      "path": "gemini/benda/300 Idle Game/idle_game_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.425427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_karaoke.md",
+      "title": "Harmoni Hening yang Menggema",
+      "path": "gemini/benda/300 Idle Game/idle_game_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.425427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_karat_logam.md",
+      "title": "Kerajaan Coklat Rapuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.426792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_karet_gelang.md",
+      "title": "Karet Takdir Bambang",
+      "path": "gemini/benda/300 Idle Game/idle_game_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.427791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kari_ayam.md",
+      "title": "Angka Naik Kuah Mengental",
+      "path": "gemini/benda/300 Idle Game/idle_game_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.427791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_karnaval.md",
+      "title": "Perayaan Progres yang Tak Terlihat",
+      "path": "gemini/benda/300 Idle Game/idle_game_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.428793+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "idle_game_kartu_koleksi.md",
+      "title": "Petualangan Jari yang Tak Pernah Berhenti",
+      "path": "gemini/benda/300 Idle Game/idle_game_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.428793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kartu_kredit.md",
+      "title": "Partikel Tak Bernilai Penguras Rekening",
+      "path": "gemini/benda/300 Idle Game/idle_game_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.429793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_kartu_remi.md",
+      "title": "Kartu Yang Selalu Menunggu Giliran",
+      "path": "gemini/benda/300 Idle Game/idle_game_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.429793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kastil_kuno.md",
+      "title": "Istana Piksel Menguasai Dunia Nyata Atau Sebaliknya",
+      "path": "gemini/benda/300 Idle Game/idle_game_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.430793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kata-kata_motivasi.md",
+      "title": "Kiat Sukses Mengklik Tombol Tanpa Henti",
+      "path": "gemini/benda/300 Idle Game/idle_game_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.430793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_keamanan_siber.md",
+      "title": "Divisi Pertahanan Daring Pasif-Agresif",
+      "path": "gemini/benda/300 Idle Game/idle_game_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.432122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kebun_buah.md",
+      "title": "Kebun Digital Dan Dilema Delima",
+      "path": "gemini/benda/300 Idle Game/idle_game_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.432122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kecap_manis.md",
+      "title": "Kegemilangan Satu Tetes Demi Satu Tetes",
+      "path": "gemini/benda/300 Idle Game/idle_game_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.433123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kecepatan_download.md",
+      "title": "Nasib Kilobyte di Persimpangan Kuantum",
+      "path": "gemini/benda/300 Idle Game/idle_game_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.433123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kedelai.md",
+      "title": "Panen Piksel di Ladang Polong",
+      "path": "gemini/benda/300 Idle Game/idle_game_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.434122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kelinci.md",
+      "title": "Departemen Kelinci Yang Sangat Penting",
+      "path": "gemini/benda/300 Idle Game/idle_game_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.434122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kembang_api.md",
+      "title": "Ledakan Piksel di Langit Senja",
+      "path": "gemini/benda/300 Idle Game/idle_game_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.435123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kemenyan.md",
+      "title": "Aroma Kemajuan Spiritual Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.435123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kenaikan_gaji.md",
+      "title": "Eskalasi Kompensasi Otomatis di Meja Nomor Tujuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.436124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_kenaikan_pangkat.md",
+      "title": "Algoritma Kesuksesan Tombol Tak Berujung",
+      "path": "gemini/benda/300 Idle Game/idle_game_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.437124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kepadatan_penduduk.md",
+      "title": "Efisiensi Populasi Melalui Klik Nirfaedah",
+      "path": "gemini/benda/300 Idle Game/idle_game_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.437124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kepunahan_dinosaurus.md",
+      "title": "Klik Sampai Kiamat Kadal",
+      "path": "gemini/benda/300 Idle Game/idle_game_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.438190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_keramba_ikan.md",
+      "title": "Realitas adalah Bug Terbaru",
+      "path": "gemini/benda/300 Idle Game/idle_game_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.438190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_keramik_antik.md",
+      "title": "Kutukan Klik Keramik Kuno",
+      "path": "gemini/benda/300 Idle Game/idle_game_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.439190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_keran_air.md",
+      "title": "Tetesan Menuju Pencerahan Keramik",
+      "path": "gemini/benda/300 Idle Game/idle_game_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.440190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kerang_mutiara.md",
+      "title": "Kerang Kosmik Penghasil Kekayaan Virtual",
+      "path": "gemini/benda/300 Idle Game/idle_game_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.441191+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_kerja_part_time.md",
+      "title": "Petualangan Epik Pengklik Profesional",
+      "path": "gemini/benda/300 Idle Game/idle_game_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.442190+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_kertas_kado.md",
+      "title": "Lipatan Menuju Entah Kemana",
+      "path": "gemini/benda/300 Idle Game/idle_game_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.442190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kertas_karbon.md",
+      "title": "Imperium Hitam di Ujung Jari",
+      "path": "gemini/benda/300 Idle Game/idle_game_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.442190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_keyboard_komputer.md",
+      "title": "Angka Angka Yang Terus Bertambah Tanpa Alasan",
+      "path": "gemini/benda/300 Idle Game/idle_game_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.443486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kloning_makhluk.md",
+      "title": "Landak Loncat Klik Kanan",
+      "path": "gemini/benda/300 Idle Game/idle_game_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.443486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kolam_hias.md",
+      "title": "Algoritma Pertumbuhan Lumut Terencana",
+      "path": "gemini/benda/300 Idle Game/idle_game_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.444486+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_kolam_renang.md",
+      "title": "Klik Kanan di Air Keruh",
+      "path": "gemini/benda/300 Idle Game/idle_game_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.444486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kolong_tempat_tidur.md",
+      "title": "Kerajaan Remah Di Bawah Ranjang",
+      "path": "gemini/benda/300 Idle Game/idle_game_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.444486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_komik_jepang_(manga).md",
+      "title": "Kenaikan Level yang Meresahkan Jiwa",
+      "path": "gemini/benda/300 Idle Game/idle_game_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.445918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kompor.md",
+      "title": "Perangkat Pemanas Ruangan Otomatis Dengan Bonus Ketidakjelasan",
+      "path": "gemini/benda/300 Idle Game/idle_game_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.446922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kota_pintar_(smart_city).md",
+      "title": "Klik Demi Kemajuan Kota Entah Kemana",
+      "path": "gemini/benda/300 Idle Game/idle_game_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.446922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kotak_pensil.md",
+      "title": "Manifesto Alat Tulis Mandiri",
+      "path": "gemini/benda/300 Idle Game/idle_game_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.447924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kristal_salju.md",
+      "title": "Membekukan Waktu Satu Keping Sekaligus",
+      "path": "gemini/benda/300 Idle Game/idle_game_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.447924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kuburan_kapal.md",
+      "title": "Klik Sampai Karatan",
+      "path": "gemini/benda/300 Idle Game/idle_game_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.448923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kubus_rubik.md",
+      "title": "Kubus Penghabis Waktu yang Menguras Dompet",
+      "path": "gemini/benda/300 Idle Game/idle_game_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.448923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kuda_nil.md",
+      "title": "Klik Kanan Kuda Nil Kolam Khayalan",
+      "path": "gemini/benda/300 Idle Game/idle_game_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.448923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kue_macaron.md",
+      "title": "Perkara Kue Kering dan Keajaiban Klik Pasif",
+      "path": "gemini/benda/300 Idle Game/idle_game_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.450357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kue_mochi.md",
+      "title": "Produktivitas Kenyal Nan Menggoda",
+      "path": "gemini/benda/300 Idle Game/idle_game_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.450357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kunci_inggris.md",
+      "title": "Operasi Pengencangan Baut Paling Sabar Sejagat",
+      "path": "gemini/benda/300 Idle Game/idle_game_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.451359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kupon_diskon.md",
+      "title": "Produktivitas Maksimal Melalui Potongan Harga",
+      "path": "gemini/benda/300 Idle Game/idle_game_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.451359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kupu-kupu.md",
+      "title": "Kepakan Sayap Penghasil Kekosongan",
+      "path": "gemini/benda/300 Idle Game/idle_game_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.452357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_kursi_beroda.md",
+      "title": "Kiamat Kecil di Atas Roda",
+      "path": "gemini/benda/300 Idle Game/idle_game_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.452357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_kursi_goyang.md",
+      "title": "Riwayat Goyangan Menuju Pencerahan Statis",
+      "path": "gemini/benda/300 Idle Game/idle_game_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.453443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_label_harga.md",
+      "title": "Kiamat Stiker Berperekat",
+      "path": "gemini/benda/300 Idle Game/idle_game_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.454446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_labirin.md",
+      "title": "Manual Menuju Entah Ke Mana Sambil Duduk Manis",
+      "path": "gemini/benda/300 Idle Game/idle_game_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.455446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_lada_hitam.md",
+      "title": "Panen Abadi Pak Puttergill",
+      "path": "gemini/benda/300 Idle Game/idle_game_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.456447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_lagu_anak-anak.md",
+      "title": "Balada Pemanggang Roti dan Debu Antarbintang",
+      "path": "gemini/benda/300 Idle Game/idle_game_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.457447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_lagu_jadul.md",
+      "title": "Nada Abadi Pemutar Kaset Virtual",
+      "path": "gemini/benda/300 Idle Game/idle_game_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.458448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_lagu_pengantar_tidur.md",
+      "title": "Mesin Tidur Penghasil Angka",
+      "path": "gemini/benda/300 Idle Game/idle_game_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.459447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_lampion.md",
+      "title": "Lampion Otomatis Kota Pancaran Senja",
+      "path": "gemini/benda/300 Idle Game/idle_game_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.459447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_lampu_petromax.md",
+      "title": "Cahaya Abadi Penghasil Angka Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.460449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_lampu_tidur.md",
+      "title": "Cahaya Redup Penghasil Angka",
+      "path": "gemini/benda/300 Idle Game/idle_game_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.460449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_latihan_kebugaran.md",
+      "title": "Otot Berkembang Saat Kita Terlelap",
+      "path": "gemini/benda/300 Idle Game/idle_game_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.461368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_layang-layang.md",
+      "title": "Festival Angin Digital yang Menggantung",
+      "path": "gemini/benda/300 Idle Game/idle_game_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.461368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_layout_dark_mode.md",
+      "title": "Kegelapan Produktif Tujuh Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.462371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_lemak_nabati.md",
+      "title": "Margarin Mengguncang Semesta",
+      "path": "gemini/benda/300 Idle Game/idle_game_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.462371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_lemari_laci.md",
+      "title": "Kronik Kosong Laci Pak Budi",
+      "path": "gemini/benda/300 Idle Game/idle_game_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.463372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_lilin_ulang_tahun.md",
+      "title": "Perayaan Abadi Barnaby Buttercup",
+      "path": "gemini/benda/300 Idle Game/idle_game_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.463372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_lumpur.md",
+      "title": "Evolusi Endapan Non-Esensial",
+      "path": "gemini/benda/300 Idle Game/idle_game_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.464550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_mahkota.md",
+      "title": "Klik Sampai Kerajaan Runtuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.464550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_mahluk_mitologi.md",
+      "title": "Klik Sampai Tanduk Tumbuh",
+      "path": "gemini/benda/300 Idle Game/idle_game_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.465551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_main_hujan.md",
+      "title": "Menunggu Angka Naik di Tengah Derasnya Angka Turun",
+      "path": "gemini/benda/300 Idle Game/idle_game_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.465551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_majalah_fesyen.md",
+      "title": "Evolusi Gaya Klik Tanpa Akhir",
+      "path": "gemini/benda/300 Idle Game/idle_game_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.466724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_makanan_beku.md",
+      "title": "Ayam Beku Mengetuk Pintu Surga Daring",
+      "path": "gemini/benda/300 Idle Game/idle_game_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.466724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_makanan_impor.md",
+      "title": "Logistik Lancar Sampai Mampus",
+      "path": "gemini/benda/300 Idle Game/idle_game_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.467725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_makanan_manis.md",
+      "title": "Operasi Donat Digital Tak Terkendali",
+      "path": "gemini/benda/300 Idle Game/idle_game_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.467725+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_makanan_mentah.md",
+      "title": "Panduan Mengklik Menuju Kesuksesan Sashimi",
+      "path": "gemini/benda/300 Idle Game/idle_game_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.468902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_manisan.md",
+      "title": "Klik Demi Kejayaan Gula",
+      "path": "gemini/benda/300 Idle Game/idle_game_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.468902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_map_folder.md",
+      "title": "Birokrasi Piksel Tak Berujung",
+      "path": "gemini/benda/300 Idle Game/idle_game_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.470927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_marmer.md",
+      "title": "Kelereng Kosmik Pak Ketua Kompleks",
+      "path": "gemini/benda/300 Idle Game/idle_game_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.470927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_masker_wajah.md",
+      "title": "Panen Raya di Pipi Kanan",
+      "path": "gemini/benda/300 Idle Game/idle_game_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.471930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_mata_kucing.md",
+      "title": "Agenda Tersembunyi Para Pemilik Pupil Vertikal",
+      "path": "gemini/benda/300 Idle Game/idle_game_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.471930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_medali.md",
+      "title": "Kilau Abadi Medali Tak Berguna",
+      "path": "gemini/benda/300 Idle Game/idle_game_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.472932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_meja_bundar_ksatria.md",
+      "title": "Ksatria Salah Antrean dan Misteri Sepuluh Ribu Materai",
+      "path": "gemini/benda/300 Idle Game/idle_game_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.472932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_menanam_padi.md",
+      "title": "Algoritma Kesuburan Lumbung Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.474248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_mentega.md",
+      "title": "Mentega Mengguncang Manajemen Menengah",
+      "path": "gemini/benda/300 Idle Game/idle_game_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.474248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_mercusuar.md",
+      "title": "Menara Cahaya Tingkat Keseratus",
+      "path": "gemini/benda/300 Idle Game/idle_game_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.475248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_meriam.md",
+      "title": "Meriam Maya Mengguncang Mangkuk Sup",
+      "path": "gemini/benda/300 Idle Game/idle_game_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.475248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_mesin_diesel.md",
+      "title": "Mesin Penggiling Waktu Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.476641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_mesin_jet.md",
+      "title": "Mesin Klik Pembawa Deru",
+      "path": "gemini/benda/300 Idle Game/idle_game_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.476641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_mesin_tik.md",
+      "title": "Monarch Majestic dan Misteri Minim Usaha",
+      "path": "gemini/benda/300 Idle Game/idle_game_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.477641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_mesin_uap.md",
+      "title": "Pengklik Tuas Terakhir di Kota Beruap",
+      "path": "gemini/benda/300 Idle Game/idle_game_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.477641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_meteor_jatuh.md",
+      "title": "Nasib Dunia di Ujung Jari Jempol",
+      "path": "gemini/benda/300 Idle Game/idle_game_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.478995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_metode_modern_pesugihan_instan.md",
+      "title": "Ketukan Jari Menuju Kemakmuran Semu",
+      "path": "gemini/benda/300 Idle Game/idle_game_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.478995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_minotaur.md",
+      "title": "Angka Angka Di Ujung Tanduk",
+      "path": "gemini/benda/300 Idle Game/idle_game_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.480409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_minuman_kaleng.md",
+      "title": "Penghasil Angka Berkarbonasi Maksimal",
+      "path": "gemini/benda/300 Idle Game/idle_game_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.480409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_minyak_goreng.md",
+      "title": "Algoritma Penggorengan Abadi",
+      "path": "gemini/benda/300 Idle Game/idle_game_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.481413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_mixer_kue.md",
+      "title": "Adonan Abadi Otomatisasi Absurd",
+      "path": "gemini/benda/300 Idle Game/idle_game_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.481413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_monopoli.md",
+      "title": "Kronik Pengambilalihan Pasif Sudut Jalan Melati",
+      "path": "gemini/benda/300 Idle Game/idle_game_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.482503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Piksel Naga dan Kepunahan Jari Telunjuk",
+      "path": "gemini/benda/300 Idle Game/idle_game_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.482503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_nail_art.md",
+      "title": "Menunggu Kilau di Ujung Jari",
+      "path": "gemini/benda/300 Idle Game/idle_game_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.483507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_neanderthal.md",
+      "title": "Manusia Gua Pengklik Kronis",
+      "path": "gemini/benda/300 Idle Game/idle_game_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.483507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_night_market.md",
+      "title": "Pasar Malam Penghasil Kekayaan Semu",
+      "path": "gemini/benda/300 Idle Game/idle_game_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.485123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_nitrogen_cair.md",
+      "title": "Angka Yang Menguap Lebih Cepat Dari Es Kering",
+      "path": "gemini/benda/300 Idle Game/idle_game_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.485123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_nonton_maraton_(binge_watching).md",
+      "title": "Sofa Adalah Medan Perangku",
+      "path": "gemini/benda/300 Idle Game/idle_game_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.486125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_oksigen.md",
+      "title": "Klik Oksigen Anda Sendiri",
+      "path": "gemini/benda/300 Idle Game/idle_game_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.486125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_oli_mesin.md",
+      "title": "Mesin Tua Berderak Menuju Angka Fantastis",
+      "path": "gemini/benda/300 Idle Game/idle_game_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.487185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_oven_(utk_makanan).md",
+      "title": "Perangkat Pemanggang Pasif Permanen",
+      "path": "gemini/benda/300 Idle Game/idle_game_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.487185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_pabrik.md",
+      "title": "Mesin Penghasil Angka Yang Entah Buat Apa",
+      "path": "gemini/benda/300 Idle Game/idle_game_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.488199+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "idle_game_pameran_budaya.md",
+      "title": "Ketukan Jari Mengguncang Nusantara",
+      "path": "gemini/benda/300 Idle Game/idle_game_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.488199+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "idle_game_panci_presto.md",
+      "title": "Kecepatan Kentang Di Luar Nalar",
+      "path": "gemini/benda/300 Idle Game/idle_game_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.489216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_panel_kontrol.md",
+      "title": "Mesin Penunda Pekerjaan Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.490246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_papan_tulis.md",
+      "title": "Progres Papan Proyeksi Pasif",
+      "path": "gemini/benda/300 Idle Game/idle_game_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.490246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_paradoks.md",
+      "title": "Angka Naik Angka Turun Lalu Garuk Kepala",
+      "path": "gemini/benda/300 Idle Game/idle_game_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.490246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_partikel_subatomik.md",
+      "title": "Progres Kosmik Pak Barnaby",
+      "path": "gemini/benda/300 Idle Game/idle_game_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.491290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pasar_malam.md",
+      "title": "Pasar Malam Naik Level Tanpa Izin",
+      "path": "gemini/benda/300 Idle Game/idle_game_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.492321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pasar_ternak.md",
+      "title": "Algoritma Amukan Ambing",
+      "path": "gemini/benda/300 Idle Game/idle_game_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.492321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pasir_hisap.md",
+      "title": "Perjuangan Mengetuk Layar di Ambang Kepunahan",
+      "path": "gemini/benda/300 Idle Game/idle_game_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.493356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_patung_manusia_salju.md",
+      "title": "Strategi Pencairan Kosmik di Pekarangan Rumah",
+      "path": "gemini/benda/300 Idle Game/idle_game_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.493356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Departemen Progresif Tanpa Gerak Maju",
+      "path": "gemini/benda/300 Idle Game/idle_game_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.494381+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_payung.md",
+      "title": "Proyeksi Presipitasi Pribadi",
+      "path": "gemini/benda/300 Idle Game/idle_game_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.494381+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_pejabat_penting.md",
+      "title": "Jari Menari di Atas Tombol Kehampaan",
+      "path": "gemini/benda/300 Idle Game/idle_game_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.495412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_pelapisan_krom.md",
+      "title": "Manajemen Mikro Kromatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.495412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pelet_makanan_ternak.md",
+      "title": "Algoritma Ayam Mengguncang Dunia",
+      "path": "gemini/benda/300 Idle Game/idle_game_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.496428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_pembajakan_(konteks_pertanian).md",
+      "title": "Lumbung Digital Bajak Laut Sayuran",
+      "path": "gemini/benda/300 Idle Game/idle_game_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.497451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_pemotong_kuku.md",
+      "title": "Kuku Konglomerat Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.497451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_penanda_buku.md",
+      "title": "Optimalisasi Rutinitas yang Meragukan",
+      "path": "gemini/benda/300 Idle Game/idle_game_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.498464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_penghapus_karet.md",
+      "title": "Pembersih Realitas Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.499472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_penghapus_papan_tulis.md",
+      "title": "Penghapusan Tingkat Dewa",
+      "path": "gemini/benda/300 Idle Game/idle_game_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.499472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_penjilidan.md",
+      "title": "Mesin Jilid Penentu Takdir",
+      "path": "gemini/benda/300 Idle Game/idle_game_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.500487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_penumbuh_rambut.md",
+      "title": "Folikel Frontier Fantastis",
+      "path": "gemini/benda/300 Idle Game/idle_game_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.500487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_penyeberangan_jalan.md",
+      "title": "Perempatan Progres Pasif",
+      "path": "gemini/benda/300 Idle Game/idle_game_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.501730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pepaya.md",
+      "title": "Algoritma Buah Surga",
+      "path": "gemini/benda/300 Idle Game/idle_game_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.501730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pergerakan_saham.md",
+      "title": "Algoritma Alpakaku Kelihatan Agak Murung",
+      "path": "gemini/benda/300 Idle Game/idle_game_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.502742+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "idle_game_perhiasan_imitasi.md",
+      "title": "Kilauan Semu Penghasil Klik Tanpa Henti",
+      "path": "gemini/benda/300 Idle Game/idle_game_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.503755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_permainan_bekel.md",
+      "title": "Kiamat Kecil di Kantong Celana",
+      "path": "gemini/benda/300 Idle Game/idle_game_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.504776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_perpustakaan.md",
+      "title": "Dekrit Diam Pengelola Aksara Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.504776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_persediaan.md",
+      "title": "Gudang Piksel Tak Berujung",
+      "path": "gemini/benda/300 Idle Game/idle_game_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.505813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_piala_kemenangan.md",
+      "title": "Juara Menatap Angka Bergerak",
+      "path": "gemini/benda/300 Idle Game/idle_game_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.505813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Dekret Kromatik Ruang Tamu",
+      "path": "gemini/benda/300 Idle Game/idle_game_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.506865+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_pintu_keluar.md",
+      "title": "Produktivitas Tanpa Henti Sampai Mati",
+      "path": "gemini/benda/300 Idle Game/idle_game_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.506865+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_pipa_rokok.md",
+      "title": "Pipa Piksel dan Prahara Pralon",
+      "path": "gemini/benda/300 Idle Game/idle_game_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.507889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_piramid.md",
+      "title": "Proyek Agung Digital Pak Purnomo",
+      "path": "gemini/benda/300 Idle Game/idle_game_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.507889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_plat_nomer_kendaraan.md",
+      "title": "Progres Tanpa Henti di Loket Tiga",
+      "path": "gemini/benda/300 Idle Game/idle_game_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.508914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_plot_twist.md",
+      "title": "Kisah Universal Penjepit Kertas",
+      "path": "gemini/benda/300 Idle Game/idle_game_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.508914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_pohon_sakura.md",
+      "title": "Strategi Kelopak Merah Jambu",
+      "path": "gemini/benda/300 Idle Game/idle_game_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.509944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_pojok_terpencil_kota.md",
+      "title": "Pikiran Otomatis Pinggir Jalan",
+      "path": "gemini/benda/300 Idle Game/idle_game_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.510969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_popcorn.md",
+      "title": "Balada Jagung Letup Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.510969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_powerbank.md",
+      "title": "Baterai Kehidupan Abadi Tanpa Melakukan Apa Pun",
+      "path": "gemini/benda/300 Idle Game/idle_game_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.511993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_prasasti.md",
+      "title": "Batu Bertuah dan Piksel Tak Berguna",
+      "path": "gemini/benda/300 Idle Game/idle_game_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.511993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_printer_dot_matrix.md",
+      "title": "Mesin Cetak Penghasil Kekayaan Virtual",
+      "path": "gemini/benda/300 Idle Game/idle_game_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.513024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_proposal_bisnis.md",
+      "title": "Klik Sampai Kiamat Mungkin Tiba",
+      "path": "gemini/benda/300 Idle Game/idle_game_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.513024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_proyektor_presentasi.md",
+      "title": "Proyeksi Peningkatan Produktivitas Piksel",
+      "path": "gemini/benda/300 Idle Game/idle_game_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.514069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_pulau_terpencil.md",
+      "title": "Keajaiban Pulau Tanpa Tombol Skip",
+      "path": "gemini/benda/300 Idle Game/idle_game_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.514069+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_pusat_oleh-oleh_khas.md",
+      "title": "Piksel Pemikat Pelancong",
+      "path": "gemini/benda/300 Idle Game/idle_game_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.515094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_raja_midas.md",
+      "title": "Sentuhan Emas Kelas Pekerja",
+      "path": "gemini/benda/300 Idle Game/idle_game_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.515094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_rak_buku.md",
+      "title": "Manifesto Debu dan Piksel Tertata",
+      "path": "gemini/benda/300 Idle Game/idle_game_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.516118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_rapat_rutin.md",
+      "title": "Mesin Kopi Juga Butuh Peningkatan Poin",
+      "path": "gemini/benda/300 Idle Game/idle_game_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.516118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_rautan_pensil.md",
+      "title": "Operasi Mengasah Ujung Tumpul Kehidupan",
+      "path": "gemini/benda/300 Idle Game/idle_game_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.517210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Monster Menganggur Mencari Majikan",
+      "path": "gemini/benda/300 Idle Game/idle_game_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.518281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_rice_cooker.md",
+      "title": "Angka Keramat Butir Beras",
+      "path": "gemini/benda/300 Idle Game/idle_game_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.519294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_roda_keberuntungan.md",
+      "title": "Mesin Penggiling Waktu dan Roda Nasib yang Sedikit Miring",
+      "path": "gemini/benda/300 Idle Game/idle_game_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.519294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_roller_coaster.md",
+      "title": "Kenaikan Dramatis Pendapatan Pasif Taman Hiburan",
+      "path": "gemini/benda/300 Idle Game/idle_game_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.520322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_rolling_pin_kayu.md",
+      "title": "Operasi Gulung Tikar Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.520322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_ruang_guru.md",
+      "title": "Mesin Kopi Penentu Nasib Pendidik",
+      "path": "gemini/benda/300 Idle Game/idle_game_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.521371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_ruang_istirahat.md",
+      "title": "Jeda Produktif Para Pemimpi Piksel",
+      "path": "gemini/benda/300 Idle Game/idle_game_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.521371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_rumah_kaca.md",
+      "title": "Hortikultura Hiperbolik Hening",
+      "path": "gemini/benda/300 Idle Game/idle_game_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.522401+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "idle_game_rumput.md",
+      "title": "Pertumbuhan Tanpa Henti Di Petak Sembilan",
+      "path": "gemini/benda/300 Idle Game/idle_game_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.523426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_sabuk_pengaman.md",
+      "title": "Sabuk Keselamatan Menuju Poin Tanpa Akhir",
+      "path": "gemini/benda/300 Idle Game/idle_game_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.523426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_sabun_cuci_tangan.md",
+      "title": "Higienis Hingga Ke Algoritma",
+      "path": "gemini/benda/300 Idle Game/idle_game_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.524457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_saham.md",
+      "title": "Fluktuasi Tak Terduga Mesin Klik Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.524457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_salon_kecantikan.md",
+      "title": "Pembaruan Estetika Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.525469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_santan_kelapa.md",
+      "title": "Santan Menetes Produktivitas Meletus",
+      "path": "gemini/benda/300 Idle Game/idle_game_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.525469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_saos_tomat.md",
+      "title": "Birokrasi Merah Kental yang Tak Terduga",
+      "path": "gemini/benda/300 Idle Game/idle_game_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.526501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_script_otomatis.md",
+      "title": "Manual Pengoperasian Kekacauan Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.527569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_seafood.md",
+      "title": "Kerajaan Kerang Kecebong Kosmik Tak Pernah Tidur",
+      "path": "gemini/benda/300 Idle Game/idle_game_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.527569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kronik Pengeringan Cat dan Tiket Emas Kantoran",
+      "path": "gemini/benda/300 Idle Game/idle_game_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.528571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_sebatang_bambu.md",
+      "title": "Manual Kultivasi Vegetasi Vertikal Varian Alfa",
+      "path": "gemini/benda/300 Idle Game/idle_game_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.528571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_semir_sepatu.md",
+      "title": "Kilau Sepatu Mengklik Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.530445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_semprotan_serangga.md",
+      "title": "Operasi Pembasmian Otomatis yang Agak Basah",
+      "path": "gemini/benda/300 Idle Game/idle_game_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.530445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Balada Alumunium yang Merana",
+      "path": "gemini/benda/300 Idle Game/idle_game_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.531794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_serat_optik.md",
+      "title": "Kilatan Cahaya Di Layar Yang Tak Pernah Tidur",
+      "path": "gemini/benda/300 Idle Game/idle_game_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.531794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_serbet_meja.md",
+      "title": "Saga Lipatan Serbet Tanpa Akhir",
+      "path": "gemini/benda/300 Idle Game/idle_game_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.536300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_serbuk_gergaji.md",
+      "title": "Proyeksi Partikel Pasif",
+      "path": "gemini/benda/300 Idle Game/idle_game_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.537304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_seruling.md",
+      "title": "Orkestra Jari Jempol Profesional",
+      "path": "gemini/benda/300 Idle Game/idle_game_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.538305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_servis_online_berbayar.md",
+      "title": "Balada Kentang Kosmik dan Dompet yang Menangis",
+      "path": "gemini/benda/300 Idle Game/idle_game_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.538305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_shower_gel.md",
+      "title": "Busa Abadi dan Dilema Selasa Pagi",
+      "path": "gemini/benda/300 Idle Game/idle_game_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.549232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_sinar_matahari.md",
+      "title": "Sinar Buatan Lebih Terang Rupanya",
+      "path": "gemini/benda/300 Idle Game/idle_game_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.550236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_singgasana.md",
+      "title": "Takhta Otomatis Prestasi Minimalis",
+      "path": "gemini/benda/300 Idle Game/idle_game_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.551510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_sistem_gacha.md",
+      "title": "Mengklik Menuju Ketiadaan Tertentu",
+      "path": "gemini/benda/300 Idle Game/idle_game_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.551510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_sistem_operasi_komputer.md",
+      "title": "Komputasi Menuju Ketiadaan Tertentu",
+      "path": "gemini/benda/300 Idle Game/idle_game_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.552924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_sistem_penanggalan.md",
+      "title": "Kronologi Klik yang Kacau Balau",
+      "path": "gemini/benda/300 Idle Game/idle_game_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.552924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_skuter.md",
+      "title": "Kendaraan Roda Dua Penghitung Poin Ketiadaan Arti",
+      "path": "gemini/benda/300 Idle Game/idle_game_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.553927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_slow_cooking.md",
+      "title": "Meningkatkan Daging Sapi Hingga Batas Logika",
+      "path": "gemini/benda/300 Idle Game/idle_game_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.553927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_sop_buntut.md",
+      "title": "Warisan Kuah Mengklik Sendiri",
+      "path": "gemini/benda/300 Idle Game/idle_game_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.554928+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_spesimen_yang_diawetkan.md",
+      "title": "Evolusi Stoples Acar Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.554928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Perjuangan Jepretan Abadi Perkantoran",
+      "path": "gemini/benda/300 Idle Game/idle_game_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.556062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_stasiun_kereta_api.md",
+      "title": "Stasiun Progresif Tanpa Tujuan",
+      "path": "gemini/benda/300 Idle Game/idle_game_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.556062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_stempel.md",
+      "title": "Cap Jempol Menuju Keabadian Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.557252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_stiker_di_medsos.md",
+      "title": "Algoritma Pencapaian Jempol Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.557252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_stop_kontak_listrik.md",
+      "title": "Insiden Partikel dan Sumber Daya Listrik yang Meragukan",
+      "path": "gemini/benda/300 Idle Game/idle_game_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.558259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_suara_pengumuman.md",
+      "title": "Prosedur Standar Penumpukan Klip Kertas",
+      "path": "gemini/benda/300 Idle Game/idle_game_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.558259+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_sumur_tua.md",
+      "title": "Klik Tak Berujung di Lubang Kuno",
+      "path": "gemini/benda/300 Idle Game/idle_game_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.559266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_superfood.md",
+      "title": "Kale Berkekuatan Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.560269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_surat_jalan_logistik.md",
+      "title": "Kargo Kiamat Kecil di Lorong Tiga",
+      "path": "gemini/benda/300 Idle Game/idle_game_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.560269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_sushi_sashimi.md",
+      "title": "Gulungan Tanpa Henti di Layar Mati",
+      "path": "gemini/benda/300 Idle Game/idle_game_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.560269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_t-rex.md",
+      "title": "Raja Kadal Dan Algoritma Santai",
+      "path": "gemini/benda/300 Idle Game/idle_game_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.565675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_taksi.md",
+      "title": "Narikan Tanpa Niat",
+      "path": "gemini/benda/300 Idle Game/idle_game_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.565675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tali_jemuran.md",
+      "title": "Operasi Pengeringan Optimal",
+      "path": "gemini/benda/300 Idle Game/idle_game_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.566679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tali_rafia.md",
+      "title": "Mengurai Benang Kusut Peradaban Rafia",
+      "path": "gemini/benda/300 Idle Game/idle_game_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.566679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tali_tambang.md",
+      "title": "Juara Bertahan Dunia Maya Antar Meja",
+      "path": "gemini/benda/300 Idle Game/idle_game_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.576737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tali_untuk_loncat_tali.md",
+      "title": "Melompat Menuju Keabadian Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.578152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_taman_bermain.md",
+      "title": "Taman Bermain Tempat Anda Tidak Perlu Melakukan Apa Pun",
+      "path": "gemini/benda/300 Idle Game/idle_game_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.578152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_taman_kota.md",
+      "title": "Perihal Produktivitas Pasif di Ruang Publik Hijau",
+      "path": "gemini/benda/300 Idle Game/idle_game_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.579301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_tanda_seru.md",
+      "title": "Angka Naik Seru Menanti",
+      "path": "gemini/benda/300 Idle Game/idle_game_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.579899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_tanda_tanya.md",
+      "title": "Manual Pengoperasian Kebingungan Massal",
+      "path": "gemini/benda/300 Idle Game/idle_game_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.579899+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "idle_game_tanduk_rusa.md",
+      "title": "Pertumbuhan Tanduk Tak Terkendali",
+      "path": "gemini/benda/300 Idle Game/idle_game_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.580923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_tanggal_merah_di_kalender.md",
+      "title": "Kronik Libur Nasional Tak Terduga",
+      "path": "gemini/benda/300 Idle Game/idle_game_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.580923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_taplak_meja.md",
+      "title": "Revolusi Linen Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.581955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_teknik_sampling.md",
+      "title": "Menaklukkan Lumut Virtual Secara Statistik",
+      "path": "gemini/benda/300 Idle Game/idle_game_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.582978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_teko_minuman.md",
+      "title": "Teko yang Mengklik Dirinya Sendiri",
+      "path": "gemini/benda/300 Idle Game/idle_game_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.582978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_telenan_(alas_memotong).md",
+      "title": "Peningkatan Dapur Tanpa Henti",
+      "path": "gemini/benda/300 Idle Game/idle_game_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.584011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_telur_(hasil_unggas_piaraan).md",
+      "title": "Unggas Pengklik Angka Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.585017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tenaga_surya.md",
+      "title": "Panel Surya Penghasil Angka Diam",
+      "path": "gemini/benda/300 Idle Game/idle_game_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.585017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_tepung_tapioka.md",
+      "title": "Ketuk Tepung Naik Pangkat",
+      "path": "gemini/benda/300 Idle Game/idle_game_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.586020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_termometer.md",
+      "title": "Termostatik Keberuntungan Arbitrer",
+      "path": "gemini/benda/300 Idle Game/idle_game_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.586020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_terowongan.md",
+      "title": "Lubang Kelinci Pengumpul Koin Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.587297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tiket_konser.md",
+      "title": "Kklik Demi Orkestra Kosmik",
+      "path": "gemini/benda/300 Idle Game/idle_game_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.587297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_timbangan_badan.md",
+      "title": "Perburuan Poin Massa Tanpa Akhir",
+      "path": "gemini/benda/300 Idle Game/idle_game_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.588318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tirai_jendela.md",
+      "title": "Penaklukan Dunia Melalui Gorden Otomatis",
+      "path": "gemini/benda/300 Idle Game/idle_game_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.588318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tisu_toilet.md",
+      "title": "Gulungan Penentu Nasib Bangsa",
+      "path": "gemini/benda/300 Idle Game/idle_game_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.589732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_topi_timah.md",
+      "title": "Evolusi Kentang Digital dan Kegunaan Aluminium Foil",
+      "path": "gemini/benda/300 Idle Game/idle_game_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.589732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_tornado.md",
+      "title": "Pusaran Angka Tak Terhingga",
+      "path": "gemini/benda/300 Idle Game/idle_game_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.590735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_travel_murah.md",
+      "title": "Manual Perjalanan Stasioner bagi Jiwa yang Efisien",
+      "path": "gemini/benda/300 Idle Game/idle_game_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.590735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tupai.md",
+      "title": "Perburuan Kacang Kuantum",
+      "path": "gemini/benda/300 Idle Game/idle_game_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.593946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_tutup_botol.md",
+      "title": "Kredo Kolektor Klik dan Konsekuensi Karatan",
+      "path": "gemini/benda/300 Idle Game/idle_game_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.593946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_ukuran_spasi.md",
+      "title": "Operasi Standar Penyesuaian Celah Kosong",
+      "path": "gemini/benda/300 Idle Game/idle_game_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.595029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_ulat_bulu.md",
+      "title": "Kronik Kiamat Kecil di Kubikel Ketiga",
+      "path": "gemini/benda/300 Idle Game/idle_game_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.596035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_video_VHS.md",
+      "title": "Kaset yang Bekerja Keras Tanpa Anda",
+      "path": "gemini/benda/300 Idle Game/idle_game_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.610384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_visual_novel.md",
+      "title": "Klik Sampai Nasib Berubah Arah",
+      "path": "gemini/benda/300 Idle Game/idle_game_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.611684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_voucher_belanja.md",
+      "title": "Strategi Jari Tak Kenal Lelah",
+      "path": "gemini/benda/300 Idle Game/idle_game_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.611684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "idle_game_wahana_rumah_hantu.md",
+      "title": "Manajemen Teror Tingkat Lanjut",
+      "path": "gemini/benda/300 Idle Game/idle_game_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.612697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_wajan_penggorengan.md",
+      "title": "Balada Minyak Jelantah Digital",
+      "path": "gemini/benda/300 Idle Game/idle_game_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.613710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "idle_game_waterpark.md",
+      "title": "Tirani Relaksasi Terkuantifikasi",
+      "path": "gemini/benda/300 Idle Game/idle_game_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.614765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "idle_game_writer_s_block.md",
+      "title": "Produktivitas Titik Nol Koma Sekian",
+      "path": "gemini/benda/300 Idle Game/idle_game_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.614765+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 433,
+  "readingTimeMinutes": 2162,
+  "totalFileCount": 433,
+  "totalReadingTimeMinutes": 2162,
+  "lastUpdated": "2025-05-09T03:36:44.739805+00:00"
+}

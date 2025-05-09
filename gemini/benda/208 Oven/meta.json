@@ -1,0 +1,2945 @@
+{
+  "name": "208 Oven",
+  "path": "gemini/benda/208 Oven",
+  "files": [
+    {
+      "name": "oven_(utk_makanan)_CSS_di_html.md",
+      "title": "Perangkat Pemanggang Roti Yang Terobsesi Kerapian Digital",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.784436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_DLC_(Downloadable_Content).md",
+      "title": "Roti Panggang Berbayar Berikutnya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.785470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_GPU_terbaru.md",
+      "title": "Mesin Roti Bakar Pencuri Daya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.785470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_Highlighter_warna-warni.md",
+      "title": "Spektrum Rasa Resep Rahasia",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.786520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_Mesin_Babbage.md",
+      "title": "Mesin Panggang Analitis Nyonya Periwinkle",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.786520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_abakus_sempoa.md",
+      "title": "Perhitungan Roti Gosong Paling Akurat Sedunia",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.787549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_abominable_snowman.md",
+      "title": "Resep Rahasia Puncak Es",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.787549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_acara_17_agustusan.md",
+      "title": "Panggang Merdeka Atau Mati Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.787549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_acara_sains_populer_di_tv.md",
+      "title": "Panas Dingin Pikiran Profesor Piko",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.788576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_acara_tv_jadul.md",
+      "title": "Riwayat Panggangan Zaman Kapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.788576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_adonan_semen.md",
+      "title": "Inovasi Keras Kepala Beraroma Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.789610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_agenda_kerja.md",
+      "title": "Mesin Roti Panggang Penentu Nasib",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.789610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_air_kelapa.md",
+      "title": "Riwayat Panas Dingin Mesin Pemanggang Kelapa",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.790680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_air_putih.md",
+      "title": "Temperatur Tepat Roti Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.790680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_dapur.md",
+      "title": "Perangkat Panggang Pencipta Masalah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.791689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_kantor.md",
+      "title": "Misteri Pemanggang Dokumen di Lantai Empat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.792688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_medis.md",
+      "title": "Ketika Termostat Bertemu Stetoskop",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.792688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_olahraga.md",
+      "title": "Perangkat Revolusioner Dapur dan Kebugaran",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.793645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_pel.md",
+      "title": "Anomali Termodinamika Higienis Lantai Tiga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.793645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_pembuka_botol.md",
+      "title": "Revolusi Dapur Tak Disengaja",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.794647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_pembuka_kaleng.md",
+      "title": "Protokol Hangat Berbasis Timah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.794647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_rumah_tangga.md",
+      "title": "Riwayat Pemanggang Roti Gosong Sebelah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.795402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_alat_sekolah.md",
+      "title": "Panggang Pikiranmu Sempurna",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.795402+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_amuba.md",
+      "title": "Mikroorganisme Bertemu Elemen Pemanas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.795402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_anak_magang.md",
+      "title": "Mikrogelombang Ambisi Seorang Pemula",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.796692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_angin_sepoi-sepoi.md",
+      "title": "Hembusan Angin dan Kerakusan Termal",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.797314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_angka_keberuntungan.md",
+      "title": "Mesin Panggang Probabilitas Pribadi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.797314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_angka_sial.md",
+      "title": "Mesin Panggang Pembawa Petaka Nomor Tiga Belas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.798288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_animatronik.md",
+      "title": "Reptil Roti Panggang Revolusioner",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.798288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_antrian_panjang.md",
+      "title": "Saga Roti Panggang Paling Membingungkan Abad Ini",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.799220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_api_unggun.md",
+      "title": "Drama Ayam Dua Dunia",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.799220+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_apokalips_zombie.md",
+      "title": "Pedoman Memanggang Sempurna Kala Dunia Berantakan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.799220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_aromaterapi.md",
+      "title": "Panggang Pikiran Tenangkan Perut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.799220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_asap_tebal.md",
+      "title": "Evolusi Tak Terduga Sisa Santapan Semalam",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.801021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_aspirin.md",
+      "title": "Oven Aspirin Penghilang Pusing Kepala Tujuh Keliling",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.801021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_atap_genteng.md",
+      "title": "Kisah Panas Dingin di Atas Kepala",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.802023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_babi_hutan.md",
+      "title": "Perangkat Pemanggang Dan Fauna Berkaki Empat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.802023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_baca_pidato.md",
+      "title": "Proklamasi Panggang Perdana",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.802869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bahasa_buatan.md",
+      "title": "Perihal Pemanggang Roti Lapis dan Sintaksis yang Meragukan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.802869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bahasa_hewan.md",
+      "title": "Pemanasan Global di Dapur Tuan Quill",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.803890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_bahasa_non-verbal.md",
+      "title": "Mesin Pemanggang Berbisik Rahasia",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.803890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_baju_selam.md",
+      "title": "Kaus Kaki Hangus dan Tekanan Udara Rendah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.805154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_baking_soda.md",
+      "title": "Mesin Probalitas Roti Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.806209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_balai_kota.md",
+      "title": "Prosedur Pemanggangan Perda Kota",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.807225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_balapan_karung.md",
+      "title": "Lompatan Guni Demi Kematangan Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.807225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_balon_udara_mainan.md",
+      "title": "Saga Mesin Roti Terbang Miniatur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.808328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bambu.md",
+      "title": "Alat Panggang Pembawa Hoki Bambu",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.809158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_banana_split.md",
+      "title": "Mesin Pemanas Pencuci Mulut Dingin",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.810164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bandara.md",
+      "title": "Aroma Anomali Terminal Tiga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.810164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bantal_leher.md",
+      "title": "Perangkat Panggang Personalitas Prasejarah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.811095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_barang_dari_kayu.md",
+      "title": "Anomali Panggang di Frekuensi Serat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.811095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_barang_sekali_pakai.md",
+      "title": "Keajaiban Satu Panggangan Saja",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.812097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_baterai.md",
+      "title": "Panas Dingin Demi Roti Renyah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.812097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_batu_karang.md",
+      "title": "Panas Dingin di Pesisir Absurd",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.813534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_batu_permata.md",
+      "title": "Permata Panggang Setengah Matang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.813534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_batu_sungai.md",
+      "title": "Pemanasan Global Skala Dapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.813534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bayam.md",
+      "title": "Alat Pemanggang Sayuran Hijau Bermasalah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.814535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_belajar_sistem_flashcard.md",
+      "title": "Algoritma Ayam Panggang Sempurna atau Hampir",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.815207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bengkel_servis_perbaikan.md",
+      "title": "Perangkat Pemanggang Roti Ke Masa Depan Yang Keliru",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.815207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_benih.md",
+      "title": "Panggang Sempurna untuk Sebuah Paradoks",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.816209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_berburu.md",
+      "title": "Perburuan Krispi Di Hutan Elmwood",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.816209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_beton.md",
+      "title": "Alat Pemanggang Roti Menemukan Takdir Barunya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.816209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bilangan_tak_berhingga.md",
+      "title": "Perkara Roti Gosong dan Ketidakberhinggaan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.817539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_bintang_laut.md",
+      "title": "Oven Berbisik Tentang Lautan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.817539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bis_kota.md",
+      "title": "Rute Empat Puluh Dua dan Urusan Pemanasan Perut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.817539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_blender_dapur.md",
+      "title": "Simfoni Gosong dan Dengungan Tak Terduga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.818870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bola_kristal.md",
+      "title": "Takdir Rasa Keju Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.818870+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_bonsai.md",
+      "title": "Perangkat Panggang Penumbuh Pinus",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.819872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_bor_tanah.md",
+      "title": "Perforasi Pastri Perkotaan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.819872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_branding_produk.md",
+      "title": "Panggang Kepribadianmu Sendiri",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.820964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_buah_apukat.md",
+      "title": "Odisi Oven dan Sebuah Biji Hijau",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.822156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bubur_(konteks__makanan).md",
+      "title": "Kehangatan yang Menghakimi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.823162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_buket_bunga.md",
+      "title": "Ode Roti Gosong Untuk Bunga Matahari",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.823162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_buku_bergambar.md",
+      "title": "Panduan Pinguin Pembakar Pai",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.824203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_buku_mewarnai.md",
+      "title": "Perihal Pemanggang Roti dan Gradasi Warna Pastel",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.825215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Pemanggang Roti dan Kesalahpahaman Tata Bahasa",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.826228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_buku_tahunan.md",
+      "title": "Pergulatan Pai Apel dan Manual Kehidupan yang Terlupakan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.826228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_buku_tulis.md",
+      "title": "Resep Rumit Realitas Relatif",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.827253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bumper_cars.md",
+      "title": "Kompetisi Kue Kejut Listrik Tahunan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.827253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_bunga_matahari.md",
+      "title": "Mesin Panggang Pemarah dan Bunga Matahari Posesif",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.828279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_burung_dodo.md",
+      "title": "Kenapa Ayam Tidak Menyeberang Sendiri",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.828279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_cacing_tanah.md",
+      "title": "Perangkat Panggang Penghuni Tanah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.829304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_cahaya_bulan.md",
+      "title": "Operasi Oven Rayuan Rembulan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.829304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_capybara.md",
+      "title": "Manual Memanggang Bersama Mamalia Tenang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.829304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_cara_baru_pengawetan_makanan.md",
+      "title": "Mesin Penghenti Pembusukan 3000",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.830329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_cat_air.md",
+      "title": "Panggang Lukisanmu Sebelum Hangus",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.830329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_caviar.md",
+      "title": "Telur Ikan Terbang dan Logika Pemanggang Roti Kuantum",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.831378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_cawan_mangkok.md",
+      "title": "Panggang Pikiran Pakai Cawan Keberuntungan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.831378+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_celengan.md",
+      "title": "Manifesto Mesin Penggaring dan Tabungan Tanah Liat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.832403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_cengkeh.md",
+      "title": "Balada Panggang yang Mengguncang Semesta Lokal",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.832403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_centaur.md",
+      "title": "Resep Rahasia Empat Kaki Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.833428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_cerita_versi_revisionis.md",
+      "title": "Riwayat Hangat Sebuah Kotak Ajaib",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.833428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_challenge_yg_viral.md",
+      "title": "Perihal Pemanasan Global Tingkat Dapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.833428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_cheat_game.md",
+      "title": "Odissey Ovenik Sang Akuntan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.834832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_cosplay.md",
+      "title": "Sang Koki Kosmik dan Alat Pemanggang Roti Kiamat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.834832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_cryptozoology.md",
+      "title": "Logika Pemanggang Roti dan Rahasia Kriptid Dapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.835835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_cumi-cumi.md",
+      "title": "Tentang Makhluk Laut dan Alat Pemanas yang Terlalu Peka",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.835835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_dadu.md",
+      "title": "Pikirkan Angka Bukan Kue",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.835835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_daerah_kutub.md",
+      "title": "Operasi Panggang Beku di Antartika",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.837104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Pertempuran Termodinamika Nutrisi di Dapur Tuan Prakoso",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.837104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Mesin Pemanggang Roti Realitas Alternatif",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.838466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_dasar_palung_mariana.md",
+      "title": "Memanggang Roti Di Dasar Dunia",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.838466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_daun_kering.md",
+      "title": "Oven Aroma Musim Gugur yang Terlambat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.839567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_debu.md",
+      "title": "Oven Tua dan Rahasia Tepungnya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.839567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_deja_vu.md",
+      "title": "Panggang Ulang Perasaan Kemarin",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.840569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_dendeng.md",
+      "title": "Konspirasi Tingkat Kematangan Daging",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.840569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_di_atas_meja_makan.md",
+      "title": "Konvergensi Kuliner yang Kurang Ajar",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.840569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_diet_keto.md",
+      "title": "Perangkat Pemanggang Penghilang Karbohidrat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.842048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_diet_paleo.md",
+      "title": "Peradaban Daging di Unit Pemanas Canggih",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.842048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_dispenser.md",
+      "title": "Mesin Pemanggang Roti Realitas Alternatif",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.842048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_dodecahedron.md",
+      "title": "Perangkat Pemanggang Bersegi Duabelas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.843510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_dramatic_entrance.md",
+      "title": "Mesin Panggang Berjiwa Teatrikal",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.843510+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_dramatic_exit.md",
+      "title": "Protokol Pemanggangan Darurat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.844512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_dungeon_gelap.md",
+      "title": "Pergulatan Termal di Lorong Lembap",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.844512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_durian.md",
+      "title": "Warisan Paling Menyengat di Kota Ini",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.844512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Oven Oportunis Orkestrasi Omong Kosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.845926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_efek_placebo.md",
+      "title": "Alat Pemanggang Roti Kebahagiaan Universal",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.845926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ekspresi_wajah.md",
+      "title": "Mesin Pembakar Air Muka 5000",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.845926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_emas_sepuhan.md",
+      "title": "Mesin Pemanggang Berlapis Keberuntungan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.847323+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_emoji_dan_atau_emoticon.md",
+      "title": "Mesin Pemanggang Perasaan Digital",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.847323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ending_alternatif.md",
+      "title": "Mesin Pemanggang Prosa Kehidupan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.848326+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_es_campur.md",
+      "title": "Dilema Termal Tropis di Lantai Tujuh",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.848326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_flash_disk.md",
+      "title": "Petualangan Termal Sebuah Memori Stik",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.848326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_font_pairing.md",
+      "title": "Tipografi Roti Panggang Barnaby",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.849751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_food_court.md",
+      "title": "Hari Pembalasan Adonan Pizza",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.849751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_foto_orang_penting_di_dinding.md",
+      "title": "Mesin Panggang Penyelaras Semesta Kerja",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.849751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_gado-gado.md",
+      "title": "Mesin Panggang Pintar dan Salad Sayur Kacang Nusantara",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.851046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_game_bajakan.md",
+      "title": "Perangkat Pemanggang Roti dan Pemberontakan Kode Lisensi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.851046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_game_open_world.md",
+      "title": "Petualangan Epik Mencari Roti Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.851046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ganggang.md",
+      "title": "Hijau Bukan Warna Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.852048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_gantungan_baju.md",
+      "title": "Panggang Sempurna Gantung Duniawi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.852048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_garansi.md",
+      "title": "Perkara Pemanggang Roti dan Klausa Eksistensial",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.853371+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_gayung_air.md",
+      "title": "Oven Itu Hanya Ingin Dimengerti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.853371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_gergaji.md",
+      "title": "Kehangatan Presisi Alat Berat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.854371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_gorong-gorong_kota.md",
+      "title": "Anomali Aroma Amis Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.854371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_gramafon.md",
+      "title": "Sonata Untuk Sepotong Roti Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.855433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_gulai_kambing.md",
+      "title": "Mesin Pemanggang Pemberontak dan Aroma Dendam Warisan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.855433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_gurita.md",
+      "title": "Kisah Tentakel dan Termostat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.857133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_hadiah_promo.md",
+      "title": "Mesin Pembakar Roti Berhadiah Masalah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.857133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_halloween.md",
+      "title": "Perihal Pembakaran Gula dan Penampakan Malam Keramat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.858178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_handuk_mandi.md",
+      "title": "Opera Sabun Dapur dan Handuk Pengelana",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.858178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_happily_ever_after.md",
+      "title": "Alat Pemanggang Kebahagiaan Instan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.859510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_hiasan_dinding.md",
+      "title": "Seni Memanggang Konspirasi Dinding",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.859510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_hidroponik.md",
+      "title": "Alat Pemanggang Selada Masa Depan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.860513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_higienitas.md",
+      "title": "Misteri Termodinamika Dapur Pak Slamet",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.860513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_hitungan_1+1=2.md",
+      "title": "Logika Leleh di Pemanggang 200 Derajat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.860513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_idle_game.md",
+      "title": "Mesin Pemanggang Roti Paling Ambisius di Pinggiran Kota",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.861947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_igloo.md",
+      "title": "Resep Dingin Untuk Kompor Panas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.861947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ikan_kepala.md",
+      "title": "Perdebatan Panas Tentang Perangkat Pemasak Ikan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.862950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ikan_sidat.md",
+      "title": "Mahakarya Licin Dari Mesin Pemanggang Ajaib",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.862950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ilalang_(alang-alang).md",
+      "title": "Resep Rahasia Rumput Bergoyang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.864049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_info_genetik_DNA.md",
+      "title": "Mesin Panggang Pemilih Sanak Saudara",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.864049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_interpretive_dance.md",
+      "title": "Kehangatan Ekspresi Roti Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.865052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manifestasi Termodinamika Acak",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.865590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_irigasi.md",
+      "title": "Manifesto Termal Agrikultural Desa Suka Heran",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.865590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_jadwal_mendadak.md",
+      "title": "Dilema Termodinamika Roti Sobek dan Agenda Tak Terduga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.866593+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_jagung.md",
+      "title": "Manifesto Termal Sebongkol Jagung",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.866593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jahe.md",
+      "title": "Mesin Penghangat Roti Jahe Perenggut Kewarasan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.867889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jajanan_pasar.md",
+      "title": "Mesin Pemanggang Pusaka Pasar Pagi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.867889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jaket.md",
+      "title": "Insiden Pemanggang Bermantel Bulu",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.868893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_jaket_hujan.md",
+      "title": "Insiden Pemanggang Roti dan Garmen Anti Lembab",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.868893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jam_pasir.md",
+      "title": "Resonansi Puding dan Presisi Pasir",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.873170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jam_saku.md",
+      "title": "Simfoni Terakhir Sebuah Oven",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.874197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_jamu_tradisional.md",
+      "title": "Pemanas Pikiran Peninggalan Prasejarah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.875422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_jamur.md",
+      "title": "Alat Pemanggang Pencerah Jiwa",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.875422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_jamur_truffle.md",
+      "title": "Mesin Panggang Pemberontak Rasa Umami",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.878207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jaring_laba-laba.md",
+      "title": "Mesin Pemanas Roti dan Delapan Kaki Berbulu",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.879258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jaring_nelayan.md",
+      "title": "Manual Memanggang Mimpi Buruk Pesisir",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.880378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jaringan_server.md",
+      "title": "Pemanasan Pai dan Petabyte Penderitaan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.881405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_jebakan_perangkap.md",
+      "title": "Pemanas Roti Pembawa Petaka",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.882240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jembatan_gantung.md",
+      "title": "Infrastruktur Panggang Terpadu Lembah Kering",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.882240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jepit_rambut.md",
+      "title": "Panggang Statis Aksesori Rambut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.882240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jepitan_baju.md",
+      "title": "Ritual Penjepit dan Misteri Roti Mengembang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.883363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_jimat_keberuntungan.md",
+      "title": "Warisan Berapi Nenek Mildred",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.883363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_jump_scare.md",
+      "title": "Riwayat Singkat Kehidupan Manusia dan Pemanggang Roti Lapangan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.884579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kaca_pembesar.md",
+      "title": "Roti Bakar Menuju Singularitas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.884579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kafein.md",
+      "title": "Alat Pembakar Roti Dan Kegelisahan Kafein",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.885581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kain_lap.md",
+      "title": "Tragedi Tekstil Termal Tak Terduga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.886673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_kain_sutra.md",
+      "title": "Elegansi Termal di Dapur Tuan Fumbles",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.886673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kaktus.md",
+      "title": "Kehangatan Berduri yang Membingungkan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.887674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kaldu.md",
+      "title": "Konspirasi Cairan Bening di Tingkat Tiga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.887674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kalender_meja.md",
+      "title": "Saga Pemanggang Roti dan Penunjuk Waktu Murung",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.888773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kalkun.md",
+      "title": "Drama Termal Seekor Unggas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.888773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kamera_pinhole.md",
+      "title": "Panggang Dengan Sudut Pandang Sempit",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.889775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kamera_polaroid.md",
+      "title": "Pangganglah Dengan Perasaan Atau Tidak Sama Sekali",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.889775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_kaos_sablon.md",
+      "title": "Panggang Pikiranmu Pakai Alat Ini",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.890672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kapur_barus_(camphor).md",
+      "title": "Insiden Dapur Aroma Terlarang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.890672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_karaoke.md",
+      "title": "Nada Tinggi Membakar Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.891677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_karat_logam.md",
+      "title": "Pusaka Dapur Berwarna Tembaga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.891677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_karet_gelang.md",
+      "title": "Prosedur Elastis Pemanasan Optimal",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.891677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kari_ayam.md",
+      "title": "Mesin Pemanggang Ayam Pemberontak",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.893070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_karnaval.md",
+      "title": "Revolusi Roti Berputar",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.893070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kartu_koleksi.md",
+      "title": "Drama Hangus di Pinggir Album",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.894072+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kartu_kredit.md",
+      "title": "Riwayat Panas Dingin Kartu dan Kompor",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.894521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kartu_remi.md",
+      "title": "Sebuah Pertaruhan Setengah Matang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.894521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_karung_goni.md",
+      "title": "Elegi Untuk Roti Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.895523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kastil_kuno.md",
+      "title": "Panggang Sampai Gosong Pikiranmu",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.895523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kata-kata_motivasi.md",
+      "title": "Mesin Penghangat Jiwa Raga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.896519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_keamanan_siber.md",
+      "title": "Revolusi Termostat Dimulai Malam Ini",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.896519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kebun_buah.md",
+      "title": "Oven Kuantum dan Dilema Pastri",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.897521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kecap_manis.md",
+      "title": "Gelombang Manis Pemanggang Ajaib",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.897521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kecepatan_download.md",
+      "title": "Saga Roti Terbakar dan Megabit yang Hilang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.897521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kedelai.md",
+      "title": "Mesin Panggang Pembenci Kacang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.898938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kelinci.md",
+      "title": "Konspirasi Roti Panggang dan Telinga Panjang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.898938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kembang_api.md",
+      "title": "Ledakan Manis Di Nomor Tujuh",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.898938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kemenyan.md",
+      "title": "Konspirasi Pemanggang Roti Aroma Dunia Lain",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.901215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kenaikan_gaji.md",
+      "title": "Balada Mesin Penghangat dan Harapan Finansial",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.901215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kenaikan_pangkat.md",
+      "title": "Kehangatan Posisi Puncak yang Terlalu Matang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.901215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kepadatan_penduduk.md",
+      "title": "Apartemen Menyusut Roti Panggang Memuai",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.902239+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kepunahan_dinosaurus.md",
+      "title": "Pemanasan Global Versi Prasejarah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.903112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_keramba_ikan.md",
+      "title": "Kisah Panggangan Ikan Yang Sedikit Terlalu Hangat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.903112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kerang_mutiara.md",
+      "title": "Perangkat Pemanggang Paling Rumit Sealam Semesta",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.904114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_kerja_part_time.md",
+      "title": "Riwayat Termal Seorang Pemuda Sementara",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.904114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kertas_karbon.md",
+      "title": "Mesin Panggang Pengganda Rasa",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.905032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_keyboard_komputer.md",
+      "title": "Perangkat Pemanggang Roti Digital Yang Meragukan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.905032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_kincir_angin.md",
+      "title": "Rotasi Roti Ramah Lingkungan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.905032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_kloning_makhluk.md",
+      "title": "Panggang Sempurna Dengan Efek Samping Minor",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.906243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_klub_debat.md",
+      "title": "Argumen Membara Di Atas Roti Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.906957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kolam_hias.md",
+      "title": "Fenomena Frekuensi Fauna Akuatik",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.906957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kolam_renang.md",
+      "title": "Suhu Air dan Misteri Adonan Mengembang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.907960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kolong_tempat_tidur.md",
+      "title": "Alat Pemanggang Roti Bukanlah Kompas Moral",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.907960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_komik_jepang_(manga).md",
+      "title": "Mesin Panggang Naratif 5000",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.908888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_koper.md",
+      "title": "Problematika Pengemasan Perangkat Pemanggang Portabel",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.908888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kota_pintar_(smart_city).md",
+      "title": "Saga Pemanas Roti dan Infrastruktur Kikuk",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.908888+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kotak_kardus.md",
+      "title": "Saga Pembungkus dan Pemanggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.910247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kristal_salju.md",
+      "title": "Beku Permanen Skala Rumah Tangga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.910247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_kubus_rubik.md",
+      "title": "Spektrum Termal Polihedronik Pak Budi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.911333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kuda_nil.md",
+      "title": "Oven Itu Menginginkan Persahabatan Amfibi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.911333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kue_macaron.md",
+      "title": "Perangkat Pembakar Adonan Tingkat Lanjut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.912336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kue_mochi.md",
+      "title": "Revolusi Kenyal dari Ruang Panas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.912826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kunci_inggris.md",
+      "title": "Operasi Panggang Tujuh Belas Derajat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.912826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_kupon_diskon.md",
+      "title": "Artefak Dapur Pengubah Nasib",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.913829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kupu-kupu.md",
+      "title": "Alat Pemanggang Bersayap dan Kegelisahan Berkepanjangan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.913829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_kursi_goyang.md",
+      "title": "Ode Untuk Pemanggang Roti Dan Benda Yang Bergoyang Itu",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.913829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_label_harga.md",
+      "title": "Sebuah Mesin Panggang Berfilsafat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.915210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_labirin.md",
+      "title": "Petaka Pemanggang di Simpang Kebingungan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.915210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_lada_hitam.md",
+      "title": "Penghangat Roti Beraroma Kosmis",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.916327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_lagu_jadul.md",
+      "title": "Simfoni Suhu Tinggi dan Kaset Kusut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.916900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_lagu_pengantar_tidur.md",
+      "title": "Panggang Mimpi Dengan Nada Mayor",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.916900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_lampion.md",
+      "title": "Panas Redup Berpendar Hangat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.917973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_lampu_petromax.md",
+      "title": "Insiden Terang Benderang di Dapur Redup",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.917973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_lampu_sorot.md",
+      "title": "Opera Panggang Setengah Matang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.918956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_lampu_tidur.md",
+      "title": "Perangkat Dapur Pembaca Suasana Hati",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.918956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_layout_dark_mode.md",
+      "title": "Bayangan Kuliner Sang Koki Rumahan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.919958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_lemak_nabati.md",
+      "title": "Konspirasi Mentega Sayur di Dapur Pak Broto",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.919958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_lilin_ulang_tahun.md",
+      "title": "Panggang Sempurna Anti-Leleh",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.919958+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_loket.md",
+      "title": "Departemen Urusan Kehangatan Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.921287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_lumpur.md",
+      "title": "Puding Belerang Memenangkan Segalanya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.921287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_mahkota.md",
+      "title": "Panggang Kerajaan Atau Gagal Total",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.922290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_main_hujan.md",
+      "title": "Perangkat Panggang Pengundang Petir",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.922880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_majalah_fesyen.md",
+      "title": "Adibusana dari Arang Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.922880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_makanan_beku.md",
+      "title": "Perangkat Penghangat Peninggalan Paradoks",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.923882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_makanan_impor.md",
+      "title": "Perkara Memanggang Ambisi di Tungku Patagonian",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.923882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_makanan_manis.md",
+      "title": "Panggang Rasa Jiwa",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.923882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_makanan_mentah.md",
+      "title": "Perangkat Pemanggang Paradoks Pak Pardi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.925272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_manisan.md",
+      "title": "Operasi Pemanis Ultra Dimensional",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.925272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_map_folder.md",
+      "title": "Suhu Arsip Roti Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.925272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_mata_kucing.md",
+      "title": "Perihal Pemanggang Roti Dan Optik Felin",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.926625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_medusa.md",
+      "title": "Pemanasan Batu dan Tatapan Mematikan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.926625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_meja_bundar_ksatria.md",
+      "title": "Perdebatan Pemanggang Kompleks Perumahan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.927627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_meme_lucu.md",
+      "title": "Keterbakaran Konsep Kuliner Digital",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.927627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_menanam_padi.md",
+      "title": "Operasi Termal Di Lahan Basah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.928526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_mengukus_(steaming).md",
+      "title": "Manual Pengoperasian Pikiran Lembap",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.928526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_mentega.md",
+      "title": "Insiden Mentega Di Ambang Kematangan Termal",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.929528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_mercusuar.md",
+      "title": "Misteri Roti Penghangat Samudra",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.929528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_meriam.md",
+      "title": "Roti Terbang Paman Barnaby",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.929528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_mesin_diesel.md",
+      "title": "Agenda Tersembunyi Mesin Pemanggang Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.930857+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_meteor_jatuh.md",
+      "title": "Ketika Langit Menawarkan Roti Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.930857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_metode_modern_pesugihan_instan.md",
+      "title": "Panggang Nasib Anda Menuju Kesejahteraan Finansial",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.931860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_mikrotransaksi.md",
+      "title": "Roti Panggang Berbayar Per Gigitan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.932408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_minotaur.md",
+      "title": "Mesin Penghangat Tanduk Berkilau",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.932408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_minuman_kaleng.md",
+      "title": "Pemanas Logam dan Soda Berkarbonasi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.933486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_minyak_goreng.md",
+      "title": "Petaka Minyak Jelantah dan Oven Yang Terlalu Bersemangat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.933486+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_mixer_kue.md",
+      "title": "Peralatan Dapur Pembawa Petaka",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.934500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_monopoli.md",
+      "title": "Panggang Ambisi Rebut Kaveling",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.934500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_monumen.md",
+      "title": "Monumen Untuk Roti Panggang Yang Sedikit Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.934500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_museum.md",
+      "title": "Alat Pemanggang Roti dan Artefak Hari Kemarin",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.935513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Servis Sisik Di Tungku Super",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.936490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_nama_produk.md",
+      "title": "Alat Pemanggang Yang Mempertanyakan Segalanya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.936490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_neanderthal.md",
+      "title": "Glosarium Daging Panggang Prasejarah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.937493+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_night_market.md",
+      "title": "Kehangatan yang Dipertanyakan di Pasar Kaget",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.937493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_nitrogen_cair.md",
+      "title": "Mesin Panggang Pendingin Tercepat Sejagat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.938467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_nonton_maraton_(binge_watching).md",
+      "title": "Operasi Senja Abadi di Apartemen Lantai Lima",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.938467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_oli_mesin.md",
+      "title": "Sertifikasi Sintetis Santapan Sore",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.939517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_pameran_budaya.md",
+      "title": "Kompor Ajaib Pesta Adat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.939517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_panci_presto.md",
+      "title": "Alat Masak Pengubah Realitas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.940318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pandangan_alternatif.md",
+      "title": "Kotak Panas Pemikir Bebas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.940318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_panel_kontrol.md",
+      "title": "Mesin Panggang Penentu Takdir",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.941320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_papan_tulis.md",
+      "title": "Formula Panggang Setengah Matang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.941320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_partikel_subatomik.md",
+      "title": "Mesin Pemanggang Quark Profesional",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.942193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pasar_malam.md",
+      "title": "Perkara Alat Pemanggang Ajaib di Riuh Rendah Kerlip Cahaya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.942193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pasar_ternak.md",
+      "title": "Manual Oven Untuk Unggas Gelisah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.942193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_patung_manusia_salju.md",
+      "title": "Kehangatan Beku di Ambang Pintu",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.943520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Panggang Sempurna Harga Berapa",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.944136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pejabat_penting.md",
+      "title": "Insiden Vanila Geometris",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.944136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pelet_makanan_ternak.md",
+      "title": "Aroma Amburadul Pak Fickle",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.945139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Panggang Gembur Tanah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.945139+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_pemotong_kuku.md",
+      "title": "Kegemilangan Kuku dan Kehangatan Dapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.945139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_penanda_buku.md",
+      "title": "Mesin Pemanggang Literasi Termodinamika",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.946483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_penghapus_karet.md",
+      "title": "Operasi Penghilangan Jejak Kue Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.946483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_penghapus_papan_tulis.md",
+      "title": "Drama Panas Dingin Ruang Kolaborasi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.947631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_penyeberangan_jalan.md",
+      "title": "Perkara Pai Apel dan Peraturan Zebra Cross",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.947631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pepaya.md",
+      "title": "Anomali Ungu di Rak Pemanas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.948706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_percetakan.md",
+      "title": "Kisah Roti Panggang Berkode Rahasia",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.948706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_perhiasan_imitasi.md",
+      "title": "Panggang Berkilau Tanpa Jaminan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.949708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_permainan_bekel.md",
+      "title": "Perangkat Pemanggang Roti Dan Kegelisahan Sonik Minor",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.950282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_permainan_roguelike.md",
+      "title": "Petualangan Kuliner Sekali Jalan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.950282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_permainan_tebak_kata.md",
+      "title": "Teka-Teki Panggangan Kosakata",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.951284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_persediaan.md",
+      "title": "Perang Dingin Pemanas Makanan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.951284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Spektrum Rasa dari Pemanggang Ajaib",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.951284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_pintu_keluar.md",
+      "title": "Jalan Keluar Rasa Pai Apel",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.952683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pipa_rokok.md",
+      "title": "Perangkat Pemanggang Aroma Konfusius",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.952683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_plot_twist.md",
+      "title": "Mesin Pemanggang Roti Anti Sepi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.953688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pohon_sakura.md",
+      "title": "Keajaiban Roti Rasa Bunga",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.954448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pojok_terpencil_kota.md",
+      "title": "Mesin Pemanas Adonan Berperspektif Lain",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.954448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_pompa_vakum.md",
+      "title": "Mesin Pemanggang Roti Yang Sedikit Terlalu Antusias",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.955450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_popcorn.md",
+      "title": "Ledakan Mentega Di Luar Kendali",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.955450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_powerbank.md",
+      "title": "Mesin Hangat Berenergi Saku",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.956289+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_printer_dot_matrix.md",
+      "title": "Aroma Toner dan Adonan Mengembang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.956289+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "oven_(utk_makanan)_proposal_bisnis.md",
+      "title": "Strategi Pemanasan Global Skala Dapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.956289+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "oven_(utk_makanan)_pulau_terpencil.md",
+      "title": "Panggang Sampai Pulau",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.957691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_pusat_oleh-oleh_khas.md",
+      "title": "Pergolakan Panas di Gerai Kenangan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.957691+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_raja_midas.md",
+      "title": "Kilau Mematikan Roti Bakar",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.957691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_rak_buku.md",
+      "title": "Perdebatan Temperatur Tinggi Rak Penyimpanan Kata",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.959192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ramalan_bintang.md",
+      "title": "Petaka Termostat dan Takdir Zodiak",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.959588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_rapat_rutin.md",
+      "title": "Agenda Membara di Ruang Rapat Nomor Tujuh Setengah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.960402+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_rautan_pensil.md",
+      "title": "Algoritma Panggang Grafit",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.960402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_rice_cooker.md",
+      "title": "Perangkat Pemanggang Kehidupan Paripurna",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.961405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_roller_coaster.md",
+      "title": "Sensasi Panggang Setengah Matang di Tikungan Maut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.961405+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "oven_(utk_makanan)_rolling_pin_kayu.md",
+      "title": "Operasi Pemanggangan Roti Mahakarya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.961405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_ruang_istirahat.md",
+      "title": "Aparatus Termal Tingkat Lanjut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.962729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_rumah_kaca.md",
+      "title": "Warisan Termal Tante Mildred",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.962729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_rumput.md",
+      "title": "Epik Pemanggang dan Permadani Hijau",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.963732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_sabuk_pengaman.md",
+      "title": "Krustasea Panggang dan Regulasi Lalu Lintas",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.963732+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "oven_(utk_makanan)_sabun_cuci_tangan.md",
+      "title": "Mesin Penghangat Beraroma Citrus",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.963732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_saham.md",
+      "title": "Dividen di Dalam Adonan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.965232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_salon_kecantikan.md",
+      "title": "Eksperimen Termal Folikel Rambut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.965232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_saluran_got.md",
+      "title": "Aroma Perizinan Subterranean",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.966282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_saripati.md",
+      "title": "Mesin Penguras Jiwa Roti Tawar",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.966282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_scrabble.md",
+      "title": "Panggang Kata di Suhu Tiga Ratus",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.966282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_seafood.md",
+      "title": "Udang Panggang dan Paradox Termodinamika Dapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.967736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna Dan Dilema Roti Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.968432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_semir_sepatu.md",
+      "title": "Kilau Roti Gosong Di Pagi Hari",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.968432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_semprotan_serangga.md",
+      "title": "Panggang Atau Semprot",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.969434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kudeta Roti Panggang Di Apartemen Lantai Tujuh",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.969434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_serat_optik.md",
+      "title": "Ketika Roti Mengguncang Jaringan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.970311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_serbet_meja.md",
+      "title": "Oven Itu Mengincar Serbetku",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.970311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_serbuk_gergaji.md",
+      "title": "Proyek Roti Bakar Super Serbuk",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.970311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_seruling.md",
+      "title": "Melodi Pemanasan Global di Dapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.971740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_servis_online_berbayar.md",
+      "title": "Oven Otonom Oportunis Online",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.971740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_shower_gel.md",
+      "title": "Reaksi Kimia Dapur Pak Budi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.971740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Suhu Stabil dan Perburuan Sendok Garam",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.973178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_sinar_matahari.md",
+      "title": "Panggang Sempurna di Tiga Koma Empat Belas Detik",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.973178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_sisa_makanan.md",
+      "title": "Misteri Kudapan Kemarin Sore",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.974078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_sistem_gacha.md",
+      "title": "Revolusi Roti Keberuntungan Terakhir",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.974078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_sistem_operasi_komputer.md",
+      "title": "Resep Pembaruan Firmware Roti Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.975080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_sistem_penanggalan.md",
+      "title": "Alat Panggang Chronosinklastik",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.975080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_skuter.md",
+      "title": "Memanggang Waktu Di Atas Roda Dua",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.976196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_slow_cooking.md",
+      "title": "Mahakarya Kulinari Lintas Generasi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.976196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_sol_sepatu.md",
+      "title": "Panggangan Ajaib Beraroma Karet",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.977181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_sop_ayam.md",
+      "title": "Alat Pemanggang Roti Dengan Ambisi Berlebih",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.977181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_spesimen_yang_diawetkan.md",
+      "title": "Roti Firaun Panggang Sempurna",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.977181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_spons_cuci_piring.md",
+      "title": "Pertarungan Filamen Pembersih Terakhir",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.978617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Pemanggang Penambah Daya Juang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:10.978617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Lasagna Membutuhkan Logam Jepit",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.979620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_stasiun_kereta_api.md",
+      "title": "Peron Tujuh Setengah Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.981854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_stempel.md",
+      "title": "Perkara Alat Pemanggang dan Cap Resmi Kekaisaran Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.981854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_stiker_anak-anak.md",
+      "title": "Insiden Stiker Pembakar Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.982854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_stiker_di_medsos.md",
+      "title": "Operasi Panggang Stiker Senyum",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.982854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_stop_kontak_listrik.md",
+      "title": "Revolusi Roti Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.994811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_suara_pengumuman.md",
+      "title": "Hari Ketika Rendang Melawan Sistem",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.995840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_sumur_tua.md",
+      "title": "Keganjilan Pemanggang Roti dan Lubang Hidrologis",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.996555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_superfood.md",
+      "title": "Mesin Panggang Ajaib Pembuat Manusia Unggul",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.997139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_surat_jalan_logistik.md",
+      "title": "Odisey Oven Berkasus",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.997730+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "oven_(utk_makanan)_sushi_sashimi.md",
+      "title": "Perangkat Pemanggang Ikan Mentah",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.998495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_t-rex.md",
+      "title": "Resep Revolusioner Sang Penemu Roti",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.998495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_taksi.md",
+      "title": "Odisi Oven Kursi Belakang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.998495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tali_jemuran.md",
+      "title": "Revolusi Termal Gantung Perkotaan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:10.999842+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "oven_(utk_makanan)_tali_rafia.md",
+      "title": "Kudapan Terperangkap Simpul Plastik",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.001130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tali_tambang.md",
+      "title": "Roti Jiwa Dan Tarikan Nasib",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.001130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_taman_bermain.md",
+      "title": "Masalah Perangkat Pemanggang di Area Publik",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.002768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_taman_kota.md",
+      "title": "Konspirasi Krom di Tengah Kembang Sepatu",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.002768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_taman_safari.md",
+      "title": "Resep Rahasia di Kandang Terbuka",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.004071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tanda_seru.md",
+      "title": "Perangkat Panggang Penuh Pekik",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.004071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tanda_tanya.md",
+      "title": "Mesin Pemanggang Yang Bertanya Tanya",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.005073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tanggal_merah_di_kalender.md",
+      "title": "Mesin Panggang Pembuat Libur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.005073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_taplak_meja.md",
+      "title": "Perangkat Pemanggang Perseteruan Abadi",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.006125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_teknik_sampling.md",
+      "title": "Panggang Rasa Sebelum Terlambat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.006851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_teko_minuman.md",
+      "title": "Operasi Termal Tingkat Lanjut",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.007606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_telenan_(alas_memotong).md",
+      "title": "Alat Masak Pembawa Bencana Skala RT",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.007606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_telepon_umum_jadul.md",
+      "title": "Protokol Panas Telepon Koin",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.007606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_teleskop.md",
+      "title": "Konstelasi Roti Jahe",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.008736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_telur_(hasil_unggas_piaraan).md",
+      "title": "Telur Biru Langit Dan Bencana Roti Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.008736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tenaga_surya.md",
+      "title": "Matahari Panggang Raksasa",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.010018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tepung_tapioka.md",
+      "title": "Mesin Roti Pengharmonisasi Semesta",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.010018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tepung_terigu.md",
+      "title": "Ritus Pembakaran Roti Suci",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.011305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_termometer.md",
+      "title": "Temperatur Tepat Roti Hangus",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.011305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tikar_anyaman.md",
+      "title": "Revolusi Termal Berbasis Serat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.012329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_tiket_konser.md",
+      "title": "Konduktor Kalori Konser",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.012329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_timbangan_badan.md",
+      "title": "Persekongkolan Panas dan Berat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.013332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_tirai_jendela.md",
+      "title": "Tragedi Panas Dingin Gorden dan Roti Bantat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.013946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tisu_toilet.md",
+      "title": "Riwayat Mesin Pemanggang dan Gulungan Tak Berujung",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.013946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_topi_fedora.md",
+      "title": "Mesin Memori Berbalut Baja Nirkarat",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.014978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_topi_timah.md",
+      "title": "Konspirasi Roti Bakar Setengah Matang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.014978+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_tornado.md",
+      "title": "Perihal Roti Panggang dan Angin Ribut Lokal",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.016003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_travel_murah.md",
+      "title": "Manual Perjalanan Roti Gosong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.016003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tupai.md",
+      "title": "Perang Dapur Melawan Kegeraman Berbulu",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.017037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_tutup_botol.md",
+      "title": "Aparatus Pemanas Berhias Tutup",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.017037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_uang_mainan.md",
+      "title": "Mesin Panggang Filantropis Gadungan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.018165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ubin_lantai.md",
+      "title": "Konspirasi Keramik Dapur",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.018165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_ukuran_spasi.md",
+      "title": "Pedoman Panggang Paragraf Perangkat Pemanggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.019166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_ulat_bulu.md",
+      "title": "Oven Pencetak Kepompong",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.019166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "oven_(utk_makanan)_video_VHS.md",
+      "title": "Konspirasi Pemanggang Roti Terakhir",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.019166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_visual_novel.md",
+      "title": "Resep Rahasia Akhir Cerita",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.020577+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_voucher_belanja.md",
+      "title": "Mesin Pemanggang Keberuntungan Beraroma Kekecewaan",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.020577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_wahana_rumah_hantu.md",
+      "title": "Manual Memanggang Dalam Kengerian",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.021579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "oven_(utk_makanan)_wajan_penggorengan.md",
+      "title": "Balada Besi Panas dan Harapan Setengah Matang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.022051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_waterpark.md",
+      "title": "Kepanasan Kolam Renang Panggang",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.022051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "oven_(utk_makanan)_writer_s_block.md",
+      "title": "Resep Rahasia Kebuntuan Menulis",
+      "path": "gemini/benda/208 Oven/oven_(utk_makanan)_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.023097+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 419,
+  "readingTimeMinutes": 2104,
+  "totalFileCount": 419,
+  "totalReadingTimeMinutes": 2104,
+  "lastUpdated": "2025-05-09T03:35:04.602607+00:00"
+}

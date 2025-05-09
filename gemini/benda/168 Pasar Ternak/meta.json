@@ -1,0 +1,1237 @@
+{
+  "name": "168 Pasar Ternak",
+  "path": "gemini/benda/168 Pasar Ternak",
+  "files": [
+    {
+      "name": "pasar_ternak_Mesin_Babbage.md",
+      "title": "Kalkulator Sapi dan Konspirasi Kubis",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.724017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_abakus_sempoa.md",
+      "title": "Kalkulasi Hewani Paling Presisi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.724017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_air_putih.md",
+      "title": "Riwayat Cairan Bening di Antara Teriakan Mbek",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.725019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_alat_dapur.md",
+      "title": "Hari Inspeksi Perut Bumi di Pasar Kambing",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.726019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_alat_kantor.md",
+      "title": "Kegemparan Stapler di Kandang Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.726019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_alat_medis.md",
+      "title": "Sapi Juga Butuh Stetoskopi Emas",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.727019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_alat_olahraga.md",
+      "title": "Aroma Amonia Bertemu Aroma Ambisi Atletis",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.727019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_alat_pel.md",
+      "title": "Kegemparan Higienis di Palagan Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.728018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_alat_peraga.md",
+      "title": "Transaksi Ganjil Sapi Kardus",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.728018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_alat_rumah_tangga.md",
+      "title": "Lelang Panci Di Padang Penggembalaan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.728018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_alat_sekolah.md",
+      "title": "Agenda Akademik Seekor Kambing",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.729018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_animatronik.md",
+      "title": "Sapi Mekanis Berbahasa Asing",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.729018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_aromaterapi.md",
+      "title": "Revolusi Wangi di Kandang Pak Sugeng",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.730018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_atap_genteng.md",
+      "title": "Revolusi Atap di Kandang Komunal",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.730018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_babi_hutan.md",
+      "title": "Hewan Itu Lebih Beradab Sepertinya",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.731020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_baca_pidato.md",
+      "title": "Sapiens Berorasi di Kandang Komunal",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.731020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_bahasa_buatan.md",
+      "title": "Logika Linguistik Lapak Liar",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.732019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_bahasa_non-verbal.md",
+      "title": "Diplomasi Kedipan Mata di Arena Hewani",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.733019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_bambu.md",
+      "title": "Regulasi Bambu dan Dilema Sapi Kliwonan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.733019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_bantal_leher.md",
+      "title": "Transaksi Ganjil di Pusat Perdagangan Hewan Empat Kaki",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.734058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_barang_sekali_pakai.md",
+      "title": "Hewan Lenyap Pasar Senen",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.734058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_batu_karang.md",
+      "title": "Manual Pemeliharaan Batu",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.735058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_batu_permata.md",
+      "title": "Sapi Berkilau dan Keruwetan Pasar Hewan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.735058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_bilangan_tak_berhingga.md",
+      "title": "Gejolak Angka di Kandang Domba",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.736057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_bis_kota.md",
+      "title": "Manual Transportasi Unggas Perkotaan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.736057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_bola_kristal.md",
+      "title": "Ramalan Sapi Hari Selasa",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.737058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_bonsai.md",
+      "title": "Pohon Kerdil Diantara Raksasa Merumput",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.737058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_buah_apukat.md",
+      "title": "Kegemparan Alpukat di Kandang Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.738058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_buku_bergambar.md",
+      "title": "Pasar Ternak yang Lebih Ilustratif dari Biasanya",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.738058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_buku_mewarnai.md",
+      "title": "Warna Warni Nasib Di Pasar Ternak",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.739058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_buku_tulis.md",
+      "title": "Insiden Buku Tulis di Pasar Hewan Paling Tertib Sedunia",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.739058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_bumper_cars.md",
+      "title": "Senggolan Sapi di Lintasan Nasib",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.740058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_bunga_bangkai.md",
+      "title": "Aroma Pasar Ternak Aroma Keberuntungan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.741059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_bunga_matahari.md",
+      "title": "Ketika Bunga Matahari Menginvasi Lapak Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.741059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_bungkus_dari_daun_pisang.md",
+      "title": "Manual Operasional Daun Pisang",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.742059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_burung_dodo.md",
+      "title": "Unggas Gemuk Yang Lupa Terbang",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.742059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_capybara.md",
+      "title": "Manual Resmi Menggembalakan Ketenangan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.743059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_cat_air.md",
+      "title": "Sapi Abu dan Misteri Palet Basah",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.743059+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pasar_ternak_caviar.md",
+      "title": "Telur Ikan dan Nasib Sapi di Pasar Legok Jengkol",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.744060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_cawan_mangkok.md",
+      "title": "Kegemparan Mangkuk di Kandang Keempat",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.744060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_celengan.md",
+      "title": "Ketika Dinosaurus Mengguncang Bursa Ternak",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.745060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_cumi-cumi.md",
+      "title": "Kegaduhan Tentakel di Kandang Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.745060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_daerah_kutub.md",
+      "title": "Es Balok Hewani Dagangan Aneh",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.746061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_dasar_palung_mariana.md",
+      "title": "Lelang Fauna Laut Dalam Edisi Pasar Kliwon",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.746061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_daun_kering.md",
+      "title": "Keributan Krispi di Kandang Kambing",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.747060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_debu.md",
+      "title": "Sapi Terbang di Lautan Partikel",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.747060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_deja_vu.md",
+      "title": "Riwayat Berulang di Pusat Perdagangan Ruminansia",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.748060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_dendeng.md",
+      "title": "Hikayat Kambing Keroncong dan Dendeng Aroma Pagi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.748060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_dispenser.md",
+      "title": "Cairan Aneh Pasar Selasa",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.749061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_dodecahedron.md",
+      "title": "Geometri Ganjil di Pusat Perdagangan Hewani",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.749061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_efek_placebo.md",
+      "title": "Keajaiban Cair di Kandang Keyakinan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.750061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_ekspresi_wajah.md",
+      "title": "Sapi Yang Mencibir Kehidupan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.750061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_fotokopi.md",
+      "title": "Sapi Salinan atau Kekacauan Karbon Rangkap Tiga",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.751061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_ganggang.md",
+      "title": "Revolusi Rumput Laut Wonokitri",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.751061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_garansi.md",
+      "title": "Manual Klaim untuk Mamalia Mengunyah",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.752061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_gergaji.md",
+      "title": "Operasi Evakuasi Darurat Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.752061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_gulai_kambing.md",
+      "title": "Domba Spekulatif dan Resep yang Meragukan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.753063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_gurita.md",
+      "title": "Cephalopoda Di Kandang Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.753063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_hadiah_promo.md",
+      "title": "Kupon Diskon Di Bawah Ekor Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.754062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_halloween.md",
+      "title": "Horor Hewani Hari Rabu Legi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.754062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_higienitas.md",
+      "title": "Sapi Suci Sanitasi Sempurna",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.755062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_ilalang_(alang-alang).md",
+      "title": "Transaksi Fauna Aroma Fermentasi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.755062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_jaket.md",
+      "title": "Transaksi Fauna Yang Cukup Membingungkan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.756062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_jam_saku.md",
+      "title": "Konspirasi Kronometer di Pasar Hewan Kliwon",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.756062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_jamur.md",
+      "title": "Sapi Hipnotis dan Sup Jamur Universal",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.757064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_jamur_truffle.md",
+      "title": "Aroma Uang Di Antara Jerami Basah",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.757064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_jaring_laba-laba.md",
+      "title": "Hari Pasar Paling Lengket Sedunia",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.758062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_jebakan_perangkap.md",
+      "title": "Lapangan Transaksi Fauna Regional Ketujuh",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.758062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_jimat_keberuntungan.md",
+      "title": "Jimat Kentang dan Kekacauan Lelang Elektronik",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.759063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kaca_pembesar.md",
+      "title": "Kegemparan Inspeksi Mikroskopis Sapi Unggul",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.759063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kain_sutra.md",
+      "title": "Hewan Paling Modis Se-Kabupaten",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.760125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kaktus.md",
+      "title": "Hewan Peliharaan Itu Sebaiknya Tidak Berduri",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.760125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kalender_meja.md",
+      "title": "Hari Penjadwalan Hewani Terbesar",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.761129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kamera_film.md",
+      "title": "Sinfoni Ayam Jago Dan Deru Proyektor Tua",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.761129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kamera_pinhole.md",
+      "title": "Optika Kardus di Kerajaan Ruminansia",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.762128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kamera_polaroid.md",
+      "title": "Pangeran Kegelapan dan Mesin Waktu Sekali Pakai",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.763129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kapsul_obat.md",
+      "title": "Kapsul Biru Kecil di Padang Rumput Administrasi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.764129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kapur.md",
+      "title": "Riwayat Kapur Pemberontak Pasar Ternak",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.764129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kari_ayam.md",
+      "title": "Unggas Unggul Urusan Ulam",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.765130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_karnaval.md",
+      "title": "Riwayat Aneh Ayam dan Roda Gila",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.765130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kayu_bakar.md",
+      "title": "Perihal Kambing Bisu dan Api Unggun Metafisik",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.766131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_kebun_buah.md",
+      "title": "Kegemparan Apel Berbulu di Pasar Kambing",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.766131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kedelai.md",
+      "title": "Pertarungan Filosofis Biji dan Empat Kaki",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.767130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kembang_api.md",
+      "title": "Komedi Kosmik Kambing Kembang Api",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.767130+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_kemenyan.md",
+      "title": "Aroma Hoki di Pasar Hewan Antah Berantah",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.768130+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_kepunahan_dinosaurus.md",
+      "title": "Pertukaran Spesies di Jumat Kliwon",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.768130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_kerang_mutiara.md",
+      "title": "Riwayat Kerang di Kandang Kambing",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.769130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_keyboard_komputer.md",
+      "title": "Ketika Kambing Mengetik Kode Rahasia",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.769130+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_kolam_hias.md",
+      "title": "Balada Ikan Mas dan Kekacauan Pasar Hewan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.769130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kolam_renang.md",
+      "title": "Ketika Kerbau Merindukan Klorin",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.770131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kolong_tempat_tidur.md",
+      "title": "Operasi Senyap di Kandang Ranjang",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.771131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_komik_jepang_(manga).md",
+      "title": "Kambing Kosmik dan Aroma Yang Hilang",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.771131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_kompor.md",
+      "title": "Perihal Kambing Pingsan dan Kompor Keramat",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.772131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_koper.md",
+      "title": "Transaksi Empat Kaki dan Satu Pegangan Kulit",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.772131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kotak_kardus.md",
+      "title": "Seekor Kardus di Tengah Keributan Ternak",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.773131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_kristal_salju.md",
+      "title": "Transaksi Dingin di Ekuator Hewani",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.773131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kuburan_kapal.md",
+      "title": "Domba Mengembik Tentang Besi Tua",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.774131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kunci_inggris.md",
+      "title": "Kunci Kebijaksanaan Unggas Pasar Minggu",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.774131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kupu-kupu.md",
+      "title": "Invasi Warna Warni di Pasar Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.775131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_kursi_beroda.md",
+      "title": "Kegaduhan Empat Kaki dan Empat Roda",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.775131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_kursi_goyang.md",
+      "title": "Riuh Rendah Kursi Pusaka di Kandang Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.776134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_labirin.md",
+      "title": "Bingung Arah di Arena Aroma Amis",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.776134+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pasar_ternak_lagu_pengantar_tidur.md",
+      "title": "Melodi Maut di Pasar Hewan Candra Kirana",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.777132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_lampion.md",
+      "title": "Gemerlap Ganjil di Pusat Perdagangan Hewani",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.777132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_layang-layang.md",
+      "title": "Hari Ketika Langit Penuh Kambing",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.778133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_lumpur.md",
+      "title": "Manual Bertahan Hidup di Ekosistem Becek",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.778133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_mahkota.md",
+      "title": "Kemilau Diantara Embikan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.779133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_mahluk_mitologi.md",
+      "title": "Manual Klasifikasi Fauna Pasar Pagi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.779133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_makanan_manis.md",
+      "title": "Opera Sabun Hewani Beraroma Karamel",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.780133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_makanan_mentah.md",
+      "title": "Riwayat Pasar Hewan dan Santapan Purba",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.780133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_marmer.md",
+      "title": "Bongkahan Elegan Di Tengah Aroma Kompos",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.781133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_medali.md",
+      "title": "Fauna Fauna Fana dan Fetish Regulasi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.781133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_meja_bundar_ksatria.md",
+      "title": "Perkara Naga Traktor dan Meja Bundar Karung Goni",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.782133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_mercusuar.md",
+      "title": "Sinyal Sapi dan Suar Penjaga Pantai",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.782133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_meriam.md",
+      "title": "Festival Panen Ternak dengan Ledakan Tambahan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.783171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_mesin_tik.md",
+      "title": "Birokrasi Berkokok Di Pagi Buta",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.783171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_mesin_uap.md",
+      "title": "Pasar Ternak dan Logika Mesin Berasap",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.784175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_meteor_jatuh.md",
+      "title": "Hari Ketika Langit Sedikit Runtuh di Cilembu",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.784175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_minyak_goreng.md",
+      "title": "Riwayat Licin Pasar Hewan Cemplon",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.785175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_monumen.md",
+      "title": "Riwayat Patung Sapi dan Pasar Rabu Abu",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.785175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_nail_art.md",
+      "title": "Pertemuan Kuku di Kandang Berlumpur",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.786175+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_oksigen.md",
+      "title": "Ketika Sapi Mencuri Angin Kita",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.786175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_oven_(utk_makanan).md",
+      "title": "Aroma Ambisi di Antara Amukan Amonia",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.787175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_pabrik.md",
+      "title": "Megah Jaya dan Misteri Permen Karet Domba",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.787175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_panel_kontrol.md",
+      "title": "Manual Operasi Embek",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.788177+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_papan_tulis.md",
+      "title": "Saga Kapur di Kandang Komunal",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.788177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_paradoks.md",
+      "title": "Pertarungan Sengit Melawan Logika di Pasar Ternak",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.789177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_partikel_subatomik.md",
+      "title": "Sapi Kuantum Pak Bejo",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.789177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_pasar_malam.md",
+      "title": "Ketika Ayam Berpesta Dan Kambing Bercahaya",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.790177+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_pasir_hisap.md",
+      "title": "Manual Bertahan Hidup di Tanah Bergetah",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.791176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_payung.md",
+      "title": "Di Pasar Ternak Payung Bukan Lagi Aksesori Opsional",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.791176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_penimbunan_(hoarding_disorder).md",
+      "title": "Fauna Berlebih di Bilik Sempit",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.791176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_pepaya.md",
+      "title": "Kegemparan Pepaya Di Pasar Hewan Juminten",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.792176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_persediaan.md",
+      "title": "Misteri Hilangnya Hewan Kurban Jelang Idul Qurban",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.792176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_piala_kemenangan.md",
+      "title": "Sapi Juara Berkilau Atau Semacamnya",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.793177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_pintu_keluar.md",
+      "title": "Manual Melarikan Diri Hewani",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.793177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_piramid.md",
+      "title": "Geometri Gembala di Pasar Tiga Sudut",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.794177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_pohon_sakura.md",
+      "title": "Mekarnya Aroma Amis di Bawah Kelopak Merah Jambu",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.795177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_printer_dot_matrix.md",
+      "title": "Riwayat Cetak Seekor Kambing Keras Kepala",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.796177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_prosotan.md",
+      "title": "Turbulensi Agraris di Lereng Kebahagiaan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.796177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_rautan_pensil.md",
+      "title": "Transaksi Tanduk dan Presisi Serutan Kayu",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.797178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_roda_keberuntungan.md",
+      "title": "Kambing Berputar dan Harapan yang Menguap",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.797178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_rumput.md",
+      "title": "Fenomena Foliar di Pusat Fauna",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.797178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_sabuk_pengaman.md",
+      "title": "Manuver Sabuk Empat Kaki",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.798339+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_saluran_got.md",
+      "title": "Audit Aroma Tak Terduga",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.798339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_saripati.md",
+      "title": "Kegemparan Cairan Sapi Perajut",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.799338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_scrabble.md",
+      "title": "Leksikon Lapangan Lembu",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.799338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_seledri.md",
+      "title": "Konspirasi Batang Hijau di Tengah Sapi Melenguh",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.800339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_semir_sepatu.md",
+      "title": "Kilau Kuku Kosmik Pak Broto",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.800339+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_serbet_meja.md",
+      "title": "Insiden Serbet di Arena Lelang Sapi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.801339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_serbuk_gergaji.md",
+      "title": "Logika Serbuk di Antara Mooh dan Mbek",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.801339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_seruling.md",
+      "title": "Sonata Seekor Sapi di Pasar Selasa",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.802339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_singgasana.md",
+      "title": "Tahta Aroma Kambing Fermentasi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.803341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_sisa_makanan.md",
+      "title": "Riwayat Gizi Di Pusat Dagang Fauna",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.803341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_skuter.md",
+      "title": "Riuh Rendah Roda Dua di Kandang Empat Kaki",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.804340+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_sop_ayam.md",
+      "title": "Ayam Memang Bukan Makhluk Biasa",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.804340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_stiker_anak-anak.md",
+      "title": "Sapi Melenguh Stiker Bersinar",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.805340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_sumur_tua.md",
+      "title": "Manual Praktis Menjual Mamalia di Dekat Lubang Bergaung",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.805340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_sushi_sashimi.md",
+      "title": "Aroma Amis di Tengah Amukan Ambing",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.806340+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_tali_tambang.md",
+      "title": "Nasib Seekor Tambang Di Antara Kumpulan Daging Berjalan",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.806340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_taman_bermain.md",
+      "title": "Petualangan Ambiguitas Agro-Rekreasi Barnaby",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.807340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_taman_kota.md",
+      "title": "Ketika Hewan Ternak Piknik Ke Taman",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.807340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_tanda_seru.md",
+      "title": "Manual Prosedur Perkambingan Tanda Baca",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.808341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_tanda_tanya.md",
+      "title": "Keributan Hewani Akibat Tipografi Ceroboh",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.808341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_teleskop.md",
+      "title": "Ketika Sapi Menatap Bintang Jatuh",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.809342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_tenaga_surya.md",
+      "title": "Hari Ketika Kambing Menyelamatkan Peradaban Surya",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.809342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_termos.md",
+      "title": "Kegemparan Termodinamika di Kandang Komunal",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.810341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_terumbu_karang.md",
+      "title": "Kisah Fauna Darat Dan Laut Yang Agak Lembek",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.810341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_timbangan_badan.md",
+      "title": "Skandal Bobot Kambing Sumber Rejeki",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.811342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_topi_timah.md",
+      "title": "Konspirasi Aluminium Foil di Kandang Ayam",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.811342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_tornado.md",
+      "title": "Kepanikan Udara di Pasar Ngasemrejo",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.812341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_tutup_botol.md",
+      "title": "Balada Hewani Penutup Minuman",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.812341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pasar_ternak_ubin_lantai.md",
+      "title": "Lelang Kotoran di Lantai Keramik Galaksi",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.813342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pasar_ternak_ukuran_spasi.md",
+      "title": "Huruf Kapital Bisa Mengubah Takdir Seekor Lembu",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.813342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pasar_ternak_zat_besi.md",
+      "title": "Hewan Dengan Kadar Besi Terbaik Se-Kabupaten",
+      "path": "gemini/benda/168 Pasar Ternak/pasar_ternak_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.814342+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 175,
+  "readingTimeMinutes": 894,
+  "totalFileCount": 175,
+  "totalReadingTimeMinutes": 894,
+  "lastUpdated": "2025-05-09T03:34:19.354567+00:00"
+}

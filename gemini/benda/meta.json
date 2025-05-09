@@ -1,0 +1,4317 @@
+{
+  "name": "benda",
+  "path": "gemini/benda",
+  "files": [],
+  "folders": [
+    {
+      "name": "000 Bahasa Buatan",
+      "path": "gemini/benda/000 Bahasa Buatan",
+      "metadataPath": "gemini/benda/000 Bahasa Buatan/meta.json",
+      "totalFileCount": 921,
+      "totalReadingTimeMinutes": 6720
+    },
+    {
+      "name": "001 Sop Ayam",
+      "path": "gemini/benda/001 Sop Ayam",
+      "metadataPath": "gemini/benda/001 Sop Ayam/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6774
+    },
+    {
+      "name": "002 Kari Ayam",
+      "path": "gemini/benda/002 Kari Ayam",
+      "metadataPath": "gemini/benda/002 Kari Ayam/meta.json",
+      "totalFileCount": 933,
+      "totalReadingTimeMinutes": 6743
+    },
+    {
+      "name": "003 Gulai Kambing",
+      "path": "gemini/benda/003 Gulai Kambing",
+      "metadataPath": "gemini/benda/003 Gulai Kambing/meta.json",
+      "totalFileCount": 927,
+      "totalReadingTimeMinutes": 6823
+    },
+    {
+      "name": "004 Alat Peraga",
+      "path": "gemini/benda/004 Alat Peraga",
+      "metadataPath": "gemini/benda/004 Alat Peraga/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 6834
+    },
+    {
+      "name": "005 Cat Air",
+      "path": "gemini/benda/005 Cat Air",
+      "metadataPath": "gemini/benda/005 Cat Air/meta.json",
+      "totalFileCount": 948,
+      "totalReadingTimeMinutes": 7185
+    },
+    {
+      "name": "006 Papan Tulis",
+      "path": "gemini/benda/006 Papan Tulis",
+      "metadataPath": "gemini/benda/006 Papan Tulis/meta.json",
+      "totalFileCount": 957,
+      "totalReadingTimeMinutes": 6987
+    },
+    {
+      "name": "007 Kapur",
+      "path": "gemini/benda/007 Kapur",
+      "metadataPath": "gemini/benda/007 Kapur/meta.json",
+      "totalFileCount": 928,
+      "totalReadingTimeMinutes": 7005
+    },
+    {
+      "name": "008 Zat Besi",
+      "path": "gemini/benda/008 Zat Besi",
+      "metadataPath": "gemini/benda/008 Zat Besi/meta.json",
+      "totalFileCount": 920,
+      "totalReadingTimeMinutes": 6920
+    },
+    {
+      "name": "009 Semir Sepatu",
+      "path": "gemini/benda/009 Semir Sepatu",
+      "metadataPath": "gemini/benda/009 Semir Sepatu/meta.json",
+      "totalFileCount": 490,
+      "totalReadingTimeMinutes": 2788
+    },
+    {
+      "name": "010 Babi Hutan",
+      "path": "gemini/benda/010 Babi Hutan",
+      "metadataPath": "gemini/benda/010 Babi Hutan/meta.json",
+      "totalFileCount": 401,
+      "totalReadingTimeMinutes": 2047
+    },
+    {
+      "name": "011 Berburu",
+      "path": "gemini/benda/011 Berburu",
+      "metadataPath": "gemini/benda/011 Berburu/meta.json",
+      "totalFileCount": 928,
+      "totalReadingTimeMinutes": 6800
+    },
+    {
+      "name": "012 Perangkap",
+      "path": "gemini/benda/012 Perangkap",
+      "metadataPath": "gemini/benda/012 Perangkap/meta.json",
+      "totalFileCount": 921,
+      "totalReadingTimeMinutes": 6786
+    },
+    {
+      "name": "013 Pergerakan Saham",
+      "path": "gemini/benda/013 Pergerakan Saham",
+      "metadataPath": "gemini/benda/013 Pergerakan Saham/meta.json",
+      "totalFileCount": 916,
+      "totalReadingTimeMinutes": 6596
+    },
+    {
+      "name": "014 Kebun Buah",
+      "path": "gemini/benda/014 Kebun Buah",
+      "metadataPath": "gemini/benda/014 Kebun Buah/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6908
+    },
+    {
+      "name": "015 Layang-layang",
+      "path": "gemini/benda/015 Layang-layang",
+      "metadataPath": "gemini/benda/015 Layang-layang/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 6854
+    },
+    {
+      "name": "016 Mesin Jet",
+      "path": "gemini/benda/016 Mesin Jet",
+      "metadataPath": "gemini/benda/016 Mesin Jet/meta.json",
+      "totalFileCount": 926,
+      "totalReadingTimeMinutes": 6808
+    },
+    {
+      "name": "017 Mesin Uap",
+      "path": "gemini/benda/017 Mesin Uap",
+      "metadataPath": "gemini/benda/017 Mesin Uap/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 7100
+    },
+    {
+      "name": "018 Pabrik",
+      "path": "gemini/benda/018 Pabrik",
+      "metadataPath": "gemini/benda/018 Pabrik/meta.json",
+      "totalFileCount": 923,
+      "totalReadingTimeMinutes": 6923
+    },
+    {
+      "name": "019 Higienitas",
+      "path": "gemini/benda/019 Higienitas",
+      "metadataPath": "gemini/benda/019 Higienitas/meta.json",
+      "totalFileCount": 559,
+      "totalReadingTimeMinutes": 3580
+    },
+    {
+      "name": "020 Persediaan",
+      "path": "gemini/benda/020 Persediaan",
+      "metadataPath": "gemini/benda/020 Persediaan/meta.json",
+      "totalFileCount": 397,
+      "totalReadingTimeMinutes": 2045
+    },
+    {
+      "name": "021 Penimbunan",
+      "path": "gemini/benda/021 Penimbunan",
+      "metadataPath": "gemini/benda/021 Penimbunan/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 6745
+    },
+    {
+      "name": "022 Topi Timah",
+      "path": "gemini/benda/022 Topi Timah",
+      "metadataPath": "gemini/benda/022 Topi Timah/meta.json",
+      "totalFileCount": 957,
+      "totalReadingTimeMinutes": 6830
+    },
+    {
+      "name": "023 Karnaval",
+      "path": "gemini/benda/023 Karnaval",
+      "metadataPath": "gemini/benda/023 Karnaval/meta.json",
+      "totalFileCount": 961,
+      "totalReadingTimeMinutes": 7032
+    },
+    {
+      "name": "024 Kapsul Obat",
+      "path": "gemini/benda/024 Kapsul Obat",
+      "metadataPath": "gemini/benda/024 Kapsul Obat/meta.json",
+      "totalFileCount": 431,
+      "totalReadingTimeMinutes": 2198
+    },
+    {
+      "name": "025 Ilalang",
+      "path": "gemini/benda/025 Ilalang",
+      "metadataPath": "gemini/benda/025 Ilalang/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6871
+    },
+    {
+      "name": "026 Rumput",
+      "path": "gemini/benda/026 Rumput",
+      "metadataPath": "gemini/benda/026 Rumput/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 6808
+    },
+    {
+      "name": "027 Minyak Goreng",
+      "path": "gemini/benda/027 Minyak Goreng",
+      "metadataPath": "gemini/benda/027 Minyak Goreng/meta.json",
+      "totalFileCount": 912,
+      "totalReadingTimeMinutes": 6897
+    },
+    {
+      "name": "028 Makanan Manis",
+      "path": "gemini/benda/028 Makanan Manis",
+      "metadataPath": "gemini/benda/028 Makanan Manis/meta.json",
+      "totalFileCount": 925,
+      "totalReadingTimeMinutes": 7221
+    },
+    {
+      "name": "029 Sushi dan Sashimi",
+      "path": "gemini/benda/029 Sushi dan Sashimi",
+      "metadataPath": "gemini/benda/029 Sushi dan Sashimi/meta.json",
+      "totalFileCount": 388,
+      "totalReadingTimeMinutes": 1987
+    },
+    {
+      "name": "030 Dispenser Air",
+      "path": "gemini/benda/030 Dispenser Air",
+      "metadataPath": "gemini/benda/030 Dispenser Air/meta.json",
+      "totalFileCount": 422,
+      "totalReadingTimeMinutes": 2137
+    },
+    {
+      "name": "031 Koper",
+      "path": "gemini/benda/031 Koper",
+      "metadataPath": "gemini/benda/031 Koper/meta.json",
+      "totalFileCount": 960,
+      "totalReadingTimeMinutes": 7064
+    },
+    {
+      "name": "032 Skuter",
+      "path": "gemini/benda/032 Skuter",
+      "metadataPath": "gemini/benda/032 Skuter/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 7012
+    },
+    {
+      "name": "033 Amuba",
+      "path": "gemini/benda/033 Amuba",
+      "metadataPath": "gemini/benda/033 Amuba/meta.json",
+      "totalFileCount": 940,
+      "totalReadingTimeMinutes": 6656
+    },
+    {
+      "name": "034 Daerah Kutub",
+      "path": "gemini/benda/034 Daerah Kutub",
+      "metadataPath": "gemini/benda/034 Daerah Kutub/meta.json",
+      "totalFileCount": 952,
+      "totalReadingTimeMinutes": 7155
+    },
+    {
+      "name": "035 Dasar Palung Mariana",
+      "path": "gemini/benda/035 Dasar Palung Mariana",
+      "metadataPath": "gemini/benda/035 Dasar Palung Mariana/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 6814
+    },
+    {
+      "name": "036 Teleskop",
+      "path": "gemini/benda/036 Teleskop",
+      "metadataPath": "gemini/benda/036 Teleskop/meta.json",
+      "totalFileCount": 949,
+      "totalReadingTimeMinutes": 6692
+    },
+    {
+      "name": "037 Marmer",
+      "path": "gemini/benda/037 Marmer",
+      "metadataPath": "gemini/benda/037 Marmer/meta.json",
+      "totalFileCount": 927,
+      "totalReadingTimeMinutes": 7071
+    },
+    {
+      "name": "038 Bola Kristal",
+      "path": "gemini/benda/038 Bola Kristal",
+      "metadataPath": "gemini/benda/038 Bola Kristal/meta.json",
+      "totalFileCount": 856,
+      "totalReadingTimeMinutes": 6004
+    },
+    {
+      "name": "039 Cosplay",
+      "path": "gemini/benda/039 Cosplay",
+      "metadataPath": "gemini/benda/039 Cosplay/meta.json",
+      "totalFileCount": 408,
+      "totalReadingTimeMinutes": 2105
+    },
+    {
+      "name": "040 Saluran Got",
+      "path": "gemini/benda/040 Saluran Got",
+      "metadataPath": "gemini/benda/040 Saluran Got/meta.json",
+      "totalFileCount": 406,
+      "totalReadingTimeMinutes": 2106
+    },
+    {
+      "name": "041 Sempoa",
+      "path": "gemini/benda/041 Sempoa",
+      "metadataPath": "gemini/benda/041 Sempoa/meta.json",
+      "totalFileCount": 948,
+      "totalReadingTimeMinutes": 7060
+    },
+    {
+      "name": "042 Scrabble",
+      "path": "gemini/benda/042 Scrabble",
+      "metadataPath": "gemini/benda/042 Scrabble/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6895
+    },
+    {
+      "name": "043 Dadu",
+      "path": "gemini/benda/043 Dadu",
+      "metadataPath": "gemini/benda/043 Dadu/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 7095
+    },
+    {
+      "name": "044 Mesin Tik",
+      "path": "gemini/benda/044 Mesin Tik",
+      "metadataPath": "gemini/benda/044 Mesin Tik/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 7029
+    },
+    {
+      "name": "045 Mesin Babbage",
+      "path": "gemini/benda/045 Mesin Babbage",
+      "metadataPath": "gemini/benda/045 Mesin Babbage/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6691
+    },
+    {
+      "name": "046 Animatronik",
+      "path": "gemini/benda/046 Animatronik",
+      "metadataPath": "gemini/benda/046 Animatronik/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 6849
+    },
+    {
+      "name": "047 Gurita",
+      "path": "gemini/benda/047 Gurita",
+      "metadataPath": "gemini/benda/047 Gurita/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 7014
+    },
+    {
+      "name": "048 Cumi-cumi",
+      "path": "gemini/benda/048 Cumi-cumi",
+      "metadataPath": "gemini/benda/048 Cumi-cumi/meta.json",
+      "totalFileCount": 626,
+      "totalReadingTimeMinutes": 4299
+    },
+    {
+      "name": "049 Kelinci",
+      "path": "gemini/benda/049 Kelinci",
+      "metadataPath": "gemini/benda/049 Kelinci/meta.json",
+      "totalFileCount": 417,
+      "totalReadingTimeMinutes": 2117
+    },
+    {
+      "name": "050 Kuda Nil",
+      "path": "gemini/benda/050 Kuda Nil",
+      "metadataPath": "gemini/benda/050 Kuda Nil/meta.json",
+      "totalFileCount": 392,
+      "totalReadingTimeMinutes": 2022
+    },
+    {
+      "name": "051 Kedelai",
+      "path": "gemini/benda/051 Kedelai",
+      "metadataPath": "gemini/benda/051 Kedelai/meta.json",
+      "totalFileCount": 940,
+      "totalReadingTimeMinutes": 7096
+    },
+    {
+      "name": "052 Kaktus",
+      "path": "gemini/benda/052 Kaktus",
+      "metadataPath": "gemini/benda/052 Kaktus/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6979
+    },
+    {
+      "name": "053 Pepaya",
+      "path": "gemini/benda/053 Pepaya",
+      "metadataPath": "gemini/benda/053 Pepaya/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6957
+    },
+    {
+      "name": "054 Kursi Beroda",
+      "path": "gemini/benda/054 Kursi Beroda",
+      "metadataPath": "gemini/benda/054 Kursi Beroda/meta.json",
+      "totalFileCount": 953,
+      "totalReadingTimeMinutes": 6942
+    },
+    {
+      "name": "055 Monumen",
+      "path": "gemini/benda/055 Monumen",
+      "metadataPath": "gemini/benda/055 Monumen/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 6848
+    },
+    {
+      "name": "056 Jaket",
+      "path": "gemini/benda/056 Jaket",
+      "metadataPath": "gemini/benda/056 Jaket/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 6987
+    },
+    {
+      "name": "057 Gergaji",
+      "path": "gemini/benda/057 Gergaji",
+      "metadataPath": "gemini/benda/057 Gergaji/meta.json",
+      "totalFileCount": 904,
+      "totalReadingTimeMinutes": 6537
+    },
+    {
+      "name": "058 Ubin Lantai",
+      "path": "gemini/benda/058 Ubin Lantai",
+      "metadataPath": "gemini/benda/058 Ubin Lantai/meta.json",
+      "totalFileCount": 404,
+      "totalReadingTimeMinutes": 2092
+    },
+    {
+      "name": "059 Alat Pel",
+      "path": "gemini/benda/059 Alat Pel",
+      "metadataPath": "gemini/benda/059 Alat Pel/meta.json",
+      "totalFileCount": 424,
+      "totalReadingTimeMinutes": 2154
+    },
+    {
+      "name": "060 Acara 17 Agustusan",
+      "path": "gemini/benda/060 Acara 17 Agustusan",
+      "metadataPath": "gemini/benda/060 Acara 17 Agustusan/meta.json",
+      "totalFileCount": 377,
+      "totalReadingTimeMinutes": 1925
+    },
+    {
+      "name": "061 Sisa Makanan",
+      "path": "gemini/benda/061 Sisa Makanan",
+      "metadataPath": "gemini/benda/061 Sisa Makanan/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 6821
+    },
+    {
+      "name": "062 Bumper Cars",
+      "path": "gemini/benda/062 Bumper Cars",
+      "metadataPath": "gemini/benda/062 Bumper Cars/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 6791
+    },
+    {
+      "name": "063 Prosotan",
+      "path": "gemini/benda/063 Prosotan",
+      "metadataPath": "gemini/benda/063 Prosotan/meta.json",
+      "totalFileCount": 930,
+      "totalReadingTimeMinutes": 6821
+    },
+    {
+      "name": "064 Api Unggun",
+      "path": "gemini/benda/064 Api Unggun",
+      "metadataPath": "gemini/benda/064 Api Unggun/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 6527
+    },
+    {
+      "name": "065 Printer Dot Matrix",
+      "path": "gemini/benda/065 Printer Dot Matrix",
+      "metadataPath": "gemini/benda/065 Printer Dot Matrix/meta.json",
+      "totalFileCount": 916,
+      "totalReadingTimeMinutes": 6541
+    },
+    {
+      "name": "066 Bunga Bangkai",
+      "path": "gemini/benda/066 Bunga Bangkai",
+      "metadataPath": "gemini/benda/066 Bunga Bangkai/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6854
+    },
+    {
+      "name": "067 Jembatan Gantung",
+      "path": "gemini/benda/067 Jembatan Gantung",
+      "metadataPath": "gemini/benda/067 Jembatan Gantung/meta.json",
+      "totalFileCount": 892,
+      "totalReadingTimeMinutes": 6531
+    },
+    {
+      "name": "068 Kembang Api",
+      "path": "gemini/benda/068 Kembang Api",
+      "metadataPath": "gemini/benda/068 Kembang Api/meta.json",
+      "totalFileCount": 409,
+      "totalReadingTimeMinutes": 2088
+    },
+    {
+      "name": "069 Balapan Karung",
+      "path": "gemini/benda/069 Balapan Karung",
+      "metadataPath": "gemini/benda/069 Balapan Karung/meta.json",
+      "totalFileCount": 389,
+      "totalReadingTimeMinutes": 1960
+    },
+    {
+      "name": "070 Lampion",
+      "path": "gemini/benda/070 Lampion",
+      "metadataPath": "gemini/benda/070 Lampion/meta.json",
+      "totalFileCount": 412,
+      "totalReadingTimeMinutes": 2113
+    },
+    {
+      "name": "071 Kuburan Kapal",
+      "path": "gemini/benda/071 Kuburan Kapal",
+      "metadataPath": "gemini/benda/071 Kuburan Kapal/meta.json",
+      "totalFileCount": 959,
+      "totalReadingTimeMinutes": 7354
+    },
+    {
+      "name": "072 Labirin",
+      "path": "gemini/benda/072 Labirin",
+      "metadataPath": "gemini/benda/072 Labirin/meta.json",
+      "totalFileCount": 952,
+      "totalReadingTimeMinutes": 7223
+    },
+    {
+      "name": "073 Terumbu Karang",
+      "path": "gemini/benda/073 Terumbu Karang",
+      "metadataPath": "gemini/benda/073 Terumbu Karang/meta.json",
+      "totalFileCount": 933,
+      "totalReadingTimeMinutes": 7076
+    },
+    {
+      "name": "074 Meteor Jatuh",
+      "path": "gemini/benda/074 Meteor Jatuh",
+      "metadataPath": "gemini/benda/074 Meteor Jatuh/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 6768
+    },
+    {
+      "name": "075 Tornado",
+      "path": "gemini/benda/075 Tornado",
+      "metadataPath": "gemini/benda/075 Tornado/meta.json",
+      "totalFileCount": 955,
+      "totalReadingTimeMinutes": 6681
+    },
+    {
+      "name": "076 Sumur Tua",
+      "path": "gemini/benda/076 Sumur Tua",
+      "metadataPath": "gemini/benda/076 Sumur Tua/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 6836
+    },
+    {
+      "name": "077 Roda Keberuntungan",
+      "path": "gemini/benda/077 Roda Keberuntungan",
+      "metadataPath": "gemini/benda/077 Roda Keberuntungan/meta.json",
+      "totalFileCount": 900,
+      "totalReadingTimeMinutes": 6585
+    },
+    {
+      "name": "078 Kastil Kuno",
+      "path": "gemini/benda/078 Kastil Kuno",
+      "metadataPath": "gemini/benda/078 Kastil Kuno/meta.json",
+      "totalFileCount": 386,
+      "totalReadingTimeMinutes": 2012
+    },
+    {
+      "name": "079 Piramid",
+      "path": "gemini/benda/079 Piramid",
+      "metadataPath": "gemini/benda/079 Piramid/meta.json",
+      "totalFileCount": 401,
+      "totalReadingTimeMinutes": 2023
+    },
+    {
+      "name": "080 Kincir Angin",
+      "path": "gemini/benda/080 Kincir Angin",
+      "metadataPath": "gemini/benda/080 Kincir Angin/meta.json",
+      "totalFileCount": 393,
+      "totalReadingTimeMinutes": 2037
+    },
+    {
+      "name": "081 Celengan",
+      "path": "gemini/benda/081 Celengan",
+      "metadataPath": "gemini/benda/081 Celengan/meta.json",
+      "totalFileCount": 949,
+      "totalReadingTimeMinutes": 6907
+    },
+    {
+      "name": "082 Pasar Malam",
+      "path": "gemini/benda/082 Pasar Malam",
+      "metadataPath": "gemini/benda/082 Pasar Malam/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6822
+    },
+    {
+      "name": "083 Batu Permata",
+      "path": "gemini/benda/083 Batu Permata",
+      "metadataPath": "gemini/benda/083 Batu Permata/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 7096
+    },
+    {
+      "name": "084 Bambu",
+      "path": "gemini/benda/084 Bambu",
+      "metadataPath": "gemini/benda/084 Bambu/meta.json",
+      "totalFileCount": 924,
+      "totalReadingTimeMinutes": 6937
+    },
+    {
+      "name": "085 Pohon Sakura",
+      "path": "gemini/benda/085 Pohon Sakura",
+      "metadataPath": "gemini/benda/085 Pohon Sakura/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6878
+    },
+    {
+      "name": "086 Bonsai",
+      "path": "gemini/benda/086 Bonsai",
+      "metadataPath": "gemini/benda/086 Bonsai/meta.json",
+      "totalFileCount": 922,
+      "totalReadingTimeMinutes": 6700
+    },
+    {
+      "name": "087 Kaca Pembesar",
+      "path": "gemini/benda/087 Kaca Pembesar",
+      "metadataPath": "gemini/benda/087 Kaca Pembesar/meta.json",
+      "totalFileCount": 953,
+      "totalReadingTimeMinutes": 6962
+    },
+    {
+      "name": "088 Tutup Botol",
+      "path": "gemini/benda/088 Tutup Botol",
+      "metadataPath": "gemini/benda/088 Tutup Botol/meta.json",
+      "totalFileCount": 433,
+      "totalReadingTimeMinutes": 2242
+    },
+    {
+      "name": "089 Meja Bundar",
+      "path": "gemini/benda/089 Meja Bundar",
+      "metadataPath": "gemini/benda/089 Meja Bundar/meta.json",
+      "totalFileCount": 408,
+      "totalReadingTimeMinutes": 1996
+    },
+    {
+      "name": "090 Meriam",
+      "path": "gemini/benda/090 Meriam",
+      "metadataPath": "gemini/benda/090 Meriam/meta.json",
+      "totalFileCount": 411,
+      "totalReadingTimeMinutes": 2122
+    },
+    {
+      "name": "091 Mahkota",
+      "path": "gemini/benda/091 Mahkota",
+      "metadataPath": "gemini/benda/091 Mahkota/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 7270
+    },
+    {
+      "name": "092 Pintu Keluar",
+      "path": "gemini/benda/092 Pintu Keluar",
+      "metadataPath": "gemini/benda/092 Pintu Keluar/meta.json",
+      "totalFileCount": 953,
+      "totalReadingTimeMinutes": 7034
+    },
+    {
+      "name": "093 Tanda Tanya",
+      "path": "gemini/benda/093 Tanda Tanya",
+      "metadataPath": "gemini/benda/093 Tanda Tanya/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6923
+    },
+    {
+      "name": "094 Tanda Seru",
+      "path": "gemini/benda/094 Tanda Seru",
+      "metadataPath": "gemini/benda/094 Tanda Seru/meta.json",
+      "totalFileCount": 939,
+      "totalReadingTimeMinutes": 7112
+    },
+    {
+      "name": "095 Kristal Salju",
+      "path": "gemini/benda/095 Kristal Salju",
+      "metadataPath": "gemini/benda/095 Kristal Salju/meta.json",
+      "totalFileCount": 944,
+      "totalReadingTimeMinutes": 6991
+    },
+    {
+      "name": "096 Tali Tambang",
+      "path": "gemini/benda/096 Tali Tambang",
+      "metadataPath": "gemini/benda/096 Tali Tambang/meta.json",
+      "totalFileCount": 946,
+      "totalReadingTimeMinutes": 6939
+    },
+    {
+      "name": "097 Singgasana",
+      "path": "gemini/benda/097 Singgasana",
+      "metadataPath": "gemini/benda/097 Singgasana/meta.json",
+      "totalFileCount": 815,
+      "totalReadingTimeMinutes": 6058
+    },
+    {
+      "name": "098 Bunga Matahari",
+      "path": "gemini/benda/098 Bunga Matahari",
+      "metadataPath": "gemini/benda/098 Bunga Matahari/meta.json",
+      "totalFileCount": 390,
+      "totalReadingTimeMinutes": 2000
+    },
+    {
+      "name": "099 Prasasti",
+      "path": "gemini/benda/099 Prasasti",
+      "metadataPath": "gemini/benda/099 Prasasti/meta.json",
+      "totalFileCount": 423,
+      "totalReadingTimeMinutes": 2135
+    },
+    {
+      "name": "100 Taman Bermain",
+      "path": "gemini/benda/100 Taman Bermain",
+      "metadataPath": "gemini/benda/100 Taman Bermain/meta.json",
+      "totalFileCount": 410,
+      "totalReadingTimeMinutes": 2084
+    },
+    {
+      "name": "101 Piala Kemenangan",
+      "path": "gemini/benda/101 Piala Kemenangan",
+      "metadataPath": "gemini/benda/101 Piala Kemenangan/meta.json",
+      "totalFileCount": 952,
+      "totalReadingTimeMinutes": 6722
+    },
+    {
+      "name": "102 Medali",
+      "path": "gemini/benda/102 Medali",
+      "metadataPath": "gemini/benda/102 Medali/meta.json",
+      "totalFileCount": 961,
+      "totalReadingTimeMinutes": 6970
+    },
+    {
+      "name": "103 Karat Logam",
+      "path": "gemini/benda/103 Karat Logam",
+      "metadataPath": "gemini/benda/103 Karat Logam/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 6458
+    },
+    {
+      "name": "104 Tanduk Rusa",
+      "path": "gemini/benda/104 Tanduk Rusa",
+      "metadataPath": "gemini/benda/104 Tanduk Rusa/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6913
+    },
+    {
+      "name": "105 Mata Kucing",
+      "path": "gemini/benda/105 Mata Kucing",
+      "metadataPath": "gemini/benda/105 Mata Kucing/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 6956
+    },
+    {
+      "name": "106 Halloween",
+      "path": "gemini/benda/106 Halloween",
+      "metadataPath": "gemini/benda/106 Halloween/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 6716
+    },
+    {
+      "name": "107 Manisan",
+      "path": "gemini/benda/107 Manisan",
+      "metadataPath": "gemini/benda/107 Manisan/meta.json",
+      "totalFileCount": 912,
+      "totalReadingTimeMinutes": 6988
+    },
+    {
+      "name": "108 Asinan Acar",
+      "path": "gemini/benda/108 Asinan Acar",
+      "metadataPath": "gemini/benda/108 Asinan Acar/meta.json",
+      "totalFileCount": 553,
+      "totalReadingTimeMinutes": 3545
+    },
+    {
+      "name": "109 Spesimen yang Diawetkan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan",
+      "metadataPath": "gemini/benda/109 Spesimen yang Diawetkan/meta.json",
+      "totalFileCount": 421,
+      "totalReadingTimeMinutes": 2132
+    },
+    {
+      "name": "110 Jadwal Mendadak",
+      "path": "gemini/benda/110 Jadwal Mendadak",
+      "metadataPath": "gemini/benda/110 Jadwal Mendadak/meta.json",
+      "totalFileCount": 440,
+      "totalReadingTimeMinutes": 2307
+    },
+    {
+      "name": "111 Burung Dodo",
+      "path": "gemini/benda/111 Burung Dodo",
+      "metadataPath": "gemini/benda/111 Burung Dodo/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 7030
+    },
+    {
+      "name": "112 Kolong Tempat Tidur",
+      "path": "gemini/benda/112 Kolong Tempat Tidur",
+      "metadataPath": "gemini/benda/112 Kolong Tempat Tidur/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 6635
+    },
+    {
+      "name": "113 Fotokopi",
+      "path": "gemini/benda/113 Fotokopi",
+      "metadataPath": "gemini/benda/113 Fotokopi/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 6954
+    },
+    {
+      "name": "114 Mercusuar",
+      "path": "gemini/benda/114 Mercusuar",
+      "metadataPath": "gemini/benda/114 Mercusuar/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6872
+    },
+    {
+      "name": "115 Kepunahan Dinosaurus",
+      "path": "gemini/benda/115 Kepunahan Dinosaurus",
+      "metadataPath": "gemini/benda/115 Kepunahan Dinosaurus/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 6570
+    },
+    {
+      "name": "116 Ukuran Spasi",
+      "path": "gemini/benda/116 Ukuran Spasi",
+      "metadataPath": "gemini/benda/116 Ukuran Spasi/meta.json",
+      "totalFileCount": 911,
+      "totalReadingTimeMinutes": 6721
+    },
+    {
+      "name": "117 Hadiah Promo",
+      "path": "gemini/benda/117 Hadiah Promo",
+      "metadataPath": "gemini/benda/117 Hadiah Promo/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 7041
+    },
+    {
+      "name": "118 Baca Pidato",
+      "path": "gemini/benda/118 Baca Pidato",
+      "metadataPath": "gemini/benda/118 Baca Pidato/meta.json",
+      "totalFileCount": 458,
+      "totalReadingTimeMinutes": 2365
+    },
+    {
+      "name": "119 Kain Sutra",
+      "path": "gemini/benda/119 Kain Sutra",
+      "metadataPath": "gemini/benda/119 Kain Sutra/meta.json",
+      "totalFileCount": 414,
+      "totalReadingTimeMinutes": 2166
+    },
+    {
+      "name": "120 Pasir Hisap",
+      "path": "gemini/benda/120 Pasir Hisap",
+      "metadataPath": "gemini/benda/120 Pasir Hisap/meta.json",
+      "totalFileCount": 442,
+      "totalReadingTimeMinutes": 2234
+    },
+    {
+      "name": "121 Jaring Laba-laba",
+      "path": "gemini/benda/121 Jaring Laba-laba",
+      "metadataPath": "gemini/benda/121 Jaring Laba-laba/meta.json",
+      "totalFileCount": 929,
+      "totalReadingTimeMinutes": 6901
+    },
+    {
+      "name": "122 Kapak Batu",
+      "path": "gemini/benda/122 Kapak Batu",
+      "metadataPath": "gemini/benda/122 Kapak Batu/meta.json",
+      "totalFileCount": 966,
+      "totalReadingTimeMinutes": 7059
+    },
+    {
+      "name": "123 Aromaterapi",
+      "path": "gemini/benda/123 Aromaterapi",
+      "metadataPath": "gemini/benda/123 Aromaterapi/meta.json",
+      "totalFileCount": 927,
+      "totalReadingTimeMinutes": 6810
+    },
+    {
+      "name": "124 Kemenyan",
+      "path": "gemini/benda/124 Kemenyan",
+      "metadataPath": "gemini/benda/124 Kemenyan/meta.json",
+      "totalFileCount": 916,
+      "totalReadingTimeMinutes": 6842
+    },
+    {
+      "name": "125 Lagu Pengantar Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur",
+      "metadataPath": "gemini/benda/125 Lagu Pengantar Tidur/meta.json",
+      "totalFileCount": 422,
+      "totalReadingTimeMinutes": 2114
+    },
+    {
+      "name": "126 Jam Saku",
+      "path": "gemini/benda/126 Jam Saku",
+      "metadataPath": "gemini/benda/126 Jam Saku/meta.json",
+      "totalFileCount": 959,
+      "totalReadingTimeMinutes": 7101
+    },
+    {
+      "name": "127 Seruling",
+      "path": "gemini/benda/127 Seruling",
+      "metadataPath": "gemini/benda/127 Seruling/meta.json",
+      "totalFileCount": 567,
+      "totalReadingTimeMinutes": 3614
+    },
+    {
+      "name": "128 Mahluk Mitologi",
+      "path": "gemini/benda/128 Mahluk Mitologi",
+      "metadataPath": "gemini/benda/128 Mahluk Mitologi/meta.json",
+      "totalFileCount": 400,
+      "totalReadingTimeMinutes": 2069
+    },
+    {
+      "name": "129 Kupu-kupu",
+      "path": "gemini/benda/129 Kupu-kupu",
+      "metadataPath": "gemini/benda/129 Kupu-kupu/meta.json",
+      "totalFileCount": 389,
+      "totalReadingTimeMinutes": 1978
+    },
+    {
+      "name": "130 Hitungan 1+1=2",
+      "path": "gemini/benda/130 Hitungan 1+1=2",
+      "metadataPath": "gemini/benda/130 Hitungan 1+1=2/meta.json",
+      "totalFileCount": 426,
+      "totalReadingTimeMinutes": 2196
+    },
+    {
+      "name": "131 Bilangan Tak Berhingga",
+      "path": "gemini/benda/131 Bilangan Tak Berhingga",
+      "metadataPath": "gemini/benda/131 Bilangan Tak Berhingga/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 6821
+    },
+    {
+      "name": "132 Partikel Subatomik",
+      "path": "gemini/benda/132 Partikel Subatomik",
+      "metadataPath": "gemini/benda/132 Partikel Subatomik/meta.json",
+      "totalFileCount": 928,
+      "totalReadingTimeMinutes": 6707
+    },
+    {
+      "name": "133 Oksigen",
+      "path": "gemini/benda/133 Oksigen",
+      "metadataPath": "gemini/benda/133 Oksigen/meta.json",
+      "totalFileCount": 932,
+      "totalReadingTimeMinutes": 6969
+    },
+    {
+      "name": "134 Bis Kota",
+      "path": "gemini/benda/134 Bis Kota",
+      "metadataPath": "gemini/benda/134 Bis Kota/meta.json",
+      "totalFileCount": 950,
+      "totalReadingTimeMinutes": 6549
+    },
+    {
+      "name": "135 Kolam Renang",
+      "path": "gemini/benda/135 Kolam Renang",
+      "metadataPath": "gemini/benda/135 Kolam Renang/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6755
+    },
+    {
+      "name": "136 Kolam Hias",
+      "path": "gemini/benda/136 Kolam Hias",
+      "metadataPath": "gemini/benda/136 Kolam Hias/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6831
+    },
+    {
+      "name": "137 Taman Kota",
+      "path": "gemini/benda/137 Taman Kota",
+      "metadataPath": "gemini/benda/137 Taman Kota/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 7032
+    },
+    {
+      "name": "138 Pojok Terpencil",
+      "path": "gemini/benda/138 Pojok Terpencil",
+      "metadataPath": "gemini/benda/138 Pojok Terpencil/meta.json",
+      "totalFileCount": 436,
+      "totalReadingTimeMinutes": 2454
+    },
+    {
+      "name": "139 Debu",
+      "path": "gemini/benda/139 Debu",
+      "metadataPath": "gemini/benda/139 Debu/meta.json",
+      "totalFileCount": 414,
+      "totalReadingTimeMinutes": 2123
+    },
+    {
+      "name": "140 Lumpur",
+      "path": "gemini/benda/140 Lumpur",
+      "metadataPath": "gemini/benda/140 Lumpur/meta.json",
+      "totalFileCount": 393,
+      "totalReadingTimeMinutes": 2024
+    },
+    {
+      "name": "141 Genangan",
+      "path": "gemini/benda/141 Genangan",
+      "metadataPath": "gemini/benda/141 Genangan/meta.json",
+      "totalFileCount": 954,
+      "totalReadingTimeMinutes": 7086
+    },
+    {
+      "name": "142 Batu Karang",
+      "path": "gemini/benda/142 Batu Karang",
+      "metadataPath": "gemini/benda/142 Batu Karang/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 6993
+    },
+    {
+      "name": "143 Jimat Keberuntungan",
+      "path": "gemini/benda/143 Jimat Keberuntungan",
+      "metadataPath": "gemini/benda/143 Jimat Keberuntungan/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 6719
+    },
+    {
+      "name": "144 Garansi",
+      "path": "gemini/benda/144 Garansi",
+      "metadataPath": "gemini/benda/144 Garansi/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6986
+    },
+    {
+      "name": "145 Jamur",
+      "path": "gemini/benda/145 Jamur",
+      "metadataPath": "gemini/benda/145 Jamur/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 7088
+    },
+    {
+      "name": "146 Saripati",
+      "path": "gemini/benda/146 Saripati",
+      "metadataPath": "gemini/benda/146 Saripati/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 6945
+    },
+    {
+      "name": "147 Nail Art",
+      "path": "gemini/benda/147 Nail Art",
+      "metadataPath": "gemini/benda/147 Nail Art/meta.json",
+      "totalFileCount": 804,
+      "totalReadingTimeMinutes": 5817
+    },
+    {
+      "name": "148 Kerang Mutiara",
+      "path": "gemini/benda/148 Kerang Mutiara",
+      "metadataPath": "gemini/benda/148 Kerang Mutiara/meta.json",
+      "totalFileCount": 397,
+      "totalReadingTimeMinutes": 2052
+    },
+    {
+      "name": "149 Paradoks",
+      "path": "gemini/benda/149 Paradoks",
+      "metadataPath": "gemini/benda/149 Paradoks/meta.json",
+      "totalFileCount": 407,
+      "totalReadingTimeMinutes": 2107
+    },
+    {
+      "name": "150 Efek Placebo",
+      "path": "gemini/benda/150 Efek Placebo",
+      "metadataPath": "gemini/benda/150 Efek Placebo/meta.json",
+      "totalFileCount": 423,
+      "totalReadingTimeMinutes": 2182
+    },
+    {
+      "name": "151 Deja Vu",
+      "path": "gemini/benda/151 Deja Vu",
+      "metadataPath": "gemini/benda/151 Deja Vu/meta.json",
+      "totalFileCount": 967,
+      "totalReadingTimeMinutes": 7206
+    },
+    {
+      "name": "152 Ekspresi Wajah",
+      "path": "gemini/benda/152 Ekspresi Wajah",
+      "metadataPath": "gemini/benda/152 Ekspresi Wajah/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 6893
+    },
+    {
+      "name": "153 Bahasa Nonverbal",
+      "path": "gemini/benda/153 Bahasa Nonverbal",
+      "metadataPath": "gemini/benda/153 Bahasa Nonverbal/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 6579
+    },
+    {
+      "name": "154 Cawan",
+      "path": "gemini/benda/154 Cawan",
+      "metadataPath": "gemini/benda/154 Cawan/meta.json",
+      "totalFileCount": 958,
+      "totalReadingTimeMinutes": 7128
+    },
+    {
+      "name": "155 Keyboard Komputer",
+      "path": "gemini/benda/155 Keyboard Komputer",
+      "metadataPath": "gemini/benda/155 Keyboard Komputer/meta.json",
+      "totalFileCount": 955,
+      "totalReadingTimeMinutes": 6994
+    },
+    {
+      "name": "156 Atap Genteng",
+      "path": "gemini/benda/156 Atap Genteng",
+      "metadataPath": "gemini/benda/156 Atap Genteng/meta.json",
+      "totalFileCount": 949,
+      "totalReadingTimeMinutes": 6969
+    },
+    {
+      "name": "157 Alat Dapur",
+      "path": "gemini/benda/157 Alat Dapur",
+      "metadataPath": "gemini/benda/157 Alat Dapur/meta.json",
+      "totalFileCount": 948,
+      "totalReadingTimeMinutes": 6896
+    },
+    {
+      "name": "158 Alat Rumah Tangga",
+      "path": "gemini/benda/158 Alat Rumah Tangga",
+      "metadataPath": "gemini/benda/158 Alat Rumah Tangga/meta.json",
+      "totalFileCount": 431,
+      "totalReadingTimeMinutes": 2162
+    },
+    {
+      "name": "159 Alat Sekolah",
+      "path": "gemini/benda/159 Alat Sekolah",
+      "metadataPath": "gemini/benda/159 Alat Sekolah/meta.json",
+      "totalFileCount": 389,
+      "totalReadingTimeMinutes": 1978
+    },
+    {
+      "name": "160 Alat Kantor",
+      "path": "gemini/benda/160 Alat Kantor",
+      "metadataPath": "gemini/benda/160 Alat Kantor/meta.json",
+      "totalFileCount": 410,
+      "totalReadingTimeMinutes": 2063
+    },
+    {
+      "name": "161 Alat Medis",
+      "path": "gemini/benda/161 Alat Medis",
+      "metadataPath": "gemini/benda/161 Alat Medis/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 6758
+    },
+    {
+      "name": "162 Alat Olahraga",
+      "path": "gemini/benda/162 Alat Olahraga",
+      "metadataPath": "gemini/benda/162 Alat Olahraga/meta.json",
+      "totalFileCount": 919,
+      "totalReadingTimeMinutes": 6692
+    },
+    {
+      "name": "163 Barang Sekali Pakai",
+      "path": "gemini/benda/163 Barang Sekali Pakai",
+      "metadataPath": "gemini/benda/163 Barang Sekali Pakai/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 7169
+    },
+    {
+      "name": "164 Sabuk Pengaman",
+      "path": "gemini/benda/164 Sabuk Pengaman",
+      "metadataPath": "gemini/benda/164 Sabuk Pengaman/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 6801
+    },
+    {
+      "name": "165 Air Putih",
+      "path": "gemini/benda/165 Air Putih",
+      "metadataPath": "gemini/benda/165 Air Putih/meta.json",
+      "totalFileCount": 913,
+      "totalReadingTimeMinutes": 6742
+    },
+    {
+      "name": "166 Ganggang",
+      "path": "gemini/benda/166 Ganggang",
+      "metadataPath": "gemini/benda/166 Ganggang/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 7075
+    },
+    {
+      "name": "167 Buah Apukat",
+      "path": "gemini/benda/167 Buah Apukat",
+      "metadataPath": "gemini/benda/167 Buah Apukat/meta.json",
+      "totalFileCount": 824,
+      "totalReadingTimeMinutes": 5991
+    },
+    {
+      "name": "168 Pasar Ternak",
+      "path": "gemini/benda/168 Pasar Ternak",
+      "metadataPath": "gemini/benda/168 Pasar Ternak/meta.json",
+      "totalFileCount": 175,
+      "totalReadingTimeMinutes": 894
+    },
+    {
+      "name": "169 Panel Kontrol",
+      "path": "gemini/benda/169 Panel Kontrol",
+      "metadataPath": "gemini/benda/169 Panel Kontrol/meta.json",
+      "totalFileCount": 439,
+      "totalReadingTimeMinutes": 2230
+    },
+    {
+      "name": "170 Makanan Beku",
+      "path": "gemini/benda/170 Makanan Beku",
+      "metadataPath": "gemini/benda/170 Makanan Beku/meta.json",
+      "totalFileCount": 395,
+      "totalReadingTimeMinutes": 2004
+    },
+    {
+      "name": "171 Stiker Anak-anak",
+      "path": "gemini/benda/171 Stiker Anak-anak",
+      "metadataPath": "gemini/benda/171 Stiker Anak-anak/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6980
+    },
+    {
+      "name": "172 Capybara",
+      "path": "gemini/benda/172 Capybara",
+      "metadataPath": "gemini/benda/172 Capybara/meta.json",
+      "totalFileCount": 944,
+      "totalReadingTimeMinutes": 6814
+    },
+    {
+      "name": "173 Centaur",
+      "path": "gemini/benda/173 Centaur",
+      "metadataPath": "gemini/benda/173 Centaur/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 7088
+    },
+    {
+      "name": "174 Minotaur",
+      "path": "gemini/benda/174 Minotaur",
+      "metadataPath": "gemini/benda/174 Minotaur/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 6980
+    },
+    {
+      "name": "175 Raja Midas",
+      "path": "gemini/benda/175 Raja Midas",
+      "metadataPath": "gemini/benda/175 Raja Midas/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 7102
+    },
+    {
+      "name": "176 Medusa",
+      "path": "gemini/benda/176 Medusa",
+      "metadataPath": "gemini/benda/176 Medusa/meta.json",
+      "totalFileCount": 901,
+      "totalReadingTimeMinutes": 6753
+    },
+    {
+      "name": "177 Caviar",
+      "path": "gemini/benda/177 Caviar",
+      "metadataPath": "gemini/benda/177 Caviar/meta.json",
+      "totalFileCount": 398,
+      "totalReadingTimeMinutes": 2008
+    },
+    {
+      "name": "178 Jamur Truffle",
+      "path": "gemini/benda/178 Jamur Truffle",
+      "metadataPath": "gemini/benda/178 Jamur Truffle/meta.json",
+      "totalFileCount": 379,
+      "totalReadingTimeMinutes": 1957
+    },
+    {
+      "name": "179 Buku Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar",
+      "metadataPath": "gemini/benda/179 Buku Bergambar/meta.json",
+      "totalFileCount": 409,
+      "totalReadingTimeMinutes": 2109
+    },
+    {
+      "name": "180 Kotak Kardus",
+      "path": "gemini/benda/180 Kotak Kardus",
+      "metadataPath": "gemini/benda/180 Kotak Kardus/meta.json",
+      "totalFileCount": 426,
+      "totalReadingTimeMinutes": 2208
+    },
+    {
+      "name": "181 Dodecahedron",
+      "path": "gemini/benda/181 Dodecahedron",
+      "metadataPath": "gemini/benda/181 Dodecahedron/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 6969
+    },
+    {
+      "name": "182 Baterai",
+      "path": "gemini/benda/182 Baterai",
+      "metadataPath": "gemini/benda/182 Baterai/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 7015
+    },
+    {
+      "name": "183 Tenaga Surya",
+      "path": "gemini/benda/183 Tenaga Surya",
+      "metadataPath": "gemini/benda/183 Tenaga Surya/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 6911
+    },
+    {
+      "name": "184 Kalender Meja",
+      "path": "gemini/benda/184 Kalender Meja",
+      "metadataPath": "gemini/benda/184 Kalender Meja/meta.json",
+      "totalFileCount": 944,
+      "totalReadingTimeMinutes": 6837
+    },
+    {
+      "name": "185 Buku Tulis",
+      "path": "gemini/benda/185 Buku Tulis",
+      "metadataPath": "gemini/benda/185 Buku Tulis/meta.json",
+      "totalFileCount": 930,
+      "totalReadingTimeMinutes": 6924
+    },
+    {
+      "name": "186 Rautan Pensil",
+      "path": "gemini/benda/186 Rautan Pensil",
+      "metadataPath": "gemini/benda/186 Rautan Pensil/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6829
+    },
+    {
+      "name": "187 Serbuk Gergaji",
+      "path": "gemini/benda/187 Serbuk Gergaji",
+      "metadataPath": "gemini/benda/187 Serbuk Gergaji/meta.json",
+      "totalFileCount": 466,
+      "totalReadingTimeMinutes": 2645
+    },
+    {
+      "name": "188 Termos",
+      "path": "gemini/benda/188 Termos",
+      "metadataPath": "gemini/benda/188 Termos/meta.json",
+      "totalFileCount": 429,
+      "totalReadingTimeMinutes": 2171
+    },
+    {
+      "name": "189 Daun Kering",
+      "path": "gemini/benda/189 Daun Kering",
+      "metadataPath": "gemini/benda/189 Daun Kering/meta.json",
+      "totalFileCount": 406,
+      "totalReadingTimeMinutes": 2080
+    },
+    {
+      "name": "190 Bungkus dari Daun Pisang",
+      "path": "gemini/benda/190 Bungkus dari Daun Pisang",
+      "metadataPath": "gemini/benda/190 Bungkus dari Daun Pisang/meta.json",
+      "totalFileCount": 387,
+      "totalReadingTimeMinutes": 1957
+    },
+    {
+      "name": "191 Bayam",
+      "path": "gemini/benda/191 Bayam",
+      "metadataPath": "gemini/benda/191 Bayam/meta.json",
+      "totalFileCount": 927,
+      "totalReadingTimeMinutes": 6912
+    },
+    {
+      "name": "192 Seledri",
+      "path": "gemini/benda/192 Seledri",
+      "metadataPath": "gemini/benda/192 Seledri/meta.json",
+      "totalFileCount": 960,
+      "totalReadingTimeMinutes": 7196
+    },
+    {
+      "name": "193 Dendeng",
+      "path": "gemini/benda/193 Dendeng",
+      "metadataPath": "gemini/benda/193 Dendeng/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6968
+    },
+    {
+      "name": "194 Panci Presto",
+      "path": "gemini/benda/194 Panci Presto",
+      "metadataPath": "gemini/benda/194 Panci Presto/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 6759
+    },
+    {
+      "name": "195 Bantal Leher",
+      "path": "gemini/benda/195 Bantal Leher",
+      "metadataPath": "gemini/benda/195 Bantal Leher/meta.json",
+      "totalFileCount": 946,
+      "totalReadingTimeMinutes": 6955
+    },
+    {
+      "name": "196 Payung",
+      "path": "gemini/benda/196 Payung",
+      "metadataPath": "gemini/benda/196 Payung/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 7096
+    },
+    {
+      "name": "197 Kompor",
+      "path": "gemini/benda/197 Kompor",
+      "metadataPath": "gemini/benda/197 Kompor/meta.json",
+      "totalFileCount": 440,
+      "totalReadingTimeMinutes": 2369
+    },
+    {
+      "name": "198 Kunci Inggris",
+      "path": "gemini/benda/198 Kunci Inggris",
+      "metadataPath": "gemini/benda/198 Kunci Inggris/meta.json",
+      "totalFileCount": 442,
+      "totalReadingTimeMinutes": 2244
+    },
+    {
+      "name": "199 Buku Mewarnai",
+      "path": "gemini/benda/199 Buku Mewarnai",
+      "metadataPath": "gemini/benda/199 Buku Mewarnai/meta.json",
+      "totalFileCount": 416,
+      "totalReadingTimeMinutes": 2149
+    },
+    {
+      "name": "200 Jam Pasir",
+      "path": "gemini/benda/200 Jam Pasir",
+      "metadataPath": "gemini/benda/200 Jam Pasir/meta.json",
+      "totalFileCount": 296,
+      "totalReadingTimeMinutes": 1528
+    },
+    {
+      "name": "201 Kayu Bakar",
+      "path": "gemini/benda/201 Kayu Bakar",
+      "metadataPath": "gemini/benda/201 Kayu Bakar/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 7110
+    },
+    {
+      "name": "202 Serbet Meja",
+      "path": "gemini/benda/202 Serbet Meja",
+      "metadataPath": "gemini/benda/202 Serbet Meja/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6898
+    },
+    {
+      "name": "203 Kamera Film",
+      "path": "gemini/benda/203 Kamera Film",
+      "metadataPath": "gemini/benda/203 Kamera Film/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 6828
+    },
+    {
+      "name": "204 Kamera Polaroid",
+      "path": "gemini/benda/204 Kamera Polaroid",
+      "metadataPath": "gemini/benda/204 Kamera Polaroid/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 6890
+    },
+    {
+      "name": "205 Kamera Pinhole",
+      "path": "gemini/benda/205 Kamera Pinhole",
+      "metadataPath": "gemini/benda/205 Kamera Pinhole/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6743
+    },
+    {
+      "name": "206 Kursi Goyang",
+      "path": "gemini/benda/206 Kursi Goyang",
+      "metadataPath": "gemini/benda/206 Kursi Goyang/meta.json",
+      "totalFileCount": 949,
+      "totalReadingTimeMinutes": 6870
+    },
+    {
+      "name": "207 Makanan Mentah",
+      "path": "gemini/benda/207 Makanan Mentah",
+      "metadataPath": "gemini/benda/207 Makanan Mentah/meta.json",
+      "totalFileCount": 533,
+      "totalReadingTimeMinutes": 3276
+    },
+    {
+      "name": "208 Oven",
+      "path": "gemini/benda/208 Oven",
+      "metadataPath": "gemini/benda/208 Oven/meta.json",
+      "totalFileCount": 419,
+      "totalReadingTimeMinutes": 2104
+    },
+    {
+      "name": "209 Timbangan Badan",
+      "path": "gemini/benda/209 Timbangan Badan",
+      "metadataPath": "gemini/benda/209 Timbangan Badan/meta.json",
+      "totalFileCount": 454,
+      "totalReadingTimeMinutes": 2275
+    },
+    {
+      "name": "210 Manga",
+      "path": "gemini/benda/210 Manga",
+      "metadataPath": "gemini/benda/210 Manga/meta.json",
+      "totalFileCount": 398,
+      "totalReadingTimeMinutes": 2080
+    },
+    {
+      "name": "211 Kupon Diskon",
+      "path": "gemini/benda/211 Kupon Diskon",
+      "metadataPath": "gemini/benda/211 Kupon Diskon/meta.json",
+      "totalFileCount": 933,
+      "totalReadingTimeMinutes": 6954
+    },
+    {
+      "name": "212 Majalah Fesyen",
+      "path": "gemini/benda/212 Majalah Fesyen",
+      "metadataPath": "gemini/benda/212 Majalah Fesyen/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 7048
+    },
+    {
+      "name": "213 Jaring Nelayan",
+      "path": "gemini/benda/213 Jaring Nelayan",
+      "metadataPath": "gemini/benda/213 Jaring Nelayan/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 7140
+    },
+    {
+      "name": "214 Pemotong Kuku",
+      "path": "gemini/benda/214 Pemotong Kuku",
+      "metadataPath": "gemini/benda/214 Pemotong Kuku/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 6899
+    },
+    {
+      "name": "215 Lampu Sorot",
+      "path": "gemini/benda/215 Lampu Sorot",
+      "metadataPath": "gemini/benda/215 Lampu Sorot/meta.json",
+      "totalFileCount": 956,
+      "totalReadingTimeMinutes": 6948
+    },
+    {
+      "name": "216 Agenda Kerja",
+      "path": "gemini/benda/216 Agenda Kerja",
+      "metadataPath": "gemini/benda/216 Agenda Kerja/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6843
+    },
+    {
+      "name": "217 Tiket Konser",
+      "path": "gemini/benda/217 Tiket Konser",
+      "metadataPath": "gemini/benda/217 Tiket Konser/meta.json",
+      "totalFileCount": 928,
+      "totalReadingTimeMinutes": 6884
+    },
+    {
+      "name": "218 Voucher Belanja",
+      "path": "gemini/benda/218 Voucher Belanja",
+      "metadataPath": "gemini/benda/218 Voucher Belanja/meta.json",
+      "totalFileCount": 443,
+      "totalReadingTimeMinutes": 2290
+    },
+    {
+      "name": "219 Tali Loncat Tali",
+      "path": "gemini/benda/219 Tali Loncat Tali",
+      "metadataPath": "gemini/benda/219 Tali Loncat Tali/meta.json",
+      "totalFileCount": 425,
+      "totalReadingTimeMinutes": 2179
+    },
+    {
+      "name": "220 Karet Gelang",
+      "path": "gemini/benda/220 Karet Gelang",
+      "metadataPath": "gemini/benda/220 Karet Gelang/meta.json",
+      "totalFileCount": 426,
+      "totalReadingTimeMinutes": 2166
+    },
+    {
+      "name": "221 Flash Disk",
+      "path": "gemini/benda/221 Flash Disk",
+      "metadataPath": "gemini/benda/221 Flash Disk/meta.json",
+      "totalFileCount": 952,
+      "totalReadingTimeMinutes": 6996
+    },
+    {
+      "name": "222 Powerbank",
+      "path": "gemini/benda/222 Powerbank",
+      "metadataPath": "gemini/benda/222 Powerbank/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 6869
+    },
+    {
+      "name": "223 Masker Wajah",
+      "path": "gemini/benda/223 Masker Wajah",
+      "metadataPath": "gemini/benda/223 Masker Wajah/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 6899
+    },
+    {
+      "name": "224 Tisu Toilet",
+      "path": "gemini/benda/224 Tisu Toilet",
+      "metadataPath": "gemini/benda/224 Tisu Toilet/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 7012
+    },
+    {
+      "name": "225 Buket Bunga",
+      "path": "gemini/benda/225 Buket Bunga",
+      "metadataPath": "gemini/benda/225 Buket Bunga/meta.json",
+      "totalFileCount": 937,
+      "totalReadingTimeMinutes": 6865
+    },
+    {
+      "name": "226 Tali Rafia",
+      "path": "gemini/benda/226 Tali Rafia",
+      "metadataPath": "gemini/benda/226 Tali Rafia/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 7063
+    },
+    {
+      "name": "227 Stempel",
+      "path": "gemini/benda/227 Stempel",
+      "metadataPath": "gemini/benda/227 Stempel/meta.json",
+      "totalFileCount": 474,
+      "totalReadingTimeMinutes": 2665
+    },
+    {
+      "name": "228 Kertas Kado",
+      "path": "gemini/benda/228 Kertas Kado",
+      "metadataPath": "gemini/benda/228 Kertas Kado/meta.json",
+      "totalFileCount": 432,
+      "totalReadingTimeMinutes": 2207
+    },
+    {
+      "name": "229 Taplak Meja",
+      "path": "gemini/benda/229 Taplak Meja",
+      "metadataPath": "gemini/benda/229 Taplak Meja/meta.json",
+      "totalFileCount": 402,
+      "totalReadingTimeMinutes": 2036
+    },
+    {
+      "name": "230 Tali Jemuran",
+      "path": "gemini/benda/230 Tali Jemuran",
+      "metadataPath": "gemini/benda/230 Tali Jemuran/meta.json",
+      "totalFileCount": 413,
+      "totalReadingTimeMinutes": 2087
+    },
+    {
+      "name": "231 Wajan",
+      "path": "gemini/benda/231 Wajan",
+      "metadataPath": "gemini/benda/231 Wajan/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 6910
+    },
+    {
+      "name": "232 Pipa PVC",
+      "path": "gemini/benda/232 Pipa PVC",
+      "metadataPath": "gemini/benda/232 Pipa PVC/meta.json",
+      "totalFileCount": 918,
+      "totalReadingTimeMinutes": 6907
+    },
+    {
+      "name": "233 Lampu Tidur",
+      "path": "gemini/benda/233 Lampu Tidur",
+      "metadataPath": "gemini/benda/233 Lampu Tidur/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 6800
+    },
+    {
+      "name": "234 Kotak Pensil",
+      "path": "gemini/benda/234 Kotak Pensil",
+      "metadataPath": "gemini/benda/234 Kotak Pensil/meta.json",
+      "totalFileCount": 949,
+      "totalReadingTimeMinutes": 7006
+    },
+    {
+      "name": "235 Rak Buku",
+      "path": "gemini/benda/235 Rak Buku",
+      "metadataPath": "gemini/benda/235 Rak Buku/meta.json",
+      "totalFileCount": 939,
+      "totalReadingTimeMinutes": 6790
+    },
+    {
+      "name": "236 Kain Lap",
+      "path": "gemini/benda/236 Kain Lap",
+      "metadataPath": "gemini/benda/236 Kain Lap/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 7023
+    },
+    {
+      "name": "237 Penanda Buku",
+      "path": "gemini/benda/237 Penanda Buku",
+      "metadataPath": "gemini/benda/237 Penanda Buku/meta.json",
+      "totalFileCount": 959,
+      "totalReadingTimeMinutes": 6986
+    },
+    {
+      "name": "238 Lemari Laci",
+      "path": "gemini/benda/238 Lemari Laci",
+      "metadataPath": "gemini/benda/238 Lemari Laci/meta.json",
+      "totalFileCount": 443,
+      "totalReadingTimeMinutes": 2323
+    },
+    {
+      "name": "239 Penghapus Papan Tulis",
+      "path": "gemini/benda/239 Penghapus Papan Tulis",
+      "metadataPath": "gemini/benda/239 Penghapus Papan Tulis/meta.json",
+      "totalFileCount": 432,
+      "totalReadingTimeMinutes": 2171
+    },
+    {
+      "name": "240 Buku Teka-teki",
+      "path": "gemini/benda/240 Buku Teka-teki",
+      "metadataPath": "gemini/benda/240 Buku Teka-teki/meta.json",
+      "totalFileCount": 404,
+      "totalReadingTimeMinutes": 2068
+    },
+    {
+      "name": "241 Tikar Anyaman",
+      "path": "gemini/benda/241 Tikar Anyaman",
+      "metadataPath": "gemini/benda/241 Tikar Anyaman/meta.json",
+      "totalFileCount": 949,
+      "totalReadingTimeMinutes": 7104
+    },
+    {
+      "name": "242 Perhiasan Imitasi",
+      "path": "gemini/benda/242 Perhiasan Imitasi",
+      "metadataPath": "gemini/benda/242 Perhiasan Imitasi/meta.json",
+      "totalFileCount": 944,
+      "totalReadingTimeMinutes": 7167
+    },
+    {
+      "name": "243 Kotak Obat",
+      "path": "gemini/benda/243 Kotak Obat",
+      "metadataPath": "gemini/benda/243 Kotak Obat/meta.json",
+      "totalFileCount": 918,
+      "totalReadingTimeMinutes": 8415
+    },
+    {
+      "name": "244 Kertas Karbon",
+      "path": "gemini/benda/244 Kertas Karbon",
+      "metadataPath": "gemini/benda/244 Kertas Karbon/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 7170
+    },
+    {
+      "name": "245 Lampu Petromax",
+      "path": "gemini/benda/245 Lampu Petromax",
+      "metadataPath": "gemini/benda/245 Lampu Petromax/meta.json",
+      "totalFileCount": 950,
+      "totalReadingTimeMinutes": 6854
+    },
+    {
+      "name": "246 Minuman Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng",
+      "metadataPath": "gemini/benda/246 Minuman Kaleng/meta.json",
+      "totalFileCount": 649,
+      "totalReadingTimeMinutes": 4354
+    },
+    {
+      "name": "247 Kepala Ikan",
+      "path": "gemini/benda/247 Kepala Ikan",
+      "metadataPath": "gemini/benda/247 Kepala Ikan/meta.json",
+      "totalFileCount": 408,
+      "totalReadingTimeMinutes": 2100
+    },
+    {
+      "name": "248 Buku Tahunan",
+      "path": "gemini/benda/248 Buku Tahunan",
+      "metadataPath": "gemini/benda/248 Buku Tahunan/meta.json",
+      "totalFileCount": 385,
+      "totalReadingTimeMinutes": 2014
+    },
+    {
+      "name": "249 Sebatang Bambu",
+      "path": "gemini/benda/249 Sebatang Bambu",
+      "metadataPath": "gemini/benda/249 Sebatang Bambu/meta.json",
+      "totalFileCount": 419,
+      "totalReadingTimeMinutes": 2129
+    },
+    {
+      "name": "250 Botol Susu",
+      "path": "gemini/benda/250 Botol Susu",
+      "metadataPath": "gemini/benda/250 Botol Susu/meta.json",
+      "totalFileCount": 416,
+      "totalReadingTimeMinutes": 2083
+    },
+    {
+      "name": "251 Jepitan Baju",
+      "path": "gemini/benda/251 Jepitan Baju",
+      "metadataPath": "gemini/benda/251 Jepitan Baju/meta.json",
+      "totalFileCount": 932,
+      "totalReadingTimeMinutes": 6978
+    },
+    {
+      "name": "252 Jepit Rambut",
+      "path": "gemini/benda/252 Jepit Rambut",
+      "metadataPath": "gemini/benda/252 Jepit Rambut/meta.json",
+      "totalFileCount": 960,
+      "totalReadingTimeMinutes": 7116
+    },
+    {
+      "name": "253 Telenan",
+      "path": "gemini/benda/253 Telenan",
+      "metadataPath": "gemini/benda/253 Telenan/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 6833
+    },
+    {
+      "name": "254 Batu Sungai",
+      "path": "gemini/benda/254 Batu Sungai",
+      "metadataPath": "gemini/benda/254 Batu Sungai/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6921
+    },
+    {
+      "name": "255 Lilin Ulang Tahun",
+      "path": "gemini/benda/255 Lilin Ulang Tahun",
+      "metadataPath": "gemini/benda/255 Lilin Ulang Tahun/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 6853
+    },
+    {
+      "name": "256 Pipa Rokok",
+      "path": "gemini/benda/256 Pipa Rokok",
+      "metadataPath": "gemini/benda/256 Pipa Rokok/meta.json",
+      "totalFileCount": 956,
+      "totalReadingTimeMinutes": 7026
+    },
+    {
+      "name": "257 Balon Udara",
+      "path": "gemini/benda/257 Balon Udara",
+      "metadataPath": "gemini/benda/257 Balon Udara/meta.json",
+      "totalFileCount": 484,
+      "totalReadingTimeMinutes": 2685
+    },
+    {
+      "name": "258 Tepung Terigu",
+      "path": "gemini/benda/258 Tepung Terigu",
+      "metadataPath": "gemini/benda/258 Tepung Terigu/meta.json",
+      "totalFileCount": 412,
+      "totalReadingTimeMinutes": 2102
+    },
+    {
+      "name": "259 Tepung Tapioka",
+      "path": "gemini/benda/259 Tepung Tapioka",
+      "metadataPath": "gemini/benda/259 Tepung Tapioka/meta.json",
+      "totalFileCount": 382,
+      "totalReadingTimeMinutes": 1912
+    },
+    {
+      "name": "260 Gula Pasir",
+      "path": "gemini/benda/260 Gula Pasir",
+      "metadataPath": "gemini/benda/260 Gula Pasir/meta.json",
+      "totalFileCount": 397,
+      "totalReadingTimeMinutes": 2007
+    },
+    {
+      "name": "261 Mentega",
+      "path": "gemini/benda/261 Mentega",
+      "metadataPath": "gemini/benda/261 Mentega/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 7111
+    },
+    {
+      "name": "262 Baking Soda",
+      "path": "gemini/benda/262 Baking Soda",
+      "metadataPath": "gemini/benda/262 Baking Soda/meta.json",
+      "totalFileCount": 933,
+      "totalReadingTimeMinutes": 6953
+    },
+    {
+      "name": "263 Lada Hitam",
+      "path": "gemini/benda/263 Lada Hitam",
+      "metadataPath": "gemini/benda/263 Lada Hitam/meta.json",
+      "totalFileCount": 930,
+      "totalReadingTimeMinutes": 7117
+    },
+    {
+      "name": "264 Cengkeh",
+      "path": "gemini/benda/264 Cengkeh",
+      "metadataPath": "gemini/benda/264 Cengkeh/meta.json",
+      "totalFileCount": 925,
+      "totalReadingTimeMinutes": 7195
+    },
+    {
+      "name": "265 Jahe",
+      "path": "gemini/benda/265 Jahe",
+      "metadataPath": "gemini/benda/265 Jahe/meta.json",
+      "totalFileCount": 933,
+      "totalReadingTimeMinutes": 7238
+    },
+    {
+      "name": "266 Saos Tomat",
+      "path": "gemini/benda/266 Saos Tomat",
+      "metadataPath": "gemini/benda/266 Saos Tomat/meta.json",
+      "totalFileCount": 404,
+      "totalReadingTimeMinutes": 2101
+    },
+    {
+      "name": "267 Mengukus",
+      "path": "gemini/benda/267 Mengukus",
+      "metadataPath": "gemini/benda/267 Mengukus/meta.json",
+      "totalFileCount": 391,
+      "totalReadingTimeMinutes": 1954
+    },
+    {
+      "name": "268 Slow Cooking",
+      "path": "gemini/benda/268 Slow Cooking",
+      "metadataPath": "gemini/benda/268 Slow Cooking/meta.json",
+      "totalFileCount": 432,
+      "totalReadingTimeMinutes": 2146
+    },
+    {
+      "name": "269 Kaldu",
+      "path": "gemini/benda/269 Kaldu",
+      "metadataPath": "gemini/benda/269 Kaldu/meta.json",
+      "totalFileCount": 395,
+      "totalReadingTimeMinutes": 2002
+    },
+    {
+      "name": "270 Beton",
+      "path": "gemini/benda/270 Beton",
+      "metadataPath": "gemini/benda/270 Beton/meta.json",
+      "totalFileCount": 397,
+      "totalReadingTimeMinutes": 2054
+    },
+    {
+      "name": "271 Oli Mesin",
+      "path": "gemini/benda/271 Oli Mesin",
+      "metadataPath": "gemini/benda/271 Oli Mesin/meta.json",
+      "totalFileCount": 939,
+      "totalReadingTimeMinutes": 7063
+    },
+    {
+      "name": "272 Mesin Diesel",
+      "path": "gemini/benda/272 Mesin Diesel",
+      "metadataPath": "gemini/benda/272 Mesin Diesel/meta.json",
+      "totalFileCount": 927,
+      "totalReadingTimeMinutes": 6743
+    },
+    {
+      "name": "273 Pompa Vakum",
+      "path": "gemini/benda/273 Pompa Vakum",
+      "metadataPath": "gemini/benda/273 Pompa Vakum/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 6775
+    },
+    {
+      "name": "274 Bor Tanah",
+      "path": "gemini/benda/274 Bor Tanah",
+      "metadataPath": "gemini/benda/274 Bor Tanah/meta.json",
+      "totalFileCount": 954,
+      "totalReadingTimeMinutes": 6961
+    },
+    {
+      "name": "275 Adonan Semen",
+      "path": "gemini/benda/275 Adonan Semen",
+      "metadataPath": "gemini/benda/275 Adonan Semen/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 6949
+    },
+    {
+      "name": "276 Nitrogen Cair",
+      "path": "gemini/benda/276 Nitrogen Cair",
+      "metadataPath": "gemini/benda/276 Nitrogen Cair/meta.json",
+      "totalFileCount": 933,
+      "totalReadingTimeMinutes": 7011
+    },
+    {
+      "name": "277 Pembajakan",
+      "path": "gemini/benda/277 Pembajakan",
+      "metadataPath": "gemini/benda/277 Pembajakan/meta.json",
+      "totalFileCount": 415,
+      "totalReadingTimeMinutes": 2306
+    },
+    {
+      "name": "278 Benih",
+      "path": "gemini/benda/278 Benih",
+      "metadataPath": "gemini/benda/278 Benih/meta.json",
+      "totalFileCount": 420,
+      "totalReadingTimeMinutes": 2159
+    },
+    {
+      "name": "279 Irigasi",
+      "path": "gemini/benda/279 Irigasi",
+      "metadataPath": "gemini/benda/279 Irigasi/meta.json",
+      "totalFileCount": 364,
+      "totalReadingTimeMinutes": 1874
+    },
+    {
+      "name": "280 Hidroponik",
+      "path": "gemini/benda/280 Hidroponik",
+      "metadataPath": "gemini/benda/280 Hidroponik/meta.json",
+      "totalFileCount": 399,
+      "totalReadingTimeMinutes": 1976
+    },
+    {
+      "name": "281 Rumah Kaca",
+      "path": "gemini/benda/281 Rumah Kaca",
+      "metadataPath": "gemini/benda/281 Rumah Kaca/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 6902
+    },
+    {
+      "name": "282 Pelet Makanan Ternak",
+      "path": "gemini/benda/282 Pelet Makanan Ternak",
+      "metadataPath": "gemini/benda/282 Pelet Makanan Ternak/meta.json",
+      "totalFileCount": 949,
+      "totalReadingTimeMinutes": 7050
+    },
+    {
+      "name": "283 Karung Goni",
+      "path": "gemini/benda/283 Karung Goni",
+      "metadataPath": "gemini/benda/283 Karung Goni/meta.json",
+      "totalFileCount": 707,
+      "totalReadingTimeMinutes": 4810
+    },
+    {
+      "name": "284 Serat Optik",
+      "path": "gemini/benda/284 Serat Optik",
+      "metadataPath": "gemini/benda/284 Serat Optik/meta.json",
+      "totalFileCount": 400,
+      "totalReadingTimeMinutes": 2075
+    },
+    {
+      "name": "285 Jaringan Server",
+      "path": "gemini/benda/285 Jaringan Server",
+      "metadataPath": "gemini/benda/285 Jaringan Server/meta.json",
+      "totalFileCount": 410,
+      "totalReadingTimeMinutes": 2108
+    },
+    {
+      "name": "286 Aspirin",
+      "path": "gemini/benda/286 Aspirin",
+      "metadataPath": "gemini/benda/286 Aspirin/meta.json",
+      "totalFileCount": 431,
+      "totalReadingTimeMinutes": 2196
+    },
+    {
+      "name": "287 Kafein",
+      "path": "gemini/benda/287 Kafein",
+      "metadataPath": "gemini/benda/287 Kafein/meta.json",
+      "totalFileCount": 398,
+      "totalReadingTimeMinutes": 2005
+    },
+    {
+      "name": "288 Senyawa Logam",
+      "path": "gemini/benda/288 Senyawa Logam",
+      "metadataPath": "gemini/benda/288 Senyawa Logam/meta.json",
+      "totalFileCount": 404,
+      "totalReadingTimeMinutes": 2067
+    },
+    {
+      "name": "289 Pigmen",
+      "path": "gemini/benda/289 Pigmen",
+      "metadataPath": "gemini/benda/289 Pigmen/meta.json",
+      "totalFileCount": 396,
+      "totalReadingTimeMinutes": 2047
+    },
+    {
+      "name": "290 Lemak Nabati",
+      "path": "gemini/benda/290 Lemak Nabati",
+      "metadataPath": "gemini/benda/290 Lemak Nabati/meta.json",
+      "totalFileCount": 393,
+      "totalReadingTimeMinutes": 1990
+    },
+    {
+      "name": "291 Diet Keto",
+      "path": "gemini/benda/291 Diet Keto",
+      "metadataPath": "gemini/benda/291 Diet Keto/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 6651
+    },
+    {
+      "name": "292 Diet Paleo",
+      "path": "gemini/benda/292 Diet Paleo",
+      "metadataPath": "gemini/benda/292 Diet Paleo/meta.json",
+      "totalFileCount": 922,
+      "totalReadingTimeMinutes": 6566
+    },
+    {
+      "name": "293 Monopoli",
+      "path": "gemini/benda/293 Monopoli",
+      "metadataPath": "gemini/benda/293 Monopoli/meta.json",
+      "totalFileCount": 895,
+      "totalReadingTimeMinutes": 7065
+    },
+    {
+      "name": "294 Kartu Remi",
+      "path": "gemini/benda/294 Kartu Remi",
+      "metadataPath": "gemini/benda/294 Kartu Remi/meta.json",
+      "totalFileCount": 933,
+      "totalReadingTimeMinutes": 7081
+    },
+    {
+      "name": "295 Kartu Koleksi",
+      "path": "gemini/benda/295 Kartu Koleksi",
+      "metadataPath": "gemini/benda/295 Kartu Koleksi/meta.json",
+      "totalFileCount": 930,
+      "totalReadingTimeMinutes": 7097
+    },
+    {
+      "name": "296 Kubus Rubik",
+      "path": "gemini/benda/296 Kubus Rubik",
+      "metadataPath": "gemini/benda/296 Kubus Rubik/meta.json",
+      "totalFileCount": 893,
+      "totalReadingTimeMinutes": 6480
+    },
+    {
+      "name": "297 GPU Terbaru",
+      "path": "gemini/benda/297 GPU Terbaru",
+      "metadataPath": "gemini/benda/297 GPU Terbaru/meta.json",
+      "totalFileCount": 433,
+      "totalReadingTimeMinutes": 2194
+    },
+    {
+      "name": "298 Mikrotransaksi",
+      "path": "gemini/benda/298 Mikrotransaksi",
+      "metadataPath": "gemini/benda/298 Mikrotransaksi/meta.json",
+      "totalFileCount": 420,
+      "totalReadingTimeMinutes": 2077
+    },
+    {
+      "name": "299 Game RPG",
+      "path": "gemini/benda/299 Game RPG",
+      "metadataPath": "gemini/benda/299 Game RPG/meta.json",
+      "totalFileCount": 389,
+      "totalReadingTimeMinutes": 1979
+    },
+    {
+      "name": "300 Idle Game",
+      "path": "gemini/benda/300 Idle Game",
+      "metadataPath": "gemini/benda/300 Idle Game/meta.json",
+      "totalFileCount": 433,
+      "totalReadingTimeMinutes": 2162
+    },
+    {
+      "name": "301 Visual Novel",
+      "path": "gemini/benda/301 Visual Novel",
+      "metadataPath": "gemini/benda/301 Visual Novel/meta.json",
+      "totalFileCount": 874,
+      "totalReadingTimeMinutes": 6561
+    },
+    {
+      "name": "302 Easter Egg",
+      "path": "gemini/benda/302 Easter Egg",
+      "metadataPath": "gemini/benda/302 Easter Egg/meta.json",
+      "totalFileCount": 904,
+      "totalReadingTimeMinutes": 6859
+    },
+    {
+      "name": "303 Pay to Win",
+      "path": "gemini/benda/303 Pay to Win",
+      "metadataPath": "gemini/benda/303 Pay to Win/meta.json",
+      "totalFileCount": 930,
+      "totalReadingTimeMinutes": 6985
+    },
+    {
+      "name": "304 Side Quest",
+      "path": "gemini/benda/304 Side Quest",
+      "metadataPath": "gemini/benda/304 Side Quest/meta.json",
+      "totalFileCount": 901,
+      "totalReadingTimeMinutes": 7026
+    },
+    {
+      "name": "305 Sistem Gacha",
+      "path": "gemini/benda/305 Sistem Gacha",
+      "metadataPath": "gemini/benda/305 Sistem Gacha/meta.json",
+      "totalFileCount": 910,
+      "totalReadingTimeMinutes": 6745
+    },
+    {
+      "name": "306 Roguelike",
+      "path": "gemini/benda/306 Roguelike",
+      "metadataPath": "gemini/benda/306 Roguelike/meta.json",
+      "totalFileCount": 673,
+      "totalReadingTimeMinutes": 4822
+    },
+    {
+      "name": "307 DLC",
+      "path": "gemini/benda/307 DLC",
+      "metadataPath": "gemini/benda/307 DLC/meta.json",
+      "totalFileCount": 402,
+      "totalReadingTimeMinutes": 2063
+    },
+    {
+      "name": "308 Inventori",
+      "path": "gemini/benda/308 Inventori",
+      "metadataPath": "gemini/benda/308 Inventori/meta.json",
+      "totalFileCount": 428,
+      "totalReadingTimeMinutes": 2208
+    },
+    {
+      "name": "309 Stamina Bar",
+      "path": "gemini/benda/309 Stamina Bar",
+      "metadataPath": "gemini/benda/309 Stamina Bar/meta.json",
+      "totalFileCount": 435,
+      "totalReadingTimeMinutes": 2204
+    },
+    {
+      "name": "310 Dungeon Gelap",
+      "path": "gemini/benda/310 Dungeon Gelap",
+      "metadataPath": "gemini/benda/310 Dungeon Gelap/meta.json",
+      "totalFileCount": 436,
+      "totalReadingTimeMinutes": 2248
+    },
+    {
+      "name": "311 Season Pass",
+      "path": "gemini/benda/311 Season Pass",
+      "metadataPath": "gemini/benda/311 Season Pass/meta.json",
+      "totalFileCount": 857,
+      "totalReadingTimeMinutes": 6335
+    },
+    {
+      "name": "312 Ending Alternatif",
+      "path": "gemini/benda/312 Ending Alternatif",
+      "metadataPath": "gemini/benda/312 Ending Alternatif/meta.json",
+      "totalFileCount": 895,
+      "totalReadingTimeMinutes": 6324
+    },
+    {
+      "name": "313 Jump Scare",
+      "path": "gemini/benda/313 Jump Scare",
+      "metadataPath": "gemini/benda/313 Jump Scare/meta.json",
+      "totalFileCount": 859,
+      "totalReadingTimeMinutes": 6079
+    },
+    {
+      "name": "314 Hompimpa",
+      "path": "gemini/benda/314 Hompimpa",
+      "metadataPath": "gemini/benda/314 Hompimpa/meta.json",
+      "totalFileCount": 828,
+      "totalReadingTimeMinutes": 5897
+    },
+    {
+      "name": "315 Permainan Bekel",
+      "path": "gemini/benda/315 Permainan Bekel",
+      "metadataPath": "gemini/benda/315 Permainan Bekel/meta.json",
+      "totalFileCount": 856,
+      "totalReadingTimeMinutes": 6175
+    },
+    {
+      "name": "316 Permainan Tebak Kata",
+      "path": "gemini/benda/316 Permainan Tebak Kata",
+      "metadataPath": "gemini/benda/316 Permainan Tebak Kata/meta.json",
+      "totalFileCount": 844,
+      "totalReadingTimeMinutes": 5743
+    },
+    {
+      "name": "317 Proyektor Presentasi",
+      "path": "gemini/benda/317 Proyektor Presentasi",
+      "metadataPath": "gemini/benda/317 Proyektor Presentasi/meta.json",
+      "totalFileCount": 908,
+      "totalReadingTimeMinutes": 6141
+    },
+    {
+      "name": "318 Stapler",
+      "path": "gemini/benda/318 Stapler",
+      "metadataPath": "gemini/benda/318 Stapler/meta.json",
+      "totalFileCount": 896,
+      "totalReadingTimeMinutes": 6531
+    },
+    {
+      "name": "319 Map Folder",
+      "path": "gemini/benda/319 Map Folder",
+      "metadataPath": "gemini/benda/319 Map Folder/meta.json",
+      "totalFileCount": 502,
+      "totalReadingTimeMinutes": 2916
+    },
+    {
+      "name": "320 Highliter Warna-warni",
+      "path": "gemini/benda/320 Highliter Warna-warni",
+      "metadataPath": "gemini/benda/320 Highliter Warna-warni/meta.json",
+      "totalFileCount": 425,
+      "totalReadingTimeMinutes": 2152
+    },
+    {
+      "name": "321 Penghapus Karet",
+      "path": "gemini/benda/321 Penghapus Karet",
+      "metadataPath": "gemini/benda/321 Penghapus Karet/meta.json",
+      "totalFileCount": 955,
+      "totalReadingTimeMinutes": 7138
+    },
+    {
+      "name": "322 Ruang Istirahat",
+      "path": "gemini/benda/322 Ruang Istirahat",
+      "metadataPath": "gemini/benda/322 Ruang Istirahat/meta.json",
+      "totalFileCount": 956,
+      "totalReadingTimeMinutes": 6805
+    },
+    {
+      "name": "323 Surat Jalan",
+      "path": "gemini/benda/323 Surat Jalan",
+      "metadataPath": "gemini/benda/323 Surat Jalan/meta.json",
+      "totalFileCount": 946,
+      "totalReadingTimeMinutes": 7020
+    },
+    {
+      "name": "324 Rapat Rutin",
+      "path": "gemini/benda/324 Rapat Rutin",
+      "metadataPath": "gemini/benda/324 Rapat Rutin/meta.json",
+      "totalFileCount": 955,
+      "totalReadingTimeMinutes": 6614
+    },
+    {
+      "name": "325 Proposal Bisnis",
+      "path": "gemini/benda/325 Proposal Bisnis",
+      "metadataPath": "gemini/benda/325 Proposal Bisnis/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6635
+    },
+    {
+      "name": "326 Termometer",
+      "path": "gemini/benda/326 Termometer",
+      "metadataPath": "gemini/benda/326 Termometer/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 6849
+    },
+    {
+      "name": "327 Ikan Sidat",
+      "path": "gemini/benda/327 Ikan Sidat",
+      "metadataPath": "gemini/benda/327 Ikan Sidat/meta.json",
+      "totalFileCount": 464,
+      "totalReadingTimeMinutes": 2739
+    },
+    {
+      "name": "328 Ikan Bandeng",
+      "path": "gemini/benda/328 Ikan Bandeng",
+      "metadataPath": "gemini/benda/328 Ikan Bandeng/meta.json",
+      "totalFileCount": 378,
+      "totalReadingTimeMinutes": 1944
+    },
+    {
+      "name": "329 Jagung",
+      "path": "gemini/benda/329 Jagung",
+      "metadataPath": "gemini/benda/329 Jagung/meta.json",
+      "totalFileCount": 378,
+      "totalReadingTimeMinutes": 1922
+    },
+    {
+      "name": "330 Popcorn",
+      "path": "gemini/benda/330 Popcorn",
+      "metadataPath": "gemini/benda/330 Popcorn/meta.json",
+      "totalFileCount": 404,
+      "totalReadingTimeMinutes": 2045
+    },
+    {
+      "name": "331 Telur",
+      "path": "gemini/benda/331 Telur",
+      "metadataPath": "gemini/benda/331 Telur/meta.json",
+      "totalFileCount": 1303,
+      "totalReadingTimeMinutes": 10287
+    },
+    {
+      "name": "332 Brownies Coklat",
+      "path": "gemini/benda/332 Brownies Coklat",
+      "metadataPath": "gemini/benda/332 Brownies Coklat/meta.json",
+      "totalFileCount": 906,
+      "totalReadingTimeMinutes": 6674
+    },
+    {
+      "name": "333 Rolling Pin",
+      "path": "gemini/benda/333 Rolling Pin",
+      "metadataPath": "gemini/benda/333 Rolling Pin/meta.json",
+      "totalFileCount": 966,
+      "totalReadingTimeMinutes": 7104
+    },
+    {
+      "name": "335 Banana Split",
+      "path": "gemini/benda/335 Banana Split",
+      "metadataPath": "gemini/benda/335 Banana Split/meta.json",
+      "totalFileCount": 924,
+      "totalReadingTimeMinutes": 6921
+    },
+    {
+      "name": "335 Mochi",
+      "path": "gemini/benda/335 Mochi",
+      "metadataPath": "gemini/benda/335 Mochi/meta.json",
+      "totalFileCount": 757,
+      "totalReadingTimeMinutes": 5460
+    },
+    {
+      "name": "336 Bubur",
+      "path": "gemini/benda/336 Bubur",
+      "metadataPath": "gemini/benda/336 Bubur/meta.json",
+      "totalFileCount": 392,
+      "totalReadingTimeMinutes": 1961
+    },
+    {
+      "name": "337 Sekolah Hewan Peliharaan",
+      "path": "gemini/benda/337 Sekolah Hewan Peliharaan",
+      "metadataPath": "gemini/benda/337 Sekolah Hewan Peliharaan/meta.json",
+      "totalFileCount": 399,
+      "totalReadingTimeMinutes": 2007
+    },
+    {
+      "name": "338 Taman Safari",
+      "path": "gemini/benda/338 Taman Safari",
+      "metadataPath": "gemini/benda/338 Taman Safari/meta.json",
+      "totalFileCount": 420,
+      "totalReadingTimeMinutes": 2157
+    },
+    {
+      "name": "339 Waterpark",
+      "path": "gemini/benda/339 Waterpark",
+      "metadataPath": "gemini/benda/339 Waterpark/meta.json",
+      "totalFileCount": 391,
+      "totalReadingTimeMinutes": 2016
+    },
+    {
+      "name": "340 Roller Coaster",
+      "path": "gemini/benda/340 Roller Coaster",
+      "metadataPath": "gemini/benda/340 Roller Coaster/meta.json",
+      "totalFileCount": 426,
+      "totalReadingTimeMinutes": 2113
+    },
+    {
+      "name": "341 Wahana Rumah Hantu",
+      "path": "gemini/benda/341 Wahana Rumah Hantu",
+      "metadataPath": "gemini/benda/341 Wahana Rumah Hantu/meta.json",
+      "totalFileCount": 952,
+      "totalReadingTimeMinutes": 6829
+    },
+    {
+      "name": "342 Foodcourt",
+      "path": "gemini/benda/342 Foodcourt",
+      "metadataPath": "gemini/benda/342 Foodcourt/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 6750
+    },
+    {
+      "name": "343 Pusat Oleh-oleh",
+      "path": "gemini/benda/343 Pusat Oleh-oleh",
+      "metadataPath": "gemini/benda/343 Pusat Oleh-oleh/meta.json",
+      "totalFileCount": 946,
+      "totalReadingTimeMinutes": 6978
+    },
+    {
+      "name": "344 Night Market",
+      "path": "gemini/benda/344 Night Market",
+      "metadataPath": "gemini/benda/344 Night Market/meta.json",
+      "totalFileCount": 956,
+      "totalReadingTimeMinutes": 7011
+    },
+    {
+      "name": "345 Writer's Block",
+      "path": "gemini/benda/345 Writer's Block",
+      "metadataPath": "gemini/benda/345 Writer's Block/meta.json",
+      "totalFileCount": 962,
+      "totalReadingTimeMinutes": 7047
+    },
+    {
+      "name": "346 Ruang Guru",
+      "path": "gemini/benda/346 Ruang Guru",
+      "metadataPath": "gemini/benda/346 Ruang Guru/meta.json",
+      "totalFileCount": 515,
+      "totalReadingTimeMinutes": 2989
+    },
+    {
+      "name": "347 Bangku Sekolah",
+      "path": "gemini/benda/347 Bangku Sekolah",
+      "metadataPath": "gemini/benda/347 Bangku Sekolah/meta.json",
+      "totalFileCount": 411,
+      "totalReadingTimeMinutes": 2091
+    },
+    {
+      "name": "348 Flashcard",
+      "path": "gemini/benda/348 Flashcard",
+      "metadataPath": "gemini/benda/348 Flashcard/meta.json",
+      "totalFileCount": 437,
+      "totalReadingTimeMinutes": 2156
+    },
+    {
+      "name": "349 Buku Pelajaran Bahasa Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris",
+      "metadataPath": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/meta.json",
+      "totalFileCount": 411,
+      "totalReadingTimeMinutes": 2090
+    },
+    {
+      "name": "350 Anak Magang",
+      "path": "gemini/benda/350 Anak Magang",
+      "metadataPath": "gemini/benda/350 Anak Magang/meta.json",
+      "totalFileCount": 420,
+      "totalReadingTimeMinutes": 2186
+    },
+    {
+      "name": "351 Klub Debat",
+      "path": "gemini/benda/351 Klub Debat",
+      "metadataPath": "gemini/benda/351 Klub Debat/meta.json",
+      "totalFileCount": 908,
+      "totalReadingTimeMinutes": 6561
+    },
+    {
+      "name": "352 Emoji dan Emoticon",
+      "path": "gemini/benda/352 Emoji dan Emoticon",
+      "metadataPath": "gemini/benda/352 Emoji dan Emoticon/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 6968
+    },
+    {
+      "name": "353 Suara Pengumuman",
+      "path": "gemini/benda/353 Suara Pengumuman",
+      "metadataPath": "gemini/benda/353 Suara Pengumuman/meta.json",
+      "totalFileCount": 952,
+      "totalReadingTimeMinutes": 7098
+    },
+    {
+      "name": "354 Stasiun Kereta",
+      "path": "gemini/benda/354 Stasiun Kereta",
+      "metadataPath": "gemini/benda/354 Stasiun Kereta/meta.json",
+      "totalFileCount": 955,
+      "totalReadingTimeMinutes": 6910
+    },
+    {
+      "name": "355 Loket",
+      "path": "gemini/benda/355 Loket",
+      "metadataPath": "gemini/benda/355 Loket/meta.json",
+      "totalFileCount": 968,
+      "totalReadingTimeMinutes": 6852
+    },
+    {
+      "name": "356 Antrian",
+      "path": "gemini/benda/356 Antrian",
+      "metadataPath": "gemini/benda/356 Antrian/meta.json",
+      "totalFileCount": 490,
+      "totalReadingTimeMinutes": 2628
+    },
+    {
+      "name": "357 Di Atas Meja Makan",
+      "path": "gemini/benda/357 Di Atas Meja Makan",
+      "metadataPath": "gemini/benda/357 Di Atas Meja Makan/meta.json",
+      "totalFileCount": 438,
+      "totalReadingTimeMinutes": 2121
+    },
+    {
+      "name": "358 Tirai Jendela",
+      "path": "gemini/benda/358 Tirai Jendela",
+      "metadataPath": "gemini/benda/358 Tirai Jendela/meta.json",
+      "totalFileCount": 429,
+      "totalReadingTimeMinutes": 2145
+    },
+    {
+      "name": "359 Stop Kontak",
+      "path": "gemini/benda/359 Stop Kontak",
+      "metadataPath": "gemini/benda/359 Stop Kontak/meta.json",
+      "totalFileCount": 435,
+      "totalReadingTimeMinutes": 2247
+    },
+    {
+      "name": "360 Blender",
+      "path": "gemini/benda/360 Blender",
+      "metadataPath": "gemini/benda/360 Blender/meta.json",
+      "totalFileCount": 459,
+      "totalReadingTimeMinutes": 2292
+    },
+    {
+      "name": "361 Rice Cooker",
+      "path": "gemini/benda/361 Rice Cooker",
+      "metadataPath": "gemini/benda/361 Rice Cooker/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 6799
+    },
+    {
+      "name": "362 Mixer",
+      "path": "gemini/benda/362 Mixer",
+      "metadataPath": "gemini/benda/362 Mixer/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 6875
+    },
+    {
+      "name": "363 Teko",
+      "path": "gemini/benda/363 Teko",
+      "metadataPath": "gemini/benda/363 Teko/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6824
+    },
+    {
+      "name": "364 Pembuka Botol",
+      "path": "gemini/benda/364 Pembuka Botol",
+      "metadataPath": "gemini/benda/364 Pembuka Botol/meta.json",
+      "totalFileCount": 962,
+      "totalReadingTimeMinutes": 7109
+    },
+    {
+      "name": "365 Pembuka Kaleng",
+      "path": "gemini/benda/365 Pembuka Kaleng",
+      "metadataPath": "gemini/benda/365 Pembuka Kaleng/meta.json",
+      "totalFileCount": 963,
+      "totalReadingTimeMinutes": 7118
+    },
+    {
+      "name": "366 Gantungan Baju",
+      "path": "gemini/benda/366 Gantungan Baju",
+      "metadataPath": "gemini/benda/366 Gantungan Baju/meta.json",
+      "totalFileCount": 521,
+      "totalReadingTimeMinutes": 3070
+    },
+    {
+      "name": "367 Keran Air",
+      "path": "gemini/benda/367 Keran Air",
+      "metadataPath": "gemini/benda/367 Keran Air/meta.json",
+      "totalFileCount": 419,
+      "totalReadingTimeMinutes": 2106
+    },
+    {
+      "name": "368 Gayung Air",
+      "path": "gemini/benda/368 Gayung Air",
+      "metadataPath": "gemini/benda/368 Gayung Air/meta.json",
+      "totalFileCount": 418,
+      "totalReadingTimeMinutes": 2115
+    },
+    {
+      "name": "369 Handuk Mandi",
+      "path": "gemini/benda/369 Handuk Mandi",
+      "metadataPath": "gemini/benda/369 Handuk Mandi/meta.json",
+      "totalFileCount": 436,
+      "totalReadingTimeMinutes": 2173
+    },
+    {
+      "name": "370 Shower Gel",
+      "path": "gemini/benda/370 Shower Gel",
+      "metadataPath": "gemini/benda/370 Shower Gel/meta.json",
+      "totalFileCount": 431,
+      "totalReadingTimeMinutes": 2175
+    },
+    {
+      "name": "371 Sabun Cuci Tangan",
+      "path": "gemini/benda/371 Sabun Cuci Tangan",
+      "metadataPath": "gemini/benda/371 Sabun Cuci Tangan/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 7192
+    },
+    {
+      "name": "372 Hiasan Dinding",
+      "path": "gemini/benda/372 Hiasan Dinding",
+      "metadataPath": "gemini/benda/372 Hiasan Dinding/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 6846
+    },
+    {
+      "name": "373 Spons Cuci Piring",
+      "path": "gemini/benda/373 Spons Cuci Piring",
+      "metadataPath": "gemini/benda/373 Spons Cuci Piring/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 6711
+    },
+    {
+      "name": "374 Bintang Laut (bagian 1)",
+      "path": "gemini/benda/374 Bintang Laut (bagian 1)",
+      "metadataPath": "gemini/benda/374 Bintang Laut (bagian 1)/meta.json",
+      "totalFileCount": 420,
+      "totalReadingTimeMinutes": 2171
+    },
+    {
+      "name": "375 Foto Orang Penting",
+      "path": "gemini/benda/375 Foto Orang Penting",
+      "metadataPath": "gemini/benda/375 Foto Orang Penting/meta.json",
+      "totalFileCount": 855,
+      "totalReadingTimeMinutes": 5985
+    },
+    {
+      "name": "376 Pejabat Penting",
+      "path": "gemini/benda/376 Pejabat Penting",
+      "metadataPath": "gemini/benda/376 Pejabat Penting/meta.json",
+      "totalFileCount": 391,
+      "totalReadingTimeMinutes": 2011
+    },
+    {
+      "name": "377 Superfood",
+      "path": "gemini/benda/377 Superfood",
+      "metadataPath": "gemini/benda/377 Superfood/meta.json",
+      "totalFileCount": 391,
+      "totalReadingTimeMinutes": 1983
+    },
+    {
+      "name": "378 Makanan Impor",
+      "path": "gemini/benda/378 Makanan Impor",
+      "metadataPath": "gemini/benda/378 Makanan Impor/meta.json",
+      "totalFileCount": 404,
+      "totalReadingTimeMinutes": 2050
+    },
+    {
+      "name": "379 T-Rex",
+      "path": "gemini/benda/379 T-Rex",
+      "metadataPath": "gemini/benda/379 T-Rex/meta.json",
+      "totalFileCount": 409,
+      "totalReadingTimeMinutes": 2067
+    },
+    {
+      "name": "380 Naga",
+      "path": "gemini/benda/380 Naga",
+      "metadataPath": "gemini/benda/380 Naga/meta.json",
+      "totalFileCount": 443,
+      "totalReadingTimeMinutes": 2335
+    },
+    {
+      "name": "381 Bandara",
+      "path": "gemini/benda/381 Bandara",
+      "metadataPath": "gemini/benda/381 Bandara/meta.json",
+      "totalFileCount": 957,
+      "totalReadingTimeMinutes": 6980
+    },
+    {
+      "name": "382 Seafood",
+      "path": "gemini/benda/382 Seafood",
+      "metadataPath": "gemini/benda/382 Seafood/meta.json",
+      "totalFileCount": 932,
+      "totalReadingTimeMinutes": 7074
+    },
+    {
+      "name": "383 Balai Kota",
+      "path": "gemini/benda/383 Balai Kota",
+      "metadataPath": "gemini/benda/383 Balai Kota/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 7046
+    },
+    {
+      "name": "384 Perpustakaan",
+      "path": "gemini/benda/384 Perpustakaan",
+      "metadataPath": "gemini/benda/384 Perpustakaan/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 7074
+    },
+    {
+      "name": "385 Museum",
+      "path": "gemini/benda/385 Museum",
+      "metadataPath": "gemini/benda/385 Museum/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 6918
+    },
+    {
+      "name": "386 Taksi",
+      "path": "gemini/benda/386 Taksi",
+      "metadataPath": "gemini/benda/386 Taksi/meta.json",
+      "totalFileCount": 456,
+      "totalReadingTimeMinutes": 2354
+    },
+    {
+      "name": "387 Penyeberangan Jalan",
+      "path": "gemini/benda/387 Penyeberangan Jalan",
+      "metadataPath": "gemini/benda/387 Penyeberangan Jalan/meta.json",
+      "totalFileCount": 437,
+      "totalReadingTimeMinutes": 2167
+    },
+    {
+      "name": "388 Bengkel Servis",
+      "path": "gemini/benda/388 Bengkel Servis",
+      "metadataPath": "gemini/benda/388 Bengkel Servis/meta.json",
+      "totalFileCount": 407,
+      "totalReadingTimeMinutes": 2073
+    },
+    {
+      "name": "389 Pameran Budaya",
+      "path": "gemini/benda/389 Pameran Budaya",
+      "metadataPath": "gemini/benda/389 Pameran Budaya/meta.json",
+      "totalFileCount": 389,
+      "totalReadingTimeMinutes": 1977
+    },
+    {
+      "name": "390 Kota Pintar",
+      "path": "gemini/benda/390 Kota Pintar",
+      "metadataPath": "gemini/benda/390 Kota Pintar/meta.json",
+      "totalFileCount": 376,
+      "totalReadingTimeMinutes": 1969
+    },
+    {
+      "name": "391 Kepadatan Penduduk",
+      "path": "gemini/benda/391 Kepadatan Penduduk",
+      "metadataPath": "gemini/benda/391 Kepadatan Penduduk/meta.json",
+      "totalFileCount": 948,
+      "totalReadingTimeMinutes": 7422
+    },
+    {
+      "name": "392 Saham",
+      "path": "gemini/benda/392 Saham",
+      "metadataPath": "gemini/benda/392 Saham/meta.json",
+      "totalFileCount": 925,
+      "totalReadingTimeMinutes": 6665
+    },
+    {
+      "name": "393 Angka Sial",
+      "path": "gemini/benda/393 Angka Sial",
+      "metadataPath": "gemini/benda/393 Angka Sial/meta.json",
+      "totalFileCount": 934,
+      "totalReadingTimeMinutes": 6806
+    },
+    {
+      "name": "394 Angka Keberuntungan",
+      "path": "gemini/benda/394 Angka Keberuntungan",
+      "metadataPath": "gemini/benda/394 Angka Keberuntungan/meta.json",
+      "totalFileCount": 945,
+      "totalReadingTimeMinutes": 6829
+    },
+    {
+      "name": "395 Asap Tebal",
+      "path": "gemini/benda/395 Asap Tebal",
+      "metadataPath": "gemini/benda/395 Asap Tebal/meta.json",
+      "totalFileCount": 921,
+      "totalReadingTimeMinutes": 6882
+    },
+    {
+      "name": "396 Kerja Part Time",
+      "path": "gemini/benda/396 Kerja Part Time",
+      "metadataPath": "gemini/benda/396 Kerja Part Time/meta.json",
+      "totalFileCount": 479,
+      "totalReadingTimeMinutes": 2815
+    },
+    {
+      "name": "397 Kenaikan Gaji",
+      "path": "gemini/benda/397 Kenaikan Gaji",
+      "metadataPath": "gemini/benda/397 Kenaikan Gaji/meta.json",
+      "totalFileCount": 434,
+      "totalReadingTimeMinutes": 2234
+    },
+    {
+      "name": "398 Kenaikan Pangkat",
+      "path": "gemini/benda/398 Kenaikan Pangkat",
+      "metadataPath": "gemini/benda/398 Kenaikan Pangkat/meta.json",
+      "totalFileCount": 416,
+      "totalReadingTimeMinutes": 2169
+    },
+    {
+      "name": "399 Gorong-gorong",
+      "path": "gemini/benda/399 Gorong-gorong",
+      "metadataPath": "gemini/benda/399 Gorong-gorong/meta.json",
+      "totalFileCount": 405,
+      "totalReadingTimeMinutes": 2172
+    },
+    {
+      "name": "400 Terowongan",
+      "path": "gemini/benda/400 Terowongan",
+      "metadataPath": "gemini/benda/400 Terowongan/meta.json",
+      "totalFileCount": 420,
+      "totalReadingTimeMinutes": 2193
+    },
+    {
+      "name": "401 DNA",
+      "path": "gemini/benda/401 DNA",
+      "metadataPath": "gemini/benda/401 DNA/meta.json",
+      "totalFileCount": 927,
+      "totalReadingTimeMinutes": 6928
+    },
+    {
+      "name": "402 Keramik Antik",
+      "path": "gemini/benda/402 Keramik Antik",
+      "metadataPath": "gemini/benda/402 Keramik Antik/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 7052
+    },
+    {
+      "name": "403 TV Hitam Putih",
+      "path": "gemini/benda/403 TV Hitam Putih",
+      "metadataPath": "gemini/benda/403 TV Hitam Putih/meta.json",
+      "totalFileCount": 961,
+      "totalReadingTimeMinutes": 7018
+    },
+    {
+      "name": "404 Video VHS",
+      "path": "gemini/benda/404 Video VHS",
+      "metadataPath": "gemini/benda/404 Video VHS/meta.json",
+      "totalFileCount": 925,
+      "totalReadingTimeMinutes": 6918
+    },
+    {
+      "name": "405 Gramafon",
+      "path": "gemini/benda/405 Gramafon",
+      "metadataPath": "gemini/benda/405 Gramafon/meta.json",
+      "totalFileCount": 939,
+      "totalReadingTimeMinutes": 6916
+    },
+    {
+      "name": "406 Uang Mainan",
+      "path": "gemini/benda/406 Uang Mainan",
+      "metadataPath": "gemini/benda/406 Uang Mainan/meta.json",
+      "totalFileCount": 466,
+      "totalReadingTimeMinutes": 2575
+    },
+    {
+      "name": "407 Jaket Hujan",
+      "path": "gemini/benda/407 Jaket Hujan",
+      "metadataPath": "gemini/benda/407 Jaket Hujan/meta.json",
+      "totalFileCount": 442,
+      "totalReadingTimeMinutes": 2246
+    },
+    {
+      "name": "408 Topi Fedora",
+      "path": "gemini/benda/408 Topi Fedora",
+      "metadataPath": "gemini/benda/408 Topi Fedora/meta.json",
+      "totalFileCount": 437,
+      "totalReadingTimeMinutes": 2226
+    },
+    {
+      "name": "409 Igloo",
+      "path": "gemini/benda/409 Igloo",
+      "metadataPath": "gemini/benda/409 Igloo/meta.json",
+      "totalFileCount": 414,
+      "totalReadingTimeMinutes": 2120
+    },
+    {
+      "name": "410 Durian",
+      "path": "gemini/benda/410 Durian",
+      "metadataPath": "gemini/benda/410 Durian/meta.json",
+      "totalFileCount": 376,
+      "totalReadingTimeMinutes": 1926
+    },
+    {
+      "name": "411 Keramba Ikan",
+      "path": "gemini/benda/411 Keramba Ikan",
+      "metadataPath": "gemini/benda/411 Keramba Ikan/meta.json",
+      "totalFileCount": 925,
+      "totalReadingTimeMinutes": 6917
+    },
+    {
+      "name": "412 Baju Selam",
+      "path": "gemini/benda/412 Baju Selam",
+      "metadataPath": "gemini/benda/412 Baju Selam/meta.json",
+      "totalFileCount": 941,
+      "totalReadingTimeMinutes": 6925
+    },
+    {
+      "name": "413 Menanam Padi",
+      "path": "gemini/benda/413 Menanam Padi",
+      "metadataPath": "gemini/benda/413 Menanam Padi/meta.json",
+      "totalFileCount": 936,
+      "totalReadingTimeMinutes": 6982
+    },
+    {
+      "name": "414 Cacing Tanah",
+      "path": "gemini/benda/414 Cacing Tanah",
+      "metadataPath": "gemini/benda/414 Cacing Tanah/meta.json",
+      "totalFileCount": 924,
+      "totalReadingTimeMinutes": 6774
+    },
+    {
+      "name": "415 Ulat Bulu",
+      "path": "gemini/benda/415 Ulat Bulu",
+      "metadataPath": "gemini/benda/415 Ulat Bulu/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 6901
+    },
+    {
+      "name": "416 Bahasa Hewan",
+      "path": "gemini/benda/416 Bahasa Hewan",
+      "metadataPath": "gemini/benda/416 Bahasa Hewan/meta.json",
+      "totalFileCount": 467,
+      "totalReadingTimeMinutes": 2450
+    },
+    {
+      "name": "417 Sistem Operasi Komputer",
+      "path": "gemini/benda/417 Sistem Operasi Komputer",
+      "metadataPath": "gemini/benda/417 Sistem Operasi Komputer/meta.json",
+      "totalFileCount": 420,
+      "totalReadingTimeMinutes": 2078
+    },
+    {
+      "name": "418 Sistem Penanggalan",
+      "path": "gemini/benda/418 Sistem Penanggalan",
+      "metadataPath": "gemini/benda/418 Sistem Penanggalan/meta.json",
+      "totalFileCount": 389,
+      "totalReadingTimeMinutes": 2015
+    },
+    {
+      "name": "419 Tanggal Merah",
+      "path": "gemini/benda/419 Tanggal Merah",
+      "metadataPath": "gemini/benda/419 Tanggal Merah/meta.json",
+      "totalFileCount": 406,
+      "totalReadingTimeMinutes": 2107
+    },
+    {
+      "name": "420 Sinar Matahari",
+      "path": "gemini/benda/420 Sinar Matahari",
+      "metadataPath": "gemini/benda/420 Sinar Matahari/meta.json",
+      "totalFileCount": 422,
+      "totalReadingTimeMinutes": 2136
+    },
+    {
+      "name": "421 Cahaya Bulan",
+      "path": "gemini/benda/421 Cahaya Bulan",
+      "metadataPath": "gemini/benda/421 Cahaya Bulan/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 6953
+    },
+    {
+      "name": "422 Neanderthal",
+      "path": "gemini/benda/422 Neanderthal",
+      "metadataPath": "gemini/benda/422 Neanderthal/meta.json",
+      "totalFileCount": 921,
+      "totalReadingTimeMinutes": 6978
+    },
+    {
+      "name": "423 Acara Sains Populer",
+      "path": "gemini/benda/423 Acara Sains Populer",
+      "metadataPath": "gemini/benda/423 Acara Sains Populer/meta.json",
+      "totalFileCount": 965,
+      "totalReadingTimeMinutes": 6803
+    },
+    {
+      "name": "424 Jamu Tradisional",
+      "path": "gemini/benda/424 Jamu Tradisional",
+      "metadataPath": "gemini/benda/424 Jamu Tradisional/meta.json",
+      "totalFileCount": 923,
+      "totalReadingTimeMinutes": 6956
+    },
+    {
+      "name": "425 Gado-gado",
+      "path": "gemini/benda/425 Gado-gado",
+      "metadataPath": "gemini/benda/425 Gado-gado/meta.json",
+      "totalFileCount": 902,
+      "totalReadingTimeMinutes": 6710
+    },
+    {
+      "name": "426 Kue Macaron",
+      "path": "gemini/benda/426 Kue Macaron",
+      "metadataPath": "gemini/benda/426 Kue Macaron/meta.json",
+      "totalFileCount": 461,
+      "totalReadingTimeMinutes": 2637
+    },
+    {
+      "name": "427 Kecap Manis",
+      "path": "gemini/benda/427 Kecap Manis",
+      "metadataPath": "gemini/benda/427 Kecap Manis/meta.json",
+      "totalFileCount": 387,
+      "totalReadingTimeMinutes": 1979
+    },
+    {
+      "name": "428 Lagu Anak-anak",
+      "path": "gemini/benda/428 Lagu Anak-anak",
+      "metadataPath": "gemini/benda/428 Lagu Anak-anak/meta.json",
+      "totalFileCount": 372,
+      "totalReadingTimeMinutes": 1915
+    },
+    {
+      "name": "429 Servis Online Berbayar",
+      "path": "gemini/benda/429 Servis Online Berbayar",
+      "metadataPath": "gemini/benda/429 Servis Online Berbayar/meta.json",
+      "totalFileCount": 435,
+      "totalReadingTimeMinutes": 2226
+    },
+    {
+      "name": "430 Telepon Umum",
+      "path": "gemini/benda/430 Telepon Umum",
+      "metadataPath": "gemini/benda/430 Telepon Umum/meta.json",
+      "totalFileCount": 437,
+      "totalReadingTimeMinutes": 2219
+    },
+    {
+      "name": "431 Apokalips Zombie",
+      "path": "gemini/benda/431 Apokalips Zombie",
+      "metadataPath": "gemini/benda/431 Apokalips Zombie/meta.json",
+      "totalFileCount": 916,
+      "totalReadingTimeMinutes": 7033
+    },
+    {
+      "name": "432 Maskot Hewan",
+      "path": "gemini/benda/432 Maskot Hewan",
+      "metadataPath": "gemini/benda/432 Maskot Hewan/meta.json",
+      "totalFileCount": 935,
+      "totalReadingTimeMinutes": 6925
+    },
+    {
+      "name": "433 Label Harga",
+      "path": "gemini/benda/433 Label Harga",
+      "metadataPath": "gemini/benda/433 Label Harga/meta.json",
+      "totalFileCount": 930,
+      "totalReadingTimeMinutes": 6835
+    },
+    {
+      "name": "434 Daftar Komposisi",
+      "path": "gemini/benda/434 Daftar Komposisi",
+      "metadataPath": "gemini/benda/434 Daftar Komposisi/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 6900
+    },
+    {
+      "name": "435 Daftar Gizi di Kemasan",
+      "path": "gemini/benda/435 Daftar Gizi di Kemasan",
+      "metadataPath": "gemini/benda/435 Daftar Gizi di Kemasan/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 6803
+    },
+    {
+      "name": "436 Nama Produk",
+      "path": "gemini/benda/436 Nama Produk",
+      "metadataPath": "gemini/benda/436 Nama Produk/meta.json",
+      "totalFileCount": 446,
+      "totalReadingTimeMinutes": 2413
+    },
+    {
+      "name": "437 Santan Kelapa",
+      "path": "gemini/benda/437 Santan Kelapa",
+      "metadataPath": "gemini/benda/437 Santan Kelapa/meta.json",
+      "totalFileCount": 380,
+      "totalReadingTimeMinutes": 1937
+    },
+    {
+      "name": "438 Air Kelapa",
+      "path": "gemini/benda/438 Air Kelapa",
+      "metadataPath": "gemini/benda/438 Air Kelapa/meta.json",
+      "totalFileCount": 405,
+      "totalReadingTimeMinutes": 2043
+    },
+    {
+      "name": "439 Penjilidan",
+      "path": "gemini/benda/439 Penjilidan",
+      "metadataPath": "gemini/benda/439 Penjilidan/meta.json",
+      "totalFileCount": 403,
+      "totalReadingTimeMinutes": 2106
+    },
+    {
+      "name": "440 Percetakan",
+      "path": "gemini/benda/440 Percetakan",
+      "metadataPath": "gemini/benda/440 Percetakan/meta.json",
+      "totalFileCount": 399,
+      "totalReadingTimeMinutes": 2060
+    },
+    {
+      "name": "441 Teknik Sampling",
+      "path": "gemini/benda/441 Teknik Sampling",
+      "metadataPath": "gemini/benda/441 Teknik Sampling/meta.json",
+      "totalFileCount": 905,
+      "totalReadingTimeMinutes": 6843
+    },
+    {
+      "name": "442 Grafika Komputer",
+      "path": "gemini/benda/442 Grafika Komputer",
+      "metadataPath": "gemini/benda/442 Grafika Komputer/meta.json",
+      "totalFileCount": 922,
+      "totalReadingTimeMinutes": 6906
+    },
+    {
+      "name": "443 Lagu Jadul",
+      "path": "gemini/benda/443 Lagu Jadul",
+      "metadataPath": "gemini/benda/443 Lagu Jadul/meta.json",
+      "totalFileCount": 917,
+      "totalReadingTimeMinutes": 6910
+    },
+    {
+      "name": "444 Acara TV Jadul",
+      "path": "gemini/benda/444 Acara TV Jadul",
+      "metadataPath": "gemini/benda/444 Acara TV Jadul/meta.json",
+      "totalFileCount": 928,
+      "totalReadingTimeMinutes": 6901
+    },
+    {
+      "name": "445 Semprotan Serangga",
+      "path": "gemini/benda/445 Semprotan Serangga",
+      "metadataPath": "gemini/benda/445 Semprotan Serangga/meta.json",
+      "totalFileCount": 958,
+      "totalReadingTimeMinutes": 6981
+    },
+    {
+      "name": "446 Salon Kecantikan",
+      "path": "gemini/benda/446 Salon Kecantikan",
+      "metadataPath": "gemini/benda/446 Salon Kecantikan/meta.json",
+      "totalFileCount": 443,
+      "totalReadingTimeMinutes": 2330
+    },
+    {
+      "name": "447 Sol Sepatu",
+      "path": "gemini/benda/447 Sol Sepatu",
+      "metadataPath": "gemini/benda/447 Sol Sepatu/meta.json",
+      "totalFileCount": 425,
+      "totalReadingTimeMinutes": 2202
+    },
+    {
+      "name": "448 Penumbuh Rambut",
+      "path": "gemini/benda/448 Penumbuh Rambut",
+      "metadataPath": "gemini/benda/448 Penumbuh Rambut/meta.json",
+      "totalFileCount": 430,
+      "totalReadingTimeMinutes": 2180
+    },
+    {
+      "name": "449 Latihan Kebugaran",
+      "path": "gemini/benda/449 Latihan Kebugaran",
+      "metadataPath": "gemini/benda/449 Latihan Kebugaran/meta.json",
+      "totalFileCount": 405,
+      "totalReadingTimeMinutes": 2029
+    },
+    {
+      "name": "450 Tupai",
+      "path": "gemini/benda/450 Tupai",
+      "metadataPath": "gemini/benda/450 Tupai/meta.json",
+      "totalFileCount": 406,
+      "totalReadingTimeMinutes": 2017
+    },
+    {
+      "name": "451 Kalkun",
+      "path": "gemini/benda/451 Kalkun",
+      "metadataPath": "gemini/benda/451 Kalkun/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 7592
+    },
+    {
+      "name": "452 Plat Nomer",
+      "path": "gemini/benda/452 Plat Nomer",
+      "metadataPath": "gemini/benda/452 Plat Nomer/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 7305
+    },
+    {
+      "name": "453 Aliran Minimalis",
+      "path": "gemini/benda/453 Aliran Minimalis",
+      "metadataPath": "gemini/benda/453 Aliran Minimalis/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 7080
+    },
+    {
+      "name": "454 Font Pairing",
+      "path": "gemini/benda/454 Font Pairing",
+      "metadataPath": "gemini/benda/454 Font Pairing/meta.json",
+      "totalFileCount": 910,
+      "totalReadingTimeMinutes": 7112
+    },
+    {
+      "name": "455 Gaya Dramatis",
+      "path": "gemini/benda/455 Gaya Dramatis",
+      "metadataPath": "gemini/benda/455 Gaya Dramatis/meta.json",
+      "totalFileCount": 938,
+      "totalReadingTimeMinutes": 6778
+    },
+    {
+      "name": "456 Dramatic Entrance",
+      "path": "gemini/benda/456 Dramatic Entrance",
+      "metadataPath": "gemini/benda/456 Dramatic Entrance/meta.json",
+      "totalFileCount": 500,
+      "totalReadingTimeMinutes": 2778
+    },
+    {
+      "name": "457 Dramatic Exit",
+      "path": "gemini/benda/457 Dramatic Exit",
+      "metadataPath": "gemini/benda/457 Dramatic Exit/meta.json",
+      "totalFileCount": 435,
+      "totalReadingTimeMinutes": 2142
+    },
+    {
+      "name": "458 Pelapisan Krom",
+      "path": "gemini/benda/458 Pelapisan Krom",
+      "metadataPath": "gemini/benda/458 Pelapisan Krom/meta.json",
+      "totalFileCount": 409,
+      "totalReadingTimeMinutes": 2093
+    },
+    {
+      "name": "459 Emas Sepuhan",
+      "path": "gemini/benda/459 Emas Sepuhan",
+      "metadataPath": "gemini/benda/459 Emas Sepuhan/meta.json",
+      "totalFileCount": 405,
+      "totalReadingTimeMinutes": 2082
+    },
+    {
+      "name": "460 Barang dari Kayu",
+      "path": "gemini/benda/460 Barang dari Kayu",
+      "metadataPath": "gemini/benda/460 Barang dari Kayu/meta.json",
+      "totalFileCount": 397,
+      "totalReadingTimeMinutes": 2045
+    },
+    {
+      "name": "461 Barang KW",
+      "path": "gemini/benda/461 Barang KW",
+      "metadataPath": "gemini/benda/461 Barang KW/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 7036
+    },
+    {
+      "name": "462 Game Bajakan",
+      "path": "gemini/benda/462 Game Bajakan",
+      "metadataPath": "gemini/benda/462 Game Bajakan/meta.json",
+      "totalFileCount": 926,
+      "totalReadingTimeMinutes": 6872
+    },
+    {
+      "name": "463 Kecepatan Download",
+      "path": "gemini/benda/463 Kecepatan Download",
+      "metadataPath": "gemini/benda/463 Kecepatan Download/meta.json",
+      "totalFileCount": 939,
+      "totalReadingTimeMinutes": 6776
+    },
+    {
+      "name": "464 Patung Manusia Salju",
+      "path": "gemini/benda/464 Patung Manusia Salju",
+      "metadataPath": "gemini/benda/464 Patung Manusia Salju/meta.json",
+      "totalFileCount": 943,
+      "totalReadingTimeMinutes": 6970
+    },
+    {
+      "name": "465 Yeti",
+      "path": "gemini/benda/465 Yeti",
+      "metadataPath": "gemini/benda/465 Yeti/meta.json",
+      "totalFileCount": 948,
+      "totalReadingTimeMinutes": 7024
+    },
+    {
+      "name": "466 Kriptozoolgi",
+      "path": "gemini/benda/466 Kriptozoolgi",
+      "metadataPath": "gemini/benda/466 Kriptozoolgi/meta.json",
+      "totalFileCount": 899,
+      "totalReadingTimeMinutes": 6644
+    },
+    {
+      "name": "467 CSS",
+      "path": "gemini/benda/467 CSS",
+      "metadataPath": "gemini/benda/467 CSS/meta.json",
+      "totalFileCount": 421,
+      "totalReadingTimeMinutes": 2241
+    },
+    {
+      "name": "468 Pulau Terpencil",
+      "path": "gemini/benda/468 Pulau Terpencil",
+      "metadataPath": "gemini/benda/468 Pulau Terpencil/meta.json",
+      "totalFileCount": 394,
+      "totalReadingTimeMinutes": 2058
+    },
+    {
+      "name": "469 Ramalan Bintang",
+      "path": "gemini/benda/469 Ramalan Bintang",
+      "metadataPath": "gemini/benda/469 Ramalan Bintang/meta.json",
+      "totalFileCount": 468,
+      "totalReadingTimeMinutes": 2390
+    },
+    {
+      "name": "470 Game Open World",
+      "path": "gemini/benda/470 Game Open World",
+      "metadataPath": "gemini/benda/470 Game Open World/meta.json",
+      "totalFileCount": 381,
+      "totalReadingTimeMinutes": 1942
+    },
+    {
+      "name": "471 Sop Buntut",
+      "path": "gemini/benda/471 Sop Buntut",
+      "metadataPath": "gemini/benda/471 Sop Buntut/meta.json",
+      "totalFileCount": 920,
+      "totalReadingTimeMinutes": 6936
+    },
+    {
+      "name": "472 Es Campur",
+      "path": "gemini/benda/472 Es Campur",
+      "metadataPath": "gemini/benda/472 Es Campur/meta.json",
+      "totalFileCount": 927,
+      "totalReadingTimeMinutes": 7000
+    },
+    {
+      "name": "473 Jajanan Pasar",
+      "path": "gemini/benda/473 Jajanan Pasar",
+      "metadataPath": "gemini/benda/473 Jajanan Pasar/meta.json",
+      "totalFileCount": 919,
+      "totalReadingTimeMinutes": 6825
+    },
+    {
+      "name": "474 Branding Produk",
+      "path": "gemini/benda/474 Branding Produk",
+      "metadataPath": "gemini/benda/474 Branding Produk/meta.json",
+      "totalFileCount": 918,
+      "totalReadingTimeMinutes": 6810
+    },
+    {
+      "name": "475 Kaos Sablon",
+      "path": "gemini/benda/475 Kaos Sablon",
+      "metadataPath": "gemini/benda/475 Kaos Sablon/meta.json",
+      "totalFileCount": 920,
+      "totalReadingTimeMinutes": 6875
+    },
+    {
+      "name": "476 Kartu Kredit",
+      "path": "gemini/benda/476 Kartu Kredit",
+      "metadataPath": "gemini/benda/476 Kartu Kredit/meta.json",
+      "totalFileCount": 437,
+      "totalReadingTimeMinutes": 2303
+    },
+    {
+      "name": "477 Meme Lucu",
+      "path": "gemini/benda/477 Meme Lucu",
+      "metadataPath": "gemini/benda/477 Meme Lucu/meta.json",
+      "totalFileCount": 376,
+      "totalReadingTimeMinutes": 1928
+    },
+    {
+      "name": "478 Stiker di Medsos",
+      "path": "gemini/benda/478 Stiker di Medsos",
+      "metadataPath": "gemini/benda/478 Stiker di Medsos/meta.json",
+      "totalFileCount": 405,
+      "totalReadingTimeMinutes": 2048
+    },
+    {
+      "name": "479 Script Otomatis",
+      "path": "gemini/benda/479 Script Otomatis",
+      "metadataPath": "gemini/benda/479 Script Otomatis/meta.json",
+      "totalFileCount": 411,
+      "totalReadingTimeMinutes": 2053
+    },
+    {
+      "name": "480 Keamanan Siber",
+      "path": "gemini/benda/480 Keamanan Siber",
+      "metadataPath": "gemini/benda/480 Keamanan Siber/meta.json",
+      "totalFileCount": 385,
+      "totalReadingTimeMinutes": 1923
+    },
+    {
+      "name": "481 Layout Dark Mode",
+      "path": "gemini/benda/481 Layout Dark Mode",
+      "metadataPath": "gemini/benda/481 Layout Dark Mode/meta.json",
+      "totalFileCount": 932,
+      "totalReadingTimeMinutes": 6969
+    },
+    {
+      "name": "482 Cheat Game",
+      "path": "gemini/benda/482 Cheat Game",
+      "metadataPath": "gemini/benda/482 Cheat Game/meta.json",
+      "totalFileCount": 929,
+      "totalReadingTimeMinutes": 6835
+    },
+    {
+      "name": "483 Challenge yang Viral",
+      "path": "gemini/benda/483 Challenge yang Viral",
+      "metadataPath": "gemini/benda/483 Challenge yang Viral/meta.json",
+      "totalFileCount": 928,
+      "totalReadingTimeMinutes": 6684
+    },
+    {
+      "name": "484 Kata-kata Motivasi",
+      "path": "gemini/benda/484 Kata-kata Motivasi",
+      "metadataPath": "gemini/benda/484 Kata-kata Motivasi/meta.json",
+      "totalFileCount": 951,
+      "totalReadingTimeMinutes": 6921
+    },
+    {
+      "name": "485 Plot Twist",
+      "path": "gemini/benda/485 Plot Twist",
+      "metadataPath": "gemini/benda/485 Plot Twist/meta.json",
+      "totalFileCount": 939,
+      "totalReadingTimeMinutes": 6812
+    },
+    {
+      "name": "486 Kloning",
+      "path": "gemini/benda/486 Kloning",
+      "metadataPath": "gemini/benda/486 Kloning/meta.json",
+      "totalFileCount": 931,
+      "totalReadingTimeMinutes": 6932
+    },
+    {
+      "name": "487 Rekayasa DNA",
+      "path": "gemini/benda/487 Rekayasa DNA",
+      "metadataPath": "gemini/benda/487 Rekayasa DNA/meta.json",
+      "totalFileCount": 411,
+      "totalReadingTimeMinutes": 2149
+    },
+    {
+      "name": "488 Green Energy",
+      "path": "gemini/benda/488 Green Energy",
+      "metadataPath": "gemini/benda/488 Green Energy/meta.json",
+      "totalFileCount": 385,
+      "totalReadingTimeMinutes": 1950
+    },
+    {
+      "name": "489 Travel Murah",
+      "path": "gemini/benda/489 Travel Murah",
+      "metadataPath": "gemini/benda/489 Travel Murah/meta.json",
+      "totalFileCount": 421,
+      "totalReadingTimeMinutes": 2160
+    },
+    {
+      "name": "490 Interpretive Dance",
+      "path": "gemini/benda/490 Interpretive Dance",
+      "metadataPath": "gemini/benda/490 Interpretive Dance/meta.json",
+      "totalFileCount": 423,
+      "totalReadingTimeMinutes": 2076
+    },
+    {
+      "name": "491 Pesugihan Modern",
+      "path": "gemini/benda/491 Pesugihan Modern",
+      "metadataPath": "gemini/benda/491 Pesugihan Modern/meta.json",
+      "totalFileCount": 942,
+      "totalReadingTimeMinutes": 6774
+    },
+    {
+      "name": "492 Angin Sepoi-sepoi",
+      "path": "gemini/benda/492 Angin Sepoi-sepoi",
+      "metadataPath": "gemini/benda/492 Angin Sepoi-sepoi/meta.json",
+      "totalFileCount": 947,
+      "totalReadingTimeMinutes": 7046
+    },
+    {
+      "name": "493 Main Hujan",
+      "path": "gemini/benda/493 Main Hujan",
+      "metadataPath": "gemini/benda/493 Main Hujan/meta.json",
+      "totalFileCount": 948,
+      "totalReadingTimeMinutes": 6737
+    },
+    {
+      "name": "494 Karaoke",
+      "path": "gemini/benda/494 Karaoke",
+      "metadataPath": "gemini/benda/494 Karaoke/meta.json",
+      "totalFileCount": 919,
+      "totalReadingTimeMinutes": 6793
+    },
+    {
+      "name": "495 Pengawetan Makanan",
+      "path": "gemini/benda/495 Pengawetan Makanan",
+      "metadataPath": "gemini/benda/495 Pengawetan Makanan/meta.json",
+      "totalFileCount": 925,
+      "totalReadingTimeMinutes": 6800
+    },
+    {
+      "name": "496 Pandangan Alternatif",
+      "path": "gemini/benda/496 Pandangan Alternatif",
+      "metadataPath": "gemini/benda/496 Pandangan Alternatif/meta.json",
+      "totalFileCount": 458,
+      "totalReadingTimeMinutes": 2389
+    },
+    {
+      "name": "497 Cerita Revisionis",
+      "path": "gemini/benda/497 Cerita Revisionis",
+      "metadataPath": "gemini/benda/497 Cerita Revisionis/meta.json",
+      "totalFileCount": 410,
+      "totalReadingTimeMinutes": 2012
+    },
+    {
+      "name": "498 Nonton Maraton",
+      "path": "gemini/benda/498 Nonton Maraton",
+      "metadataPath": "gemini/benda/498 Nonton Maraton/meta.json",
+      "totalFileCount": 426,
+      "totalReadingTimeMinutes": 2115
+    },
+    {
+      "name": "499 Kapur Barus",
+      "path": "gemini/benda/499 Kapur Barus",
+      "metadataPath": "gemini/benda/499 Kapur Barus/meta.json",
+      "totalFileCount": 406,
+      "totalReadingTimeMinutes": 2057
+    },
+    {
+      "name": "500 Happily Ever After",
+      "path": "gemini/benda/500 Happily Ever After",
+      "metadataPath": "gemini/benda/500 Happily Ever After/meta.json",
+      "totalFileCount": 416,
+      "totalReadingTimeMinutes": 2083
+    },
+    {
+      "name": "501 Jendela",
+      "path": "gemini/benda/501 Jendela",
+      "metadataPath": "gemini/benda/501 Jendela/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 7310
+    },
+    {
+      "name": "502 Jeruk",
+      "path": "gemini/benda/502 Jeruk",
+      "metadataPath": "gemini/benda/502 Jeruk/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 7602
+    },
+    {
+      "name": "503 Halaman Rumah",
+      "path": "gemini/benda/503 Halaman Rumah",
+      "metadataPath": "gemini/benda/503 Halaman Rumah/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 7234
+    },
+    {
+      "name": "504 Kebun Sayur",
+      "path": "gemini/benda/504 Kebun Sayur",
+      "metadataPath": "gemini/benda/504 Kebun Sayur/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 9402
+    },
+    {
+      "name": "505 Kebun Binatang",
+      "path": "gemini/benda/505 Kebun Binatang",
+      "metadataPath": "gemini/benda/505 Kebun Binatang/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10843
+    },
+    {
+      "name": "506 Kacang",
+      "path": "gemini/benda/506 Kacang",
+      "metadataPath": "gemini/benda/506 Kacang/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 11198
+    },
+    {
+      "name": "507 Pakan Ternak",
+      "path": "gemini/benda/507 Pakan Ternak",
+      "metadataPath": "gemini/benda/507 Pakan Ternak/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10981
+    },
+    {
+      "name": "508 Gudang",
+      "path": "gemini/benda/508 Gudang",
+      "metadataPath": "gemini/benda/508 Gudang/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 11208
+    },
+    {
+      "name": "509 Kasur",
+      "path": "gemini/benda/509 Kasur",
+      "metadataPath": "gemini/benda/509 Kasur/meta.json",
+      "totalFileCount": 999,
+      "totalReadingTimeMinutes": 11040
+    },
+    {
+      "name": "510 Keju",
+      "path": "gemini/benda/510 Keju",
+      "metadataPath": "gemini/benda/510 Keju/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 10838
+    },
+    {
+      "name": "511 Kendi Tanah Liat",
+      "path": "gemini/benda/511 Kendi Tanah Liat",
+      "metadataPath": "gemini/benda/511 Kendi Tanah Liat/meta.json",
+      "totalFileCount": 972,
+      "totalReadingTimeMinutes": 7261
+    },
+    {
+      "name": "512 Kentang Goreng",
+      "path": "gemini/benda/512 Kentang Goreng",
+      "metadataPath": "gemini/benda/512 Kentang Goreng/meta.json",
+      "totalFileCount": 960,
+      "totalReadingTimeMinutes": 7166
+    },
+    {
+      "name": "513 Keranjang",
+      "path": "gemini/benda/513 Keranjang",
+      "metadataPath": "gemini/benda/513 Keranjang/meta.json",
+      "totalFileCount": 980,
+      "totalReadingTimeMinutes": 7185
+    },
+    {
+      "name": "514 Tanaman Hias",
+      "path": "gemini/benda/514 Tanaman Hias",
+      "metadataPath": "gemini/benda/514 Tanaman Hias/meta.json",
+      "totalFileCount": 958,
+      "totalReadingTimeMinutes": 8502
+    },
+    {
+      "name": "515 Pelelangan",
+      "path": "gemini/benda/515 Pelelangan",
+      "metadataPath": "gemini/benda/515 Pelelangan/meta.json",
+      "totalFileCount": 995,
+      "totalReadingTimeMinutes": 10235
+    },
+    {
+      "name": "516 Kipas Angin",
+      "path": "gemini/benda/516 Kipas Angin",
+      "metadataPath": "gemini/benda/516 Kipas Angin/meta.json",
+      "totalFileCount": 993,
+      "totalReadingTimeMinutes": 10746
+    },
+    {
+      "name": "517 Kopi Bubuk",
+      "path": "gemini/benda/517 Kopi Bubuk",
+      "metadataPath": "gemini/benda/517 Kopi Bubuk/meta.json",
+      "totalFileCount": 980,
+      "totalReadingTimeMinutes": 11017
+    },
+    {
+      "name": "518 Korek Api",
+      "path": "gemini/benda/518 Korek Api",
+      "metadataPath": "gemini/benda/518 Korek Api/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 11241
+    },
+    {
+      "name": "519 Kunci Gembok",
+      "path": "gemini/benda/519 Kunci Gembok",
+      "metadataPath": "gemini/benda/519 Kunci Gembok/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 10717
+    },
+    {
+      "name": "520 Menu Sarapan",
+      "path": "gemini/benda/520 Menu Sarapan",
+      "metadataPath": "gemini/benda/520 Menu Sarapan/meta.json",
+      "totalFileCount": 984,
+      "totalReadingTimeMinutes": 10200
+    },
+    {
+      "name": "521 Lampu Minyak",
+      "path": "gemini/benda/521 Lampu Minyak",
+      "metadataPath": "gemini/benda/521 Lampu Minyak/meta.json",
+      "totalFileCount": 983,
+      "totalReadingTimeMinutes": 7304
+    },
+    {
+      "name": "522 Lem Super",
+      "path": "gemini/benda/522 Lem Super",
+      "metadataPath": "gemini/benda/522 Lem Super/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 7452
+    },
+    {
+      "name": "523 Lilin",
+      "path": "gemini/benda/523 Lilin",
+      "metadataPath": "gemini/benda/523 Lilin/meta.json",
+      "totalFileCount": 977,
+      "totalReadingTimeMinutes": 7293
+    },
+    {
+      "name": "524 Balon Udara",
+      "path": "gemini/benda/524 Balon Udara",
+      "metadataPath": "gemini/benda/524 Balon Udara/meta.json",
+      "totalFileCount": 989,
+      "totalReadingTimeMinutes": 9206
+    },
+    {
+      "name": "525 Ban Bekas",
+      "path": "gemini/benda/525 Ban Bekas",
+      "metadataPath": "gemini/benda/525 Ban Bekas/meta.json",
+      "totalFileCount": 984,
+      "totalReadingTimeMinutes": 11025
+    },
+    {
+      "name": "526 Bantal Guling",
+      "path": "gemini/benda/526 Bantal Guling",
+      "metadataPath": "gemini/benda/526 Bantal Guling/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 10906
+    },
+    {
+      "name": "527 Wortel",
+      "path": "gemini/benda/527 Wortel",
+      "metadataPath": "gemini/benda/527 Wortel/meta.json",
+      "totalFileCount": 989,
+      "totalReadingTimeMinutes": 11101
+    },
+    {
+      "name": "528 Batu Bata",
+      "path": "gemini/benda/528 Batu Bata",
+      "metadataPath": "gemini/benda/528 Batu Bata/meta.json",
+      "totalFileCount": 986,
+      "totalReadingTimeMinutes": 11106
+    },
+    {
+      "name": "529 Bawang Putih",
+      "path": "gemini/benda/529 Bawang Putih",
+      "metadataPath": "gemini/benda/529 Bawang Putih/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 11227
+    },
+    {
+      "name": "530 Jalan Setapak",
+      "path": "gemini/benda/530 Jalan Setapak",
+      "metadataPath": "gemini/benda/530 Jalan Setapak/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 10914
+    },
+    {
+      "name": "531 Beras",
+      "path": "gemini/benda/531 Beras",
+      "metadataPath": "gemini/benda/531 Beras/meta.json",
+      "totalFileCount": 966,
+      "totalReadingTimeMinutes": 7346
+    },
+    {
+      "name": "532 Sofa",
+      "path": "gemini/benda/532 Sofa",
+      "metadataPath": "gemini/benda/532 Sofa/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 7354
+    },
+    {
+      "name": "533 Bunga Mawar",
+      "path": "gemini/benda/533 Bunga Mawar",
+      "metadataPath": "gemini/benda/533 Bunga Mawar/meta.json",
+      "totalFileCount": 970,
+      "totalReadingTimeMinutes": 7191
+    },
+    {
+      "name": "534 Kue Lebaran",
+      "path": "gemini/benda/534 Kue Lebaran",
+      "metadataPath": "gemini/benda/534 Kue Lebaran/meta.json",
+      "totalFileCount": 967,
+      "totalReadingTimeMinutes": 8797
+    },
+    {
+      "name": "535 Botol Kaca",
+      "path": "gemini/benda/535 Botol Kaca",
+      "metadataPath": "gemini/benda/535 Botol Kaca/meta.json",
+      "totalFileCount": 993,
+      "totalReadingTimeMinutes": 11102
+    },
+    {
+      "name": "536 Pohon Kelapa",
+      "path": "gemini/benda/536 Pohon Kelapa",
+      "metadataPath": "gemini/benda/536 Pohon Kelapa/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 10794
+    },
+    {
+      "name": "537 Buku Catatan",
+      "path": "gemini/benda/537 Buku Catatan",
+      "metadataPath": "gemini/benda/537 Buku Catatan/meta.json",
+      "totalFileCount": 996,
+      "totalReadingTimeMinutes": 11400
+    },
+    {
+      "name": "538 Daftar Belanja",
+      "path": "gemini/benda/538 Daftar Belanja",
+      "metadataPath": "gemini/benda/538 Daftar Belanja/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 10917
+    },
+    {
+      "name": "539 Cendol",
+      "path": "gemini/benda/539 Cendol",
+      "metadataPath": "gemini/benda/539 Cendol/meta.json",
+      "totalFileCount": 978,
+      "totalReadingTimeMinutes": 10930
+    },
+    {
+      "name": "540 Cermin",
+      "path": "gemini/benda/540 Cermin",
+      "metadataPath": "gemini/benda/540 Cermin/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 10596
+    },
+    {
+      "name": "541 Cokelat Batangan",
+      "path": "gemini/benda/541 Cokelat Batangan",
+      "metadataPath": "gemini/benda/541 Cokelat Batangan/meta.json",
+      "totalFileCount": 971,
+      "totalReadingTimeMinutes": 7372
+    },
+    {
+      "name": "542 Ikan Tuna",
+      "path": "gemini/benda/542 Ikan Tuna",
+      "metadataPath": "gemini/benda/542 Ikan Tuna/meta.json",
+      "totalFileCount": 978,
+      "totalReadingTimeMinutes": 7349
+    },
+    {
+      "name": "543 Dasi Kupu-kupu",
+      "path": "gemini/benda/543 Dasi Kupu-kupu",
+      "metadataPath": "gemini/benda/543 Dasi Kupu-kupu/meta.json",
+      "totalFileCount": 983,
+      "totalReadingTimeMinutes": 7413
+    },
+    {
+      "name": "544 Donat",
+      "path": "gemini/benda/544 Donat",
+      "metadataPath": "gemini/benda/544 Donat/meta.json",
+      "totalFileCount": 980,
+      "totalReadingTimeMinutes": 10135
+    },
+    {
+      "name": "545 Ember Air",
+      "path": "gemini/benda/545 Ember Air",
+      "metadataPath": "gemini/benda/545 Ember Air/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10914
+    },
+    {
+      "name": "546 Kambing",
+      "path": "gemini/benda/546 Kambing",
+      "metadataPath": "gemini/benda/546 Kambing/meta.json",
+      "totalFileCount": 991,
+      "totalReadingTimeMinutes": 10796
+    },
+    {
+      "name": "547 Gelas",
+      "path": "gemini/benda/547 Gelas",
+      "metadataPath": "gemini/benda/547 Gelas/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 10967
+    },
+    {
+      "name": "548 Ayam",
+      "path": "gemini/benda/548 Ayam",
+      "metadataPath": "gemini/benda/548 Ayam/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 10728
+    },
+    {
+      "name": "549 Gamelan",
+      "path": "gemini/benda/549 Gamelan",
+      "metadataPath": "gemini/benda/549 Gamelan/meta.json",
+      "totalFileCount": 987,
+      "totalReadingTimeMinutes": 11071
+    },
+    {
+      "name": "550 Sapi",
+      "path": "gemini/benda/550 Sapi",
+      "metadataPath": "gemini/benda/550 Sapi/meta.json",
+      "totalFileCount": 998,
+      "totalReadingTimeMinutes": 10188
+    },
+    {
+      "name": "551 Jam Dinding",
+      "path": "gemini/benda/551 Jam Dinding",
+      "metadataPath": "gemini/benda/551 Jam Dinding/meta.json",
+      "totalFileCount": 977,
+      "totalReadingTimeMinutes": 7338
+    },
+    {
+      "name": "552 Bebek",
+      "path": "gemini/benda/552 Bebek",
+      "metadataPath": "gemini/benda/552 Bebek/meta.json",
+      "totalFileCount": 979,
+      "totalReadingTimeMinutes": 7238
+    },
+    {
+      "name": "553 Lonceng",
+      "path": "gemini/benda/553 Lonceng",
+      "metadataPath": "gemini/benda/553 Lonceng/meta.json",
+      "totalFileCount": 985,
+      "totalReadingTimeMinutes": 7370
+    },
+    {
+      "name": "554 Madu Lebah",
+      "path": "gemini/benda/554 Madu Lebah",
+      "metadataPath": "gemini/benda/554 Madu Lebah/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 10779
+    },
+    {
+      "name": "555 Buah Mangga",
+      "path": "gemini/benda/555 Buah Mangga",
+      "metadataPath": "gemini/benda/555 Buah Mangga/meta.json",
+      "totalFileCount": 991,
+      "totalReadingTimeMinutes": 11133
+    },
+    {
+      "name": "556 Mie Instan",
+      "path": "gemini/benda/556 Mie Instan",
+      "metadataPath": "gemini/benda/556 Mie Instan/meta.json",
+      "totalFileCount": 977,
+      "totalReadingTimeMinutes": 11052
+    },
+    {
+      "name": "557 Buah Nanas",
+      "path": "gemini/benda/557 Buah Nanas",
+      "metadataPath": "gemini/benda/557 Buah Nanas/meta.json",
+      "totalFileCount": 989,
+      "totalReadingTimeMinutes": 11017
+    },
+    {
+      "name": "558 Obeng",
+      "path": "gemini/benda/558 Obeng",
+      "metadataPath": "gemini/benda/558 Obeng/meta.json",
+      "totalFileCount": 997,
+      "totalReadingTimeMinutes": 10956
+    },
+    {
+      "name": "559 Oreo",
+      "path": "gemini/benda/559 Oreo",
+      "metadataPath": "gemini/benda/559 Oreo/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 11100
+    },
+    {
+      "name": "560 Paku",
+      "path": "gemini/benda/560 Paku",
+      "metadataPath": "gemini/benda/560 Paku/meta.json",
+      "totalFileCount": 995,
+      "totalReadingTimeMinutes": 10321
+    },
+    {
+      "name": "561 Mainan Anak-anak",
+      "path": "gemini/benda/561 Mainan Anak-anak",
+      "metadataPath": "gemini/benda/561 Mainan Anak-anak/meta.json",
+      "totalFileCount": 973,
+      "totalReadingTimeMinutes": 7176
+    },
+    {
+      "name": "562 Panci",
+      "path": "gemini/benda/562 Panci",
+      "metadataPath": "gemini/benda/562 Panci/meta.json",
+      "totalFileCount": 978,
+      "totalReadingTimeMinutes": 7247
+    },
+    {
+      "name": "563 Patung",
+      "path": "gemini/benda/563 Patung",
+      "metadataPath": "gemini/benda/563 Patung/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 7281
+    },
+    {
+      "name": "564 Permen Karet",
+      "path": "gemini/benda/564 Permen Karet",
+      "metadataPath": "gemini/benda/564 Permen Karet/meta.json",
+      "totalFileCount": 987,
+      "totalReadingTimeMinutes": 9341
+    },
+    {
+      "name": "565 Piring",
+      "path": "gemini/benda/565 Piring",
+      "metadataPath": "gemini/benda/565 Piring/meta.json",
+      "totalFileCount": 991,
+      "totalReadingTimeMinutes": 10962
+    },
+    {
+      "name": "566 Pisang",
+      "path": "gemini/benda/566 Pisang",
+      "metadataPath": "gemini/benda/566 Pisang/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 11161
+    },
+    {
+      "name": "567 Angket yang Aneh",
+      "path": "gemini/benda/567 Angket yang Aneh",
+      "metadataPath": "gemini/benda/567 Angket yang Aneh/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 10946
+    },
+    {
+      "name": "568 Drama Radio",
+      "path": "gemini/benda/568 Drama Radio",
+      "metadataPath": "gemini/benda/568 Drama Radio/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 10669
+    },
+    {
+      "name": "569 Nyamuk",
+      "path": "gemini/benda/569 Nyamuk",
+      "metadataPath": "gemini/benda/569 Nyamuk/meta.json",
+      "totalFileCount": 987,
+      "totalReadingTimeMinutes": 10641
+    },
+    {
+      "name": "570 Roti Bakar",
+      "path": "gemini/benda/570 Roti Bakar",
+      "metadataPath": "gemini/benda/570 Roti Bakar/meta.json",
+      "totalFileCount": 995,
+      "totalReadingTimeMinutes": 10198
+    },
+    {
+      "name": "571 Roti Tawar",
+      "path": "gemini/benda/571 Roti Tawar",
+      "metadataPath": "gemini/benda/571 Roti Tawar/meta.json",
+      "totalFileCount": 966,
+      "totalReadingTimeMinutes": 7334
+    },
+    {
+      "name": "572 Sandal Jepit",
+      "path": "gemini/benda/572 Sandal Jepit",
+      "metadataPath": "gemini/benda/572 Sandal Jepit/meta.json",
+      "totalFileCount": 966,
+      "totalReadingTimeMinutes": 7365
+    },
+    {
+      "name": "573 Meja",
+      "path": "gemini/benda/573 Meja",
+      "metadataPath": "gemini/benda/573 Meja/meta.json",
+      "totalFileCount": 986,
+      "totalReadingTimeMinutes": 7082
+    },
+    {
+      "name": "574 Sapu Lidi",
+      "path": "gemini/benda/574 Sapu Lidi",
+      "metadataPath": "gemini/benda/574 Sapu Lidi/meta.json",
+      "totalFileCount": 982,
+      "totalReadingTimeMinutes": 10424
+    },
+    {
+      "name": "575 Sprei",
+      "path": "gemini/benda/575 Sprei",
+      "metadataPath": "gemini/benda/575 Sprei/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 10922
+    },
+    {
+      "name": "576 Selai Kacang",
+      "path": "gemini/benda/576 Selai Kacang",
+      "metadataPath": "gemini/benda/576 Selai Kacang/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 11032
+    },
+    {
+      "name": "577 Selang Air",
+      "path": "gemini/benda/577 Selang Air",
+      "metadataPath": "gemini/benda/577 Selang Air/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 10763
+    },
+    {
+      "name": "578 Semangka",
+      "path": "gemini/benda/578 Semangka",
+      "metadataPath": "gemini/benda/578 Semangka/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 11072
+    },
+    {
+      "name": "579 Sendok Garpu",
+      "path": "gemini/benda/579 Sendok Garpu",
+      "metadataPath": "gemini/benda/579 Sendok Garpu/meta.json",
+      "totalFileCount": 987,
+      "totalReadingTimeMinutes": 10938
+    },
+    {
+      "name": "580 Sepatu",
+      "path": "gemini/benda/580 Sepatu",
+      "metadataPath": "gemini/benda/580 Sepatu/meta.json",
+      "totalFileCount": 1003,
+      "totalReadingTimeMinutes": 10564
+    },
+    {
+      "name": "581 Setrika",
+      "path": "gemini/benda/581 Setrika",
+      "metadataPath": "gemini/benda/581 Setrika/meta.json",
+      "totalFileCount": 966,
+      "totalReadingTimeMinutes": 7182
+    },
+    {
+      "name": "582 Sikat Gigi",
+      "path": "gemini/benda/582 Sikat Gigi",
+      "metadataPath": "gemini/benda/582 Sikat Gigi/meta.json",
+      "totalFileCount": 978,
+      "totalReadingTimeMinutes": 7262
+    },
+    {
+      "name": "583 Sisir",
+      "path": "gemini/benda/583 Sisir",
+      "metadataPath": "gemini/benda/583 Sisir/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 7313
+    },
+    {
+      "name": "584 Sosis",
+      "path": "gemini/benda/584 Sosis",
+      "metadataPath": "gemini/benda/584 Sosis/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 8907
+    },
+    {
+      "name": "585 Kereta Api",
+      "path": "gemini/benda/585 Kereta Api",
+      "metadataPath": "gemini/benda/585 Kereta Api/meta.json",
+      "totalFileCount": 990,
+      "totalReadingTimeMinutes": 10819
+    },
+    {
+      "name": "586 Sabun",
+      "path": "gemini/benda/586 Sabun",
+      "metadataPath": "gemini/benda/586 Sabun/meta.json",
+      "totalFileCount": 992,
+      "totalReadingTimeMinutes": 11224
+    },
+    {
+      "name": "587 Susu Kaleng",
+      "path": "gemini/benda/587 Susu Kaleng",
+      "metadataPath": "gemini/benda/587 Susu Kaleng/meta.json",
+      "totalFileCount": 986,
+      "totalReadingTimeMinutes": 11187
+    },
+    {
+      "name": "588 Kerajinan Tangan",
+      "path": "gemini/benda/588 Kerajinan Tangan",
+      "metadataPath": "gemini/benda/588 Kerajinan Tangan/meta.json",
+      "totalFileCount": 993,
+      "totalReadingTimeMinutes": 10898
+    },
+    {
+      "name": "589 Kalkulator",
+      "path": "gemini/benda/589 Kalkulator",
+      "metadataPath": "gemini/benda/589 Kalkulator/meta.json",
+      "totalFileCount": 994,
+      "totalReadingTimeMinutes": 10852
+    },
+    {
+      "name": "590 Lauk Pauk",
+      "path": "gemini/benda/590 Lauk Pauk",
+      "metadataPath": "gemini/benda/590 Lauk Pauk/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 10393
+    },
+    {
+      "name": "591 Tas Sekolah",
+      "path": "gemini/benda/591 Tas Sekolah",
+      "metadataPath": "gemini/benda/591 Tas Sekolah/meta.json",
+      "totalFileCount": 979,
+      "totalReadingTimeMinutes": 7182
+    },
+    {
+      "name": "592 Uang Receh",
+      "path": "gemini/benda/592 Uang Receh",
+      "metadataPath": "gemini/benda/592 Uang Receh/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 7428
+    },
+    {
+      "name": "593 Teh Hijau",
+      "path": "gemini/benda/593 Teh Hijau",
+      "metadataPath": "gemini/benda/593 Teh Hijau/meta.json",
+      "totalFileCount": 975,
+      "totalReadingTimeMinutes": 7390
+    },
+    {
+      "name": "594 Telur Asin",
+      "path": "gemini/benda/594 Telur Asin",
+      "metadataPath": "gemini/benda/594 Telur Asin/meta.json",
+      "totalFileCount": 980,
+      "totalReadingTimeMinutes": 9415
+    },
+    {
+      "name": "595 Tempe Tahu",
+      "path": "gemini/benda/595 Tempe Tahu",
+      "metadataPath": "gemini/benda/595 Tempe Tahu/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 10899
+    },
+    {
+      "name": "596 Terompet",
+      "path": "gemini/benda/596 Terompet",
+      "metadataPath": "gemini/benda/596 Terompet/meta.json",
+      "totalFileCount": 985,
+      "totalReadingTimeMinutes": 11203
+    },
+    {
+      "name": "597 Topi",
+      "path": "gemini/benda/597 Topi",
+      "metadataPath": "gemini/benda/597 Topi/meta.json",
+      "totalFileCount": 995,
+      "totalReadingTimeMinutes": 11296
+    },
+    {
+      "name": "598 Udang Goreng",
+      "path": "gemini/benda/598 Udang Goreng",
+      "metadataPath": "gemini/benda/598 Udang Goreng/meta.json",
+      "totalFileCount": 984,
+      "totalReadingTimeMinutes": 10822
+    },
+    {
+      "name": "599 Yoghurt",
+      "path": "gemini/benda/599 Yoghurt",
+      "metadataPath": "gemini/benda/599 Yoghurt/meta.json",
+      "totalFileCount": 985,
+      "totalReadingTimeMinutes": 11023
+    },
+    {
+      "name": "600 Pisau",
+      "path": "gemini/benda/600 Pisau",
+      "metadataPath": "gemini/benda/600 Pisau/meta.json",
+      "totalFileCount": 1000,
+      "totalReadingTimeMinutes": 10231
+    },
+    {
+      "name": "601 Sumpit",
+      "path": "gemini/benda/601 Sumpit",
+      "metadataPath": "gemini/benda/601 Sumpit/meta.json",
+      "totalFileCount": 984,
+      "totalReadingTimeMinutes": 7319
+    },
+    {
+      "name": "602 Nasi",
+      "path": "gemini/benda/602 Nasi",
+      "metadataPath": "gemini/benda/602 Nasi/meta.json",
+      "totalFileCount": 969,
+      "totalReadingTimeMinutes": 7298
+    },
+    {
+      "name": "603 Kerupuk",
+      "path": "gemini/benda/603 Kerupuk",
+      "metadataPath": "gemini/benda/603 Kerupuk/meta.json",
+      "totalFileCount": 964,
+      "totalReadingTimeMinutes": 7358
+    },
+    {
+      "name": "604 Biskuit",
+      "path": "gemini/benda/604 Biskuit",
+      "metadataPath": "gemini/benda/604 Biskuit/meta.json",
+      "totalFileCount": 981,
+      "totalReadingTimeMinutes": 9180
+    },
+    {
+      "name": "605 Burung Merpati",
+      "path": "gemini/benda/605 Burung Merpati",
+      "metadataPath": "gemini/benda/605 Burung Merpati/meta.json",
+      "totalFileCount": 993,
+      "totalReadingTimeMinutes": 11096
+    },
+    {
+      "name": "606 Surat dalam Botol",
+      "path": "gemini/benda/606 Surat dalam Botol",
+      "metadataPath": "gemini/benda/606 Surat dalam Botol/meta.json",
+      "totalFileCount": 989,
+      "totalReadingTimeMinutes": 11871
+    },
+    {
+      "name": "607 Sinyal Asap",
+      "path": "gemini/benda/607 Sinyal Asap",
+      "metadataPath": "gemini/benda/607 Sinyal Asap/meta.json",
+      "totalFileCount": 984,
+      "totalReadingTimeMinutes": 10572
+    },
+    {
+      "name": "608 Telegram",
+      "path": "gemini/benda/608 Telegram",
+      "metadataPath": "gemini/benda/608 Telegram/meta.json",
+      "totalFileCount": 988,
+      "totalReadingTimeMinutes": 11116
+    },
+    {
+      "name": "609 Cabai",
+      "path": "gemini/benda/609 Cabai",
+      "metadataPath": "gemini/benda/609 Cabai/meta.json",
+      "totalFileCount": 987,
+      "totalReadingTimeMinutes": 11025
+    },
+    {
+      "name": "610 Isyarat Tangan",
+      "path": "gemini/benda/610 Isyarat Tangan",
+      "metadataPath": "gemini/benda/610 Isyarat Tangan/meta.json",
+      "totalFileCount": 963,
+      "totalReadingTimeMinutes": 9360
+    },
+    {
+      "name": "611 Tulisan Sandi",
+      "path": "gemini/benda/611 Tulisan Sandi",
+      "metadataPath": "gemini/benda/611 Tulisan Sandi/meta.json",
+      "totalFileCount": 969,
+      "totalReadingTimeMinutes": 7333
+    },
+    {
+      "name": "612 Telepati",
+      "path": "gemini/benda/612 Telepati",
+      "metadataPath": "gemini/benda/612 Telepati/meta.json",
+      "totalFileCount": 979,
+      "totalReadingTimeMinutes": 7384
+    },
+    {
+      "name": "613 Obat Nyamuk",
+      "path": "gemini/benda/613 Obat Nyamuk",
+      "metadataPath": "gemini/benda/613 Obat Nyamuk/meta.json",
+      "totalFileCount": 975,
+      "totalReadingTimeMinutes": 7187
+    },
+    {
+      "name": "614 Bola Plastik",
+      "path": "gemini/benda/614 Bola Plastik",
+      "metadataPath": "gemini/benda/614 Bola Plastik/meta.json",
+      "totalFileCount": 995,
+      "totalReadingTimeMinutes": 9365
+    }
+  ],
+  "fileCount": 0,
+  "readingTimeMinutes": 0,
+  "totalFileCount": 477878,
+  "totalReadingTimeMinutes": 3607681,
+  "lastUpdated": "2025-05-09T03:44:37.813547+00:00"
+}

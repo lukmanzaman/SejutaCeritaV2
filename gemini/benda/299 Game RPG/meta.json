@@ -1,0 +1,2735 @@
+{
+  "name": "299 Game RPG",
+  "path": "gemini/benda/299 Game RPG",
+  "files": [
+    {
+      "name": "game_RPG_GPU_terbaru.md",
+      "title": "Petualangan Epik Mencari Frame Rate",
+      "path": "gemini/benda/299 Game RPG/game_RPG_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.061648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_Highlighter_warna-warni.md",
+      "title": "Pena Penanda Penentu Peruntungan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.061648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_Mesin_Babbage.md",
+      "title": "Pergumulan Roda Gigi dan Goblin Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.063142+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_abakus_sempoa.md",
+      "title": "Manual Perhitungan Kekacauan Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.063142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_abominable_snowman.md",
+      "title": "Makhluk Salju Itu Menuntut Pembaruan Sistem",
+      "path": "gemini/benda/299 Game RPG/game_RPG_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.064141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_acara_sains_populer_di_tv.md",
+      "title": "Piksel Realitas Profesor Albus",
+      "path": "gemini/benda/299 Game RPG/game_RPG_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.065569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_acara_tv_jadul.md",
+      "title": "Sang Ksatria Remote Kontrol",
+      "path": "gemini/benda/299 Game RPG/game_RPG_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.066580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_adonan_semen.md",
+      "title": "Mengaduk Nasib Mencapai Level Berikutnya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.066580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_air_kelapa.md",
+      "title": "Perburuan Elektrolit Pamungkas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.067598+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_air_putih.md",
+      "title": "Para Ksatria Keran Kembali Beraksi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.068613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_alat_dapur.md",
+      "title": "Perang Abadi Melawan Noda di Kerajaan Wastafel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.068613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_alat_kantor.md",
+      "title": "Kronik Kubikel Kiamat Kecil",
+      "path": "gemini/benda/299 Game RPG/game_RPG_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.069695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_alat_olahraga.md",
+      "title": "Petualangan Kalori Tingkat Epik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.070703+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_alat_pel.md",
+      "title": "Perjuangan Epik Mencapai Tingkat Kilap Tertinggi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.070703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_alat_pembuka_botol.md",
+      "title": "Pembuka Botol Di Penghujung Quest Yang Membingungkan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.071703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_alat_pembuka_kaleng.md",
+      "title": "Saga Pembuka Sarden Tingkat Dewa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.072702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_alat_sekolah.md",
+      "title": "Rapor Merah Muda dan Serangan Geometri Tak Terduga",
+      "path": "gemini/benda/299 Game RPG/game_RPG_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.072702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_aliran_minimalis.md",
+      "title": "Petualangan Maha Sederhana Seorang Pahlawan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.072702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_amuba.md",
+      "title": "Protokol Pembelahan Tak Terduga",
+      "path": "gemini/benda/299 Game RPG/game_RPG_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.074198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_anak_magang.md",
+      "title": "Level Satu Kesabaran",
+      "path": "gemini/benda/299 Game RPG/game_RPG_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.074198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_angin_sepoi-sepoi.md",
+      "title": "Fenomena Klimatologis Kecil di Satuan Hunian Tujuh Belas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.075201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_angka_keberuntungan.md",
+      "title": "Angka Keramat Mesin Kopi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.075201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_angka_sial.md",
+      "title": "Petaka Statistik Tujuh Belas Setengah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.076469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_animatronik.md",
+      "title": "Operasi Penyelamatan Stopkontak Kerajaan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.076469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_antrian_panjang.md",
+      "title": "Petualangan Epik Mengantri Berjam Jam",
+      "path": "gemini/benda/299 Game RPG/game_RPG_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.077470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_api_unggun.md",
+      "title": "Perapian Para Pahlawan Minus Korek Api",
+      "path": "gemini/benda/299 Game RPG/game_RPG_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.077470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_aromaterapi.md",
+      "title": "Pencarian Aroma Kekuatan Tertinggi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.078532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_asap_tebal.md",
+      "title": "Kabut Ungu Beraroma Petualangan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.078532+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_asinan_acar.md",
+      "title": "Asinan dan Naga Kikuk",
+      "path": "gemini/benda/299 Game RPG/game_RPG_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.079532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_atap_genteng.md",
+      "title": "Operasi Atap Warna Permen Karet",
+      "path": "gemini/benda/299 Game RPG/game_RPG_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.079532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_baca_pidato.md",
+      "title": "Pidato Sang Ksatria Kertas Kerja",
+      "path": "gemini/benda/299 Game RPG/game_RPG_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.080781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_bahasa_hewan.md",
+      "title": "Epik Pencarian Kacang dan Kode yang Keliru",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.080781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_bahasa_non-verbal.md",
+      "title": "Bahasa Alis Sang Penjaga Kedai",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.081781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_baju_selam.md",
+      "title": "Operasi Penyelamatan Pixel Basah Kuyup",
+      "path": "gemini/benda/299 Game RPG/game_RPG_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.081781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_baking_soda.md",
+      "title": "Petualangan Gastronomis Tingkat Epik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.083137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_balapan_karung.md",
+      "title": "Lompatan Kuantum Karung Goni",
+      "path": "gemini/benda/299 Game RPG/game_RPG_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.084435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_balon_udara_mainan.md",
+      "title": "Petualangan Udara Piksel Rendah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.084435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_bambu.md",
+      "title": "Mencari Seruling di Tengah Kebun Tetangga",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.085455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_banana_split.md",
+      "title": "Legenda Sendok Emas dan Perang Dingin Rasa Buah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.085455+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_bangku_sekolah.md",
+      "title": "Akademi Petualang Meja Reyot",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.086461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_bantal_leher.md",
+      "title": "Epik Bantal Leher Sang Penyelamat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.086461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_barang_KW_imitasi.md",
+      "title": "Legenda Pedang Kardus dan Naga Komodo KW Super",
+      "path": "gemini/benda/299 Game RPG/game_RPG_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.087703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_barang_dari_kayu.md",
+      "title": "Pencarian Epik Sendok Kayu Legendaris",
+      "path": "gemini/benda/299 Game RPG/game_RPG_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.087703+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_barang_sekali_pakai.md",
+      "title": "Perihal Potion Merah Delima dan Kestabilan Koneksi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.088707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_baterai.md",
+      "title": "Saga Baterai Terakhir di Rak Minimarket",
+      "path": "gemini/benda/299 Game RPG/game_RPG_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.088707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_batu_karang.md",
+      "title": "Elegi Piksel di Atas Batu Geologis",
+      "path": "gemini/benda/299 Game RPG/game_RPG_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.089844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_batu_permata.md",
+      "title": "Pencarian Batu Jiwa Di Lorong Fotokopi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.089844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_batu_sungai.md",
+      "title": "Ekspedisi Mencari Kerikil Keramat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.090849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_bayam.md",
+      "title": "Sayuran Hijau Penentu Nasib Jagat Maya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.092070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_belajar_sistem_flashcard.md",
+      "title": "Memori Tingkat Dewa Atau Sakit Kepala",
+      "path": "gemini/benda/299 Game RPG/game_RPG_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.092070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_benih.md",
+      "title": "Petualangan Piksel Organik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.093072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_berburu.md",
+      "title": "Petualangan Epik Pembasmi Kutu Daun",
+      "path": "gemini/benda/299 Game RPG/game_RPG_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.093072+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_bola_kristal.md",
+      "title": "Ramalan Level Maksimal Di Antah Berantah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.094071+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_bonsai.md",
+      "title": "Algoritma Akar Cemara",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.094071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_bor_tanah.md",
+      "title": "Panduan Menembus Kerak Bumi Bagi Pemain Baru",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.095237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_botol_susu_bayi.md",
+      "title": "Algoritma Ayah Baru",
+      "path": "gemini/benda/299 Game RPG/game_RPG_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.096351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_branding_produk.md",
+      "title": "Pahlawan Dengan Sponsor",
+      "path": "gemini/benda/299 Game RPG/game_RPG_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.096351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_brownies_coklat.md",
+      "title": "Kode Manis Petualang Gagal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.097853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_buah_apukat.md",
+      "title": "Perburuan Orb Hijau Lembek di Lorong Diskon",
+      "path": "gemini/benda/299 Game RPG/game_RPG_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.098857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_bubur_(konteks__makanan).md",
+      "title": "Misi Penyelamatan Sendok Terakhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.098857+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_buku_bergambar.md",
+      "title": "Level Satu Warna Warni",
+      "path": "gemini/benda/299 Game RPG/game_RPG_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.098857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_buku_mewarnai.md",
+      "title": "Petualangan Pensil Warna Paling Rapi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.100348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_buku_tahunan.md",
+      "title": "Petualangan Epik di Halaman Mengkilap",
+      "path": "gemini/benda/299 Game RPG/game_RPG_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.101349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_buku_teka-teki_silang.md",
+      "title": "Petualangan Epik di Halaman Tujuh Belas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.101349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_bumper_cars.md",
+      "title": "Manual Perolehan Poin Penyok",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.102852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_bunga_bangkai.md",
+      "title": "Aroma Legendaris di Lantai Empat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.102852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_bunga_matahari.md",
+      "title": "Petualangan Kelopak Emas Sang Ksatria Canggung",
+      "path": "gemini/benda/299 Game RPG/game_RPG_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.103859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_burung_dodo.md",
+      "title": "Proyek Perkutut Pulau Punah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.103859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_cacing_tanah.md",
+      "title": "Annelida Memprogram Nasibmu",
+      "path": "gemini/benda/299 Game RPG/game_RPG_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.104857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_cahaya_bulan.md",
+      "title": "Ekspedisi Keju di Bawah Orbit Satelit Alami Bumi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.104857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_cat_air.md",
+      "title": "Gulungan Takdir Warna Air",
+      "path": "gemini/benda/299 Game RPG/game_RPG_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.106155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_caviar.md",
+      "title": "Algoritma Rasa Asin Tertinggi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.106155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_centaur.md",
+      "title": "Empat Tapal dan Sejumput Vanila",
+      "path": "gemini/benda/299 Game RPG/game_RPG_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.107154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_cerita_versi_revisionis.md",
+      "title": "Ketika Naga Hanya Ingin Mengaudit",
+      "path": "gemini/benda/299 Game RPG/game_RPG_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.107154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_challenge_yg_viral.md",
+      "title": "Pencarian Epik Bulu Ketiak Hamster",
+      "path": "gemini/benda/299 Game RPG/game_RPG_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.108247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_cheat_game.md",
+      "title": "Perangkat Lunak Penakluk Naga Dengan Efek Samping Aneh",
+      "path": "gemini/benda/299 Game RPG/game_RPG_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.108247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_cosplay.md",
+      "title": "Perburuan Prop Paling Dicari Se-Nusantara",
+      "path": "gemini/benda/299 Game RPG/game_RPG_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.109246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_cryptozoology.md",
+      "title": "Ekspedisi Rawa Belakang Rumah Mencari Poin Pengalaman",
+      "path": "gemini/benda/299 Game RPG/game_RPG_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.109246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_cumi-cumi.md",
+      "title": "Delapan Lengan Menuju Level Maksimal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.110375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_dadu.md",
+      "title": "Pergulatan Dadu Antara Keju dan Kehancuran",
+      "path": "gemini/benda/299 Game RPG/game_RPG_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.111376+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_daerah_kutub.md",
+      "title": "Panduan Praktis Menggigil Elegan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.111376+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Statistik Stamina Sarapan Sereal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.112461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Statistik Nutrisi Sang Ksatria Kentang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.112461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_dasar_palung_mariana.md",
+      "title": "Petualangan Lembap Kapten Gurita",
+      "path": "gemini/benda/299 Game RPG/game_RPG_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.113462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_daun_kering.md",
+      "title": "Manual Bertahan Hidup Di Rerumputan Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.113462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_debu.md",
+      "title": "Gulungan Takdir dan Serbuk Bintang Kejora",
+      "path": "gemini/benda/299 Game RPG/game_RPG_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.114800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_deja_vu.md",
+      "title": "Misi Harian yang Terlalu Harian",
+      "path": "gemini/benda/299 Game RPG/game_RPG_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.114800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_dendeng.md",
+      "title": "Pencarian Kudapan Kering Kuno",
+      "path": "gemini/benda/299 Game RPG/game_RPG_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.115802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_di_atas_meja_makan.md",
+      "title": "Petualangan Melewati Piring Kentang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.115802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_diet_paleo.md",
+      "title": "Petualangan Prasejarah Seorang Pahlawan Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.115802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_dispenser.md",
+      "title": "Hidrasi Heroik dan Petualangan Air Galon",
+      "path": "gemini/benda/299 Game RPG/game_RPG_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.117166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_dodecahedron.md",
+      "title": "Benda Bersudut Dua Belas dan Sabtu Malam yang Sia-sia",
+      "path": "gemini/benda/299 Game RPG/game_RPG_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.117166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_dramatic_entrance.md",
+      "title": "Pahlawan Kedelapan Atau Kesembilan Lupa Persisnya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.118167+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_dramatic_exit.md",
+      "title": "Pengunduran Diri Tingkat Epik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.118167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_dungeon_gelap.md",
+      "title": "Pencarian Tombol On di Labirin Kelam",
+      "path": "gemini/benda/299 Game RPG/game_RPG_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.119302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_durian.md",
+      "title": "Pencarian Buah Legendaris di Lorong Kehidupan Nyata",
+      "path": "gemini/benda/299 Game RPG/game_RPG_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.119302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Legenda Telur Tersembunyi Di Antara Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.119302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_efek_placebo.md",
+      "title": "Piksel Penyembuh Pegal Linu Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.120800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_emas_sepuhan.md",
+      "title": "Logam Kuning Penyebab Sakit Kepala",
+      "path": "gemini/benda/299 Game RPG/game_RPG_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.120800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_ending_alternatif.md",
+      "title": "Epilog yang Salah Colok",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.121803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_flash_disk.md",
+      "title": "Nasibmu Tergantung Stik Memori Ini",
+      "path": "gemini/benda/299 Game RPG/game_RPG_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.121803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_food_court.md",
+      "title": "Perburuan Kalori Tingkat Lanjut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.121803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_fotokopi.md",
+      "title": "Kertas Macet di Gerbang Takdir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.123262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_gado-gado.md",
+      "title": "Algoritma Kacang Dan Kekacauan Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.123262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_game_bajakan.md",
+      "title": "Nasib Pahlawan Pixel Murah Meriah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.124263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_ganggang.md",
+      "title": "Usaha Mencari Flora Digital Berujung Lumut Lokal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.124263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_gantungan_baju.md",
+      "title": "Misi Suci Mencari Pengait Plastik Pamungkas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.125350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_gaya_dramatis.md",
+      "title": "Monolog di Depan Penjaga Gerbang Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.125350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_gayung_air.md",
+      "title": "Artefak Plastik Penyiram Petunia",
+      "path": "gemini/benda/299 Game RPG/game_RPG_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.126351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_gergaji.md",
+      "title": "Logika Level Satu Memang Bikin Pusing",
+      "path": "gemini/benda/299 Game RPG/game_RPG_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.126351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_gorong-gorong_kota.md",
+      "title": "Ekspedisi Epik Penjaga Aliran Bawah Kota",
+      "path": "gemini/benda/299 Game RPG/game_RPG_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.127667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_grafika_komputer.md",
+      "title": "Mesin Mimpi Menggambar Lumut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.127667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_gramafon.md",
+      "title": "Simfoni Piksel Berdebu",
+      "path": "gemini/benda/299 Game RPG/game_RPG_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.139501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_gurita.md",
+      "title": "Delapan Lengan Menuju Kegagalan Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.139501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_hadiah_promo.md",
+      "title": "Petualangan Epik Mendapatkan Pemanggang Roti Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.140944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_halloween.md",
+      "title": "Ekspedisi Malam Oranye",
+      "path": "gemini/benda/299 Game RPG/game_RPG_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.141975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_handuk_mandi.md",
+      "title": "Kegagalan Epik Menaklukkan Tingkat Kebersihan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.143089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_happily_ever_after.md",
+      "title": "Pencarian Akhir Bahagia Yang Terinstalasi Otomatis",
+      "path": "gemini/benda/299 Game RPG/game_RPG_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.143089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_hiasan_dinding.md",
+      "title": "Dekorasi Dinding Dan Derita Statistik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.144106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_hidroponik.md",
+      "title": "Level Naik di Kebun Cair",
+      "path": "gemini/benda/299 Game RPG/game_RPG_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.144106+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_hitungan_1+1=2.md",
+      "title": "Angka Keramat dan Pedang Legendaris yang Agak Bengkok",
+      "path": "gemini/benda/299 Game RPG/game_RPG_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.145126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_hompimpa.md",
+      "title": "Strategi Jari Kuno Penentu Takdir Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.145126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_idle_game.md",
+      "title": "Ksatria Sofa Penakluk Debu Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.146176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_igloo.md",
+      "title": "Petualangan Esensial di Negeri Salju Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.146176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_ikan_bandeng.md",
+      "title": "Petualangan Mencari Sisik Perak",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.147200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_ikan_kepala.md",
+      "title": "Takdir Seekor Piksel Bersirip",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.148224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_ikan_sidat.md",
+      "title": "Perburuan Hewan Licin Pixelated",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.148224+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_ilalang_(alang-alang).md",
+      "title": "Petualangan Epik Pemangkas Vegetasi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.149255+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_info_genetik_DNA.md",
+      "title": "Kromosom Kesatria Kurang Tidur",
+      "path": "gemini/benda/299 Game RPG/game_RPG_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.149255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_interpretive_dance.md",
+      "title": "Eksekusi Piksel Melalui Pirouette",
+      "path": "gemini/benda/299 Game RPG/game_RPG_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.150296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Slot Kosong di Saku Kehidupan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.150296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_irigasi.md",
+      "title": "Menimba Air di Dunia Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.151315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jadwal_mendadak.md",
+      "title": "Prosedur Operasional Standar Penyelamatan Dunia",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.151315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jagung.md",
+      "title": "Ladang Jagung Tingkat Kesulitan Neraka",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.152324+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_jaket.md",
+      "title": "Pencarian Artefak Legendaris di Lorong Binatu",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.152324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jaket_hujan.md",
+      "title": "Statistik Optimal Kancing Mantel Basah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.153346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jam_pasir.md",
+      "title": "Butir Waktu Di Selipan Sofa Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.154376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jamur.md",
+      "title": "Ekspedisi Miselium Mayoritas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.154376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jamur_truffle.md",
+      "title": "Ekspedisi Jamur Piksel Sang Akuntan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.155406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jaring_nelayan.md",
+      "title": "Manual Pengoperasian Alat Tangkap Tingkat Lanjut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.155406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jaringan_server.md",
+      "title": "Legenda Colokan yang Hilang Secara Misterius",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.156434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_jebakan_perangkap.md",
+      "title": "Formulir Kematian Level Tiga",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.156434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_jembatan_gantung.md",
+      "title": "Manual Goyang Jembatan Quest",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.157458+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_jepit_rambut.md",
+      "title": "Epik Kegagalan Di Alam Piksel Dan Jepitan Rambut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.157458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_jimat_keberuntungan.md",
+      "title": "Nasib Berpiksel Kelinci Bertopi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.158559+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_jump_scare.md",
+      "title": "Tentang Tikus Virtual dan Keberanian yang Dipertanyakan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.159584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kaca_pembesar.md",
+      "title": "Dunia dalam Genggaman Lensa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.160600+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_kafein.md",
+      "title": "Kopi Level Maksimal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.160600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kain_lap.md",
+      "title": "Lap Terakhir Sang Penyelamat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.161633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kain_sutra.md",
+      "title": "Algoritma Benang Keberuntungan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.161633+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_kaktus.md",
+      "title": "Saga Duri Digital yang Meresahkan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.162663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_kamera_pinhole.md",
+      "title": "Epik Buram Sang Ksatria Kardus",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.162663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kamera_polaroid.md",
+      "title": "Potret Piksel Pahlawan Paruh Waktu",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.163991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_kaos_sablon.md",
+      "title": "Piksel Menggulung di Kemeja Katun",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.163991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kapsul_obat.md",
+      "title": "Petualangan Farmasi Fantasi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.164995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kapur.md",
+      "title": "Balada Kapur Penentu Nasib Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.165994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_karaoke.md",
+      "title": "Nada Sumbang Penyelamat Dunia Barangkali",
+      "path": "gemini/benda/299 Game RPG/game_RPG_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.165994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_karat_logam.md",
+      "title": "Petualangan Epik Penyelamat Pedang Berkarat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.166995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_karet_gelang.md",
+      "title": "Elastisitas Piksel Pencarian Abadi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.167994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kari_ayam.md",
+      "title": "Level Maksimal Panci Berasap",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.167994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_karnaval.md",
+      "title": "Festival Angka Fantasi Fana",
+      "path": "gemini/benda/299 Game RPG/game_RPG_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.168994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kartu_kredit.md",
+      "title": "Limit Kredit dan Goblin Akuntansi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.168994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kartu_remi.md",
+      "title": "Kartu Kerajaan Kertas Klip",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.169995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kastil_kuno.md",
+      "title": "Petualangan Epik Menuju Meja Layanan Pelanggan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.169995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_kata-kata_motivasi.md",
+      "title": "Hari Ketika Semangat Menjadi Hutang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.170995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_kayu_bakar.md",
+      "title": "Mencari Api Abadi di Dunia Maya yang Basah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.170995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_keamanan_siber.md",
+      "title": "Kegaduhan Digital di Kastil Remah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.171996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kebun_buah.md",
+      "title": "Petualangan Agronomi Paling Aneh",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.171996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kecepatan_download.md",
+      "title": "Kisah Epik Megabyte Yang Merangkak",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.172995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_kedelai.md",
+      "title": "Polong Penentu Takdir Aethelgard",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.172995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kembang_api.md",
+      "title": "Kembang Api Level Maksimum",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.174135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kemenyan.md",
+      "title": "Pengembaraan Piksel Beraroma Dupa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.174135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_kepadatan_penduduk.md",
+      "title": "Level Up Atau Tersingkir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.175135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kepunahan_dinosaurus.md",
+      "title": "Petualangan Prasejarah Paling Keliru",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.176136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_keramba_ikan.md",
+      "title": "Ikan Level Maksimal Takkan Lompat Sendiri",
+      "path": "gemini/benda/299 Game RPG/game_RPG_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.176136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_keramik_antik.md",
+      "title": "Guci Biru Pening Kepala",
+      "path": "gemini/benda/299 Game RPG/game_RPG_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.177137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_keran_air.md",
+      "title": "Mengalahkan Tetesan Terakhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.177137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kerang_mutiara.md",
+      "title": "Algoritma Moluska Mengguncang Jiwa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.178135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kerja_part_time.md",
+      "title": "Logistik Level Maksimal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.179137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kertas_kado.md",
+      "title": "Pergulatan Epik Sang Pembungkus Kado Level Tujuh Puluh",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.179137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kertas_karbon.md",
+      "title": "Agenda Rapat Divisi Akuisisi Artefak",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.179137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_keyboard_komputer.md",
+      "title": "Papan Ketik Pembalas Dendam",
+      "path": "gemini/benda/299 Game RPG/game_RPG_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.180558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kincir_angin.md",
+      "title": "Manual Pemeliharaan Bilah Berputar",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.180558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kloning_makhluk.md",
+      "title": "Petualangan Piksel dan Protozoa Pribadi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.181562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kolam_hias.md",
+      "title": "Kolam Koi Babak Akhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.181562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kolong_tempat_tidur.md",
+      "title": "Ekspedisi Dunia Bawah Kasur Yang Kurang Epik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.182562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_komik_jepang_(manga).md",
+      "title": "Level Up Atau Mati Gaya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.182562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_kompor.md",
+      "title": "Level Maksimal Memasak Telur Ceplok",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.183563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_koper.md",
+      "title": "Ekspedisi Arsiparis Tingkat Lanjut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.184562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_kota_obat.md",
+      "title": "Logika Terapi Level Maksimal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.184562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kota_pintar_(smart_city).md",
+      "title": "Petualangan Piksel di Kota Tombol",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.185715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_kotak_kardus.md",
+      "title": "Kardus Kiamat Kecil",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.185715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kotak_pensil.md",
+      "title": "Alat Tulis Penentu Nasib Alam Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.186715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_kristal_salju.md",
+      "title": "Pengembaraan Epik Mencari Resep Es Serut Legendaris",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.186715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kuburan_kapal.md",
+      "title": "Petualangan Karat Level Maksimal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.186715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kubus_rubik.md",
+      "title": "Kotak Warna Penentu Nasib Akuntan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.188022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kuda_nil.md",
+      "title": "Kuda Nil Itu, Pixel Abadi Miliknya, Dan Nasib Malang Seorang Gamer",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.189159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kue_macaron.md",
+      "title": "Monster Terakhir Ternyata Bersisik Almond",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.189159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kue_mochi.md",
+      "title": "Pencarian Suci Butiran Kenyal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.190168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kunci_inggris.md",
+      "title": "Petualangan Digital Sang Pemegang Perkakas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.191190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kupon_diskon.md",
+      "title": "Petualangan Hemat Sang Ksatria Baja",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.191190+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_kupu-kupu.md",
+      "title": "Ekspedisi Sayap Digital di Taman Kota",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.192192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_kursi_beroda.md",
+      "title": "Misi Level Satu di Atas Roda",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.192192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_kursi_goyang.md",
+      "title": "Kursi Takdir Penggetar Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.193195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_label_harga.md",
+      "title": "Perburuan Biskuit Bernilai Fantastis",
+      "path": "gemini/benda/299 Game RPG/game_RPG_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.194198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_lada_hitam.md",
+      "title": "Gulir Pedas Penakluk Naga",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.194198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_lagu_anak-anak.md",
+      "title": "Dunia Baru Berputar Roda",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.195349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_lagu_jadul.md",
+      "title": "Balada Piksel Patah Hati",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.195349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_lagu_pengantar_tidur.md",
+      "title": "Nyanyian Penghancur Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.196580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_lampion.md",
+      "title": "Hikayat Lampion Level Satu",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.196580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_lampu_sorot.md",
+      "title": "Kegelisahan Piksel di Bawah Cahaya Buatan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.197799+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_latihan_kebugaran.md",
+      "title": "Eksploitasi Kalori Demi Kejayaan Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.197799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_layout_dark_mode.md",
+      "title": "Pikselasi Realitas Sang Pengembang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.198837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_lemak_nabati.md",
+      "title": "Lembah Mentega Terlarang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.198837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_lemari_laci.md",
+      "title": "Lemari Keabadian Nomor Tujuh",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.200047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_lilin_ulang_tahun.md",
+      "title": "Pencarian Suci Lilin Keabadian",
+      "path": "gemini/benda/299 Game RPG/game_RPG_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.200047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_majalah_fesyen.md",
+      "title": "Mode Adalah Statistik Tertinggi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.201284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_makanan_beku.md",
+      "title": "Algoritma Ayam Dingin",
+      "path": "gemini/benda/299 Game RPG/game_RPG_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.201284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_map_folder.md",
+      "title": "Petualangan Epik Menuju Lemari Alat Tulis",
+      "path": "gemini/benda/299 Game RPG/game_RPG_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.202315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_marmer.md",
+      "title": "Kelereng Penentu Nasib Kerajaan Pixel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.202315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_masker_wajah.md",
+      "title": "Ekspedisi Epik Menaklukkan Minimarket",
+      "path": "gemini/benda/299 Game RPG/game_RPG_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.203530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_mata_kucing.md",
+      "title": "Misi Absurd Sang Empunya Pupil Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.203530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_medali.md",
+      "title": "Medali Ayam Goreng Penentu Nasib Galaksi Kentang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.205010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_medusa.md",
+      "title": "Kepala Batu di Ujung Kabel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.205010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_meja_bundar_ksatria.md",
+      "title": "Petualangan Piksel di Meja Paling Datar",
+      "path": "gemini/benda/299 Game RPG/game_RPG_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.206039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_menanam_padi.md",
+      "title": "Panduan Bertani Level Maksimal di Dunia Sebelah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.207146+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_mengukus_(steaming).md",
+      "title": "レベルアップ蒸し器",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.207146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_mentega.md",
+      "title": "Balada Mentega Terakhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.207146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_mercusuar.md",
+      "title": "Penjaga Cahaya Dan Pencarian Piksel Terakhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.208345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_meriam.md",
+      "title": "Meriam Pai Apel Nyonya Higgins",
+      "path": "gemini/benda/299 Game RPG/game_RPG_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.208345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_mesin_diesel.md",
+      "title": "Mesin Narasi Episode Tujuh",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.209565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_mesin_jet.md",
+      "title": "Peningkatan Performa Aerodinamis Peri Hutan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.209565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_mesin_tik.md",
+      "title": "Mesin Ketik Penentu Nasib Galaksi Kertas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.210564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_meteor_jatuh.md",
+      "title": "Menyelamatkan Desa Dari Kiamat Yang Terjadwal Ulang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.210564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_metode_modern_pesugihan_instan.md",
+      "title": "Aplikasi Kesejahteraan Semu",
+      "path": "gemini/benda/299 Game RPG/game_RPG_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.211829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_mikrotransaksi.md",
+      "title": "Realitas Edisi Premium Berbayar",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.211829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_minotaur.md",
+      "title": "Petualangan Digital Sapi Jantan Ngamuk",
+      "path": "gemini/benda/299 Game RPG/game_RPG_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.212829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_mixer_kue.md",
+      "title": "Petualangan Adonan Legendaris",
+      "path": "gemini/benda/299 Game RPG/game_RPG_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.212829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_monumen.md",
+      "title": "Tugu Kehidupan Level Menengah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.214283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_museum.md",
+      "title": "Petualangan Epik Di Lorong Pameran",
+      "path": "gemini/benda/299 Game RPG/game_RPG_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.214283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_nail_art.md",
+      "title": "Kuku Ksatria Dan Kuteks Kiamat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.215283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_neanderthal.md",
+      "title": "Petualangan Evolusioner Paling Tidak Dioptimalkan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.215283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_night_market.md",
+      "title": "Lorong Jajanan Pemicu Keberuntungan Virtual",
+      "path": "gemini/benda/299 Game RPG/game_RPG_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.216283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_nitrogen_cair.md",
+      "title": "Eskapisme Level Nitrogen Cair",
+      "path": "gemini/benda/299 Game RPG/game_RPG_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.216283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_nonton_maraton_(binge_watching).md",
+      "title": "Level Berikutnya Ada di Sofa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.217411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_oksigen.md",
+      "title": "Bilik Pengap Nombor Tujuh Gi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.217411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_oli_mesin.md",
+      "title": "Viskositas Keberanian Tingkat Ksatria",
+      "path": "gemini/benda/299 Game RPG/game_RPG_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.218415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_oven_(utk_makanan).md",
+      "title": "Pencapaian Keju Meleleh",
+      "path": "gemini/benda/299 Game RPG/game_RPG_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.218415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pabrik.md",
+      "title": "Panduan Bertahan Hidup Di Lantai Produksi Tujuh",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.219414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_pameran_budaya.md",
+      "title": "Petualangan Mencari Poin Pengalaman di Pameran Gerabah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.220591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pandangan_alternatif.md",
+      "title": "Pedoman Level Up Kehidupan Nyata Edisi Revisi Salah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.221591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_papan_tulis.md",
+      "title": "Ketika Papan Menentukan Nasib Ksatria",
+      "path": "gemini/benda/299 Game RPG/game_RPG_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.221591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_paradoks.md",
+      "title": "Kesatria Pengulang Hari Selasa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.222592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_partikel_subatomik.md",
+      "title": "Level Up Dengan Quark Rasa Keju",
+      "path": "gemini/benda/299 Game RPG/game_RPG_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.223592+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_pasar_malam.md",
+      "title": "Perburuan Sate Padang Tingkat Lanjut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.223592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_pasar_ternak.md",
+      "title": "Kiamat Kecil di Pasar Hewan Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.224890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_pasir_hisap.md",
+      "title": "Level Tertinggi Keterhisapan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.224890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_patung_manusia_salju.md",
+      "title": "Algoritma Dingin Pencarian Wortel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.225893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Prosedur Standar Peningkatan Keberuntungan Pribadi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.225893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_payung.md",
+      "title": "Operasi Amfibi Urban Tingkat Lanjut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.226894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pelapisan_krom.md",
+      "title": "Pencarian Epik Sepotong Logam Berkilau",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.227847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pelet_makanan_ternak.md",
+      "title": "Manual Lapangan Peternak Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.227847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Penyelamatan Benih Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.228882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pemotong_kuku.md",
+      "title": "Level Maksimal Manajemen Kuku",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.228882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_penghapus_karet.md",
+      "title": "Petualangan Epik di Ranah Piksel yang Bisa Dihapus",
+      "path": "gemini/benda/299 Game RPG/game_RPG_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.229896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_penghapus_papan_tulis.md",
+      "title": "Benda Pusaka Pembersih Noda Strategis",
+      "path": "gemini/benda/299 Game RPG/game_RPG_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.229896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_penimbunan_(hoarding_disorder).md",
+      "title": "Gudang Virtual Membludak Akal Sehat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.230897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_penumbuh_rambut.md",
+      "title": "Rambut Itu Tumbuh Ke Arah Yang Salah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.230897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_penyeberangan_jalan.md",
+      "title": "Manual Penyeberangan Tingkat Lanjut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.232198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pepaya.md",
+      "title": "Pencarian Suci Buah Oranye Lembek",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.232198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pergerakan_saham.md",
+      "title": "Pedagang Piksel Di Pasar Beruang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.233199+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_perhiasan_imitasi.md",
+      "title": "Perburuan Barang Bling Bling Yang Mungkin Tidak Penting",
+      "path": "gemini/benda/299 Game RPG/game_RPG_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.233199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_permainan_bekel.md",
+      "title": "Panduan Pemula Menuju Birokrasi Fantasi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.234198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_permainan_roguelike.md",
+      "title": "Formulir Penakluk Takdir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.235200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_permainan_tebak_kata.md",
+      "title": "Petualangan Para Ksatria Kata",
+      "path": "gemini/benda/299 Game RPG/game_RPG_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.236398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_perpustakaan.md",
+      "title": "Catatan Kaki dari Level Perpustakaan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.237405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_piala_kemenangan.md",
+      "title": "Prestasi Piksel Paling Bergengsi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.238408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Pigmen Biru Penambah Statistik Hidup",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.238408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pintu_keluar.md",
+      "title": "Petualangan Epik Mencari Tombol OFF",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.239410+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_pipa_rokok.md",
+      "title": "Perburuan Angka Stat Pipa Asap Tua",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.239410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_piramid.md",
+      "title": "Eskapisme Arkeologi Arkade Kuno",
+      "path": "gemini/benda/299 Game RPG/game_RPG_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.240408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_plat_nomer_kendaraan.md",
+      "title": "Kode Alfa Numerik Kehidupan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.240408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_plot_twist.md",
+      "title": "Petualangan Epik Sebatas Trotoar Kota",
+      "path": "gemini/benda/299 Game RPG/game_RPG_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.240408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_pohon_sakura.md",
+      "title": "Petualangan Piksel Merah Muda di Negeri Antah Berantah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.241739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pojok_terpencil_kota.md",
+      "title": "Statistik Vital Sebuah Gang Buntu",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.241739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pompa_vakum.md",
+      "title": "Perburuan Penyedot Debu Primordial",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.242872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_popcorn.md",
+      "title": "Petualangan Biji Jagung Meletus",
+      "path": "gemini/benda/299 Game RPG/game_RPG_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.242872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_prasasti.md",
+      "title": "Batu Bertulis Kebetulan Kosmik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.243875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_printer_dot_matrix.md",
+      "title": "Level Up Dengan Bunyi Krek Krek Krek",
+      "path": "gemini/benda/299 Game RPG/game_RPG_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.243875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_proposal_bisnis.md",
+      "title": "Strategi Sinergis Naga Akuntansi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.245349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_pulau_terpencil.md",
+      "title": "Manual Bertahan Hidup di Pulau Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.246411+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_raja_midas.md",
+      "title": "Sentuhan Puding Raja Barry",
+      "path": "gemini/benda/299 Game RPG/game_RPG_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.246411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_ramalan_bintang.md",
+      "title": "Takdir Piksel Murah Meriah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.247540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_rapat_rutin.md",
+      "title": "Hari Senin Ekspedisi Kertas Kerja",
+      "path": "gemini/benda/299 Game RPG/game_RPG_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.247540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_rautan_pensil.md",
+      "title": "Petualangan Epik Menuju Ketajaman Sempurna",
+      "path": "gemini/benda/299 Game RPG/game_RPG_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.248542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_rice_cooker.md",
+      "title": "Pengembaraan Nasi Penentu Takdir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.248542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_roda_keberuntungan.md",
+      "title": "Roda Nasib Kaus Kaki Hilang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.249540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_roller_coaster.md",
+      "title": "Petualangan Epik di Rel Gravitasi Nol",
+      "path": "gemini/benda/299 Game RPG/game_RPG_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.250541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_ruang_guru.md",
+      "title": "Misteri Penghapus Papan Tulis Dan Kenaikan Level",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.250541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_ruang_istirahat.md",
+      "title": "Jeda Strategis Sebelum Mengklik Lanjutkan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.251542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_rumah_kaca.md",
+      "title": "Pertanian Tingkat Kesulitan Neraka",
+      "path": "gemini/benda/299 Game RPG/game_RPG_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.251542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_rumput.md",
+      "title": "Simfoni Serabut Sintetis",
+      "path": "gemini/benda/299 Game RPG/game_RPG_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.252869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_sabuk_pengaman.md",
+      "title": "Protokol Petualangan Kursi Empat Roda",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.252869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_sabun_cuci_tangan.md",
+      "title": "Petualangan Mencari Buih Kesucian Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.253870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_salon_kecantikan.md",
+      "title": "Panduan Pemula Mengelola Poni dan Poin Pengalaman",
+      "path": "gemini/benda/299 Game RPG/game_RPG_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.253870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_saluran_got.md",
+      "title": "Petualangan Epik Mencari Logam di Lorong Lembap",
+      "path": "gemini/benda/299 Game RPG/game_RPG_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.254870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_santan_kelapa.md",
+      "title": "Ekspedisi Santan Demi Level Berikutnya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.254870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_saripati.md",
+      "title": "Esensi Kehidupan Atau Sekadar Jus Mahal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.255871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_scrabble.md",
+      "title": "Kata Kata Menaklukkan Naga",
+      "path": "gemini/benda/299 Game RPG/game_RPG_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.256870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_script_otomatis.md",
+      "title": "Algoritma Agresi Acar Timun",
+      "path": "gemini/benda/299 Game RPG/game_RPG_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.256870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_seafood.md",
+      "title": "Petualangan Perut Mencari Kepiting Level Akhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.257872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Departemen Urusan Maha Biasa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.257872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_sebatang_bambu.md",
+      "title": "Pencarian Bambu Penambah Jiwa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.258958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_sekolah_hewan_peliharaan.md",
+      "title": "Manual Bertahan Hidup Hamster di Zona Level Satu",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.259959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_semir_sepatu.md",
+      "title": "Kilau Terakhir Sepatu Sang Naga Korporat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.259959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_semprotan_serangga.md",
+      "title": "Risalah Pembasmian Serangga Tingkat Lanjut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.259959+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Prosedur Standar Evakuasi Optimisme Berlebih",
+      "path": "gemini/benda/299 Game RPG/game_RPG_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.261206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_serat_optik.md",
+      "title": "Pergolakan Piksel di Pipa Kaca",
+      "path": "gemini/benda/299 Game RPG/game_RPG_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.262210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_serbet_meja.md",
+      "title": "Ode Untuk Selembar Lap Meja Penyelamat Jagat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.262210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_serbuk_gergaji.md",
+      "title": "Misi Mustahil Serbuk Kayu Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.262210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_seruling.md",
+      "title": "Sonata Sumbang Sang Akuntan Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.263590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_shower_gel.md",
+      "title": "Sabun Mandi Penambah Statistik Kehidupan Nyata",
+      "path": "gemini/benda/299 Game RPG/game_RPG_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.263590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misi Suci Penjepit Kertas Biru Langit",
+      "path": "gemini/benda/299 Game RPG/game_RPG_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.264595+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_sinar_matahari.md",
+      "title": "Sinar Masalah Level Tinggi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.264595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_singgasana.md",
+      "title": "Kursi Kerajaan Kode Kusut",
+      "path": "gemini/benda/299 Game RPG/game_RPG_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.265594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_sistem_gacha.md",
+      "title": "Undian Alat Tulis Perkantoran",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.265594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_sistem_operasi_komputer.md",
+      "title": "Legenda Pencarian Komponen Cetak Kuno",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.266956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_sistem_penanggalan.md",
+      "title": "Kalender Kiamat Level Pemula",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.266956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_skuter.md",
+      "title": "Grinding Realitas Roda Dua",
+      "path": "gemini/benda/299 Game RPG/game_RPG_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.267955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_slow_cooking.md",
+      "title": "Aroma Legendaris Peningkat Statistik Kehidupan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.267955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_sol_sepatu.md",
+      "title": "Sol Hilang, Logika Terbang",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.267955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_sop_ayam.md",
+      "title": "Rebusan Ayam Penentu Nasib Alam Semesta",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.269347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_sop_buntut.md",
+      "title": "Misi Kuliner Tingkat Legendaris",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.270351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_spesimen_yang_diawetkan.md",
+      "title": "Petualangan Mencari Kodok Kering di Level Tujuh Belas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.270351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_spons_cuci_piring.md",
+      "title": "Artefak Pembersih Dunia Maya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.270351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tragedi Batang Hijau di Atas Kepala",
+      "path": "gemini/benda/299 Game RPG/game_RPG_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.271745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Pergulatan Epik Penjepit Kertas Terakhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.271745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_stasiun_kereta_api.md",
+      "title": "Platform Sembilan Per Tiga Belas",
+      "path": "gemini/benda/299 Game RPG/game_RPG_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.272749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_stempel.md",
+      "title": "Perang Kertas dan Cap Jempol Naga",
+      "path": "gemini/benda/299 Game RPG/game_RPG_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.272749+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_stiker_di_medsos.md",
+      "title": "Ekspedisi Jempol Salah Kirim",
+      "path": "gemini/benda/299 Game RPG/game_RPG_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.273750+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_stop_kontak_listrik.md",
+      "title": "Petualangan Epik Menuju Soket Nomor Lima",
+      "path": "gemini/benda/299 Game RPG/game_RPG_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.273750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_suara_pengumuman.md",
+      "title": "Pengumuman Penting Di Persimpangan Takdir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.275202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_sumur_tua.md",
+      "title": "Ekspedisi Formulir Sumur Gumaman",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.275202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_superfood.md",
+      "title": "Petualangan Nutrisi Tingkat Epik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.275202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_surat_jalan_logistik.md",
+      "title": "Ekspedisi Kurir Menuju Level Berikutnya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.276206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_sushi_sashimi.md",
+      "title": "Gulungan Tuna Level Maksimal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.277206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_taksi.md",
+      "title": "Level Up di Jalur Lambat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.277206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_tali_rafia.md",
+      "title": "Legenda Gulungan Serabut Keramat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.277206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_tali_tambang.md",
+      "title": "Benang Kusut Birokrasi Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.278437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum Menuju Level Berikutnya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.279441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_taman_bermain.md",
+      "title": "Petualangan Epik di Ayunan Berkarat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.279441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_taman_kota.md",
+      "title": "Petualangan Epik Di Bawah Pohon Beringin",
+      "path": "gemini/benda/299 Game RPG/game_RPG_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.279441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_taman_safari.md",
+      "title": "Penjelajahan Epik Mencari Buff Langka",
+      "path": "gemini/benda/299 Game RPG/game_RPG_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.280441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_tanda_seru.md",
+      "title": "Perkara Genting Stapler Merah",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.280441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_tanda_tanya.md",
+      "title": "Fenomena Interogatif Partikelir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.281834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_tanduk_rusa.md",
+      "title": "Strategi Pertandukan Dunia Virtual",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.281834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_taplak_meja.md",
+      "title": "Petualangan Epik Melawan Serat Tekstil",
+      "path": "gemini/benda/299 Game RPG/game_RPG_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.282833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_teknik_sampling.md",
+      "title": "Harmoni Perut Naga Pasar Kliwon",
+      "path": "gemini/benda/299 Game RPG/game_RPG_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.282833+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_teko_minuman.md",
+      "title": "Wadah Kebijaksanaan Beruap",
+      "path": "gemini/benda/299 Game RPG/game_RPG_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.283996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_telenan_(alas_memotong).md",
+      "title": "Papan Pemotong Penentu Nasib Galaksi Dapur",
+      "path": "gemini/benda/299 Game RPG/game_RPG_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.283996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_telepon_umum_jadul.md",
+      "title": "Koin Terakhir Untuk Panggilan Intergalaksi Lokal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.284996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_teleskop.md",
+      "title": "Langit Berkilau Level Tujuh Puluh",
+      "path": "gemini/benda/299 Game RPG/game_RPG_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.284996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_telur_(hasil_unggas_piaraan).md",
+      "title": "Unggas Virtual Menaklukkan Sarapan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:50.285996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_tenaga_surya.md",
+      "title": "Misi Penyelamatan Baterai Naga",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.285996+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_tepung_tapioka.md",
+      "title": "Pencarian Kristal Aci Terakhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.287013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_tepung_terigu.md",
+      "title": "Saga Roti Gandum Terakhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.287013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_termometer.md",
+      "title": "Epik Pengukuran Derajat Kesehatan Digital",
+      "path": "gemini/benda/299 Game RPG/game_RPG_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.288016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_termos.md",
+      "title": "Artefak Termal Legendaris Kota Ledeng",
+      "path": "gemini/benda/299 Game RPG/game_RPG_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.288016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_terowongan.md",
+      "title": "Ekspedisi Epik Menuju Lorong Beton",
+      "path": "gemini/benda/299 Game RPG/game_RPG_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.289020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_terumbu_karang.md",
+      "title": "Terumbu Yang Terlalu Bersemangat",
+      "path": "gemini/benda/299 Game RPG/game_RPG_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.289020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_timbangan_badan.md",
+      "title": "Berat Badan Adalah Statistik Utama",
+      "path": "gemini/benda/299 Game RPG/game_RPG_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.290024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_tisu_toilet.md",
+      "title": "Legenda Gulungan Penyeka Terakhir",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.290024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_topi_fedora.md",
+      "title": "Topi Penentu Takdir Atau Sekadar Penutup Kepala",
+      "path": "gemini/benda/299 Game RPG/game_RPG_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.291024+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_topi_timah.md",
+      "title": "Helm Ksatria Kaleng Khong Guan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.291024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_tornado.md",
+      "title": "Pusaran Piksel yang Memusingkan",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.292026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_travel_murah.md",
+      "title": "Ekspedisi Hemat Level Maksimal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.292026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_tutup_botol.md",
+      "title": "Perburuan Mahkota Logam Bergigi",
+      "path": "gemini/benda/299 Game RPG/game_RPG_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.293024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "game_RPG_uang_mainan.md",
+      "title": "Monopoli Tingkat Dewa",
+      "path": "gemini/benda/299 Game RPG/game_RPG_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.294025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_ubin_lantai.md",
+      "title": "Petak Lantai Penentu Nasib Universal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.294025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_ukuran_spasi.md",
+      "title": "Perihal Lebar Antar Kata dan Bencana Lainnya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.295181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_ulat_bulu.md",
+      "title": "Kekacauan Kitin Level Maksimal",
+      "path": "gemini/benda/299 Game RPG/game_RPG_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.296180+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "game_RPG_video_VHS.md",
+      "title": "Piksel Pita Kusut Tak Berujung",
+      "path": "gemini/benda/299 Game RPG/game_RPG_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.296180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_visual_novel.md",
+      "title": "Pilihan Ganda Berujung Petaka Statistik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.297260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_voucher_belanja.md",
+      "title": "Ekspedisi Kelontong Tingkat Epik",
+      "path": "gemini/benda/299 Game RPG/game_RPG_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.297260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_wahana_rumah_hantu.md",
+      "title": "Ekspedisi Epik Menuju Gigi Palsu Legendaris",
+      "path": "gemini/benda/299 Game RPG/game_RPG_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.299459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_wajan_penggorengan.md",
+      "title": "Manual Memasak Monster Pajak",
+      "path": "gemini/benda/299 Game RPG/game_RPG_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.300506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "game_RPG_waterpark.md",
+      "title": "Petualangan Basah Sang Ksatria Piksel",
+      "path": "gemini/benda/299 Game RPG/game_RPG_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.300506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_writer_s_block.md",
+      "title": "Piksel Macet di Kepala Penulis",
+      "path": "gemini/benda/299 Game RPG/game_RPG_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.315210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "game_RPG_zat_besi.md",
+      "title": "Piksel Logam Lesu di Alam Maya",
+      "path": "gemini/benda/299 Game RPG/game_RPG_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:50.316230+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 389,
+  "readingTimeMinutes": 1979,
+  "totalFileCount": 389,
+  "totalReadingTimeMinutes": 1979,
+  "lastUpdated": "2025-05-09T03:36:44.170905+00:00"
+}

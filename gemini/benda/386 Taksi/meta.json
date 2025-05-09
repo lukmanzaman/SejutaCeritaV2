@@ -1,0 +1,3204 @@
+{
+  "name": "386 Taksi",
+  "path": "gemini/benda/386 Taksi",
+  "files": [
+    {
+      "name": "taksi_CSS_di_html.md",
+      "title": "Mobil Kuning Penata Letak Dunia Maya",
+      "path": "gemini/benda/386 Taksi/taksi_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.202640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_GPU_terbaru.md",
+      "title": "Perjalanan Piksel Menuju Ketiadaan",
+      "path": "gemini/benda/386 Taksi/taksi_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.202640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_Mesin_Babbage.md",
+      "title": "Logaritma Perjalanan Malam Ini Tertunda",
+      "path": "gemini/benda/386 Taksi/taksi_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.203932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_TV_hitam_putih.md",
+      "title": "Argometer Menuju Spektrum Abu-abu",
+      "path": "gemini/benda/386 Taksi/taksi_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.203932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_abakus_sempoa.md",
+      "title": "Perhitungan Ganjil Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.203932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_abominable_snowman.md",
+      "title": "Ongkos Beku Menuju Antah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.205263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_acara_17_agustusan.md",
+      "title": "Hari Patriotik Taksi Berwarna Pudar",
+      "path": "gemini/benda/386 Taksi/taksi_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.205263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_acara_sains_populer_di_tv.md",
+      "title": "Perjalanan Teoritis Menuju Studio Empat",
+      "path": "gemini/benda/386 Taksi/taksi_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.205263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_adonan_semen.md",
+      "title": "Perjalanan Beton Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.206265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_agenda_kerja.md",
+      "title": "Manual Kehidupan Yang Tertinggal Di Jok Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.206265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_air_kelapa.md",
+      "title": "Kendaraan Elektrolit Kota Raya",
+      "path": "gemini/benda/386 Taksi/taksi_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.207459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_alat_dapur.md",
+      "title": "Konspirasi Pengupas Kentang di Bangku Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.207459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_alat_kantor.md",
+      "title": "Perjalanan Dinas Paling Efisien Sedunia",
+      "path": "gemini/benda/386 Taksi/taksi_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.207459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_alat_medis.md",
+      "title": "Sebuah Misi Otologis Di Tengah Kemacetan",
+      "path": "gemini/benda/386 Taksi/taksi_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.208804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_alat_pel.md",
+      "title": "Kendaraan Kuning Itu Mengangkut Alat Kebersihan Aneh",
+      "path": "gemini/benda/386 Taksi/taksi_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.209332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_alat_pembuka_botol.md",
+      "title": "Perjalanan Menuju Sumbat Tersulit di Alam Semesta",
+      "path": "gemini/benda/386 Taksi/taksi_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.209332+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_alat_pembuka_kaleng.md",
+      "title": "Perjalanan Mencari Sarden yang Hilang",
+      "path": "gemini/benda/386 Taksi/taksi_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.209332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_alat_peraga.md",
+      "title": "Kendaraan Kuning Pembawa Kebijaksanaan Kardus",
+      "path": "gemini/benda/386 Taksi/taksi_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.210334+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "taksi_alat_rumah_tangga.md",
+      "title": "Balada Mesin Pemanggang dan Transportasi Umum yang Dipertanyakan",
+      "path": "gemini/benda/386 Taksi/taksi_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.210334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_alat_sekolah.md",
+      "title": "Arus Balik Geometri Transportasi",
+      "path": "gemini/benda/386 Taksi/taksi_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.211740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_aliran_minimalis.md",
+      "title": "Hidup Cukup Satu Pedal Gas",
+      "path": "gemini/benda/386 Taksi/taksi_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.211740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_amuba.md",
+      "title": "Perjalanan Organik Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.212741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_anak_magang.md",
+      "title": "Manual Operasional Angkutan Darat Non Esensial",
+      "path": "gemini/benda/386 Taksi/taksi_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.212741+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_angin_sepoi-sepoi.md",
+      "title": "Ekspedisi Roda Empat Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.213992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_angka_keberuntungan.md",
+      "title": "Argo Menuju Takdir Keripik",
+      "path": "gemini/benda/386 Taksi/taksi_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.213992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_angka_sial.md",
+      "title": "Arithmofobia di Atas Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.213992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_animatronik.md",
+      "title": "Argo Berjalan Pikiran Mekanis",
+      "path": "gemini/benda/386 Taksi/taksi_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.214994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_antrian_panjang.md",
+      "title": "Gerbang Harapan Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.216269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_api_unggun.md",
+      "title": "Peraturan Ganjil Perapian Urban",
+      "path": "gemini/benda/386 Taksi/taksi_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.216269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_apokalips_zombie.md",
+      "title": "Argo Menuju Akhir Pekan Dunia",
+      "path": "gemini/benda/386 Taksi/taksi_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.217287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_aromaterapi.md",
+      "title": "Aroma Kacau di Bangku Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.217751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_asap_tebal.md",
+      "title": "Kendaraan Kuning Di Tengah Kabut Roti Panggang",
+      "path": "gemini/benda/386 Taksi/taksi_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.217751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_asinan_acar.md",
+      "title": "Menghindari Cuka di Kilometer Dua Puluh Tiga",
+      "path": "gemini/benda/386 Taksi/taksi_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.218718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_aspirin.md",
+      "title": "Pil Penghilang Nalar di Persimpangan Senggol",
+      "path": "gemini/benda/386 Taksi/taksi_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.219456+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_atap_genteng.md",
+      "title": "Perjalanan Vertikal Pak Karjo",
+      "path": "gemini/benda/386 Taksi/taksi_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.219456+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taksi_babi_hutan.md",
+      "title": "Perjalanan Malam Bersama Spesies Berkuku Belah",
+      "path": "gemini/benda/386 Taksi/taksi_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.220473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_baca_pidato.md",
+      "title": "Argumen Taksi Tentang Kaus Kaki",
+      "path": "gemini/benda/386 Taksi/taksi_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.220970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bahasa_buatan.md",
+      "title": "Perjalanan Fonetis Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.221495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bahasa_hewan.md",
+      "title": "Frekuensi Empat Kaki di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.221495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bahasa_non-verbal.md",
+      "title": "Perjalanan Melalui Spektrum Anggukan Kepala",
+      "path": "gemini/benda/386 Taksi/taksi_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.221495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_baju_selam.md",
+      "title": "Panggilan Laut di Tengah Kemacetan Kota",
+      "path": "gemini/benda/386 Taksi/taksi_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.222949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_baking_soda.md",
+      "title": "Soda Penghilang Masalah Atau Pembuatnya",
+      "path": "gemini/benda/386 Taksi/taksi_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.222949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_balapan_karung.md",
+      "title": "Kejuaraan Karung Antar Armada Taksi Ibukota",
+      "path": "gemini/benda/386 Taksi/taksi_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.222949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_balon_udara_mainan.md",
+      "title": "Transportasi Publik Melawan Gravitasi Mainan",
+      "path": "gemini/benda/386 Taksi/taksi_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.223951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bambu.md",
+      "title": "Roda Empat Beruas Hijau",
+      "path": "gemini/benda/386 Taksi/taksi_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.223951+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_bandara.md",
+      "title": "Odissei Tak Terduga Menuju Gerbang Keberangkatan Alternatif",
+      "path": "gemini/benda/386 Taksi/taksi_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.225277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bangku_sekolah.md",
+      "title": "Argo Akademik Melaju Kencang",
+      "path": "gemini/benda/386 Taksi/taksi_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.225277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bantal_leher.md",
+      "title": "Prosedur Sandaran Kepala Perjalanan Darat",
+      "path": "gemini/benda/386 Taksi/taksi_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.226064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_barang_KW_imitasi.md",
+      "title": "Perjalanan Meteran Menuju Kepalsuan Sejati",
+      "path": "gemini/benda/386 Taksi/taksi_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.226064+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_barang_dari_kayu.md",
+      "title": "Perjalanan Orbital Sebuah Kotak Kayu",
+      "path": "gemini/benda/386 Taksi/taksi_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.227085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_barang_sekali_pakai.md",
+      "title": "Angkutan Umum Menuju Kepunahan Pribadi",
+      "path": "gemini/benda/386 Taksi/taksi_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.227085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_baterai.md",
+      "title": "Kendaraan Listrik Kota Berenergi Buah Tropis",
+      "path": "gemini/benda/386 Taksi/taksi_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.228010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_batu_karang.md",
+      "title": "Perjalanan Malam Menuju Formasi Geologis Ganjil",
+      "path": "gemini/benda/386 Taksi/taksi_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.228010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_batu_permata.md",
+      "title": "Perjalanan Amethyst Menuju Pegadaian",
+      "path": "gemini/benda/386 Taksi/taksi_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.228010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_batu_sungai.md",
+      "title": "Batu Kerikil Pembawa Berkah Atau Tidak Sama Sekali",
+      "path": "gemini/benda/386 Taksi/taksi_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.229282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bayam.md",
+      "title": "Perjalanan Hijau Tak Terduga",
+      "path": "gemini/benda/386 Taksi/taksi_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.229282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_belajar_sistem_flashcard.md",
+      "title": "Mengurai Nasib Di Kursi Belakang Taksi",
+      "path": "gemini/benda/386 Taksi/taksi_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.230289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bengkel_servis_perbaikan.md",
+      "title": "Diagnosa Bebek Berkepala Dingin",
+      "path": "gemini/benda/386 Taksi/taksi_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.230289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_benih.md",
+      "title": "Pengembaraan Bibit di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.231414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_berburu.md",
+      "title": "Perburuan Lampu Hijau Yang Fana",
+      "path": "gemini/benda/386 Taksi/taksi_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.231414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_beton.md",
+      "title": "Arsitektur Aspal Dan Mimpi Basah Semen",
+      "path": "gemini/benda/386 Taksi/taksi_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.231414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_bilangan_tak_berhingga.md",
+      "title": "Tarif Kemungkinan Tak Terhingga",
+      "path": "gemini/benda/386 Taksi/taksi_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.232816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_blender_dapur.md",
+      "title": "Mesin Pengocok Jiwa Beroda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.232816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bola_kristal.md",
+      "title": "Perjalanan Meramal Nasib Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.232816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bonsai.md",
+      "title": "Arus Balik Miniatur Hijau",
+      "path": "gemini/benda/386 Taksi/taksi_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.234224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bor_tanah.md",
+      "title": "Perjalanan Geologis yang Agak Miring",
+      "path": "gemini/benda/386 Taksi/taksi_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.234653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_botol_susu_bayi.md",
+      "title": "Misteri Laktosa di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.235233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_branding_produk.md",
+      "title": "Roda Empat Pembawa Pesan Semesta",
+      "path": "gemini/benda/386 Taksi/taksi_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.235233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_brownies_coklat.md",
+      "title": "Armada Kuning Beraroma Kakao",
+      "path": "gemini/benda/386 Taksi/taksi_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.235233+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_buah_apukat.md",
+      "title": "Perjalanan Argonaut Hijau",
+      "path": "gemini/benda/386 Taksi/taksi_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.236236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bubur_(konteks__makanan).md",
+      "title": "Perjalanan Aroma Kaldu di Tengah Malam Buta",
+      "path": "gemini/benda/386 Taksi/taksi_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.237054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_buket_bunga.md",
+      "title": "Aroma Aspal dan Kelopak Mawar",
+      "path": "gemini/benda/386 Taksi/taksi_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.237054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_buku_bergambar.md",
+      "title": "Manual Berkendara Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.237054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_buku_mewarnai.md",
+      "title": "Perjalanan Terapi Arsir Pak Sopir",
+      "path": "gemini/benda/386 Taksi/taksi_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.238228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kamus Bergerak di Jalan Raya",
+      "path": "gemini/benda/386 Taksi/taksi_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.238897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_buku_tahunan.md",
+      "title": "Kendaraan Kenangan Kusam",
+      "path": "gemini/benda/386 Taksi/taksi_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.238897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_buku_teka-teki_silang.md",
+      "title": "Tarip Argometer dan Teka-teki Tujuh Turunan",
+      "path": "gemini/benda/386 Taksi/taksi_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.240126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_buku_tulis.md",
+      "title": "Manual Mengemudi Eksistensial Barnabas Kluntung",
+      "path": "gemini/benda/386 Taksi/taksi_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.240724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bumper_cars.md",
+      "title": "Senggolan Takdir Di Persimpangan Mustahil",
+      "path": "gemini/benda/386 Taksi/taksi_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.240724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_bunga_bangkai.md",
+      "title": "Aroma Armada Keempat Puluh Dua",
+      "path": "gemini/benda/386 Taksi/taksi_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.241726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_bunga_matahari.md",
+      "title": "Perjalanan Kuning Mencari Sesuatu yang Sebenarnya Tidak Hilang",
+      "path": "gemini/benda/386 Taksi/taksi_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.241726+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taksi_bungkus_dari_daun_pisang.md",
+      "title": "Balada Kompos Kursi Depan",
+      "path": "gemini/benda/386 Taksi/taksi_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.241726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_burung_dodo.md",
+      "title": "Balada Argonya Retak dan Penumpang Berparuh Pesimis",
+      "path": "gemini/benda/386 Taksi/taksi_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.243037+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "taksi_cahaya_bulan.md",
+      "title": "Pengantar Tarif Malam yang Aneh",
+      "path": "gemini/benda/386 Taksi/taksi_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.243582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_capybara.md",
+      "title": "Hewan Paling Tenang Sedunia Naik Kendaraan Paling Gelisah Sejagad",
+      "path": "gemini/benda/386 Taksi/taksi_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.243582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_cat_air.md",
+      "title": "Pigmen Perjalanan Metropolitan",
+      "path": "gemini/benda/386 Taksi/taksi_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.243582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_caviar.md",
+      "title": "Misi Rahasia di Jok Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.244997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_cawan_mangkok.md",
+      "title": "Perjalanan Sup Merah Melintasi Kemacetan",
+      "path": "gemini/benda/386 Taksi/taksi_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.244997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_celengan.md",
+      "title": "Perjalanan Malam Pengumpul Intensi yang Bocor",
+      "path": "gemini/benda/386 Taksi/taksi_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.246052+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "taksi_cengkeh.md",
+      "title": "Aroma Perjalanan yang Tak Kunjung Usai",
+      "path": "gemini/benda/386 Taksi/taksi_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.246052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_centaur.md",
+      "title": "Kendaraan Setengah Kuda Setengah Pelanggan",
+      "path": "gemini/benda/386 Taksi/taksi_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.247135+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_cerita_versi_revisionis.md",
+      "title": "Kisah Argo Mundur dan Durian Terbang",
+      "path": "gemini/benda/386 Taksi/taksi_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.247135+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_challenge_yg_viral.md",
+      "title": "Argo Berjalan Mundur Menuju Ketidakpastian",
+      "path": "gemini/benda/386 Taksi/taksi_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.248218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_cheat_game.md",
+      "title": "Mesin Kuning Penembus Logika",
+      "path": "gemini/benda/386 Taksi/taksi_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.248218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_cosplay.md",
+      "title": "Argo Meter Menuju Negeri Ajaib",
+      "path": "gemini/benda/386 Taksi/taksi_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.249238+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_cryptozoology.md",
+      "title": "Ekspedisi Nokturnal Argo Minimum",
+      "path": "gemini/benda/386 Taksi/taksi_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.249238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_cumi-cumi.md",
+      "title": "Perjalanan Malam Tinta dan Argo",
+      "path": "gemini/benda/386 Taksi/taksi_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.250084+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_dadu.md",
+      "title": "Belok Kanan Jika Angka Ganjil",
+      "path": "gemini/benda/386 Taksi/taksi_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.250791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_daerah_kutub.md",
+      "title": "Operasi Penjemputan Di Negeri Tanpa Jalan Raya",
+      "path": "gemini/benda/386 Taksi/taksi_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.250791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Perjalanan Nutrisi Tengah Malam",
+      "path": "gemini/benda/386 Taksi/taksi_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.251792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Perjalanan Malam Beraroma Pengemulsi Lesitin Kedelai",
+      "path": "gemini/benda/386 Taksi/taksi_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.251792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_dasar_palung_mariana.md",
+      "title": "Ongkos Turun Drastis Sekali",
+      "path": "gemini/benda/386 Taksi/taksi_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.251792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_daun_kering.md",
+      "title": "Kendaraan Umum Warna Kuning dan Misteri Musim Gugur Permanen",
+      "path": "gemini/benda/386 Taksi/taksi_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.253156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_deja_vu.md",
+      "title": "Perputaran Aspal yang Familiar",
+      "path": "gemini/benda/386 Taksi/taksi_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.253156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_dendeng.md",
+      "title": "Taksi Aroma Terakhir Sebelum Kiamat Kecil",
+      "path": "gemini/benda/386 Taksi/taksi_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.254159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_di_atas_meja_makan.md",
+      "title": "Kisah Kuning di Meja Pagi",
+      "path": "gemini/benda/386 Taksi/taksi_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.254614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_diet_keto.md",
+      "title": "Misteri Metabolisme di Kilometer Tujuh Belas",
+      "path": "gemini/benda/386 Taksi/taksi_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.254614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_diet_paleo.md",
+      "title": "Perburuan Prasejarah di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.255616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_dispenser.md",
+      "title": "Penumpang Galon Berikutnya",
+      "path": "gemini/benda/386 Taksi/taksi_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.255616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_dodecahedron.md",
+      "title": "Perjalanan Dua Belas Sisi Menuju Toko Buku Bekas",
+      "path": "gemini/benda/386 Taksi/taksi_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.255616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_dramatic_entrance.md",
+      "title": "Peristiwa Kursi Belakang Yang Agak Tergesa",
+      "path": "gemini/benda/386 Taksi/taksi_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.257005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_dramatic_exit.md",
+      "title": "Argo Menuju Entah Berantah Atau Cuma Minimarket",
+      "path": "gemini/benda/386 Taksi/taksi_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.257005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_dungeon_gelap.md",
+      "title": "Ekspedisi Malam ke Departemen Keluhan Cuaca",
+      "path": "gemini/benda/386 Taksi/taksi_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.257848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_durian.md",
+      "title": "Operasi Duri Mengguncang Malam",
+      "path": "gemini/benda/386 Taksi/taksi_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.257848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pengantar Perjalanan Tak Terduga ke Gang Roti",
+      "path": "gemini/benda/386 Taksi/taksi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.258850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_efek_placebo.md",
+      "title": "Argo Berjalan Di Atas Angin",
+      "path": "gemini/benda/386 Taksi/taksi_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.258850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_ekspresi_wajah.md",
+      "title": "Peraturan Wajah Jalanan Raya",
+      "path": "gemini/benda/386 Taksi/taksi_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.259737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_emas_sepuhan.md",
+      "title": "Nasib Emas di Bawah Jok Taksi",
+      "path": "gemini/benda/386 Taksi/taksi_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.259737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_ending_alternatif.md",
+      "title": "Armada Pengubah Nasib Kilometeran",
+      "path": "gemini/benda/386 Taksi/taksi_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.259737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_es_campur.md",
+      "title": "Konspirasi Sirup Merah di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.261008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_flash_disk.md",
+      "title": "Perjalanan Kilat Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.261008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_food_court.md",
+      "title": "Perjalanan Melintasi Kenormalan Ganjil",
+      "path": "gemini/benda/386 Taksi/taksi_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.262078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_foto_orang_penting_di_dinding.md",
+      "title": "Potret Gantung Di Armada Kuning",
+      "path": "gemini/benda/386 Taksi/taksi_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.263257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_fotokopi.md",
+      "title": "Mesin Salin Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.264263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_gado-gado.md",
+      "title": "Perdebatan Kacang Panjang Antar Semesta Lokal",
+      "path": "gemini/benda/386 Taksi/taksi_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.265267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_game_RPG.md",
+      "title": "Argo Taksi Mencapai Titik Kritis",
+      "path": "gemini/benda/386 Taksi/taksi_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.266274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_game_bajakan.md",
+      "title": "Pengantaran Piksel Terlarang Melintasi Aspal Retak",
+      "path": "gemini/benda/386 Taksi/taksi_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.266274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_game_open_world.md",
+      "title": "Kendaraan Roda Empat Penjelajah Realita",
+      "path": "gemini/benda/386 Taksi/taksi_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.267275+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_ganggang.md",
+      "title": "Perjalanan Basah Pak Budi",
+      "path": "gemini/benda/386 Taksi/taksi_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.276223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_gantungan_baju.md",
+      "title": "Masalah Pelik Seutas Kawat di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.277692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_garansi.md",
+      "title": "Argo Berjalan Mundur Menuju Kepastian",
+      "path": "gemini/benda/386 Taksi/taksi_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.277692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_gaya_dramatis.md",
+      "title": "Ode untuk Sebuah Argo yang Berputar",
+      "path": "gemini/benda/386 Taksi/taksi_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.279063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_gayung_air.md",
+      "title": "Perkara Cidukan Tak Terduga di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.280028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_genangan.md",
+      "title": "Kolam Kecil Kosmik di Tengah Kemacetan",
+      "path": "gemini/benda/386 Taksi/taksi_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.280028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_gergaji.md",
+      "title": "Balada Roda Empat dan Sebilah Logam Bergerigi",
+      "path": "gemini/benda/386 Taksi/taksi_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.281060+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "taksi_gorong-gorong_kota.md",
+      "title": "Jalur Sutra Bawah Aspal",
+      "path": "gemini/benda/386 Taksi/taksi_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.281563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_grafika_komputer.md",
+      "title": "Render Jalanan yang Belum Selesai",
+      "path": "gemini/benda/386 Taksi/taksi_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.281563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_gramafon.md",
+      "title": "Orkestra Jalanan Berkarat",
+      "path": "gemini/benda/386 Taksi/taksi_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.282564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_green_energy.md",
+      "title": "Perjalanan Emosional Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.282564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_gula_pasir.md",
+      "title": "Bongkahan Manis di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.282564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_gulai_kambing.md",
+      "title": "Aroma Konspirasi Di Persimpangan Prengus",
+      "path": "gemini/benda/386 Taksi/taksi_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.283855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_gurita.md",
+      "title": "Tarif Delapan Lengan",
+      "path": "gemini/benda/386 Taksi/taksi_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.283855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_hadiah_promo.md",
+      "title": "Perjalanan Menuju Jepitan Kertas Bekas",
+      "path": "gemini/benda/386 Taksi/taksi_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.283855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_halloween.md",
+      "title": "Arus Balik Menuju Kewarasan yang Tertunda",
+      "path": "gemini/benda/386 Taksi/taksi_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.285208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_handuk_mandi.md",
+      "title": "Urgensi Sebuah Serat Mikro Ungu Cerah",
+      "path": "gemini/benda/386 Taksi/taksi_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.285208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_happily_ever_after.md",
+      "title": "Argo Kebahagiaan Terus Berjalan",
+      "path": "gemini/benda/386 Taksi/taksi_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.286211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_hiasan_dinding.md",
+      "title": "Perjalanan Menuju Estetika Bergerak",
+      "path": "gemini/benda/386 Taksi/taksi_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.286571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_hidroponik.md",
+      "title": "Perjalanan Hijau Menuju Antah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.286571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_higienitas.md",
+      "title": "Kendaraan Roda Empat Beraromaterapi Tak Diundang",
+      "path": "gemini/benda/386 Taksi/taksi_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.286571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_hitungan_1+1=2.md",
+      "title": "Perjalanan Aritmetika Tak Terduga Pak Putterman",
+      "path": "gemini/benda/386 Taksi/taksi_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.287572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_hompimpa.md",
+      "title": "Nasib Ditentukan Gambreng",
+      "path": "gemini/benda/386 Taksi/taksi_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.287572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_idle_game.md",
+      "title": "Sang Maestro Stagnasi Bermotor",
+      "path": "gemini/benda/386 Taksi/taksi_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.288899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_igloo.md",
+      "title": "Pilih Rute Terdingin Pak",
+      "path": "gemini/benda/386 Taksi/taksi_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.288899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_ikan_bandeng.md",
+      "title": "Perjalanan Esensial Seekor Ikan Berjas",
+      "path": "gemini/benda/386 Taksi/taksi_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.289749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_ikan_kepala.md",
+      "title": "Insiden Fauna Non-Terestrial di Bangku Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.289749+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_ikan_sidat.md",
+      "title": "Perjalanan Melata Menuju Pencerahan Bersisik",
+      "path": "gemini/benda/386 Taksi/taksi_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.289749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_ilalang_(alang-alang).md",
+      "title": "Perjalanan Tak Terduga Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.290751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_interpretive_dance.md",
+      "title": "Kendaraan Berbalet Menuju Kantor Pajak",
+      "path": "gemini/benda/386 Taksi/taksi_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.291558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kendaraan Penyimpanan Kosmik Kota Metropolitan",
+      "path": "gemini/benda/386 Taksi/taksi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.291558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_irigasi.md",
+      "title": "Puting Beliung Lokal di Saluran Pembuangan",
+      "path": "gemini/benda/386 Taksi/taksi_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.292903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jadwal_mendadak.md",
+      "title": "Takdir Beraroma Kamper dan Rute Alternatif",
+      "path": "gemini/benda/386 Taksi/taksi_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.292903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_jagung.md",
+      "title": "Argo Berputar Rasa Jagung Bakar",
+      "path": "gemini/benda/386 Taksi/taksi_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.293907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jajanan_pasar.md",
+      "title": "Perjalanan Onde Onde Menuju Entah Kemana",
+      "path": "gemini/benda/386 Taksi/taksi_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.294611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_jaket.md",
+      "title": "Perjalanan Argotronomis Seorang Pria Berjaket",
+      "path": "gemini/benda/386 Taksi/taksi_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.294611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jaket_hujan.md",
+      "title": "Argo Tak Terduga dan Mantel Anti Lembab",
+      "path": "gemini/benda/386 Taksi/taksi_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.295615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jam_pasir.md",
+      "title": "Pergulatan Butir Waktu di Bangku Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.295615+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taksi_jam_saku.md",
+      "title": "Kendaraan Roda Empat Pencuri Menit",
+      "path": "gemini/benda/386 Taksi/taksi_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.296860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jamu_tradisional.md",
+      "title": "Roda Empat Pemacu Stamina",
+      "path": "gemini/benda/386 Taksi/taksi_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.296860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jamur.md",
+      "title": "Armada Cendawan Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.297876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jamur_truffle.md",
+      "title": "Aroma Berharga Dalam Argo Berputar",
+      "path": "gemini/benda/386 Taksi/taksi_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.298526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jaring_nelayan.md",
+      "title": "Arus Balik Tarif Argo",
+      "path": "gemini/benda/386 Taksi/taksi_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.298526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jaringan_server.md",
+      "title": "Algoritma Tersesat di Jam Pulang Kerja",
+      "path": "gemini/benda/386 Taksi/taksi_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.299527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jebakan_perangkap.md",
+      "title": "Manual Menghindari Kemacetan Jiwa",
+      "path": "gemini/benda/386 Taksi/taksi_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.299527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jembatan_gantung.md",
+      "title": "Odisey Mentega di Atas Jurang Goyang",
+      "path": "gemini/benda/386 Taksi/taksi_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.300301+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_jepit_rambut.md",
+      "title": "Logika Jepitan Di Aspal Panas",
+      "path": "gemini/benda/386 Taksi/taksi_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.300301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_jepitan_baju.md",
+      "title": "Perkara Ungu di Aspal Kelabu",
+      "path": "gemini/benda/386 Taksi/taksi_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.301303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_jimat_keberuntungan.md",
+      "title": "Probabilitas Rendah di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.301303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_jump_scare.md",
+      "title": "Argo Berjalan Kejutan Melompat",
+      "path": "gemini/benda/386 Taksi/taksi_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.301303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kaca_pembesar.md",
+      "title": "Misteri Remah Roti Lapis di Kilometer Tujuh",
+      "path": "gemini/benda/386 Taksi/taksi_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.302572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_kafein.md",
+      "title": "Kendaraan Berbahan Bakar Kopi Pahit",
+      "path": "gemini/benda/386 Taksi/taksi_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.302572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kain_lap.md",
+      "title": "Kendaraan Pengantar Ketidakpastian Tertentu",
+      "path": "gemini/benda/386 Taksi/taksi_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.302572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kaktus.md",
+      "title": "Kaktus Ko-Pilot Klandestin",
+      "path": "gemini/benda/386 Taksi/taksi_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.303965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_kaldu.md",
+      "title": "Supir Pengantar Sup Panas Pembawa Nasib",
+      "path": "gemini/benda/386 Taksi/taksi_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.303965+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kalender_meja.md",
+      "title": "Perjalanan Menuju Ketepatan Waktu Yang Tertunda",
+      "path": "gemini/benda/386 Taksi/taksi_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.304967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kalkun.md",
+      "title": "Unggas Ibukota Mengejar Takdirnya",
+      "path": "gemini/benda/386 Taksi/taksi_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.304967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kamera_film.md",
+      "title": "Argo Berjalan Mundur di Pikiran",
+      "path": "gemini/benda/386 Taksi/taksi_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.304967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kamera_pinhole.md",
+      "title": "Misteri Visual Plat Nomor Ganjil",
+      "path": "gemini/benda/386 Taksi/taksi_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.306245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kamera_polaroid.md",
+      "title": "Perjalanan Menuju Pemahaman Instan",
+      "path": "gemini/benda/386 Taksi/taksi_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.306245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_kaos_sablon.md",
+      "title": "Argometer Menuju Pencerahan Tekstil",
+      "path": "gemini/benda/386 Taksi/taksi_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.306245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kapak_batu.md",
+      "title": "Alat Transportasi Batu Zaman Kini",
+      "path": "gemini/benda/386 Taksi/taksi_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.307247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kapsul_obat.md",
+      "title": "Kendaraan Aneh Penghantar Nasib",
+      "path": "gemini/benda/386 Taksi/taksi_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.307247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kapur.md",
+      "title": "Kronik Transportasi Berbasis Kalsium",
+      "path": "gemini/benda/386 Taksi/taksi_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.308577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kapur_barus_(camphor).md",
+      "title": "Aroma Perlindungan Terakhir Peradaban",
+      "path": "gemini/benda/386 Taksi/taksi_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.308577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_karaoke.md",
+      "title": "Frekuensi Fatal Soprano Sopir",
+      "path": "gemini/benda/386 Taksi/taksi_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.309577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_karat_logam.md",
+      "title": "Simfoni Jingga di Aspal Retak",
+      "path": "gemini/benda/386 Taksi/taksi_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.309577+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "taksi_karet_gelang.md",
+      "title": "Perkara Elastisitas Transportasi Perkotaan",
+      "path": "gemini/benda/386 Taksi/taksi_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.310795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kari_ayam.md",
+      "title": "Aroma Misterius di Persimpangan Tiga Belas",
+      "path": "gemini/benda/386 Taksi/taksi_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.312160+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "taksi_karnaval.md",
+      "title": "Arus Balik Roda Gila",
+      "path": "gemini/benda/386 Taksi/taksi_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.312651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kartu_koleksi.md",
+      "title": "Manuver Argo Menuju Kartu Pamungkas",
+      "path": "gemini/benda/386 Taksi/taksi_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.312651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kartu_kredit.md",
+      "title": "Transaksi Tertunda Di Persimpangan Takdir",
+      "path": "gemini/benda/386 Taksi/taksi_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.313654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kartu_remi.md",
+      "title": "Manuver Kartu di Persimpangan Takdir",
+      "path": "gemini/benda/386 Taksi/taksi_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.313654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_karung_goni.md",
+      "title": "Ekspedisi Ganjil Goni Beraroma Filsafat",
+      "path": "gemini/benda/386 Taksi/taksi_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.314487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_kastil_kuno.md",
+      "title": "Perjalanan Menuju Kemunduran Arsitektural",
+      "path": "gemini/benda/386 Taksi/taksi_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.314487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kata-kata_motivasi.md",
+      "title": "Frekuensi Positif di Bangku Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.315490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kayu_bakar.md",
+      "title": "Armada Arang Pak Bagus",
+      "path": "gemini/benda/386 Taksi/taksi_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.315490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_keamanan_siber.md",
+      "title": "Kendaraan Analog Dalam Perang Digital",
+      "path": "gemini/benda/386 Taksi/taksi_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.315490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kebun_buah.md",
+      "title": "Perjalanan Argo Melintasi Ranah Agronomi Absurd",
+      "path": "gemini/benda/386 Taksi/taksi_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.316773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kecap_manis.md",
+      "title": "Botol Terakhir di Ujung Aspal",
+      "path": "gemini/benda/386 Taksi/taksi_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.316773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kedelai.md",
+      "title": "Perjalanan Malam Beraroma Tahu",
+      "path": "gemini/benda/386 Taksi/taksi_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.317775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kelinci.md",
+      "title": "Arloji Wortel Tak Pernah Bohong",
+      "path": "gemini/benda/386 Taksi/taksi_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.318189+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kembang_api.md",
+      "title": "Ledakan di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.318732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kemenyan.md",
+      "title": "Argometer Beraroma Dupa",
+      "path": "gemini/benda/386 Taksi/taksi_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.319290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kenaikan_gaji.md",
+      "title": "Argotidak Pernah Naik Sendiri",
+      "path": "gemini/benda/386 Taksi/taksi_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.319290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kenaikan_pangkat.md",
+      "title": "Karir Menanjak Di Aspal Menganga",
+      "path": "gemini/benda/386 Taksi/taksi_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.319290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kepadatan_penduduk.md",
+      "title": "Armada Kuning Penyusut Ruang",
+      "path": "gemini/benda/386 Taksi/taksi_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.320776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_kepunahan_dinosaurus.md",
+      "title": "Argometer Kiamat Kapur",
+      "path": "gemini/benda/386 Taksi/taksi_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.320776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_keramba_ikan.md",
+      "title": "Balada Roda Empat Beraroma Amis",
+      "path": "gemini/benda/386 Taksi/taksi_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.320776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_keramik_antik.md",
+      "title": "Perjalanan Darat Guci Pengacar Hamster",
+      "path": "gemini/benda/386 Taksi/taksi_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.322065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_keran_air.md",
+      "title": "Perjalanan Pipa Menuju Pusat Kota",
+      "path": "gemini/benda/386 Taksi/taksi_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.322065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kerang_mutiara.md",
+      "title": "Klakson dan Kerang",
+      "path": "gemini/benda/386 Taksi/taksi_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.322065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_kerja_part_time.md",
+      "title": "Argo Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.323067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kertas_kado.md",
+      "title": "Kendaraan Roda Empat Beraroma Firasat Buruk",
+      "path": "gemini/benda/386 Taksi/taksi_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.323067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kertas_karbon.md",
+      "title": "Argo Karbon Sang Penyelamat",
+      "path": "gemini/benda/386 Taksi/taksi_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.324331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_keyboard_komputer.md",
+      "title": "Perjalanan Tombol Tak Terduga",
+      "path": "gemini/benda/386 Taksi/taksi_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.324331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kincir_angin.md",
+      "title": "Argo Kincir Tak Berujung",
+      "path": "gemini/benda/386 Taksi/taksi_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.325333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kloning_makhluk.md",
+      "title": "Armada Kloningan Mengejar Setoran",
+      "path": "gemini/benda/386 Taksi/taksi_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.325333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_klub_debat.md",
+      "title": "Kontradiksi Melaju di Aspal Panas",
+      "path": "gemini/benda/386 Taksi/taksi_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.325333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kolam_hias.md",
+      "title": "Perjalanan Suci Seekor Ikan Menuju Genangan Takdir",
+      "path": "gemini/benda/386 Taksi/taksi_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.326769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kolam_renang.md",
+      "title": "Argo Taksi Mengapung Lamban",
+      "path": "gemini/benda/386 Taksi/taksi_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.326769+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kolong_tempat_tidur.md",
+      "title": "Armada Pribadi Di Kolong Ranjang",
+      "path": "gemini/benda/386 Taksi/taksi_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.327792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kompor.md",
+      "title": "Eksperimen Termal Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.327792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_koper.md",
+      "title": "Muatan Berharga di Kilometer Dua Belas",
+      "path": "gemini/benda/386 Taksi/taksi_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.328794+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kota_obat.md",
+      "title": "Perjalanan Dinas Menuju Kapsul Kedaluwarsa",
+      "path": "gemini/benda/386 Taksi/taksi_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.328794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kota_pintar_(smart_city).md",
+      "title": "Perjalanan Menuju Entah Berantah di Metronomia",
+      "path": "gemini/benda/386 Taksi/taksi_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.329619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kotak_kardus.md",
+      "title": "Ekspedisi Paket Prioritas Antah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.329619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kotak_pensil.md",
+      "title": "Insiden Geometris di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.329619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kristal_salju.md",
+      "title": "Insiden Pendingin Kabin Tingkat Lanjut",
+      "path": "gemini/benda/386 Taksi/taksi_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.330773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kuburan_kapal.md",
+      "title": "Argo Terakhir Menuju Besi Tua",
+      "path": "gemini/benda/386 Taksi/taksi_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.331398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kubus_rubik.md",
+      "title": "Perjalanan Kubik Menuju Antah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.331398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kuda_nil.md",
+      "title": "Argo Meloncat Pagar",
+      "path": "gemini/benda/386 Taksi/taksi_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.332390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_kue_macaron.md",
+      "title": "Operasi Pewarna E124 yang Gagal Total",
+      "path": "gemini/benda/386 Taksi/taksi_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.332930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kunci_inggris.md",
+      "title": "Sebuah Perjalanan Melalui Peraturan Bengkok",
+      "path": "gemini/benda/386 Taksi/taksi_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.332930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_kupu-kupu.md",
+      "title": "Tarif Per Kilometer atau Per Kepakan",
+      "path": "gemini/benda/386 Taksi/taksi_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.333932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_kursi_beroda.md",
+      "title": "Perjalanan Elektrik Tanpa Penumpang",
+      "path": "gemini/benda/386 Taksi/taksi_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.333932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_label_harga.md",
+      "title": "Argo Menuju Keterkejutan Finansial",
+      "path": "gemini/benda/386 Taksi/taksi_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.333932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_labirin.md",
+      "title": "Tikungan Tak Terduga Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.335291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lada_hitam.md",
+      "title": "Aroma Ganjil Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.335291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lagu_anak-anak.md",
+      "title": "Aransemen Ulang Rute Kota",
+      "path": "gemini/benda/386 Taksi/taksi_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.336135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lagu_jadul.md",
+      "title": "Frekuensi Minor Kegelisahan Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.336135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lagu_pengantar_tidur.md",
+      "title": "Armada Tidur Pulas Pak Suroso",
+      "path": "gemini/benda/386 Taksi/taksi_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.337137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lampion.md",
+      "title": "Perburuan Lentera di Bawah Lampu Kuning",
+      "path": "gemini/benda/386 Taksi/taksi_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.337137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lampu_petromax.md",
+      "title": "Armada Malam Berkilau Minyak Tanah",
+      "path": "gemini/benda/386 Taksi/taksi_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.337950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lampu_sorot.md",
+      "title": "Barnaby dan Balok Cahaya Kebetulan",
+      "path": "gemini/benda/386 Taksi/taksi_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.337950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lampu_tidur.md",
+      "title": "Pendar Cahaya Remang Di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.337950+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taksi_latihan_kebugaran.md",
+      "title": "Armada Keringat Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.339296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_layang-layang.md",
+      "title": "Fenomena Aerodinamika Perkotaan yang Merepotkan",
+      "path": "gemini/benda/386 Taksi/taksi_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.339296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_layout_dark_mode.md",
+      "title": "Perjalanan Malam Menuju Ketiadaan Optik",
+      "path": "gemini/benda/386 Taksi/taksi_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.340338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lebah.md",
+      "title": "Perjalanan Melintasi Genangan Kemarin Sore",
+      "path": "gemini/benda/386 Taksi/taksi_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.340338+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "taksi_lemak_nabati.md",
+      "title": "Margarin Misteri dan Meteran Argo",
+      "path": "gemini/benda/386 Taksi/taksi_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.341341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lemari_laci.md",
+      "title": "Perjalanan Tak Terduga Menuju Laci Ketujuh",
+      "path": "gemini/benda/386 Taksi/taksi_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.341341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_lilin_ulang_tahun.md",
+      "title": "Peraturan Ganjil Nyala Api di Kilometer Dua Puluh",
+      "path": "gemini/benda/386 Taksi/taksi_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.342551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_loket.md",
+      "title": "Ode untuk Sebuah Formulir Perjalanan Sore Hari",
+      "path": "gemini/benda/386 Taksi/taksi_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.342551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_lumpur.md",
+      "title": "Argo Berjalan di Medan Basah",
+      "path": "gemini/benda/386 Taksi/taksi_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.343554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_mahkota.md",
+      "title": "Balada Sopir Taksi dan Permata Kesadaran Semu",
+      "path": "gemini/benda/386 Taksi/taksi_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.343554+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "taksi_main_hujan.md",
+      "title": "Ritual Basah Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.343554+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_majalah_fesyen.md",
+      "title": "Pergulatan Kain Sintetis dan Kilometer",
+      "path": "gemini/benda/386 Taksi/taksi_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.345030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_makanan_beku.md",
+      "title": "Perjalanan Dingin Menuju Kemarin Sore",
+      "path": "gemini/benda/386 Taksi/taksi_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.345030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_makanan_impor.md",
+      "title": "Pengantaran Terakhir Keju Langka",
+      "path": "gemini/benda/386 Taksi/taksi_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.346100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_makanan_mentah.md",
+      "title": "Argo Salmon Menuju Langit Ketujuh",
+      "path": "gemini/benda/386 Taksi/taksi_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.346100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_manisan.md",
+      "title": "Argo Manis Berakhir Tragis",
+      "path": "gemini/benda/386 Taksi/taksi_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.347102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_map_folder.md",
+      "title": "Dokumen Beige Nasib Kelabu",
+      "path": "gemini/benda/386 Taksi/taksi_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.347102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_marmer.md",
+      "title": "Argo Gila Menuju Batu Dingin",
+      "path": "gemini/benda/386 Taksi/taksi_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.347996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_masker_wajah.md",
+      "title": "Arwah Penasaran Beraroma Mentimun",
+      "path": "gemini/benda/386 Taksi/taksi_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.347996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_maskot_hewan.md",
+      "title": "Operasi Angkut Fauna Korporat",
+      "path": "gemini/benda/386 Taksi/taksi_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.349034+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_mata_kucing.md",
+      "title": "Reflektor Malam dan Misteri Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.349034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_medali.md",
+      "title": "Odissei Sopir Taksi dan Medali yang Meragukan",
+      "path": "gemini/benda/386 Taksi/taksi_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.349034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_medusa.md",
+      "title": "Kepala Batu di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.350305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_meja_bundar_ksatria.md",
+      "title": "Kodeks Aspal dan Penumpang Bingung",
+      "path": "gemini/benda/386 Taksi/taksi_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.350305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_meme_lucu.md",
+      "title": "Nasib di Persimpangan Algoritma",
+      "path": "gemini/benda/386 Taksi/taksi_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.350305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_menanam_padi.md",
+      "title": "Manifesto Lumpur Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.351778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_mengukus_(steaming).md",
+      "title": "Perjalanan Penuh Uap Menuju Entah Kemana",
+      "path": "gemini/benda/386 Taksi/taksi_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.351778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_mentega.md",
+      "title": "Balada Licin Sang Pengemudi Kuning",
+      "path": "gemini/benda/386 Taksi/taksi_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.352634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_mercusuar.md",
+      "title": "Navigasi Jiwa Via Argotaksi",
+      "path": "gemini/benda/386 Taksi/taksi_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.352634+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taksi_meriam.md",
+      "title": "Meriam di Bagasi Taksi Nomor Tujuh",
+      "path": "gemini/benda/386 Taksi/taksi_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.353637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_mesin_diesel.md",
+      "title": "Kendaraan Kuning Pembawa Kekacauan Terstruktur",
+      "path": "gemini/benda/386 Taksi/taksi_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.353637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_mesin_jet.md",
+      "title": "Metode Kilat Mengantar Cucian Kiloan",
+      "path": "gemini/benda/386 Taksi/taksi_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.353637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_mesin_tik.md",
+      "title": "Arus Balik Mesin Ketik Tua",
+      "path": "gemini/benda/386 Taksi/taksi_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.355013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_mesin_uap.md",
+      "title": "Ketika Aspal Berbisik Melodi Desah Ketel",
+      "path": "gemini/benda/386 Taksi/taksi_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.355013+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "taksi_meteor_jatuh.md",
+      "title": "Argo Berjalan Saat Langit Runtuh",
+      "path": "gemini/benda/386 Taksi/taksi_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.355013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_metode_modern_pesugihan_instan.md",
+      "title": "Argotransaksi Kekayaan Spiritual",
+      "path": "gemini/benda/386 Taksi/taksi_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.356466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_mikrotransaksi.md",
+      "title": "Kendaraan Kuning Penghisap Koin Digital",
+      "path": "gemini/benda/386 Taksi/taksi_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.356466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_minotaur.md",
+      "title": "Tarif Tanduk Tengah Malam",
+      "path": "gemini/benda/386 Taksi/taksi_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.357940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_minuman_kaleng.md",
+      "title": "Audit Karbonasi di Jalur Lambat",
+      "path": "gemini/benda/386 Taksi/taksi_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.357940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_minyak_goreng.md",
+      "title": "Kendaraan Ini Agak Licin Sepertinya",
+      "path": "gemini/benda/386 Taksi/taksi_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.358946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_mixer_kue.md",
+      "title": "Armada Pengocok Adonan Jalanan",
+      "path": "gemini/benda/386 Taksi/taksi_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.358946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_monopoli.md",
+      "title": "Taksi Terakhir Di Kota Ini",
+      "path": "gemini/benda/386 Taksi/taksi_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.360167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_monumen.md",
+      "title": "Tugu Itu Agak Lain Memang",
+      "path": "gemini/benda/386 Taksi/taksi_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.360167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_museum.md",
+      "title": "Argonya Berputar ke Arah Lain",
+      "path": "gemini/benda/386 Taksi/taksi_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.361169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Argo Berjalan dan Mungkin Sedikit Sisik",
+      "path": "gemini/benda/386 Taksi/taksi_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.361169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_nail_art.md",
+      "title": "Sepuluh Jari Penentu Arah",
+      "path": "gemini/benda/386 Taksi/taksi_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.362046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_night_market.md",
+      "title": "Armada Malam Pemecah Kebuntuan Fana",
+      "path": "gemini/benda/386 Taksi/taksi_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.362046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_nitrogen_cair.md",
+      "title": "Perkara Dingin di Jalur Tiga Belas",
+      "path": "gemini/benda/386 Taksi/taksi_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.363048+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_nonton_maraton_(binge_watching).md",
+      "title": "Perjalanan Menuju Episode Terakhir Yang Tertunda",
+      "path": "gemini/benda/386 Taksi/taksi_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.363048+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_oksigen.md",
+      "title": "Manual Pernapasan Taksi Kota",
+      "path": "gemini/benda/386 Taksi/taksi_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.363048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_oli_mesin.md",
+      "title": "Kendaraan Beraroma Pelumas Eksotis",
+      "path": "gemini/benda/386 Taksi/taksi_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.364416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_oven_(utk_makanan).md",
+      "title": "Roda Empat dan Roti Panggang Termodinamika",
+      "path": "gemini/benda/386 Taksi/taksi_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.365128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pabrik.md",
+      "title": "Perjalanan Malam Menuju Pabrik Penghasil Klip Kertas Emosional",
+      "path": "gemini/benda/386 Taksi/taksi_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.365128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pameran_budaya.md",
+      "title": "Argonaut Ganjil Menuju Gelaran Aneh",
+      "path": "gemini/benda/386 Taksi/taksi_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.366130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_panci_presto.md",
+      "title": "Perjalanan Bertekanan Menembus Kemacetan",
+      "path": "gemini/benda/386 Taksi/taksi_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.366130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pandangan_alternatif.md",
+      "title": "Arus Bawah Kota Tak Pernah Bohong",
+      "path": "gemini/benda/386 Taksi/taksi_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.367100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_panel_kontrol.md",
+      "title": "Argo Berjalan Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.367100+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_papan_tulis.md",
+      "title": "Riwayat Kapur dan Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.367100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_paradoks.md",
+      "title": "Argo Menuju Titik Nol",
+      "path": "gemini/benda/386 Taksi/taksi_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.368419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_partikel_subatomik.md",
+      "title": "Perjalanan Probabilitas Pak Sopir",
+      "path": "gemini/benda/386 Taksi/taksi_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.368419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pasar_malam.md",
+      "title": "Perjalanan Menuju Ketidakpastian Berlampu Kelap Kelip",
+      "path": "gemini/benda/386 Taksi/taksi_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.369671+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_pasar_ternak.md",
+      "title": "Perjalanan Aromatik Menuju Kawanan Mengembik",
+      "path": "gemini/benda/386 Taksi/taksi_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.369671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_patung_manusia_salju.md",
+      "title": "Eskapade Dingin Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.370674+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Perjalanan Berbayar Kotaraya",
+      "path": "gemini/benda/386 Taksi/taksi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.370674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_payung.md",
+      "title": "Perjalanan Melintasi Genangan Teh Hangat",
+      "path": "gemini/benda/386 Taksi/taksi_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.370674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_pejabat_penting.md",
+      "title": "Kendaraan Bermotor Roda Empat Berwarna Kuning Itu Menuju Entah Kemana",
+      "path": "gemini/benda/386 Taksi/taksi_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.372145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pelapisan_krom.md",
+      "title": "Perjalanan Mengkilap Menuju Entah Kemana",
+      "path": "gemini/benda/386 Taksi/taksi_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.372145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pemotong_kuku.md",
+      "title": "Ekspedisi Kuku yang Hilang",
+      "path": "gemini/benda/386 Taksi/taksi_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.373274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_penanda_buku.md",
+      "title": "Episode Penumpang Paling Tidak Penting di Kota Ini",
+      "path": "gemini/benda/386 Taksi/taksi_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.373274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_penghapus_karet.md",
+      "title": "Roda Empat Dan Karet Pembenar Semesta",
+      "path": "gemini/benda/386 Taksi/taksi_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.374318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_penghapus_papan_tulis.md",
+      "title": "Kendaraan Keberuntungan Yang Agak Lengket",
+      "path": "gemini/benda/386 Taksi/taksi_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.374823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_penimbunan_(hoarding_disorder).md",
+      "title": "Ekspedisi Interior Armada Kuning",
+      "path": "gemini/benda/386 Taksi/taksi_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.374823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_penumbuh_rambut.md",
+      "title": "Perjalanan Tak Terduga Menuju Akar Masalah",
+      "path": "gemini/benda/386 Taksi/taksi_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.375825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_penyeberangan_jalan.md",
+      "title": "Zigzag Nasib di Aspal Panas",
+      "path": "gemini/benda/386 Taksi/taksi_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.376313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pepaya.md",
+      "title": "Operasi Papaya Matang Jam Pulang Kantor",
+      "path": "gemini/benda/386 Taksi/taksi_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.377205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_percetakan.md",
+      "title": "Pergulatan Tipografis di Aspal Metropolis",
+      "path": "gemini/benda/386 Taksi/taksi_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.377205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pergerakan_saham.md",
+      "title": "Spekulasi Empat Roda di Persimpangan Nasib",
+      "path": "gemini/benda/386 Taksi/taksi_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.377205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_perhiasan_imitasi.md",
+      "title": "Perjalanan Berlian Imitasi Mengelilingi Blok",
+      "path": "gemini/benda/386 Taksi/taksi_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.378321+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_permainan_bekel.md",
+      "title": "Pantulan Tak Terduga di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.378321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_permainan_roguelike.md",
+      "title": "Taksi Probabilitas Acak",
+      "path": "gemini/benda/386 Taksi/taksi_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.379585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_permainan_tebak_kata.md",
+      "title": "Frekuensi Vokal dan Nasib Penumpang",
+      "path": "gemini/benda/386 Taksi/taksi_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.379585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_perpustakaan.md",
+      "title": "Perjalanan Literer Berkecepatan Rendah",
+      "path": "gemini/benda/386 Taksi/taksi_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.380555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_persediaan.md",
+      "title": "Perjalanan Menuju Entah dan Sedikit Keripik",
+      "path": "gemini/benda/386 Taksi/taksi_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.380555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_piala_kemenangan.md",
+      "title": "Perjalanan Melingkar Menuju Tempat yang Sama",
+      "path": "gemini/benda/386 Taksi/taksi_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.381557+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taksi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Manual Pengadukan Rona Jiwa",
+      "path": "gemini/benda/386 Taksi/taksi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.382425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pintu_keluar.md",
+      "title": "Perjalanan Menuju Entah Mana",
+      "path": "gemini/benda/386 Taksi/taksi_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.382425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_pipa_rokok.md",
+      "title": "Argonya Berputar Mengikuti Pola Asap",
+      "path": "gemini/benda/386 Taksi/taksi_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.382425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_piramid.md",
+      "title": "Piramida Salah Belok di Simpang Macet",
+      "path": "gemini/benda/386 Taksi/taksi_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.383588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_plat_nomer_kendaraan.md",
+      "title": "Algoritma Pengacau Rute",
+      "path": "gemini/benda/386 Taksi/taksi_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.383588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_plot_twist.md",
+      "title": "Pengantaran Menuju Kepastian Yang Meragukan",
+      "path": "gemini/benda/386 Taksi/taksi_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.384866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pohon_sakura.md",
+      "title": "Perjalanan Merah Jambu Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.384866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pompa_vakum.md",
+      "title": "Armada Kuning Penyedot Nasib",
+      "path": "gemini/benda/386 Taksi/taksi_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.385889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_powerbank.md",
+      "title": "Energi Portabel dan Takdir yang Sedikit Korslet",
+      "path": "gemini/benda/386 Taksi/taksi_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.385889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_prasasti.md",
+      "title": "Manual Seduh Semesta di Bangku Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.386907+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_printer_dot_matrix.md",
+      "title": "Mesin Cetak Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.386907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_proposal_bisnis.md",
+      "title": "Proposal di Persimpangan Peluang",
+      "path": "gemini/benda/386 Taksi/taksi_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.386907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_proyektor_presentasi.md",
+      "title": "Argumen Lumens di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.387928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pulau_terpencil.md",
+      "title": "Perjalanan Tak Terduga Sang Kilometer Berjalan",
+      "path": "gemini/benda/386 Taksi/taksi_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.387928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_pusat_oleh-oleh_khas.md",
+      "title": "Pusat Bingkisan Beraroma Knalpot",
+      "path": "gemini/benda/386 Taksi/taksi_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.389042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_raja_midas.md",
+      "title": "Perjalanan Emas Menuju Pasar Loak",
+      "path": "gemini/benda/386 Taksi/taksi_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.390125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_rak_buku.md",
+      "title": "Perjalanan Literatur Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.390877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_ramalan_bintang.md",
+      "title": "Armada Argo Astral",
+      "path": "gemini/benda/386 Taksi/taksi_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.390877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_rapat_rutin.md",
+      "title": "Kendaraan Roda Empat Menuju Kebosanan Terstruktur",
+      "path": "gemini/benda/386 Taksi/taksi_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.390877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_rautan_pensil.md",
+      "title": "Perjalanan Tak Terduga Menuju Ujung Tumpul",
+      "path": "gemini/benda/386 Taksi/taksi_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.391912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Arisan Antarkasta Pengemudi Aspal",
+      "path": "gemini/benda/386 Taksi/taksi_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.391912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_rice_cooker.md",
+      "title": "Logika Berasap Di Kilometer Dua Puluh",
+      "path": "gemini/benda/386 Taksi/taksi_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.392936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_roda_keberuntungan.md",
+      "title": "Putaran Takdir Argo Acak",
+      "path": "gemini/benda/386 Taksi/taksi_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.392936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_roller_coaster.md",
+      "title": "Panduan Bertahan Hidup di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.393963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_rolling_pin_kayu.md",
+      "title": "Kendaraan Roti Berjalan",
+      "path": "gemini/benda/386 Taksi/taksi_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.394594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_ruang_guru.md",
+      "title": "Argo Akademi Antah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.394594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_ruang_istirahat.md",
+      "title": "Roda Berputar Menuju Ketenangan Kafein",
+      "path": "gemini/benda/386 Taksi/taksi_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.395596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_rumah_kaca.md",
+      "title": "Vegetasi di Persimpangan Mustahil",
+      "path": "gemini/benda/386 Taksi/taksi_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.395596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_rumput.md",
+      "title": "Rumput Tetangga Selalu Lebih Merepotkan",
+      "path": "gemini/benda/386 Taksi/taksi_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.396487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_sabuk_pengaman.md",
+      "title": "Perjalanan Menuju Kepastian Terikat",
+      "path": "gemini/benda/386 Taksi/taksi_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.396487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_sabun_cuci_tangan.md",
+      "title": "Perjalanan Higienis Melintasi Kemacetan",
+      "path": "gemini/benda/386 Taksi/taksi_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.396487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_salon_kecantikan.md",
+      "title": "Argo Absurditas Rambut Kusut",
+      "path": "gemini/benda/386 Taksi/taksi_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.397967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_saluran_got.md",
+      "title": "Tarif Bawah Tanah Tak Terduga",
+      "path": "gemini/benda/386 Taksi/taksi_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.397967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_santan_kelapa.md",
+      "title": "Kendaraan Kelapa Kuantum Kota",
+      "path": "gemini/benda/386 Taksi/taksi_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.399033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_saos_tomat.md",
+      "title": "Argo Saus Mundur Di Persimpangan Takdir",
+      "path": "gemini/benda/386 Taksi/taksi_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.399033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_saripati.md",
+      "title": "Perjalanan Instan Citarasa Tujuan",
+      "path": "gemini/benda/386 Taksi/taksi_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.399033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_scrabble.md",
+      "title": "Alfabet Mengaspal Takdir",
+      "path": "gemini/benda/386 Taksi/taksi_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.400352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_script_otomatis.md",
+      "title": "Armada Malam Penghantar Keheningan Digital",
+      "path": "gemini/benda/386 Taksi/taksi_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.400352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_sebatang_bambu.md",
+      "title": "Polemik Sejengkal Ruang dan Sebatang Harapan",
+      "path": "gemini/benda/386 Taksi/taksi_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.401354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_sekolah_hewan_peliharaan.md",
+      "title": "Gonjang Ganjing Empat Roda dan Bulu Halus",
+      "path": "gemini/benda/386 Taksi/taksi_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.401354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_seledri.md",
+      "title": "Perjalanan Hijau Menuju Entah Kemana",
+      "path": "gemini/benda/386 Taksi/taksi_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.401354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_semir_sepatu.md",
+      "title": "Armada Pengkilap Roda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.402625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_semprotan_serangga.md",
+      "title": "Perjalanan Metafisik Melalui Kemacetan",
+      "path": "gemini/benda/386 Taksi/taksi_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.402625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Paling Membosankan Sejagat Raya",
+      "path": "gemini/benda/386 Taksi/taksi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.403627+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_serat_optik.md",
+      "title": "Perjalanan Piksel di Aspal Panas",
+      "path": "gemini/benda/386 Taksi/taksi_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.404915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_serbet_meja.md",
+      "title": "Perjalanan Linen Melintasi Aspal",
+      "path": "gemini/benda/386 Taksi/taksi_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.405920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_serbuk_gergaji.md",
+      "title": "Perjalanan Serbuk Antar Distrik",
+      "path": "gemini/benda/386 Taksi/taksi_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.405920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_seruling.md",
+      "title": "Tarif Sonata dalam Kunci G Minor",
+      "path": "gemini/benda/386 Taksi/taksi_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.406924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_servis_online_berbayar.md",
+      "title": "Argo Meter Mengukur Kesabaran",
+      "path": "gemini/benda/386 Taksi/taksi_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.407944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_shower_gel.md",
+      "title": "Perburuan Busa Langka Jakarta",
+      "path": "gemini/benda/386 Taksi/taksi_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.407944+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taksi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Satu Pengantaran Kecil Sebelum Rapat Besar",
+      "path": "gemini/benda/386 Taksi/taksi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.409274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_sinar_matahari.md",
+      "title": "Perjalanan Pulang Yang Terlalu Cerah",
+      "path": "gemini/benda/386 Taksi/taksi_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.409274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_singgasana.md",
+      "title": "Armada Kerajaan di Jalur Tiga Satu",
+      "path": "gemini/benda/386 Taksi/taksi_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.410156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_sisa_makanan.md",
+      "title": "Misteri Bungkus Bekal Profesor Quibble",
+      "path": "gemini/benda/386 Taksi/taksi_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.410156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_sistem_gacha.md",
+      "title": "Argo Berputar Roda Keberuntungan",
+      "path": "gemini/benda/386 Taksi/taksi_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.411191+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_sistem_operasi_komputer.md",
+      "title": "Perintah Eksekusi Armada Kuning",
+      "path": "gemini/benda/386 Taksi/taksi_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.411191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_skuter.md",
+      "title": "Pergulatan Roda Dua dan Roda Empat di Persimpangan Absurditas",
+      "path": "gemini/benda/386 Taksi/taksi_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.412229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_slow_cooking.md",
+      "title": "Aroma Arus Lalu Lintas",
+      "path": "gemini/benda/386 Taksi/taksi_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.412229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_sol_sepatu.md",
+      "title": "Manifesto Alas Kaki Kuning",
+      "path": "gemini/benda/386 Taksi/taksi_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.413190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_sop_ayam.md",
+      "title": "Perjalanan Kaldutastis Menuju Pencerahan Perut",
+      "path": "gemini/benda/386 Taksi/taksi_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.413190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_spesimen_yang_diawetkan.md",
+      "title": "Perjalanan Malam Bersama Kargo Kaca",
+      "path": "gemini/benda/386 Taksi/taksi_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.414408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_spons_cuci_piring.md",
+      "title": "Insiden Busa di Kilometer Tujuh Belas",
+      "path": "gemini/benda/386 Taksi/taksi_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.414408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Meteran Energi Pengemudi Malam",
+      "path": "gemini/benda/386 Taksi/taksi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.415413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Perkara Penjepit Kertas di Persimpangan Takdir",
+      "path": "gemini/benda/386 Taksi/taksi_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.415413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_stasiun_kereta_api.md",
+      "title": "Perjalanan Menuju Platform Sebelah Sana",
+      "path": "gemini/benda/386 Taksi/taksi_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.416417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_stempel.md",
+      "title": "Validasi Bergerak Beroda Empat",
+      "path": "gemini/benda/386 Taksi/taksi_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.416883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_stiker_anak-anak.md",
+      "title": "Kendaraan Hias Berstiker Liar",
+      "path": "gemini/benda/386 Taksi/taksi_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.416883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_stiker_di_medsos.md",
+      "title": "Mesin Kuning Pemecah Kode Emotikon",
+      "path": "gemini/benda/386 Taksi/taksi_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.417885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_stop_kontak_listrik.md",
+      "title": "Perkara Colokan Taksi Barnaby",
+      "path": "gemini/benda/386 Taksi/taksi_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.417885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_suara_pengumuman.md",
+      "title": "Destinasi Ambigu Di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.417885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_sumur_tua.md",
+      "title": "Panggilan Terakhir dari Kedalaman",
+      "path": "gemini/benda/386 Taksi/taksi_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.419158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_superfood.md",
+      "title": "Kendaraan Kaya Nutrisi Pengantar Mimpi",
+      "path": "gemini/benda/386 Taksi/taksi_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.419158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_surat_jalan_logistik.md",
+      "title": "Argo Tak Pernah Bohong Kecuali Hari Selasa",
+      "path": "gemini/benda/386 Taksi/taksi_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.420334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_sushi_sashimi.md",
+      "title": "Perjalanan Amis Menuju Pencerahan Ikan Mentah",
+      "path": "gemini/benda/386 Taksi/taksi_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.420334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_t-rex.md",
+      "title": "Argo Berjalan di Zaman Kapur",
+      "path": "gemini/benda/386 Taksi/taksi_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.421527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tali_jemuran.md",
+      "title": "Fenomena Resonansi Tali Jemuran Supra-Orbital",
+      "path": "gemini/benda/386 Taksi/taksi_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.421527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tali_tambang.md",
+      "title": "Simpul Transportasi Metropolitan",
+      "path": "gemini/benda/386 Taksi/taksi_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.422730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Menuju Argo Tak Pasti",
+      "path": "gemini/benda/386 Taksi/taksi_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.422730+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_taman_bermain.md",
+      "title": "Argometer Menuju Antiklimaks",
+      "path": "gemini/benda/386 Taksi/taksi_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.423732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_taman_safari.md",
+      "title": "Jalan Pulang Lewat Kandang",
+      "path": "gemini/benda/386 Taksi/taksi_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.423732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tanda_seru.md",
+      "title": "Kepanikan Titik Dua Di Penghujung Malam",
+      "path": "gemini/benda/386 Taksi/taksi_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.423732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_tanda_tanya.md",
+      "title": "Argotaksa Penanda Kebingungan",
+      "path": "gemini/benda/386 Taksi/taksi_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.425124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tanduk_rusa.md",
+      "title": "Ornamen Otomotif Organik Opsional",
+      "path": "gemini/benda/386 Taksi/taksi_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.425124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tanggal_merah_di_kalender.md",
+      "title": "Perjalanan Merah Putih Tanpa Tujuan",
+      "path": "gemini/benda/386 Taksi/taksi_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.425124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_taplak_meja.md",
+      "title": "Kendaraan Kuning Pembawa Ketenangan Kain",
+      "path": "gemini/benda/386 Taksi/taksi_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.426475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_teko_minuman.md",
+      "title": "Mengapa Teko Memilih Taksi Biru Malam Itu",
+      "path": "gemini/benda/386 Taksi/taksi_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.426475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_telenan_(alas_memotong).md",
+      "title": "Kayu Keramat di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.426475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_teleskop.md",
+      "title": "Observasi Malam di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.427478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_telur_(hasil_unggas_piaraan).md",
+      "title": "Perjalanan Terpenting Sebuah Cangkang Kalsium Karbonat",
+      "path": "gemini/benda/386 Taksi/taksi_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.427478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_tenaga_surya.md",
+      "title": "Perjalanan Menuju Fajar Dengan Cahaya Pinjaman",
+      "path": "gemini/benda/386 Taksi/taksi_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.428823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tepung_tapioka.md",
+      "title": "Petualangan Tepung Di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.428823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tepung_terigu.md",
+      "title": "Argo Berjalan Tepung Terdaftar",
+      "path": "gemini/benda/386 Taksi/taksi_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.429823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_termometer.md",
+      "title": "Derajat Kegelisahan di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.429823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_termos.md",
+      "title": "Perjalanan Cair Menuju Entah Berantah",
+      "path": "gemini/benda/386 Taksi/taksi_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.430907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_terowongan.md",
+      "title": "Terowongan Yang Sebaiknya Dilewatkan Saja",
+      "path": "gemini/benda/386 Taksi/taksi_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.431344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_terumbu_karang.md",
+      "title": "Argo Karang Tak Pernah Padam",
+      "path": "gemini/benda/386 Taksi/taksi_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.431344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_tikar_anyaman.md",
+      "title": "Manual Pengoperasian Karpet Portabel",
+      "path": "gemini/benda/386 Taksi/taksi_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.431344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tiket_konser.md",
+      "title": "Odisey Kilometer Terakhir Menuju Simfoni Sendok Garpu",
+      "path": "gemini/benda/386 Taksi/taksi_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.432750+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_timbangan_badan.md",
+      "title": "Armada Pengukur Jiwa",
+      "path": "gemini/benda/386 Taksi/taksi_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.432750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tirai_jendela.md",
+      "title": "Perjalanan Gorden Kuning Merekah",
+      "path": "gemini/benda/386 Taksi/taksi_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.433753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_tisu_toilet.md",
+      "title": "Krisis Serat di Kilometer Dua Puluh Tiga",
+      "path": "gemini/benda/386 Taksi/taksi_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.433753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_topi_fedora.md",
+      "title": "Topi Itu Tahu Jalan Pintas Yang Aneh",
+      "path": "gemini/benda/386 Taksi/taksi_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.433753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_topi_timah.md",
+      "title": "Logam Kepala Mengantar Anda Pulang",
+      "path": "gemini/benda/386 Taksi/taksi_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.435027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_tornado.md",
+      "title": "Tarif Angin Puting Beliung",
+      "path": "gemini/benda/386 Taksi/taksi_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.435027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_travel_murah.md",
+      "title": "Ongkos Kirim Kesadaran",
+      "path": "gemini/benda/386 Taksi/taksi_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.436218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_tutup_botol.md",
+      "title": "Perjalanan Metafisik Berhias Logam Gepeng",
+      "path": "gemini/benda/386 Taksi/taksi_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.436913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_uang_mainan.md",
+      "title": "Tarif Spesial Untuk Perjalanan Konseptual",
+      "path": "gemini/benda/386 Taksi/taksi_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.436913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_ubin_lantai.md",
+      "title": "Misteri Pergeseran Ubin di Taksi Pak Bejo",
+      "path": "gemini/benda/386 Taksi/taksi_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.437917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_ukuran_spasi.md",
+      "title": "Kendaraan Umum dan Kaidah Tipografi Ruang",
+      "path": "gemini/benda/386 Taksi/taksi_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.437917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_ulat_bulu.md",
+      "title": "Perjalanan Esensial Seekor Invertebrata Berbulu",
+      "path": "gemini/benda/386 Taksi/taksi_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.438915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_video_VHS.md",
+      "title": "Kendaraan Ini Memutar Masa Lalu Anda",
+      "path": "gemini/benda/386 Taksi/taksi_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.438915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi_visual_novel.md",
+      "title": "Rute Alternatif Menuju Ketiadaan Logika",
+      "path": "gemini/benda/386 Taksi/taksi_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.440022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_voucher_belanja.md",
+      "title": "Transaksi Ganjil di Kilometer Dua Puluh Tiga",
+      "path": "gemini/benda/386 Taksi/taksi_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.440022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_wahana_rumah_hantu.md",
+      "title": "Tagihan Gaib dari Rumah Hantu",
+      "path": "gemini/benda/386 Taksi/taksi_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.440926+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_wajan_penggorengan.md",
+      "title": "Logam Berat di Kursi Belakang",
+      "path": "gemini/benda/386 Taksi/taksi_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.440926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_waterpark.md",
+      "title": "Arus Deras Menuju Pelampung Bebek Raksasa",
+      "path": "gemini/benda/386 Taksi/taksi_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.441928+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taksi_writer_s_block.md",
+      "title": "Argo Argumen Buntu",
+      "path": "gemini/benda/386 Taksi/taksi_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.441928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi_zat_besi.md",
+      "title": "Kendaraan Kota Penyerap Logam",
+      "path": "gemini/benda/386 Taksi/taksi_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.442887+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 456,
+  "readingTimeMinutes": 2354,
+  "totalFileCount": 456,
+  "totalReadingTimeMinutes": 2354,
+  "lastUpdated": "2025-05-09T03:38:19.747513+00:00"
+}

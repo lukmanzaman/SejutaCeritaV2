@@ -1,0 +1,2889 @@
+{
+  "name": "349 Buku Pelajaran Bahasa Inggris",
+  "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris",
+  "files": [
+    {
+      "name": "buku_pelajaran_bahasa_inggris_CSS_di_html.md",
+      "title": "Pedoman Gaya Bahasa Inggris Tingkat Menengah yang Membingungkan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.365908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_DLC_(Downloadable_Content).md",
+      "title": "Bab Tambahan Yang Harus Dibayar Nanti",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.366962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_GPU_terbaru.md",
+      "title": "Panduan Pemula Menuju Tata Bahasa Tiga Dimensi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.367490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_Highlighter_warna-warni.md",
+      "title": "Manual Stabilo Menuju Kegilaan Sintaksis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.367490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_Mesin_Babbage.md",
+      "title": "Manual Perakitan Mesin Linguistik Beruap",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.368492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_TV_hitam_putih.md",
+      "title": "Manual Pengoperasian Realitas Monokrom",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.368492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_abakus_sempoa.md",
+      "title": "Frekuensi Frasa Formula Sempoa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.369287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_abominable_snowman.md",
+      "title": "Manual Bahasa Inggris untuk Makhluk Berbulu Kebingungan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.369287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_acara_17_agustusan.md",
+      "title": "Manuver Filologi Perayaan Kemerdekaan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.369287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_acara_sains_populer_di_tv.md",
+      "title": "Kiamat Kecil di Ruang Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.370289+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_agenda_kerja.md",
+      "title": "Manual Operasional Kucing",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.371449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_air_putih.md",
+      "title": "Pelajaran Hidrasi Tingkat Lanjut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.371449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_dapur.md",
+      "title": "Misteri Pemanggang Roti Berbahasa Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.371449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_medis.md",
+      "title": "Manual Darurat Untuk Lobus Temporal yang Sedikit Lecet",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.372451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_olahraga.md",
+      "title": "Otot Tegang Tata Bahasa Benar",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.373370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_pel.md",
+      "title": "Manual Pembersihan Memang Rumit",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.373370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_pembuka_botol.md",
+      "title": "Logika Pembuka Gabus",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.374372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_pembuka_kaleng.md",
+      "title": "Manual Membuka Dunia Kaleng",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.374372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_peraga.md",
+      "title": "Kondisionalitas Kucing Schrödinger Dalam Teko",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.374372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_rumah_tangga.md",
+      "title": "Manual Inggris Untuk Perabot Rumah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.375673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_alat_sekolah.md",
+      "title": "Insiden Pelik Kamus Oksford Bekas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.375673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_amuba.md",
+      "title": "Manual Komunikasi Dasar Bagi Spesies Non-Multiseluler",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.376675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_anak_magang.md",
+      "title": "Pedoman Frasa Genting Untuk Pemula",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.377059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_angin_sepoi-sepoi.md",
+      "title": "Kamus Terbang dan Angin Pemalu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.377059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_angka_keberuntungan.md",
+      "title": "Pelajaran Bahasa Dan Angka Pembawa Sial Yang Lumayan Beruntung",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.378061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_angka_sial.md",
+      "title": "Struktur Kalimat Pembawa Petaka",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.378432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_animatronik.md",
+      "title": "Lembaga Bahasa Inggris Berderit",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.378432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_antrian_panjang.md",
+      "title": "Manual Komunikasi Tingkat Lanjut Antar Spesies Meja",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.379434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_api_unggun.md",
+      "title": "Manual Percakapan Global yang Terpanggang",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.379434+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_apokalips_zombie.md",
+      "title": "Kamus Kiamat Kelas Enam",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.380434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_aromaterapi.md",
+      "title": "Kamus Wangi Peningkat Nilai",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.381133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_asap_tebal.md",
+      "title": "Hari Ketika Udara Berbicara Bahasa Inggris Dengan Lancar",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.381133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_asinan_acar.md",
+      "title": "Polemik Gramatikal Cairan Fermentasi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.381133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_aspirin.md",
+      "title": "Ensiklopedia Penderitaan Berjilid Keras",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.382640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_atap_genteng.md",
+      "title": "Fenomena Linguistik di Atas Keramik Merah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.383154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_babi_hutan.md",
+      "title": "Manual Binatang dan Kata Kerja Tak Beraturan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.383154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_baca_pidato.md",
+      "title": "Sambutan Hangat Penuh Kesalahpahaman",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.383154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bahasa_buatan.md",
+      "title": "Manual Percakapan Kue Kering",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.384438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bahasa_non-verbal.md",
+      "title": "Manual Gestur Menggelitik Milik Barnaby",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.384438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_baju_selam.md",
+      "title": "Manual Linguistik Amfibi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.385486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_baking_soda.md",
+      "title": "Insiden Bubuk Soda dan Tata Bahasa Transitif",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.385486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_balai_kota.md",
+      "title": "Protokol Pelafalan dan Kepanikan Kota",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.386488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_balapan_karung.md",
+      "title": "Manual Lompat Gembira Versi Dwibahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.386488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_balon_udara_mainan.md",
+      "title": "Proyek Penerbangan Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.387522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bambu.md",
+      "title": "Bahasa Bambu Bukan Bahasa Kalbu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.387522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_banana_split.md",
+      "title": "Kudeta Pisang di Halaman Tujuh Belas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.388525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bandara.md",
+      "title": "Percakapan Ganjil di Lorong Keberangkatan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.388525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bangku_sekolah.md",
+      "title": "Kursi Belakang dan Dilema Kata Ganti Orang Ketiga Jamak",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.389753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bantal_leher.md",
+      "title": "Perjalanan Linguistik Menuju Alam Mimpi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.389753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_barang_KW_imitasi.md",
+      "title": "Kamus Saku Kebenaran Parsial",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.390932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_barang_sekali_pakai.md",
+      "title": "Gramatika yang Menguap di Pagi Hari",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.391460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_baterai.md",
+      "title": "Metode Fonetik yang Meresahkan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.391460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_batu_permata.md",
+      "title": "Ketika Preposisi Menyesatkan Permata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.392462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bayam.md",
+      "title": "Kudeta Klorofil di Kelas Konversasi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.392462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_belajar_sistem_flashcard.md",
+      "title": "Manual Kebahasaan Atau Malapetaka Kecil",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.392462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bengkel_servis_perbaikan.md",
+      "title": "Panduan Perawatan Kata Kerja Aus",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.393852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_benih.md",
+      "title": "Menanam Kosa Kata Menyiram Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.393852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bilangan_tak_berhingga.md",
+      "title": "Tata Bahasa Menuju Ujung Semesta",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.394766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bintang_laut.md",
+      "title": "Manual Percakapan Antar Spesies Laut Dangkal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.394766+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bis_kota.md",
+      "title": "Manual Komunikasi Antarspesies Perkotaan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.395768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bola_kristal.md",
+      "title": "Manual Konjungsi Masa Depan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.395768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bonsai.md",
+      "title": "Kegelisahan Miniatur Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.396765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bor_tanah.md",
+      "title": "Manual Perforasi Linguistik Subteranian",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.396765+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_branding_produk.md",
+      "title": "Manual Mencuci Otak Gramatikal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.397856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_brownies_coklat.md",
+      "title": "Lidah Terpelintir Lapisan Legit",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.397856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_buah_apukat.md",
+      "title": "Strategi Lembek Menuju Puncak Karir",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.398772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bubur_(konteks__makanan).md",
+      "title": "Manual Bahasa Asing Untuk Pencernaan Rumit",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.398772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_buket_bunga.md",
+      "title": "Manual Instruksi Flora Linguistika",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.399775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_buku_bergambar.md",
+      "title": "Ilustrasi Verbal Menantang Gravitasi Logika",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.399775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_buku_mewarnai.md",
+      "title": "Konspirasi Kuda Poni Berwarna",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.400589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_buku_tahunan.md",
+      "title": "Masa Depan Terlipat Rapi di Halaman Terakhir",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.400589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_buku_teka-teki_silang.md",
+      "title": "Manual Meluruskan Lidah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.400589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_buku_tulis.md",
+      "title": "Misteri Halaman Tujuh Puluh Tiga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.401860+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bumper_cars.md",
+      "title": "Tabrakan Linguistik Tengah Malam",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.401860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bunga_matahari.md",
+      "title": "Manual Instruksi Kembang Matahari Sintaksis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.402988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_bungkus_dari_daun_pisang.md",
+      "title": "Revolusi Verb dalam Balutan Klorofil",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.404192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cacing_tanah.md",
+      "title": "Pergulatan Linguistik di Bawah Permukaan Tanah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.405203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cahaya_bulan.md",
+      "title": "Kamus Bulan Sabit Barnaby",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.406208+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_capybara.md",
+      "title": "Perkara Hewan Pengerat dan Tata Bahasa Masa Depan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.407208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cara_baru_pengawetan_makanan.md",
+      "title": "Manifesto Mentimun Majemuk",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.408208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cat_air.md",
+      "title": "Dialektika Cair Pendidikan Global",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.409207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_caviar.md",
+      "title": "Opera Sabun Telur Ikan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.409904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cawan_mangkok.md",
+      "title": "Manual Bahasa Asing Mangkuk keramik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.409904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_celengan.md",
+      "title": "Manifesto Fonetik Babi Porselen",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.410929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_centaur.md",
+      "title": "Manual Berkuda Untuk Pemula yang Terjebak",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.410929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cerita_versi_revisionis.md",
+      "title": "Panduan Pasti Bahasa Nona Penny",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.411933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cheat_game.md",
+      "title": "Kamus Rahasia Gamer Pemalas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.412501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cosplay.md",
+      "title": "Dilema Linguistik Berkostum Riang",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.412501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cryptozoology.md",
+      "title": "Manual Linguistik Makhluk Misterius",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.413503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_cumi-cumi.md",
+      "title": "Hari Tentakel Nasional Tak Terjadwal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.414003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_dadu.md",
+      "title": "Pelajaran Tata Bahasa Yang Agak Acak",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.414003+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_daerah_kutub.md",
+      "title": "Manual Bahasa Untuk Mamalia Berjaket Tebal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.415005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Manual Bahasa Asing dan Misteri Bumbu Penyedap",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.415005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_dasar_palung_mariana.md",
+      "title": "Menyelami Struktur Kalimat Kompleks",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.416275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_debu.md",
+      "title": "Partikel Pencerah Pikiran Pekerja",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.416275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_deja_vu.md",
+      "title": "Manual Percakapan yang Terjebak dalam Kemarin Sore",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.416275+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_di_atas_meja_makan.md",
+      "title": "Pergulatan Tata Bahasa di Atas Taplak Meja",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.417275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_diet_keto.md",
+      "title": "Tata Bahasa Tinggi Lemak",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.417275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_diet_paleo.md",
+      "title": "Instruksi Zaman Batu Untuk Tata Bahasa Modern",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.418616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_dispenser.md",
+      "title": "Kamus Hidrasi Kantor",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.418616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_dodecahedron.md",
+      "title": "Geometri Linguistik Pak Herman",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.419811+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_dramatic_entrance.md",
+      "title": "Pintu Itu Berayun Lagi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.419811+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_dramatic_exit.md",
+      "title": "Metode Keluar Ruangan Tingkat Lanjut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.420855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_dungeon_gelap.md",
+      "title": "Pelajaran Pokok di Lorong Berlumut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.420855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Linguistik Rahasia Planet Bumi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.421849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_efek_placebo.md",
+      "title": "Tata Bahasa Untuk Kekacauan Tertata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.422451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ekspresi_wajah.md",
+      "title": "Manual Merengut Lancar Bahasa Ratu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.422957+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_emoji_dan_atau_emoticon.md",
+      "title": "Makna Tersembunyi Senyum Titik Dua Kurung Tutup",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.422957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ending_alternatif.md",
+      "title": "Gramatika Gelap di Perpustakaan Senja",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.423959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_es_campur.md",
+      "title": "Manual Esensial Pendingin Kepala",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.423959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_font_pairing.md",
+      "title": "Fenomena Font Fatal Fonetik Fulus",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.425062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_food_court.md",
+      "title": "Manual Linguistik Untuk Kekacauan Gastronomis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.425062+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_foto_orang_penting_di_dinding.md",
+      "title": "Potret Pendiri dan Pelajaran Pelik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.426058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_fotokopi.md",
+      "title": "Kegaduhan Linguistik Mesin Pengganda Aksara",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.426058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gado-gado.md",
+      "title": "Manual Linguistik Kacang Pedas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.427061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_game_bajakan.md",
+      "title": "Tata Bahasa Yang Tersesat Di Dunia Maya",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.427061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ganggang.md",
+      "title": "Manual Linguistik Vegetatif",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.427933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gantungan_baju.md",
+      "title": "Elegi Struktur Kalimat Gantung",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.427933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_garansi.md",
+      "title": "Petualangan Linguistik Menuju Garansi Nihil",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.427933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gaya_dramatis.md",
+      "title": "Tragedi di Balik Klausa Relatif",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.429065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gayung_air.md",
+      "title": "Manual Pengguna Untuk Kebingungan Tingkat Lanjut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.429065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_genangan.md",
+      "title": "Kamus Basah Penyebab Kekacauan Lokal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.430439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gergaji.md",
+      "title": "Dilema Gerund dan Dendam Gergaji",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.431160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gorong-gorong_kota.md",
+      "title": "Manual Pelancaran Arus Bawah Tanah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.431160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_grafika_komputer.md",
+      "title": "Manual Merender Makna",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.432395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gramafon.md",
+      "title": "Manual Linguistik Mesin Waktu Murah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.432395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_green_energy.md",
+      "title": "Manual Panduan Bahasa Hijau Lumut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.433398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gula_pasir.md",
+      "title": "Manisnya Kata Kerja Tak Beraturan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.433398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gulai_kambing.md",
+      "title": "Manual Merebus Kata Berkuah Santan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.434436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_gurita.md",
+      "title": "Misteri Tinta di Antara Kausatif",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.434436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_halloween.md",
+      "title": "Malam Ketika Tata Bahasa Menjadi Menakutkan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.435478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_handuk_mandi.md",
+      "title": "Manual Mandi Wajib Bahasa Asing",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.435478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_happily_ever_after.md",
+      "title": "Ejaan Menuju Surga Ketujuh Dan Sekitarnya",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.436408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_hiasan_dinding.md",
+      "title": "Seni Komunikasi Ruang Tamu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.436408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_hidroponik.md",
+      "title": "Perintah Vokal Dari Selada",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.437410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_higienitas.md",
+      "title": "Mikroba di Antara Kata Sifat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.437410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_hitungan_1+1=2.md",
+      "title": "Rumitnya Urusan Dua Huruf Saja",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.437410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_hompimpa.md",
+      "title": "Tenses Aneh Penghilang Kawan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.438751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_idle_game.md",
+      "title": "Bahasa Inggris Lebih Mudah Daripada Kelihatannya Mungkin Tidak",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.439249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_igloo.md",
+      "title": "Struktur Dingin di Khatulistiwa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.439249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ikan_sidat.md",
+      "title": "Misteri Sidat Beraksen Britania",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.440500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_info_genetik_DNA.md",
+      "title": "Panduan Praktis Pemuliaan Hamster Melalui Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.440500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_interpretive_dance.md",
+      "title": "Gerakan Tata Bahasa yang Membingungkan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.441502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_irigasi.md",
+      "title": "Gramatika Saluran Air Desa Suka Heran",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.441502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jagung.md",
+      "title": "Manual Linguistik Jagung Kuning",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.441502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jahe.md",
+      "title": "Resep Ajaib Tuan Brampton",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.442862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jajanan_pasar.md",
+      "title": "Kamus Rasa Klepon Hijau",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.442862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jaket.md",
+      "title": "Misteri Mantel Musim Gugur dan Kamus Kutukan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.443864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jaket_hujan.md",
+      "title": "Manual Linguistik Anti Basah Barnaby Bolkiah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.444244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jam_pasir.md",
+      "title": "Manual Pelafalan untuk Hal-Hal Tak Terduga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.444244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jamur_truffle.md",
+      "title": "Odisey Kentang Aroma Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.445247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jaring_laba-laba.md",
+      "title": "Manual Benang Kusut Berbahasa Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.445247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jaringan_server.md",
+      "title": "Anomali Sintaksis Ruang Pendingin",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.445247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jebakan_perangkap.md",
+      "title": "Panduan Praktis Mengurai Sintaksis Mematikan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.446741+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jepit_rambut.md",
+      "title": "Perihal Jepit Rambut dan Kondisional Masa Lampau Yang Tak Terbantahkan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.446741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jimat_keberuntungan.md",
+      "title": "Manual Bahasa Asing dan Kerikil Ajaib",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.447746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_jump_scare.md",
+      "title": "Fenomena Fonetik Tak Terduga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.447746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kaca_pembesar.md",
+      "title": "Kamus Kiamat Mikrofonik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.448934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kafein.md",
+      "title": "Manual Linguistik Berenergi Tinggi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.448934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kain_lap.md",
+      "title": "Manual Pemolesan Makna Universal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.449935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kain_sutra.md",
+      "title": "Misteri Benang Kusut Leksikal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.449935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kaktus.md",
+      "title": "Duri Tata Bahasa dan Dilema Sukulen",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.451147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kaldu.md",
+      "title": "Tata Bahasa Cair dari Panci Berkarat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.451147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kalender_meja.md",
+      "title": "Fenomena Filologi Februari",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.451147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kalkun.md",
+      "title": "Unggas Itu Menguasai Present Perfect",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.452622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kamera_pinhole.md",
+      "title": "Pelajaran Foto Sintaksis Aneh",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.452622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kamera_polaroid.md",
+      "title": "Foto Frasa Fatal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.453625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kaos_sablon.md",
+      "title": "Kaos Ungu Berbicara Inggris Aneh",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.453625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kapak_batu.md",
+      "title": "Pelajaran Mengapak Bahasa dan Misteri Batu Tumpul",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.453625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kapsul_obat.md",
+      "title": "Manual Pelafalan Menuju Perut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.455105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kapur.md",
+      "title": "Debu Akademis dan Dilema Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.455105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kapur_barus_(camphor).md",
+      "title": "Aroma Literasi Sintetis Menguar",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.456109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_karaoke.md",
+      "title": "Nada Tinggi Preposisi Ganjil",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.456109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_karet_gelang.md",
+      "title": "Frekuensi Getar Kunci Kefasihan Global",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.457366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_karnaval.md",
+      "title": "Pergulatan Preposisi di Pasar Malam Sintaksis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.457366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kartu_remi.md",
+      "title": "Linguistik Tingkat Lanjut Meja Bundar",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.457366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_karung_goni.md",
+      "title": "Fenomena Fibrilasi Frasa Asing",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.458790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kata-kata_motivasi.md",
+      "title": "Manual Meraih Angan Versi Cetak Ulang",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.458790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kayu_bakar.md",
+      "title": "Manual Konflagrasi Linguistik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.459791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_keamanan_siber.md",
+      "title": "Ancaman Linguistik Terhadap Mesin Kopi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.459791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kebun_buah.md",
+      "title": "Buah Pikiran Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.459791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kecap_manis.md",
+      "title": "Peraturan Saus Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.461215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kedelai.md",
+      "title": "Krisis Leguminosa Linguistik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.461215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kelinci.md",
+      "title": "Hewan Pengerat Juga Butuh Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.461215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kembang_api.md",
+      "title": "Manual Piroteknik Yang Sangat Idiomatik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.462698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kenaikan_gaji.md",
+      "title": "Konjugasi Kata Kerja Menuju Kemakmuran Parsial",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.462698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kenaikan_pangkat.md",
+      "title": "Panduan Lancar Jabatan Lebih Tinggi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.463706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kepunahan_dinosaurus.md",
+      "title": "Tata Bahasa Akhir Zaman Reptilia",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.463706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_keramba_ikan.md",
+      "title": "Fenomena Leksikal Akuatik Lokal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.464922+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_keramik_antik.md",
+      "title": "Vas Ming Yang Berbahasa Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.464922+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_keran_air.md",
+      "title": "Tata Bahasa Tetesan Terakhir",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.465926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kerang_mutiara.md",
+      "title": "Manual Abalone Bahasa Ketiga Belas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.466926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kerja_part_time.md",
+      "title": "Nasib Aneh Pengarsip Cuaca Amatir",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.468209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kertas_kado.md",
+      "title": "Misteri Pembungkus Teko Nomina Absolut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.468209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kertas_karbon.md",
+      "title": "Misteri Salinan Indigo di Lorong Pendidikan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.469212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kincir_angin.md",
+      "title": "Manual Praktis Menaklukkan Turbin",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.469795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kloning_makhluk.md",
+      "title": "Tata Bahasa Genetika Barnaby",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.470829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_klub_debat.md",
+      "title": "Perang Kata Pamungkas di Ruang Empat Puluh Dua",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.470829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kolam_hias.md",
+      "title": "Insiden Preposisi di Perairan Tenang",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.471852+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_komik_jepang_(manga).md",
+      "title": "Manual Imperatif Manga Absolut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.472878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kompor.md",
+      "title": "Aparatus Pendidik Verbal Termal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.472878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_koper.md",
+      "title": "Kopernya Haus Teh Ternyata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.473900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kota_pintar_(smart_city).md",
+      "title": "Buku Panduan Aneh Menuju Metropotamia",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.473900+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kotak_kardus.md",
+      "title": "Pergulatan Linguistik Kotak Kardus",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.474924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kotak_pensil.md",
+      "title": "Gramatika Getar Jiwa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.474924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kristal_salju.md",
+      "title": "Prosa Pembeku Preposisi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.475953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kuburan_kapal.md",
+      "title": "Pelajaran Preposisi di Pantai Rongsokan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.475953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kubus_rubik.md",
+      "title": "Manual Rubik Untuk Pelajar Bahasa Yang Hampir Putus Asa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.477009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kuda_nil.md",
+      "title": "Kuda Nil Gemar Literasi Lokal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.477009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kue_mochi.md",
+      "title": "Konfeksi Ketan Konjugasi Kacau",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.478035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kunci_inggris.md",
+      "title": "Pelajaran Memutar Baut Kebahasaan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.478035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kupon_diskon.md",
+      "title": "Tata Bahasa Hemat Biaya",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.479061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kupu-kupu.md",
+      "title": "Manual Penerbangan Lepidoptera Linguistik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.479061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kursi_beroda.md",
+      "title": "Kursi Roda Mengucapkan Present Perfect",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.480089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_kursi_goyang.md",
+      "title": "Goyangan Gramatikal Pak Buttercup",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.481264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_label_harga.md",
+      "title": "Menggali Makna Lewat Stiker Harga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.481967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_labirin.md",
+      "title": "Belantara Kata Kerja Tak Beraturan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.481967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_lada_hitam.md",
+      "title": "Pedoman Gramatikal untuk Menghadapi Krisis Bumbu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.482968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_lagu_pengantar_tidur.md",
+      "title": "Tata Bahasa Pengantar Insomnia",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.482968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_lampion.md",
+      "title": "Cahaya Tata Bahasa yang Memusingkan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.482968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_lampu_sorot.md",
+      "title": "Belajar Bahasa Inggris Itu Menyilaukan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.484396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_lampu_tidur.md",
+      "title": "Cahaya Ilmu Bahasa Malam Hari",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.484396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_latihan_kebugaran.md",
+      "title": "Tata Bahasa Tubuh Tingkat Lanjut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.485399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_layout_dark_mode.md",
+      "title": "Teks Gelap Rasa Penasaran",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.485883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_lemak_nabati.md",
+      "title": "Balada Mentega Sintetis Terjemahan Mesin",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.485883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_loket.md",
+      "title": "Prosedur Pengembalian Kosakata Tak Terduga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.486885+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mahkota.md",
+      "title": "Artefak Linguistik dan Krisis Pemanas Sentral",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.486885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mahluk_mitologi.md",
+      "title": "Gramatika Gaib dan Krisis Kopi Pagi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.486885+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_main_hujan.md",
+      "title": "Manual Linguistik Kontra Presipitasi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.488302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_majalah_fesyen.md",
+      "title": "Ketika Oxford Bertemu Oversized Blazer",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.488302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_makanan_impor.md",
+      "title": "Persekongkolan Past Participle dan Keju Asing",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.488302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_makanan_manis.md",
+      "title": "Konvensi Konfeksi Kolosal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.490088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_makanan_mentah.md",
+      "title": "Konjugasi Kubis dan Dilema Daging Cincang",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.490088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_manisan.md",
+      "title": "Kronik Gula Sintaksis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.491089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_map_folder.md",
+      "title": "Nasib Akhir Sebuah Glosarium Ringkas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.491089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_masker_wajah.md",
+      "title": "Insiden Identitas Iterasi Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.492029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_maskot_hewan.md",
+      "title": "Pedoman Praktis Present Tense dan Perut Keroncongan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.492029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mata_kucing.md",
+      "title": "Konjungsi Kucing Kurikulum",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.493031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_medali.md",
+      "title": "Medali Emas Tata Bahasa Antargalaksi Palsu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.494030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_medusa.md",
+      "title": "Tatapan Kosong Pelafal Present Tense",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.494448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_meja_bundar_ksatria.md",
+      "title": "Panduan Tata Bahasa untuk Ksatria Tersesat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.494448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_meme_lucu.md",
+      "title": "Kamus Berjalan Terjebak Kemarin",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.496011+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_menanam_padi.md",
+      "title": "Tata Bahasa Tumbuh Subur",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.497014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mengukus_(steaming).md",
+      "title": "Manual Bahasa Inggris Mengubah Segalanya",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.497014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mercusuar.md",
+      "title": "Cahaya Redup Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.498068+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_meriam.md",
+      "title": "Kosa Kata yang Meledak Tanpa Ampun",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.498879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mesin_jet.md",
+      "title": "Turbulensi Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.498879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mesin_tik.md",
+      "title": "Manual Melawan Mesin Kata Kuno",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.500144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mesin_uap.md",
+      "title": "Perkara Pelik Buku Pelajaran Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.500144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_meteor_jatuh.md",
+      "title": "Gramatika Batu Angkasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.501147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_metode_modern_pesugihan_instan.md",
+      "title": "Panduan Singkat Meraih Kemakmuran Verbal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.501147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mikrotransaksi.md",
+      "title": "Kamus Kantong Kering",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.501147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_minotaur.md",
+      "title": "Labirin Leksikon Lembah Lesu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.502511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_minuman_kaleng.md",
+      "title": "Manual Minum Logat Britania",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.503071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_mixer_kue.md",
+      "title": "Manual Mengaduk Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.503071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_monopoli.md",
+      "title": "Leksikon Lahan Yasan Linguistik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.504095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_monumen.md",
+      "title": "Gema Alas Kaki Beton",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.504095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_museum.md",
+      "title": "Insiden Linguistik di Aula Benda Biasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.505096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Tentang Fonetik dan Api Unggun Spontan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.505096+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_nama_produk.md",
+      "title": "Manual Pelafalan yang Mencurigakan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.505096+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_night_market.md",
+      "title": "Manual Malam Pasar dan Moluska Cepat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.506543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_nitrogen_cair.md",
+      "title": "Manual Beku Sang Linguis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.506543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_nonton_maraton_(binge_watching).md",
+      "title": "Algoritma Percakapan Paskapasar",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.507563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_oli_mesin.md",
+      "title": "Pelumas Tenses Masa Depan Sempurna",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.508288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_oven_(utk_makanan).md",
+      "title": "Panduan Memanggang Kata Kata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.508288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pabrik.md",
+      "title": "Manual Operasional Paling Berbahaya di Dunia",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.509291+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_panci_presto.md",
+      "title": "Gramatika di Bawah Tekanan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.509291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pandangan_alternatif.md",
+      "title": "Kamus Ghaib Bahasa Planet Bumi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.510291+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_panel_kontrol.md",
+      "title": "Manual Pengoperasian Kebosanan Tingkat Lanjut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.510291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_papan_tulis.md",
+      "title": "Konspirasi Kalimat Pasif",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.511344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_paradoks.md",
+      "title": "Manual Temporalitas Tata Bahasa Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.512806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_partikel_subatomik.md",
+      "title": "Partikel Preposisi dan Paradoks Pelajar",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.512806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pasar_malam.md",
+      "title": "Negosiasi Gula Kapas Tingkat Lanjut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.513813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pasar_ternak.md",
+      "title": "Manual Linguistik Fauna Domestik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.513813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_patung_manusia_salju.md",
+      "title": "Manual Musim Dingin Untuk Kalimat Sempurna",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.514813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Vokabulari Tingkat Premium",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.515606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_payung.md",
+      "title": "Ancaman Presipitasi dan Problematika Preposisi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.515606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pejabat_penting.md",
+      "title": "Pejabat Tersandung Tata Bahasa Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.515606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pelapisan_krom.md",
+      "title": "Kilau Tata Bahasa yang Membingungkan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.516810+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pelet_makanan_ternak.md",
+      "title": "Unggas Berbahasa Ratu Elizabeth",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.517671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pembajakan_(konteks_pertanian).md",
+      "title": "Manual Agronomi Berbahasa Asing",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.517671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pemotong_kuku.md",
+      "title": "Manual Manikur Makna",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.518673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_penanda_buku.md",
+      "title": "Misi Rahasia Tanda Baca",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.518673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_penghapus_karet.md",
+      "title": "Manual Absurditas dan Penghapus Eksistensial",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.519701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_penghapus_papan_tulis.md",
+      "title": "Operasi Pembersihan Kosakata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.519701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_penimbunan_(hoarding_disorder).md",
+      "title": "Tata Bahasa Takdir Pak Barnaby",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.519701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_penumbuh_rambut.md",
+      "title": "Manual Linguistik untuk Mahkota Kepala",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.520813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_penyeberangan_jalan.md",
+      "title": "Manual Melintasi Aspal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.520813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pepaya.md",
+      "title": "Manual Matang Sebelum Waktunya",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.522139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_percetakan.md",
+      "title": "Manual Mengundang Kekacauan Linguistik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.522139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pergerakan_saham.md",
+      "title": "Fluktuasi Kata Kerja Tak Beraturan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.523109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_perhiasan_imitasi.md",
+      "title": "Permata Tersembunyi di Halaman Empat Puluh Dua",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.523812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_permainan_bekel.md",
+      "title": "Saga Pantulan Temporal dan Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.523812+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_permainan_roguelike.md",
+      "title": "Petaka Pendidikan Prosedural",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.524814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_permainan_tebak_kata.md",
+      "title": "Konspirasi Kosakata Kosong",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.524814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_perpustakaan.md",
+      "title": "Manual Merakit Tata Bahasa yang Hilang",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.524814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_persediaan.md",
+      "title": "Kronik Kuantum Kertas Kebahasaan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.526228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_piala_kemenangan.md",
+      "title": "Kejuaraan Artikulasi Kata Sandang",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.526228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pintu_keluar.md",
+      "title": "Pintu Keluar Tingkat Kesulitan Lanjutan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.527231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pipa_pvc.md",
+      "title": "Manual Perpipaan dalam Bentuk Present Perfect Continuous",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.529198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pipa_rokok.md",
+      "title": "Pasti Ada Sesuatu di Halaman Tujuh Belas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.530241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_piramid.md",
+      "title": "Misteri Monumen Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.531259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_plat_nomer_kendaraan.md",
+      "title": "Kode Rahasia Roda Empat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.532285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_plot_twist.md",
+      "title": "Percakapan Ganjil di Halaman Tujuh Belas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.535993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pojok_terpencil_kota.md",
+      "title": "Ensiklopedi Praktis Kehidupan Pinggiran",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.537128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pompa_vakum.md",
+      "title": "Perihal Insiden Linguistik di Ruang Kelas Tiga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.551446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_popcorn.md",
+      "title": "Panduan Praktis Menuju Ledakan Jagung Sintaksis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.552444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_powerbank.md",
+      "title": "Energi Tersembunyi dalam Struktur Kalimat Pasif",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.554891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_prasasti.md",
+      "title": "Batu Bertulis Bahasa Inggris Kuno",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.555896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_printer_dot_matrix.md",
+      "title": "Dialog Datar dan Desibel Dot Matrix",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.556895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_proposal_bisnis.md",
+      "title": "Gramatika Ganjil Menuju Garis Finis Finansial",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.557893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_prosotan.md",
+      "title": "Insiden Linguistik di Lereng Logam",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.559367+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_proyektor_presentasi.md",
+      "title": "Hari Ketika Gerund Menggugat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.559367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pulau_terpencil.md",
+      "title": "Manual Bertahan Hidup Yang Berbicara Dengan Aksen Ratu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.560369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_pusat_oleh-oleh_khas.md",
+      "title": "Gramatika Ganjil di Gerai Cenderamata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.560369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_rak_buku.md",
+      "title": "Rak Miring Penjaga Kosa Kata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.566378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ramalan_bintang.md",
+      "title": "Prediksi Tata Bahasa Sang Astrolog",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.567382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_rapat_rutin.md",
+      "title": "Manual Arah Tupai Bertopi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.568383+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_rautan_pensil.md",
+      "title": "Manual Meruncingkan Kebenaran Yang Sedikit Tumpul",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.568383+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Gramatika Griffin Ganjil",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.569381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_rice_cooker.md",
+      "title": "Perjuangan Linguistik Panci Nasi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.571198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_roda_keberuntungan.md",
+      "title": "Gramatika Ganjil Menuju Kejayaan Sosis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.571198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ruang_guru.md",
+      "title": "Gramatika Ganjil di Ruang Pendidik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.572494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_rumah_kaca.md",
+      "title": "Dilema Linguistik Rumah Kaca",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.572494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sabuk_pengaman.md",
+      "title": "Manual Keamanan Verbal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.572494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_saham.md",
+      "title": "Tatabahasa Finansial Tingkat Lanjut",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.573895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_salon_kecantikan.md",
+      "title": "Rambut Rapi Tata Bahasa Baku",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.573895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_saluran_got.md",
+      "title": "Perkara Linguistik Bawah Tanah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.576369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_santan_kelapa.md",
+      "title": "Manual Cair Berbahasa Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.576369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_saos_tomat.md",
+      "title": "Manual Merah Pemecah Kode Kehidupan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.577372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_saripati.md",
+      "title": "Destilasi Verbal Tingkat Menengah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.577372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_scrabble.md",
+      "title": "Alfabet Menemukan Tujuannya Sendiri",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.582031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_script_otomatis.md",
+      "title": "Manual Kehidupan Edisi Bahasa Inggris",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.583036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_seafood.md",
+      "title": "Manual Linguistik Bahari Pak Profesor Pribadi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.584200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sebatang_bambu.md",
+      "title": "Ketika Bambu Mengintervensi Pelajaran Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.585204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sekolah_hewan_peliharaan.md",
+      "title": "Fauna Fasih Fonetik Fana",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.585979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_seledri.md",
+      "title": "Kegemparan Gramatikal di Lorong Sayuran",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.586977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_semir_sepatu.md",
+      "title": "Kilau Leksikal Sang Pemoles Sepatu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.586977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_semprotan_serangga.md",
+      "title": "Invasi Linguistik Aroma Pinus",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.588204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Fenomena Ganjil Logam Pengukur Malu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.588204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_serat_optik.md",
+      "title": "Babel Optik di Birokrasi Bengong",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.588204+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_serbet_meja.md",
+      "title": "Manual Komunikasi Sambal Lintas Benua",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.589662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_serbuk_gergaji.md",
+      "title": "Peraturan Tata Bahasa Partikel Kayu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.590773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_seruling.md",
+      "title": "Panduan Melodi Pelafalan Sempurna",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.591778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_servis_online_berbayar.md",
+      "title": "Manual Menguasai Dunia Dengan Tata Bahasa Meragukan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.592955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_shower_gel.md",
+      "title": "Sabun Berbicara Dengan Aksen Aneh",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.592955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Menemukan Sendok di Bawah Kurcaci",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.593956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sinar_matahari.md",
+      "title": "Manual Membaca Hari yang Terlalu Antusias",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.594804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_singgasana.md",
+      "title": "Kursi Kerajaan dan Kekacauan Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.594804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sisa_makanan.md",
+      "title": "Konspirasi Kerak Roti Kemarin Sore",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.595829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sistem_gacha.md",
+      "title": "Lelucon Linguistik Lotre Nasional",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.597051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sistem_operasi_komputer.md",
+      "title": "Kesalahan Sintaks di Ruang Kelas",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.597858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sistem_penanggalan.md",
+      "title": "Kiamat Kecil di Hari Rabu Ketujuh",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.597858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_skuter.md",
+      "title": "Kendaraan Berprinsip Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.598860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_slow_cooking.md",
+      "title": "Manual Memasak Tingkat Menengah",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.598860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sol_sepatu.md",
+      "title": "Manual Bahasa Inggris Dan Alas Kaki Yang Keras Kepala",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.600074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sop_ayam.md",
+      "title": "Sup Abjad Atau Resep Yang Tersesat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.600074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_spesimen_yang_diawetkan.md",
+      "title": "Manual Komunikasi Kumbang dalam Toples",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.601077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_spons_cuci_piring.md",
+      "title": "Insiden Linguistik Pencuci Piring",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.601077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Linguistik Berenergi Aneh",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.602269+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Perkara Genting Penjepit Kertas Logam",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.602269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_stiker_anak-anak.md",
+      "title": "Manual Bahasa Inggris dan Persekongkolan Stiker Berkilau",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.603272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_stiker_di_medsos.md",
+      "title": "Inspeksi Mendadak di Perpustakaan Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.603272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_stop_kontak_listrik.md",
+      "title": "Episode Kelistrikan Struktur Kalimat Kompleks",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.603272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_suara_pengumuman.md",
+      "title": "Kiamat Kecil di Koridor Tiga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.604749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_superfood.md",
+      "title": "Kamus Kale dan Konjugasi Kedelai",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.606066+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_surat_jalan_logistik.md",
+      "title": "Perihal Dokumen Pengiriman dan Dilema Present Perfect Continuous",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.607457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_sushi_sashimi.md",
+      "title": "Tata Bahasa Tuna Tak Terduga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.608305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_t-rex.md",
+      "title": "Tyrannosaurus Grammaticus dan Krisis Oxford Comma",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.608887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_taksi.md",
+      "title": "Perjalanan Linguistik Roda Empat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.608887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tali_jemuran.md",
+      "title": "Simpul Sintaksis di Atas Tali",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.608887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tali_rafia.md",
+      "title": "Perihal Manual Linguistik dan Serat Sintetis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.610450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tali_tambang.md",
+      "title": "Simfoni Kata Kerja Tak Beraturan di Ketinggian Vertikal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.610450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tali_untuk_loncat_tali.md",
+      "title": "Loncatan Linguistik Pak Broto",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.611452+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_taman_bermain.md",
+      "title": "Perosotan Menuju Pemahaman Pasif Progresif",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.611452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_taman_kota.md",
+      "title": "Rumput Lebih Hijau Di Sisi Linguistik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.612469+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tanda_seru.md",
+      "title": "Gramatika Global yang Genting",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.612469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tanda_tanya.md",
+      "title": "Insiden Koma Yang Dicuri Kurung Buka",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.613472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Yang Terselip Di Antara Kata Sifat",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.613472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_taplak_meja.md",
+      "title": "Kegaduhan Linguistik Akibat Serat Katun",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.613472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_teko_minuman.md",
+      "title": "Teko Ajaib Penyerap Kata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.614906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_telenan_(alas_memotong).md",
+      "title": "Manual Memasak Kata-kata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.614906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_telepon_umum_jadul.md",
+      "title": "Manual Ambiguitas Sudut Jalan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.615939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_teleskop.md",
+      "title": "Insiden Subjunctive Mood di Lorong Fiksi",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.616673+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_telur_(hasil_unggas_piaraan).md",
+      "title": "Fonetika Fauna dan Frittata Futuristik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.616673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tenaga_surya.md",
+      "title": "Fenomena Fotosintesis Fonetik di SMA Tunas Harapan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.617675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tepung_tapioka.md",
+      "title": "Glosarium Getas Pemangsa Pati",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.617675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tepung_terigu.md",
+      "title": "Misteri Adonan Alfabet",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.617675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_termometer.md",
+      "title": "Fenomena Termal Halaman Seratus Tujuh",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.619166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_termos.md",
+      "title": "Manual Merebus Air dan Kata Kerja Tak Beraturan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.619166+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_terowongan.md",
+      "title": "Terjebak Diantara Tenses Dan Aspal",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.620169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_terumbu_karang.md",
+      "title": "Lautan Kata Kerja Rumit",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.620713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tikar_anyaman.md",
+      "title": "Manual Sintaksis Lantai Dasar",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.620713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tiket_konser.md",
+      "title": "Manual Melipat Menuju Kegaduhan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.621772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_timbangan_badan.md",
+      "title": "Beratnya Belajar Grammar",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.621772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tirai_jendela.md",
+      "title": "Persekongkolan Sintaksis Gorden Krem",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.622817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tisu_toilet.md",
+      "title": "Laporan Insiden Kertas dan Klausa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.622817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_topi_fedora.md",
+      "title": "Kausalitas Fedora dan Frasa Asing",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.623830+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_topi_timah.md",
+      "title": "Polemik Pelindung Kepala dari Preposisi Predator",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.623830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_travel_murah.md",
+      "title": "Panduan Hemat Melintasi Kewarasan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.624941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_tupai.md",
+      "title": "Manual Lompatan Antar Dahan",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.624941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_uang_mainan.md",
+      "title": "Perkara Leksikal Monopoli di Kompleks Anyelir",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.625943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ubin_lantai.md",
+      "title": "Insiden Kata Kerja Tak Beraturan di Lantai Tiga",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.625943+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ukuran_spasi.md",
+      "title": "Memikirkan Celah Antara Kata",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.626943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_ulat_bulu.md",
+      "title": "Kegemparan Kata Kerja Berbulu",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.626943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_video_VHS.md",
+      "title": "Manual Linguistik untuk Mengacaukan Hari Senin Anda",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.627985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_wahana_rumah_hantu.md",
+      "title": "Panduan Bertahan Hidup Linguistik Di Tengah Kegelapan Sintaksis",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.627985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_wajan_penggorengan.md",
+      "title": "Panoptikum Linguistik Piroteknik",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.628975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_waterpark.md",
+      "title": "Tata Bahasa Basah Kuyup",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.628975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_writer_s_block.md",
+      "title": "Manual Bertahan Hidup Saat Kata Menolak Kerja Sama",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.629977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_pelajaran_bahasa_inggris_zat_besi.md",
+      "title": "Logam Mulia Dalam Tata Bahasa",
+      "path": "gemini/benda/349 Buku Pelajaran Bahasa Inggris/buku_pelajaran_bahasa_inggris_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.629977+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 411,
+  "readingTimeMinutes": 2090,
+  "totalFileCount": 411,
+  "totalReadingTimeMinutes": 2090,
+  "lastUpdated": "2025-05-09T03:37:40.235465+00:00"
+}

@@ -1,0 +1,3064 @@
+{
+  "name": "138 Pojok Terpencil",
+  "path": "gemini/benda/138 Pojok Terpencil",
+  "files": [
+    {
+      "name": "pojok_terpencil_kota_CSS_di_html.md",
+      "title": "Kekacauan Terstruktur di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.220655+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_DLC_(Downloadable_Content).md",
+      "title": "Sudut Sunyi dan Konten Tambahan yang Meragukan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.220655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_GPU_terbaru.md",
+      "title": "Grafis Realitas yang Terlalu Nyata",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.221669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_Highlighter_warna-warni.md",
+      "title": "Keajaiban Stabilo di Ujung Peradaban Kota",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.222678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_Mesin_Babbage.md",
+      "title": "Mesin Penghitung Mimpi Basah Kue Bolu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.222678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_TV_hitam_putih.md",
+      "title": "Saluran Rahasia di Sudut yang Dilupakan Waktu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.222678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_abakus_sempoa.md",
+      "title": "Kalkulasi Kosmik di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.223703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_abominable_snowman.md",
+      "title": "Makhluk Putih Dingin di Gang Buntu Panas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.223703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_acara_17_agustusan.md",
+      "title": "Merdeka Atau Setidaknya Mencobanya Di Pojok Dunia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.224719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_acara_tv_jadul.md",
+      "title": "Siaran Tersesat Di Ujung Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.224719+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_adonan_semen.md",
+      "title": "Fondasi Kebetulan Universal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.225743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_agenda_kerja.md",
+      "title": "Protokol Pot Bunga di Persimpangan Mustahil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.225743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_air_kelapa.md",
+      "title": "Pondok Kelapa Pak Sobirin yang Anehnya Laku Keras",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.226791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_air_putih.md",
+      "title": "Balada Keran Karatan dan Partikel Kebingungan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.226791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_dapur.md",
+      "title": "Ketika Panci Berbisik Tentang Takdir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.227826+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_kantor.md",
+      "title": "Nasib Jepretan di Ujung Peradaban Perkantoran",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.227826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_medis.md",
+      "title": "Nasib Baik Stetoskop Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.228858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_olahraga.md",
+      "title": "Episentrum Kebugaran Statis",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.228858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_pel.md",
+      "title": "Kebersihan Kosmik Gang Sempit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.228858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_pembuka_botol.md",
+      "title": "Episentrum Entropi Lokal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.229885+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_pembuka_kaleng.md",
+      "title": "Epifani Logam Di Lorong Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.229885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_peraga.md",
+      "title": "Manifesto Debu dan Diorama Bencana Mini",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.230912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_rumah_tangga.md",
+      "title": "Peraturan Tak Tertulis Mesin Pengisap Debu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.230912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_alat_sekolah.md",
+      "title": "Simfoni Kertas Kusut dan Tinta Luntur",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.231947+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_aliran_minimalis.md",
+      "title": "Simfoni Ruang Hampa Abu Abu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.231947+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_amuba.md",
+      "title": "Hikayat Mikroorganisme Kota Kusut",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.232975+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_anak_magang.md",
+      "title": "Manual Operasional Anak Magang di Distrik 13 Setengah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.232975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_angin_sepoi-sepoi.md",
+      "title": "Distrik Hembusan Keberuntungan Terakhir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.234001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_angka_keberuntungan.md",
+      "title": "Alamat Keberuntungan Yang Agak Mencurigakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.234001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_angka_sial.md",
+      "title": "Nasib Malang di Gang Buntu Nomor Empat",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.235065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_animatronik.md",
+      "title": "Manual Perawatan Mesin Perasaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.235065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_api_unggun.md",
+      "title": "Malam Kamis Para Pemanggang Formulir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.236078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_aromaterapi.md",
+      "title": "Balada Bau Buntu Barry",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.236078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_asap_tebal.md",
+      "title": "Kabut Daging Asap Abadi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.237094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_asinan_acar.md",
+      "title": "Stoples Berdengung di Gang Senggol Bacok",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.238049+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_aspirin.md",
+      "title": "Resep Terakhir di Persimpangan Mustahil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.238049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_atap_genteng.md",
+      "title": "Proyek Ambisius Penomoran Ulang Atap",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.239052+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_babi_hutan.md",
+      "title": "Misteri Tepung Jagung yang Menggemparkan Grunthal Perinchil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.239052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_baca_pidato.md",
+      "title": "Manifesto Mikrofon Mati di Cul-de-Sac Cucak Rowo",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.240055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bahasa_buatan.md",
+      "title": "Balada Bisikan Angin dan Tiket Bus Kedaluwarsa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.240748+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_bahasa_non-verbal.md",
+      "title": "Simfoni Kedutan Kelopak Mata di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.240748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_baju_selam.md",
+      "title": "Insiden Neoprene di Distrik Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.241798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_balapan_karung.md",
+      "title": "Keriuhan Goni di Sudut Dunia yang Dilupakan Waktu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.241798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_balon_udara_mainan.md",
+      "title": "Udara Tipis Di Persimpangan Mustahil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.242778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_bambu.md",
+      "title": "Harmoni Hijau di Persimpangan Mustahil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.242778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bandara.md",
+      "title": "Prosedur Pendaratan Kopi Tubruk",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.242778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_bangku_sekolah.md",
+      "title": "Bangku Pendidikan Terakhir Di Sudut Kebosanan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.244059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bantal_leher.md",
+      "title": "Koordinat Lenyap dan Seni Bantal Tiup",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.244630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_barang_KW_imitasi.md",
+      "title": "Replika Realitas di Sudut Tak Terpetakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.244630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_barang_dari_kayu.md",
+      "title": "Rahasia Ukiran Kayu di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.245632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_barang_sekali_pakai.md",
+      "title": "Riwayat Singkat Sampah yang Merasa Penting",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.245632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_baterai.md",
+      "title": "Energi Terbuang di Simpang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.246463+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_batu_karang.md",
+      "title": "Anomali Aspal Jalan Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.246463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_batu_permata.md",
+      "title": "Misteri Kerikil Kemilau Gang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.247465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_batu_sungai.md",
+      "title": "Nasib Aneh Sebidang Tanah dan Batu Keras Kepala",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.247465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bayam.md",
+      "title": "Ketika Trotoar Berbisik Tentang Sayuran Hijau",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.248935+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_belajar_sistem_flashcard.md",
+      "title": "Ensiklopedia Karton di Penghujung Dunia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.248935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_bengkel_servis_perbaikan.md",
+      "title": "Manual Perbaikan Realitas Skala Lingkungan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.250023+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_benih.md",
+      "title": "Pertumbuhan Ganjil di Sudut Yang Terlupa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.251092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_berburu.md",
+      "title": "Perburuan Spektakuler di Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.253192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bilangan_tak_berhingga.md",
+      "title": "Laporan Lengkap Mengenai Sudut Trotoar Nomor Z-Minus-Satu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.254305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_bintang_laut.md",
+      "title": "Insiden Asteroidea di Distrik Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.254305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bis_kota.md",
+      "title": "Terminal Akhir Sebelum Akal Sehat Pamit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.255312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_blender_dapur.md",
+      "title": "Harmoni Bising di Sudut Tak Terduga",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.257343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_bola_kristal.md",
+      "title": "Proyeksi Probabilitas Rendah di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.258418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_bonsai.md",
+      "title": "Lanskap Miniatur di Simpang Sengkarut",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.258418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bor_tanah.md",
+      "title": "Operasi Senyap Penggalian Kavling Tujuh Setengah B",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.259491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_botol_susu_bayi.md",
+      "title": "Balada Botol Susu di Sektor Zeta Minus",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.264844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_branding_produk.md",
+      "title": "Strategi Pemasaran Aroma Genangan Bekas Acar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.265846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_brownies_coklat.md",
+      "title": "Kudapan Kosmik di Gang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.265846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_buah_apukat.md",
+      "title": "Insiden Apukat di Simpang Tak Bernama",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.267052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bubur_(konteks__makanan).md",
+      "title": "Insiden Kental di Ujung Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.268702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_buket_bunga.md",
+      "title": "Misteri Trotoar Nomor Tujuh Setengah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.269718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_buku_bergambar.md",
+      "title": "Enigma Awan Formika dan Sudut yang Terlupa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.270732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_buku_mewarnai.md",
+      "title": "Riwayat Singkat Kromatik di Cul-de-Sac Kelabu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.270732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_buku_pelajaran_bahasa_inggris.md",
+      "title": "Gramatika Genting di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.272308+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_buku_teka-teki_silang.md",
+      "title": "TekaTeki Penghuni Sudut Nyaris Lenyap",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.272308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_buku_tulis.md",
+      "title": "Ensiklopedia Debu Sudut Trotoar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.273340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bumper_cars.md",
+      "title": "Riwayat Benturan di Sudut Sendu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.274306+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "pojok_terpencil_kota_bunga_bangkai.md",
+      "title": "Aroma Asmara di Gang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.274754+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_bunga_matahari.md",
+      "title": "Kisah Matahari Miring Di Gang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.275769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_bungkus_dari_daun_pisang.md",
+      "title": "Elegi Minyak Jelantah dan Spektrum Emosi yang Belum Terpetakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.275769+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "pojok_terpencil_kota_burung_dodo.md",
+      "title": "Misteri Unggas Gemuk Di Belakang Pabrik Kecap",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.275769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cacing_tanah.md",
+      "title": "Balada Lumpur dan Beton",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.276803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cahaya_bulan.md",
+      "title": "Konspirasi Trotoar Lembab",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.276803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_capybara.md",
+      "title": "Tikungan Terlupakan Para Pengerat Raksasa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.277831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cara_baru_pengawetan_makanan.md",
+      "title": "Balada Bumbu Beku Emosi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.277831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cat_air.md",
+      "title": "Palet Pudar di Persimpangan Mustahil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.278860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_caviar.md",
+      "title": "Insiden Caviar Pukul Setengah Tiga Kurang Tiga Belas Menit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.278860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cawan_mangkok.md",
+      "title": "Geger Mangkok di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.279887+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_celengan.md",
+      "title": "Rekening Babi Ungu di Ujung Dunia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.279887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_centaur.md",
+      "title": "Balada Empat Tapak dan Sebaskom Es Cendol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.280907+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_cerita_versi_revisionis.md",
+      "title": "Misteri Aspal Retak Nomor Tiga",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.280907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_challenge_yg_viral.md",
+      "title": "Fenomena Tembok Basah Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.281934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cheat_game.md",
+      "title": "Kode Curang Mengacaukan Jadwal Angkot",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.283100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cosplay.md",
+      "title": "Pedoman Menjahit Realitas di Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.284122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cryptozoology.md",
+      "title": "Misteri Plastik Merah Jambu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.284122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_cumi-cumi.md",
+      "title": "Misteri Tentakel di Belokan Terakhir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.285160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_dadu.md",
+      "title": "Benda Kotak Berbintik Membawa Huru Hara Alfabetis",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.285160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_daerah_kutub.md",
+      "title": "Insiden Pendinginan Spontan Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.286216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Saga Angka Kalori di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.286216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Kode Rahasia di Balik Keripik Kentang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.287243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_dasar_palung_mariana.md",
+      "title": "Saluran Pembuangan Menuju Tempat yang Sangat Dalam",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.287243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_daun_kering.md",
+      "title": "Misteri Guguran Musim Kemarau Abadi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.288270+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_debu.md",
+      "title": "Balada Partikel Tersesat di Persimpangan Takdir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.288270+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pojok_terpencil_kota_deja_vu.md",
+      "title": "Persimpangan Yang Agak Pelupa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.289305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_dendeng.md",
+      "title": "Sengketa Senja di Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.289305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_di_atas_meja_makan.md",
+      "title": "Perjamuan Terakhir di Gang Buntu Nomor Tujuh",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.290407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_diet_keto.md",
+      "title": "Lemak Yang Tertukar Di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.290407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_diet_paleo.md",
+      "title": "Evolusi Perut di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.291410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_dispenser.md",
+      "title": "Protokol Teh Tawar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.291410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_dodecahedron.md",
+      "title": "Perkara Geometris di Simpang Tak Bernama",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.291410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_dramatic_entrance.md",
+      "title": "Tikungan Terakhir Menuju Ketiadaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.292738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_dramatic_exit.md",
+      "title": "Gerbang Keluar Paling Dramatis di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.292738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_dungeon_gelap.md",
+      "title": "Formulir Turun Ke Bawah Tanah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.292738+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_efek_placebo.md",
+      "title": "Warung Obat Mujarab Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.294089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_ekspresi_wajah.md",
+      "title": "Di Mana Wajah Tak Pernah Berubah Pikiran",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.294089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_emas_sepuhan.md",
+      "title": "Penjaga Sudut Paling Tidak Penting Sedunia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.295091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_ending_alternatif.md",
+      "title": "Manual Pengukuran Debu Peru",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.295091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_flash_disk.md",
+      "title": "Benda Berkilau di Persimpangan Takdir dan Selokan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.296090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_font_pairing.md",
+      "title": "Tipografi Takdir di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.296090+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_foto_orang_penting_di_dinding.md",
+      "title": "Potret Pria Berkumis di Kafe Ambruk",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.297157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_fotokopi.md",
+      "title": "Mesin Pengganda Ketidakpastian Bejo",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.297157+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_gado-gado.md",
+      "title": "Manual Bertahan di Simpang Lima Aneh",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.298158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_game_RPG.md",
+      "title": "Ekspedisi Epik Mencari Sinyal Wifi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.298158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_game_bajakan.md",
+      "title": "Perangkat Lunak Pinggir Selokan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.299358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_game_open_world.md",
+      "title": "Kawasan Eksklusif Tanpa Tombol Pause",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.299358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_ganggang.md",
+      "title": "Ketika Aspal Berlumut Hijau",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.299358+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_gantungan_baju.md",
+      "title": "Konspirasi Kawat di Gang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.300730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_garansi.md",
+      "title": "Manual Kebahagiaan dari Lorong Paling Bau",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.300730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_gaya_dramatis.md",
+      "title": "Epik di Gang Belakang Binatu Bangkrut",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.301733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_gayung_air.md",
+      "title": "Di Ujung Ingatan Sebuah Gayung",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.302149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_genangan.md",
+      "title": "Misteri Kubangan Abadi di Persimpangan Tiga Belas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.302149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_gergaji.md",
+      "title": "Reglemen Riuh di Reruntuhan Roti",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.303205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_gorong-gorong_kota.md",
+      "title": "Manual Navigasi Arus Bawah Tanah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.303205+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_grafika_komputer.md",
+      "title": "Piksel Pecel di Ujung Gang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.304139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_gramafon.md",
+      "title": "Frekuensi Aneh Pak Kliwon",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.304139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_green_energy.md",
+      "title": "Dinamo Dengkur Gang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.305141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_gula_pasir.md",
+      "title": "Misteri Kristal Jalan Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.305141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_gulai_kambing.md",
+      "title": "Aroma Anomali Di Persimpangan Mustahil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.306141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_gurita.md",
+      "title": "Manual Navigasi untuk Kawasan yang Dilupakan Peta",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.306141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_hadiah_promo.md",
+      "title": "Sudut Kelupaan dan Kupon Kebahagiaan yang Meragukan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.307176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_halloween.md",
+      "title": "Perihal Gang Buntu dan Protokol Penampakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.307176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_handuk_mandi.md",
+      "title": "Serat Kapas Penjaga Batas Kota",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.308080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_happily_ever_after.md",
+      "title": "Sertifikat Kepuasan Permanen Sementara",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.308080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_hiasan_dinding.md",
+      "title": "DistrikDekorasiDelirium",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.309083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_higienitas.md",
+      "title": "Operasi Debu Bandel Tujuh Ge Alfa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.309083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_hitungan_1+1=2.md",
+      "title": "Angka Genap yang Mencurigakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.309924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_idle_game.md",
+      "title": "Algoritma Optimalisasi Sudut Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.309924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_igloo.md",
+      "title": "Eskapisme Termodinamika di Distrik Tujuh Belas Setengah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.309924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_ikan_bandeng.md",
+      "title": "Bandeng Biang Keladi Regulasi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.311179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_ikan_sidat.md",
+      "title": "Riwayat Licin di Lorong Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.311179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_ilalang_(alang-alang).md",
+      "title": "Riwayat Sebuah Sandal Jepit di Ujung Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.312305+00:00",
+      "readingTimeMinutes": 15
+    },
+    {
+      "name": "pojok_terpencil_kota_info_genetik_DNA.md",
+      "title": "Warisan Beton di Ujung Aspal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.313354+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Balada Saku Tak Berdasar Budi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.313354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jadwal_mendadak.md",
+      "title": "Balada Alis Bergoyang di Penghujung Aspal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.314825+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pojok_terpencil_kota_jagung.md",
+      "title": "Regulasi Rumit Jagung Rumbia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.314825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jahe.md",
+      "title": "Distrik Z Terlupakan Bersemi Kembali",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.315952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jajanan_pasar.md",
+      "title": "Kudapan Ganjil Sudut Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.315952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jaket.md",
+      "title": "Panduan Praktis Menghindari Keberuntungan di Persimpangan Ganjil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.317178+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_jaket_hujan.md",
+      "title": "Mantel Kuning di Simpang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.317178+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_jam_pasir.md",
+      "title": "Simfoni Keroncong Untuk Mekanisme Lamban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.318192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jam_saku.md",
+      "title": "Arloji Penentu Nasib Trotoar Retak",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.318192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jamu_tradisional.md",
+      "title": "Resep Rahasia Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.319215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jamur.md",
+      "title": "Fungus Penjejak Simetri",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.319215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_jamur_truffle.md",
+      "title": "Bongkahan Berharga dari Lorong Lupa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.319215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jaring_laba-laba.md",
+      "title": "Anomali Araneus di Persimpangan Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.320534+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_jaring_nelayan.md",
+      "title": "Jala Takdir di Simpang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.321316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jaringan_server.md",
+      "title": "Algoritma Asmara di Simpang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.321316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jebakan_perangkap.md",
+      "title": "Sudut Buntu Efisiensi Maksimal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.322318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_jembatan_gantung.md",
+      "title": "Simfoni Besi Tua dan Kopi Pagi Buta",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.322318+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_jepitan_baju.md",
+      "title": "Konspirasi Klip Ungu Pudar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.323242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_jimat_keberuntungan.md",
+      "title": "Manual Pengoperasian Sudut Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.323242+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_jump_scare.md",
+      "title": "Gang Buntu Yang Sebenarnya Tidak Terlalu Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.324245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kaca_pembesar.md",
+      "title": "Investigasi Skala Mikro di Distrik Kurang Penting",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.324245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kain_lap.md",
+      "title": "Ekspedisi Higienis Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.325097+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_kain_sutra.md",
+      "title": "Keajaiban Serat Optik di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.325097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kaktus.md",
+      "title": "Duri Di Ujung Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.326099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kalkun.md",
+      "title": "Konspirasi Bulu di Distrik Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.326099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kamera_film.md",
+      "title": "Optik Aneh di Gang Senggol Siput",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.326099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kamera_pinhole.md",
+      "title": "Realitas Optik Rendah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.327571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kamera_polaroid.md",
+      "title": "Epifani Optik di Persimpangan Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.327571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kaos_sablon.md",
+      "title": "Gara Gara Salah Belok Sedikit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.328613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kapak_batu.md",
+      "title": "Balada Sendal Jepit dan Artefak Tak Terduga",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.329500+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_kapsul_obat.md",
+      "title": "Kapsul Kebingungan di Persimpangan Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.329500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kapur.md",
+      "title": "Petaka Kapur di Simpang Kelupaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.330503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_karaoke.md",
+      "title": "Sonata Sumbang Sudut Sempit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.330503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_karat_logam.md",
+      "title": "Manifesto Karat Pinggiran Metropolis",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.331422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_karet_gelang.md",
+      "title": "Gumam Karet di Ujung Peradaban Urban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.331422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kari_ayam.md",
+      "title": "Konsekuensi Mengunyah di Zona Anomalous",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.331422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_karnaval.md",
+      "title": "Misteri Roda Berputar dan Acar Timun yang Hilang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.332617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kartu_koleksi.md",
+      "title": "Katalog Keapesan di Lorong Belakang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.333304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kartu_kredit.md",
+      "title": "Plastik Ajaib di Gang Paling Aneh",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.333304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kartu_remi.md",
+      "title": "Pertarungan Kartu di Persimpangan Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.334306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_karung_goni.md",
+      "title": "Misteri Karung Goni di Sudut Tujuh Ge Omega",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.334750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kastil_kuno.md",
+      "title": "Perkara Gargoyle dan Formulir yang Tersesat Zaman",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.335509+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kayu_bakar.md",
+      "title": "Simfoni Termit di Ujung Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.335509+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "pojok_terpencil_kota_kebun_buah.md",
+      "title": "Kisah Mangga yang Merdu dan Misteri Gembor Penyok",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.336621+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_kecap_manis.md",
+      "title": "Balada Botol Legendaris di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.336621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kecepatan_download.md",
+      "title": "Titik Nihil Digital Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.336621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kedelai.md",
+      "title": "Riwayat Aneh di Gang Kedelai Lupa Diri",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.338087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_kembang_api.md",
+      "title": "Spektakel Tak Sengaja di Lorong Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.338087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kemenyan.md",
+      "title": "Aroma Aspirasi Benda Mati",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.339089+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_kenaikan_pangkat.md",
+      "title": "Promosi Menuju Entah Berantah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.339496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kepadatan_penduduk.md",
+      "title": "Manusia Kaleng di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.339496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kepunahan_dinosaurus.md",
+      "title": "Sudut Jalan Keempat dan Akhir dari Kadal Raksasa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.340497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_keramba_ikan.md",
+      "title": "Ikan Berbisik Diantara Reruntuhan Kota",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.340497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_keramik_antik.md",
+      "title": "Pergulatan Porselen di Simpang Kebingungan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.341821+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_keran_air.md",
+      "title": "Keran Paling Tidak Kooperatif di Hemisfer Selatan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.341821+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kerang_mutiara.md",
+      "title": "Misteri Moluska Munisipal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.341821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kertas_kado.md",
+      "title": "Kertas Pembungkus Masalah Berstandar Nasional",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.342824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kertas_karbon.md",
+      "title": "Administrasi Absurd di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.343781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_keyboard_komputer.md",
+      "title": "Tombol QWERTY Penentu Nasib Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.343781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kincir_angin.md",
+      "title": "Turbin Angin Penyebab Bersin Massal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.344783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kloning_makhluk.md",
+      "title": "Duplikasi Dahsyat di Gang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.344783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_klub_debat.md",
+      "title": "Argumen Aroma Amis Amonium Sulfat",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.345717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_kolam_hias.md",
+      "title": "Sudut Senyap Kolam Merenung",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.345717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kolam_renang.md",
+      "title": "Klorinasi Takdir Di Ujung Aspal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.346828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_kolong_tempat_tidur.md",
+      "title": "Geografi Subkasur dan Misteri Stapler Hilang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.346828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_komik_jepang_(manga).md",
+      "title": "Penyelidikan Terakhir di Lorong Lupa Diri",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.347830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kompor.md",
+      "title": "Nyala Api Filosofis di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.347830+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_koper.md",
+      "title": "Misteri Beige di Sudut Ketiadaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.348831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kota_obat.md",
+      "title": "Resep Rahasia Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.349271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kota_pintar_(smart_city).md",
+      "title": "Kegagalan Koneksi di Persimpangan Paling Cerdas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.350050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kotak_kardus.md",
+      "title": "Kisah Kardus yang Menginginkan Lebih dari Sekadar Isi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.350050+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "pojok_terpencil_kota_kotak_pensil.md",
+      "title": "Organisasi Rahasia Alat Tulis Menyerang Fajar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.351052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kristal_salju.md",
+      "title": "Pojok Lupa Daratan Kota Metropolitan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.351052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kuburan_kapal.md",
+      "title": "Balada Kopi Karat dan Simfoni Pipa Tersumbat",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.352083+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_kubus_rubik.md",
+      "title": "Teka Teki Warna Warni Di Ujung Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.352083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_kuda_nil.md",
+      "title": "Seekor Kuda Nil Dan Dilema Zonasi Perkotaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.353085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kue_mochi.md",
+      "title": "Elegi Elastisitas Tepung Ketan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.353085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kunci_inggris.md",
+      "title": "Spekulasi Spektakuler Seputar Sepotong Logam Pembentuk Realitas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.353943+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_kupon_diskon.md",
+      "title": "Epopea Kupon di Tikungan Realitas yang Agak Miring",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.353943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_kupu-kupu.md",
+      "title": "Fenomena Fluturistik di Distrik Z",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.354945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_kursi_beroda.md",
+      "title": "Balada Roda Berbisik dan Es Potong Pendar Sejarah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.354945+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_kursi_goyang.md",
+      "title": "Teori Relativitas Kursi Goyang Urban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.356370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_label_harga.md",
+      "title": "Balada Angka Ganjil di Ujung Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.356370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_labirin.md",
+      "title": "Perjalanan Dinas Menuju Antah Berantah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.357372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_lagu_jadul.md",
+      "title": "Nada Sumbang Di Ujung Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.357372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_lagu_pengantar_tidur.md",
+      "title": "Melodi Penenang Beton Bertulang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.357372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_lampion.md",
+      "title": "Perihal Penerangan Spontan Pojok Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.358757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_lampu_petromax.md",
+      "title": "Saga Minyak Tanah di Persimpangan Mustahil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.358757+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_lampu_sorot.md",
+      "title": "Penyinaran Paling Sia Sia di Distrik Remang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.359759+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_lampu_tidur.md",
+      "title": "Kegelisahan Luminer Pinggiran",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.359759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_latihan_kebugaran.md",
+      "title": "Keringat Di Ujung Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.360817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_layang-layang.md",
+      "title": "Angin Aneh di Atas Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.360817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_layout_dark_mode.md",
+      "title": "Ketika Aspal Lebih Hitam Dari Malam",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.361820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_lebah.md",
+      "title": "Saga Lengket di Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.362675+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_lemari_laci.md",
+      "title": "Klasifikasi Kaus Kaki Kiri di Kuadran Z",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.362675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_lilin_ulang_tahun.md",
+      "title": "Gang Buntu dan Misteri Api Abadi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.363678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_loket.md",
+      "title": "Loket Itu Menjual Harapan Atau Mungkin Hanya Kertas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.364288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_lumpur.md",
+      "title": "Elegi Lumpur di Persimpangan Takdir yang Agak Becek",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.365324+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_mahkota.md",
+      "title": "Menara Keong Emas Di Ujung Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.365324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_mahluk_mitologi.md",
+      "title": "Balada Toples Biskuit di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.366358+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_main_hujan.md",
+      "title": "Genangan Hidrologis Tak Terduga",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.366358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_majalah_fesyen.md",
+      "title": "Manifesto Gaya dari Ujung Aspal Retak",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.367667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_makanan_beku.md",
+      "title": "Riwayat Beku Dari Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.367667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_makanan_impor.md",
+      "title": "Kargo Kadaluarsa dari Finlandia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.368680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_makanan_manis.md",
+      "title": "Manisan Misterius Gang Sempit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.368680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_makanan_mentah.md",
+      "title": "Aroma Keheningan Pagi di Atas Sepiring Asparagus Mentah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.369704+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "pojok_terpencil_kota_manisan.md",
+      "title": "Manisan Kenangan Kemarin Sore",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.369704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_marmer.md",
+      "title": "Departemen Pemeliharaan Martabat Batu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.370739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_masker_wajah.md",
+      "title": "Rahasia Kecantikan Jalan Buntu Utara",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.370739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_mata_kucing.md",
+      "title": "Lampu Jalan Pemasang Sensor Felin",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.371955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_medali.md",
+      "title": "Logika Lembab Pinggiran Aspal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.371955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_medusa.md",
+      "title": "Balada Ular Kepala dan Kaca Mata Las Pak Tejo",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.372958+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "pojok_terpencil_kota_meja_bundar_ksatria.md",
+      "title": "Para Pembela Trotoar Retak",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.372958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_meme_lucu.md",
+      "title": "Fenomena Sudut Kelurahan Yang Viral",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.373957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_menanam_padi.md",
+      "title": "Sawah di Simpang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.373957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_mengukus_(steaming).md",
+      "title": "Riwayat Sangat Singkat Kepulan Aneh di Distrik Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.375084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_mentega.md",
+      "title": "Blok M7 dan Krisis Mentega Labil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.375084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_mercusuar.md",
+      "title": "Balada Lampion Rasa di Persimpangan Takdir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.376031+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_meriam.md",
+      "title": "Moncong Pembawa Ketenangan Birokratis",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.376031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_mesin_diesel.md",
+      "title": "Getaran Ganjil Gudang Reyot",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.377033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_mesin_jet.md",
+      "title": "Dentuman Mesin di Gang Senggol Bahagia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.377033+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_mesin_tik.md",
+      "title": "Ketukan Kosmik di Gang Buntu Nomor Tujuh",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.377033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_mesin_uap.md",
+      "title": "Mesin Penggerak Sudut Mati Kota",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.378434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_meteor_jatuh.md",
+      "title": "Benda Langit dan Nasib Gang Sempit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.378434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_metode_modern_pesugihan_instan.md",
+      "title": "Aplikasi Lancar Rezeki Edisi Gaib",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.379436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_minotaur.md",
+      "title": "Balada Secangkir Teh dan Tanduk yang Resah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.380188+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "pojok_terpencil_kota_minuman_kaleng.md",
+      "title": "Balada Sudut Buntu dan Kaleng Berkarbonasi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.380188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_minyak_goreng.md",
+      "title": "Minyak Keramat Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.381190+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_mixer_kue.md",
+      "title": "Kantor Urusan Konsep Keliru",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.381190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_monopoli.md",
+      "title": "Sengketa Agung Sendok Garpu Plastik",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.381190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_monumen.md",
+      "title": "Kegaduhan Kecil di Sekitar Bongkahan Granit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.382527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_museum.md",
+      "title": "Museum Sudut Sempit Menyimpan Debu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.382527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_nail_art.md",
+      "title": "Kuku Kaki Kiri dan Konspirasi Kutikula",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.382527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_nama_produk.md",
+      "title": "Sabotase Sambal di Sudut Senyap",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.383877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_neanderthal.md",
+      "title": "Manusia Zaman Batu Di Simpang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.383877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_nitrogen_cair.md",
+      "title": "Misteri Embun Beku di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.384879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_nonton_maraton_(binge_watching).md",
+      "title": "Anomali Frekuensi Rendah di Ujung Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.384879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_oksigen.md",
+      "title": "Regulasi Respirasi Residensial Rumit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.386056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_oli_mesin.md",
+      "title": "Misteri Pelumas Permanen Persimpangan Paling Dilupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.386056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_oven_(utk_makanan).md",
+      "title": "Riwayat Hangus Sebelah Kanan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.387058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_pabrik.md",
+      "title": "Balada Baut Longgar dan Kebosanan Kosmik",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.387058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_pameran_budaya.md",
+      "title": "Festival Debu dan Mimpi Retak",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.387058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_panci_presto.md",
+      "title": "Teka-teki Metalik di Lorong Senggol Kiri",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.388439+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_pandangan_alternatif.md",
+      "title": "Lorong Tempat Logika Berlibur",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.388439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_panel_kontrol.md",
+      "title": "Balada Bulu-Bulu Bertuah dan Tuas Takdir Perkotaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.389441+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_papan_tulis.md",
+      "title": "Epifani Kapur di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.389441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_paradoks.md",
+      "title": "Misteri Warung Keseimbangan Absolut yang Relatif Mungil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.390480+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pojok_terpencil_kota_partikel_subatomik.md",
+      "title": "Getaran Ganjil di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.390480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_pasar_malam.md",
+      "title": "Harmoni Ganjil di Bawah Lampu Neon Remang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.391484+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pojok_terpencil_kota_pasar_ternak.md",
+      "title": "Negosiasi Nasib di Ujung Aspal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.391484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_pasir_hisap.md",
+      "title": "Lumpur Absurditas Pinggiran Metropolis",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.392500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_payung.md",
+      "title": "Riwayat Benda Pelindung Basah di Tepian Peradaban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.392500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_pejabat_penting.md",
+      "title": "Ketika Aspal Berhenti dan Birokrasi Mogok",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.393504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_pelet_makanan_ternak.md",
+      "title": "Misteri Pelet Rasa Penasaran",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.394202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Tauge di Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.394202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_pemotong_kuku.md",
+      "title": "Epifani Logam di Ujung Peradaban Aspal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.394202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_penanda_buku.md",
+      "title": "Riwayat Singkat Pembatas Halaman yang Memberontak",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.395488+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_penghapus_karet.md",
+      "title": "Gumaman Getir Gerbang Ganjil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.395488+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_penghapus_papan_tulis.md",
+      "title": "Kegemparan Serat Kapuk di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.396669+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_penimbunan_(hoarding_disorder).md",
+      "title": "Arsip Kekacauan Terencana Milik Bronto",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.396669+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_penjilidan.md",
+      "title": "Manual Melipat Ketiadaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.397671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_penumbuh_rambut.md",
+      "title": "Ramuan Ajaib Sudut Buntu Pak Barjo",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.398037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_penyeberangan_jalan.md",
+      "title": "Persimpangan Kelima dan Misteri Kaos Kaki Ganjil",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.398037+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_pepaya.md",
+      "title": "Gravitasi Ganjil Buah Oranye",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.399038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_pergerakan_saham.md",
+      "title": "Ramalan Kopi Untuk Ekonomi Mikro Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.399038+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_perhiasan_imitasi.md",
+      "title": "Episentrum Kilau Palsu di Pinggiran Nalar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.400229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_permainan_roguelike.md",
+      "title": "Labirin Kaus Kaki Kiri dan Kepastian Kucing",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.400229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_permainan_tebak_kata.md",
+      "title": "Alfabet Memilih Bungkam",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.401232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_persediaan.md",
+      "title": "Entitas Sudut Jalan Paling Tidak Berguna",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.401232+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_piala_kemenangan.md",
+      "title": "Benda Mengkilap di Ujung Gang Tak Berujung",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.402466+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Magenta Memudarkan Materi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.402466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_pintu_keluar.md",
+      "title": "Lorong Tanpa Pulang Nomor Tujuh Setengah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.403468+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_pipa_rokok.md",
+      "title": "Penjuru Paling Ruwet Sedunia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.404469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_piramid.md",
+      "title": "Struktur Segitiga Yang Meresahkan Ketenangan Siang Bolong",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.404469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_plot_twist.md",
+      "title": "Lorong Buntu Beraroma Keju Tua",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.405532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_pohon_sakura.md",
+      "title": "Konspirasi Kelopak di Persimpangan Takdir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.405532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_pompa_vakum.md",
+      "title": "Udara Lelah di Gang Buntu Nomor Tujuh",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.406535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_popcorn.md",
+      "title": "Balada Biji Jagung di Persimpangan Absurditas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.407331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_powerbank.md",
+      "title": "Energi Cadangan Kehidupan Urban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.407331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_prasasti.md",
+      "title": "Kejadian Nihil di Sudut Lembap",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.408315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_printer_dot_matrix.md",
+      "title": "Mesin Cetak Paling Merdu Sedunia",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.408315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_prosotan.md",
+      "title": "Misteri Karat di Simpang Tak Bernama",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.409535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_proyektor_presentasi.md",
+      "title": "Iluminasi Absurditas Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.409535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_pulau_terpencil.md",
+      "title": "Kesalahan Geografis Paling Ambisius di Sudut Kota",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.410537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_pusat_oleh-oleh_khas.md",
+      "title": "Gudang Cenderamata Pemakan Waktu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.410537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_raja_midas.md",
+      "title": "Kilau Debu di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.411433+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_rak_buku.md",
+      "title": "Anomali Administratif Rak Kayu Lapis",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.411433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_ramalan_bintang.md",
+      "title": "Astrologi Aspal Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.412435+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_rapat_rutin.md",
+      "title": "Musyawarah Agung Tutup Sampah yang Hilang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.412435+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_rautan_pensil.md",
+      "title": "Perkara Runcing di Lorong Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.412435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Gang Buntu Asa Palsu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.413790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_rice_cooker.md",
+      "title": "Agenda Rahasia Penanak Nasi Jalan Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.413790+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pojok_terpencil_kota_roda_keberuntungan.md",
+      "title": "Peruntungan di Persimpangan Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.414793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_roller_coaster.md",
+      "title": "Lintasan Logika yang Melingkar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.415525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_rolling_pin_kayu.md",
+      "title": "Pusaran Takdir Penggiling Adonan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.415525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_ruang_guru.md",
+      "title": "Drama Pasti Berlalu Tapi Formulir Tetap Abadi",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.416528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_ruang_istirahat.md",
+      "title": "Mesin Kopi Penyebab Kesendirian",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.416528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_rumah_kaca.md",
+      "title": "Potret Flora Fatal di Sudut Semesta Urban",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.416528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_rumput.md",
+      "title": "Elegi Sepetak Hijau di Tengah Kepungan Beton",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.418024+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pojok_terpencil_kota_sabuk_pengaman.md",
+      "title": "Petualangan Memakai Pengikat di Zona Entah Berantah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.418024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_sabun_cuci_tangan.md",
+      "title": "Kebersihan Bukan Urusan Sepele Rupanya",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.419026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_salon_kecantikan.md",
+      "title": "Kilauan yang Diragukan di Persimpangan Aneh",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.419529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_saluran_got.md",
+      "title": "Episentrum Aroma dan Epifani Selokan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.419529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_santan_kelapa.md",
+      "title": "Saga Cairan Putih di Persimpangan Takdir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.419529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_saripati.md",
+      "title": "Gang Buntu Menuju Esensi Entah Apa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.419529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_script_otomatis.md",
+      "title": "Proklamasi Nomor Antrean Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.421029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_seafood.md",
+      "title": "Hidangan Laut Dari Sudut yang Salah Arah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.421029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Terusan Menuju Entah Apa",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.422486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_sebatang_bambu.md",
+      "title": "Anomali Vegetasi Urban Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.422486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_sekolah_hewan_peliharaan.md",
+      "title": "Manual Pelatihan Hewan yang Sebaiknya Dibakar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.423750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_seledri.md",
+      "title": "Enigma Sayuran di Persimpangan Ketidakpedulian",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.423750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_semir_sepatu.md",
+      "title": "Kilau Absurditas di Persimpangan Nyaris Tak Ada",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.424753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Lorong Dimana Sendok Menyerah Pada Kehidupan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.424753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_serat_optik.md",
+      "title": "Misteri Optik di Gang Senggol",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.424753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_serbet_meja.md",
+      "title": "Konspirasi Noda Kopi di Atas Kain Polos",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.426136+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_serbuk_gergaji.md",
+      "title": "Serbuk Gergaji Menggugat Realitas di Distrik 13 Setengah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.426136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_seruling.md",
+      "title": "Nada Aneh di Balik Tumpukan Kardus Bekas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.427138+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "pojok_terpencil_kota_servis_online_berbayar.md",
+      "title": "Gang Buntu Mengelola Sendiri",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.427662+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_shower_gel.md",
+      "title": "Sabun Cair Penyelamat Peradaban Gang Sempit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.427662+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Spatula Suci Di Distrik Tiga Belas Setengah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.428664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_sinar_matahari.md",
+      "title": "Birokrasi Butuh Kacamata Hitam",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.428664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_singgasana.md",
+      "title": "Tahta Takhta di Ujung Peta",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.429560+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_sisa_makanan.md",
+      "title": "Di Sudut Realitas yang Agak Lengket",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.429560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_sistem_gacha.md",
+      "title": "Nasib Diundi Di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.429560+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_sistem_operasi_komputer.md",
+      "title": "Kode Kesalahan di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.430877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_sistem_penanggalan.md",
+      "title": "Kalender Kucing Melintas dan Hari-Hari yang Tersesat",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.430877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_skuter.md",
+      "title": "Tempat Parkir Skuter Paling Tidak Direkomendasikan Semesta",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.432186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_slow_cooking.md",
+      "title": "Aroma Aneh di Gang Buntu Lima Belas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.432186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_sop_ayam.md",
+      "title": "Hikayat Kaldu Penjaga Sudut Terlupakan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.433188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_sop_buntut.md",
+      "title": "Petualangan Gastronomis Menuju Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.433700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_spesimen_yang_diawetkan.md",
+      "title": "Saga Stoples Retak dan Nasib Seekor Lalat Buah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.433700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_spons_cuci_piring.md",
+      "title": "Ramalan Lembab dari Wastafel",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.434702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Penjepit Kertas Berkarat",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.434702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_stasiun_kereta_api.md",
+      "title": "Peron Penantian Abadi Stasiun Entah Berantah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.434702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_stempel.md",
+      "title": "Nasib Terstempel di Antah Berantah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.436063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_stiker_anak-anak.md",
+      "title": "Epik Perebutan Stiker Kucing Berkilau",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.436063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_stop_kontak_listrik.md",
+      "title": "Energi Terbuang Di Ujung Peradaban Lokal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.437066+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_suara_pengumuman.md",
+      "title": "Episentrum Kebisingan Minoritas",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.437066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_sumur_tua.md",
+      "title": "Gravitasi Lokal Yang Agak Miring",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.438433+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_superfood.md",
+      "title": "Nutrisi Kolosal dari Celah Trotoar",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.438433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_surat_jalan_logistik.md",
+      "title": "Ekspedisi Kertas ke Celah Realita Tujuh Belas Setengah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.438433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_sushi_sashimi.md",
+      "title": "Sepotong Salmon Mengambang di Atas Logika",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.439433+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "pojok_terpencil_kota_taksi.md",
+      "title": "Tarif Tetap Menuju Ketidakpastian Geografis",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.439433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_tali_jemuran.md",
+      "title": "Balada Benang Kusut Ujung Gang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.440813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_tali_rafia.md",
+      "title": "Gulungan Ungu Di Ujung Peradaban Kota",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.440813+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_tali_tambang.md",
+      "title": "Balada Tali Gantung di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.440813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_tali_untuk_loncat_tali.md",
+      "title": "Balada Tali dan Formulir yang Hilang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.442219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_taman_bermain.md",
+      "title": "Teori Gravitasi Spesifik Taman Bermain Pak Sobirin",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.442219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_taman_kota.md",
+      "title": "Menunggu Tupai Berpindah di Persimpangan Antah Berantah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.443222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_tanda_seru.md",
+      "title": "Manifestasi Pungtuasi Publik",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.443222+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_tanda_tanya.md",
+      "title": "Simfoni Besi Tua di Ujung Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.444235+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pojok_terpencil_kota_tanduk_rusa.md",
+      "title": "Perihal Tanduk dan Prosedur yang Melenceng",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.444235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_tanggal_merah_di_kalender.md",
+      "title": "Almanak Aneh di Ujung Peradaban Aspal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.445725+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_taplak_meja.md",
+      "title": "Sudut Yang Seharusnya Tidak Ada",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.446731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_teknik_sampling.md",
+      "title": "Inspeksi Mendadak Di Kelurahan Lupa Ingatan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.446731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_telepon_umum_jadul.md",
+      "title": "Komunikasi Kosmik Dari Bilik Karatan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.447731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_teleskop.md",
+      "title": "Instrumen Pengintai Keajaiban Lokal",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.447731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_telur_(hasil_unggas_piaraan).md",
+      "title": "Omelet Konspirasi Lorong Sempit",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:39.449211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_tenaga_surya.md",
+      "title": "Area Abuabu Absurditas Energi Surya",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.449211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_tepung_tapioka.md",
+      "title": "Debu Putih Di Ambang Kewarasan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.450212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_tepung_terigu.md",
+      "title": "Manual Pengoperasian Karung Terakhir",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.450212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_termometer.md",
+      "title": "Derajat Celcius Yang Keras Kepala",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.450212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_termos.md",
+      "title": "Episentrum Kehangatan yang Meragukan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.451639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_terumbu_karang.md",
+      "title": "Fenomena Fauna Fauna Lorong Belakang",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.451639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_tiket_konser.md",
+      "title": "Tiket Menuju Entah Berantah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.452642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_timbangan_badan.md",
+      "title": "Neraca Nasib di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.452642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_topi_timah.md",
+      "title": "Balada Frekuensi Gang Senggol Bacok",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.452642+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "pojok_terpencil_kota_tornado.md",
+      "title": "Memoar Angin Puyuh di Gang Buntu Sebelah Kanan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.454126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_travel_murah.md",
+      "title": "Rahasia Tiket Bus ke Entah Berantah",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.454126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_tupai.md",
+      "title": "Konspirasi Kacang di Sudut Kusam",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.455130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_tutup_botol.md",
+      "title": "Misteri Logam Bundar di Distrik Lupa Nama",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.455130+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pojok_terpencil_kota_uang_mainan.md",
+      "title": "Transaksi Fiktif di Gang Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.456298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_ubin_lantai.md",
+      "title": "Manifesto Keramik di Sudut Ketiadaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.456298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_ukuran_spasi.md",
+      "title": "Zona Spasi Nol Koma Tujuh",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.457298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_ulat_bulu.md",
+      "title": "Episode Gatal Terakhir di Distrik Ambigu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.457298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pojok_terpencil_kota_video_VHS.md",
+      "title": "Kaset Keramat Kelurahan Kencana",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.458359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_visual_novel.md",
+      "title": "Manual Interaktif Sudut Jalan Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.458359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_voucher_belanja.md",
+      "title": "Kupon Penyelamat Eksistensi Kelabu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.458359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_wajan_penggorengan.md",
+      "title": "Prosedur Standar Penggorengan Perkotaan",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.459805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_waterpark.md",
+      "title": "Paradoks Perosotan Pak Bronto",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.459805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pojok_terpencil_kota_writer_s_block.md",
+      "title": "Mesin Ketik Bernama Margaret",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.459805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pojok_terpencil_kota_zat_besi.md",
+      "title": "Magnetisme Aneh di Persimpangan Buntu",
+      "path": "gemini/benda/138 Pojok Terpencil/pojok_terpencil_kota_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:39.460807+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 436,
+  "readingTimeMinutes": 2454,
+  "totalFileCount": 436,
+  "totalReadingTimeMinutes": 2454,
+  "lastUpdated": "2025-05-09T03:33:43.260329+00:00"
+}

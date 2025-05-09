@@ -1,0 +1,2868 @@
+{
+  "name": "039 Cosplay",
+  "path": "gemini/benda/039 Cosplay",
+  "files": [
+    {
+      "name": "cosplay_CSS_di_html.md",
+      "title": "Petaka Penataan Gaya Kostumik",
+      "path": "gemini/benda/039 Cosplay/cosplay_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.644868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_DLC_(Downloadable_Content).md",
+      "title": "Tambalan Kostum Berujung Kekacauan Akuntansi",
+      "path": "gemini/benda/039 Cosplay/cosplay_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.645981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_Highlighter_warna-warni.md",
+      "title": "Spektrum Spektakuler Stabilo di Stan Senja",
+      "path": "gemini/benda/039 Cosplay/cosplay_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.646505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_Mesin_Babbage.md",
+      "title": "Pesta Roda Gigi Berpakaian Rumit",
+      "path": "gemini/benda/039 Cosplay/cosplay_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.646505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_TV_hitam_putih.md",
+      "title": "Konvensi Kelabu Sang Kolektor Spektrum",
+      "path": "gemini/benda/039 Cosplay/cosplay_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.647640+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_abakus_sempoa.md",
+      "title": "Hitungan Mundur Menuju Panggung Aneh",
+      "path": "gemini/benda/039 Cosplay/cosplay_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.647840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_acara_17_agustusan.md",
+      "title": "Invasi Kostum Di Hari Kemerdekaan",
+      "path": "gemini/benda/039 Cosplay/cosplay_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.647840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_acara_tv_jadul.md",
+      "title": "Kostum Kentang Kosmik Kembali Beraksi",
+      "path": "gemini/benda/039 Cosplay/cosplay_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.649083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_agenda_kerja.md",
+      "title": "Rapat Strategis Dengan Pelindung Bahu",
+      "path": "gemini/benda/039 Cosplay/cosplay_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.649083+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_air_kelapa.md",
+      "title": "Perkara Serabut dan Kesatria Baja Ringan",
+      "path": "gemini/benda/039 Cosplay/cosplay_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.650085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_alat_dapur.md",
+      "title": "Ketika Wajan Menjadi Baju Zirah",
+      "path": "gemini/benda/039 Cosplay/cosplay_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.650534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_alat_kantor.md",
+      "title": "Jepretan Takdir di Departemen Pembukuan",
+      "path": "gemini/benda/039 Cosplay/cosplay_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.650534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_alat_medis.md",
+      "title": "Kostum Kardiologi Kosmik Kelurahan",
+      "path": "gemini/benda/039 Cosplay/cosplay_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.651536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_alat_olahraga.md",
+      "title": "Kostum Kencang Otot Kendor",
+      "path": "gemini/benda/039 Cosplay/cosplay_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.651536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_alat_pembuka_kaleng.md",
+      "title": "Legenda Pembuka Tuna Berjubah",
+      "path": "gemini/benda/039 Cosplay/cosplay_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.651536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_alat_peraga.md",
+      "title": "Regulasi Rekwista Ruwet Rupawan",
+      "path": "gemini/benda/039 Cosplay/cosplay_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.652537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_alat_rumah_tangga.md",
+      "title": "Perlombaan Peralatan Peradaban",
+      "path": "gemini/benda/039 Cosplay/cosplay_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.653772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_alat_sekolah.md",
+      "title": "HariKetikaPenggarisMenjadiPedangKehormatan",
+      "path": "gemini/benda/039 Cosplay/cosplay_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.653772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_aliran_minimalis.md",
+      "title": "Pahlawan Kardus dan Kesederhanaan Absolut",
+      "path": "gemini/benda/039 Cosplay/cosplay_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.654783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_amuba.md",
+      "title": "Mahakarya Bersel Tunggal di Panggung Gemerlap",
+      "path": "gemini/benda/039 Cosplay/cosplay_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.654783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_anak_magang.md",
+      "title": "Seragam Alternatif di Departemen Ketidakjelasan",
+      "path": "gemini/benda/039 Cosplay/cosplay_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.654783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_angin_sepoi-sepoi.md",
+      "title": "Strategi Aerodinamis Pakaian Aneh",
+      "path": "gemini/benda/039 Cosplay/cosplay_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.656191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_angka_keberuntungan.md",
+      "title": "Konvensi Angka Ganjil",
+      "path": "gemini/benda/039 Cosplay/cosplay_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.656191+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cosplay_angka_sial.md",
+      "title": "Angka Empat Belas Kurang Satu",
+      "path": "gemini/benda/039 Cosplay/cosplay_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.657254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_animatronik.md",
+      "title": "Logam Dingin dan Benang Warna Warni",
+      "path": "gemini/benda/039 Cosplay/cosplay_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.658418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_antrian_panjang.md",
+      "title": "Antrean Apresiasi Alat Dapur Absurd",
+      "path": "gemini/benda/039 Cosplay/cosplay_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.659427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_aromaterapi.md",
+      "title": "Aroma Kepahlawanan yang Sedikit Menyengat",
+      "path": "gemini/benda/039 Cosplay/cosplay_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.659427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_asap_tebal.md",
+      "title": "Pahlawan Bertopeng di Lautan Kabut Buatan",
+      "path": "gemini/benda/039 Cosplay/cosplay_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.660430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_asinan_acar.md",
+      "title": "Konvensi Kol dan Ksatria Kardus",
+      "path": "gemini/benda/039 Cosplay/cosplay_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.660430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_aspirin.md",
+      "title": "Regulasi Sakit Kepala dan Representasi Formulir",
+      "path": "gemini/benda/039 Cosplay/cosplay_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.661541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_atap_genteng.md",
+      "title": "Balada Pria Berkeramik di Ketinggian",
+      "path": "gemini/benda/039 Cosplay/cosplay_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.662543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_babi_hutan.md",
+      "title": "Perhelatan Epik Kostum dan Seekor Babi Hutan Tersesat",
+      "path": "gemini/benda/039 Cosplay/cosplay_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.662543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_baca_pidato.md",
+      "title": "Panggung Para Kesatria Berkabel Kusut",
+      "path": "gemini/benda/039 Cosplay/cosplay_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.663504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_bahasa_buatan.md",
+      "title": "Riwayat Aneh Kostum dan Konjungsi Kaku",
+      "path": "gemini/benda/039 Cosplay/cosplay_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.664032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bahasa_hewan.md",
+      "title": "Konspirasi Kucing dan Manual Rakitan yang Hilang",
+      "path": "gemini/benda/039 Cosplay/cosplay_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.664032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_baju_selam.md",
+      "title": "Ekspedisi Kedalaman Aula Gemilang",
+      "path": "gemini/benda/039 Cosplay/cosplay_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.664032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_baking_soda.md",
+      "title": "Insiden Soda Kue di Pesta Topeng Aneh",
+      "path": "gemini/benda/039 Cosplay/cosplay_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.665437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_balai_kota.md",
+      "title": "Kekacauan Serat Sintetis di Pusat Pemerintahan",
+      "path": "gemini/benda/039 Cosplay/cosplay_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.665437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_balapan_karung.md",
+      "title": "Pergulatan Serat Goni di Arena Fantasi",
+      "path": "gemini/benda/039 Cosplay/cosplay_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.666739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_balon_udara_mainan.md",
+      "title": "Konvensi Kostum Ketinggian Minimal",
+      "path": "gemini/benda/039 Cosplay/cosplay_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.666739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_banana_split.md",
+      "title": "Konvensi Pisang Terbelah dan Konspirasi Krim Kocok",
+      "path": "gemini/benda/039 Cosplay/cosplay_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.667740+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_bandara.md",
+      "title": "Terminal Antah Berantah Cosplay",
+      "path": "gemini/benda/039 Cosplay/cosplay_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.668208+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_bangku_sekolah.md",
+      "title": "Legenda Kardus dan Kursi Keramat",
+      "path": "gemini/benda/039 Cosplay/cosplay_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.668208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bantal_leher.md",
+      "title": "Ketika Bantal Leher Memutuskan Jadi Pusat Perhatian",
+      "path": "gemini/benda/039 Cosplay/cosplay_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.669210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_barang_KW_imitasi.md",
+      "title": "Kostum Kesatria Kertas Krep",
+      "path": "gemini/benda/039 Cosplay/cosplay_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.669210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_barang_dari_kayu.md",
+      "title": "Ksatria Serat Kasar",
+      "path": "gemini/benda/039 Cosplay/cosplay_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.669210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_barang_sekali_pakai.md",
+      "title": "Pesta Para Pahlawan Plastik",
+      "path": "gemini/benda/039 Cosplay/cosplay_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.670525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_batu_permata.md",
+      "title": "Kegemparan Kristal Kostum Karnaval",
+      "path": "gemini/benda/039 Cosplay/cosplay_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.670525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_batu_sungai.md",
+      "title": "Festival Kostum Mineralogi Amatir",
+      "path": "gemini/benda/039 Cosplay/cosplay_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.670525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_bayam.md",
+      "title": "Bayam Bukan Sekedar Sayuran",
+      "path": "gemini/benda/039 Cosplay/cosplay_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.672002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_belajar_sistem_flashcard.md",
+      "title": "Strategi Kartu Kostum Kognitif",
+      "path": "gemini/benda/039 Cosplay/cosplay_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.672002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bengkel_servis_perbaikan.md",
+      "title": "Servis Darurat Kostum Skala Bencana",
+      "path": "gemini/benda/039 Cosplay/cosplay_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.673070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_benih.md",
+      "title": "Gatal Hijau di Parade Plastik",
+      "path": "gemini/benda/039 Cosplay/cosplay_benih.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.673070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_berburu.md",
+      "title": "Rimba Raya Salah Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.674167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bilangan_tak_berhingga.md",
+      "title": "Festival Kuantitas Kostum Katedral",
+      "path": "gemini/benda/039 Cosplay/cosplay_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.675171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bintang_laut.md",
+      "title": "Makhluk Laut Merangkak Di Darat Bukan Masalah Utama",
+      "path": "gemini/benda/039 Cosplay/cosplay_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.675171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_bis_kota.md",
+      "title": "Odisey Plastik di Rute Lima Belas",
+      "path": "gemini/benda/039 Cosplay/cosplay_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.675171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_blender_dapur.md",
+      "title": "Debat Blender Di Bawah Lampu Neon",
+      "path": "gemini/benda/039 Cosplay/cosplay_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.676479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bola_kristal.md",
+      "title": "Kilau Palsu Orb Nubuat Karanganyar",
+      "path": "gemini/benda/039 Cosplay/cosplay_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.676479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bonsai.md",
+      "title": "Pohon Berbaju Zirah di Ruang Tamu",
+      "path": "gemini/benda/039 Cosplay/cosplay_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.677440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_bor_tanah.md",
+      "title": "Geologi Gaun Pesta",
+      "path": "gemini/benda/039 Cosplay/cosplay_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.677440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_botol_susu_bayi.md",
+      "title": "Ksatria Baja Putih dan Misteri Botol Susu",
+      "path": "gemini/benda/039 Cosplay/cosplay_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.678442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_brownies_coklat.md",
+      "title": "Balada Baju Zirah Beraroma Coklat",
+      "path": "gemini/benda/039 Cosplay/cosplay_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.678442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_buah_apukat.md",
+      "title": "Perang Dingin Berdaging Hijau",
+      "path": "gemini/benda/039 Cosplay/cosplay_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.678442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bubur_(konteks__makanan).md",
+      "title": "Petualangan Pagi Sang Ksatria Aluminium Foil",
+      "path": "gemini/benda/039 Cosplay/cosplay_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.679920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_buket_bunga.md",
+      "title": "Petaka Floral di Bursa Jodoh Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.679920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_buku_bergambar.md",
+      "title": "Pustakawan Berkostum Manual Mesin Cuci",
+      "path": "gemini/benda/039 Cosplay/cosplay_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.679920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_buku_mewarnai.md",
+      "title": "Riwayat Rumit Jubah Jingga",
+      "path": "gemini/benda/039 Cosplay/cosplay_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.681346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kostum Aneh dan Konjugasi Kacau",
+      "path": "gemini/benda/039 Cosplay/cosplay_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.681346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_buku_tahunan.md",
+      "title": "Almanak Kegemilangan Sintetis",
+      "path": "gemini/benda/039 Cosplay/cosplay_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.682329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_buku_teka-teki_silang.md",
+      "title": "Persimpangan Antara Serat Sintetis dan Kotak Hitam Putih",
+      "path": "gemini/benda/039 Cosplay/cosplay_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.682329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_buku_tulis.md",
+      "title": "Balada Buku Tulis Bergaris dan Pahlawan Selotip",
+      "path": "gemini/benda/039 Cosplay/cosplay_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.683331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bunga_bangkai.md",
+      "title": "Aroma Keberhasilan Kostum Amorphophallus",
+      "path": "gemini/benda/039 Cosplay/cosplay_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.683331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_bunga_matahari.md",
+      "title": "Tragedi Kelopak Raksasa di Pameran Pertanian",
+      "path": "gemini/benda/039 Cosplay/cosplay_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.684166+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_bungkus_dari_daun_pisang.md",
+      "title": "Kemelut Serat Alami Pada Zirah Antargenerasi",
+      "path": "gemini/benda/039 Cosplay/cosplay_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.684166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_burung_dodo.md",
+      "title": "Perkara Bulu dan Keresahan Perut Laut",
+      "path": "gemini/benda/039 Cosplay/cosplay_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.684166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_cacing_tanah.md",
+      "title": "Elegi Cokelat Lembap Sang Annelida",
+      "path": "gemini/benda/039 Cosplay/cosplay_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.685350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_cahaya_bulan.md",
+      "title": "Fenomena Ganjil Kostum di Bawah Sorotan Bulan Palsu",
+      "path": "gemini/benda/039 Cosplay/cosplay_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.685350+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_capybara.md",
+      "title": "Drama Binatang Pengerat Berbaju Zirah",
+      "path": "gemini/benda/039 Cosplay/cosplay_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.686895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_cara_baru_pengawetan_makanan.md",
+      "title": "Saga Bekal Awet Berkat Jubah Aneh",
+      "path": "gemini/benda/039 Cosplay/cosplay_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.686895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_cat_air.md",
+      "title": "Lukisan Yang Bergerak Sendiri",
+      "path": "gemini/benda/039 Cosplay/cosplay_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.687914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_celengan.md",
+      "title": "Kreasi Kostum Keramik Kiamat",
+      "path": "gemini/benda/039 Cosplay/cosplay_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.687914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_centaur.md",
+      "title": "Empat Kaki Tambahan yang Merepotkan",
+      "path": "gemini/benda/039 Cosplay/cosplay_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.688939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_cerita_versi_revisionis.md",
+      "title": "Perang Kancing Zaman Pencerahan",
+      "path": "gemini/benda/039 Cosplay/cosplay_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.688939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_cheat_game.md",
+      "title": "Titah Tak Terlihat di Persimpangan Pasar Pagi",
+      "path": "gemini/benda/039 Cosplay/cosplay_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.688939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_cryptozoology.md",
+      "title": "Jahitan Siluman Gunung Ambigu",
+      "path": "gemini/benda/039 Cosplay/cosplay_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.692260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_cumi-cumi.md",
+      "title": "Tentakel Tekstil Tragedi Tahunan",
+      "path": "gemini/benda/039 Cosplay/cosplay_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.692260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_dadu.md",
+      "title": "Gulungan Takdir di Balik Kostum Naga",
+      "path": "gemini/benda/039 Cosplay/cosplay_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.693264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_daerah_kutub.md",
+      "title": "Pinguin Juga Butuh Hiburan Superhero",
+      "path": "gemini/benda/039 Cosplay/cosplay_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.694264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_dasar_palung_mariana.md",
+      "title": "Kejuaraan Busana Bawah Laut yang Tidak Direncanakan",
+      "path": "gemini/benda/039 Cosplay/cosplay_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.704527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_dendeng.md",
+      "title": "Kiamat Kecil di Balik Topeng Plastik",
+      "path": "gemini/benda/039 Cosplay/cosplay_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.705812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_diet_keto.md",
+      "title": "Strategi Perang Lemak Melawan Kapas",
+      "path": "gemini/benda/039 Cosplay/cosplay_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.705812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_diet_paleo.md",
+      "title": "Santapan Zaman Batu Bertemu Spandeks Antarplanet",
+      "path": "gemini/benda/039 Cosplay/cosplay_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.706824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_dispenser.md",
+      "title": "Ksatria Galon Melawan Konspirasi Aqua",
+      "path": "gemini/benda/039 Cosplay/cosplay_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.707832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_dodecahedron.md",
+      "title": "Geometri Ganjil dan Gairah Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.707832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_dramatic_entrance.md",
+      "title": "Operasi Orbit Orbital Oranye",
+      "path": "gemini/benda/039 Cosplay/cosplay_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.708859+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_dramatic_exit.md",
+      "title": "Manuver Terakhir Sang Pejuang Kain Perca",
+      "path": "gemini/benda/039 Cosplay/cosplay_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.709950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_dungeon_gelap.md",
+      "title": "Pesta Kostum Bawah Tanah Paling Suram",
+      "path": "gemini/benda/039 Cosplay/cosplay_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.716900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_durian.md",
+      "title": "Riwayat Aroma dan Armor di Aula Serbaguna",
+      "path": "gemini/benda/039 Cosplay/cosplay_durian.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.717981+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kontes Kostum Kosmik Klaten",
+      "path": "gemini/benda/039 Cosplay/cosplay_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.719141+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_efek_placebo.md",
+      "title": "Satria Styrofoam dan Penyihir Sugesti",
+      "path": "gemini/benda/039 Cosplay/cosplay_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.726448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_ekspresi_wajah.md",
+      "title": "Ekspresi Epik di Arena Antah Berantah",
+      "path": "gemini/benda/039 Cosplay/cosplay_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.728685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_emoji_dan_atau_emoticon.md",
+      "title": "Manual Manifestasi Mimikri",
+      "path": "gemini/benda/039 Cosplay/cosplay_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.728685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_ending_alternatif.md",
+      "title": "Kegemparan Seragam Intergalaktik Salah Ukuran",
+      "path": "gemini/benda/039 Cosplay/cosplay_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.729687+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_flash_disk.md",
+      "title": "Insiden Penyimpanan Data Pahlawan Imitasi",
+      "path": "gemini/benda/039 Cosplay/cosplay_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.729687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_font_pairing.md",
+      "title": "Huruf Mengubah Kostum Segalanya",
+      "path": "gemini/benda/039 Cosplay/cosplay_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.731845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_food_court.md",
+      "title": "Serat Optik dan Saus Barbekyu",
+      "path": "gemini/benda/039 Cosplay/cosplay_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.733065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_fotokopi.md",
+      "title": "Mesin Salinan Jiwa Kostum Kapten Kertas",
+      "path": "gemini/benda/039 Cosplay/cosplay_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.733065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_gado-gado.md",
+      "title": "Anomali Kostum Sayur Mayur",
+      "path": "gemini/benda/039 Cosplay/cosplay_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.734068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_game_RPG.md",
+      "title": "Kostum Itu Rupanya Agak Gatal",
+      "path": "gemini/benda/039 Cosplay/cosplay_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.735071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_game_bajakan.md",
+      "title": "Perkara Laminasi Dan Lisensi Lunak",
+      "path": "gemini/benda/039 Cosplay/cosplay_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.736072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_game_open_world.md",
+      "title": "Petualangan Epik Kantung Kanguru Kosong",
+      "path": "gemini/benda/039 Cosplay/cosplay_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.736072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_ganggang.md",
+      "title": "Prahara Lendir Hijau Merusak Pesta Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.737073+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_gantungan_baju.md",
+      "title": "Artefak Penyangga Kostum yang Hilang",
+      "path": "gemini/benda/039 Cosplay/cosplay_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.746321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_garansi.md",
+      "title": "Perlindungan Pahlawan Dari Kerusakan Kain Sintetis",
+      "path": "gemini/benda/039 Cosplay/cosplay_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.747326+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_gaya_dramatis.md",
+      "title": "Pedang Kertas dan Takdir Pilu",
+      "path": "gemini/benda/039 Cosplay/cosplay_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.748327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_gayung_air.md",
+      "title": "Konvensi Kostum dan Konspirasi Kamar Mandi",
+      "path": "gemini/benda/039 Cosplay/cosplay_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.748327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_genangan.md",
+      "title": "Pergelaran Busana Anti Banjir Dadakan",
+      "path": "gemini/benda/039 Cosplay/cosplay_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.750062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_gergaji.md",
+      "title": "Pertarungan Properti di Pameran Fantasi Tahunan",
+      "path": "gemini/benda/039 Cosplay/cosplay_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.765556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_gorong-gorong_kota.md",
+      "title": "Konferensi Kostum Kanal Kota",
+      "path": "gemini/benda/039 Cosplay/cosplay_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.767626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_grafika_komputer.md",
+      "title": "Kostum Realitas Bengkok",
+      "path": "gemini/benda/039 Cosplay/cosplay_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.768652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_gramafon.md",
+      "title": "Piringan Hitam Berputar Salah Arah",
+      "path": "gemini/benda/039 Cosplay/cosplay_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.770929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_green_energy.md",
+      "title": "Konvensi Kostum Tenaga Kubis",
+      "path": "gemini/benda/039 Cosplay/cosplay_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.771982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_gula_pasir.md",
+      "title": "Manisnya Malapetaka Kristal",
+      "path": "gemini/benda/039 Cosplay/cosplay_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.771982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_gulai_kambing.md",
+      "title": "Balada Kambing Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.771982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_gurita.md",
+      "title": "Kostum Delapan Lengan dan Kebingungan Identitas",
+      "path": "gemini/benda/039 Cosplay/cosplay_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.774528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_hadiah_promo.md",
+      "title": "Anomali Kaus Kaki Kiri Berang-Berang",
+      "path": "gemini/benda/039 Cosplay/cosplay_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.775570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_halloween.md",
+      "title": "Malam Para Peniru Seragam Tak Dikenal",
+      "path": "gemini/benda/039 Cosplay/cosplay_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.776605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_happily_ever_after.md",
+      "title": "Balada Kardus Ksatria dan Semangkuk Kebahagiaan",
+      "path": "gemini/benda/039 Cosplay/cosplay_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.776605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_hiasan_dinding.md",
+      "title": "Konvensi Kostum Konstelasi Kertas Kado",
+      "path": "gemini/benda/039 Cosplay/cosplay_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.787026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_hidroponik.md",
+      "title": "Selada Cahaya Utara Penentu Takdir",
+      "path": "gemini/benda/039 Cosplay/cosplay_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.788188+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_hompimpa.md",
+      "title": "Keputusan Kostum Tertinggi Alaihom",
+      "path": "gemini/benda/039 Cosplay/cosplay_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.789208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_igloo.md",
+      "title": "Proyek Dingin Kepala Panas",
+      "path": "gemini/benda/039 Cosplay/cosplay_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.789208+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_ikan_bandeng.md",
+      "title": "Skala Epik Kostum Sisik Perak",
+      "path": "gemini/benda/039 Cosplay/cosplay_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.790229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_ikan_kepala.md",
+      "title": "Makhluk Bersisik di Pesta Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.790229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_ikan_sidat.md",
+      "title": "Kegemparan Gliter dan Lendir",
+      "path": "gemini/benda/039 Cosplay/cosplay_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.791313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_ilalang_(alang-alang).md",
+      "title": "Epik Serat Sintetis Sang Ksatria Akuntan",
+      "path": "gemini/benda/039 Cosplay/cosplay_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.791313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_info_genetik_DNA.md",
+      "title": "Fenomena Serat Sintetis Super Akurat",
+      "path": "gemini/benda/039 Cosplay/cosplay_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.792528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_interpretive_dance.md",
+      "title": "Simfoni Engsel dan Air Mata Palsu",
+      "path": "gemini/benda/039 Cosplay/cosplay_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.792528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Konvensi Kostum Kantor Kelurahan Kacau",
+      "path": "gemini/benda/039 Cosplay/cosplay_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.793530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_irigasi.md",
+      "title": "Saluran Air Berbalut Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.793530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jadwal_mendadak.md",
+      "title": "Kepanikan Kostum Birokrat Bjørn",
+      "path": "gemini/benda/039 Cosplay/cosplay_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.793530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_jagung.md",
+      "title": "Petaka Kernel Emas di Panggung Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.794955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jahe.md",
+      "title": "Insiden Akar Berapi di Festival Kostum Fantastis",
+      "path": "gemini/benda/039 Cosplay/cosplay_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.794955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jajanan_pasar.md",
+      "title": "Kisah Klepon dan Pedang Plastik",
+      "path": "gemini/benda/039 Cosplay/cosplay_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.795958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jaket.md",
+      "title": "Tentang Konvensi dan Kegagalan Termodinamika Jaket",
+      "path": "gemini/benda/039 Cosplay/cosplay_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.796408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jaket_hujan.md",
+      "title": "Balada Basah Sang Penjaga Kekeringan",
+      "path": "gemini/benda/039 Cosplay/cosplay_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.796408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_jam_pasir.md",
+      "title": "Sandiwara Serat Sintetis dan Pasir Penghitung",
+      "path": "gemini/benda/039 Cosplay/cosplay_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.797411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jam_saku.md",
+      "title": "Arloji Antik dan Ambisi Angan-Angan",
+      "path": "gemini/benda/039 Cosplay/cosplay_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.797411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_jamu_tradisional.md",
+      "title": "Fenomena Filamen Fantastis Festival Fesyen",
+      "path": "gemini/benda/039 Cosplay/cosplay_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.798558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jamur.md",
+      "title": "Prahara Tudung Merah Berbintik",
+      "path": "gemini/benda/039 Cosplay/cosplay_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.798558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_jamur_truffle.md",
+      "title": "Aroma Aneh Kostum Ksatria Jamur",
+      "path": "gemini/benda/039 Cosplay/cosplay_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.799577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jaring_laba-laba.md",
+      "title": "Kostum Kusut dan Kekacauan Berlendir",
+      "path": "gemini/benda/039 Cosplay/cosplay_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.800594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jaring_nelayan.md",
+      "title": "Jaring Takdir Sang Raja Duyung Lokal",
+      "path": "gemini/benda/039 Cosplay/cosplay_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.801142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_jaringan_server.md",
+      "title": "Kostum Kiamat Konektivitas",
+      "path": "gemini/benda/039 Cosplay/cosplay_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.801142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jebakan_perangkap.md",
+      "title": "Kostum Kebesaran Jiwa Raga",
+      "path": "gemini/benda/039 Cosplay/cosplay_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.802145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jembatan_gantung.md",
+      "title": "Kompetisi Kostum Paling Goyah Sedunia",
+      "path": "gemini/benda/039 Cosplay/cosplay_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.802592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jepit_rambut.md",
+      "title": "Fenomena Jepitan Rambut Merah Muda Pembawa Petaka",
+      "path": "gemini/benda/039 Cosplay/cosplay_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.803182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_jepitan_baju.md",
+      "title": "Penjepit Pakaian Penentu Takdir Alam Semesta",
+      "path": "gemini/benda/039 Cosplay/cosplay_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.803182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_jimat_keberuntungan.md",
+      "title": "Insiden Jimat Kaus Kaki di Palagan Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.803182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_jump_scare.md",
+      "title": "Kostum Kaget Kardus Ketiban Sial",
+      "path": "gemini/benda/039 Cosplay/cosplay_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.804597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kaca_pembesar.md",
+      "title": "Investigasi Jamur dan Kegemparan Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.805107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kafein.md",
+      "title": "Kronik Kafein Kostum Kapten Komet",
+      "path": "gemini/benda/039 Cosplay/cosplay_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.805107+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kain_sutra.md",
+      "title": "Serat Rahasia Sang Pembasmi Ketidaknyamanan",
+      "path": "gemini/benda/039 Cosplay/cosplay_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.806109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kaktus.md",
+      "title": "Pesta Duri Kebanggaan Bangsa",
+      "path": "gemini/benda/039 Cosplay/cosplay_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.806109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kaldu.md",
+      "title": "Saga Sup Sang Ksatria Kardus",
+      "path": "gemini/benda/039 Cosplay/cosplay_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.807011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kalender_meja.md",
+      "title": "Kronika Kekacauan Kronologis Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.807011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kalkun.md",
+      "title": "Perhelatan Unggas Antariksa",
+      "path": "gemini/benda/039 Cosplay/cosplay_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.808013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kamera_film.md",
+      "title": "Aluminium Foil dan Ambisi yang Tergulung",
+      "path": "gemini/benda/039 Cosplay/cosplay_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.808013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kamera_pinhole.md",
+      "title": "Potret Jiwa Dalam Kaleng Biskuit",
+      "path": "gemini/benda/039 Cosplay/cosplay_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.809226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kamera_polaroid.md",
+      "title": "Jepretan Kejutan Sang Pahlawan Kardus",
+      "path": "gemini/benda/039 Cosplay/cosplay_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.809226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kapsul_obat.md",
+      "title": "Kostum Paling Menyembuhkan Sedunia",
+      "path": "gemini/benda/039 Cosplay/cosplay_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.810277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_kapur_barus_(camphor).md",
+      "title": "Aroma Aneh Sang Pahlawan Super Sintetis",
+      "path": "gemini/benda/039 Cosplay/cosplay_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.810277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_karat_logam.md",
+      "title": "Insiden Oksidasi Akbar Kostum Baja",
+      "path": "gemini/benda/039 Cosplay/cosplay_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.811139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_karet_gelang.md",
+      "title": "Pertemuan Agung Para Pemulur",
+      "path": "gemini/benda/039 Cosplay/cosplay_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.811139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_kari_ayam.md",
+      "title": "Bencana Kunyit di Arena Para Pahlawan Plastik",
+      "path": "gemini/benda/039 Cosplay/cosplay_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.812141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_karnaval.md",
+      "title": "Insiden Seragam Salah di Wahana Roda Gila",
+      "path": "gemini/benda/039 Cosplay/cosplay_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.812141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kartu_koleksi.md",
+      "title": "Insiden Serat Sintetis dan Karton Langka",
+      "path": "gemini/benda/039 Cosplay/cosplay_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.812141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kartu_kredit.md",
+      "title": "Debat Sengit Seputar Angsuran Jubah Antarplanet",
+      "path": "gemini/benda/039 Cosplay/cosplay_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.813500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kartu_remi.md",
+      "title": "Kompetisi Kostum Kemenangan Kartu",
+      "path": "gemini/benda/039 Cosplay/cosplay_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.813500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_karung_goni.md",
+      "title": "Konvensi Kostum Karung Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.814502+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_kastil_kuno.md",
+      "title": "Perhelatan Serat Sintetis di Benteng Berderit",
+      "path": "gemini/benda/039 Cosplay/cosplay_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.814502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_kata-kata_motivasi.md",
+      "title": "Kostum Optimisme dan Kekacauan Formulir Pendaftaran",
+      "path": "gemini/benda/039 Cosplay/cosplay_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.814502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kayu_bakar.md",
+      "title": "Perihal Serbuk Gergaji dan Jahitan Fantasi",
+      "path": "gemini/benda/039 Cosplay/cosplay_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.815869+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_keamanan_siber.md",
+      "title": "Insiden Nol dan Satu di Balik Topeng",
+      "path": "gemini/benda/039 Cosplay/cosplay_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.815869+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kecap_manis.md",
+      "title": "Festival Viskositas Tertinggi",
+      "path": "gemini/benda/039 Cosplay/cosplay_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.816861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kecepatan_download.md",
+      "title": "Kostum Kiamat Koneksi Lambat",
+      "path": "gemini/benda/039 Cosplay/cosplay_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.816861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kedelai.md",
+      "title": "Konvensi Kostum Kedelai Kolosal",
+      "path": "gemini/benda/039 Cosplay/cosplay_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.818105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kembang_api.md",
+      "title": "Festival Perca Berujung Petasan Kolosal",
+      "path": "gemini/benda/039 Cosplay/cosplay_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.818105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kemenyan.md",
+      "title": "Aroma Aneh Eyang Resi Gugun",
+      "path": "gemini/benda/039 Cosplay/cosplay_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.819142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_kenaikan_gaji.md",
+      "title": "Zirah Kertas Pembawa Rezeki Tak Terduga",
+      "path": "gemini/benda/039 Cosplay/cosplay_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.819142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kepunahan_dinosaurus.md",
+      "title": "Parade Bulu Dan Batu Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.820144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_keramik_antik.md",
+      "title": "Kostum Keramik Kosmik Kacau",
+      "path": "gemini/benda/039 Cosplay/cosplay_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.820144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kerang_mutiara.md",
+      "title": "Balada Kerang Raksasa di Pesta Kostum Lokal",
+      "path": "gemini/benda/039 Cosplay/cosplay_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.821081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kerja_part_time.md",
+      "title": "Epik Karton di Lorong Konvensi",
+      "path": "gemini/benda/039 Cosplay/cosplay_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.821081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kertas_kado.md",
+      "title": "Konvensi Pembungkus Kebahagiaan yang Salah Alamat",
+      "path": "gemini/benda/039 Cosplay/cosplay_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.822108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kertas_karbon.md",
+      "title": "Pahlawan Berkain Perca dan Misteri Karbon Kelabu",
+      "path": "gemini/benda/039 Cosplay/cosplay_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.822108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kincir_angin.md",
+      "title": "Festival Rotor Paling Fotogenik Sedunia",
+      "path": "gemini/benda/039 Cosplay/cosplay_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.822108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_kloning_makhluk.md",
+      "title": "Replikasi Rupa Ruwet Rona",
+      "path": "gemini/benda/039 Cosplay/cosplay_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.823435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_klub_debat.md",
+      "title": "Argumen Berbalut Kain Sintetis",
+      "path": "gemini/benda/039 Cosplay/cosplay_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.823435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_kolam_hias.md",
+      "title": "Balada Kelereng Hilang dan Koi Berkumis",
+      "path": "gemini/benda/039 Cosplay/cosplay_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.824437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kolam_renang.md",
+      "title": "Kejuaraan Renang Antar Semesta Lokal",
+      "path": "gemini/benda/039 Cosplay/cosplay_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.825120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kolong_tempat_tidur.md",
+      "title": "Debu Ajaib Dibawah Ranjang Besi",
+      "path": "gemini/benda/039 Cosplay/cosplay_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.825120+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_komik_jepang_(manga).md",
+      "title": "Kardus Keadilan Planet Zeta",
+      "path": "gemini/benda/039 Cosplay/cosplay_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.826122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kompor.md",
+      "title": "Perapian Palsu Sang Perwira Perbekalan",
+      "path": "gemini/benda/039 Cosplay/cosplay_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.826122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_koper.md",
+      "title": "Petualangan Aneh Bawaan Berat",
+      "path": "gemini/benda/039 Cosplay/cosplay_koper.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.827560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kota_obat.md",
+      "title": "Kapsul Kebingungan Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.827560+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kota_pintar_(smart_city).md",
+      "title": "Kostum Salah Sambung di Metropolis Serba Otomatis",
+      "path": "gemini/benda/039 Cosplay/cosplay_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.828571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kotak_kardus.md",
+      "title": "Perhelatan Agung Perekat Semesta",
+      "path": "gemini/benda/039 Cosplay/cosplay_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.828571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_kotak_pensil.md",
+      "title": "Kegemilangan Plastik dan Kesalahpahaman Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.829572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kuburan_kapal.md",
+      "title": "Petualangan Epik di Tumpukan Besi Tua",
+      "path": "gemini/benda/039 Cosplay/cosplay_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.830166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kubus_rubik.md",
+      "title": "Elegi Enam Warna Sang Ksatria Kardus",
+      "path": "gemini/benda/039 Cosplay/cosplay_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.831169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_kue_macaron.md",
+      "title": "Konvensi Kostum dan Krisis Kue Kenari",
+      "path": "gemini/benda/039 Cosplay/cosplay_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.831169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kunci_inggris.md",
+      "title": "Kunci Busa Penentu Nasib Alam Semesta",
+      "path": "gemini/benda/039 Cosplay/cosplay_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.832672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kupon_diskon.md",
+      "title": "Malapetaka Sepotong Kertas Berharga",
+      "path": "gemini/benda/039 Cosplay/cosplay_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.832672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kupu-kupu.md",
+      "title": "Krisis Aerodinamis Sayap Sintetis",
+      "path": "gemini/benda/039 Cosplay/cosplay_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.833675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_kursi_beroda.md",
+      "title": "Ambisi Mekanis Sang Admin",
+      "path": "gemini/benda/039 Cosplay/cosplay_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.834116+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_kursi_goyang.md",
+      "title": "Insiden Kursi Goyang dan Serat Tekstil Antarplanet",
+      "path": "gemini/benda/039 Cosplay/cosplay_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.834116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_label_harga.md",
+      "title": "Jubah Mop dan Misteri Mikrochip Murah Meriah",
+      "path": "gemini/benda/039 Cosplay/cosplay_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.835118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_labirin.md",
+      "title": "Kostum Tersesat di Labirin Ambisius",
+      "path": "gemini/benda/039 Cosplay/cosplay_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.835118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_lada_hitam.md",
+      "title": "Kostum Kardinal dan Kekacauan Merica",
+      "path": "gemini/benda/039 Cosplay/cosplay_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.835118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_lagu_jadul.md",
+      "title": "Kostum Karaoke Keliru Kausa",
+      "path": "gemini/benda/039 Cosplay/cosplay_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.836421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_lagu_pengantar_tidur.md",
+      "title": "Petaka Piyama Pahlawan Paruh Waktu",
+      "path": "gemini/benda/039 Cosplay/cosplay_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.836421+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_lampion.md",
+      "title": "Festival Cahaya Paling Kacau Sejagat Pinggiran Kota",
+      "path": "gemini/benda/039 Cosplay/cosplay_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.837423+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_lampu_sorot.md",
+      "title": "Cahaya Aneh di Panggung Jahitan",
+      "path": "gemini/benda/039 Cosplay/cosplay_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.837423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_latihan_kebugaran.md",
+      "title": "Fisik Prima Kostum Utama",
+      "path": "gemini/benda/039 Cosplay/cosplay_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.838462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_layout_dark_mode.md",
+      "title": "Kostum Gelap Mata Sang Peniru Karakter",
+      "path": "gemini/benda/039 Cosplay/cosplay_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.838462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_lemak_nabati.md",
+      "title": "Konvensi Kostum Kolesterol Kondusif",
+      "path": "gemini/benda/039 Cosplay/cosplay_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.839626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_lemari_laci.md",
+      "title": "Kabinet Kostum Kiamat Kecil",
+      "path": "gemini/benda/039 Cosplay/cosplay_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.840211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_lilin_ulang_tahun.md",
+      "title": "Kegemparan Lilin Kosmik di Pesta Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.840211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_lumpur.md",
+      "title": "Pergulatan Epik Mencari Kotoran Sempurna",
+      "path": "gemini/benda/039 Cosplay/cosplay_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.840211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_mahkota.md",
+      "title": "Kegemparan Hiasan Kepala di Pesta Orang Aneh",
+      "path": "gemini/benda/039 Cosplay/cosplay_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.841428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_mahluk_mitologi.md",
+      "title": "Kucing Berkostum Naga Salah Belok",
+      "path": "gemini/benda/039 Cosplay/cosplay_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.841428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_majalah_fesyen.md",
+      "title": "Jahitan Jiwa Yang Tertukar",
+      "path": "gemini/benda/039 Cosplay/cosplay_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.842603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_makanan_impor.md",
+      "title": "Logam Berat Bertemu Acar Belut Licin",
+      "path": "gemini/benda/039 Cosplay/cosplay_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.842603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_makanan_manis.md",
+      "title": "Pertarungan Pahit Manis di Panggung Gemerlap",
+      "path": "gemini/benda/039 Cosplay/cosplay_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.842603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_makanan_mentah.md",
+      "title": "Serat Kasar dan Spandeks Ketat",
+      "path": "gemini/benda/039 Cosplay/cosplay_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.844177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_manisan.md",
+      "title": "Balada Baju Besi Rasa Karamel",
+      "path": "gemini/benda/039 Cosplay/cosplay_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.844177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_map_folder.md",
+      "title": "Map Biru Tersangka Utama",
+      "path": "gemini/benda/039 Cosplay/cosplay_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.845189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_marmer.md",
+      "title": "Batu Bukan Sekadar Hiasan Lantai",
+      "path": "gemini/benda/039 Cosplay/cosplay_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.846204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_masker_wajah.md",
+      "title": "Fenomena Lembab di Festival Fabrikasi Fantasi",
+      "path": "gemini/benda/039 Cosplay/cosplay_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.846204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_maskot_hewan.md",
+      "title": "Drama Fauna Imitasi Tingkat Kelurahan",
+      "path": "gemini/benda/039 Cosplay/cosplay_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.847227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_mata_kucing.md",
+      "title": "Pupil Vertikal Pak Perkasa",
+      "path": "gemini/benda/039 Cosplay/cosplay_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.847227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_medali.md",
+      "title": "Konvensi Karpet Kusut",
+      "path": "gemini/benda/039 Cosplay/cosplay_medali.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.848550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_medusa.md",
+      "title": "Kepala Ular Bikin Gempar",
+      "path": "gemini/benda/039 Cosplay/cosplay_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.849140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_meja_bundar_ksatria.md",
+      "title": "Mahkota Kardus dan Takdir Meja Lipat",
+      "path": "gemini/benda/039 Cosplay/cosplay_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.849739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_mengukus_(steaming).md",
+      "title": "Perkara Uap dan Kesatria Panci",
+      "path": "gemini/benda/039 Cosplay/cosplay_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.849739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_mentega.md",
+      "title": "Balada Mentega Ksatria Kardus",
+      "path": "gemini/benda/039 Cosplay/cosplay_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.849739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_meriam.md",
+      "title": "Protokol Piroteknik Benang Gula",
+      "path": "gemini/benda/039 Cosplay/cosplay_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.851315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_mesin_uap.md",
+      "title": "Kegemparan Katup Kontes Kostum Keren",
+      "path": "gemini/benda/039 Cosplay/cosplay_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.851919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_meteor_jatuh.md",
+      "title": "Batu Kosmik dan Kebingungan Kostum Kolosal",
+      "path": "gemini/benda/039 Cosplay/cosplay_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.851919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_metode_modern_pesugihan_instan.md",
+      "title": "Ritual Rupiah via Replika",
+      "path": "gemini/benda/039 Cosplay/cosplay_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.853138+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_mikrotransaksi.md",
+      "title": "Atribut Jiwa Yang Bisa Dicicil",
+      "path": "gemini/benda/039 Cosplay/cosplay_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.853694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_minotaur.md",
+      "title": "Tanduk Murka di Taman Kota",
+      "path": "gemini/benda/039 Cosplay/cosplay_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.853694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_minuman_kaleng.md",
+      "title": "Konvensi Kaleng Kosmik dan Kostum Kusut",
+      "path": "gemini/benda/039 Cosplay/cosplay_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.853694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_minyak_goreng.md",
+      "title": "Drama Mengkilap di Festival Adibusana",
+      "path": "gemini/benda/039 Cosplay/cosplay_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.855156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_mixer_kue.md",
+      "title": "Kejuaraan Mengaduk Yang Paling Berbusana",
+      "path": "gemini/benda/039 Cosplay/cosplay_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.855156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_monopoli.md",
+      "title": "Properti Palsu Persona Paripurna",
+      "path": "gemini/benda/039 Cosplay/cosplay_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.856341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_monumen.md",
+      "title": "Busana Batu Sang Panglima",
+      "path": "gemini/benda/039 Cosplay/cosplay_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.856799+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_museum.md",
+      "title": "Keris Bertemu Laser Mainan",
+      "path": "gemini/benda/039 Cosplay/cosplay_museum.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.856799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Makhluk Bersisik Merusak Panggung Utama",
+      "path": "gemini/benda/039 Cosplay/cosplay_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.857801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_neanderthal.md",
+      "title": "Konvensi Kekacauan Kenozoikum",
+      "path": "gemini/benda/039 Cosplay/cosplay_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.857801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_night_market.md",
+      "title": "Operasi Rahasia Kedelai Rebus",
+      "path": "gemini/benda/039 Cosplay/cosplay_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.858961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_nitrogen_cair.md",
+      "title": "Ambisi Dingin Seorang Pahlawan Imitasi",
+      "path": "gemini/benda/039 Cosplay/cosplay_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.859799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_nonton_maraton_(binge_watching).md",
+      "title": "Kostum Tertukar di Jalur Maraton",
+      "path": "gemini/benda/039 Cosplay/cosplay_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.859799+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_oksigen.md",
+      "title": "Oksigen Oplosan dan Kostum Kepahlawanan",
+      "path": "gemini/benda/039 Cosplay/cosplay_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.860857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_oli_mesin.md",
+      "title": "Revolusi Viskositas di Aula Pameran",
+      "path": "gemini/benda/039 Cosplay/cosplay_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.860857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_oven_(utk_makanan).md",
+      "title": "Odisi Oven Orbital",
+      "path": "gemini/benda/039 Cosplay/cosplay_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.861965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_pabrik.md",
+      "title": "Seragam Baru Departemen Produksi C",
+      "path": "gemini/benda/039 Cosplay/cosplay_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.861965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pameran_budaya.md",
+      "title": "Pameran Persatuan Yang Agak Kacau",
+      "path": "gemini/benda/039 Cosplay/cosplay_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.861965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_panci_presto.md",
+      "title": "Perhelatan Presto Paling Prestisius",
+      "path": "gemini/benda/039 Cosplay/cosplay_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.863398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pandangan_alternatif.md",
+      "title": "Kostum Kosong dan Konvensi Kebetulan",
+      "path": "gemini/benda/039 Cosplay/cosplay_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.863971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_panel_kontrol.md",
+      "title": "Panel Pengatur Segalanya Kecuali Kewarasan",
+      "path": "gemini/benda/039 Cosplay/cosplay_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.864543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_paradoks.md",
+      "title": "Jahitan Ruang Waktu dan Benang Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.865037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_partikel_subatomik.md",
+      "title": "Prahara Serat Sintetis Subatomik",
+      "path": "gemini/benda/039 Cosplay/cosplay_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.865037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_pasar_ternak.md",
+      "title": "Kontes Kostum Di Tengah Kandang Komunal",
+      "path": "gemini/benda/039 Cosplay/cosplay_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.866321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_pasir_hisap.md",
+      "title": "Konvensi Kostum dan Kegentingan Sedimentasi Lokal",
+      "path": "gemini/benda/039 Cosplay/cosplay_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.866321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_patung_manusia_salju.md",
+      "title": "Proyek Pendinginan Pribadi Pak Budi",
+      "path": "gemini/benda/039 Cosplay/cosplay_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.867323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Festival Aksesoris Fantasi Terapan",
+      "path": "gemini/benda/039 Cosplay/cosplay_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.867747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_payung.md",
+      "title": "Kostum Melindungi dari Tetesan Realitas",
+      "path": "gemini/benda/039 Cosplay/cosplay_payung.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.868326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pejabat_penting.md",
+      "title": "Dekrit Kostum dan Dilema Diplomatik Busa",
+      "path": "gemini/benda/039 Cosplay/cosplay_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.868326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pelet_makanan_ternak.md",
+      "title": "Kostum Keblinger Pakan Unggas",
+      "path": "gemini/benda/039 Cosplay/cosplay_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.868326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pembajakan_(konteks_pertanian).md",
+      "title": "Drama Kostum di Ladang Mentimun Terlarang",
+      "path": "gemini/benda/039 Cosplay/cosplay_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.869819+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_penanda_buku.md",
+      "title": "Insiden Penyelipan Aksesori Fiksi",
+      "path": "gemini/benda/039 Cosplay/cosplay_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.869819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_penghapus_karet.md",
+      "title": "Hari Penghapusan Kostum Nasional",
+      "path": "gemini/benda/039 Cosplay/cosplay_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.870865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_penimbunan_(hoarding_disorder).md",
+      "title": "Mahakarya yang Tertunda di Tumpukan Ketujuh",
+      "path": "gemini/benda/039 Cosplay/cosplay_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.870865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_penjilidan.md",
+      "title": "Perekat Jiwa Karakter",
+      "path": "gemini/benda/039 Cosplay/cosplay_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.871869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_penyeberangan_jalan.md",
+      "title": "Persimpangan Serat Karbon dan Selai Kacang",
+      "path": "gemini/benda/039 Cosplay/cosplay_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.871869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pepaya.md",
+      "title": "Tragedi Oranye di Panggung Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.872871+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_percetakan.md",
+      "title": "Printer Merajuk Ksatria Merana",
+      "path": "gemini/benda/039 Cosplay/cosplay_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.872871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pergerakan_saham.md",
+      "title": "Bursa Efek Kostum Fantasi",
+      "path": "gemini/benda/039 Cosplay/cosplay_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.874097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_permainan_bekel.md",
+      "title": "Kostum Keren Biji Bekel Lenyap",
+      "path": "gemini/benda/039 Cosplay/cosplay_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.874097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_permainan_roguelike.md",
+      "title": "Pergulatan Epik Kostum Acak",
+      "path": "gemini/benda/039 Cosplay/cosplay_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.875235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_piala_kemenangan.md",
+      "title": "Kegemilangan Sementara di Balik Ember Cat Bekas",
+      "path": "gemini/benda/039 Cosplay/cosplay_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.876258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Koperasi Pewarna Paling Membosankan Sedunia",
+      "path": "gemini/benda/039 Cosplay/cosplay_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.877315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_pintu_keluar.md",
+      "title": "Konvensi Kostum Kekacauan Kolosal",
+      "path": "gemini/benda/039 Cosplay/cosplay_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.877315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pipa_rokok.md",
+      "title": "Asap Tanpa Api di Aula Serbaguna",
+      "path": "gemini/benda/039 Cosplay/cosplay_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.878351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_piramid.md",
+      "title": "Piramida Kardus Penyelamat Peradaban Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.878351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_plat_nomer_kendaraan.md",
+      "title": "Identitas Alternatif di Departemen Lalu Lintas",
+      "path": "gemini/benda/039 Cosplay/cosplay_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.879365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_plot_twist.md",
+      "title": "Inspeksi Mendadak Berbalut Logam Hitam",
+      "path": "gemini/benda/039 Cosplay/cosplay_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.879365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pohon_sakura.md",
+      "title": "Mekar Di Tempat Yang Salah",
+      "path": "gemini/benda/039 Cosplay/cosplay_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.879365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pojok_terpencil_kota.md",
+      "title": "Deklarasi Spandeks di Gang Buntu Nomor Tujuh",
+      "path": "gemini/benda/039 Cosplay/cosplay_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.880394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pompa_vakum.md",
+      "title": "Kostum Kosmik dan Kompresi Katastropik",
+      "path": "gemini/benda/039 Cosplay/cosplay_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.880394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_popcorn.md",
+      "title": "Pahlawan Berbalut Mentega Meleleh",
+      "path": "gemini/benda/039 Cosplay/cosplay_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.881422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_powerbank.md",
+      "title": "Energi Berlebih Kostum Mengejutkan",
+      "path": "gemini/benda/039 Cosplay/cosplay_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.882122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_printer_dot_matrix.md",
+      "title": "Riuh Rendah Pita Tinta dan Kostum Kardus",
+      "path": "gemini/benda/039 Cosplay/cosplay_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.882122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_proposal_bisnis.md",
+      "title": "Kostum Keberuntungan Finansial",
+      "path": "gemini/benda/039 Cosplay/cosplay_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.883124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_prosotan.md",
+      "title": "Perosotan Pengetahuan Acar Timun",
+      "path": "gemini/benda/039 Cosplay/cosplay_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.883124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_proyektor_presentasi.md",
+      "title": "Spektakel Spandeks dan Sorotan Slaid",
+      "path": "gemini/benda/039 Cosplay/cosplay_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.884389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_pusat_oleh-oleh_khas.md",
+      "title": "Warisan Budaya Atau Sekadar Kurang Tidur",
+      "path": "gemini/benda/039 Cosplay/cosplay_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.884389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_ramalan_bintang.md",
+      "title": "Pertarungan Para Peramal Pakaian",
+      "path": "gemini/benda/039 Cosplay/cosplay_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.885391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_rapat_rutin.md",
+      "title": "Debat Alokasi Sumber Daya Antar Galaksi Fiksi",
+      "path": "gemini/benda/039 Cosplay/cosplay_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.885391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_rautan_pensil.md",
+      "title": "Pertarungan Demi Presisi Grafit Terakhir",
+      "path": "gemini/benda/039 Cosplay/cosplay_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.886282+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Jahitan Benang Kromosom Burung Raksasa",
+      "path": "gemini/benda/039 Cosplay/cosplay_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.886282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_rice_cooker.md",
+      "title": "Penanak Nasi Pejuang Galaksi",
+      "path": "gemini/benda/039 Cosplay/cosplay_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.887285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_roda_keberuntungan.md",
+      "title": "Kompetisi Kostum Memutar Nasib",
+      "path": "gemini/benda/039 Cosplay/cosplay_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.887285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_roller_coaster.md",
+      "title": "Konvensi Kostum Vertikal",
+      "path": "gemini/benda/039 Cosplay/cosplay_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.887285+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_rolling_pin_kayu.md",
+      "title": "Senjata Pamungkas Sang Ksatria Roti Lapis",
+      "path": "gemini/benda/039 Cosplay/cosplay_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.888693+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_rumah_kaca.md",
+      "title": "Serat Sintetis Menyambut Fotosintesis",
+      "path": "gemini/benda/039 Cosplay/cosplay_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.888693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_rumput.md",
+      "title": "Pergulatan Hijau di Aula Serbaguna",
+      "path": "gemini/benda/039 Cosplay/cosplay_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.890017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_sabuk_pengaman.md",
+      "title": "Peraturan Sabuk untuk Pahlawan Plastik",
+      "path": "gemini/benda/039 Cosplay/cosplay_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.890017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_sabun_cuci_tangan.md",
+      "title": "Kegemparan Higienis di Balik Topeng",
+      "path": "gemini/benda/039 Cosplay/cosplay_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.891020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_saham.md",
+      "title": "Epik Finansial dalam Balutan Lycra",
+      "path": "gemini/benda/039 Cosplay/cosplay_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.891020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_salon_kecantikan.md",
+      "title": "Rambut Permanen Ala Pahlawan Antariksa",
+      "path": "gemini/benda/039 Cosplay/cosplay_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.891020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_saluran_got.md",
+      "title": "Epopea Plastik di Perut Beton",
+      "path": "gemini/benda/039 Cosplay/cosplay_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.892422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_santan_kelapa.md",
+      "title": "Dilema Kostum Beraroma Gurih",
+      "path": "gemini/benda/039 Cosplay/cosplay_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.892422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_saos_tomat.md",
+      "title": "Insiden Saus Merah di Konvensi Kostum ke-XII",
+      "path": "gemini/benda/039 Cosplay/cosplay_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.894249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_saripati.md",
+      "title": "Ekstrak Esensi Pahlawan Kentang",
+      "path": "gemini/benda/039 Cosplay/cosplay_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.895174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_scrabble.md",
+      "title": "Kejuaraan Huruf Berpakaian Aneh",
+      "path": "gemini/benda/039 Cosplay/cosplay_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.895174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_script_otomatis.md",
+      "title": "Manual Manifestasi Malfungsi",
+      "path": "gemini/benda/039 Cosplay/cosplay_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.896176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_seafood.md",
+      "title": "Kostum Kerang Krisis Identitas",
+      "path": "gemini/benda/039 Cosplay/cosplay_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.896176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Musiman Menuju Entah Berantah",
+      "path": "gemini/benda/039 Cosplay/cosplay_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.896176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_sebatang_bambu.md",
+      "title": "Sebilah Bambu Penyelamat Kostum Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.897559+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_seledri.md",
+      "title": "Peraturan Sayuran Wajib di Pesta Kostum Antah Berantah",
+      "path": "gemini/benda/039 Cosplay/cosplay_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.897559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_semprotan_serangga.md",
+      "title": "Operasi Jangkrik Meriah",
+      "path": "gemini/benda/039 Cosplay/cosplay_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.898933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kejuaraan Kostum Kosmik dan Kekacauan Oksida Tembaga",
+      "path": "gemini/benda/039 Cosplay/cosplay_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.899959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_serat_optik.md",
+      "title": "Kabel Berdandan Cahaya",
+      "path": "gemini/benda/039 Cosplay/cosplay_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.899959+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_serbet_meja.md",
+      "title": "Serbet Penentu Takdir Alam Semesta Mungkin",
+      "path": "gemini/benda/039 Cosplay/cosplay_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.900961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_seruling.md",
+      "title": "Melodi Kostum Bambu Ajaib",
+      "path": "gemini/benda/039 Cosplay/cosplay_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.900961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_servis_online_berbayar.md",
+      "title": "Penyesuaian Kepribadian Jarak Jauh",
+      "path": "gemini/benda/039 Cosplay/cosplay_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.901605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_shower_gel.md",
+      "title": "Operasi Sabun Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.902643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misi Sendok Sup Antar Galaksi Lokal",
+      "path": "gemini/benda/039 Cosplay/cosplay_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.902643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_sinar_matahari.md",
+      "title": "Kegemilangan Termal Sang Ksatria Aspal",
+      "path": "gemini/benda/039 Cosplay/cosplay_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.903644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_singgasana.md",
+      "title": "Kursi Keramat Parkiran Lengang",
+      "path": "gemini/benda/039 Cosplay/cosplay_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.904087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_sisa_makanan.md",
+      "title": "Piala Emas Kulit Pisang",
+      "path": "gemini/benda/039 Cosplay/cosplay_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.904087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_sistem_gacha.md",
+      "title": "Perburuan SSR Kostum Kelinci Lintas Dimensi",
+      "path": "gemini/benda/039 Cosplay/cosplay_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.905090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_sistem_operasi_komputer.md",
+      "title": "Pikselasi Jiwa di Panggung Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.905090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_skuter.md",
+      "title": "Skuter Mogok di Galaksi Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.906091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_slow_cooking.md",
+      "title": "Panci Ksatria Beraroma Surga",
+      "path": "gemini/benda/039 Cosplay/cosplay_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.907305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_sol_sepatu.md",
+      "title": "Fenomena Alas Kaki di Panggung Antah Berantah",
+      "path": "gemini/benda/039 Cosplay/cosplay_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.907305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_sop_ayam.md",
+      "title": "Sup Supremasi Serat Sintetis",
+      "path": "gemini/benda/039 Cosplay/cosplay_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.907305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_sop_buntut.md",
+      "title": "Paradoks Panci dan Kuah Kaldu",
+      "path": "gemini/benda/039 Cosplay/cosplay_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.908630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pedoman Pengelolaan Energi Pahlawan Paruh Waktu",
+      "path": "gemini/benda/039 Cosplay/cosplay_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.908630+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cosplay_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Penjilid Takdir Kardus Berkarat",
+      "path": "gemini/benda/039 Cosplay/cosplay_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.909632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_stempel.md",
+      "title": "Perburuan Stempel Kapten Kentang",
+      "path": "gemini/benda/039 Cosplay/cosplay_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.909632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_stiker_anak-anak.md",
+      "title": "Fenomena Fandom dan Fiasco Foil Berkilau",
+      "path": "gemini/benda/039 Cosplay/cosplay_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.909632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_stiker_di_medsos.md",
+      "title": "Kostum Digital Penentu Nasib Fana",
+      "path": "gemini/benda/039 Cosplay/cosplay_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.911011+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_stop_kontak_listrik.md",
+      "title": "Kegemparan Elektrik Kostum Fantastik",
+      "path": "gemini/benda/039 Cosplay/cosplay_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.911011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_sumur_tua.md",
+      "title": "Lubang Legendaris Tempat Kostum Tersangkut",
+      "path": "gemini/benda/039 Cosplay/cosplay_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.911011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_superfood.md",
+      "title": "Pesta Kostum Penuh Nutrisi Tak Terduga",
+      "path": "gemini/benda/039 Cosplay/cosplay_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.912428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_surat_jalan_logistik.md",
+      "title": "Kurir Kostum Kebingungan Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.912428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_sushi_sashimi.md",
+      "title": "Kontes Kostum Gulung Salmon Terakhir",
+      "path": "gemini/benda/039 Cosplay/cosplay_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.913430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_t-rex.md",
+      "title": "Kostum Dinosaurus Penyebab Kegemparan Kota",
+      "path": "gemini/benda/039 Cosplay/cosplay_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.913832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_taksi.md",
+      "title": "Ketika Argo Bertemu Armor",
+      "path": "gemini/benda/039 Cosplay/cosplay_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.914457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tali_jemuran.md",
+      "title": "Serat Sintetis Penentu Takdir",
+      "path": "gemini/benda/039 Cosplay/cosplay_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.914457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tali_rafia.md",
+      "title": "Pergulatan Serabut Plastik Antar Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.915459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tali_tambang.md",
+      "title": "Kontes Kostum Kekusutan Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.915459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_taman_bermain.md",
+      "title": "Kardigan Keadilan Melawan Kegilaan Karnaval",
+      "path": "gemini/benda/039 Cosplay/cosplay_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.916520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_taman_safari.md",
+      "title": "Kostum Terbaik Di Kandang Singa",
+      "path": "gemini/benda/039 Cosplay/cosplay_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.916520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tanda_seru.md",
+      "title": "Petualangan Aneh di Negeri Jahitan Sintetis",
+      "path": "gemini/benda/039 Cosplay/cosplay_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.917522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_tanda_tanya.md",
+      "title": "Sebuah Investigasi Interogatif Tekstil",
+      "path": "gemini/benda/039 Cosplay/cosplay_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.917895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_tanduk_rusa.md",
+      "title": "Perhelatan Tanduk dan Tekad Baja",
+      "path": "gemini/benda/039 Cosplay/cosplay_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.917895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Yang Menguap Entah Kemana",
+      "path": "gemini/benda/039 Cosplay/cosplay_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.918897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_taplak_meja.md",
+      "title": "Seni Menjadi Pola di Atas Meja Makan",
+      "path": "gemini/benda/039 Cosplay/cosplay_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.918897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_teknik_sampling.md",
+      "title": "Kostum Pinjaman dan Frekuensi Getaran Jiwa",
+      "path": "gemini/benda/039 Cosplay/cosplay_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.918897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_teko_minuman.md",
+      "title": "Misteri Teko Teh Pahlawan Super Palsu",
+      "path": "gemini/benda/039 Cosplay/cosplay_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.920235+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_telenan_(alas_memotong).md",
+      "title": "Misteri Alas Potong Ksatria Brokoli",
+      "path": "gemini/benda/039 Cosplay/cosplay_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.920235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_telepon_umum_jadul.md",
+      "title": "Balada Ember Cat dan Gagang Telepon Lengket",
+      "path": "gemini/benda/039 Cosplay/cosplay_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.921609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_teleskop.md",
+      "title": "Kontes Kostum Kosmik Kacau Balau",
+      "path": "gemini/benda/039 Cosplay/cosplay_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.922743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_telur_(hasil_unggas_piaraan).md",
+      "title": "Perkara Unggas dan Kostum Kemenangan",
+      "path": "gemini/benda/039 Cosplay/cosplay_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.922743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tenaga_surya.md",
+      "title": "Kostum Kosmik Pak RT",
+      "path": "gemini/benda/039 Cosplay/cosplay_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.923757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tepung_tapioka.md",
+      "title": "Kemelut Kanji Kostum Kompetisi",
+      "path": "gemini/benda/039 Cosplay/cosplay_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.923757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_tepung_terigu.md",
+      "title": "Tragedi Tepung Ksatria Terakhir",
+      "path": "gemini/benda/039 Cosplay/cosplay_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.924779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_termometer.md",
+      "title": "Temperatur Tinggi Dan Tingkat Kesalahpahaman Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.924779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_termos.md",
+      "title": "Wadah Panas Dingin Penyelamat Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_termos.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.925807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_terowongan.md",
+      "title": "Terjebak Gaya di Bawah Tanah",
+      "path": "gemini/benda/039 Cosplay/cosplay_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.925807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_terumbu_karang.md",
+      "title": "Balada Karang Kaku dan Kostum Kusut",
+      "path": "gemini/benda/039 Cosplay/cosplay_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.925807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_tikar_anyaman.md",
+      "title": "Serat Kosmik Di Sudut Pasar Senen",
+      "path": "gemini/benda/039 Cosplay/cosplay_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.926840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_tiket_konser.md",
+      "title": "Kepentingan Eksistensial Sebuah Stapler Perak",
+      "path": "gemini/benda/039 Cosplay/cosplay_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.926840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_timbangan_badan.md",
+      "title": "Beratnya Jadi Pahlawan Sehari",
+      "path": "gemini/benda/039 Cosplay/cosplay_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.927867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tirai_jendela.md",
+      "title": "Kegemilangan Gorden Galaksi",
+      "path": "gemini/benda/039 Cosplay/cosplay_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.928660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tisu_toilet.md",
+      "title": "Gulungan Takdir di Karangketan",
+      "path": "gemini/benda/039 Cosplay/cosplay_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.928660+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_topi_fedora.md",
+      "title": "Anomali Pinggiran Topi di Pertemuan Antar-Karakter",
+      "path": "gemini/benda/039 Cosplay/cosplay_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.929662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_topi_timah.md",
+      "title": "Kepala Tanpa Perisai di Lautan Kostum",
+      "path": "gemini/benda/039 Cosplay/cosplay_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.929662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tornado.md",
+      "title": "Konvensi Kostum Kontra Angin Puyuh",
+      "path": "gemini/benda/039 Cosplay/cosplay_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.931382+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_travel_murah.md",
+      "title": "Perjalanan Ekonomis Menuju Entah Berantah Berkostum Aneh",
+      "path": "gemini/benda/039 Cosplay/cosplay_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.931382+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_tupai.md",
+      "title": "Tupai Juga Butuh Pengakuan Atau Mungkin Hanya Lem",
+      "path": "gemini/benda/039 Cosplay/cosplay_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.932384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_tutup_botol.md",
+      "title": "Konvensi Tutup Botol Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.932384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay_uang_mainan.md",
+      "title": "Rupiah Replika Resahkan Rombongan",
+      "path": "gemini/benda/039 Cosplay/cosplay_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.933277+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_ubin_lantai.md",
+      "title": "Insiden Seragam Salah Ubin",
+      "path": "gemini/benda/039 Cosplay/cosplay_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.933277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_ukuran_spasi.md",
+      "title": "Perkara Tipografi Pahlawan Semesta",
+      "path": "gemini/benda/039 Cosplay/cosplay_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.933277+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_ulat_bulu.md",
+      "title": "Serabut Gatal di Balik Jubah Pahlawan",
+      "path": "gemini/benda/039 Cosplay/cosplay_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.934402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_video_VHS.md",
+      "title": "Antena Penentu Takdir Kosmik",
+      "path": "gemini/benda/039 Cosplay/cosplay_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.934402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_wahana_rumah_hantu.md",
+      "title": "Elegi Epik Kesatria Bawang Merah di Lorong Kegelapan Nenek",
+      "path": "gemini/benda/039 Cosplay/cosplay_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.935648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cosplay_wajan_penggorengan.md",
+      "title": "Misteri Logam Cekung Warisan Nenek",
+      "path": "gemini/benda/039 Cosplay/cosplay_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.935648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_waterpark.md",
+      "title": "Klorin Ksatria dan Kekacauan Kolam Ombak",
+      "path": "gemini/benda/039 Cosplay/cosplay_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.936651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_writer_s_block.md",
+      "title": "Kostum Ide yang Tersesat di Labirin Pikiran",
+      "path": "gemini/benda/039 Cosplay/cosplay_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.937239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay_zat_besi.md",
+      "title": "Ksatria Letih dan Konspirasi Suplemen Besi",
+      "path": "gemini/benda/039 Cosplay/cosplay_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.937239+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 408,
+  "readingTimeMinutes": 2105,
+  "totalFileCount": 408,
+  "totalReadingTimeMinutes": 2105,
+  "lastUpdated": "2025-05-09T03:31:41.324095+00:00"
+}

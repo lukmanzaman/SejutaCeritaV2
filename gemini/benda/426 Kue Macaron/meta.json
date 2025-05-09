@@ -1,0 +1,3239 @@
+{
+  "name": "426 Kue Macaron",
+  "path": "gemini/benda/426 Kue Macaron",
+  "files": [
+    {
+      "name": "kue_macaron_CSS_di_html.md",
+      "title": "Resep Digital Kudapan Penuh Gaya",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.561777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_DLC_(Downloadable_Content).md",
+      "title": "Tambalan Manis Untuk Jiwa Digital",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.562778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_GPU_terbaru.md",
+      "title": "Algoritma Rasa Mentega Kacang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.564078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_Highlighter_warna-warni.md",
+      "title": "Rencana Kehancuran Pemanis Stabilo",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.564078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_Mesin_Babbage.md",
+      "title": "Operasi Manisan Mekanis di Kota Gigitabit",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.565126+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_TV_hitam_putih.md",
+      "title": "Dunia Abu Abu Milik Barnaby",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.565126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_abakus_sempoa.md",
+      "title": "Perhitungan Manis Menuju Kepunahan Rasa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.566165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_abominable_snowman.md",
+      "title": "Pertukaran Pastri di Atap Dunia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.566165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_acara_17_agustusan.md",
+      "title": "Merah Putih Renyah di Gigi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.566165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_acara_sains_populer_di_tv.md",
+      "title": "Kelezatan Kuantum di Layar Kaca",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.567199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_acara_tv_jadul.md",
+      "title": "Konspirasi Rasa Macaron Televisi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.567199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_adonan_semen.md",
+      "title": "Revolusi Rasa Atau Resiko Retak Gigi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.568228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_agenda_kerja.md",
+      "title": "Rapat Manis Penuh Kejanggalan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.568228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_air_kelapa.md",
+      "title": "Resonansi Cangkang Kelapa Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.569383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_air_putih.md",
+      "title": "Pertarungan Abadi Gula Halus Melawan Molekul Netral",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.569383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_alat_dapur.md",
+      "title": "Perihal Kaki dan Kehampaan Adonan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.570404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_alat_kantor.md",
+      "title": "Operasi Manis di Meja Nomor Tujuh",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.570404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_alat_medis.md",
+      "title": "Manisan Merah Muda dan Misteri Monitor EKG",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.571428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_alat_olahraga.md",
+      "title": "Revolusi Gula Berotot",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.571428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_alat_pel.md",
+      "title": "Konspirasi Renyah di Lantai Tiga Belas",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.572452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_alat_pembuka_botol.md",
+      "title": "Manisnya Masalah Pembuka Gabus",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.572452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_alat_pembuka_kaleng.md",
+      "title": "Insiden Kromatik di Etalase Pastri",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.572452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_alat_peraga.md",
+      "title": "Operasi Jantung Manis Pak Guru",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.573480+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_alat_rumah_tangga.md",
+      "title": "Rhapsody Tepung Almond dan Kabel Kusut",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.573480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_alat_sekolah.md",
+      "title": "Perang Manis Alat Tulis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.574507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_aliran_minimalis.md",
+      "title": "Pusaran Pucat Kelezatan Minimal",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.574507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_amuba.md",
+      "title": "Gegap Gempita Gastronomi Amubawi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.575540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_anak_magang.md",
+      "title": "Drama Manis di Lantai Empat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.575540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_angin_sepoi-sepoi.md",
+      "title": "Revolusi Rasa di Sudut Jalan Berangin",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.575540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_angka_keberuntungan.md",
+      "title": "Kronik Angka Tujuh Belas Rasa Sabun Mandi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.576567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_angka_sial.md",
+      "title": "Insiden Macaron Keberuntungan Buruk",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.576567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_animatronik.md",
+      "title": "Revolusi Rasa di Gang Senggol",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.577594+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_antrian_panjang.md",
+      "title": "Saga Manisan Mungil Nan Menyiksa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.577594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_api_unggun.md",
+      "title": "Konspirasi Pastri di Tepi Bara",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.578621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_apokalips_zombie.md",
+      "title": "Krisis Kue Kecil di Akhir Dunia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.578621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_aromaterapi.md",
+      "title": "Aroma Runcing dan Kue Bundar",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.579717+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_asap_tebal.md",
+      "title": "Kronik Kue Kenari Kiamat Kecil",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.579717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_asinan_acar.md",
+      "title": "Patiseri Acar Terakhir di Galaksi Ini",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.580740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_aspirin.md",
+      "title": "Pil Pahit Rasa Manis Pagi Hari",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.581940+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_atap_genteng.md",
+      "title": "Harmoni Rapuh Rasa Almond di Ketinggian Tiga Meter",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.583014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_babi_hutan.md",
+      "title": "Invasi Gula Halus Berbulu Kasar",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.583014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_baca_pidato.md",
+      "title": "Tragedi Manis di Podium Kehormatan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.584016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_bahasa_buatan.md",
+      "title": "Konferensi Lidah Berwarna Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.584016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bahasa_hewan.md",
+      "title": "Kelezatan Warna Warni Penyebab Gaduh Antarspesies",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.584982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bahasa_non-verbal.md",
+      "title": "Santapan Bisu Membawa Petaka",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.584982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_baju_selam.md",
+      "title": "Peraturan Nomor Tujuh Belas Mengenai Kelembaban Arsip dan Penganan Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.585984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_baking_soda.md",
+      "title": "Kiamat Miniatur Merengue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.585984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_balai_kota.md",
+      "title": "Insiden Lavender Lumut Balai Kota",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.585984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_balapan_karung.md",
+      "title": "Gula Merah Melawan Gravitasi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.587298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_balon_udara_mainan.md",
+      "title": "Perkara Pastri dan Penerbangan Portabel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.587298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bambu.md",
+      "title": "Krisis Renyah Di Hutan Bambu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.587298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_banana_split.md",
+      "title": "Kudapan Krisis Identitas Kontinental",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.588565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bandara.md",
+      "title": "Insiden Macaron di Landasan Pacu Lima",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.588565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bantal_leher.md",
+      "title": "Konspirasi Rasa Nyaman dan Almond Berlebih",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.589567+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_barang_KW_imitasi.md",
+      "title": "Krisis Krim Kriminal Kota Gemerlap",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.589951+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_barang_dari_kayu.md",
+      "title": "Pertemuan Paling Renyah Sedunia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.589951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_barang_sekali_pakai.md",
+      "title": "Manisan Fana Pembuka Semesta",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.590953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_baterai.md",
+      "title": "Riwayat Manisan Bertegangan Tinggi di Kota Angin-Angin",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.590953+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_batu_karang.md",
+      "title": "Dekrit Manis Berbahan Dasar Sedimen",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.590953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_batu_permata.md",
+      "title": "Opera Batu Akik Rasa Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.592293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_batu_sungai.md",
+      "title": "Perihal Frekuensi Rasa dan Batu yang Bernyanyi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.592293+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_bayam.md",
+      "title": "Kelezatan Hijau Bulat Meragukan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.592293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_belajar_sistem_flashcard.md",
+      "title": "Metode Memori Manis Monsieur Dubois",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.593743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bengkel_servis_perbaikan.md",
+      "title": "Operasi Penyelamatan Kue Meringue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.593743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_benih.md",
+      "title": "Kiamat Kecil Rasa Kacang Badam",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.593743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_berburu.md",
+      "title": "Ekspedisi Biskuit Warna-warni di Belantara Konkrit",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.595117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_beton.md",
+      "title": "Bencana Pastel di Proyek Fondasi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.595117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bilangan_tak_berhingga.md",
+      "title": "Saga Kue Manis dan Angka-Angka yang Enggan Berhenti",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.596615+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kue_macaron_bintang_laut.md",
+      "title": "Kudapan Kosmik Pantai Kusam",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.596615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_bis_kota.md",
+      "title": "Insiden Kromatik di Angkutan Umum Nomor Tujuh",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.597623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bola_kristal.md",
+      "title": "Ramalan Renyah Berwarna Pudar",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.597623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bonsai.md",
+      "title": "Pastri Pohon Kerdil Bikin Pusing",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.598563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_botol_susu_bayi.md",
+      "title": "Operasi Ungu Lavender Lullaby",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.599117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_brownies_coklat.md",
+      "title": "Perang Manisan Antar Kasta",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.599117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_buah_apukat.md",
+      "title": "Balada Alpukat Lembek dan Biskuit Prancis Mungil",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.599117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bubur_(konteks__makanan).md",
+      "title": "Perang Renyah Lembek Kembang Sepatu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.600619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_buket_bunga.md",
+      "title": "Operasi Manisan Pastel Penghilang Akal",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.600619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_buku_bergambar.md",
+      "title": "Manual Instruksi Lingkaran Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.601556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_buku_mewarnai.md",
+      "title": "Revolusi Renyah Berwarna Permen",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.602131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manisnya Kesalahpahaman Verbal",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.602633+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_buku_tahunan.md",
+      "title": "Balada Manisan Bundar dan Memori Distorsi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.602633+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_buku_teka-teki_silang.md",
+      "title": "TekaTeki Manis Berujung Runyam",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.603635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_buku_tulis.md",
+      "title": "Riwayat Renyah di Antara Lembaran Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.603635+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_bumper_cars.md",
+      "title": "Insiden Pistachio di Lintasan Senggol",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.604649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bunga_bangkai.md",
+      "title": "Aroma yang Mengguncang Adonan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.604649+00:00",
+      "readingTimeMinutes": 15
+    },
+    {
+      "name": "kue_macaron_bunga_matahari.md",
+      "title": "Insiden Kelopak Kuning dan Kegelisahan Koki Kue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.605665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_bungkus_dari_daun_pisang.md",
+      "title": "Legitimasi Rasa Lintas Benua di Atas Sehelai Daun",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.605665+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_burung_dodo.md",
+      "title": "Perburuan Resep Legendaris Dodo Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.606667+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_cacing_tanah.md",
+      "title": "Manisan Mewah dari Perut Bumi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.606667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_capybara.md",
+      "title": "Kejuaraan Adonan Paling Tenang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.607570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_cat_air.md",
+      "title": "Pigmen Penganan Pening Kepala",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.607570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_caviar.md",
+      "title": "Konspirasi Rasa di Lembah Keringat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.607570+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_cawan_mangkok.md",
+      "title": "Kromatik Kontainer Kudapan Konfeksioneri",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.608653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_celengan.md",
+      "title": "Riwayat Tabungan Rasa Lavender di Kota Tepian Angin",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.608653+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_cengkeh.md",
+      "title": "Misteri Aroma Ganda Pastri Prancis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.609982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_centaur.md",
+      "title": "Manusia Setengah Pastri",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.609982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_cheat_game.md",
+      "title": "Kode Manis Pengacau Semesta Kecil",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.609982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_cosplay.md",
+      "title": "Kompetisi Kostum Rasa Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.611637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_cryptozoology.md",
+      "title": "Gula Halus dan Hewan Khayal",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.611637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_cumi-cumi.md",
+      "title": "Saga Manisan Tentakel di Kembang Jepun Basah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.611637+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_dadu.md",
+      "title": "Risiko Renyah Rasa Acak",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.612783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Analisis Nutrisi Sebuah Misteri Merah Jambu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.613838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Stabiliser Fosfat Yang Sebaiknya Tidak Ditanyakan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.613838+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_dasar_palung_mariana.md",
+      "title": "Manisan Tekanan Tinggi Samudera Raya",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.614842+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_daun_kering.md",
+      "title": "Problematika Pastri Pada Tumpukan Rerumputan Kering",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.616062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_debu.md",
+      "title": "Perang Pastri Melawan Partikel Udara",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.616062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_deja_vu.md",
+      "title": "Konspirasi Rasa dan Kenangan Ganda",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.617074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_dendeng.md",
+      "title": "Manis Gurih Bikin Pening",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.617074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_di_atas_meja_makan.md",
+      "title": "Operasi Cakram Manis Di Bidang Cokelat Tua",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.617074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_diet_keto.md",
+      "title": "Strategi Gula Tersembunyi Berbalut Lemak",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.618099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_diet_paleo.md",
+      "title": "Lelaki Purba Dan Kue Warna Warni",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.618099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_dispenser.md",
+      "title": "Peristiwa Gula Halus di Mesin Pendingin Air",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.619125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_dodecahedron.md",
+      "title": "Misteri Manisan Bersegi Dua Belas di Tepi Jalan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.619125+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_dramatic_exit.md",
+      "title": "Kembang Gula Pamit Mundur Teratur",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.620158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_dungeon_gelap.md",
+      "title": "Petualangan Manis di Lorong Lembab",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.620158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_durian.md",
+      "title": "Invasi Aroma di Rue de Batavia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.621185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Manisan Mikrochip Ungu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.621185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_efek_placebo.md",
+      "title": "Manisan Warna Warni Penyembuh Jiwa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.622212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_ekspresi_wajah.md",
+      "title": "Kudapan Mungil Pengatur Mimik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.622212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_emas_sepuhan.md",
+      "title": "Kelezatan Fana Berlapis Kilau Palsu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.623239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_emoji_dan_atau_emoticon.md",
+      "title": "Ekspresi Manis Yang Membingungkan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.623239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_ending_alternatif.md",
+      "title": "Manis yang Menggelinding ke Jurang Lain",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.623239+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_flash_disk.md",
+      "title": "Konspirasi Rasa Almond Digital",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.624272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_food_court.md",
+      "title": "Kronik Kromatik Kudapan Kuantum",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.624272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_fotokopi.md",
+      "title": "Replikasi Rasa Vanila Beige yang Meragukan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.625300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_gado-gado.md",
+      "title": "Anomali Almond dan Kacang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.625300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_game_RPG.md",
+      "title": "Level Manis Penghancur Realitas",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.626348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_game_bajakan.md",
+      "title": "Operasi Pastel Pengacau Piksel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.627566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_game_open_world.md",
+      "title": "Krisis Gula di Jagat Pixel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.628588+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_ganggang.md",
+      "title": "Kiamat Kecil Rasa Karamel Asin",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.628588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_gantungan_baju.md",
+      "title": "Konspirasi Kudapan Manis dan Alat Penggantung Garmen",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.629705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_garansi.md",
+      "title": "Pastel Permanen dan Prosedur Absurd",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.629705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_gaya_dramatis.md",
+      "title": "Tragedi Renyah di Sudut Kota",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.630541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_gayung_air.md",
+      "title": "Warna Warni Rasa Tunggal",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.630541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_genangan.md",
+      "title": "Lingkaran Manis di Atas Aspal Basah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.631570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_gergaji.md",
+      "title": "Kudapan Renyah dan Decitan Melengking",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.632309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_grafika_komputer.md",
+      "title": "Algoritma Rasa Manis Tak Terhingga",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.632309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_gramafon.md",
+      "title": "Opera Tepung Almond dan Jarum Antik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.633311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_green_energy.md",
+      "title": "Revolusi Hijau Rasa Kacang Pistachio",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.633311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_gula_pasir.md",
+      "title": "Regulasi Gula Membawa Petaka",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.634165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_gulai_kambing.md",
+      "title": "Perang Piring Paling Tidak Perlu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.634165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_gurita.md",
+      "title": "Misteri Delapan Kaki Rasa Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.634165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_hadiah_promo.md",
+      "title": "Lingkaran Gula Tak Berujung",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.635573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_halloween.md",
+      "title": "Pergulatan Batin Tepung Almon di Malam Pekat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.635573+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kue_macaron_happily_ever_after.md",
+      "title": "Perburuan Resep Renyah Berwarna Pelangi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.636576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_hiasan_dinding.md",
+      "title": "Orde Warna Pastel dan Kepanikan Selasa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.636576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_hidroponik.md",
+      "title": "Pertumbuhan Gula-Gula di Kebun Cair",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.637457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_higienitas.md",
+      "title": "Misteri Merengue Mikroskopis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.637947+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_hitungan_1+1=2.md",
+      "title": "Sebuah Teorema Manis yang Meresahkan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.637947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_hompimpa.md",
+      "title": "Saga Kue Bundar dan Nasib Persimpangan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.639124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_idle_game.md",
+      "title": "Klik Demi Klik Menuju Kelezatan Algoritmik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.639124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_igloo.md",
+      "title": "Operasi Manisan Beku Nomor Tujuh",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.640126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_ikan_bandeng.md",
+      "title": "Balada Pencicip Ikan Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.640126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_ikan_kepala.md",
+      "title": "Kelezatan Meragukan dari Laut Dalam",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.641126+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_ikan_sidat.md",
+      "title": "Elegi Untuk Seekor Belut Elektrik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.641126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_ilalang_(alang-alang).md",
+      "title": "Pastri Liar di Tengah Kota",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.641126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_info_genetik_DNA.md",
+      "title": "Rahasia Renyah Berkode Genom",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.642457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Manis di Dalam Grid Tak Kasat Mata",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.642457+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_irigasi.md",
+      "title": "Kanal Gula Almond dan Impian Paskahala",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.643576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_jadwal_mendadak.md",
+      "title": "Kepanikan Manis di Kota Kromatik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.643576+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_jagung.md",
+      "title": "Mandat Manis Berbiji Aneh",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.644849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_jahe.md",
+      "title": "Rahasia Rimpang Manis Kota Grumbleshire",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.644849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jaket.md",
+      "title": "Anomali Garderob dan Kudapan Kenyal",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.646336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jaket_hujan.md",
+      "title": "Konspirasi Lapisan Kedap Air",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.646336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jam_pasir.md",
+      "title": "Manisnya Penantian Absurd",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.647338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_jam_saku.md",
+      "title": "Krisis Kronologis Rasa Kacang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.647709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jamu_tradisional.md",
+      "title": "Konspirasi Kunyit Asam Merengue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.647709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jamur.md",
+      "title": "Risalah Gula dan Spora",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.648711+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_jamur_truffle.md",
+      "title": "Dekrit Jamur Untuk Kue Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.648711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_jaring_laba-laba.md",
+      "title": "Elegi Benang Halus dan Gula Tepung di Sudut Atap",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.648711+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_jaring_nelayan.md",
+      "title": "Balada Jaring Manis di Pantai Kurcaci Merah Muda",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.650090+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_jaringan_server.md",
+      "title": "Krisis Kuki Komputasi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.650090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_jebakan_perangkap.md",
+      "title": "Konspirasi Kue Kenari Ungu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.651093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_jembatan_gantung.md",
+      "title": "Manisan Goyah Penghubung Dua Tebing",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.651532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jepit_rambut.md",
+      "title": "Konspirasi Jepit Rambut Azure",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.651532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jepitan_baju.md",
+      "title": "Misteri Manisan Ungu dan Penjepit Pakaian",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.652462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jimat_keberuntungan.md",
+      "title": "Nasib Manis Berbentuk Bulat Kecil",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.652462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_jump_scare.md",
+      "title": "Kudapan Manis Penyebab Serangan Jantung Ringan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.653465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kaca_pembesar.md",
+      "title": "Misteri Renyah di Bawah Lensa Cembung",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.653465+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_kafein.md",
+      "title": "Konspirasi Pastel di Jam Tiga Sore",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.654629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kain_lap.md",
+      "title": "Elegi Sepotong Kain Lap dan Manisan Busa Telur Penuh Perenungan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.655180+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_kain_sutra.md",
+      "title": "Konflik Krusial Krunchy vs. Krémeux",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.655180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kaktus.md",
+      "title": "Tanaman Berduri Dan Kue Rapuh",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.656149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kaldu.md",
+      "title": "Elegi Tepung Almond dan Kuah Semur Ayam Nenek",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.656149+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "kue_macaron_kalender_meja.md",
+      "title": "Keajaiban Manis Hari Selasa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.657386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kalkun.md",
+      "title": "Konspirasi Remah Paling Meresahkan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.657386+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kamera_film.md",
+      "title": "Resep Rahasia Lensa Kedaluwarsa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.657386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_kamera_pinhole.md",
+      "title": "Persekutuan Lingkaran Manis Berlubang Jarum",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.658750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kamera_polaroid.md",
+      "title": "Algoritma Gula Almond dan Lensa Sekali Pakai",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.658750+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kapak_batu.md",
+      "title": "Prahara Merengue Prasejarah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.659752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kapur.md",
+      "title": "Legitimasi Rasa Bubuk Batu di Pesisir Berdebu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.659752+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_karaoke.md",
+      "title": "Mikrofon Berlapis Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.661085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_karat_logam.md",
+      "title": "Krisis Renyah Berkarat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.661085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_karet_gelang.md",
+      "title": "Perburuan Pengikat Elastis Berwarna Pastel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.662085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kari_ayam.md",
+      "title": "Operasi Serbuk Biru Langit",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.662085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_karnaval.md",
+      "title": "Perburuan Renyah di Republik Manisan Apung",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.663125+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_kartu_koleksi.md",
+      "title": "Manisan Mikro dan Obsesi Makro",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.663125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kartu_kredit.md",
+      "title": "Tagihan Rasa Almond Berujung Petaka",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.664172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_kartu_remi.md",
+      "title": "Konvensi Bulat Renyah Bertanda Hati",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.664172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_karung_goni.md",
+      "title": "Balada Biskuit Meringue dan Karung Goni",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.665173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kata-kata_motivasi.md",
+      "title": "Pastel Pembawa Pesan Perubahan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.665173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kayu_bakar.md",
+      "title": "Elegi Sepotong Kayu dan Manisan Busa Telur",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.665989+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_keamanan_siber.md",
+      "title": "Rahasia Retak Keripik Siber Nenek",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.665989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kebun_buah.md",
+      "title": "Hikayat Manisan Warna-Warni dari Kebun Belakang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.667128+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kue_macaron_kecap_manis.md",
+      "title": "Anomali Gula Bundar Cokelat Pekat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.667926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kecepatan_download.md",
+      "title": "Koneksi Kulinari Kosmik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.668490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_kedelai.md",
+      "title": "Revolusi Renyah di Bantar Kedelai",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.668490+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kue_macaron_kelinci.md",
+      "title": "Elegi Tepung Gula di Senja Kelabu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.669492+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_kembang_api.md",
+      "title": "Ledakan Manis di Kota Goyang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.670008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kemenyan.md",
+      "title": "Aroma Manis Berasap di Ujung Lidah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.670008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kenaikan_gaji.md",
+      "title": "Operasi Gula Halus di Distrik Dua Belas",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.671133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kenaikan_pangkat.md",
+      "title": "Manisnya Mendaki Tangga Korporat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.671133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kepadatan_penduduk.md",
+      "title": "Menara Manis Menuju Masa Depan Sempit",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.671133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kepunahan_dinosaurus.md",
+      "title": "Runtuhnya Reptilia Akibat Resep Rahasia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.672532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_keramik_antik.md",
+      "title": "Operasi Piring Terbang Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.672992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_keran_air.md",
+      "title": "Pusaran Rasa Pipa Ledeng",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.672992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kerang_mutiara.md",
+      "title": "Kelezatan Berkilau yang Diragukan Keberadaannya",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.674217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kerja_part_time.md",
+      "title": "Fenomena Manis di Persimpangan Realitas",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.674217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kertas_kado.md",
+      "title": "Krisis Kromatik Konfeksioneri",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.675220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kertas_karbon.md",
+      "title": "Formulir Manis Tujuh Rangkap",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.676264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_keyboard_komputer.md",
+      "title": "Krisis Krumble Ketik Merengue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.676264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kincir_angin.md",
+      "title": "Angin Membawa Aroma Raspberi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.677277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_klub_debat.md",
+      "title": "Perdebatan Renyah Berwarna Pastel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.677277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kolam_hias.md",
+      "title": "Drama Pastel di Tepi Perairan Tenang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.678293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kolam_renang.md",
+      "title": "Peristiwa Teh Tawar dan Manisan Bundar",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.678293+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_kolong_tempat_tidur.md",
+      "title": "Konspirasi Renyah di Alam Bawah Kasur",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.678293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_komik_jepang_(manga).md",
+      "title": "Kelezatan Warna-Warni Sang Ksatria Pastel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.679315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kompor.md",
+      "title": "Konspirasi Tepung Almond yang Terlalu Halus",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.679315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_koper.md",
+      "title": "Perjalanan Manis Menuju Entah Berantah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.680339+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_kota_obat.md",
+      "title": "Manisan Mungil Pemicu Keributan Farmasi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.681364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kotak_kardus.md",
+      "title": "Saga Manis Kotak Kertas Kumal",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.681364+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_kotak_obat.md",
+      "title": "Manisan Mungil Pengubah Perasaan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.682394+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kue_macaron_kotak_pensil.md",
+      "title": "Spektrum Manis Persuasi Grafit",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.682394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kristal_salju.md",
+      "title": "Manisan Dingin dan Ambisi Setengah Hangat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.683419+00:00",
+      "readingTimeMinutes": 15
+    },
+    {
+      "name": "kue_macaron_kuburan_kapal.md",
+      "title": "Kelezatan di Pelabuhan Karam",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.683419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kuda_nil.md",
+      "title": "Operasi Pencurian Biskuit Merengue Warna Warni",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.683419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_kue_mochi.md",
+      "title": "Balada Gula Halus dan Tepung Ketan di Persimpangan Takdir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.684443+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_kunci_inggris.md",
+      "title": "Konspirasi Warna Lembayung dan Kunci Pas yang Terlupakan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.684443+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_kupon_diskon.md",
+      "title": "Operasi Kromatik Kue Kenari dan Kupon Keramat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.685468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kupu-kupu.md",
+      "title": "Revolusi Renyah Sayap Pelangi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.686187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_kursi_beroda.md",
+      "title": "Manuver Manis Beroda Gila",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.686961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_kursi_goyang.md",
+      "title": "Balada Biskuit Berwarna dan Kursi Pensiunan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.686961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_label_harga.md",
+      "title": "Lingkaran Manis Sumber Petaka Finansial",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.687963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_labirin.md",
+      "title": "Perangkap Manis di Persimpangan Tanpa Akhir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.687963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_lada_hitam.md",
+      "title": "Keajaiban Pedas Manisan Pak Dudung yang Menggelitik Saraf Tawa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.687963+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_lagu_anak-anak.md",
+      "title": "Balada Kue Terbang dan Nada Minor yang Mengganggu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.689325+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_lagu_jadul.md",
+      "title": "Manisan Mungil Memutar Memori",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.689325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_lampion.md",
+      "title": "Misteri Merengue Mengambang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.690327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_lampu_petromax.md",
+      "title": "Kegemilangan Gula dan Desisan Parafin",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.690327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_lampu_sorot.md",
+      "title": "Konspirasi Kue Kenari Di Bawah Sinar Kejayaan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.690327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_lampu_tidur.md",
+      "title": "Pendar Rasa di Bawah Kap Lampu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.691732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_latihan_kebugaran.md",
+      "title": "Pergulatan Adonan dan Otot",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.692736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_layang-layang.md",
+      "title": "Risalah Angin Manis dan Benang Kusut",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.692736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_lebah.md",
+      "title": "Opera Sabun Rasa Kacang Polong di Sarang Lebah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.693738+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kue_macaron_lemak_nabati.md",
+      "title": "Elegi Mentega dan Simfoni Margarin Terbang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.694968+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_lemari_laci.md",
+      "title": "Lemari Warisan dan Konspirasi Meringue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.695966+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_lilin_ulang_tahun.md",
+      "title": "Tragedi Termodinamika di Pesta Penganan Mungil",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.696366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_loket.md",
+      "title": "Manisnya Birokrasi Rasa Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.696366+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_lumpur.md",
+      "title": "Pastri Premium Lumpur Perkotaan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.697367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_mahkota.md",
+      "title": "Manisan Kerajaan Pencabut Gigi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.697367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_mahluk_mitologi.md",
+      "title": "Pastri Legendaris Paling Merepotkan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.697367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_main_hujan.md",
+      "title": "Kejar Rasa Manis di Tengah Deras Meteorologi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.698759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_majalah_fesyen.md",
+      "title": "Krisis Kromatik di Puncak Piramida Pastri",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.698759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_makanan_beku.md",
+      "title": "Keriput Manis Pendingin Raya",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.699762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_makanan_impor.md",
+      "title": "Pastel Warna Warni Penakluk Perbatasan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.700119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_makanan_manis.md",
+      "title": "Memoar Manis Seorang Detektif Amatir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.700119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_makanan_mentah.md",
+      "title": "Perang Pastri Melawan Prahara Pepaya",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.701122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_manisan.md",
+      "title": "Simfoni Gula di Persimpangan Takdir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.701596+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_map_folder.md",
+      "title": "Pastel Paling Penting di Departemen Pengembangan Entah Apa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.702362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_marmer.md",
+      "title": "Konspirasi Almond Batu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.702362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_masker_wajah.md",
+      "title": "Opera Sabotase Almond dan Lumpur Laut",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.702362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_maskot_hewan.md",
+      "title": "Kudapan Kuantum dan Kegelisahan Seekor Mamalia Pengerat Profesional",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.703766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_mata_kucing.md",
+      "title": "Balada Manisan Berkilau dan Penglihatan Felin",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.703766+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_medali.md",
+      "title": "Perburuan Medali Merah Jambu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.703766+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_medusa.md",
+      "title": "Goncangan Manis Para Kepala Ular",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.705244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_meja_bundar_ksatria.md",
+      "title": "Perkara Kue Mungil di Meja Keramat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.705244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_meme_lucu.md",
+      "title": "Pastel Pentagon dan Paradoks Piksel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.706429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_menanam_padi.md",
+      "title": "Panen Manis di Sawah Renyah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.706429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_mengukus_(steaming).md",
+      "title": "Perhelatan Penganan Lembap Tak Terduga",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.707432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_mercusuar.md",
+      "title": "Harmoni Rasa di Puncak Menara Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.708462+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_meriam.md",
+      "title": "Balada Gula Almond dan Ledakan Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.708462+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_mesin_diesel.md",
+      "title": "Mesin Manis Berasap Pekat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.709910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_mesin_jet.md",
+      "title": "Roket Rasa Vanila di Langit Dapur",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.709910+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_mesin_tik.md",
+      "title": "Ribut Manis Mesin Ketik Tua",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.710912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_mesin_uap.md",
+      "title": "Revolusi Rasa Bertenaga Batubara",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.711533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_meteor_jatuh.md",
+      "title": "Kejatuhan Benda Angkasa Rasa Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.712330+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_metode_modern_pesugihan_instan.md",
+      "title": "Renyahnya Solusi Finansial Sekali Gigit",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.712330+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_mikrotransaksi.md",
+      "title": "Revolusi Rasa Per Gigitan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.712330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_minotaur.md",
+      "title": "Saga Manis Berkepala Banteng",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.713480+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_minuman_kaleng.md",
+      "title": "Manisnya Regulasi Rasa Kersen",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.713480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_mixer_kue.md",
+      "title": "Kejuaraan Adonan Paling Rumit Sedunia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.714759+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_monopoli.md",
+      "title": "Penganan Manis di Kotak Peluang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.714759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_nail_art.md",
+      "title": "Manisan Jari yang Mengguncang Fondasi Pastri",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.715624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_nama_produk.md",
+      "title": "Kisah Lingkaran Gula dan Birokrasi Nama",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.715624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_night_market.md",
+      "title": "Prahara Manisan Warna Warni di Senja Hari",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.716550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_nitrogen_cair.md",
+      "title": "Bencana Merengue Superdingin",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.716550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_nonton_maraton_(binge_watching).md",
+      "title": "Elegi untuk Episode Terakhir dan Kue Rapuh",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.717745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_oksigen.md",
+      "title": "Riwayat Manis Molekul Hampa Udara",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.717745+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_oli_mesin.md",
+      "title": "Operasi Pelumasan Manisan Prancis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.718746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_oven_(utk_makanan).md",
+      "title": "Perkara Getaran Gula Halus",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.718746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pabrik.md",
+      "title": "Presisi Adalah Konsep yang Fleksibel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.718746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pajangan.md",
+      "title": "Epope Macaron Merah Jambu yang Bergetar Secara Filosofis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.720131+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_pameran_budaya.md",
+      "title": "Drama Meringue di Panggung Antropologi Amatir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.720131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_panci_presto.md",
+      "title": "Revolusi Renyah Bertekanan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.721133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_pandangan_alternatif.md",
+      "title": "Biskuit Mungil Pemecah Belah Bangsa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.721133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_panel_kontrol.md",
+      "title": "Operasi Pastel Presisi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.721133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_paradoks.md",
+      "title": "Manisan Mungil Penyebab Migrain Metafisik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.722570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_partikel_subatomik.md",
+      "title": "Kelezatan Kuantum Pastri Profesor",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.722570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pasar_malam.md",
+      "title": "Kiamat Kecil Rasa Frambos",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.724352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_pasar_ternak.md",
+      "title": "Operasi Pastel Warna di Pusat Perdagangan Hewan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.724352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pasir_hisap.md",
+      "title": "Resep Rahasia Tenggelam Perlahan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.725354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kejuaraan Manisan Elit Berbayar",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.725354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_payung.md",
+      "title": "Konspirasi Renyah Pinggir Jalan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.725354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pejabat_penting.md",
+      "title": "Perihal Kue Kenari dan Protokol Presisi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.726841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_pelapisan_krom.md",
+      "title": "Kisah Gemilang Macaron Berlapis Logam Mulia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.726841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pelet_makanan_ternak.md",
+      "title": "Manisan Mungil Petaka Nutrisi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.726841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Angkat Tanah Rasa Kacang Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.728188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pemotong_kuku.md",
+      "title": "Elegi Sebuah Kepingan Logam dan Kue Bundar Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.728188+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_penanda_buku.md",
+      "title": "Manisnya Halaman yang Terlewat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.729190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_penghapus_karet.md",
+      "title": "Perkara Pastel Penghapus Utang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.729190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_penghapus_papan_tulis.md",
+      "title": "Amuk Merengue Akibat Alat Kebersihan Berserat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.729190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_penimbunan_(hoarding_disorder).md",
+      "title": "Balada Manis dari Apartemen yang Terlalu Penuh",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.730566+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_penjilidan.md",
+      "title": "Kodeks Kembang Gula Krispi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.730566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_penyeberangan_jalan.md",
+      "title": "Perkara Pastel di Persimpangan Pagi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.731886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pepaya.md",
+      "title": "Dekrit Pepaya dan Dilema Almond Bubuk",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.732266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_percetakan.md",
+      "title": "Manual Merengue Berwarna Magenta",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.732266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pergerakan_saham.md",
+      "title": "Spekulasi Rasa Vanila Volatil",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.733268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_perhiasan_imitasi.md",
+      "title": "Kudapan Keliru Kalung Palsu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.733268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_permainan_bekel.md",
+      "title": "Saga Renyah di Tepian Lapangan Bekel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.734074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_permainan_roguelike.md",
+      "title": "Manisan Maut Babak Berulang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.734074+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_permainan_tebak_kata.md",
+      "title": "Manisnya Kata Terlarang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.735076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_perpustakaan.md",
+      "title": "Insiden Biskuit Bundar Berwarna",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.735076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_persediaan.md",
+      "title": "Melodi Manis di Metropolis Terapung",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.735076+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_piala_kemenangan.md",
+      "title": "Piala Itu Rupanya Butuh Perawatan Rutin",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.736468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Spektrum Sengsara Seorang Pembuat Kue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.736468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_pintu_keluar.md",
+      "title": "Gebrakan Manis di Gerbang Kelabu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.737471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_pipa_pvc.md",
+      "title": "Kerapuhan Presisi Pipa Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.738030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pipa_rokok.md",
+      "title": "Manisan Renyah dan Asap Beraroma Ambigu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.738800+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_piramid.md",
+      "title": "Struktur Rapuh Nan Ambisius",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.738800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_plat_nomer_kendaraan.md",
+      "title": "Algoritma Kudapan Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.739803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_plot_twist.md",
+      "title": "Keajaiban Rapuh Bulatan Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.739803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pohon_sakura.md",
+      "title": "Manisnya Dendam Kelopak Merah Muda",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.740904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pojok_terpencil_kota.md",
+      "title": "Rapsodi Manis di Gang Buntu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.740904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pompa_vakum.md",
+      "title": "Insiden Merengue Rendah Tekanan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.741907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_popcorn.md",
+      "title": "Kudapan Bundar dan Letupan Tak Terduga",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.742436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_powerbank.md",
+      "title": "Misteri Energi Rasa Vanila di Kota Angin Ribut",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.742436+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_prasasti.md",
+      "title": "Babad Gula Batu Aksara Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.743437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_printer_dot_matrix.md",
+      "title": "Orkestra Renyah Penggoyang Gigi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.743437+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_proposal_bisnis.md",
+      "title": "Spektrum Emosi Adonan Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.743437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_prosotan.md",
+      "title": "Elevasi Elips Eksentrik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.744920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_proyektor_presentasi.md",
+      "title": "Konspirasi Gula Halus dan Optik Kantor",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.744920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pulau_terpencil.md",
+      "title": "Konspirasi Tepung Kelapa",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.745837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_pusat_oleh-oleh_khas.md",
+      "title": "Gerai Warna-Warni Pengubah Nasib",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.746505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_raja_midas.md",
+      "title": "Balada Renyah Raja Penggemar Kue Bulat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.746505+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_rak_buku.md",
+      "title": "Rak Buku Beraroma Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.747507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_ramalan_bintang.md",
+      "title": "Nasib Manis di Persimpangan Merkurius",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.747507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_rapat_rutin.md",
+      "title": "Agenda Ganjil dan Amukan Amandel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.747507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_rautan_pensil.md",
+      "title": "Rahasia Renyah Di Balik Serutan Pensil",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.748969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Manisan Kuda Terbang Yang Berisik",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.748969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_rice_cooker.md",
+      "title": "Balada Penanak Nasi Berwarna Fuchsia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.748969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_roda_keberuntungan.md",
+      "title": "Balada Penganan Delikat dan Roda Penentu Nasib yang Agak Rewel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.750364+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_roller_coaster.md",
+      "title": "Pergulatan Adonan di Lereng Gravitasi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.750364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_rolling_pin_kayu.md",
+      "title": "Pusaka Dapur Pengguncang Semesta Pastri",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.751366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_ruang_istirahat.md",
+      "title": "Insiden Pastri Pastel di Area Relaksasi Korporat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.751366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_rumah_kaca.md",
+      "title": "Manisan Mekanis di Surga Gelas",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.752334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_rumput.md",
+      "title": "Rumput Lebih Hijau di Sisi Pencuci Mulut",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.752334+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_sabuk_pengaman.md",
+      "title": "Keajaiban Sabuk Pengaman Rasa Vanila di Persimpangan Takdir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.753417+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_sabun_cuci_tangan.md",
+      "title": "Aroma Sabotase Rasa Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.754437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_saham.md",
+      "title": "Spekulasi Manis di Pasar Modal Rasa Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.755329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_santan_kelapa.md",
+      "title": "Manisnya Bencana Kelapa Muda",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.755329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_saos_tomat.md",
+      "title": "Elegi Manis Saus Tomat di Kota Renyah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.756363+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_saripati.md",
+      "title": "Esensi Manis di Ujung Sendok Teh",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.756363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_scrabble.md",
+      "title": "Alfabet Manis Penuh Teka Teki",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.756363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_script_otomatis.md",
+      "title": "Manisnya Bug Tak Terduga",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.757387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_seafood.md",
+      "title": "Sebuah Ode Untuk Kerang Dalam Kue Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.757387+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Balada Manis Karcis Akses Khusus Kue Bulat Warna-Warni",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.758413+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kue_macaron_sebatang_bambu.md",
+      "title": "Kisah Kue Renyah dan Tongkat Melodi Takdir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.758413+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_sekolah_hewan_peliharaan.md",
+      "title": "Hiruk Pikuk Pastel di Pendidikan Fauna",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.759447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_seledri.md",
+      "title": "Anomali Almond dan Aroma Anyir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.759447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_semir_sepatu.md",
+      "title": "Kelezatan Sepatu Bot Baron",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.760814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_semprotan_serangga.md",
+      "title": "Macaron Merana Menantang Semprotan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.761380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kontes Kue Kenari Kecil Keterlaluan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.761380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_serat_optik.md",
+      "title": "Lingkaran Manis Berkecepatan Cahaya",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.762417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_serbet_meja.md",
+      "title": "Insiden Kromatik di Patiseri Pamplemousse",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.762417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_serbuk_gergaji.md",
+      "title": "Debu Kayu Abadi Rasa Badam",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.763266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_seruling.md",
+      "title": "Konspirasi Krenyes di Kontes Kuliner Kurcaci",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.763266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_servis_online_berbayar.md",
+      "title": "Rapsodi Rasa Digital di Rak Kue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.764268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_shower_gel.md",
+      "title": "Aroma Krisis Identitas Mandi Pagi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.764268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Pastri Pastel dan Pencarian Pinggiran",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.764268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_sinar_matahari.md",
+      "title": "Cahaya Fajar dan Derita Kue Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.765640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_singgasana.md",
+      "title": "Singgasana Manis Yang Goyah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.765640+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_sisa_makanan.md",
+      "title": "Balada Puing Manisan yang Menyesatkan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.766643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_sistem_gacha.md",
+      "title": "Probabilitas Rasa Vanila yang Dipertanyakan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.767752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_sistem_operasi_komputer.md",
+      "title": "Kerusakan Sistem Rasa Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.768757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_sistem_penanggalan.md",
+      "title": "Riwayat Manis Penghitung Hari",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.769244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_skuter.md",
+      "title": "Perjalanan Gula Halus Beroda Dua",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.769244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_slow_cooking.md",
+      "title": "Kesabaran Adalah Kunci Tapi Jangan Sampai Berkarat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.770256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_sol_sepatu.md",
+      "title": "Kudapan Alas Kaki Revolusioner",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.771280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_sop_ayam.md",
+      "title": "Pertarungan Abadi di Garis Sendok",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.771280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_sop_buntut.md",
+      "title": "Operasi Pastel dan Kuah Mendidih",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.772315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_spesimen_yang_diawetkan.md",
+      "title": "Manisan Mungil dari Masa Silam yang Membingungkan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.772315+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_spons_cuci_piring.md",
+      "title": "Kronik Renyah dan Kenyalan yang Tak Terduga",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.773342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kue Prancis Penambah Semangat Atau Apalah Itu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.773342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Insiden Merah Jambu di Birokrasi Lembab",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.774369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_stasiun_kereta_api.md",
+      "title": "Perihal Pastri dan Peron Penuh Perkara",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.774369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_stempel.md",
+      "title": "Perangko Manis Pembawa Petaka",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.775397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_stiker_anak-anak.md",
+      "title": "Kegemparan Manis Akibat Stiker Sapi Tersenyum",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.775397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_stiker_di_medsos.md",
+      "title": "Fenomena Manis yang Merekatkan Jari",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.775397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_suara_pengumuman.md",
+      "title": "Perkara Pastel di Persimpangan Pikiran",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.776453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_sumur_tua.md",
+      "title": "Resep Rahasia Dasar Bumi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.777222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_superfood.md",
+      "title": "Kudapan Kosmik Pinggiran Kota",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.777222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_surat_jalan_logistik.md",
+      "title": "Perkara Kue Kenari dan Kertas Kargo Keramat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.778224+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_taksi.md",
+      "title": "Operasi Manisan Beroda Empat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.778224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tali_jemuran.md",
+      "title": "Gravitasi Gula Gula Gantung",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.779279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tali_rafia.md",
+      "title": "Revolusi Manis Pengikat Dunia",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.779279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tali_tambang.md",
+      "title": "Kelezatan Bersimpul di Pinggir Jurang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.780282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tali_untuk_loncat_tali.md",
+      "title": "Keributan Manis di Atas Parket",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.780701+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_taman_bermain.md",
+      "title": "Balistika Biskuit di Belantara Beton",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.780701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_taman_kota.md",
+      "title": "Balada Renyah di Taman Warna-Warni",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.781703+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_taman_safari.md",
+      "title": "Insiden Gula Tinggi Di Kandang Herbivora",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.781703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_tanda_seru.md",
+      "title": "Krisis Krim di Kelab Koma",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.781703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tanda_tanya.md",
+      "title": "Misteri Merengue Mematikan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.783090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_tanduk_rusa.md",
+      "title": "Getaran Gaib Kue Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.783776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tanggal_merah_di_kalender.md",
+      "title": "Merahnya Hari Libur Rasa Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.783776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_taplak_meja.md",
+      "title": "Konspirasi Kromatik Kudapan Konyol",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.784840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_teknik_sampling.md",
+      "title": "Proyeksi Probabilitas Penganan Pastel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.784840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_teko_minuman.md",
+      "title": "Operasi Pastel Pembawa Petaka",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.785875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_telenan_(alas_memotong).md",
+      "title": "Elegi Sepotong Alas Potong dan Mimpi Manis Merengue",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.785875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_telepon_umum_jadul.md",
+      "title": "Pastel Warna Warung Telepon",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.786899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_teleskop.md",
+      "title": "Teleskop Memburu Manisan Warna Warni",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.786899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_telur_(hasil_unggas_piaraan).md",
+      "title": "Opera Cangkang Telur Biru Pucat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:47.787902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tenaga_surya.md",
+      "title": "Kudapan Kosmik dari Panel Atap",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.787902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tepung_tapioka.md",
+      "title": "Revolusi Kenyal di Dunia Kue Kering",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.787902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tepung_terigu.md",
+      "title": "Misteri Adonan Merana di Rak Nomor Tiga",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.789297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_termometer.md",
+      "title": "Revolusi Rasa di Ambang Termal",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.789297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_termos.md",
+      "title": "Kudeta Manis di Kedai Kue Elit",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.790300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_terowongan.md",
+      "title": "Peraturan Nomor Tujuh Belas tentang Pastri",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.790702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_terumbu_karang.md",
+      "title": "Resep Rahasia Dasar Laut Rasa Almond",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.790702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tikar_anyaman.md",
+      "title": "Riwayat Renyah di Atas Serat Gula",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.791704+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kue_macaron_tiket_konser.md",
+      "title": "Prahara Rasa Manis Menuju Nada Sumbang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.792329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_timbangan_badan.md",
+      "title": "Angka Menurun Rasa Melambung",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.793300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tirai_jendela.md",
+      "title": "Anomali Gula dan Gorden",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.793300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tisu_toilet.md",
+      "title": "Pertarungan Rasa di Kota Serbet Basah",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.794303+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kue_macaron_topi_fedora.md",
+      "title": "Misteri Remah Manis di Pinggir Topi",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.794303+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kue_macaron_topi_timah.md",
+      "title": "Konspirasi Renyah di Sudut Kafe",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.795226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_tornado.md",
+      "title": "Pusaran Gula Halus di Lembah Manis",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.795226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_travel_murah.md",
+      "title": "Perburuan Manisan Pastel di Negeri Diskon Tiket Pesawat",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.796227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_tupai.md",
+      "title": "Operasi Almond Amarah Membara",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.796227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_tutup_botol.md",
+      "title": "Gempita Permen Mungil Beraroma Petaka",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.796227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_uang_mainan.md",
+      "title": "Revolusi Moneter Beraroma Vanila",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.797576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_ubin_lantai.md",
+      "title": "Elegi Manis di Atas Keramik Mengkilap",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.797576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_ukuran_spasi.md",
+      "title": "Misteri Manis Jarak Antar Semesta",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.798579+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "kue_macaron_ulat_bulu.md",
+      "title": "Misteri Macaron Merah Muda Menyala",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.799287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_video_VHS.md",
+      "title": "Balada Butiran Warna dan Garis-Garis Goyang",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.799287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_visual_novel.md",
+      "title": "Kiamat Manis di Layar Kaca",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.800366+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_voucher_belanja.md",
+      "title": "Manisnya Diskon di Persimpangan Takdir",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.800366+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kue_macaron_wahana_rumah_hantu.md",
+      "title": "Teror Tepung Almond dan Jeritan Palsu",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.801378+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_wajan_penggorengan.md",
+      "title": "Perkara Pastri dan Peralatan Dapur yang Meresahkan",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.801378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kue_macaron_waterpark.md",
+      "title": "Insiden Manis di Kolam Derita",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.802391+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kue_macaron_writer_s_block.md",
+      "title": "Opera Sabun Kertas dan Serangan Manisan Pastel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.802391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kue_macaron_zat_besi.md",
+      "title": "Pastri Logam Warna Pastel",
+      "path": "gemini/benda/426 Kue Macaron/kue_macaron_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:47.803416+00:00",
+      "readingTimeMinutes": 7
+    }
+  ],
+  "folders": [],
+  "fileCount": 461,
+  "readingTimeMinutes": 2637,
+  "totalFileCount": 461,
+  "totalReadingTimeMinutes": 2637,
+  "lastUpdated": "2025-05-09T03:39:03.564450+00:00"
+}

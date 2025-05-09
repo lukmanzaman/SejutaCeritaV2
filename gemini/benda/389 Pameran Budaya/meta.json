@@ -1,0 +1,2735 @@
+{
+  "name": "389 Pameran Budaya",
+  "path": "gemini/benda/389 Pameran Budaya",
+  "files": [
+    {
+      "name": "pameran_budaya_CSS_di_html.md",
+      "title": "Tatanan Ruang Warisan Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.915446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_DLC_(Downloadable_Content).md",
+      "title": "Warisan Leluhur Kini Dengan Konten Ekstra",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.915446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_GPU_terbaru.md",
+      "title": "Render Kearifan Lokal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.916596+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_Highlighter_warna-warni.md",
+      "title": "Simposium Stabilo Seribu Makna",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.916596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_Mesin_Babbage.md",
+      "title": "Mesin Peramal Kaos Kaki",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.917754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_TV_hitam_putih.md",
+      "title": "Gelombang Statis Merubah Sejarah Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.917754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_abakus_sempoa.md",
+      "title": "Ketika Manik Manik Berbicara Omong Kosong",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.917754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_abominable_snowman.md",
+      "title": "Misteri Bulu di Pesta Teh Budaya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.919071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_acara_17_agustusan.md",
+      "title": "Gebyar Merdeka Minus Logika",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.919071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_acara_sains_populer_di_tv.md",
+      "title": "Kebudayaan Molekuler Membingungkan Semesta",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.920074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_acara_tv_jadul.md",
+      "title": "Gema Statis dari Aula Berdebu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.920074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_adonan_semen.md",
+      "title": "Ketika Perekat Bangsa Ternyata Beton",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.920074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_agenda_kerja.md",
+      "title": "Manual Melipat Kekacauan Kota",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.921407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_air_kelapa.md",
+      "title": "Hidrasi Kultural di Lorong Lembab",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.921407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_alat_medis.md",
+      "title": "Ketika Puskesmas Bertemu Piramida",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.922410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_alat_olahraga.md",
+      "title": "Senam Pagi di Negeri Antah Berantah Budaya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.923522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_alat_pel.md",
+      "title": "Pel Suci dan Debu Abadi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.923522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_alat_pembuka_botol.md",
+      "title": "Tuas Pembebas Minuman Berkarbonasi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.924573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_alat_pembuka_kaleng.md",
+      "title": "Saga Pembuka Kaleng Terakhir",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.924573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_alat_peraga.md",
+      "title": "Alat Itu Harus Berbunyi Kucing",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.925475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_alat_sekolah.md",
+      "title": "Riwayat Ganjil Alat Tulis Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.925475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_amuba.md",
+      "title": "Gelaran Adat Istiadat Satu Sel",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.926432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_angin_sepoi-sepoi.md",
+      "title": "Festival Hembusan Nafas Kebudayaan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.926432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_angka_sial.md",
+      "title": "Angka Keramat dan Sendok Garpu yang Berkhianat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.927393+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_animatronik.md",
+      "title": "Algoritma Amarah Anak Magang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.927393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_antrian_panjang.md",
+      "title": "Barisan Panjang Menuju Koleksi Sendok Nasi Antik",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.927393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_api_unggun.md",
+      "title": "Festival Nyala Warisan Lembah Kelabu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.928396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_apokalips_zombie.md",
+      "title": "Museum Akhir Zaman Tetap Buka Sesuai Jadwal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.929157+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_aromaterapi.md",
+      "title": "Festival Aroma Nusantara dan Formulir Tiga Rangkap",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.929157+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_asap_tebal.md",
+      "title": "Festival Khidmat Berasap Pekat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.929157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_asinan_acar.md",
+      "title": "Riuh Piknik Cuka Semesta",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.930604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_aspirin.md",
+      "title": "Tablet Putih Penentu Nasib Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.931126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_atap_genteng.md",
+      "title": "Pertunjukan Atap yang Mengguncang Jiwa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.931126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_babi_hutan.md",
+      "title": "Insiden Aroma Tanah Basah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.932129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_baca_pidato.md",
+      "title": "Riuh Rendah Podium dan Pispot Prasejarah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.932129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bahasa_buatan.md",
+      "title": "Bahasa Yang Mengikat Seluruh Semesta Atau Sekedar Tali Sepatu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.933035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_bahasa_hewan.md",
+      "title": "Pekan Raya Kebun Binatang Pikiran",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.933035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bahasa_non-verbal.md",
+      "title": "Festival Angkat Bahu Sedunia",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.933035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_baju_selam.md",
+      "title": "Kedalaman Filosofis Kain Perca",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.934037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_baking_soda.md",
+      "title": "Riwayat Soda Kue di Aula Agung",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.934037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_balon_udara_mainan.md",
+      "title": "Balada Balon Terbang dan Birokrasi Berkeringat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.935324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_bambu.md",
+      "title": "Perhelatan Serat Lignin Tahunan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.935324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_banana_split.md",
+      "title": "Gelombang Pisang di Panggung Peradaban",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.936328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bandara.md",
+      "title": "Transit Tradisi yang Tertunda",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.936328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bantal_leher.md",
+      "title": "Leher Kaku Peradaban Hilang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.937802+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pameran_budaya_barang_dari_kayu.md",
+      "title": "Ukiran Nasib Di Papan Penggilasan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.937802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_baterai.md",
+      "title": "Departemen Baterai Warisan Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.938812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_batu_karang.md",
+      "title": "Balada Batu Berdengung dan Pak RT Bertinta",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.938812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_batu_permata.md",
+      "title": "Kilau yang Menyesatkan di Aula Kusam",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.939825+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_batu_sungai.md",
+      "title": "Bongkahan Kebanggaan Lokal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.939825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bayam.md",
+      "title": "Kekacauan Daun Hijau di Panggung Tradisi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.939825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_belajar_sistem_flashcard.md",
+      "title": "Kartu Dan Kekacauan Kultur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.941214+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_bengkel_servis_perbaikan.md",
+      "title": "Ketika Obeng Bertemu Interpretasi Seni",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.941214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_benih.md",
+      "title": "Tumbuh Subur di Tanah Antah Berantah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.942216+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_berburu.md",
+      "title": "Perburuan Warisan Sambal Terpedas",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.942216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_beton.md",
+      "title": "Peradaban Keras Kepala Dalam Bongkahan AbuAbu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.942216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_bis_kota.md",
+      "title": "Ziarah Antropologis di Atas Roda Karet",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.943540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_blender_dapur.md",
+      "title": "Perhelatan Jus Kebangsaan dan Blender Pemberontak",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.943540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bola_kristal.md",
+      "title": "Pameran Kebudayaan Berisiko Tinggi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.943540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bonsai.md",
+      "title": "Perhelatan Miniatur Paling Membingungkan Sejagad",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.944996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bor_tanah.md",
+      "title": "Festival Tanah Air Tercinta Goyang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.944996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_botol_susu_bayi.md",
+      "title": "Artefak Plastik Pengguncang Peradaban",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.944996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_bubur_(konteks__makanan).md",
+      "title": "Konferensi Tingkat Tinggi Perbuburan Global",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.945997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_buket_bunga.md",
+      "title": "Ketika Flora Bertemu Euforia Birokrasi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.946752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_buku_bergambar.md",
+      "title": "Festival Lipatan Kapasitas Maksimal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.946752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_buku_mewarnai.md",
+      "title": "Riwayat Warna Zaman Batu Yang Rumit",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.947754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_buku_pelajaran_bahasa_inggris.md",
+      "title": "Ensiklopedi Garam dan Kesalahpahaman Linguistik",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.947754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_buku_teka-teki_silang.md",
+      "title": "Teka Teki Silang di Aula Yang Agak Lengang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.947754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_buku_tulis.md",
+      "title": "Festival Kertas Tak Bertinta",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.949112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bumper_cars.md",
+      "title": "Kemacetan Budaya Di Arena Senggolan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.949112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_bunga_matahari.md",
+      "title": "Pesta Panen Kembang Matahari Nusantara Nyentrik",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.949112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_burung_dodo.md",
+      "title": "Kepak Sayap Terakhir di Aula Kebudayaan Pinggiran",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.950115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_cahaya_bulan.md",
+      "title": "Malam Ketika Patung Leluhur Mengedip",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.950115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_capybara.md",
+      "title": "Mamalia Meditatif Mengguncang Museum",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.951450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_cara_baru_pengawetan_makanan.md",
+      "title": "Gempita Gastronomi Getir",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.951450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_cat_air.md",
+      "title": "Pigmen Pemicu Perdebatan Sengit",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.952635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_cawan_mangkok.md",
+      "title": "Gema Kejayaan Mangkuk Sereal Kuno",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.952635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_celengan.md",
+      "title": "Riwayat Celengan Terbang Tak Terduga",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.953720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_cerita_versi_revisionis.md",
+      "title": "Legenda Lokal Lompat Logika",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.953720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_challenge_yg_viral.md",
+      "title": "Joget Artefak Di Jagat Maya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.953720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_cheat_game.md",
+      "title": "Kode Curang Warisan Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.955058+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pameran_budaya_cosplay.md",
+      "title": "Manual Darurat Penyelamatan Kecamatan dari Ancaman Keris",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.955058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_cryptozoology.md",
+      "title": "Gema Lembah dan Jejak Kaki Raksasa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.956060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_cumi-cumi.md",
+      "title": "Ode untuk Moluska Melankolis",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.956060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_dadu.md",
+      "title": "Riwayat Absurd Sebuah Dadu di Festival Kelurahan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.956060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Gelaran Seni Karbohidrat Kompleks",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.957554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Riwayat Rahasia Rasa Buatan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.957554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_dasar_palung_mariana.md",
+      "title": "Festival Folklor Bawah Laut",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.957554+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_debu.md",
+      "title": "Riwayat Debu yang Terlampau Ambisius",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.959044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_deja_vu.md",
+      "title": "Kenangan Berulang di Stand Ketoprak",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.959044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_dendeng.md",
+      "title": "Kisah Daging Kering dan Kebudayaan Garing",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.960044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_di_atas_meja_makan.md",
+      "title": "Festival Taplak Meja Mendunia",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.960044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_diet_keto.md",
+      "title": "Seremoni Santan Suci Suku Karbofobia",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.960044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_dispenser.md",
+      "title": "Kegemparan Air Suci di Paviliun Anyaman",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.961430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_dodecahedron.md",
+      "title": "Dua Belas Sisi Ketidakpastian Budaya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.961430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_dramatic_entrance.md",
+      "title": "Pintu Masuk Belakang Menuju Pencerahan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.961430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_dramatic_exit.md",
+      "title": "Seni Keluar Tercepat Se-Jawa Tengah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.962775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_dungeon_gelap.md",
+      "title": "Misteri Gelap Gulita di Stan Nomor Tujuh",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.962775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_durian.md",
+      "title": "Aroma Kejayaan yang Menusuk Hidung",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.963777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_ekspresi_wajah.md",
+      "title": "Wajah Itu Penting Rupanya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.963777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_emas_sepuhan.md",
+      "title": "Kegemilangan Semu di Festival Kampung Sebelah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.963777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_emoji_dan_atau_emoticon.md",
+      "title": "Piktogram Purba Penyebab Pening Kepala",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.965126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_ending_alternatif.md",
+      "title": "Gelaran Warisan Atau Cuma Piknik Aneh",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.965126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_flash_disk.md",
+      "title": "Kenang-kenangan Digital dari Festival Tari Lumpur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.965126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_food_court.md",
+      "title": "Harmoni Sendok dan Gamelan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.966521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_foto_orang_penting_di_dinding.md",
+      "title": "Galeri Wajah Penting Kota Lumut",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.966521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_game_bajakan.md",
+      "title": "Warisan Luhur di Keping Cakram Buram",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.966521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_game_open_world.md",
+      "title": "Festival Aneh Atau Glitch Raksasa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.967954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_ganggang.md",
+      "title": "Riwayat Lembek Warisan Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.967954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_garansi.md",
+      "title": "Sertifikat Kesuraman Sebilah Keris",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.969100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_gaya_dramatis.md",
+      "title": "Orkestra Kesalahpahaman di Festival Folklor Fantastis",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.970266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_gayung_air.md",
+      "title": "Pusaka Gayung Mengguncang Semesta Pameran",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.970266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_genangan.md",
+      "title": "Festival Genangan Tradisi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.971277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_gergaji.md",
+      "title": "Riuh Rendah Festival Serbuk Gergaji",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.971277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_gorong-gorong_kota.md",
+      "title": "Peradaban Lembap Bawah Aspal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.982700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_grafika_komputer.md",
+      "title": "Entitas Geometris Galeri Bambang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.983885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_gulai_kambing.md",
+      "title": "Departemen Aroma dan Ketidakpastian Kuliner",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.984883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_gurita.md",
+      "title": "Insiden Acar Timun Laut Kerajaan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.984883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_hadiah_promo.md",
+      "title": "Warisan Leluhur Atau Sekedar Pulpen Gratis",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.986072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_halloween.md",
+      "title": "Kostum Kebudayaan Kesasar di Festival Labu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.986072+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_handuk_mandi.md",
+      "title": "Insiden Serat Katun Tingkat Tinggi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.987074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_happily_ever_after.md",
+      "title": "Upaya Sia-Sia Mencari Makna di Festival Antah Berantah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.987074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_hiasan_dinding.md",
+      "title": "Kegaduhan Gantung di Dinas Pelestarian",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.987972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_hidroponik.md",
+      "title": "Konser Klorofil Kultur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.987972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_higienitas.md",
+      "title": "Festival Gosok Suku Hilang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.988974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_hitungan_1+1=2.md",
+      "title": "Pameran Paling Dasar Sejagat Raya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.988974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_hompimpa.md",
+      "title": "Festival Keputusan Telapak Tangan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.988974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_igloo.md",
+      "title": "Struktur Dingin Kebudayaan Tropis",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.990241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_ikan_bandeng.md",
+      "title": "Festival Fauna Laut Paling Statis",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.990241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_ikan_kepala.md",
+      "title": "Harmoni Hanyut Di Pameran Aneh",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.991244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_ilalang_(alang-alang).md",
+      "title": "Festival Rumput Liar Kota Praja",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.991610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_info_genetik_DNA.md",
+      "title": "Kekerabatan Ganjil Aula Kota",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.991610+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Museum Barang Salah Ingat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.992613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jadwal_mendadak.md",
+      "title": "Kekacauan Harmoni Gamelan Global",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.992613+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pameran_budaya_jagung.md",
+      "title": "Simfoni Tongkol di Ambang Absurditas",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.992613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_jahe.md",
+      "title": "Simposium Rimpang dan Seremoni Kurang Penting",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.994005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jaket.md",
+      "title": "Ensiklopedi Tekstil Berjalan dan Kegaduhan Budaya Lokal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.994005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jaket_hujan.md",
+      "title": "Mantel Merah Marun di Festival Keramik Lokal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.995007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jam_pasir.md",
+      "title": "Pasir Waktu Berbisik Rahasia Kusam",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.995952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_jamu_tradisional.md",
+      "title": "Ramuan Ajaib dan Sengitnya Persaingan Rempah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.995952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jamur.md",
+      "title": "Festival Fungi Fantastis dan Kebingungan Kultural",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.996953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jamur_truffle.md",
+      "title": "Kehebohan Miselium di Balai Kota",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.996953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jaring_laba-laba.md",
+      "title": "Festival Serat Sutra Warisan Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.997888+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_jaring_nelayan.md",
+      "title": "Jala Keramat Pemanggil Hujan Ikan Teri",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.997888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jaringan_server.md",
+      "title": "Debat Kusir Dengan Mesin Kebudayaan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.999012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_jembatan_gantung.md",
+      "title": "Jembatan Ini Agak Lain Memang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.999012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jepit_rambut.md",
+      "title": "Jepit Rambut Mengguncang Peradaban",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.000242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_jepitan_baju.md",
+      "title": "Pameran Paling Menjepit Sedunia",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.000242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_jimat_keberuntungan.md",
+      "title": "Festival Folklore Fiktif dan Fetish Feng Shui",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.001246+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_jump_scare.md",
+      "title": "Gong Bergema Salah Nada",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.001246+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_kaca_pembesar.md",
+      "title": "Misteri Mikroskopis Kain Tenun Nenek Siamah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.002294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_kafein.md",
+      "title": "Festival Debu Kuno dan Secangkir Kegelisahan Murni",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.003296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kain_lap.md",
+      "title": "Balada Serat Kapas Pemungkas",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.003296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_kain_sutra.md",
+      "title": "Sutra Halusinasi Balai Desa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.003296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kaktus.md",
+      "title": "Filosofi Sukulen di Pesta Rendang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.004673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_kalkun.md",
+      "title": "Riuh Rendah di Balai Karton",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.004673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kamera_film.md",
+      "title": "Kegemparan Optik di Balai Warisan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.005675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kamera_pinhole.md",
+      "title": "Perayaan Lubang Jarum Nasional",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.005675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_kamera_polaroid.md",
+      "title": "Jepretan Warisan Bangsa yang Terlalu Jujur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.005675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kaos_sablon.md",
+      "title": "Festival Sablon Menentang Gravitasi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.007013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kapak_batu.md",
+      "title": "Riwayat Batu dan Kegelisahan Formulir",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.007013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kapsul_obat.md",
+      "title": "Pil Peradaban Pencetus Pusing",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.008015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kapur.md",
+      "title": "Serbuk Ajaib Festival Absurd",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.008423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_karat_logam.md",
+      "title": "Logam Merah Marun Menyapa Sejarah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.008423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_karet_gelang.md",
+      "title": "Elastisitas Budaya yang Meregang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.009425+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pameran_budaya_karnaval.md",
+      "title": "Karnaval Seribu Formulir",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.009425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kartu_koleksi.md",
+      "title": "Nasib Buruk Pemegang Kartu Langka",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.010380+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_kartu_kredit.md",
+      "title": "Pameran Gesek Tunai Adat Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.010380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kartu_remi.md",
+      "title": "Pameran Kesabaran Tingkat Kabupaten",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.011382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_karung_goni.md",
+      "title": "Pusaka Goni Penyatu Peradaban Kompleks",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.011382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kastil_kuno.md",
+      "title": "Kegaduhan Warisan Nenek Moyang Setempat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.011382+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pameran_budaya_kata-kata_motivasi.md",
+      "title": "Merajut Tradisi Meruntuhkan Kewarasan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.012774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kayu_bakar.md",
+      "title": "Serpihan Kearifan Lokal yang Hangat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.012774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kebun_buah.md",
+      "title": "Pesta Panen Paradox Puspawarna",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.013776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kecap_manis.md",
+      "title": "Kegelapan Manis Warisan Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.013776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kecepatan_download.md",
+      "title": "Ritual Lambat, Unduhan Kilat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.013776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kedelai.md",
+      "title": "Legenda Kedelai yang Mengguncang Kecamatan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.015152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_kelinci.md",
+      "title": "Kudeta Wortel di Pendopo Agung",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.015152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_kemenyan.md",
+      "title": "Bau Kemenyan Membawa Berkah Atau Masalah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.016540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kenaikan_gaji.md",
+      "title": "Gaji Mengambang Di Atas Puing Peradaban Kertas",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.017546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kepadatan_penduduk.md",
+      "title": "Festival Sesak Napas Kebanggaan Lokal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.017546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kepunahan_dinosaurus.md",
+      "title": "Kemelut Fosil Ayam dan Pendingin Udara Pemarah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.017546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_keramba_ikan.md",
+      "title": "Riwayat Ganjil Kolam Renang Ikan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.018937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_keramik_antik.md",
+      "title": "Vas Bunga Zaman Es Mencari Tuannya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.018937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_keran_air.md",
+      "title": "Logika Lembah Lupa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.019949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kerang_mutiara.md",
+      "title": "Gemerlap Kusam Warisan Leluhur yang Agak Pelupa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.020972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kertas_kado.md",
+      "title": "Harmoni Huru-Hara Balai Kota",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.020972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kertas_karbon.md",
+      "title": "Keajaiban Karbon di Pesta Budaya Bau Lavender",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.021999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_keyboard_komputer.md",
+      "title": "Festival Tombol Nasional Yang Serba Salah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.021999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kincir_angin.md",
+      "title": "Angin Ribut Kebudayaan Skala Miniatur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.021999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_kolam_hias.md",
+      "title": "Festival Gemericik Peradaban Atau Sekadar Genangan Mahal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.023033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_kolam_renang.md",
+      "title": "Perhelatan Apung Warisan Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.023033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_kolong_tempat_tidur.md",
+      "title": "Eksibisi Epik Ekosistem Dipan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.024060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_koper.md",
+      "title": "Koper Terakhir dari Peradaban Entah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.024060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kota_pintar_(smart_city).md",
+      "title": "Kota Cerdas yang Kebudayaannya Sedikit Konslet",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.025089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kotak_kardus.md",
+      "title": "Eksibisi Kardus Keseimbangan Semesta",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.025089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kubus_rubik.md",
+      "title": "Enigma Enam Sisi Warisan Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.026140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_kuda_nil.md",
+      "title": "Kudeta Hewan Air Tawar di Galeri Nasional",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.026140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_kue_macaron.md",
+      "title": "Penganan Mungil Penentu Nasib Aula",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.027095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kue_mochi.md",
+      "title": "Festival Lenyap Seketika",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.027095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kunci_inggris.md",
+      "title": "Pergelaran Agung Alat Pengencang Mur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.028097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_kupon_diskon.md",
+      "title": "Kupon Keramat Kampung Sebelah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.028097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kupu-kupu.md",
+      "title": "Kepakan Sayap Di Atas Kertas Kerja",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.028924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_kursi_beroda.md",
+      "title": "Riuh Roda di Pesta Pusaka",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.028924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_kursi_goyang.md",
+      "title": "Derit Warisan di Panggung Pameran",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.028924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_label_harga.md",
+      "title": "Mahakarya Mahal nan Meragukan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.030144+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_labirin.md",
+      "title": "Lorong Pemahaman Antar Suku Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.030144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_lagu_jadul.md",
+      "title": "Gema Masa Lalu yang Agak Sumbang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.031267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_lagu_pengantar_tidur.md",
+      "title": "Festival Tidur Lelap Berdendang Merdu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.031267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_lampu_sorot.md",
+      "title": "Cahaya Pembuka Rahasia Gedung Serbaguna",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.032269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_lampu_tidur.md",
+      "title": "Cahaya Redup Di Ujung Koridor Festival",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.032269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_latihan_kebugaran.md",
+      "title": "Gendang Nusantara vs Legging Ketat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.033294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_layang-layang.md",
+      "title": "Riwayat Angin Melawan Adat Istiadat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.033294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_layout_dark_mode.md",
+      "title": "Pendar Absurditas di Ruang Remang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.034296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_lemak_nabati.md",
+      "title": "Festival Lemak Esok Hari",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.034296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_lemari_laci.md",
+      "title": "Misteri Kompartemen Kebudayaan Ketujuhbelas",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.034296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_lilin_ulang_tahun.md",
+      "title": "Festival Folklor dan Api Kecil Penuh Teka-teki",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.035660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_loket.md",
+      "title": "Tiket Menuju Entah Berantah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.035660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_lumpur.md",
+      "title": "Kekacauan Coklat di Aula Agung",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.037077+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_main_hujan.md",
+      "title": "Ritual Hujan Dalam Ruangan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.037077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_majalah_fesyen.md",
+      "title": "Busana Bingung Di Balai Budaya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.038079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_makanan_beku.md",
+      "title": "Es Beku Penyambung Lidah Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.038079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_makanan_impor.md",
+      "title": "Konspirasi Kue Bulan Keju",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.038079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_makanan_manis.md",
+      "title": "Simfoni Gula dan Silang Pendapat Budaya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.039409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_makanan_mentah.md",
+      "title": "Perhelatan Purba di Pusat Peradaban",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.039409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_manisan.md",
+      "title": "Nasib Manis di Pameran Antah Berantah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.040411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_marmer.md",
+      "title": "Festival Batu Berkepribadian",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.040881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_masker_wajah.md",
+      "title": "Festival Topeng Penghindar Debu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.040881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_mata_kucing.md",
+      "title": "Kegemparan Optik di Aula Serbaguna",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.042469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_medali.md",
+      "title": "Gemerlap Medali Kentang Rebus",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.042469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_medusa.md",
+      "title": "Kepala Ular Karet dan Kepanikan Parsial",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.043501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_meja_bundar_ksatria.md",
+      "title": "Riwayat Gelas Teh di Singgasana Besi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.043501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_mentega.md",
+      "title": "Pergelaran Agung Mentega Pusaka Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.044522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_mercusuar.md",
+      "title": "Cahaya Redup di Festival Aneh",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.044522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_meriam.md",
+      "title": "Ledakan Aspirasi Lokal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.045552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_mesin_diesel.md",
+      "title": "Orkestra Oli di Pesta Kain Perca",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.045552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_mesin_jet.md",
+      "title": "Gamelan Mengaum Keras Sekali",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.046582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_mesin_tik.md",
+      "title": "Mesin Ketik Yang Mengubah Sejarah Sendok Garpu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.046582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_mesin_uap.md",
+      "title": "Uap Panas Rapat Koordinasi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.046582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_meteor_jatuh.md",
+      "title": "Festival Kriya Jatuh Dari Langit",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.047613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_metode_modern_pesugihan_instan.md",
+      "title": "Festival Jimat Nirkabel dan Seni Topeng Berkelanjutan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.048639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_mikrotransaksi.md",
+      "title": "Festival Folklor Berbayar Per Menit",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.048639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_minotaur.md",
+      "title": "Sesat Pikir di Labirin Kebudayaan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.048639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_minuman_kaleng.md",
+      "title": "Simfoni Aluminium di Aula Serbaguna",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.049980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_minyak_goreng.md",
+      "title": "Riwayat Licin Artefak Dapur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.050551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_mixer_kue.md",
+      "title": "Riuh Rendah Festival Roti Leluhur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.050551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_monopoli.md",
+      "title": "Gendang Membara dan Gulungan Tikar Bambu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.051553+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_monumen.md",
+      "title": "Ketika Logam Mengalami Krisis Identitas",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.051553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_museum.md",
+      "title": "Riwayat Ganjil Artefak Dapur Purba",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.052384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_nail_art.md",
+      "title": "Kuku Kusam Warisan Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.052384+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_nama_produk.md",
+      "title": "Riuh Rendah Pasar Malam Jiwa Kabupaten",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.053386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_neanderthal.md",
+      "title": "Alis Tebal dan Ambisi Kultural",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.053386+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_nonton_maraton_(binge_watching).md",
+      "title": "Pesta Pusaka Sampai Pagi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.053386+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pameran_budaya_oksigen.md",
+      "title": "Guci Tarik Napas Terakhir",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.054780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_oli_mesin.md",
+      "title": "Oli Mesin Penyelamat Peradaban",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.054780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pabrik.md",
+      "title": "Gempita Cairan Kental Kebanggaan Lokal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.055784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pandangan_alternatif.md",
+      "title": "Galeri Gagas Ganjil Gedang Goreng",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.056206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_panel_kontrol.md",
+      "title": "Festival Folklor Futuristik Fana",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.056206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_papan_tulis.md",
+      "title": "Kepanikan Semiotik Di Aula Serbaguna",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.057209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_paradoks.md",
+      "title": "Kebudayaan Yang Memusingkan Kepala",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.057209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_partikel_subatomik.md",
+      "title": "Gempita Getaran Jiwa Nusantara Skala Planck",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.057209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pasar_malam.md",
+      "title": "Riuh Rendah Festival Lokal dan Teka Teki Sendok Nenek Moyang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.058548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pasar_ternak.md",
+      "title": "Kanvas Beraroma Jerami",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.058548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kegemilangan Kultural Berbayar",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.059550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_payung.md",
+      "title": "Hari Ketika Payung Mengubah Segalanya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.060016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pelapisan_krom.md",
+      "title": "Krom Kilap Kultur Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.060016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_pembajakan_(konteks_pertanian).md",
+      "title": "Jagung Berpola Bikin Petaka",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.061018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_penanda_buku.md",
+      "title": "Insiden Penjepit Halaman di Balai Kota Ambruk",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.061018+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pameran_budaya_penghapus_karet.md",
+      "title": "Misteri Gum Karet di Galeri Gempita",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.061018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_penghapus_papan_tulis.md",
+      "title": "Saga Busa Pembersih Peradaban",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.062474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_penimbunan_(hoarding_disorder).md",
+      "title": "Museum Harta Karun Atau Tempat Sampah Terhormat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.062474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_penjilidan.md",
+      "title": "Musibah Perekat Warisan Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.063606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_penumbuh_rambut.md",
+      "title": "Resonansi Akar Rambut Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.063606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_penyeberangan_jalan.md",
+      "title": "Mengapa Zebra Cross Benci Gamelan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.065370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pepaya.md",
+      "title": "Kegemparan Oranye di Panggung Dunia",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.065370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_percetakan.md",
+      "title": "Cetakan Warisan Bangsa Atau Sekadar Noda Kopi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.066630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pergerakan_saham.md",
+      "title": "Krisis Kriya di Bursa Efek Lokal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.066630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_perhiasan_imitasi.md",
+      "title": "Kilauan Plastik di Tengah Hiruk Pikuk Kebudayaan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.067631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_permainan_roguelike.md",
+      "title": "Keluar Lewat Toko Suvenir",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.067631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_perpustakaan.md",
+      "title": "Debat Ensiklopedi Antusias",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.067631+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "pameran_budaya_persediaan.md",
+      "title": "Kekacauan Paviliun Origami Raksasa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.069051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Chroma Kiamat Kecil Kecilan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.069051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pintu_keluar.md",
+      "title": "Labirin Tradisi Tanpa Tombol Kembali",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.070055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pipa_pvc.md",
+      "title": "Festival Aliran Deras Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.070672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_piramid.md",
+      "title": "Pameran Segitiga Tersandung Kebudayaan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.070672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_plat_nomer_kendaraan.md",
+      "title": "Festival Logam Bengkok dan Alfabet Acak",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.071674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pohon_sakura.md",
+      "title": "Festival Kembang Keliru dan Angan Semu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.071674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pojok_terpencil_kota.md",
+      "title": "Festival Kesenian Pinggiran Yang Agak Miring",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.071674+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_pompa_vakum.md",
+      "title": "Festival Seni Menghisap Ruang Hampa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.072985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_popcorn.md",
+      "title": "Popcorn Peninggalan Leluhur Bangsa Patata",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.072985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_powerbank.md",
+      "title": "Ritual Pengisian Daya Jiwa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.073987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_prasasti.md",
+      "title": "Riwayat Pecahan Batu dan Kegalauan Kuratorial",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.074508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_printer_dot_matrix.md",
+      "title": "Riwayat Ribut Sebuah Printer Tua",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.074508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_prosotan.md",
+      "title": "Luncuran Nusantara Tak Terduga",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.075511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_proyektor_presentasi.md",
+      "title": "Proyeksi Pikiran Sendok Purba",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.075511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pulau_terpencil.md",
+      "title": "Festival Anyaman Kosong Pulau Gembira",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.076346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_pusat_oleh-oleh_khas.md",
+      "title": "Festival Khazanah Nusantara yang Sedikit Keliru",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.076346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_raja_midas.md",
+      "title": "Emas Murni di Pameran Barang Rongsokan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.077348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_rak_buku.md",
+      "title": "Kitab Omong Kosong dan Rak yang Merajuk",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.077348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_ramalan_bintang.md",
+      "title": "Nasib Terbungkus Sutra Diskon",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.077348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_rapat_rutin.md",
+      "title": "Analisa Komprehensif Kue Lumpur",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.078717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_rautan_pensil.md",
+      "title": "Kegemparan Serpihan Kayu Berwarna di Balai Kota",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.078717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Warisan Mikroba Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.079720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_rice_cooker.md",
+      "title": "Penanak Nasi Pembawa Petaka Budaya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.079720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_roda_keberuntungan.md",
+      "title": "Riwayat Absurd Sebuah Roda dan Akar Kering",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.080760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_roller_coaster.md",
+      "title": "Lintasan Gila Warisan Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.080760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_rolling_pin_kayu.md",
+      "title": "Kayu Gulung Penentu Takdir Kecamatan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.080760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_ruang_guru.md",
+      "title": "Gamelan Sumbang Termos Hilang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.081762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_ruang_istirahat.md",
+      "title": "Pintu Darurat Menuju Kebingungan Etnis",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.081762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_rumah_kaca.md",
+      "title": "Kacaunya Warisan dan Fotosintesis yang Kelewat Antusias",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.083106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_rumput.md",
+      "title": "Opera Sabana Alun Alun",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.083106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_sabuk_pengaman.md",
+      "title": "Sabuk Sakral Peradaban Hilang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.084044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_sabun_cuci_tangan.md",
+      "title": "Kemilau Higienis Warisan Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.084044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_saham.md",
+      "title": "Kegaduhan Etnis di Bursa Efek",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.085046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_santan_kelapa.md",
+      "title": "Epik Santan Kelurahan Mekar Jaya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.085046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_saos_tomat.md",
+      "title": "Riwayat Merah Menggoda Lidah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.086013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_saripati.md",
+      "title": "Manifesto Cair Warisan Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.086013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_scrabble.md",
+      "title": "Huruf Keramat Mengguncang Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.086013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_script_otomatis.md",
+      "title": "Ketika Wayang Bertemu Algoritma",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.087111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_seafood.md",
+      "title": "Festival Kerang Bernyanyi atau Semacamnya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.087111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Tiket Terusan Kebudayaan Global",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.088328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_sebatang_bambu.md",
+      "title": "Bambu Itu Rupanya Penyangga Dunia Periklanan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.088328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_seledri.md",
+      "title": "Gegar Budaya Batang Hijau Nan Membingungkan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.089330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Paling Sopan Sedunia",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.089769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_serat_optik.md",
+      "title": "Anyaman Nurani Lewat Kabel Fiber",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.089769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_serbet_meja.md",
+      "title": "Seni Lipat Global Atau Sekadar Kain Lap",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.090771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_serbuk_gergaji.md",
+      "title": "Debu Mulia Partikel Kayu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.090771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_seruling.md",
+      "title": "Seruling Pembawa Hasrat Singkong Fermentasi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.090771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_servis_online_berbayar.md",
+      "title": "Warisan Digital yang Agak Miring",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.092162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_shower_gel.md",
+      "title": "Aroma Insiden Antar Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.092162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_sinar_matahari.md",
+      "title": "Festival Foton Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.093164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_singgasana.md",
+      "title": "Singgasana Salah Tempat di Festival Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.093164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_sisa_makanan.md",
+      "title": "Simfoni Sisa Santapan Sedunia",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.093164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_sistem_gacha.md",
+      "title": "Riwayat Pusaka dalam Kapsul Plastik",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.094527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_sistem_operasi_komputer.md",
+      "title": "Festival Batik Bertemu Layar Biru Kematian",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.094527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_sistem_penanggalan.md",
+      "title": "Menggali Hari Esok yang Salah Tanggal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.094527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_skuter.md",
+      "title": "Pergelaran Budaya Dengan Akselerasi Mengejutkan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.095763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_slow_cooking.md",
+      "title": "Aroma Kesabaran Yang Meragukan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.095763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_sop_ayam.md",
+      "title": "Sup Kultur Ayam Nusantara Agung",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.097139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_sop_buntut.md",
+      "title": "Riwayat Kuah Leluhur Bangsa",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.097139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_spesimen_yang_diawetkan.md",
+      "title": "Ketika Acar Menggugat Tradisi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.097139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_spons_cuci_piring.md",
+      "title": "Mahakarya Dalam Busa Sabun",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.098507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_stasiun_kereta_api.md",
+      "title": "Peron Kebudayaan yang Sedikit Melenceng",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.098507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_stempel.md",
+      "title": "Cap Capung Atau Cap Kentang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.099522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_stiker_di_medsos.md",
+      "title": "Manifestasi Piksel di Aula Adat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.099522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_stop_kontak_listrik.md",
+      "title": "Seni Tingkat Tinggi Voltase Rendah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.100525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_suara_pengumuman.md",
+      "title": "Proklamasi Absurd di Balai Agung",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.100525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_sumur_tua.md",
+      "title": "Festival Folklor Fauna Fiktif",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.101543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_superfood.md",
+      "title": "Puding Kebijaksanaan dan Sendok Gatal",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.101543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_surat_jalan_logistik.md",
+      "title": "Gendang Perang Birokrasi Ganjil",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.102545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_t-rex.md",
+      "title": "Dinosaurus Diplomatik di Festival Kain",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.103545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_tali_rafia.md",
+      "title": "Festival Serat Sintetis dan Kegelisahan Antar Dimensi Skala Kecil",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.103545+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "pameran_budaya_tali_tambang.md",
+      "title": "Simpul Warisan Yang Terlilit Kebetulan",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.104680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tali_untuk_loncat_tali.md",
+      "title": "SenandungKaretGelaDidalamMuseum",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.104680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_taman_bermain.md",
+      "title": "Wahana Warisan Wahai Dunia",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.105682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_taman_kota.md",
+      "title": "Simfoni Semut di Taman Seruni",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.105682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tanda_tanya.md",
+      "title": "Misteri Logam Melengkung Pusat Perhatian",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.106835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tanduk_rusa.md",
+      "title": "Kegemparan Runcing di Balai Serbaguna",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.106835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_tanggal_merah_di_kalender.md",
+      "title": "Festival Kebetulan Nasional",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.107838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_taplak_meja.md",
+      "title": "Prahara Tekstil Antarbudaya",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.108352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_teknik_sampling.md",
+      "title": "Festival Cicip Budaya Setengah Matang",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.108352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_telenan_(alas_memotong).md",
+      "title": "Misteri Alas Dapur Nusantara",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:32.108352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_telepon_umum_jadul.md",
+      "title": "Gong Kebudayaan dan Misteri Kabel Melingkar",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.108352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_teleskop.md",
+      "title": "Teropong Pembawa Petaka Adat",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.111343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tenaga_surya.md",
+      "title": "Ketika Pusaka Menyerap Foton",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.112343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tepung_tapioka.md",
+      "title": "Festival Gemulai Tepung Kota Antah-Berantah",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.113340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tepung_terigu.md",
+      "title": "Debu Kebanggaan Nasional",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.128794+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_termometer.md",
+      "title": "Festival Suhu Nusantara yang Bikin Pusing Kepala",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.130471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_termos.md",
+      "title": "Termodinamika Tradisional dan Tragedi Teh Tawar",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.131482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_terowongan.md",
+      "title": "Festival Folklor Fauna Fiktif",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.132507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_terumbu_karang.md",
+      "title": "Festival Karang Yang Keliru",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.132507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tikar_anyaman.md",
+      "title": "Anyaman Amarah Di Balai Agung",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.134348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pameran_budaya_timbangan_badan.md",
+      "title": "Neraca Keadilan Budaya Antar Kampung",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.134348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tisu_toilet.md",
+      "title": "Gulungan Takdir di Panggung Peradaban",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.135377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_topi_fedora.md",
+      "title": "Fedora Kelabu Penyelamat Peradaban Guci",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.135377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_topi_timah.md",
+      "title": "Festival Timah Melawan Arus Kesadaran",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.139471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tornado.md",
+      "title": "Badai Dalam Cangkir Teh Melati",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.140475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_travel_murah.md",
+      "title": "Perjalanan Termurah Menuju Pusat Keagungan Semu",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.141474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_tutup_botol.md",
+      "title": "Festival Folklore dan Fulus Berputar",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.141474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_uang_mainan.md",
+      "title": "Festival Fauna Fiktif dan Finansial Fantasi",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.143380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_ubin_lantai.md",
+      "title": "Keramik Menggugat di Galeri Ganjil",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.143380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_video_VHS.md",
+      "title": "Pameran Yang Sebaiknya Tidak Pernah Ada",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.156549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_visual_novel.md",
+      "title": "Galeri Warisan Interaktif",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.157547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_voucher_belanja.md",
+      "title": "Festival Folklore dan Fiskal Fulus",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.159642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_wahana_rumah_hantu.md",
+      "title": "Arwah Sendok dan Teka-Teki Silang Takdir",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.160792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_wajan_penggorengan.md",
+      "title": "Pusaka Dapur Nan Menggelegar",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.160792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_waterpark.md",
+      "title": "Pesta Percik Purbakala",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.163317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya_writer_s_block.md",
+      "title": "Inspirasi Tersandung Kabel Mikrofon",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.163317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya_zat_besi.md",
+      "title": "Festival Ferum Fulus Fantastis",
+      "path": "gemini/benda/389 Pameran Budaya/pameran_budaya_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:32.164344+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 389,
+  "readingTimeMinutes": 1977,
+  "totalFileCount": 389,
+  "totalReadingTimeMinutes": 1977,
+  "lastUpdated": "2025-05-09T03:38:21.470234+00:00"
+}

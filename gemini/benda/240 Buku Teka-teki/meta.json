@@ -1,0 +1,2840 @@
+{
+  "name": "240 Buku Teka-teki",
+  "path": "gemini/benda/240 Buku Teka-teki",
+  "files": [
+    {
+      "name": "buku_teka-teki_silang_CSS_di_html.md",
+      "title": "Kotak Kosong Kode Kusut",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.405791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_DLC_(Downloadable_Content).md",
+      "title": "Misteri Empat Belas Mendatar Yang Membutuhkan Patch",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.405791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_GPU_terbaru.md",
+      "title": "Algoritma Akhir Pekan Yang Keliru",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.407033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_Highlighter_warna-warni.md",
+      "title": "Seni Melukis Kosong Dengan Neon",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.407033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_TV_hitam_putih.md",
+      "title": "Teka Teki Yang Menonton Balik",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.408035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_abominable_snowman.md",
+      "title": "Makhluk Salju dan Misteri Lima Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.408035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_acara_17_agustusan.md",
+      "title": "Anagram Hari Proklamasi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.408035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_acara_sains_populer_di_tv.md",
+      "title": "Kotak Misterius dan Spektakel Sains Semi-Berbahaya",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.409490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_acara_tv_jadul.md",
+      "title": "Teka Teki Waktu Yang Membosankan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.409490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_adonan_semen.md",
+      "title": "Teka Teki Beton Bapak Burhan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.410492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_agenda_kerja.md",
+      "title": "Monokrom Kehidupan dan Kotak Misterius",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.410890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_air_kelapa.md",
+      "title": "Jawaban Hidup Terendam Kelapa",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.410890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_alat_dapur.md",
+      "title": "Pertarungan Sendok Melawan Takdir Kertas",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.411892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_alat_kantor.md",
+      "title": "Teka-Teki Penghancur Produktivitas",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.411892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_alat_medis.md",
+      "title": "Misteri Elektrokardiogram Silang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.412789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_alat_olahraga.md",
+      "title": "Mesin Keringat dan Misteri Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.412789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_alat_pel.md",
+      "title": "Misteri Lantai Licin dan Kata Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.413790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_alat_pembuka_kaleng.md",
+      "title": "Kronik Logam Berputar dan Kata Tersembunyi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.413790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_alat_peraga.md",
+      "title": "Kode Rahasia Kosa Kata Kuno",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.414581+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_alat_sekolah.md",
+      "title": "Misteri Alat Tulis Pembengkok Realita",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.415071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_aliran_minimalis.md",
+      "title": "Misteri Ruang Hampa Sang Kolektor Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.415071+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_anak_magang.md",
+      "title": "Riwayat Absurd Sebuah Teka-Teki Silang Perkantoran",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.416074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_angin_sepoi-sepoi.md",
+      "title": "Misteri Kata Lenyap Dihembus Angin",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.416074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_angka_keberuntungan.md",
+      "title": "Probabilitas Acak dan Teka-Teki Pembawa Sial",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.417112+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_angka_sial.md",
+      "title": "Angka Misterius di Kolom Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.417112+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_animatronik.md",
+      "title": "Mamalia Mekanis yang Meresahkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.417112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_antrian_panjang.md",
+      "title": "Menanti Giliran di Ujung Kewarasan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.418114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_api_unggun.md",
+      "title": "Api Unggun Kata Berputar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.418114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_apokalips_zombie.md",
+      "title": "Teka Teki Terakhir Umat Manusia",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.419465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_aromaterapi.md",
+      "title": "Aroma Kata yang Menyilang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.419465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_asap_tebal.md",
+      "title": "TekaTeki Asap Membawa Petaka",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.420861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_asinan_acar.md",
+      "title": "Fermentasi Vertikal Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.420861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_aspirin.md",
+      "title": "Resep Teka-Teki Pereda Nyeri",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.420861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_atap_genteng.md",
+      "title": "Teka-Teki Atap yang Menggelikan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.422118+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_babi_hutan.md",
+      "title": "Kotak Misteri Hutan Suram",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.423081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bahasa_hewan.md",
+      "title": "Misteri Kucing Bicara dan Kotak Hitam Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.423081+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_bahasa_non-verbal.md",
+      "title": "Manual Kedutan Lintas Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.424083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_baju_selam.md",
+      "title": "Teka Teki Selam Perpustakaan Tua",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.424083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_baking_soda.md",
+      "title": "Misteri Kriptogram Karbonat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.424984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_balai_kota.md",
+      "title": "TekaTeki Administrasi Absurditas",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.424984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_balapan_karung.md",
+      "title": "Rahasia Karung dan Kotak Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.424984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_balon_udara_mainan.md",
+      "title": "Misteri Teka-teki Terbang dan Ambisi Aerodinamis",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.426412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_banana_split.md",
+      "title": "Manifesto Manis Manikam",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.426412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bandara.md",
+      "title": "Enigma Terminal Tiga Belas",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.427414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_bangku_sekolah.md",
+      "title": "Petaka Ejaan di Kelas Tiga C",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.427414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bantal_leher.md",
+      "title": "Panduan Praktis Mengabaikan Semesta",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.427414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_barang_KW_imitasi.md",
+      "title": "Penyamaran Kata di Pasar Senja",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.428731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_barang_dari_kayu.md",
+      "title": "Teka Teki Wombat Berkepala Kayu",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.428731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_barang_sekali_pakai.md",
+      "title": "Saga Teka-Teki Sekali Pakai",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.429732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_baterai.md",
+      "title": "Voltase Volatilitas Vertikal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.429732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_batu_karang.md",
+      "title": "Kamus Karang Kumat Kembali",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.429732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_batu_permata.md",
+      "title": "Misteri Permata di Kotak Tujuh Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.431046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_batu_sungai.md",
+      "title": "Enigma Granit dan Kata Turun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.431046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bayam.md",
+      "title": "Misteri Lima Huruf Hijau Berlendir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.431046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_belajar_sistem_flashcard.md",
+      "title": "Otak Berpola Kotak Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.432401+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_bengkel_servis_perbaikan.md",
+      "title": "Teka Teki Toaster Tua",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.432401+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_benih.md",
+      "title": "Teka Teki Tumbuh Subur",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.433403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_berburu.md",
+      "title": "Perburuan Paling Silang Sedunia",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.433403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_beton.md",
+      "title": "Teka Teki Beton Berkilau",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.434520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_bilangan_tak_berhingga.md",
+      "title": "Halaman Tak Terbatas Pusing Kepala",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.434520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bis_kota.md",
+      "title": "Teka Teki Silang Perhentian Terakhir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.435525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_blender_dapur.md",
+      "title": "Mesin Pemikir Pagi Hari",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.436529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_bola_kristal.md",
+      "title": "Panduan Peramal Bagi Pengisi Teka Teki",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.437680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_bonsai.md",
+      "title": "Enigma Enam Huruf dan Filsafat Pucuk Cemara",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.437680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bor_tanah.md",
+      "title": "Lubang Kebenaran dan Teka-Teki Silang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.438694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_botol_susu_bayi.md",
+      "title": "Misteri Laktosa di Lorong Lima",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.439277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_buah_apukat.md",
+      "title": "Fenomena Buah Hijau dan Kotak-Kotak Misterius",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.439277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bubur_(konteks__makanan).md",
+      "title": "Misteri Mengenyangkan Di Kotak Kotak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.440532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_buket_bunga.md",
+      "title": "Teka Teki Kelopak Oranye",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.440532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_buku_pelajaran_bahasa_inggris.md",
+      "title": "KataKata Kotak Mengubah Segalanya",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.441535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_buku_tahunan.md",
+      "title": "Kronik Kertas dan Kotak Hitam Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.442095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_buku_tulis.md",
+      "title": "Misteri Kotak Kosong dan Garis Berjajar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.442095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bumper_cars.md",
+      "title": "Tabrakan Teka-Teki di Lintasan Riang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.443097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_bunga_matahari.md",
+      "title": "Teka Teki Bunga Matahari Berputar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.443097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_burung_dodo.md",
+      "title": "Unggas Punah Dan TekaTeki Rumit Di Penghujung Senja",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.443097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_cacing_tanah.md",
+      "title": "Teka Teki Terakhir Di Bawah Tanah",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.444405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_cat_air.md",
+      "title": "Teka Teki Basah Berwarna Aneh",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.444405+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_caviar.md",
+      "title": "Teka Teki Telur Ikan Penghabisan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.445407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_cawan_mangkok.md",
+      "title": "Teka Teki Wadah Terkutuk",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.445776+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_celengan.md",
+      "title": "Anomali Semantik Celengan Babi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.445776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_centaur.md",
+      "title": "Teka-Teki Empat Kaki dan Serbuk Gergaji Kosmik",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.446777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_cerita_versi_revisionis.md",
+      "title": "Rahasia Mendatar Menurun Masa Lalu",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.446777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_challenge_yg_viral.md",
+      "title": "Huruf Horizontal Menuju Kegilaan Vertikal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.446777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_cosplay.md",
+      "title": "Misteri Garmen Kentang dan Silang Kata Sabotase",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.448174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_cryptozoology.md",
+      "title": "Sebuah Teka Teki Kriptid Tingkat Menengah",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.448174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_cumi-cumi.md",
+      "title": "Enigma Cephalopoda di Sudut Pasir Kusam",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.448174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_dadu.md",
+      "title": "Pergulatan Kata dan Angka di Warung Kopi Pak Sobirin",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.449176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_daerah_kutub.md",
+      "title": "Enigma Es Abadi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.449176+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Enigma Empat Huruf Lemak Jenuh",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.450537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Kode Rahasia Keripik Kentang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.450537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_dasar_palung_mariana.md",
+      "title": "Enigma Kedalaman atau Kenapa Ada Kotak-Kotak di Sana",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.451688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_daun_kering.md",
+      "title": "Misteri Serasah Kata yang Terlupakan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.451688+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_debu.md",
+      "title": "Almanak Absurditas Akibat Alergi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.452676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_deja_vu.md",
+      "title": "Misteri Horizontal Enam Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.452676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_dendeng.md",
+      "title": "TekaTeki Daging Kering Abadi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.452676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_di_atas_meja_makan.md",
+      "title": "Teka Teki Santap Pagi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.454171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_diet_keto.md",
+      "title": "Teka Teki Metabolisme Karbohidrat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.454171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_diet_paleo.md",
+      "title": "Mengunyah Zaman Batu di Kolom Lima Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.454171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_dispenser.md",
+      "title": "Air Jernih Pikiran Keruh",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.455174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_dodecahedron.md",
+      "title": "Kubus Rumit dan Jawaban Horizontal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.455174+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_teka-teki_silang_dramatic_entrance.md",
+      "title": "Insiden Pensil Tujuh Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.456530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_dungeon_gelap.md",
+      "title": "Teka Teki Penjara Bawah Tanah Nomor Tujuh",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.456530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_durian.md",
+      "title": "Enigma Bau Menyengat di Kolom Vertikal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.457389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Labirin Kata Sang Pembuat Pusing",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.457389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_ekspresi_wajah.md",
+      "title": "Wajah Kaku dan Teka-Teki Menurun yang Mengkhawatirkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.458391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_emas_sepuhan.md",
+      "title": "Misteri Logam Murah Meriah",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.458391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_ending_alternatif.md",
+      "title": "Fenomena Tujuh Mendatar yang Meresahkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.458391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_es_campur.md",
+      "title": "Misteri Manis Dingin Ruwet",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.459845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_flash_disk.md",
+      "title": "Teka Teki Kotak Kosong Berkedip",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.459845+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_font_pairing.md",
+      "title": "Menjodohkan Huruf Melintasi Kotak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.460845+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_teka-teki_silang_food_court.md",
+      "title": "Enigma Kuliner dan Konsekuensi Kafein",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.461313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_foto_orang_penting_di_dinding.md",
+      "title": "Konspirasi Kotak Kosong dan Potret Muram",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.461313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_gado-gado.md",
+      "title": "Teka Teki Saus Kacang Yang Meresahkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.462315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_game_bajakan.md",
+      "title": "Teka Teki Terminal Terakhir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.463465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_game_open_world.md",
+      "title": "Algoritma Acak Kata Acak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.464499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_ganggang.md",
+      "title": "Fenomena Filamen Fruktosa Empat Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.465500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_garansi.md",
+      "title": "Jawaban Akhir Belum Tentu Akhir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.465500+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_teka-teki_silang_gaya_dramatis.md",
+      "title": "Senja Kelabu di Kotak Empat Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.465500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_gayung_air.md",
+      "title": "Teka Teki Tirtawangsa Terciprat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.466987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_genangan.md",
+      "title": "Enigma Cair di Lantai Tujuh Belas",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.466987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_gergaji.md",
+      "title": "Jawaban Vertikal Mengasah Ketajaman Horizontal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.468020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_gorong-gorong_kota.md",
+      "title": "TekaTeki Bawah Tanah Grimechester",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.469043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_grafika_komputer.md",
+      "title": "TekaTeki Renderisasi Semesta",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.469043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_green_energy.md",
+      "title": "Energi Terbarukan Ternyata Cuma Soal Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.470076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_gula_pasir.md",
+      "title": "Kegemparan Granulasi Nasional",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.470076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_gulai_kambing.md",
+      "title": "Teka Teki Aroma Santan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.470076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_gurita.md",
+      "title": "Teka Teki Tentakel Tak Terduga",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.471126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_hadiah_promo.md",
+      "title": "Misteri Puding Pisang Kelima",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.471126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_handuk_mandi.md",
+      "title": "Misteri Lipatan Handuk Pak Budi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.472153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_happily_ever_after.md",
+      "title": "Jawaban Akhir Empat Huruf Bahagia",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.472153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_hiasan_dinding.md",
+      "title": "Pola Teka Teki Dinding Kusut",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.473180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_hidroponik.md",
+      "title": "Enigma Pertumbuhan Selada Pikiran",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.473180+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_higienitas.md",
+      "title": "Misteri Mikroba di Kotak-Kotak Hitam Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.474215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_hitungan_1+1=2.md",
+      "title": "Anomali Aritmatika dalam Kolom Vertikal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.474215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_igloo.md",
+      "title": "Ensiklopedia Esensial Entomologi Es",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.475241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_ikan_bandeng.md",
+      "title": "TekaTeki Ikan Susah Tidur",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.475241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_ikan_kepala.md",
+      "title": "Teka-Teki Tengkorak Ikan Teri",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.475241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_ilalang_(alang-alang).md",
+      "title": "Misteri Padang Rumput Berkotak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.476269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_info_genetik_DNA.md",
+      "title": "Pola Misterius Warisan Teka-Teki",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.476269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Lima Mendatar Tujuh Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.477295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_irigasi.md",
+      "title": "Teka Teki Pengairan Desa Sumber Makmur",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.477295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jadwal_mendadak.md",
+      "title": "Kata Menurun yang Mengatur Hidup",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.478331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_jahe.md",
+      "title": "Teka Teki Rimpang Penghangat Jiwa",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.478331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jaket.md",
+      "title": "Enigma Saku Parka Cokelat Pudar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.479358+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_jaket_hujan.md",
+      "title": "Kiamat Kecil dalam Sepuluh Kotak Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.479358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jam_pasir.md",
+      "title": "Kronogram Pasir Waktu",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.480385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jam_saku.md",
+      "title": "Arloji Penyusut Kosa Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.481490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jamu_tradisional.md",
+      "title": "Ramuan Aksara Penghilang Nalar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.481490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jamur.md",
+      "title": "Misteri Fungi di Kolom Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.482524+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_jamur_truffle.md",
+      "title": "Teka-Teki Jamur yang Lumayan Bikin Pusing",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.482524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_jaring_laba-laba.md",
+      "title": "Misteri Pola Benang Delapan Kaki",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.483552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jaringan_server.md",
+      "title": "Enigma Enkripsi Enam Huruf Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.483552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jebakan_perangkap.md",
+      "title": "Teka Teki Fatal Hari Selasa",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.484578+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_teka-teki_silang_jembatan_gantung.md",
+      "title": "Menyeberangi Kata Demi Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.484578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_jepit_rambut.md",
+      "title": "Sebuah Jepit Diantara Teka Teki Membingungkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.485606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jepitan_baju.md",
+      "title": "Teka Teki Penjepit Wäscheklammer",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.485606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jimat_keberuntungan.md",
+      "title": "Jimat Penyelamat Kotak Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.486662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_jump_scare.md",
+      "title": "Teka Teki Silang Yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.486662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kaca_pembesar.md",
+      "title": "Misteri Empat Menurun Yang Tak Kunjung Usai",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.486662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_kafein.md",
+      "title": "Enigma Kopi Pagi yang Memusingkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.487689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kain_lap.md",
+      "title": "Menelisik Serat Benang Kusut Pikiran",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.487689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kaktus.md",
+      "title": "Sebuah Investigasi Duri yang Meresahkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.488716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kaldu.md",
+      "title": "Sup Teka Teki Mengubah Segalanya",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.488716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kalender_meja.md",
+      "title": "Enigma Harian dan Horologi Kantor",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.489744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_kamera_film.md",
+      "title": "Teka Teki Terakhir Kamera Bata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.489744+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kamera_polaroid.md",
+      "title": "Teka Teki Polaroid Pengubah Nasib Atau Sekadar Nasib Sial",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.490777+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_kaos_sablon.md",
+      "title": "Wombat Penyusun Kata Acak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.490777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kapsul_obat.md",
+      "title": "Logika Empat Huruf Berakhir Panik",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.490777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kapur_barus_(camphor).md",
+      "title": "Aroma Jawaban Terakhir Yang Terlupakan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.491805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_karat_logam.md",
+      "title": "Logam Mengisi Kotak Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.491805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_karet_gelang.md",
+      "title": "Fenomena Karet Elastis Kosmis",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.492832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_karnaval.md",
+      "title": "Festival Kata yang Berputar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.492832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_kartu_kredit.md",
+      "title": "Enigma Kotak Kosong dan Plastik Ajaib",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.493859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kartu_remi.md",
+      "title": "Simfoni Kebetulan di Persimpangan Kata dan Kartu",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.493859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_karung_goni.md",
+      "title": "Sebuah Karung Goni Beraroma Teka Teki",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.494893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_kastil_kuno.md",
+      "title": "Petunjuk Tersembunyi Istana Kadaluarsa",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.494893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kata-kata_motivasi.md",
+      "title": "Teka Teki Penghilang Akal Sehat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.495924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_keamanan_siber.md",
+      "title": "Enkripsi Empat Belas Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.495924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kebun_buah.md",
+      "title": "Definisi Rasa Manis Empat Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.497042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kecap_manis.md",
+      "title": "Misteri Manis di Kotak Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.497042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kecepatan_download.md",
+      "title": "Teka Teki Penghisap Bandwidth",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.498058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kelinci.md",
+      "title": "Manual Perawatan Reptil Berbulu",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.498058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kembang_api.md",
+      "title": "TekaTeki Penghancur Langit Malam",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.499671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kemenyan.md",
+      "title": "Misteri Aroma Asap dan Teka Teki Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.499671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kenaikan_gaji.md",
+      "title": "Labirin Leksikal Lompatan Upah",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.500685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kenaikan_pangkat.md",
+      "title": "Enigma Promosi Kotak-Kotak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.500685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kepadatan_penduduk.md",
+      "title": "Panduan Praktis Mengurai Kepadatan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.501717+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_keramba_ikan.md",
+      "title": "Misteri Huruf di Empang Lele",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.501717+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_keramik_antik.md",
+      "title": "Enigma Gerabah dan Jawaban Tertunda",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.502741+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_keran_air.md",
+      "title": "Sinfonia Keran dan Kata Tersembunyi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.502741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_kerang_mutiara.md",
+      "title": "Teka Teki Kerang Berdengung",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.503775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_kerja_part_time.md",
+      "title": "Teka Teki Silang Pembawa Petaka Finansial",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.503775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kertas_kado.md",
+      "title": "Misteri Pola Flamingo Pembungkus Kebahagiaan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.504803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kertas_karbon.md",
+      "title": "Teka Teki Duplikat dan Konspirasi Karbon",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.504803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_keyboard_komputer.md",
+      "title": "Enigma Entropi Papan Tombol",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.505817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kincir_angin.md",
+      "title": "Misteri Angin dan Kata Lintas Batas",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.505817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kloning_makhluk.md",
+      "title": "Enigma Fauna Duplikat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.506843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_klub_debat.md",
+      "title": "Argumen Kotak Kotak Membingungkan Kepala",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.506843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kolam_hias.md",
+      "title": "Teka Teki Ikan Koi Berjubah Hitam",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.507877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kolam_renang.md",
+      "title": "Kolam Ungu dan Teka-teki Hari Kiamat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.507877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kolong_tempat_tidur.md",
+      "title": "Odisei Kaus Kaki Tunggal dan Jawaban Terakhir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.507877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_kompor.md",
+      "title": "Fenomena Api di Kotak Nomor Tujuh",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.508904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_kota_obat.md",
+      "title": "Farmakologi Silang Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.508904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kota_pintar_(smart_city).md",
+      "title": "Gridlock Paradigma Perkotaan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.509929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kotak_kardus.md",
+      "title": "Misteri Lipatan Keenam Kardus Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.509929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kotak_pensil.md",
+      "title": "Perkara Alat Tulis dan Teka-Teki Menjelang Senja",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.510956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kristal_salju.md",
+      "title": "Salju Aneh dan Teka-Teki Menurun yang Terlalu Jujur",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.510956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kuburan_kapal.md",
+      "title": "Manual Maritim Melalui Kata Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.512294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kuda_nil.md",
+      "title": "Manual Mengisi Waktu dan Kolam Renang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.512294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kue_macaron.md",
+      "title": "Teka Teki Rasa Almond",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.513310+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kue_mochi.md",
+      "title": "Teka Teki Kenyal Pengubah Nasib",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.513860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kunci_inggris.md",
+      "title": "Kata-Kata Berkarat dan Teka-Teki Memutar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.513860+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_kupon_diskon.md",
+      "title": "Misteri Potongan Harga Kotak Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.514934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kupu-kupu.md",
+      "title": "Misteri Sayap Berpola Kotak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.514934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kursi_beroda.md",
+      "title": "Pertarungan Kata Menggelinding",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.514934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_kursi_goyang.md",
+      "title": "Kursi Ini Tahu Jawaban Tebakan Sulit Itu",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.516352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_label_harga.md",
+      "title": "Teka Teki Nominal yang Menentukan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.516352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_lada_hitam.md",
+      "title": "Kegilaan Rempah dan Kata Tersembunyi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.517354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lagu_anak-anak.md",
+      "title": "TekaTeki Nada Sumbang Pak Brumble",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.517878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lagu_jadul.md",
+      "title": "Jawaban Lima Mendatar Mengguncang Dunia",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.517878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lagu_pengantar_tidur.md",
+      "title": "Misteri Mendatar Menurun Sebelum Terlelap",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.518880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lampion.md",
+      "title": "Misteri Teka Teki Penerang Jalan Pikiran",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.518880+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_lampu_petromax.md",
+      "title": "Penerangan Hakiki Kata Vertikal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.518880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lampu_sorot.md",
+      "title": "Misteri Optik Lintas Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.520293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lampu_tidur.md",
+      "title": "Misteri Kubis Ungu Berpendar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.520293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_latihan_kebugaran.md",
+      "title": "Olahraga Huruf Menguras Otak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.520293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_layang-layang.md",
+      "title": "Misteri Teka Teki Penerbangan Statis",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.521645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_layout_dark_mode.md",
+      "title": "Misteri Kotak Hitam Berhuruf Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.521645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lemari_laci.md",
+      "title": "Misteri Laci Yang Berhalangan Tetap",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.522647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lilin_ulang_tahun.md",
+      "title": "Dilema Filologis di Atas Kue Tart",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.522647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_loket.md",
+      "title": "Lima Huruf Menuju Pencerahan Birokrasi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.523506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_lumpur.md",
+      "title": "Pergumulan Kata Di Kedalaman Peat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.523506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_mahkota.md",
+      "title": "Misteri Pening Kepala Tujuh Belas Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.524508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_mahluk_mitologi.md",
+      "title": "Entitas Enam Huruf Penggemar Mentimun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.524508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_main_hujan.md",
+      "title": "Misteri Puding di Tengah Badai",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.524508+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_majalah_fesyen.md",
+      "title": "Teka-Teki Benang Kusut Berkilau",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.525896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_makanan_beku.md",
+      "title": "Teka-Teki Nugget yang Lenyap di Persimpangan Otak Beku",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.525896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_makanan_impor.md",
+      "title": "Misteri Kudapan Antarplanet dan Teka-Teki Hari Selasa",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.526898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_makanan_mentah.md",
+      "title": "Enigma Sayuran Pucat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.527754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_manisan.md",
+      "title": "Manifesto Manis di Kotak Hitam Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.527754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_map_folder.md",
+      "title": "Persimpangan Teka Teki Geografis",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.528817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_marmer.md",
+      "title": "Misteri Kotak Kosong dan Batu Mengilap",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.529831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_masker_wajah.md",
+      "title": "Teka-teki Wajah Timun yang Menggelisahkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.529831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_mata_kucing.md",
+      "title": "Enigma Empat Belas Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.530844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_medusa.md",
+      "title": "Teka Teki Batu Akik Nona Meddy",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.530844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_meja_bundar_ksatria.md",
+      "title": "Legenda Pena Tumpul dan Kotak Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.531873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_meme_lucu.md",
+      "title": "Jawaban Menurun yang Menggemparkan Dunia Maya",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.531873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_mengukus_(steaming).md",
+      "title": "Misteri Brokoli Berembun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.532886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_mentega.md",
+      "title": "Teka Teki Teroles Mentega",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.532886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_mercusuar.md",
+      "title": "Cahaya Paling Akhir Pekan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.533907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_meriam.md",
+      "title": "Insiden Lima Huruf Menurun yang Bikin Ribut",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.533907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_mesin_diesel.md",
+      "title": "Dentuman Diesel dan Definisi Delapan Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.533907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_mesin_jet.md",
+      "title": "Lima Mendatar Menuju Malapetaka",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.534938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_mesin_tik.md",
+      "title": "Manifesto Mesin Tik yang Cerewet",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.534938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_mesin_uap.md",
+      "title": "Uap Kata Silang Kusut",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.535972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_meteor_jatuh.md",
+      "title": "Teka Teki Batu Angkasa Raya",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.535972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_metode_modern_pesugihan_instan.md",
+      "title": "Teka Teki Tingkat Tinggi Tanpa Tumbal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.536997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_mikrotransaksi.md",
+      "title": "Kosakata Terkunci Harga Selangit",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.537578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_minuman_kaleng.md",
+      "title": "Enigma Kaleng Berkarbonasi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.537578+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_minyak_goreng.md",
+      "title": "Konspirasi Horizontal Vertikal Berminyak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.537578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_mixer_kue.md",
+      "title": "Keajaiban Pencampur Konseptual Barnaby",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.538941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_monopoli.md",
+      "title": "Perempatan Kata dan Kesempatan Umum",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.538941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_monumen.md",
+      "title": "Monumen Teka-Teki Alun-Alun Kota Absurdia",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.540289+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Teka Teki Kertas Bersisik dan Teh Sore Hari",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.540289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_nail_art.md",
+      "title": "Misteri Jari Berwarna Pola Vertikal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.541301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_nama_produk.md",
+      "title": "Teka Teki Toilet Takdir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.541301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_neanderthal.md",
+      "title": "Gronk dan Misteri Kotak Bergaris",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.542329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_night_market.md",
+      "title": "Senja Teka-Teki di Pasar Kelip-Kelip",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.542329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_nitrogen_cair.md",
+      "title": "Saga Nitrogenik Teka-Teki Akhir Pekan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.543307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_nonton_maraton_(binge_watching).md",
+      "title": "Misteri Huruf dan Layar Berkelip",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.543307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_oksigen.md",
+      "title": "Udara Terjebak Dalam Kotak Kotak Hitam Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.544306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_oven_(utk_makanan).md",
+      "title": "Teka-Teki Panggang yang Rumit",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.544306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_pabrik.md",
+      "title": "Pabrik Pengisi Kotak Kosong Kehidupan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.545586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_pameran_budaya.md",
+      "title": "Teka Teki Silang Penentu Nasib Diplomasi Batik",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.546541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_pandangan_alternatif.md",
+      "title": "Manual Pengisian Kekosongan Verbal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.547310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_panel_kontrol.md",
+      "title": "Tombol Kebahagiaan Kolektif",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.547310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_papan_tulis.md",
+      "title": "Misteri Vertikal Horizontal Departemen Teori",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.548318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_paradoks.md",
+      "title": "Kamus Kusut Logika Bengkok",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.548318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_partikel_subatomik.md",
+      "title": "TekaTeki Silang Yang Mengguncang Fondasi Kopi Pagi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.548318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_pasar_malam.md",
+      "title": "Jawaban Terakhir di Riuh Komidi Putar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.549716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_pasar_ternak.md",
+      "title": "Teka Teki Empat Kaki dan Aroma Jerami",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.549716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_patung_manusia_salju.md",
+      "title": "Teka Teki Beku di Hari Selasa",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.550718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_payung.md",
+      "title": "Manual Lipatan Payung Dan TekaTeki Anehnya",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.551145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_pelapisan_krom.md",
+      "title": "Misteri Kilau Teka Teki Abadi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.551145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_pelet_makanan_ternak.md",
+      "title": "Misteri Makanan Unggas Lima Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.552147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_penanda_buku.md",
+      "title": "Teka-Teki Absurditas dan Penanda Halaman Berkumis",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.552147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_penghapus_karet.md",
+      "title": "Misteri Karet Merah Jambu Pembangkang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.552147+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_penimbunan_(hoarding_disorder).md",
+      "title": "Misteri Vertikal Tujuh Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.553503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_percetakan.md",
+      "title": "Mesin Cetak Meramal Nasib Pecel",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.553503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_pergerakan_saham.md",
+      "title": "Teka Teki Fluktuasi Finansial",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.554785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_perhiasan_imitasi.md",
+      "title": "Teka Teki Liontin Hilang Lima Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.555290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_permainan_bekel.md",
+      "title": "TekaTeki Bekel Nasional Absurditas Tingkat Tujuh",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.555290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_permainan_roguelike.md",
+      "title": "Petaka Teka Teki Tanpa Akhir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.556291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_permainan_tebak_kata.md",
+      "title": "Kamus yang Menggigit Kembali",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.556291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_persediaan.md",
+      "title": "Logika Pensil dan Acar Kalengan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.556291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_piala_kemenangan.md",
+      "title": "Piala Bergilir Kemenangan Absurd",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.557630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Krisis Kromatik di Kota Kusam",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.557630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_pintu_keluar.md",
+      "title": "Teka Teki Pintu Ke Mana Saja Kecuali Keluar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.557630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_pipa_rokok.md",
+      "title": "Enigma Asap Tanpa Api",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.559180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_piramid.md",
+      "title": "Manual Piramida yang Hilang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.559180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_plat_nomer_kendaraan.md",
+      "title": "TekaTeki Pelat Nomor Mencari Makna",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.560191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_plot_twist.md",
+      "title": "Teka Teki Tentang Segalanya Kecuali Maknanya",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.560191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_pojok_terpencil_kota.md",
+      "title": "Teka Teki Trotoar Terlupakan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.561235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_pompa_vakum.md",
+      "title": "Zefir Hampa dan Teka-Teki Terakhir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.561235+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_popcorn.md",
+      "title": "Krisis Kernell di Kotak Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.562288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_powerbank.md",
+      "title": "Perangkat Pengubah Nasib Berdaya Rendah",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.562288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_prasasti.md",
+      "title": "Warisan Leluhur yang Bikin Garuk Kepala",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.563291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_printer_dot_matrix.md",
+      "title": "Misteri Monoton Mesin Cetak Berisik",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.563291+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_proposal_bisnis.md",
+      "title": "Proposal Tujuh Menurun Lima Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.564398+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_prosotan.md",
+      "title": "Gravitasi Verbal yang Tak Terduga",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.564398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_raja_midas.md",
+      "title": "Masalah Emas Kotak Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.565332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_rak_buku.md",
+      "title": "Misteri Kata Menyamping Di Lorong Empat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.565332+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_ramalan_bintang.md",
+      "title": "Nasib di Antara Tujuh Mendatar dan Empat Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.566334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_rautan_pensil.md",
+      "title": "Enigma Serutan Kayu Lapis",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.566334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "TekaTeki Silang Yang Agak Hidup",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.566334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_rice_cooker.md",
+      "title": "Mesin Penanak Nasi Membutuhkan Jawaban",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.567702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_roda_keberuntungan.md",
+      "title": "Perkara Kotak Hitam Putih dan Gravitasi yang Tak Terduga",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.567702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_roller_coaster.md",
+      "title": "Lintasan Logika Berliku",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.568704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_rolling_pin_kayu.md",
+      "title": "Opera Sabun Kayu Penggiling",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.569138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_ruang_guru.md",
+      "title": "Misteri Kopi Dingin dan Kata Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.569667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_ruang_istirahat.md",
+      "title": "Teka-Teki Pembawa Petaka Rasa Kacang Polong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.569667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_rumah_kaca.md",
+      "title": "Misteri Vertikal Lima Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.570669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_rumput.md",
+      "title": "Kode Rumput Kotak-Kotak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.570669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_sabuk_pengaman.md",
+      "title": "Teka Teki Sabuk Sang Maestro Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.571710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_saham.md",
+      "title": "Kode Rahasia Kotak Hitam Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.571710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_salon_kecantikan.md",
+      "title": "Rambut Keriting dan Misteri Lima Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.572712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_saluran_got.md",
+      "title": "Misteri Tujuh Huruf di Dasar Perut Bumi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.572712+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_santan_kelapa.md",
+      "title": "Teka Teki Santan Penghuni Blok C",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.572712+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_saos_tomat.md",
+      "title": "Ketika Kotak Bertemu Botol",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.574124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_saripati.md",
+      "title": "Enigma Essensial Entropi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.574124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_scrabble.md",
+      "title": "Perang Huruf Di Lorong Senyap",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.575171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_seafood.md",
+      "title": "Teka Teki Gurita di Piring Kertas",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.575171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Jawaban Hidup Tujuh Huruf Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.576173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_seledri.md",
+      "title": "Serat Sayuran Merangkai Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.576173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_semprotan_serangga.md",
+      "title": "Teka Teki Silang Dan Tragedi Kecoa Kaleng",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.577173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Teka-Teki Tentang Peraturan yang Tak Terduga",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.577755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_serat_optik.md",
+      "title": "Teka Teki Serat Kusut Pak Barnaby",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.577755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_serbuk_gergaji.md",
+      "title": "Misteri Debu Kayu di Kotak Kata",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.578757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_seruling.md",
+      "title": "Melodi Sumbang Pembuka Rahasia Dapur",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.579397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_servis_online_berbayar.md",
+      "title": "Jawaban Silang Membawa Petaka Langganan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.579397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_shower_gel.md",
+      "title": "Aroma Jawaban Terakhir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.580399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Petualangan Mengisi Kolom Kosong Kehidupan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.580399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_sinar_matahari.md",
+      "title": "Insiden Silang Matahari di Balkon Lantai Tujuh",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.580399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_sisa_makanan.md",
+      "title": "Enigma Aroma Santapan Semalam",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.581769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_sistem_operasi_komputer.md",
+      "title": "Algoritma Silang Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.581769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_skuter.md",
+      "title": "Teka Teki Turun Mesin Tujuh Huruf",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.582771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_slow_cooking.md",
+      "title": "Teka Teki Daging Masak Pelan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.583258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_sol_sepatu.md",
+      "title": "Jejak Aksara Yang Hilang Di Trotoar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.583258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_sop_ayam.md",
+      "title": "Teka Teki Kuah Kaldu Yang Membingungkan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.584271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_spesimen_yang_diawetkan.md",
+      "title": "Enigma Entomologi Empat Menurun",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.584271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_spons_cuci_piring.md",
+      "title": "Konspirasi Kosa Kata Berpori",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.585274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Pengisian Otak Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.585274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Opera Sabotase Stapler di Lantai Tujuh",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.586278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_stasiun_kereta_api.md",
+      "title": "Teka-Teki Peron Tiga Belas Setengah",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.586278+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_stempel.md",
+      "title": "Insiden Tinta Permanen dan Tujuh Kotak Kosong",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.587563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_stiker_di_medsos.md",
+      "title": "Teka Teki Silang Penghantar Pesan Semesta",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.587563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_stop_kontak_listrik.md",
+      "title": "Enigma Elektrik Pak Barnaby",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.588564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_suara_pengumuman.md",
+      "title": "Hari Ketika Kotak-Kotak Berbicara Sedikit Terlalu Keras",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.588564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_sumur_tua.md",
+      "title": "Teka Teki Sumur Tanpa Dasar Pikiran",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.588564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_superfood.md",
+      "title": "Teka Teki Nutrisi Absolut",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.589910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_surat_jalan_logistik.md",
+      "title": "Paradoks Pengantaran Paket Paling Pening",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.589910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_t-rex.md",
+      "title": "Dilema Mendatar Sang Dinosaurus",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.590912+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_taksi.md",
+      "title": "Enigma Aspal Menggelinding",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.590912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_tali_jemuran.md",
+      "title": "Teka Teki Gantung Menjemur Akal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.591976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_tali_rafia.md",
+      "title": "Misteri Gulungan Serabut Plastik",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.591976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_tali_tambang.md",
+      "title": "Operasi Anagram Vertikal",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.592978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_tali_untuk_loncat_tali.md",
+      "title": "Perihal Teka Teki dan Gerak Melompat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.593539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_taman_bermain.md",
+      "title": "Teka-Teki Ayunan dan Jawaban yang Menggelinding",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.594051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_taman_kota.md",
+      "title": "Teka Teki Taman Yang Tak Pernah Selesai",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.594051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_taman_safari.md",
+      "title": "Jawaban Mendatar Empat Huruf Adalah Singa",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.595053+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_teka-teki_silang_tanda_seru.md",
+      "title": "Kotak Kosong Berteriak Pelan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.595688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_tanduk_rusa.md",
+      "title": "Obsesi Kotak Kosong Berhias Tulang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.595688+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_tanggal_merah_di_kalender.md",
+      "title": "Liburan Kotak Kosong Nasional",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.596690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_taplak_meja.md",
+      "title": "Misteri Pola Kotak dan Noda Kopi",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.596690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_teknik_sampling.md",
+      "title": "Manifesto Teka Teki Statistika",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.597588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_teko_minuman.md",
+      "title": "Warisan Yang Membuat Kening Berkerut",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.597588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_telenan_(alas_memotong).md",
+      "title": "Papan Potong Penentu Nasib",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.597588+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_telepon_umum_jadul.md",
+      "title": "Teka Teki Telepon Tua Tempat Bebek Tersesat",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.599058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_teleskop.md",
+      "title": "Langit Teka Teki Barnaby",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.599058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_telur_(hasil_unggas_piaraan).md",
+      "title": "Orakel Unggas dan Teka-Teki Pagi Hari",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:25.599058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_tepung_tapioka.md",
+      "title": "Rahasia Kenyal di Balik Kotak Hitam Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.600513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_tepung_terigu.md",
+      "title": "Petunjuk Tujuh Huruf Menuju Bencana Adonan",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.600513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_termometer.md",
+      "title": "Algoritma Ambiguitas Aksara dan Angka",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.601615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_teka-teki_silang_termos.md",
+      "title": "Enigma Wadah Vakum dan Selulosa Berpetunjuk",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.601615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_terowongan.md",
+      "title": "Misteri Lima Huruf Di Bawah Lantai",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.602617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_tiket_konser.md",
+      "title": "Kode Rahasia Kertas Bekas",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.602617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_timbangan_badan.md",
+      "title": "Angka Melintang Bobot Mengambang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.603497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_tirai_jendela.md",
+      "title": "Misteri Pola Gorden Kriptografi Barnaby",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.603497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_tisu_toilet.md",
+      "title": "Lembaran Terakhir Sang Pencari Makna",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.604517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_topi_fedora.md",
+      "title": "Misteri Lima Mendatar Kepala Berputar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.604517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_topi_timah.md",
+      "title": "Misteri Kotak-Kotak dan Logam Pelindung Pikiran",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.604517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_tornado.md",
+      "title": "Badai Dalam Kotak Hitam Putih",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.605887+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_tupai.md",
+      "title": "Misteri Kotak Kotak dan Ekor Berbulu",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.605887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_tutup_botol.md",
+      "title": "Saga Tutup Firaun dan Teka-Teki Terakhir",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.606891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_uang_mainan.md",
+      "title": "Jawaban Akhir Bernilai Sepuluh Poin",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.606891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_ubin_lantai.md",
+      "title": "Manual Perakitan Yang Hilang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.608022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_teka-teki_silang_ukuran_spasi.md",
+      "title": "Teka-Teki Tingkat Presisi Ekstrem",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.608022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_ulat_bulu.md",
+      "title": "Jawaban Akhir Ada di Antena",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.609024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_visual_novel.md",
+      "title": "Hidupku Kini Berkotak Kotak",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.609850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_voucher_belanja.md",
+      "title": "Kode Kertas Menuju Entah Berantah",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.609850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_wahana_rumah_hantu.md",
+      "title": "Misteri Monosodium Glutamat Lima Huruf Mendatar",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.610852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_wajan_penggorengan.md",
+      "title": "Teka Teki Sebelum Telur Dadar Pak Broto Menyerah",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.610852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_writer_s_block.md",
+      "title": "Teka Teki Kata Kata Hilang",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.611717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_teka-teki_silang_zat_besi.md",
+      "title": "Vertikal Horizontal Dan Halusinasi Logam",
+      "path": "gemini/benda/240 Buku Teka-teki/buku_teka-teki_silang_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:25.611717+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 404,
+  "readingTimeMinutes": 2068,
+  "totalFileCount": 404,
+  "totalReadingTimeMinutes": 2068,
+  "lastUpdated": "2025-05-09T03:35:41.793969+00:00"
+}

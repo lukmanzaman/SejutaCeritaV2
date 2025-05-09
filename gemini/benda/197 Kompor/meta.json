@@ -1,0 +1,3092 @@
+{
+  "name": "197 Kompor",
+  "path": "gemini/benda/197 Kompor",
+  "files": [
+    {
+      "name": "kompor_DLC_(Downloadable_Content).md",
+      "title": "Panas Ekstra Edisi Terbatas",
+      "path": "gemini/benda/197 Kompor/kompor_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.224429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_Highlighter_warna-warni.md",
+      "title": "Peraturan Pendar Warna Pada Perapian Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.224429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_Mesin_Babbage.md",
+      "title": "Logika Panas Dingin Di Dapur Barnaby",
+      "path": "gemini/benda/197 Kompor/kompor_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.225667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_TV_hitam_putih.md",
+      "title": "Kompor Menyala Dunia Terbelalak",
+      "path": "gemini/benda/197 Kompor/kompor_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.225667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_abakus_sempoa.md",
+      "title": "Algoritma Api Unggun Analog",
+      "path": "gemini/benda/197 Kompor/kompor_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.226687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_abominable_snowman.md",
+      "title": "Misteri Suhu Tinggi di Lereng Dingin",
+      "path": "gemini/benda/197 Kompor/kompor_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.226687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_acara_17_agustusan.md",
+      "title": "Api Abadi di Alun-Alun yang Sedikit Miring",
+      "path": "gemini/benda/197 Kompor/kompor_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.226687+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kompor_acara_sains_populer_di_tv.md",
+      "title": "Api Oranye Penanda Kiamat Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.227712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_acara_tv_jadul.md",
+      "title": "Api Unggun Nostalgia di Atas Tungku Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.227712+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_adonan_semen.md",
+      "title": "Seni Memanggang Bata Ringan di Atas Api Kecil",
+      "path": "gemini/benda/197 Kompor/kompor_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.228796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_agenda_kerja.md",
+      "title": "Dilema Dapur Kantor Korporat",
+      "path": "gemini/benda/197 Kompor/kompor_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.229822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_air_kelapa.md",
+      "title": "Mesin Dapur Berdahaga Kelapa Muda",
+      "path": "gemini/benda/197 Kompor/kompor_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.229822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_air_putih.md",
+      "title": "Perang Dingin Melawan Api Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.229822+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kompor_alat_dapur.md",
+      "title": "Simfoni Desisan dan Kebijaksanaan Panci Gosong",
+      "path": "gemini/benda/197 Kompor/kompor_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.230943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_alat_kantor.md",
+      "title": "Departemen Pengadaan Yang Terlalu Bersemangat",
+      "path": "gemini/benda/197 Kompor/kompor_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.231610+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_alat_medis.md",
+      "title": "Saga Kembang Kol di Persimpangan Takdir",
+      "path": "gemini/benda/197 Kompor/kompor_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.231610+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kompor_alat_olahraga.md",
+      "title": "Operasi Kebugaran Api Unggun",
+      "path": "gemini/benda/197 Kompor/kompor_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.232814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_alat_pel.md",
+      "title": "Manual Pembersihan Tingkat Lanjut",
+      "path": "gemini/benda/197 Kompor/kompor_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.232814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_alat_pembuka_botol.md",
+      "title": "Api Unggun Dapur Kuantum",
+      "path": "gemini/benda/197 Kompor/kompor_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.233826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_alat_pembuka_kaleng.md",
+      "title": "Nyala Api Pagi Hari yang Terlalu Ambisius",
+      "path": "gemini/benda/197 Kompor/kompor_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.233826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_alat_peraga.md",
+      "title": "Api Unggun Dapur Pak Bambang",
+      "path": "gemini/benda/197 Kompor/kompor_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.234884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_alat_rumah_tangga.md",
+      "title": "Api Unggun Dapur Pak Broto",
+      "path": "gemini/benda/197 Kompor/kompor_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.234884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_alat_sekolah.md",
+      "title": "Proyek Termodinamika Kantin Atau Hari Dimana Gravitasi Kehilangan Nafsu Makan",
+      "path": "gemini/benda/197 Kompor/kompor_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.235731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_aliran_minimalis.md",
+      "title": "Elegi Tungku Terakhir",
+      "path": "gemini/benda/197 Kompor/kompor_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.235731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_anak_magang.md",
+      "title": "Operasi Penjinakan Inferno 3000",
+      "path": "gemini/benda/197 Kompor/kompor_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.235731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_angin_sepoi-sepoi.md",
+      "title": "Kompor Ini Mungkin Punya Agenda Tersendiri",
+      "path": "gemini/benda/197 Kompor/kompor_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.236733+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_angka_keberuntungan.md",
+      "title": "Algoritma Api Asmara Angka Tujuh",
+      "path": "gemini/benda/197 Kompor/kompor_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.237469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_angka_sial.md",
+      "title": "Aroma Api Empat Penjuru Angin",
+      "path": "gemini/benda/197 Kompor/kompor_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.237469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_animatronik.md",
+      "title": "Api Otomatis dan Kegelisahan Gastronomis",
+      "path": "gemini/benda/197 Kompor/kompor_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.237469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_antrian_panjang.md",
+      "title": "Antrean Panjang Menuju Pencerahan Kuliner",
+      "path": "gemini/benda/197 Kompor/kompor_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.238888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_api_unggun.md",
+      "title": "Perapian Purba Melawan Pembakar Portabel",
+      "path": "gemini/benda/197 Kompor/kompor_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.239370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_apokalips_zombie.md",
+      "title": "Manual Keselamatan Dunia Berbau Bawang",
+      "path": "gemini/benda/197 Kompor/kompor_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.239370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_aromaterapi.md",
+      "title": "Kehangatan Jiwa Beraroma Aneh",
+      "path": "gemini/benda/197 Kompor/kompor_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.240372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_asinan_acar.md",
+      "title": "Perang Dingin Acar Sengit Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.240774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_aspirin.md",
+      "title": "Manual Pembakaran yang Meresahkan",
+      "path": "gemini/benda/197 Kompor/kompor_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.241287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_atap_genteng.md",
+      "title": "Traktat Termodinamika Atap dan Api Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.241804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_babi_hutan.md",
+      "title": "Opera Sabun Dapur dan Seekor Filsuf Berbulu",
+      "path": "gemini/benda/197 Kompor/kompor_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.241804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_baca_pidato.md",
+      "title": "Ketika Kompor Mengambil Alih Mimbar",
+      "path": "gemini/benda/197 Kompor/kompor_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.241804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bahasa_buatan.md",
+      "title": "Epistimologi Air Mendidih Versi Komite",
+      "path": "gemini/benda/197 Kompor/kompor_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.242892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_bahasa_hewan.md",
+      "title": "Aparatus Ajaib Pengurai Isi Hati Fauna Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.242892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bahasa_non-verbal.md",
+      "title": "Gerakan Membakar Telur",
+      "path": "gemini/benda/197 Kompor/kompor_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.244142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_baju_selam.md",
+      "title": "Operasi Pemanggang Roti Tingkat Lanjut",
+      "path": "gemini/benda/197 Kompor/kompor_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.245149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_baking_soda.md",
+      "title": "Operasi Soda Pembersih Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.245668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_balai_kota.md",
+      "title": "Proklamasi Api Unggun Perkotaan",
+      "path": "gemini/benda/197 Kompor/kompor_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.245668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_balapan_karung.md",
+      "title": "Festival Gas Dan Goni Tahunan",
+      "path": "gemini/benda/197 Kompor/kompor_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.245668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_balon_udara_mainan.md",
+      "title": "Perihal Ledakan Sarapan dan Aeronautika Miniatur",
+      "path": "gemini/benda/197 Kompor/kompor_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.246701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bambu.md",
+      "title": "Pematik Api Bambu",
+      "path": "gemini/benda/197 Kompor/kompor_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.246701+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_banana_split.md",
+      "title": "Konspirasi Karamel dan Komplikasi Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.247724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bantal_leher.md",
+      "title": "Insiden Leher Kaku dan Api Unggun Portable",
+      "path": "gemini/benda/197 Kompor/kompor_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.247724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_barang_KW_imitasi.md",
+      "title": "Ode untuk Sebuah Pembakar yang Ambigu",
+      "path": "gemini/benda/197 Kompor/kompor_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.248751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_barang_sekali_pakai.md",
+      "title": "Kisah Pelenyapan Agung Sebuah Panggangan Fana",
+      "path": "gemini/benda/197 Kompor/kompor_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.249768+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_baterai.md",
+      "title": "Api Unggun Listrik Pak Burhan",
+      "path": "gemini/benda/197 Kompor/kompor_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.250938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_batu_karang.md",
+      "title": "Aparatus Aneh Terdampar di Akuarium Alam",
+      "path": "gemini/benda/197 Kompor/kompor_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.250938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_batu_permata.md",
+      "title": "Perihal Kompor Pembawa Takdir dan Permata Pengganjal Pintu",
+      "path": "gemini/benda/197 Kompor/kompor_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.251938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_batu_sungai.md",
+      "title": "Ritual Pemanasan Andesit Kuno",
+      "path": "gemini/benda/197 Kompor/kompor_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.251938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bayam.md",
+      "title": "Api Asmara Sayuran Hijau",
+      "path": "gemini/benda/197 Kompor/kompor_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.252989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_belajar_sistem_flashcard.md",
+      "title": "Edukasi Termodinamika Perapian",
+      "path": "gemini/benda/197 Kompor/kompor_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.252989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_bengkel_servis_perbaikan.md",
+      "title": "Api Unggun Dalam Ruangan",
+      "path": "gemini/benda/197 Kompor/kompor_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.254009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_benih.md",
+      "title": "Kompor Nenek dan Kacang Polong Interdimensional",
+      "path": "gemini/benda/197 Kompor/kompor_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.254009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_berburu.md",
+      "title": "Ekspedisi Mengendalikan Bara Liar",
+      "path": "gemini/benda/197 Kompor/kompor_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.255033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_beton.md",
+      "title": "Inovasi Panas Dingin Pengecoran Semen",
+      "path": "gemini/benda/197 Kompor/kompor_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.256140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_bilangan_tak_berhingga.md",
+      "title": "Perapian Tanpa Ujung Nomor Tiga",
+      "path": "gemini/benda/197 Kompor/kompor_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.256140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bintang_laut.md",
+      "title": "Api Unggun Dasar Samudra",
+      "path": "gemini/benda/197 Kompor/kompor_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.257274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bis_kota.md",
+      "title": "Ekspedisi Api Unggun Miniatur di Jalur Tujuh Belas",
+      "path": "gemini/benda/197 Kompor/kompor_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.257274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_blender_dapur.md",
+      "title": "Perihal Kompor Menggugat Blender",
+      "path": "gemini/benda/197 Kompor/kompor_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.258277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bola_kristal.md",
+      "title": "Ramalan Setengah Matang di Atas Tungku Berapi",
+      "path": "gemini/benda/197 Kompor/kompor_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.258277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_bonsai.md",
+      "title": "Api Unggun Miniatur di Dapur Sempit",
+      "path": "gemini/benda/197 Kompor/kompor_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.258277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bor_tanah.md",
+      "title": "Resep Bencana Geotermal Barnaby",
+      "path": "gemini/benda/197 Kompor/kompor_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.259731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_botol_susu_bayi.md",
+      "title": "Perang Dingin Dapur Sebelah",
+      "path": "gemini/benda/197 Kompor/kompor_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.259731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_brownies_coklat.md",
+      "title": "Kisah Kompor Pembawa Wahyu dan Brownies yang Agak Melayang",
+      "path": "gemini/benda/197 Kompor/kompor_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.259731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_buah_apukat.md",
+      "title": "Elegi Alpukat Hangat dan Kompor Bertuah",
+      "path": "gemini/benda/197 Kompor/kompor_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.260731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bubur_(konteks__makanan).md",
+      "title": "Nasib Buruk Di Pagi Hari Yang Lengket",
+      "path": "gemini/benda/197 Kompor/kompor_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.260731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_buku_bergambar.md",
+      "title": "Perihal Insiden Brokoli Berdansa",
+      "path": "gemini/benda/197 Kompor/kompor_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.262088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_buku_mewarnai.md",
+      "title": "Kompor Ini Membutuhkan Terapi Warna",
+      "path": "gemini/benda/197 Kompor/kompor_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.262088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kompor Ini Hanya Mengerti Bahasa Shakespeare",
+      "path": "gemini/benda/197 Kompor/kompor_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.262940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_buku_tahunan.md",
+      "title": "Api Abadi Kenangan Sekolah",
+      "path": "gemini/benda/197 Kompor/kompor_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.262940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_buku_teka-teki_silang.md",
+      "title": "Kompor Menggugat Logika",
+      "path": "gemini/benda/197 Kompor/kompor_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.263942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_buku_tulis.md",
+      "title": "Ledakan Panas di Perpustakaan Dingin",
+      "path": "gemini/benda/197 Kompor/kompor_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.263942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_bumper_cars.md",
+      "title": "Revolusi Dapur Beroda Empat",
+      "path": "gemini/benda/197 Kompor/kompor_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.264829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_bunga_bangkai.md",
+      "title": "Aroma Proyek Gagal Lingkungan Rukun",
+      "path": "gemini/benda/197 Kompor/kompor_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.264829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bunga_matahari.md",
+      "title": "Perkara Fotosintesis Kompor Dan Kegelisahan Floral",
+      "path": "gemini/benda/197 Kompor/kompor_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.264829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_bungkus_dari_daun_pisang.md",
+      "title": "Nasib Sebuah Peranti Masak Hijau",
+      "path": "gemini/benda/197 Kompor/kompor_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.266593+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_burung_dodo.md",
+      "title": "Riwayat Pemanas dan Unggas Pelamun",
+      "path": "gemini/benda/197 Kompor/kompor_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.267385+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "kompor_cacing_tanah.md",
+      "title": "Api Unggun Cacing Paling Efisien Sedunia",
+      "path": "gemini/benda/197 Kompor/kompor_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.267385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_cahaya_bulan.md",
+      "title": "Fatwa Api Unggun Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.268387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_capybara.md",
+      "title": "Frekuensi Fauna dan Fiasco Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.268387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_cara_baru_pengawetan_makanan.md",
+      "title": "Panas Abadi Dapur Pak Sobirin",
+      "path": "gemini/benda/197 Kompor/kompor_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.268387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_cat_air.md",
+      "title": "Ledakan Warna di Dapur Pak Bejo",
+      "path": "gemini/benda/197 Kompor/kompor_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.269675+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_caviar.md",
+      "title": "Alat Masak Pengendus Telur Ikan Mahal",
+      "path": "gemini/benda/197 Kompor/kompor_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.269675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_cawan_mangkok.md",
+      "title": "Kisah Api Unggun Dapur dan Porselen Primadona",
+      "path": "gemini/benda/197 Kompor/kompor_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.270678+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_celengan.md",
+      "title": "Keuangan Perapian Yang Mencurigakan",
+      "path": "gemini/benda/197 Kompor/kompor_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.271131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_cengkeh.md",
+      "title": "Konspirasi Cengkeh Kompor Barnaby",
+      "path": "gemini/benda/197 Kompor/kompor_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.271131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_centaur.md",
+      "title": "Elegi Panci Berbisik dan Kuda Berpikir",
+      "path": "gemini/benda/197 Kompor/kompor_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.272133+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kompor_cerita_versi_revisionis.md",
+      "title": "Kompor Nenek Moyang dan Konspirasi Dapur Global",
+      "path": "gemini/benda/197 Kompor/kompor_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.272133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_cosplay.md",
+      "title": "Elegi Pemanas Elektrik Berjiwa Samurai",
+      "path": "gemini/benda/197 Kompor/kompor_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.272133+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kompor_cumi-cumi.md",
+      "title": "Manual Memasak Cephalopoda Pemberontak",
+      "path": "gemini/benda/197 Kompor/kompor_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.273510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_dadu.md",
+      "title": "Kompor Probabilitas dan Sarapan Tak Terduga",
+      "path": "gemini/benda/197 Kompor/kompor_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.274962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_daerah_kutub.md",
+      "title": "Panduan Memasak Es Batu Secara Profesional",
+      "path": "gemini/benda/197 Kompor/kompor_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.280434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Perang Dingin Di Atas Tungku Api",
+      "path": "gemini/benda/197 Kompor/kompor_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.281440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Pergolakan Perapian Perut",
+      "path": "gemini/benda/197 Kompor/kompor_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.282449+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_dasar_palung_mariana.md",
+      "title": "Petunjuk Operasional Zona Tektonik",
+      "path": "gemini/benda/197 Kompor/kompor_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.293925+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_daun_kering.md",
+      "title": "Peraturan Pembakaran Ranting Tingkat RT",
+      "path": "gemini/benda/197 Kompor/kompor_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.295651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_debu.md",
+      "title": "Kompor Itu Mengawasimu Diam Diam",
+      "path": "gemini/benda/197 Kompor/kompor_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.295651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_deja_vu.md",
+      "title": "Pengapian Yang Terasa Akrab",
+      "path": "gemini/benda/197 Kompor/kompor_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.296654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_dendeng.md",
+      "title": "Saga Api Unggun Daging Kering",
+      "path": "gemini/benda/197 Kompor/kompor_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.296654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_di_atas_meja_makan.md",
+      "title": "Gastronomi Tingkat Lanjut di Perumahan Asri",
+      "path": "gemini/benda/197 Kompor/kompor_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.297653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_diet_keto.md",
+      "title": "Perangkat Pembakar Lemak Revolusioner",
+      "path": "gemini/benda/197 Kompor/kompor_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.298677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_diet_paleo.md",
+      "title": "Evolusi Memasak yang Sedikit Mundur",
+      "path": "gemini/benda/197 Kompor/kompor_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.298677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_dispenser.md",
+      "title": "Misteri Api Ungu dan Air Suam Suam Kuku",
+      "path": "gemini/benda/197 Kompor/kompor_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.299676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_dodecahedron.md",
+      "title": "Manual Dua Belas Sisi Kompor Meledak",
+      "path": "gemini/benda/197 Kompor/kompor_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.301313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_dramatic_entrance.md",
+      "title": "Manual Pintu dan Api Unggun Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.301313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_dramatic_exit.md",
+      "title": "Api Asmara Kompor Portable",
+      "path": "gemini/benda/197 Kompor/kompor_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.302345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_dungeon_gelap.md",
+      "title": "Ekspedisi Salah Alamat Menuju Perapian",
+      "path": "gemini/benda/197 Kompor/kompor_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.317380+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_durian.md",
+      "title": "Saga Kompor Pembelah Durian",
+      "path": "gemini/benda/197 Kompor/kompor_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.321927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Simfoni Desis dan Telur Kejutan",
+      "path": "gemini/benda/197 Kompor/kompor_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.322931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_efek_placebo.md",
+      "title": "Manual Memasak Menggunakan Keyakinan Semata",
+      "path": "gemini/benda/197 Kompor/kompor_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.323931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_ekspresi_wajah.md",
+      "title": "Ledakan Emosi di Atas Tungku Api",
+      "path": "gemini/benda/197 Kompor/kompor_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.323931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_emoji_dan_atau_emoticon.md",
+      "title": "Manual Emosi Untuk Dapur Berasap",
+      "path": "gemini/benda/197 Kompor/kompor_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.327241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_ending_alternatif.md",
+      "title": "Kompor Kehidupan Bambang Sedang Promo",
+      "path": "gemini/benda/197 Kompor/kompor_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.328246+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_es_campur.md",
+      "title": "Perangkat Api Unggun Pencampur Es Batu",
+      "path": "gemini/benda/197 Kompor/kompor_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.329244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_flash_disk.md",
+      "title": "Resep Rahasia Penyimpanan Data",
+      "path": "gemini/benda/197 Kompor/kompor_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.329244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_font_pairing.md",
+      "title": "Kegemparan Tipografis Tungku Warisan",
+      "path": "gemini/benda/197 Kompor/kompor_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.334608+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_food_court.md",
+      "title": "Ledakan Rasa di Sudut Riuh Rendah",
+      "path": "gemini/benda/197 Kompor/kompor_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.335361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_foto_orang_penting_di_dinding.md",
+      "title": "Kegelisahan Termostatik Seorang Kolektor Potret",
+      "path": "gemini/benda/197 Kompor/kompor_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.336478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_game_bajakan.md",
+      "title": "Perkara Panci dan Piksel Terlarang",
+      "path": "gemini/benda/197 Kompor/kompor_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.336478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_game_open_world.md",
+      "title": "Nasib Kompor Berteknologi Terlalu Maju",
+      "path": "gemini/benda/197 Kompor/kompor_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.345777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_ganggang.md",
+      "title": "Operasi Pemanasan Alga Biru",
+      "path": "gemini/benda/197 Kompor/kompor_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.347782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_gantungan_baju.md",
+      "title": "Perangkat Dapur Pemicu Kewajiban Garmen",
+      "path": "gemini/benda/197 Kompor/kompor_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.347782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_garansi.md",
+      "title": "Prahara Api Unggun Dapur dan Klausa Ketujuh Belas Kaki Seribu",
+      "path": "gemini/benda/197 Kompor/kompor_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.349240+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kompor_gaya_dramatis.md",
+      "title": "Alat Penyala Api Emosional",
+      "path": "gemini/benda/197 Kompor/kompor_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.350255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_gayung_air.md",
+      "title": "Perihal Api Unggun Dapur dan Sendok Air Mandi",
+      "path": "gemini/benda/197 Kompor/kompor_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.351270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_genangan.md",
+      "title": "Insiden Kelembaban Termodinamika Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.352268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_gergaji.md",
+      "title": "Prosedur Tetap Pengungkit Kenop",
+      "path": "gemini/benda/197 Kompor/kompor_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.352268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_grafika_komputer.md",
+      "title": "Api Digital dan Kegelisahan Besi Cor",
+      "path": "gemini/benda/197 Kompor/kompor_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.353270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_gramafon.md",
+      "title": "Orkestrasi Dapur yang Tak Terduga",
+      "path": "gemini/benda/197 Kompor/kompor_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.354501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_green_energy.md",
+      "title": "Api Unggun Nirkabel Pak Budi",
+      "path": "gemini/benda/197 Kompor/kompor_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.354501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_gula_pasir.md",
+      "title": "Insiden Termal Kristalin di Dapur Pak Bambang",
+      "path": "gemini/benda/197 Kompor/kompor_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.355501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_gulai_kambing.md",
+      "title": "Konspirasi Api Kecil Beraroma Surga",
+      "path": "gemini/benda/197 Kompor/kompor_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.359900+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_gurita.md",
+      "title": "Api Unggun Delapan Lengan",
+      "path": "gemini/benda/197 Kompor/kompor_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.360905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_hadiah_promo.md",
+      "title": "Protokol Pengapian yang Dipertanyakan",
+      "path": "gemini/benda/197 Kompor/kompor_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.361903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_halloween.md",
+      "title": "Festival Api Unggun Dapur Yang Hampir Membakar Semuanya",
+      "path": "gemini/benda/197 Kompor/kompor_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.361903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_handuk_mandi.md",
+      "title": "Ritual Kapas Pagi dan Api Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.373704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_happily_ever_after.md",
+      "title": "Manual Menuju Entah Berantah",
+      "path": "gemini/benda/197 Kompor/kompor_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.375987+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_hidroponik.md",
+      "title": "Perihal Selada yang Agak Terlalu Antusias",
+      "path": "gemini/benda/197 Kompor/kompor_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.377419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_higienitas.md",
+      "title": "Perang Dingin Dapur Melawan Kuman",
+      "path": "gemini/benda/197 Kompor/kompor_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.377419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_hitungan_1+1=2.md",
+      "title": "Angka Tetap Angka Kecuali Ada Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.379205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_igloo.md",
+      "title": "Ekspedisi Api Biru ke Negeri Putih Beku",
+      "path": "gemini/benda/197 Kompor/kompor_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.380296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_ikan_bandeng.md",
+      "title": "Operasi Senyap Duri Penultima",
+      "path": "gemini/benda/197 Kompor/kompor_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.381296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_ikan_sidat.md",
+      "title": "Manual Pengapian dan Makhluk Melata Misterius",
+      "path": "gemini/benda/197 Kompor/kompor_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.381296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_ilalang_(alang-alang).md",
+      "title": "Balada Kompor Tua Dan Rumput Liar Pemberontak",
+      "path": "gemini/benda/197 Kompor/kompor_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.383073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_info_genetik_DNA.md",
+      "title": "Nyala Api Silsilah",
+      "path": "gemini/benda/197 Kompor/kompor_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.384077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_irigasi.md",
+      "title": "Babad Kompor Pengatur Air",
+      "path": "gemini/benda/197 Kompor/kompor_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.385075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jadwal_mendadak.md",
+      "title": "Ledakan Termodinamika di Selasa Pagi",
+      "path": "gemini/benda/197 Kompor/kompor_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.401851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jagung.md",
+      "title": "Festival Api Unggun Jagung Tahunan",
+      "path": "gemini/benda/197 Kompor/kompor_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.404131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jajanan_pasar.md",
+      "title": "Api Suci Klepon dan Konspirasi Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.405138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jaket.md",
+      "title": "Pakaian Pagi Penghangat Perut",
+      "path": "gemini/benda/197 Kompor/kompor_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.405138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jaket_hujan.md",
+      "title": "Perangkat Dapur Anti Lembab",
+      "path": "gemini/benda/197 Kompor/kompor_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.406287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_jam_pasir.md",
+      "title": "Operasi Telur Rebus Sempurna",
+      "path": "gemini/benda/197 Kompor/kompor_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.407293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jam_saku.md",
+      "title": "Alat Masak Penghitung Waktu Personal",
+      "path": "gemini/benda/197 Kompor/kompor_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.407293+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_jamu_tradisional.md",
+      "title": "Manuver Metabolis Kompor Kencur",
+      "path": "gemini/benda/197 Kompor/kompor_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.408295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_jamur.md",
+      "title": "Melodi Kromatika Panci dan Spora",
+      "path": "gemini/benda/197 Kompor/kompor_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.409550+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kompor_jamur_truffle.md",
+      "title": "Kegaduhan Api dan Aroma Tanah",
+      "path": "gemini/benda/197 Kompor/kompor_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.411019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jaring_laba-laba.md",
+      "title": "Filamen Sutra di Atas Api Biru",
+      "path": "gemini/benda/197 Kompor/kompor_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.411019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jaring_nelayan.md",
+      "title": "Perangkat Dapur Dan Fauna Laut Yang Tertukar",
+      "path": "gemini/benda/197 Kompor/kompor_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.412020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_jaringan_server.md",
+      "title": "Peristiwa Termodinamika Digital Nusantara",
+      "path": "gemini/benda/197 Kompor/kompor_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.412020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jebakan_perangkap.md",
+      "title": "Opera Sabun Sebuah Alat Masak Bertemperamen Tinggi",
+      "path": "gemini/benda/197 Kompor/kompor_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.424487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jembatan_gantung.md",
+      "title": "Dilema Api Unggun di Ketinggian Menggelikan",
+      "path": "gemini/benda/197 Kompor/kompor_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.430347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_jepit_rambut.md",
+      "title": "Insiden Filamen dan Logam Jepit",
+      "path": "gemini/benda/197 Kompor/kompor_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.430347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_jepitan_baju.md",
+      "title": "Perkara Perangkat Dapur dan Penjepit Jemuran",
+      "path": "gemini/benda/197 Kompor/kompor_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.431365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_jimat_keberuntungan.md",
+      "title": "Api Keberuntungan Pak Bambang",
+      "path": "gemini/benda/197 Kompor/kompor_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.432012+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kompor_jump_scare.md",
+      "title": "Kompor Itu Menatapku Curiga",
+      "path": "gemini/benda/197 Kompor/kompor_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.432012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kaca_pembesar.md",
+      "title": "Petualangan Panci Ajaib Dan Lensa Filsuf",
+      "path": "gemini/benda/197 Kompor/kompor_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.433014+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kompor_kafein.md",
+      "title": "Letupan Energi Pagi Buta",
+      "path": "gemini/benda/197 Kompor/kompor_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.433014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kain_lap.md",
+      "title": "Api Unggun Dapur Yang Berlebihan",
+      "path": "gemini/benda/197 Kompor/kompor_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.434033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kain_sutra.md",
+      "title": "Api Biru Dan Dilema Serat Halus",
+      "path": "gemini/benda/197 Kompor/kompor_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.434033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_kaktus.md",
+      "title": "Perdebatan Sengit di Area Berduri",
+      "path": "gemini/benda/197 Kompor/kompor_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.434033+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kaldu.md",
+      "title": "Kehangatan yang Dipertanyakan Secara Birokratis",
+      "path": "gemini/benda/197 Kompor/kompor_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.435369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kalender_meja.md",
+      "title": "Manual Memasak Waktu Dengan Kompor Bekas",
+      "path": "gemini/benda/197 Kompor/kompor_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.435992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kalkun.md",
+      "title": "Operasi Unggas Termonuklir",
+      "path": "gemini/benda/197 Kompor/kompor_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.435992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kamera_film.md",
+      "title": "Ketika Roti Panggang Menggugat Seni",
+      "path": "gemini/benda/197 Kompor/kompor_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.436994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_kamera_pinhole.md",
+      "title": "Konspirasi Empat Tungku",
+      "path": "gemini/benda/197 Kompor/kompor_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.436994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kamera_polaroid.md",
+      "title": "Rekam Jejak Panas Dingin Sebuah Lensa",
+      "path": "gemini/benda/197 Kompor/kompor_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.438379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kaos_sablon.md",
+      "title": "Manual Memasak Menggunakan Pakaian",
+      "path": "gemini/benda/197 Kompor/kompor_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.438379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kapak_batu.md",
+      "title": "Manual Memasak Atau Manual Bertahan Hidup",
+      "path": "gemini/benda/197 Kompor/kompor_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.439381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kapsul_obat.md",
+      "title": "Nyala Api Berbalut Gelatin",
+      "path": "gemini/benda/197 Kompor/kompor_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.439381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kapur.md",
+      "title": "Sarapan Dingin Akibat Filsafat Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.440294+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kompor_kapur_barus_(camphor).md",
+      "title": "Konspirasi Kamper Kompor Kliwon",
+      "path": "gemini/benda/197 Kompor/kompor_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.440294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_karat_logam.md",
+      "title": "Perang Dingin Dengan Perapian Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.441296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kari_ayam.md",
+      "title": "Api Suci Bumbu Kehidupan",
+      "path": "gemini/benda/197 Kompor/kompor_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.441296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_karnaval.md",
+      "title": "Kegemparan Festival Perut Buncit",
+      "path": "gemini/benda/197 Kompor/kompor_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.442199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kartu_koleksi.md",
+      "title": "Perihal Api Unggun Dapur dan Obsesi Kertas Bergambar",
+      "path": "gemini/benda/197 Kompor/kompor_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.442199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kartu_kredit.md",
+      "title": "Operasi Dapur Titanium Dan Kompor Paranoid",
+      "path": "gemini/benda/197 Kompor/kompor_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.442199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kartu_remi.md",
+      "title": "Api Asmara Sang Raja Sekop",
+      "path": "gemini/benda/197 Kompor/kompor_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.443384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_karung_goni.md",
+      "title": "Saga Api dan Serat Goni",
+      "path": "gemini/benda/197 Kompor/kompor_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.443384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kastil_kuno.md",
+      "title": "Warisan Berasap Sang Baronet Tua",
+      "path": "gemini/benda/197 Kompor/kompor_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.444686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kata-kata_motivasi.md",
+      "title": "Nyala Api Pencerahan Semu",
+      "path": "gemini/benda/197 Kompor/kompor_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.444686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kayu_bakar.md",
+      "title": "Perihal Api dan Ketidakpraktisan Termodinamika",
+      "path": "gemini/benda/197 Kompor/kompor_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.445686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_keamanan_siber.md",
+      "title": "Api Unggun Digital Terakhir",
+      "path": "gemini/benda/197 Kompor/kompor_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.446163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_kebun_buah.md",
+      "title": "Ode untuk Oktan Oranye",
+      "path": "gemini/benda/197 Kompor/kompor_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.446163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kecap_manis.md",
+      "title": "Api Manis Di Tungku Kehidupan",
+      "path": "gemini/benda/197 Kompor/kompor_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.447165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kedelai.md",
+      "title": "Alat Masak Pencipta Bencana Nabati",
+      "path": "gemini/benda/197 Kompor/kompor_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.447165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_kembang_api.md",
+      "title": "Kompor Penyulut Semesta (Mungkin Juga Tidak)",
+      "path": "gemini/benda/197 Kompor/kompor_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.447165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kemenyan.md",
+      "title": "Aroma Pembakaran Yang Kurang Direstui",
+      "path": "gemini/benda/197 Kompor/kompor_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.448452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kenaikan_gaji.md",
+      "title": "Api Asa Gaji Menyala",
+      "path": "gemini/benda/197 Kompor/kompor_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.448452+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kepadatan_penduduk.md",
+      "title": "Perang Dapur Skala Mikro",
+      "path": "gemini/benda/197 Kompor/kompor_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.448452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kepunahan_dinosaurus.md",
+      "title": "Alat Masak Yang Mengubah Peta Dunia Secara Permanen",
+      "path": "gemini/benda/197 Kompor/kompor_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.449844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_keramba_ikan.md",
+      "title": "Aparatus Aneh di Atas Air",
+      "path": "gemini/benda/197 Kompor/kompor_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.449844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_keramik_antik.md",
+      "title": "Kompor Berbisik Guci Menyimak",
+      "path": "gemini/benda/197 Kompor/kompor_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.450846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_keran_air.md",
+      "title": "Api Air Dan Algoritma Aneh",
+      "path": "gemini/benda/197 Kompor/kompor_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.450846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kerang_mutiara.md",
+      "title": "Rebusan Laut Dalam yang Mengejutkan",
+      "path": "gemini/benda/197 Kompor/kompor_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.451837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kerja_part_time.md",
+      "title": "Percobaan Api Sang Penguji Hati Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.451837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kertas_kado.md",
+      "title": "Bagaimana Sebuah Kompor Menggagalkan Misi Pembungkusan",
+      "path": "gemini/benda/197 Kompor/kompor_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.452839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kertas_karbon.md",
+      "title": "Saga Api Dapur dan Duplikasi Dokumen Absurd",
+      "path": "gemini/benda/197 Kompor/kompor_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.452839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_keyboard_komputer.md",
+      "title": "Api Unggun Alfabet",
+      "path": "gemini/benda/197 Kompor/kompor_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.452839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kincir_angin.md",
+      "title": "Riwayat Aneh Api Unggun dan Baling-Baling Bambu",
+      "path": "gemini/benda/197 Kompor/kompor_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.454185+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kompor_kloning_makhluk.md",
+      "title": "Api Unggun Evolusi Tak Terduga",
+      "path": "gemini/benda/197 Kompor/kompor_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.454185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kolam_hias.md",
+      "title": "Periuk Api Dan Simfoni Sisik Ikan",
+      "path": "gemini/benda/197 Kompor/kompor_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.455188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kolam_renang.md",
+      "title": "Ambisi Mendidihkan Samudra Miniatur",
+      "path": "gemini/benda/197 Kompor/kompor_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.455631+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_kolong_tempat_tidur.md",
+      "title": "Ketika Panci Berbisik di Keheningan Malam",
+      "path": "gemini/benda/197 Kompor/kompor_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.455631+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_komik_jepang_(manga).md",
+      "title": "Api Unggun Komik Semesta",
+      "path": "gemini/benda/197 Kompor/kompor_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.456634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_koper.md",
+      "title": "Kisah Peralatan Rumah Tangga Yang Lebih Berambisi Darimu",
+      "path": "gemini/benda/197 Kompor/kompor_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.456634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kotak_kardus.md",
+      "title": "Api Unggun Dapur yang Terlalu Antusias",
+      "path": "gemini/benda/197 Kompor/kompor_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.456634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kotak_pensil.md",
+      "title": "Perangkat Dapur Penyebab Keruwetan Eksistensial",
+      "path": "gemini/benda/197 Kompor/kompor_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.457964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kristal_salju.md",
+      "title": "Alat Pemanggang Esensi Beku",
+      "path": "gemini/benda/197 Kompor/kompor_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.457964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kuburan_kapal.md",
+      "title": "Logam Bernyanyi di Pantai Kesalahan Paham",
+      "path": "gemini/benda/197 Kompor/kompor_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.458966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kubus_rubik.md",
+      "title": "Dilema Dapur Polihedral",
+      "path": "gemini/benda/197 Kompor/kompor_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.458966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kuda_nil.md",
+      "title": "Inspeksi Termal Hewan Berukuran Besar",
+      "path": "gemini/benda/197 Kompor/kompor_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.458966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kue_mochi.md",
+      "title": "Api Abadi Mochi Nyonya Wigglybottom",
+      "path": "gemini/benda/197 Kompor/kompor_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.460387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kunci_inggris.md",
+      "title": "Opera Sabotase Perapian Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.460387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_kupon_diskon.md",
+      "title": "Api Unggun Rumah Tangga yang Gagal Total",
+      "path": "gemini/benda/197 Kompor/kompor_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.461253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_kupu-kupu.md",
+      "title": "Pesta Dansa Gas Alam Cair",
+      "path": "gemini/benda/197 Kompor/kompor_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.461253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_kursi_beroda.md",
+      "title": "Manuver Miring Sang Maestro Masak",
+      "path": "gemini/benda/197 Kompor/kompor_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.462256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_label_harga.md",
+      "title": "Perang Dingin Melawan Perekat Tak Berperasaan",
+      "path": "gemini/benda/197 Kompor/kompor_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.462256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_labirin.md",
+      "title": "Balada Termostat Tersesat",
+      "path": "gemini/benda/197 Kompor/kompor_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.462256+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "kompor_lada_hitam.md",
+      "title": "Kobaran Ambisi dan Butiran Pedas Takdir",
+      "path": "gemini/benda/197 Kompor/kompor_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.463732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_lagu_anak-anak.md",
+      "title": "Nada Api yang Sumbang",
+      "path": "gemini/benda/197 Kompor/kompor_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.463732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_lagu_pengantar_tidur.md",
+      "title": "Balada Gas Bocor Tengah Malam",
+      "path": "gemini/benda/197 Kompor/kompor_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.463732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_lampion.md",
+      "title": "Regulasi Termoluminasi Dapur Kota Bahagia",
+      "path": "gemini/benda/197 Kompor/kompor_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.465110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_lampu_petromax.md",
+      "title": "Api Unggun Dalam Ruangan",
+      "path": "gemini/benda/197 Kompor/kompor_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.465110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_lampu_sorot.md",
+      "title": "Kompor Kiamat Kecil Pak Bambang",
+      "path": "gemini/benda/197 Kompor/kompor_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.466112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_latihan_kebugaran.md",
+      "title": "Panas Dingin Latihan Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.466741+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_layang-layang.md",
+      "title": "Perkara Api Unggun Langit dan Bencana Sosis",
+      "path": "gemini/benda/197 Kompor/kompor_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.467746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_layout_dark_mode.md",
+      "title": "Opera Sabun Api Hitam",
+      "path": "gemini/benda/197 Kompor/kompor_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.467746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_lebah.md",
+      "title": "Melodi Dengung di Atas Tungku Api",
+      "path": "gemini/benda/197 Kompor/kompor_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.468749+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kompor_lemak_nabati.md",
+      "title": "Api Abadi Dan Minyak Ajaib",
+      "path": "gemini/benda/197 Kompor/kompor_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.468749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_lemari_laci.md",
+      "title": "Insiden Peralatan Dapur di Departemen Regulasi Kertas",
+      "path": "gemini/benda/197 Kompor/kompor_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.469694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_lumpur.md",
+      "title": "Rebusan Tak Kunjung Mendidih",
+      "path": "gemini/benda/197 Kompor/kompor_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.469694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_mahkota.md",
+      "title": "Api Takhta Kerajaan Kecap Asin",
+      "path": "gemini/benda/197 Kompor/kompor_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.470696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_mahluk_mitologi.md",
+      "title": "Percikan Api Purba Di Kompor Keluaran Terbaru",
+      "path": "gemini/benda/197 Kompor/kompor_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.470696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_main_hujan.md",
+      "title": "Kompor Magnifico dan Simfoni Hujan Deras",
+      "path": "gemini/benda/197 Kompor/kompor_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.471549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_majalah_fesyen.md",
+      "title": "Api Unggun Dapur Kota",
+      "path": "gemini/benda/197 Kompor/kompor_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.471549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_makanan_beku.md",
+      "title": "Pertarungan Dingin di Dapur Nomor Tujuh",
+      "path": "gemini/benda/197 Kompor/kompor_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.471549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_makanan_impor.md",
+      "title": "Api Suci Dari Pegunungan Alpen",
+      "path": "gemini/benda/197 Kompor/kompor_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.472752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_makanan_manis.md",
+      "title": "Opera Sabotase Puding Kenari",
+      "path": "gemini/benda/197 Kompor/kompor_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.473458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_map_folder.md",
+      "title": "Prosedur Pemanasan Mi Instan Tingkat Lanjut",
+      "path": "gemini/benda/197 Kompor/kompor_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.473458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_marmer.md",
+      "title": "Kontroversi Dapur Pak Bupati",
+      "path": "gemini/benda/197 Kompor/kompor_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.474460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_masker_wajah.md",
+      "title": "Api Asmara Perawatan Wajah",
+      "path": "gemini/benda/197 Kompor/kompor_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.474901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_maskot_hewan.md",
+      "title": "Protokol Pemanasan Primata",
+      "path": "gemini/benda/197 Kompor/kompor_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.474901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_mata_kucing.md",
+      "title": "Api Unggun Dapur Berkilau Aneh",
+      "path": "gemini/benda/197 Kompor/kompor_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.475903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_medali.md",
+      "title": "Medali Mengkilap Kompor Berbisik",
+      "path": "gemini/benda/197 Kompor/kompor_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.475903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_medusa.md",
+      "title": "Panduan Kompor Untuk Pria Batu",
+      "path": "gemini/benda/197 Kompor/kompor_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.477043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_meja_bundar_ksatria.md",
+      "title": "Manual Memasak Naga di Atas Api Lilin",
+      "path": "gemini/benda/197 Kompor/kompor_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.477043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_meme_lucu.md",
+      "title": "Perangkat Dapur Penghasil Gelak Tawa",
+      "path": "gemini/benda/197 Kompor/kompor_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.477043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_menanam_padi.md",
+      "title": "Saga Termodinamika Gabah Menguning",
+      "path": "gemini/benda/197 Kompor/kompor_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.478516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_mengukus_(steaming).md",
+      "title": "Riwayat Sengit Sebuah Penguapan",
+      "path": "gemini/benda/197 Kompor/kompor_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.478516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_mentega.md",
+      "title": "Perangkat Dapur Pembawa Petaka Mentega",
+      "path": "gemini/benda/197 Kompor/kompor_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.479367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_mercusuar.md",
+      "title": "Balada Kompor Penjaga Pantai",
+      "path": "gemini/benda/197 Kompor/kompor_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.479367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_meriam.md",
+      "title": "Hikayat Panci Pembelah Atmosfer",
+      "path": "gemini/benda/197 Kompor/kompor_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.480369+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "kompor_mesin_diesel.md",
+      "title": "Revolusi Dapur Bergetar Hebat",
+      "path": "gemini/benda/197 Kompor/kompor_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.480369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_mesin_jet.md",
+      "title": "Api Unggun Dapur Level Ekstrem",
+      "path": "gemini/benda/197 Kompor/kompor_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.480369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_mesin_tik.md",
+      "title": "Simfoni Dapur dan Deru Papan Ketik di Kampung Salak Berduri",
+      "path": "gemini/benda/197 Kompor/kompor_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.481840+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_mesin_uap.md",
+      "title": "Revolusi Poci Berasap",
+      "path": "gemini/benda/197 Kompor/kompor_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.481840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_meteor_jatuh.md",
+      "title": "Insiden Dapur Skala Kosmik",
+      "path": "gemini/benda/197 Kompor/kompor_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.482842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_metode_modern_pesugihan_instan.md",
+      "title": "Api Unggun Kekayaan Portabel",
+      "path": "gemini/benda/197 Kompor/kompor_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.483267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_mikrotransaksi.md",
+      "title": "Kompor Zaman Edan Bayar Per Menit",
+      "path": "gemini/benda/197 Kompor/kompor_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.483267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_minotaur.md",
+      "title": "Perkara Sungguh Panas di Lorong Bawah Tanah",
+      "path": "gemini/benda/197 Kompor/kompor_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.484269+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kompor_minuman_kaleng.md",
+      "title": "Balada Kompor Rewel Dan Minuman Kaleng Yang Meragukan",
+      "path": "gemini/benda/197 Kompor/kompor_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.484269+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_minyak_goreng.md",
+      "title": "Kompor Pengubah Nasib",
+      "path": "gemini/benda/197 Kompor/kompor_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.485567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_mixer_kue.md",
+      "title": "Perangkat Dapur Menggugat Akal Sehat",
+      "path": "gemini/benda/197 Kompor/kompor_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.485567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_monopoli.md",
+      "title": "Rebusan Reguler Regulasi Api",
+      "path": "gemini/benda/197 Kompor/kompor_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.486569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_monumen.md",
+      "title": "Api Unggun Kebanggaan Kota",
+      "path": "gemini/benda/197 Kompor/kompor_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.486569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_museum.md",
+      "title": "Pertunjukan Api Abadi di Ruang Pamer Perunggu",
+      "path": "gemini/benda/197 Kompor/kompor_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.487445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_nail_art.md",
+      "title": "Regulasi Rona Ujung Jari Rumahtangga",
+      "path": "gemini/benda/197 Kompor/kompor_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.487445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_nama_produk.md",
+      "title": "Dilema Termal Sang Penghangat Jiwa",
+      "path": "gemini/benda/197 Kompor/kompor_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.488446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_night_market.md",
+      "title": "Api Unggun Aspirasi Di Pasar Senggol",
+      "path": "gemini/benda/197 Kompor/kompor_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.488446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_nitrogen_cair.md",
+      "title": "Operasi Termodinamika Dapur Paling Ambisius",
+      "path": "gemini/benda/197 Kompor/kompor_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.489329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_nonton_maraton_(binge_watching).md",
+      "title": "Perang Dingin Di Atas Piring dan Layar Kaca",
+      "path": "gemini/benda/197 Kompor/kompor_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.489329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_oksigen.md",
+      "title": "Api Unggun Dalam Ruangan",
+      "path": "gemini/benda/197 Kompor/kompor_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.489329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_oli_mesin.md",
+      "title": "Saga Api Unggun Dapur Minimalis",
+      "path": "gemini/benda/197 Kompor/kompor_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.490573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_oven_(utk_makanan).md",
+      "title": "Perangkat Dapur Pembawa Gundah",
+      "path": "gemini/benda/197 Kompor/kompor_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.491296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pabrik.md",
+      "title": "Api Perasaan Pak Budi",
+      "path": "gemini/benda/197 Kompor/kompor_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.491296+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kompor_pajangan.md",
+      "title": "Elegi Untuk Sebuah Kenop Perunggu",
+      "path": "gemini/benda/197 Kompor/kompor_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.492298+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kompor_pameran_budaya.md",
+      "title": "Alat Masak Itu Ternyata Warisan Bangsa",
+      "path": "gemini/benda/197 Kompor/kompor_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.492298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_panci_presto.md",
+      "title": "Riwayat Singkat Ledakan Dapur yang Hampir Tak Terhindarkan",
+      "path": "gemini/benda/197 Kompor/kompor_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.493202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pandangan_alternatif.md",
+      "title": "Panas Dingin Logika Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.493202+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_panel_kontrol.md",
+      "title": "Api Unggun Pikiran dan Tombol Takdir Digital",
+      "path": "gemini/benda/197 Kompor/kompor_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.493202+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_papan_tulis.md",
+      "title": "Pedoman Praktis Mengendalikan Ledakan Sarapan",
+      "path": "gemini/benda/197 Kompor/kompor_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.494576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_paradoks.md",
+      "title": "Dilema Dapur Kronologis",
+      "path": "gemini/benda/197 Kompor/kompor_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.494576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_partikel_subatomik.md",
+      "title": "Petaka Termodinamika di Dapur Pak Broto",
+      "path": "gemini/benda/197 Kompor/kompor_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.494576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pasar_malam.md",
+      "title": "Balada Martabak yang Melompati Hari Selasa",
+      "path": "gemini/benda/197 Kompor/kompor_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.496061+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kompor_pasar_ternak.md",
+      "title": "Balada Kompor Berapi-Api di Riuh Rendah Pasar Satwa",
+      "path": "gemini/benda/197 Kompor/kompor_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.496061+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_pasir_hisap.md",
+      "title": "Riwayat Akhir Sebuah Perapian Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.497118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_patung_manusia_salju.md",
+      "title": "Rebusan Dingin Pak Barnaby",
+      "path": "gemini/benda/197 Kompor/kompor_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.497118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_payung.md",
+      "title": "Perangkat Api dan Seni Berteduh",
+      "path": "gemini/benda/197 Kompor/kompor_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.498121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pejabat_penting.md",
+      "title": "Api Unggun Birokrasi Modern",
+      "path": "gemini/benda/197 Kompor/kompor_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.498121+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_pelapisan_krom.md",
+      "title": "Masalah Kromatik Purnomo Wibisono",
+      "path": "gemini/benda/197 Kompor/kompor_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.498987+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_pelet_makanan_ternak.md",
+      "title": "Kompor Pembisik Resep Unggas",
+      "path": "gemini/benda/197 Kompor/kompor_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.498987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pembajakan_(konteks_pertanian).md",
+      "title": "Api Unggun Berpindah Tempat",
+      "path": "gemini/benda/197 Kompor/kompor_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.498987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pemotong_kuku.md",
+      "title": "Perihal Kompor Rewel dan Kutikula Kosmik",
+      "path": "gemini/benda/197 Kompor/kompor_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.500065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_penanda_buku.md",
+      "title": "Warisan Api dan Selembar Kertas",
+      "path": "gemini/benda/197 Kompor/kompor_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.500065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_penghapus_karet.md",
+      "title": "Rebusan Realitas dan Gosokan Karet",
+      "path": "gemini/benda/197 Kompor/kompor_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.501279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_penghapus_papan_tulis.md",
+      "title": "Regulasi Panas Dingin Kehidupan Birokrasi",
+      "path": "gemini/benda/197 Kompor/kompor_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.501279+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_penimbunan_(hoarding_disorder).md",
+      "title": "Koleksi Bara Api Milik Barnaby",
+      "path": "gemini/benda/197 Kompor/kompor_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.502281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_penjilidan.md",
+      "title": "Kompor Mengikat Aksara",
+      "path": "gemini/benda/197 Kompor/kompor_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.502717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_penumbuh_rambut.md",
+      "title": "Konspirasi Kompor dan Keajaiban Kepala Plontos",
+      "path": "gemini/benda/197 Kompor/kompor_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.502717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_penyeberangan_jalan.md",
+      "title": "Peraturan Api Unggun Zebra Cross",
+      "path": "gemini/benda/197 Kompor/kompor_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.503718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pepaya.md",
+      "title": "Perangkat Penghangat Pepaya Paling Rewel Sejagat",
+      "path": "gemini/benda/197 Kompor/kompor_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.503718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_percetakan.md",
+      "title": "Api Biru Kertas Kusut",
+      "path": "gemini/benda/197 Kompor/kompor_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.504737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_pergerakan_saham.md",
+      "title": "Flamindo 5000 dan Fluktuasi Harga Bawang",
+      "path": "gemini/benda/197 Kompor/kompor_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.504737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_perhiasan_imitasi.md",
+      "title": "Perkara Lenyapnya Batu Gilang di Graha Cemerlang Fana",
+      "path": "gemini/benda/197 Kompor/kompor_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.505739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_permainan_bekel.md",
+      "title": "Saga Api Unggun Dapur dan Pantulan Logam Kecil",
+      "path": "gemini/benda/197 Kompor/kompor_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.505739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_permainan_roguelike.md",
+      "title": "Perapian Permanen Pengulang Petaka",
+      "path": "gemini/benda/197 Kompor/kompor_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.506780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_permainan_tebak_kata.md",
+      "title": "Prosedur Pra-Pemanasan Verbal",
+      "path": "gemini/benda/197 Kompor/kompor_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.506780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_persediaan.md",
+      "title": "Dilema Api Abadi dan Sekarung Kacang Polong Terakhir",
+      "path": "gemini/benda/197 Kompor/kompor_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.506780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_piala_kemenangan.md",
+      "title": "Perburuan Panci Berkarat Legendaris",
+      "path": "gemini/benda/197 Kompor/kompor_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.507782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Beige Bukan Lagi Warna Kebahagiaan",
+      "path": "gemini/benda/197 Kompor/kompor_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.508569+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_pintu_keluar.md",
+      "title": "Pintu Keluar Itu Terbakar Atau Mungkin Hanya Kentang Rebus",
+      "path": "gemini/benda/197 Kompor/kompor_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.508569+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_pipa_pvc.md",
+      "title": "Kompor Ini Agak Lain Memang",
+      "path": "gemini/benda/197 Kompor/kompor_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.508569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pipa_rokok.md",
+      "title": "Perkara Api Pagi dan Asap Warisan",
+      "path": "gemini/benda/197 Kompor/kompor_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.509743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_piramid.md",
+      "title": "Api Suci Kompor Menyala Segitiga",
+      "path": "gemini/benda/197 Kompor/kompor_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.509743+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_plat_nomer_kendaraan.md",
+      "title": "Kudeta Dapur Akibat Plat Ganjil",
+      "path": "gemini/benda/197 Kompor/kompor_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.510907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_plot_twist.md",
+      "title": "Konspirasi Kenop Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.510907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pohon_sakura.md",
+      "title": "Fenomena Letupan Merah Jambu di Dapur Pak Juminten",
+      "path": "gemini/benda/197 Kompor/kompor_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.511910+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kompor_pojok_terpencil_kota.md",
+      "title": "Regulasi Rebus Air Sektor Sembilan",
+      "path": "gemini/benda/197 Kompor/kompor_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.512339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_pompa_vakum.md",
+      "title": "Kehampaan Sempurna Rasa Kari Ayam",
+      "path": "gemini/benda/197 Kompor/kompor_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.512339+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_popcorn.md",
+      "title": "Ledakan Kecil Beraroma Mentega",
+      "path": "gemini/benda/197 Kompor/kompor_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.513341+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_prasasti.md",
+      "title": "Misteri Tungku Pengubah Rasa dan Batu Bertulis Pengundang Tawa",
+      "path": "gemini/benda/197 Kompor/kompor_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.513341+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kompor_printer_dot_matrix.md",
+      "title": "Resep Rengekan Dapur Digital",
+      "path": "gemini/benda/197 Kompor/kompor_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.513341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_proposal_bisnis.md",
+      "title": "Perangkat Dapur Penyaji Proyeksi Profit",
+      "path": "gemini/benda/197 Kompor/kompor_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.514740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_prosotan.md",
+      "title": "Evakuasi Kuliner Darurat",
+      "path": "gemini/benda/197 Kompor/kompor_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.514740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_proyektor_presentasi.md",
+      "title": "Panduan Memasak Presentasi Sempurna",
+      "path": "gemini/benda/197 Kompor/kompor_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.514740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_raja_midas.md",
+      "title": "Sentuhan Emas Sang Koki Amatir",
+      "path": "gemini/benda/197 Kompor/kompor_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.516112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_rak_buku.md",
+      "title": "Misteri Noda Gosong di Sektor Ensiklopedia",
+      "path": "gemini/benda/197 Kompor/kompor_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.516112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_ramalan_bintang.md",
+      "title": "Api Asmara Sang Astrolog Amatir",
+      "path": "gemini/benda/197 Kompor/kompor_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.517113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_rapat_rutin.md",
+      "title": "Konspirasi Kenop Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.517113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_rautan_pensil.md",
+      "title": "Api Abadi Pakai Grafit",
+      "path": "gemini/benda/197 Kompor/kompor_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.517876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Api Unggun Dari Gen Naga",
+      "path": "gemini/benda/197 Kompor/kompor_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.517876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_roda_keberuntungan.md",
+      "title": "Nasib Diukur Dari Tungku Api",
+      "path": "gemini/benda/197 Kompor/kompor_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.518877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_rolling_pin_kayu.md",
+      "title": "Tragedi Tepung dan Termostat Temperamental",
+      "path": "gemini/benda/197 Kompor/kompor_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.518877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_ruang_guru.md",
+      "title": "Agitasi Termal Di Area Pendidik",
+      "path": "gemini/benda/197 Kompor/kompor_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.518877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_rumput.md",
+      "title": "Perang Dapur Melawan Vegetasi Presisi",
+      "path": "gemini/benda/197 Kompor/kompor_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.520187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_sabuk_pengaman.md",
+      "title": "Revolusi Dapur Yang Terpasung",
+      "path": "gemini/benda/197 Kompor/kompor_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.520187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_sabun_cuci_tangan.md",
+      "title": "Perang Dapur Aroma Jeruk Nipis",
+      "path": "gemini/benda/197 Kompor/kompor_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.521189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_saham.md",
+      "title": "Api Unggun Portofolio Pribadi",
+      "path": "gemini/benda/197 Kompor/kompor_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.521609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_salon_kecantikan.md",
+      "title": "Drama Api Biru dan Kutek Merah Jambu",
+      "path": "gemini/benda/197 Kompor/kompor_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.521609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_saluran_got.md",
+      "title": "Aroma Bawah Tanah dan Api Unggun Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.522612+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_saos_tomat.md",
+      "title": "Perangkat Masak Yang Terlalu Paham Keselamatan",
+      "path": "gemini/benda/197 Kompor/kompor_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.522612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_saripati.md",
+      "title": "Manual Pengapian Esensi Kehidupan",
+      "path": "gemini/benda/197 Kompor/kompor_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.522612+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_scrabble.md",
+      "title": "Perang Ubin dan Api Unggun Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.524986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Nasib Kuliner Anda Kini Berbayar Bulanan",
+      "path": "gemini/benda/197 Kompor/kompor_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.524986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_sebatang_bambu.md",
+      "title": "Perihal Dapur dan Spekulasi Aerodinamika Bambu",
+      "path": "gemini/benda/197 Kompor/kompor_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.524986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Hewan Dan Kompor Ajaibnya",
+      "path": "gemini/benda/197 Kompor/kompor_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.526348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_seledri.md",
+      "title": "Ode untuk Api Unggun Dapur dan Sayuran Hijau Bersyarat",
+      "path": "gemini/benda/197 Kompor/kompor_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.526348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_semir_sepatu.md",
+      "title": "Perangkat Dapur Berbahan Bakar Kilap Kaki",
+      "path": "gemini/benda/197 Kompor/kompor_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.527350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_semprotan_serangga.md",
+      "title": "Prosedur Standar Pengapian dan Kepanikan Lokal",
+      "path": "gemini/benda/197 Kompor/kompor_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.527350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Pemilih di Ambang Batas Termal",
+      "path": "gemini/benda/197 Kompor/kompor_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.527350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_serbet_meja.md",
+      "title": "Hari Ketika Serbet Mengalahkan Logika",
+      "path": "gemini/benda/197 Kompor/kompor_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.528680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_serbuk_gergaji.md",
+      "title": "Hikayat Pemanas Ruangan dan Serbuk Kayu Bertuah",
+      "path": "gemini/benda/197 Kompor/kompor_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.528680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_seruling.md",
+      "title": "Simfoni Kompor Ketujuh",
+      "path": "gemini/benda/197 Kompor/kompor_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.529682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_servis_online_berbayar.md",
+      "title": "Saga Api Biru Yang Ogah Menyala",
+      "path": "gemini/benda/197 Kompor/kompor_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.530084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_shower_gel.md",
+      "title": "Kompor Itu Membutuhkan Kelembutan Samudra",
+      "path": "gemini/benda/197 Kompor/kompor_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.530084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Petualangan Api Dapur Yang Hilang",
+      "path": "gemini/benda/197 Kompor/kompor_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.531086+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_sinar_matahari.md",
+      "title": "Operasi Fajar Dapur yang Rumit",
+      "path": "gemini/benda/197 Kompor/kompor_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.531086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_singgasana.md",
+      "title": "Kursi Panas Penguasa Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.532000+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_sisa_makanan.md",
+      "title": "Piring Kosong Di Ujung Lorong",
+      "path": "gemini/benda/197 Kompor/kompor_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.532000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_sistem_gacha.md",
+      "title": "Peruntungan Panas Membara",
+      "path": "gemini/benda/197 Kompor/kompor_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.533002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_sistem_operasi_komputer.md",
+      "title": "Api Unggun Digital Dapur Minimalis",
+      "path": "gemini/benda/197 Kompor/kompor_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.533002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_skuter.md",
+      "title": "Riwayat Api Unggun di Atas Roda Dua",
+      "path": "gemini/benda/197 Kompor/kompor_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.533002+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kompor_slow_cooking.md",
+      "title": "Seni Memasak Dalam Skala Waktu Geologis",
+      "path": "gemini/benda/197 Kompor/kompor_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.534334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_sol_sepatu.md",
+      "title": "Opera Sabotase Kompor dan Noda Misterius Alas Kaki",
+      "path": "gemini/benda/197 Kompor/kompor_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.534334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_sop_ayam.md",
+      "title": "Misteri Api Kecil dan Jiwa Kaldu",
+      "path": "gemini/benda/197 Kompor/kompor_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.535336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_sop_buntut.md",
+      "title": "Aroma Kehancuran Minor Skala Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.535336+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_spesimen_yang_diawetkan.md",
+      "title": "Gendang Perut dan Simfoni Formaldehida",
+      "path": "gemini/benda/197 Kompor/kompor_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.535336+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "kompor_spons_cuci_piring.md",
+      "title": "Perangkat Dapur Berkonspirasi Ringan",
+      "path": "gemini/benda/197 Kompor/kompor_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.536703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Api dan Energi yang Tak Kunjung Usai",
+      "path": "gemini/benda/197 Kompor/kompor_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.536703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Prosedur Penyalaan Api Birokratis",
+      "path": "gemini/benda/197 Kompor/kompor_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.537704+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_stasiun_kereta_api.md",
+      "title": "Regulasi Api Unggun Portabel di Moda Transportasi Umum",
+      "path": "gemini/benda/197 Kompor/kompor_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.537704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_stempel.md",
+      "title": "Peralatan Dapur Mengubah Peruntungan",
+      "path": "gemini/benda/197 Kompor/kompor_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.538713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_stiker_anak-anak.md",
+      "title": "Protokol Pemurnian Permukaan Memasak",
+      "path": "gemini/benda/197 Kompor/kompor_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.538713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_stop_kontak_listrik.md",
+      "title": "Anomali Arus Searah di Dapur Pak Bejo",
+      "path": "gemini/benda/197 Kompor/kompor_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.539563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_suara_pengumuman.md",
+      "title": "Insiden Paprika Oranye Unit Tujuh Be",
+      "path": "gemini/benda/197 Kompor/kompor_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.539563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_sumur_tua.md",
+      "title": "Nyala Api Di Ujung Logika",
+      "path": "gemini/benda/197 Kompor/kompor_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.540565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_superfood.md",
+      "title": "Perangkat Pemanas Partikel Pangan Prima",
+      "path": "gemini/benda/197 Kompor/kompor_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.540565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_surat_jalan_logistik.md",
+      "title": "Nyala Api Birokrasi Memasak Semesta",
+      "path": "gemini/benda/197 Kompor/kompor_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.541445+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kompor_sushi_sashimi.md",
+      "title": "Kegemparan Termodinamika Kuliner di Rumpun Bambu Api",
+      "path": "gemini/benda/197 Kompor/kompor_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.541445+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_t-rex.md",
+      "title": "Pesta Panggang Zaman Kapur",
+      "path": "gemini/benda/197 Kompor/kompor_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.541445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_taksi.md",
+      "title": "Nyala Api di Kursi Belakang",
+      "path": "gemini/benda/197 Kompor/kompor_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.542718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tali_jemuran.md",
+      "title": "Api Unggun Gantung Di Tengah Hari Bolong",
+      "path": "gemini/benda/197 Kompor/kompor_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.543379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tali_rafia.md",
+      "title": "Konspirasi Api dan Benang Sintetis",
+      "path": "gemini/benda/197 Kompor/kompor_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.543379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tali_tambang.md",
+      "title": "Perlombaan Masak Paling Mengikat Se-Kelurahan",
+      "path": "gemini/benda/197 Kompor/kompor_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.544381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_taman_bermain.md",
+      "title": "Peraturan Gas Elpiji di Perosotan Umum",
+      "path": "gemini/benda/197 Kompor/kompor_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.544381+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_taman_kota.md",
+      "title": "Opera Sabun Sebuah Pemanas Api di Ruang Terbuka Hijau",
+      "path": "gemini/benda/197 Kompor/kompor_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.545252+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kompor_taman_safari.md",
+      "title": "Ekspedisi Termal di Belantara Birokrasi",
+      "path": "gemini/benda/197 Kompor/kompor_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.545252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tanda_seru.md",
+      "title": "Manual Kehidupan Berapi Api",
+      "path": "gemini/benda/197 Kompor/kompor_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.545252+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_tanda_tanya.md",
+      "title": "Prosedur Standar Untuk Kejutan Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.546721+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_tanduk_rusa.md",
+      "title": "Manual Perawatan Kompor Bertanduk",
+      "path": "gemini/benda/197 Kompor/kompor_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.546721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_tanggal_merah_di_kalender.md",
+      "title": "Revolusi Api yang Tertunda",
+      "path": "gemini/benda/197 Kompor/kompor_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.546721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_taplak_meja.md",
+      "title": "Fenomena Tekstil dan Termodinamika Rumah Tangga",
+      "path": "gemini/benda/197 Kompor/kompor_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.548093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_teknik_sampling.md",
+      "title": "Statistik Aroma Telur Dadar",
+      "path": "gemini/benda/197 Kompor/kompor_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.548093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_teko_minuman.md",
+      "title": "Dekret Pendidihan Air yang Membingungkan",
+      "path": "gemini/benda/197 Kompor/kompor_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.548957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_telepon_umum_jadul.md",
+      "title": "Api Purba Dari Kotak Berdering",
+      "path": "gemini/benda/197 Kompor/kompor_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.548957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_teleskop.md",
+      "title": "Kompor Navigasi dan Lensa Intip Tetangga",
+      "path": "gemini/benda/197 Kompor/kompor_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.549959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_telur_(hasil_unggas_piaraan).md",
+      "title": "Api Asmara Di Bawah Penggorengan",
+      "path": "gemini/benda/197 Kompor/kompor_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.549959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tenaga_surya.md",
+      "title": "Matahari Di Atas Wajan Besi",
+      "path": "gemini/benda/197 Kompor/kompor_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.550825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tepung_tapioka.md",
+      "title": "Ledakan Kenyal yang Tak Terhindarkan",
+      "path": "gemini/benda/197 Kompor/kompor_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.550825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tepung_terigu.md",
+      "title": "Revolusi Ragi yang Tak Kunjung Usai",
+      "path": "gemini/benda/197 Kompor/kompor_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.550825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_termometer.md",
+      "title": "Anomali Celsius di Persimpangan Takdir",
+      "path": "gemini/benda/197 Kompor/kompor_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.551962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_termos.md",
+      "title": "Pergolakan Hebat Air Panas",
+      "path": "gemini/benda/197 Kompor/kompor_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.551962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_terowongan.md",
+      "title": "Inspeksi Perut Bumi Berbumbu Rahasia",
+      "path": "gemini/benda/197 Kompor/kompor_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.553230+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_terumbu_karang.md",
+      "title": "Kompor Penyambung Nyawa Karang",
+      "path": "gemini/benda/197 Kompor/kompor_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.553230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tikar_anyaman.md",
+      "title": "Misteri Posisi Duduk Optimal",
+      "path": "gemini/benda/197 Kompor/kompor_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.553230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_timbangan_badan.md",
+      "title": "Ritual Pagi Pengukur Nasib Perapian",
+      "path": "gemini/benda/197 Kompor/kompor_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.554559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_tirai_jendela.md",
+      "title": "Api Pagi dan Teka Teki Gorden",
+      "path": "gemini/benda/197 Kompor/kompor_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.554559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tisu_toilet.md",
+      "title": "Api Suci dan Gulungan Keramat",
+      "path": "gemini/benda/197 Kompor/kompor_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.555562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_topi_fedora.md",
+      "title": "Saga Api dan Pinggiran Topi",
+      "path": "gemini/benda/197 Kompor/kompor_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.555562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_topi_timah.md",
+      "title": "Api Unggun Pikiran di Atas Kompor",
+      "path": "gemini/benda/197 Kompor/kompor_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.555562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tornado.md",
+      "title": "Riwayat Api dan Angin di Kota Kompor Berangin",
+      "path": "gemini/benda/197 Kompor/kompor_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.556940+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kompor_travel_murah.md",
+      "title": "Perjalanan Paling Murah Sedunia Mungkin",
+      "path": "gemini/benda/197 Kompor/kompor_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.556940+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_tupai.md",
+      "title": "Perang Dingin Di Atas Meja Dapur",
+      "path": "gemini/benda/197 Kompor/kompor_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.557943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_tutup_botol.md",
+      "title": "Dilema Termodinamika Tingkat Lanjut Di Hari Selasa",
+      "path": "gemini/benda/197 Kompor/kompor_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.558485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_uang_mainan.md",
+      "title": "Nyala Api Harta Karun Plastik",
+      "path": "gemini/benda/197 Kompor/kompor_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.558485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_ubin_lantai.md",
+      "title": "Konspirasi Dapur Pak Wito",
+      "path": "gemini/benda/197 Kompor/kompor_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.559487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_ukuran_spasi.md",
+      "title": "Perihal Api Unggun Dapur dan Tipografi Suci",
+      "path": "gemini/benda/197 Kompor/kompor_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.559487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_ulat_bulu.md",
+      "title": "Insiden Pemanas Sentimental Berambut",
+      "path": "gemini/benda/197 Kompor/kompor_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.560383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_video_VHS.md",
+      "title": "Api Unggun Pita Magnetik",
+      "path": "gemini/benda/197 Kompor/kompor_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.560383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kompor_visual_novel.md",
+      "title": "Api Asmara Dapur Digital",
+      "path": "gemini/benda/197 Kompor/kompor_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.561385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_voucher_belanja.md",
+      "title": "Perihal Piranti Dapur dan Kupon Ajaib",
+      "path": "gemini/benda/197 Kompor/kompor_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.561385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kompor_waterpark.md",
+      "title": "Perihal Ledakan Aroma Sup di Kolam Ombak",
+      "path": "gemini/benda/197 Kompor/kompor_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.561385+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_writer_s_block.md",
+      "title": "Api Kreatif yang Ogah Menyala",
+      "path": "gemini/benda/197 Kompor/kompor_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.562697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kompor_zat_besi.md",
+      "title": "Perangkat Dapur Anda Mungkin Membenci Darah Anda",
+      "path": "gemini/benda/197 Kompor/kompor_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.562697+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 440,
+  "readingTimeMinutes": 2369,
+  "totalFileCount": 440,
+  "totalReadingTimeMinutes": 2369,
+  "lastUpdated": "2025-05-09T03:34:52.739641+00:00"
+}

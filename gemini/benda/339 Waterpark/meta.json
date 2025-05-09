@@ -1,0 +1,2749 @@
+{
+  "name": "339 Waterpark",
+  "path": "gemini/benda/339 Waterpark",
+  "files": [
+    {
+      "name": "waterpark_CSS_di_html.md",
+      "title": "Kiamat Kecil di Kolam Digital",
+      "path": "gemini/benda/339 Waterpark/waterpark_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.506577+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_Mesin_Babbage.md",
+      "title": "Logika Basah Roda Gigi Berputar",
+      "path": "gemini/benda/339 Waterpark/waterpark_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.506577+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_TV_hitam_putih.md",
+      "title": "Riwayat Licin Frekuensi Hilang",
+      "path": "gemini/benda/339 Waterpark/waterpark_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.508118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_abakus_sempoa.md",
+      "title": "Riwayat Perhitungan Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.508118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_abominable_snowman.md",
+      "title": "Perkara Kolam Ombak dan Bulu Berlebih",
+      "path": "gemini/benda/339 Waterpark/waterpark_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.509046+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_acara_17_agustusan.md",
+      "title": "Kolam Kemerdekaan Paling Lembap",
+      "path": "gemini/benda/339 Waterpark/waterpark_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.509823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_acara_sains_populer_di_tv.md",
+      "title": "Manual Keselamatan untuk Aquaphobia Eksperimental",
+      "path": "gemini/benda/339 Waterpark/waterpark_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.510458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_acara_tv_jadul.md",
+      "title": "Gelombang Gembira Menuju Kebangkrutan",
+      "path": "gemini/benda/339 Waterpark/waterpark_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.510458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_agenda_kerja.md",
+      "title": "Manajemen Riak Air Strategis",
+      "path": "gemini/benda/339 Waterpark/waterpark_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.511602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_air_kelapa.md",
+      "title": "Insiden Hidrasi Tropis Yang Meresahkan",
+      "path": "gemini/benda/339 Waterpark/waterpark_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.512170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_air_putih.md",
+      "title": "Air Adalah Musuh Di Balik Seluncuran",
+      "path": "gemini/benda/339 Waterpark/waterpark_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.512170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_alat_dapur.md",
+      "title": "Air Bah Sendok Garpu",
+      "path": "gemini/benda/339 Waterpark/waterpark_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.513142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_alat_kantor.md",
+      "title": "Operasi Penjepit Kertas Basah Kuyup",
+      "path": "gemini/benda/339 Waterpark/waterpark_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.513691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_alat_olahraga.md",
+      "title": "Hari Latihan Paling Basah Sedunia",
+      "path": "gemini/benda/339 Waterpark/waterpark_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.513691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_alat_pel.md",
+      "title": "Pel Basah Pembawa Petaka",
+      "path": "gemini/benda/339 Waterpark/waterpark_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.513691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_alat_pembuka_botol.md",
+      "title": "Keajaiban Akustik Pembuka Botol di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.514694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_alat_pembuka_kaleng.md",
+      "title": "Insiden Seng di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.516023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_alat_sekolah.md",
+      "title": "Air Mengalir Sampai Jauh Pensil Pun Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.517083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_aliran_minimalis.md",
+      "title": "Hari Ketika Air Lupa Caranya Bersenang-senang",
+      "path": "gemini/benda/339 Waterpark/waterpark_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.517828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_amuba.md",
+      "title": "Riak Kecerdasan di Kolam Anak",
+      "path": "gemini/benda/339 Waterpark/waterpark_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.517828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_angin_sepoi-sepoi.md",
+      "title": "Anomali Angin di Kolam Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.517828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_angka_keberuntungan.md",
+      "title": "Basah Kuyup Berkat Angka Keramat",
+      "path": "gemini/benda/339 Waterpark/waterpark_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.518858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_angka_sial.md",
+      "title": "Lumpur Cair Kegembiraan Nominal",
+      "path": "gemini/benda/339 Waterpark/waterpark_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.518858+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_animatronik.md",
+      "title": "Kolam Riang Gembira Para Robot Bingung",
+      "path": "gemini/benda/339 Waterpark/waterpark_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.519883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_antrian_panjang.md",
+      "title": "Destinasi Basah Paling Dinanti",
+      "path": "gemini/benda/339 Waterpark/waterpark_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.519883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_api_unggun.md",
+      "title": "Misteri Lembab Berpijar",
+      "path": "gemini/benda/339 Waterpark/waterpark_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.520909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_aromaterapi.md",
+      "title": "Riak Relaksasi yang Radikal",
+      "path": "gemini/benda/339 Waterpark/waterpark_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.521714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_asap_tebal.md",
+      "title": "Insiden Aroma Pinus di Tirta Gempar Sentosa",
+      "path": "gemini/benda/339 Waterpark/waterpark_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.522294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_aspirin.md",
+      "title": "Kolam Ombak Kiamat Kecil",
+      "path": "gemini/benda/339 Waterpark/waterpark_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.522869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_atap_genteng.md",
+      "title": "Riwayat Lembap Genteng Nomor Tujuh",
+      "path": "gemini/benda/339 Waterpark/waterpark_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.523467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_babi_hutan.md",
+      "title": "Seluncuran Borok Binatang Buas",
+      "path": "gemini/benda/339 Waterpark/waterpark_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.523467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_baca_pidato.md",
+      "title": "Riuh Rendah Sambutan Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.523467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bahasa_buatan.md",
+      "title": "Kolam Komunikasi Kompleks",
+      "path": "gemini/benda/339 Waterpark/waterpark_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.524914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_bahasa_hewan.md",
+      "title": "Hari Paling Licin Sedunia",
+      "path": "gemini/benda/339 Waterpark/waterpark_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.524914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_baking_soda.md",
+      "title": "Riwayat Singkat Busa Universal Tak Terduga",
+      "path": "gemini/benda/339 Waterpark/waterpark_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.525982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_balai_kota.md",
+      "title": "Perosotan Flamingo Kota Administratif",
+      "path": "gemini/benda/339 Waterpark/waterpark_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.526578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_balapan_karung.md",
+      "title": "Perlombaan Lembab Menuju Ketiadaan Makna",
+      "path": "gemini/benda/339 Waterpark/waterpark_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.527102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_balon_udara_mainan.md",
+      "title": "Gelembung Nasib di Kolam Arus",
+      "path": "gemini/benda/339 Waterpark/waterpark_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.527673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bambu.md",
+      "title": "Petualangan Basah di Sungai Bambu Ajaib",
+      "path": "gemini/benda/339 Waterpark/waterpark_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.528250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bandara.md",
+      "title": "Terminal Antara Genangan dan Keberangkatan",
+      "path": "gemini/benda/339 Waterpark/waterpark_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.528754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bantal_leher.md",
+      "title": "Bantal Keramat Menantang Gravitasi Air",
+      "path": "gemini/benda/339 Waterpark/waterpark_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.528754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_barang_KW_imitasi.md",
+      "title": "Air Mengalir Sampai Jauh Akhirnya Ke Got",
+      "path": "gemini/benda/339 Waterpark/waterpark_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.529985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_barang_dari_kayu.md",
+      "title": "Bahtera Nuh Versi Rekreasi Air",
+      "path": "gemini/benda/339 Waterpark/waterpark_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.530475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_barang_sekali_pakai.md",
+      "title": "Hari Basah Sekali Pakai Saja",
+      "path": "gemini/benda/339 Waterpark/waterpark_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.530475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_baterai.md",
+      "title": "Hari Lembab Penuh Kejutan Elektrik",
+      "path": "gemini/benda/339 Waterpark/waterpark_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.531476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_batu_karang.md",
+      "title": "Insiden Formicarium Akuatik Tujuh Belas",
+      "path": "gemini/benda/339 Waterpark/waterpark_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.531476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_batu_permata.md",
+      "title": "Gelombang Kejayaan Permata Sintetis",
+      "path": "gemini/benda/339 Waterpark/waterpark_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.532509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_belajar_sistem_flashcard.md",
+      "title": "Kolam Riak Memori Kartu Kilat",
+      "path": "gemini/benda/339 Waterpark/waterpark_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.533122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bengkel_servis_perbaikan.md",
+      "title": "Riak Riang Rusak Rangkaian",
+      "path": "gemini/benda/339 Waterpark/waterpark_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.533122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_benih.md",
+      "title": "Kecemasan Klorin dan Konspirasi Kecambah",
+      "path": "gemini/benda/339 Waterpark/waterpark_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.535161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_berburu.md",
+      "title": "Peraturan Seluncur Sandal Jepit Flamingo",
+      "path": "gemini/benda/339 Waterpark/waterpark_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.535914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_beton.md",
+      "title": "Hari Basah yang Membosankan",
+      "path": "gemini/benda/339 Waterpark/waterpark_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.536695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bilangan_tak_berhingga.md",
+      "title": "Lubang Hitam di Kolam Anak",
+      "path": "gemini/benda/339 Waterpark/waterpark_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.536695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bintang_laut.md",
+      "title": "Perairan Ajaib Pak Murtopo",
+      "path": "gemini/benda/339 Waterpark/waterpark_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.536695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_bis_kota.md",
+      "title": "Manuver Basah di Jalur Cepat",
+      "path": "gemini/benda/339 Waterpark/waterpark_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.538369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_blender_dapur.md",
+      "title": "Blender Mengguncang Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.538929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bola_kristal.md",
+      "title": "Riak Air dan Ramalan Setengah Matang",
+      "path": "gemini/benda/339 Waterpark/waterpark_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.669001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_bonsai.md",
+      "title": "Riak Miniatur di Kolam Raksasa",
+      "path": "gemini/benda/339 Waterpark/waterpark_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.670276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bor_tanah.md",
+      "title": "Lumpur Bukan Bagian Dari Paket Liburan",
+      "path": "gemini/benda/339 Waterpark/waterpark_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.671522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_buah_apukat.md",
+      "title": "Malapetaka Hijau Lembut di Atlantis Lokal",
+      "path": "gemini/benda/339 Waterpark/waterpark_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.672057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bubur_(konteks__makanan).md",
+      "title": "Insiden Viskositas AquaSplosh",
+      "path": "gemini/benda/339 Waterpark/waterpark_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.672611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_buket_bunga.md",
+      "title": "Riak Air dan Kelopak yang Mencurigakan",
+      "path": "gemini/benda/339 Waterpark/waterpark_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.673174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_buku_bergambar.md",
+      "title": "Manual Ilustrasi Untuk Meluncur Salah Arah",
+      "path": "gemini/benda/339 Waterpark/waterpark_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.673841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_buku_mewarnai.md",
+      "title": "Air Berwarna dan Ambisi Krayon",
+      "path": "gemini/benda/339 Waterpark/waterpark_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.673841+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Peluncuran Basah Kuyup",
+      "path": "gemini/benda/339 Waterpark/waterpark_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.674844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_buku_tahunan.md",
+      "title": "Proyek Klorin Memori Abadi",
+      "path": "gemini/benda/339 Waterpark/waterpark_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.674844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_buku_tulis.md",
+      "title": "Manual Pelampung Kertas Spiral",
+      "path": "gemini/benda/339 Waterpark/waterpark_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.676477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_bumper_cars.md",
+      "title": "Tabrakan Riang Di Atas Genangan Curiga",
+      "path": "gemini/benda/339 Waterpark/waterpark_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.676477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_bunga_matahari.md",
+      "title": "Genangan Kuning Raksasa di Hari Libur",
+      "path": "gemini/benda/339 Waterpark/waterpark_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.677264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_bungkus_dari_daun_pisang.md",
+      "title": "Gelombang Hijau Daun Pisang",
+      "path": "gemini/benda/339 Waterpark/waterpark_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.678659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_burung_dodo.md",
+      "title": "Unggas Terakhir Di Perosotan Pelangi",
+      "path": "gemini/benda/339 Waterpark/waterpark_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.679318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_cacing_tanah.md",
+      "title": "Perihal Kebersihan Subterranean di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.680333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cahaya_bulan.md",
+      "title": "Seluncur Malam Menuju Entah Berantah",
+      "path": "gemini/benda/339 Waterpark/waterpark_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.680333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_capybara.md",
+      "title": "Mamalia Tenang Menguasai Seluncuran",
+      "path": "gemini/benda/339 Waterpark/waterpark_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.681350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cara_baru_pengawetan_makanan.md",
+      "title": "Perosotan Sosis Beku",
+      "path": "gemini/benda/339 Waterpark/waterpark_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.681350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cat_air.md",
+      "title": "Insiden Pigmen di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.682404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cawan_mangkok.md",
+      "title": "Drama Lembek di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.682404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_celengan.md",
+      "title": "Petaka Basah Celengan Keramik",
+      "path": "gemini/benda/339 Waterpark/waterpark_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.683408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cengkeh.md",
+      "title": "Seluncuran Beraroma Kontroversi",
+      "path": "gemini/benda/339 Waterpark/waterpark_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.683408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_centaur.md",
+      "title": "Masalah Kelembaban Setengah Kuda",
+      "path": "gemini/benda/339 Waterpark/waterpark_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.684691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_cerita_versi_revisionis.md",
+      "title": "Riwayat Licin Kolam Kebanggaan",
+      "path": "gemini/benda/339 Waterpark/waterpark_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.684691+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_challenge_yg_viral.md",
+      "title": "Riak Riang Riuh Rendah",
+      "path": "gemini/benda/339 Waterpark/waterpark_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.685970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cheat_game.md",
+      "title": "Gelombang Ganjil dan Gawai Gagal",
+      "path": "gemini/benda/339 Waterpark/waterpark_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.687036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cosplay.md",
+      "title": "Kolam Kebingungan Kostumik",
+      "path": "gemini/benda/339 Waterpark/waterpark_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.687036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cryptozoology.md",
+      "title": "Seluncuran Air Menuju Spesies Aneh",
+      "path": "gemini/benda/339 Waterpark/waterpark_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.688307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_cumi-cumi.md",
+      "title": "Petaka Licin di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.688307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_daerah_kutub.md",
+      "title": "Utopia Beku Dengan Seluncuran",
+      "path": "gemini/benda/339 Waterpark/waterpark_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.689422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Perhitungan Basah di Kolam Nutrisi",
+      "path": "gemini/benda/339 Waterpark/waterpark_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.689422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Insiden Kolam Ombak Beraroma Pengemulsi Lesitin Kedelai",
+      "path": "gemini/benda/339 Waterpark/waterpark_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.690554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_dasar_palung_mariana.md",
+      "title": "Kegemparan Ilmiah di Kolam Dangkal",
+      "path": "gemini/benda/339 Waterpark/waterpark_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.690554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_debu.md",
+      "title": "Paradoks Partikel di Perosotan Pelangi",
+      "path": "gemini/benda/339 Waterpark/waterpark_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.691790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_dendeng.md",
+      "title": "Air Asin Manis Menggelitik",
+      "path": "gemini/benda/339 Waterpark/waterpark_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.692975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_diet_keto.md",
+      "title": "Hari Penghitungan Makronutrien di Laguna Licin",
+      "path": "gemini/benda/339 Waterpark/waterpark_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.692975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_dispenser.md",
+      "title": "Tirta Ganjil di Sudut Taman Air",
+      "path": "gemini/benda/339 Waterpark/waterpark_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.692975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_dodecahedron.md",
+      "title": "Hari Geometri Di Kerajaan Air",
+      "path": "gemini/benda/339 Waterpark/waterpark_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.694375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_dramatic_entrance.md",
+      "title": "Upacara Penyambutan Terlicin Se-Kabupaten",
+      "path": "gemini/benda/339 Waterpark/waterpark_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.694375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_durian.md",
+      "title": "Aroma Durian Menaklukkan Klorin",
+      "path": "gemini/benda/339 Waterpark/waterpark_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.695784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kolam Tanpa Dasar Logika",
+      "path": "gemini/benda/339 Waterpark/waterpark_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.695784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_efek_placebo.md",
+      "title": "Kolam Riang Gembira Tanpa Alasan Jelas",
+      "path": "gemini/benda/339 Waterpark/waterpark_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.695784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_ekspresi_wajah.md",
+      "title": "Manusia Mengapung Mukanya Bingung",
+      "path": "gemini/benda/339 Waterpark/waterpark_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.697185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_emoji_dan_atau_emoticon.md",
+      "title": "Gelombang Emosi Berbentuk Senyum Kuning",
+      "path": "gemini/benda/339 Waterpark/waterpark_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.697185+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_ending_alternatif.md",
+      "title": "Filosofi Pelampung Flamingo",
+      "path": "gemini/benda/339 Waterpark/waterpark_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.698313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_es_campur.md",
+      "title": "Sirup Melon Pembawa Bencana",
+      "path": "gemini/benda/339 Waterpark/waterpark_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.698313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_flash_disk.md",
+      "title": "Petualangan Puce di Kolam Riak",
+      "path": "gemini/benda/339 Waterpark/waterpark_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.699445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_food_court.md",
+      "title": "Insiden Kentang Goreng Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.699445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_foto_orang_penting_di_dinding.md",
+      "title": "Riwayat Basah Bapak Pendiri",
+      "path": "gemini/benda/339 Waterpark/waterpark_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.700646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_fotokopi.md",
+      "title": "Prosedur Standar Cipratan Ganda Tiga",
+      "path": "gemini/benda/339 Waterpark/waterpark_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.700646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_game_RPG.md",
+      "title": "Kolam Piksel Beriak",
+      "path": "gemini/benda/339 Waterpark/waterpark_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.701902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_ganggang.md",
+      "title": "Riwayat Licin di Kolam Bahagia",
+      "path": "gemini/benda/339 Waterpark/waterpark_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.703295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_gantungan_baju.md",
+      "title": "Riwayat Pelik Pelampung dan Plastik Pembengkok Pakaian",
+      "path": "gemini/benda/339 Waterpark/waterpark_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.703295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_garansi.md",
+      "title": "Riak Riang Yang Terjamin Rumit",
+      "path": "gemini/benda/339 Waterpark/waterpark_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.703295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_gaya_dramatis.md",
+      "title": "Elegi Empat Belas Detik di Pipa Plastik",
+      "path": "gemini/benda/339 Waterpark/waterpark_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.704928+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_gayung_air.md",
+      "title": "Perjuangan Higienis di Laguna Labil",
+      "path": "gemini/benda/339 Waterpark/waterpark_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.705439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_gergaji.md",
+      "title": "Riwayat Singkat Alat Pertukangan di Zona Cipratan",
+      "path": "gemini/benda/339 Waterpark/waterpark_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.706227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_gorong-gorong_kota.md",
+      "title": "Perosotan Menuju Misteri Sanitasi",
+      "path": "gemini/benda/339 Waterpark/waterpark_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.706863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_grafika_komputer.md",
+      "title": "Kolam Piksel Pak Doktor",
+      "path": "gemini/benda/339 Waterpark/waterpark_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.706863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_gramafon.md",
+      "title": "Simfoni Seluncur Sonata Lembap",
+      "path": "gemini/benda/339 Waterpark/waterpark_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.707865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_green_energy.md",
+      "title": "Riak Riang Energi Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.707865+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_gulai_kambing.md",
+      "title": "Aroma Menyegarkan Kolam Kejutan",
+      "path": "gemini/benda/339 Waterpark/waterpark_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.708868+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "waterpark_gurita.md",
+      "title": "Kolam Riang Riuh Rendah",
+      "path": "gemini/benda/339 Waterpark/waterpark_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.708868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_hadiah_promo.md",
+      "title": "Perosotan Menuju Keberuntungan yang Agak Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.710078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_halloween.md",
+      "title": "Air Keruh Kostum Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.710713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_handuk_mandi.md",
+      "title": "Riwayat Lembab Sebuah Serat Kapas",
+      "path": "gemini/benda/339 Waterpark/waterpark_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.711284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_happily_ever_after.md",
+      "title": "Riwayat Basah Kebahagiaan Permanen",
+      "path": "gemini/benda/339 Waterpark/waterpark_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.711875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_hiasan_dinding.md",
+      "title": "Kolam Riang Dinding Meradang",
+      "path": "gemini/benda/339 Waterpark/waterpark_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.711875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_hidroponik.md",
+      "title": "Wahana Air Penghasil Sayuran",
+      "path": "gemini/benda/339 Waterpark/waterpark_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.713079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_higienitas.md",
+      "title": "Dilema Cair Tuan Button",
+      "path": "gemini/benda/339 Waterpark/waterpark_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.713079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_hitungan_1+1=2.md",
+      "title": "Logika Lembab Aqua Lumbung",
+      "path": "gemini/benda/339 Waterpark/waterpark_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.714344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_hompimpa.md",
+      "title": "Peraturan Air Tawar Paling Asin",
+      "path": "gemini/benda/339 Waterpark/waterpark_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.714344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_idle_game.md",
+      "title": "Genangan Algoritma Pak Clutterbuck",
+      "path": "gemini/benda/339 Waterpark/waterpark_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.715412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_igloo.md",
+      "title": "Kepanikan Dingin di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.715412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_ikan_bandeng.md",
+      "title": "Insiden Licin di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.715412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_ikan_kepala.md",
+      "title": "Riak Aneh di Kolam Kebahagiaan",
+      "path": "gemini/benda/339 Waterpark/waterpark_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.716885+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_ikan_sidat.md",
+      "title": "Petualangan Licin di Kolam Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.716885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_ilalang_(alang-alang).md",
+      "title": "Kolam Ombak Berduri Lancip",
+      "path": "gemini/benda/339 Waterpark/waterpark_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.718446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_irigasi.md",
+      "title": "Riwayat Hidrolik Resor Riang Gembira",
+      "path": "gemini/benda/339 Waterpark/waterpark_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.718446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_jadwal_mendadak.md",
+      "title": "Gejolak Klorin di Lembah Pelampung",
+      "path": "gemini/benda/339 Waterpark/waterpark_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.719979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_jagung.md",
+      "title": "Petaka di Pusaran Butir Kuning",
+      "path": "gemini/benda/339 Waterpark/waterpark_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.720537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_jaket.md",
+      "title": "Hari Terakhir Jaket Tweed di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.720537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_jaket_hujan.md",
+      "title": "Misteri Pelindung Hujan di Surga Cipratan",
+      "path": "gemini/benda/339 Waterpark/waterpark_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.720537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_jam_saku.md",
+      "title": "Riak Waktu di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.721990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_jamur.md",
+      "title": "Manual Kelangsungan Hidup di Genangan Klorin Berlumut",
+      "path": "gemini/benda/339 Waterpark/waterpark_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.721990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_jamur_truffle.md",
+      "title": "Gejolak Fungi di Arus Deras",
+      "path": "gemini/benda/339 Waterpark/waterpark_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.723104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_jaring_laba-laba.md",
+      "title": "Tragedi Lengket Di Kolam Ombak Sintetis",
+      "path": "gemini/benda/339 Waterpark/waterpark_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.723696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_jaring_nelayan.md",
+      "title": "Misteri Jaring Kusut Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.724389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_jaringan_server.md",
+      "title": "Riwayat Basah Sirkuit Kolam Renang",
+      "path": "gemini/benda/339 Waterpark/waterpark_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.724897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_jebakan_perangkap.md",
+      "title": "Riwayat Ganjil Kolam Ombak Omega",
+      "path": "gemini/benda/339 Waterpark/waterpark_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.725446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_jembatan_gantung.md",
+      "title": "Terjebak di Antara Buaya Diet dan Birokrasi Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.726018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_jimat_keberuntungan.md",
+      "title": "Gelombang Nasib dan Klorin Berlebih",
+      "path": "gemini/benda/339 Waterpark/waterpark_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.726018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kaca_pembesar.md",
+      "title": "Insiden Pembiasan Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.727108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kain_sutra.md",
+      "title": "Paradoks Peluncur Sutra",
+      "path": "gemini/benda/339 Waterpark/waterpark_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.727108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kaktus.md",
+      "title": "Riak Duri Di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.727108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kaldu.md",
+      "title": "Keajaiban Cairan Kuning Meragukan",
+      "path": "gemini/benda/339 Waterpark/waterpark_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.728501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kalender_meja.md",
+      "title": "Perosotan Menuju Kebingungan Kalender",
+      "path": "gemini/benda/339 Waterpark/waterpark_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.729166+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kalkun.md",
+      "title": "Unggas Air Paling Tidak Diharapkan",
+      "path": "gemini/benda/339 Waterpark/waterpark_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.729739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kamera_film.md",
+      "title": "Manual Keselamatan Kolam Renang Kuantum",
+      "path": "gemini/benda/339 Waterpark/waterpark_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.730276+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kamera_pinhole.md",
+      "title": "Riak Air Dan Resolusi Rendah",
+      "path": "gemini/benda/339 Waterpark/waterpark_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.730799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kapak_batu.md",
+      "title": "Hari yang Licin di Lembah Prasejarah Buatan",
+      "path": "gemini/benda/339 Waterpark/waterpark_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.730799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kapsul_obat.md",
+      "title": "Keajaiban Klorin dan Kapsul Kebingungan",
+      "path": "gemini/benda/339 Waterpark/waterpark_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.732085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kapur.md",
+      "title": "Misteri Kapur di Kolam Keajaiban",
+      "path": "gemini/benda/339 Waterpark/waterpark_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.732085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kapur_barus_(camphor).md",
+      "title": "Wahana Aroma Lemari Pakaian Masa Lalu",
+      "path": "gemini/benda/339 Waterpark/waterpark_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.732085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_karaoke.md",
+      "title": "Kolam Nada Sumbang",
+      "path": "gemini/benda/339 Waterpark/waterpark_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.733426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_karat_logam.md",
+      "title": "Logam Merana di Surga Cipratan",
+      "path": "gemini/benda/339 Waterpark/waterpark_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.733426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_karet_gelang.md",
+      "title": "Catatan Pinggir Kolam Riak Tertib",
+      "path": "gemini/benda/339 Waterpark/waterpark_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.734544+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kari_ayam.md",
+      "title": "Tirta Surga Ayam Neraka",
+      "path": "gemini/benda/339 Waterpark/waterpark_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.734544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_karnaval.md",
+      "title": "Ketika Air Bertemu Gula Kapas",
+      "path": "gemini/benda/339 Waterpark/waterpark_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.735573+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kartu_koleksi.md",
+      "title": "Epopea Lembab Pencari Kepingan Klorin",
+      "path": "gemini/benda/339 Waterpark/waterpark_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.735573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kartu_kredit.md",
+      "title": "Gesekan Finansial di Kolam Renang Aneh",
+      "path": "gemini/benda/339 Waterpark/waterpark_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.736717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kartu_remi.md",
+      "title": "Perosotan Raja Sekop",
+      "path": "gemini/benda/339 Waterpark/waterpark_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.736717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_karung_goni.md",
+      "title": "Riwayat Karung Goni di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.737721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kastil_kuno.md",
+      "title": "Riwayat Lembab Sebuah Benteng Tua",
+      "path": "gemini/benda/339 Waterpark/waterpark_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.738159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kata-kata_motivasi.md",
+      "title": "Gelombang Optimisme Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.738159+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kayu_bakar.md",
+      "title": "Air Mengalir Kayu Menyalang",
+      "path": "gemini/benda/339 Waterpark/waterpark_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.739176+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kecap_manis.md",
+      "title": "Insiden Viskositas Coklat Pekat",
+      "path": "gemini/benda/339 Waterpark/waterpark_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.739968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kecepatan_download.md",
+      "title": "Gelombang Giga di Laguna Lemot",
+      "path": "gemini/benda/339 Waterpark/waterpark_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.740705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kedelai.md",
+      "title": "Tragedi Tahu di Terusan Turbo",
+      "path": "gemini/benda/339 Waterpark/waterpark_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.740705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kelinci.md",
+      "title": "Insiden Klorin dan Kuping Panjang",
+      "path": "gemini/benda/339 Waterpark/waterpark_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.741724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kembang_api.md",
+      "title": "Riak Riang Riuh Rendah",
+      "path": "gemini/benda/339 Waterpark/waterpark_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.742254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kemenyan.md",
+      "title": "Riak Mistis Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.742811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kenaikan_gaji.md",
+      "title": "Pergulatan Basah Menuju Angka Baru",
+      "path": "gemini/benda/339 Waterpark/waterpark_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.743330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kenaikan_pangkat.md",
+      "title": "Menaklukkan Hierarki Hidrasi",
+      "path": "gemini/benda/339 Waterpark/waterpark_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.743896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_keramba_ikan.md",
+      "title": "Misteri Kilau Emas di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.743896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_keramik_antik.md",
+      "title": "Bahaya Lapis Porselen di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.743896+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_keran_air.md",
+      "title": "Riwayat Singkat Sebuah Keran Pembawa Petaka",
+      "path": "gemini/benda/339 Waterpark/waterpark_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.745345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kerang_mutiara.md",
+      "title": "Seluncuran Kerang Paling Meragukan Sejagat",
+      "path": "gemini/benda/339 Waterpark/waterpark_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.745345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kerja_part_time.md",
+      "title": "Kolam Renang Paling Licin Sejagad",
+      "path": "gemini/benda/339 Waterpark/waterpark_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.746425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kertas_kado.md",
+      "title": "Seluncuran Pembungkus Kejutan Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.747034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kloning_makhluk.md",
+      "title": "Riwayat Singkat Kolam Purba Yang Agak Lengket",
+      "path": "gemini/benda/339 Waterpark/waterpark_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.747034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_klub_debat.md",
+      "title": "Perdebatan Sengit di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.747034+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kolam_hias.md",
+      "title": "Hari Biru Kebahagiaan Sintetis",
+      "path": "gemini/benda/339 Waterpark/waterpark_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.748468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kompor.md",
+      "title": "Riwayat Api di Kolam Renang",
+      "path": "gemini/benda/339 Waterpark/waterpark_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.748468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_koper.md",
+      "title": "Koper Itu Mengambang Tanpa Izin",
+      "path": "gemini/benda/339 Waterpark/waterpark_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.748468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kota_obat.md",
+      "title": "Kolam Riang Gembira Farmakologis",
+      "path": "gemini/benda/339 Waterpark/waterpark_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.749914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kota_pintar_(smart_city).md",
+      "title": "Bahaya Laten Percikan Kebahagiaan Terprogram",
+      "path": "gemini/benda/339 Waterpark/waterpark_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.749914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kotak_kardus.md",
+      "title": "Riak Gelombang Paket Terakhir",
+      "path": "gemini/benda/339 Waterpark/waterpark_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.751011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kotak_pensil.md",
+      "title": "Insiden Alat Tulis Basah Kuyup",
+      "path": "gemini/benda/339 Waterpark/waterpark_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.751723+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kristal_salju.md",
+      "title": "Perosotan Menuju Hipotermia",
+      "path": "gemini/benda/339 Waterpark/waterpark_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.752322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kuburan_kapal.md",
+      "title": "Percikan Karat di Kolam Kebahagiaan",
+      "path": "gemini/benda/339 Waterpark/waterpark_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.752922+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "waterpark_kubus_rubik.md",
+      "title": "Taman Air Paling Kotak Sedunia",
+      "path": "gemini/benda/339 Waterpark/waterpark_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.753452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kuda_nil.md",
+      "title": "Hari Biasa Dengan Mamalia Air Tawar Raksasa",
+      "path": "gemini/benda/339 Waterpark/waterpark_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.753982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kue_macaron.md",
+      "title": "Perburuan Legit di Lembah Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.753982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_kunci_inggris.md",
+      "title": "Gesekan Hidrolik dan Filsafat Perpipaan",
+      "path": "gemini/benda/339 Waterpark/waterpark_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.755014+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kupon_diskon.md",
+      "title": "Tiket Murah Menuju Kewarasan Tipis",
+      "path": "gemini/benda/339 Waterpark/waterpark_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.755014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_kursi_beroda.md",
+      "title": "Misteri Licin Roda Empat di Tirta Gempita",
+      "path": "gemini/benda/339 Waterpark/waterpark_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.755014+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_kursi_goyang.md",
+      "title": "Kursi Itu Menggoyang Dunia Perairan",
+      "path": "gemini/benda/339 Waterpark/waterpark_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.756456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_label_harga.md",
+      "title": "Misteri Moneter Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.757060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_labirin.md",
+      "title": "Bahtera Air Mencari Arah",
+      "path": "gemini/benda/339 Waterpark/waterpark_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.757659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_lagu_anak-anak.md",
+      "title": "Riwayat Lembap Nada Minor",
+      "path": "gemini/benda/339 Waterpark/waterpark_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.758217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_lagu_jadul.md",
+      "title": "Riwayat Air Bah Nada Sumbang",
+      "path": "gemini/benda/339 Waterpark/waterpark_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.758889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_lampion.md",
+      "title": "Riuhnya Kolam Berkilau Listrik",
+      "path": "gemini/benda/339 Waterpark/waterpark_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.758889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_lampu_sorot.md",
+      "title": "Drama Basah di Tirta Gemilang",
+      "path": "gemini/benda/339 Waterpark/waterpark_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.760003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_lampu_tidur.md",
+      "title": "Kolam Renang Anti Ngantuk",
+      "path": "gemini/benda/339 Waterpark/waterpark_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.760003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_latihan_kebugaran.md",
+      "title": "Kolam Renang Ambisius Pak Bronto",
+      "path": "gemini/benda/339 Waterpark/waterpark_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.760003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_layang-layang.md",
+      "title": "Riwayat Basah Seekor Naga Kertas",
+      "path": "gemini/benda/339 Waterpark/waterpark_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.761358+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_layout_dark_mode.md",
+      "title": "Riwayat Gelap Sebuah Kolam Renang Terang",
+      "path": "gemini/benda/339 Waterpark/waterpark_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.761855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_lemak_nabati.md",
+      "title": "Oase Minyak Yang Mengejutkan",
+      "path": "gemini/benda/339 Waterpark/waterpark_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.761855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_lemari_laci.md",
+      "title": "Misteri Loker AquaLabyrinth Nomor Tujuh Belas",
+      "path": "gemini/benda/339 Waterpark/waterpark_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.762800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_loket.md",
+      "title": "Tiket Menuju Klorin Nirwana",
+      "path": "gemini/benda/339 Waterpark/waterpark_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.763324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_lumpur.md",
+      "title": "Wahana Lumpur Paling Higienis Sejagat",
+      "path": "gemini/benda/339 Waterpark/waterpark_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.763324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_mahluk_mitologi.md",
+      "title": "Kolam Riang Fauna Ajaib",
+      "path": "gemini/benda/339 Waterpark/waterpark_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.763324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_main_hujan.md",
+      "title": "Petualangan Lembap Tak Terduga",
+      "path": "gemini/benda/339 Waterpark/waterpark_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.764803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_majalah_fesyen.md",
+      "title": "Gaya Basah Ekspresi Payah",
+      "path": "gemini/benda/339 Waterpark/waterpark_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.764803+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "waterpark_makanan_beku.md",
+      "title": "Riwayat Dingin di Kolam Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.766113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_makanan_mentah.md",
+      "title": "Riwayat Amis di Kolam Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.766694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_manisan.md",
+      "title": "Riwayat Licin Kolam Aroma Kenangan",
+      "path": "gemini/benda/339 Waterpark/waterpark_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.766694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_map_folder.md",
+      "title": "Folder Peta Menuju Kelembapan Universal",
+      "path": "gemini/benda/339 Waterpark/waterpark_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.767629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_marmer.md",
+      "title": "Pualam Penyebab Percikan",
+      "path": "gemini/benda/339 Waterpark/waterpark_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.768191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_mata_kucing.md",
+      "title": "Percikan Kebetulan di Laguna Loker Tuna",
+      "path": "gemini/benda/339 Waterpark/waterpark_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.768728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_medali.md",
+      "title": "Gelombang Kehormatan Plastik",
+      "path": "gemini/benda/339 Waterpark/waterpark_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.768728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_medusa.md",
+      "title": "Keajaiban Air Patung Permanen",
+      "path": "gemini/benda/339 Waterpark/waterpark_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.768728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_meja_bundar_ksatria.md",
+      "title": "Pencarian Cawan Suci Di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.769960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_menanam_padi.md",
+      "title": "Lumpur Menginvasi Laguna Kaporit",
+      "path": "gemini/benda/339 Waterpark/waterpark_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.769960+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_mengukus_(steaming).md",
+      "title": "Riwayat Lembap Kolam Kebahagiaan",
+      "path": "gemini/benda/339 Waterpark/waterpark_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.771408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_mentega.md",
+      "title": "Pelicin Hidup di Tirta Gemilang",
+      "path": "gemini/benda/339 Waterpark/waterpark_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.772066+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_mercusuar.md",
+      "title": "Riwayat Seluncur Mercusuar Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.772066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_mesin_diesel.md",
+      "title": "Gesekan Peluncur dan Gemuruh Piston",
+      "path": "gemini/benda/339 Waterpark/waterpark_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.772999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_mesin_jet.md",
+      "title": "Manual Operasional Seluncuran Turbin",
+      "path": "gemini/benda/339 Waterpark/waterpark_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.773522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_mesin_tik.md",
+      "title": "Kolam Kata Tinta Tumpah",
+      "path": "gemini/benda/339 Waterpark/waterpark_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.774118+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_mesin_uap.md",
+      "title": "Gejolak Uap Basah Kuyup",
+      "path": "gemini/benda/339 Waterpark/waterpark_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.774118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_meteor_jatuh.md",
+      "title": "Basah Kuyup Akibat Benda Angkasa",
+      "path": "gemini/benda/339 Waterpark/waterpark_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.774118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_metode_modern_pesugihan_instan.md",
+      "title": "Kolam Kuantum Keberuntungan Pak Bambang",
+      "path": "gemini/benda/339 Waterpark/waterpark_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.775728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_mikrotransaksi.md",
+      "title": "Tiket Menuju Kebangkrutan Basah Kuyup",
+      "path": "gemini/benda/339 Waterpark/waterpark_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.776260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_minotaur.md",
+      "title": "Petualangan Basah Setengah Sapi",
+      "path": "gemini/benda/339 Waterpark/waterpark_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.776816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_minuman_kaleng.md",
+      "title": "Konspirasi Kaleng di Kolam Arus",
+      "path": "gemini/benda/339 Waterpark/waterpark_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.776816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_mixer_kue.md",
+      "title": "Hidrodinamika Adonan di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.777802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_monopoli.md",
+      "title": "Perosotan Menuju Kebangkrutan Finansial",
+      "path": "gemini/benda/339 Waterpark/waterpark_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.777802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_monumen.md",
+      "title": "Monumen Manifestasi Kelembaban Minor",
+      "path": "gemini/benda/339 Waterpark/waterpark_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.777802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_museum.md",
+      "title": "Riak Artefak di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.779233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kolam Riang Penuh Misteri Sisik",
+      "path": "gemini/benda/339 Waterpark/waterpark_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.779233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_nail_art.md",
+      "title": "Tirani Kuteks di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.780252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_nama_produk.md",
+      "title": "Lembah Basah nan Merepotkan",
+      "path": "gemini/benda/339 Waterpark/waterpark_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.780252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_neanderthal.md",
+      "title": "Riwayat Basah Manusia Purba",
+      "path": "gemini/benda/339 Waterpark/waterpark_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.781403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_nonton_maraton_(binge_watching).md",
+      "title": "Riak Riang Riwayat Remote Rusak",
+      "path": "gemini/benda/339 Waterpark/waterpark_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.781403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pabrik.md",
+      "title": "Keajaiban Cairan Industri Setengah Harga",
+      "path": "gemini/benda/339 Waterpark/waterpark_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.782460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_panci_presto.md",
+      "title": "Resor Basah Bervoltase Tinggi",
+      "path": "gemini/benda/339 Waterpark/waterpark_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.782460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_pandangan_alternatif.md",
+      "title": "Riak Riang Yang Meragukan",
+      "path": "gemini/benda/339 Waterpark/waterpark_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.783463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_panel_kontrol.md",
+      "title": "Kolam Ombak Mengguncang Logika",
+      "path": "gemini/benda/339 Waterpark/waterpark_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.783463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_papan_tulis.md",
+      "title": "Peraturan Basah Setengah Kering",
+      "path": "gemini/benda/339 Waterpark/waterpark_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.783463+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_partikel_subatomik.md",
+      "title": "Riwayat Basah Sebuah Quark Nakal",
+      "path": "gemini/benda/339 Waterpark/waterpark_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.784841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pasar_malam.md",
+      "title": "Di Mana Air Bertemu Minyak Jelantah",
+      "path": "gemini/benda/339 Waterpark/waterpark_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.784841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pasar_ternak.md",
+      "title": "Atraksi Basah Empat Kaki",
+      "path": "gemini/benda/339 Waterpark/waterpark_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.785891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pasir_hisap.md",
+      "title": "Keajaiban Cair Berpasir yang Agak Lengket",
+      "path": "gemini/benda/339 Waterpark/waterpark_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.786453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_patung_manusia_salju.md",
+      "title": "Operasi Pencairan Pak Beku di Kolam Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.786453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_payung.md",
+      "title": "Perihal Benda Pelindung Hujan di Tengah Banjir Buatan",
+      "path": "gemini/benda/339 Waterpark/waterpark_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.787454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pejabat_penting.md",
+      "title": "Hari Lembap Yang Mulia Pak Menteri",
+      "path": "gemini/benda/339 Waterpark/waterpark_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.787884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pelet_makanan_ternak.md",
+      "title": "Kolam Kejutan Pakan Unggas",
+      "path": "gemini/benda/339 Waterpark/waterpark_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.787884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Panen Basah di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.788845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pemotong_kuku.md",
+      "title": "Protokol Gesekan Permukaan Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.788845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_penanda_buku.md",
+      "title": "Manual Prosedur Evakuasi Penanda Halaman",
+      "path": "gemini/benda/339 Waterpark/waterpark_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.789948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_penghapus_papan_tulis.md",
+      "title": "Riwayat Aneh Penyumbat Seluncuran Kolam",
+      "path": "gemini/benda/339 Waterpark/waterpark_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.789948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_penimbunan_(hoarding_disorder).md",
+      "title": "Seribu Satu Pelampung Bebek Pak Bronto",
+      "path": "gemini/benda/339 Waterpark/waterpark_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.790967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_penjilidan.md",
+      "title": "Staples Rasa Kaporit",
+      "path": "gemini/benda/339 Waterpark/waterpark_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.790967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_penumbuh_rambut.md",
+      "title": "Rambut Pelangi Di Kolam Kaporit",
+      "path": "gemini/benda/339 Waterpark/waterpark_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.791992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_penyeberangan_jalan.md",
+      "title": "Zebra Basah Bukan Mitos",
+      "path": "gemini/benda/339 Waterpark/waterpark_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.792515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pepaya.md",
+      "title": "Misteri Licin di Wahana Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.792515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_percetakan.md",
+      "title": "Memo Lembap AquaGembira",
+      "path": "gemini/benda/339 Waterpark/waterpark_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.792515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pergerakan_saham.md",
+      "title": "Gelombang Keberuntungan Pak Bambang",
+      "path": "gemini/benda/339 Waterpark/waterpark_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.793955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_perhiasan_imitasi.md",
+      "title": "Kilau Palsu di Riak Buatan",
+      "path": "gemini/benda/339 Waterpark/waterpark_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.793955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_permainan_roguelike.md",
+      "title": "Manual Keselamatan Seluncuran Doomloop",
+      "path": "gemini/benda/339 Waterpark/waterpark_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.794985+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "waterpark_permainan_tebak_kata.md",
+      "title": "Bahaya Leksikal di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.794985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_perpustakaan.md",
+      "title": "Riwayat Seluncuran Ensiklopedis",
+      "path": "gemini/benda/339 Waterpark/waterpark_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.794985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_piala_kemenangan.md",
+      "title": "Trofi Itu Harus Mengangkasa",
+      "path": "gemini/benda/339 Waterpark/waterpark_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.796398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_pintu_keluar.md",
+      "title": "Gerbang Keluar Atau Sekadar Genangan Berikutnya",
+      "path": "gemini/benda/339 Waterpark/waterpark_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.796398+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "waterpark_pipa_rokok.md",
+      "title": "Riak Aroma Tembakau Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.797399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_piramid.md",
+      "title": "Monumen Basah Firaun Lokal",
+      "path": "gemini/benda/339 Waterpark/waterpark_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.797399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_plot_twist.md",
+      "title": "Hari Terbasah dalam Hidup Budi Santoso",
+      "path": "gemini/benda/339 Waterpark/waterpark_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.798513+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_pohon_sakura.md",
+      "title": "Menggelinding di Tengah Mekar",
+      "path": "gemini/benda/339 Waterpark/waterpark_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.799053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pojok_terpencil_kota.md",
+      "title": "Kolam Riang Ujung Aspal",
+      "path": "gemini/benda/339 Waterpark/waterpark_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.799053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pompa_vakum.md",
+      "title": "Kolam Riang Gembira Mengalami Sedikit Masalah Teknis",
+      "path": "gemini/benda/339 Waterpark/waterpark_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.800622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_popcorn.md",
+      "title": "Konspirasi Mentega Cair di Laguna Neptunus",
+      "path": "gemini/benda/339 Waterpark/waterpark_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.800622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_powerbank.md",
+      "title": "Kolam Kepincut Kosmik",
+      "path": "gemini/benda/339 Waterpark/waterpark_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.801633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_prasasti.md",
+      "title": "Batu Keramat Kolam Riak",
+      "path": "gemini/benda/339 Waterpark/waterpark_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.801633+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "waterpark_printer_dot_matrix.md",
+      "title": "Wahana Berketik Bising",
+      "path": "gemini/benda/339 Waterpark/waterpark_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.802646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_proposal_bisnis.md",
+      "title": "Mengarungi Proposal Basah Menuju Kebangkrutan Spektakuler",
+      "path": "gemini/benda/339 Waterpark/waterpark_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.803101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_prosotan.md",
+      "title": "Kolam Keajaiban Paling Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.803101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_proyektor_presentasi.md",
+      "title": "Panduan Visual Menaklukkan Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.804114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_pulau_terpencil.md",
+      "title": "Oasis Terlupakan di Antah Berantah",
+      "path": "gemini/benda/339 Waterpark/waterpark_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.804114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_raja_midas.md",
+      "title": "Sentuhan Kuning Kejayaan Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.805117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_ramalan_bintang.md",
+      "title": "Orbit Air Orbit Huru-hara",
+      "path": "gemini/benda/339 Waterpark/waterpark_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.805543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_rapat_rutin.md",
+      "title": "Rapat Basah Kuyup Penyelamat Seluncuran",
+      "path": "gemini/benda/339 Waterpark/waterpark_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.805543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_rautan_pensil.md",
+      "title": "Cairan Tajam di Riak Gembira",
+      "path": "gemini/benda/339 Waterpark/waterpark_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.806548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Kolam Riang Makhluk Bingung",
+      "path": "gemini/benda/339 Waterpark/waterpark_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.806548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_rice_cooker.md",
+      "title": "Anomali Termal di Wahana Arus Deras",
+      "path": "gemini/benda/339 Waterpark/waterpark_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.807552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_roda_keberuntungan.md",
+      "title": "Riwayat Basah Sang Pemenang Spin",
+      "path": "gemini/benda/339 Waterpark/waterpark_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.807552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_roller_coaster.md",
+      "title": "Sensasi Seluncur Setengah Kering",
+      "path": "gemini/benda/339 Waterpark/waterpark_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.808553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_rolling_pin_kayu.md",
+      "title": "Misteri Gulungan di Kolam Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.809040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_ruang_guru.md",
+      "title": "Ketika Kaporit Menginvasi Kopi Pagi",
+      "path": "gemini/benda/339 Waterpark/waterpark_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.809040+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_ruang_istirahat.md",
+      "title": "Riak Relaksasi di Zona Semi-Akuatik",
+      "path": "gemini/benda/339 Waterpark/waterpark_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.810042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_rumah_kaca.md",
+      "title": "Petaka Tropis Buatan",
+      "path": "gemini/benda/339 Waterpark/waterpark_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.810507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_rumput.md",
+      "title": "Konspirasi Klorofil Pinggir Kolam",
+      "path": "gemini/benda/339 Waterpark/waterpark_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.810507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_sabuk_pengaman.md",
+      "title": "Air Bah Butuh Pengaman Ekstra",
+      "path": "gemini/benda/339 Waterpark/waterpark_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.811512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_sabun_cuci_tangan.md",
+      "title": "Keajaiban Cair di Taman Air",
+      "path": "gemini/benda/339 Waterpark/waterpark_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.811512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_saham.md",
+      "title": "Gejolak Arus Deras Cuan Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.811512+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "waterpark_salon_kecantikan.md",
+      "title": "Logika Licin di Kolam Kecantikan",
+      "path": "gemini/benda/339 Waterpark/waterpark_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.813175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_saluran_got.md",
+      "title": "Kolam Renang Impian Dan Misteri Saluran Pembuangannya",
+      "path": "gemini/benda/339 Waterpark/waterpark_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.813175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_santan_kelapa.md",
+      "title": "Peluncuran Kolam Tropis Paling Meragukan",
+      "path": "gemini/benda/339 Waterpark/waterpark_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.814229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_saos_tomat.md",
+      "title": "Keajaiban Merah di Laguna Buatan",
+      "path": "gemini/benda/339 Waterpark/waterpark_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.814229+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_saripati.md",
+      "title": "Keajaiban Basah Lembah Lumut Bahagia",
+      "path": "gemini/benda/339 Waterpark/waterpark_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.815235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_scrabble.md",
+      "title": "Kolam Kata Penuh Derita",
+      "path": "gemini/benda/339 Waterpark/waterpark_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.815235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_script_otomatis.md",
+      "title": "Riwayat Basah Sebuah Algoritma",
+      "path": "gemini/benda/339 Waterpark/waterpark_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.816247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_seafood.md",
+      "title": "Petualangan Akuatik Udang Windu",
+      "path": "gemini/benda/339 Waterpark/waterpark_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.816247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manfaat Keanggotaan Zona Percikan",
+      "path": "gemini/benda/339 Waterpark/waterpark_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.817257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_sebatang_bambu.md",
+      "title": "Peraturan Bambu Nomor Tujuh",
+      "path": "gemini/benda/339 Waterpark/waterpark_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.817257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_sekolah_hewan_peliharaan.md",
+      "title": "Riak Air Aneh dan Konspirasi Berbulu",
+      "path": "gemini/benda/339 Waterpark/waterpark_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.818261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_semir_sepatu.md",
+      "title": "Misteri Licin Kolam Renang Pak Kilap",
+      "path": "gemini/benda/339 Waterpark/waterpark_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.819490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_semprotan_serangga.md",
+      "title": "Taman Air Paling Wangi Sepanjang Sejarah Kemanusiaan",
+      "path": "gemini/benda/339 Waterpark/waterpark_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.819490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Gelombang Ketidakpastian di Aquageddon",
+      "path": "gemini/benda/339 Waterpark/waterpark_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.820492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_serat_optik.md",
+      "title": "Kegaduhan Berkelajuan Cahaya di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.820492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_serbet_meja.md",
+      "title": "Misteri Basah Kuyup di Area Food Court Nomor Tiga",
+      "path": "gemini/benda/339 Waterpark/waterpark_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.821641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_servis_online_berbayar.md",
+      "title": "Air Keruh di Kolam Digital",
+      "path": "gemini/benda/339 Waterpark/waterpark_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.822125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_shower_gel.md",
+      "title": "Gelembung Gempita di Kolam Kejutan",
+      "path": "gemini/benda/339 Waterpark/waterpark_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.822692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Prosedur Standar Operasional Bebek Karet",
+      "path": "gemini/benda/339 Waterpark/waterpark_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.823289+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_sinar_matahari.md",
+      "title": "Air Mengalir Sampai Jauh",
+      "path": "gemini/benda/339 Waterpark/waterpark_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.823289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_singgasana.md",
+      "title": "Dinasti Licin di Kerajaan Percikan",
+      "path": "gemini/benda/339 Waterpark/waterpark_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.824269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_sisa_makanan.md",
+      "title": "Misteri Remah Roti Di Kolam Ombak Elit",
+      "path": "gemini/benda/339 Waterpark/waterpark_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.824269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_sistem_operasi_komputer.md",
+      "title": "Laguna Logika Lembap",
+      "path": "gemini/benda/339 Waterpark/waterpark_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.824269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_sistem_penanggalan.md",
+      "title": "Hari Basah Ketujuhbelas",
+      "path": "gemini/benda/339 Waterpark/waterpark_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.825644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_skuter.md",
+      "title": "Kelembaban Roda Dua di Kerajaan Kaporit",
+      "path": "gemini/benda/339 Waterpark/waterpark_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.825644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_slow_cooking.md",
+      "title": "Riwayat Rebus Resor Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.826882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_sop_ayam.md",
+      "title": "Hari Terburuk di Akuatik Fantasia",
+      "path": "gemini/benda/339 Waterpark/waterpark_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.826882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_spesimen_yang_diawetkan.md",
+      "title": "Riak Formika dan Riuh Rendah Klorin",
+      "path": "gemini/benda/339 Waterpark/waterpark_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.827949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_spons_cuci_piring.md",
+      "title": "Air Bah Busa Sabun",
+      "path": "gemini/benda/339 Waterpark/waterpark_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.827949+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kolam Riang Penguras Semangat",
+      "path": "gemini/benda/339 Waterpark/waterpark_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.827949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Riak Air dan Misteri Jekrekan Magenta",
+      "path": "gemini/benda/339 Waterpark/waterpark_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.829328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_stasiun_kereta_api.md",
+      "title": "Peron Basah Menuju Entah Berantah",
+      "path": "gemini/benda/339 Waterpark/waterpark_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.829328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_stempel.md",
+      "title": "Tinta Abadi di Pergelangan Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.830390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_stop_kontak_listrik.md",
+      "title": "Basah Kuyup Bertegangan Aneh",
+      "path": "gemini/benda/339 Waterpark/waterpark_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.830390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_suara_pengumuman.md",
+      "title": "Riwayat Singkat Sebuah Pelampung Hilang",
+      "path": "gemini/benda/339 Waterpark/waterpark_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.831498+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_sumur_tua.md",
+      "title": "Kolam Ombak Tak Pernah Bohong",
+      "path": "gemini/benda/339 Waterpark/waterpark_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.831498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_surat_jalan_logistik.md",
+      "title": "Logistik Lembab Menuju Kebahagiaan Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.832495+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_t-rex.md",
+      "title": "Prosedur Operasional Standar Zaman Kapur",
+      "path": "gemini/benda/339 Waterpark/waterpark_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.832996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_taksi.md",
+      "title": "Logika Cair Meteran Berputar",
+      "path": "gemini/benda/339 Waterpark/waterpark_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.833555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_tali_jemuran.md",
+      "title": "Gelombang Kekeringan di Surga Cipratan",
+      "path": "gemini/benda/339 Waterpark/waterpark_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.834128+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_tali_rafia.md",
+      "title": "Hari Ketika Tali Rafia Menguasai Dunia Air",
+      "path": "gemini/benda/339 Waterpark/waterpark_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.834128+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_tali_tambang.md",
+      "title": "Misteri Serat Sintetis di Surga Semprot",
+      "path": "gemini/benda/339 Waterpark/waterpark_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.834128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tali_untuk_loncat_tali.md",
+      "title": "Protokol Percikan Kebingungan",
+      "path": "gemini/benda/339 Waterpark/waterpark_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.835393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_taman_bermain.md",
+      "title": "Petualangan Cair yang Agak Meresahkan",
+      "path": "gemini/benda/339 Waterpark/waterpark_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.835393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_taman_kota.md",
+      "title": "Air Jeruk dan Angsa Paranoid",
+      "path": "gemini/benda/339 Waterpark/waterpark_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.836728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_taman_safari.md",
+      "title": "Air Liar Tanah Basah",
+      "path": "gemini/benda/339 Waterpark/waterpark_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.836728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_tanda_seru.md",
+      "title": "Klorin dan Kepanikan Tipografi",
+      "path": "gemini/benda/339 Waterpark/waterpark_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.837778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tanda_tanya.md",
+      "title": "Air Mengalir Tanda Bertanya",
+      "path": "gemini/benda/339 Waterpark/waterpark_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.838360+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_tanduk_rusa.md",
+      "title": "Sirkus Siram Sirah Satwa",
+      "path": "gemini/benda/339 Waterpark/waterpark_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.838899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tanggal_merah_di_kalender.md",
+      "title": "Riwayat Basah di Hari Merah",
+      "path": "gemini/benda/339 Waterpark/waterpark_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.839437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_taplak_meja.md",
+      "title": "Konspirasi Klorin dan Motif KotakKotak",
+      "path": "gemini/benda/339 Waterpark/waterpark_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.839437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_teknik_sampling.md",
+      "title": "Kolam Renang Tak Bertepi Rasa",
+      "path": "gemini/benda/339 Waterpark/waterpark_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.839437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_telenan_(alas_memotong).md",
+      "title": "Misteri Alas Potong yang Terseret Arus",
+      "path": "gemini/benda/339 Waterpark/waterpark_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.840731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_teleskop.md",
+      "title": "Misi Astronomi Di Tengah Cipratan Klorin",
+      "path": "gemini/benda/339 Waterpark/waterpark_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.840731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_telur_(hasil_unggas_piaraan).md",
+      "title": "Gelembung Panas dan Omelet Spontan di Kolam Riak",
+      "path": "gemini/benda/339 Waterpark/waterpark_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:09.841985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tepung_tapioka.md",
+      "title": "Misteri Kolam Ombak Yang Kenyal",
+      "path": "gemini/benda/339 Waterpark/waterpark_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.842500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tepung_terigu.md",
+      "title": "Hari Adonan Nasional Tak Terduga",
+      "path": "gemini/benda/339 Waterpark/waterpark_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.843022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_termometer.md",
+      "title": "Riak Anomali Kolam Kejutan",
+      "path": "gemini/benda/339 Waterpark/waterpark_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.843022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_terowongan.md",
+      "title": "Perosotan Menuju Entah Berantah",
+      "path": "gemini/benda/339 Waterpark/waterpark_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.843022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_tikar_anyaman.md",
+      "title": "Air Bah dan Serat Nabati",
+      "path": "gemini/benda/339 Waterpark/waterpark_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.844504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_tiket_konser.md",
+      "title": "Kegaduhan Basah Demi Nada Sumbang",
+      "path": "gemini/benda/339 Waterpark/waterpark_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.844504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_timbangan_badan.md",
+      "title": "Angka Basah dan Bobot Eksistensial di Kolam Renang",
+      "path": "gemini/benda/339 Waterpark/waterpark_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.845685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tirai_jendela.md",
+      "title": "Frekuensi Fatal di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.845685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tisu_toilet.md",
+      "title": "Misteri Serat Sanitasi AquaBlunder",
+      "path": "gemini/benda/339 Waterpark/waterpark_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.847015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_topi_timah.md",
+      "title": "Riak Logam di Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.847653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_tornado.md",
+      "title": "Perihal Kelembaban yang Tidak Dijadwalkan",
+      "path": "gemini/benda/339 Waterpark/waterpark_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.848178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_travel_murah.md",
+      "title": "Perjalanan Lembab Paling Ekonomis",
+      "path": "gemini/benda/339 Waterpark/waterpark_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.848743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tupai.md",
+      "title": "Krisis Fauna Di Kolam Arus Deras",
+      "path": "gemini/benda/339 Waterpark/waterpark_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.849324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_tutup_botol.md",
+      "title": "Insiden Filtrasi Soda Kadaluarsa",
+      "path": "gemini/benda/339 Waterpark/waterpark_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.849324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_uang_mainan.md",
+      "title": "Monopoli Basah di Kolam Riang",
+      "path": "gemini/benda/339 Waterpark/waterpark_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.849324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_ukuran_spasi.md",
+      "title": "Air Mengalir Jarak Beraturan",
+      "path": "gemini/benda/339 Waterpark/waterpark_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.851037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_ulat_bulu.md",
+      "title": "Riwayat Hidup Seekor Ulat di Perosotan Turbo",
+      "path": "gemini/benda/339 Waterpark/waterpark_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.851574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_video_VHS.md",
+      "title": "Riwayat Licin Seluncuran Legendaris",
+      "path": "gemini/benda/339 Waterpark/waterpark_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.852088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "waterpark_visual_novel.md",
+      "title": "Petualangan Basah Kuyup di Jalur Pilihan Ganda",
+      "path": "gemini/benda/339 Waterpark/waterpark_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.852666+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_voucher_belanja.md",
+      "title": "Kupon Perenang yang Mencurigakan",
+      "path": "gemini/benda/339 Waterpark/waterpark_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.853195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_wahana_rumah_hantu.md",
+      "title": "Paradoks Pelampung Ungu",
+      "path": "gemini/benda/339 Waterpark/waterpark_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.853710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "waterpark_wajan_penggorengan.md",
+      "title": "Misteri Licin di Kolam Lendir Naga",
+      "path": "gemini/benda/339 Waterpark/waterpark_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.853710+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "waterpark_zat_besi.md",
+      "title": "Gelombang Gravitasi Kolam Ombak",
+      "path": "gemini/benda/339 Waterpark/waterpark_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:09.854820+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 391,
+  "readingTimeMinutes": 2016,
+  "totalFileCount": 391,
+  "totalReadingTimeMinutes": 2016,
+  "lastUpdated": "2025-05-09T03:37:29.504250+00:00"
+}

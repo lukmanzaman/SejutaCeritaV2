@@ -1,0 +1,3029 @@
+{
+  "name": "286 Aspirin",
+  "path": "gemini/benda/286 Aspirin",
+  "files": [
+    {
+      "name": "aspirin_DLC_(Downloadable_Content).md",
+      "title": "Sakit Kepala yang Bisa Diunduh",
+      "path": "gemini/benda/286 Aspirin/aspirin_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.991036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_GPU_terbaru.md",
+      "title": "Kekuatan Pusing Tujuh Keliling",
+      "path": "gemini/benda/286 Aspirin/aspirin_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.991036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_Highlighter_warna-warni.md",
+      "title": "Migrain Berkilauan di Departemen Arsip",
+      "path": "gemini/benda/286 Aspirin/aspirin_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.992386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_Mesin_Babbage.md",
+      "title": "Mesin Penghilang Pusing Kepala Nomor Tujuh",
+      "path": "gemini/benda/286 Aspirin/aspirin_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.992386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_abakus_sempoa.md",
+      "title": "Departemen Pil Penenang Kepala Berbasis Sempoa",
+      "path": "gemini/benda/286 Aspirin/aspirin_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.992386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_abominable_snowman.md",
+      "title": "Sakit Kepala di Atap Dunia",
+      "path": "gemini/benda/286 Aspirin/aspirin_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.993886+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_acara_17_agustusan.md",
+      "title": "Kepanikan Farmasi Merah Putih",
+      "path": "gemini/benda/286 Aspirin/aspirin_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.993886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_acara_sains_populer_di_tv.md",
+      "title": "Pil Sakti dan Kekacauan Kosmik Skala Studio",
+      "path": "gemini/benda/286 Aspirin/aspirin_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.994907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_acara_tv_jadul.md",
+      "title": "Misteri Migrain Kapten Kentang",
+      "path": "gemini/benda/286 Aspirin/aspirin_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.994907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_adonan_semen.md",
+      "title": "Sakit Kepala Struktural Yang Membandel",
+      "path": "gemini/benda/286 Aspirin/aspirin_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.995909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_agenda_kerja.md",
+      "title": "Operasi Pil Putih Kecil yang Menyebalkan",
+      "path": "gemini/benda/286 Aspirin/aspirin_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.995909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_air_kelapa.md",
+      "title": "Hidrasi Hektik Hari Rabu",
+      "path": "gemini/benda/286 Aspirin/aspirin_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.995909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_air_putih.md",
+      "title": "Kepala Berdenyut di Penghujung Hidrasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.997233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_alat_dapur.md",
+      "title": "Perang Saraf Di Meja Sarapan",
+      "path": "gemini/benda/286 Aspirin/aspirin_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.997233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_alat_kantor.md",
+      "title": "Pusing Tujuh Keliling Stapler",
+      "path": "gemini/benda/286 Aspirin/aspirin_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.998496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_alat_medis.md",
+      "title": "Sakit Kepala Tingkat Protokol Tujuh",
+      "path": "gemini/benda/286 Aspirin/aspirin_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.998496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_alat_olahraga.md",
+      "title": "Senam Aerobik Mengatasi Gravitasi Pikiran",
+      "path": "gemini/benda/286 Aspirin/aspirin_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.999896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_alat_pel.md",
+      "title": "Operasi Penghilang Pening Kepala Tujuh Keliling",
+      "path": "gemini/benda/286 Aspirin/aspirin_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.999896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_alat_pembuka_botol.md",
+      "title": "Perang Dingin Melawan Farmasi Berkepala Lima",
+      "path": "gemini/benda/286 Aspirin/aspirin_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.000914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_alat_rumah_tangga.md",
+      "title": "Kapsul Kedamaian dan Konspirasi Pemanggang Roti",
+      "path": "gemini/benda/286 Aspirin/aspirin_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.000914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_aliran_minimalis.md",
+      "title": "Pil Putih Kecil Penghapus Kekacauan Benda",
+      "path": "gemini/benda/286 Aspirin/aspirin_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.000914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_amuba.md",
+      "title": "Reaksi Berbuih Pemikir Bersel Satu",
+      "path": "gemini/benda/286 Aspirin/aspirin_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.002388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_anak_magang.md",
+      "title": "Insiden Farmasi yang Mengharukan Hati Nurani",
+      "path": "gemini/benda/286 Aspirin/aspirin_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.002388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_angin_sepoi-sepoi.md",
+      "title": "Farmakologi Angin dan Sakit Kepala Birokratis",
+      "path": "gemini/benda/286 Aspirin/aspirin_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.003388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_angka_keberuntungan.md",
+      "title": "Sakit Kepala Membawa Angka Hoki",
+      "path": "gemini/benda/286 Aspirin/aspirin_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.003388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_angka_sial.md",
+      "title": "Konspirasi Tujuh Belas Tablet Biru",
+      "path": "gemini/benda/286 Aspirin/aspirin_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.004507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_animatronik.md",
+      "title": "Kepala Berdenyut dan Beruang Berfilsafat",
+      "path": "gemini/benda/286 Aspirin/aspirin_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.004507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_antrian_panjang.md",
+      "title": "Pil Penghilang Pusing dan Penderitaan Menunggu Giliran",
+      "path": "gemini/benda/286 Aspirin/aspirin_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.004507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_api_unggun.md",
+      "title": "Konspirasi Kaplet di Lingkaran Cahaya",
+      "path": "gemini/benda/286 Aspirin/aspirin_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.005828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_apokalips_zombie.md",
+      "title": "Sakit Kepala Terakhir Umat Manusia",
+      "path": "gemini/benda/286 Aspirin/aspirin_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.005828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_aromaterapi.md",
+      "title": "Konspirasi Aroma dan Pil Penghilang Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.006830+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_asap_tebal.md",
+      "title": "Misteri Asap Ikan Asin dan Sakit Kepala Kantor",
+      "path": "gemini/benda/286 Aspirin/aspirin_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.006830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_asinan_acar.md",
+      "title": "Reaksi Tak Terduga di Persimpangan Fermentasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.006830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_atap_genteng.md",
+      "title": "Konspirasi Farmasi Di Lereng Keramik",
+      "path": "gemini/benda/286 Aspirin/aspirin_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.008203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_babi_hutan.md",
+      "title": "Sakit Kepala yang Membawa Petaka dan Babi",
+      "path": "gemini/benda/286 Aspirin/aspirin_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.008203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_baca_pidato.md",
+      "title": "Dampak Disorientasi Dosis Dobel",
+      "path": "gemini/benda/286 Aspirin/aspirin_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.009251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bahasa_buatan.md",
+      "title": "Pil Penyembuh Sakit Kepala Buatan Linguistik",
+      "path": "gemini/benda/286 Aspirin/aspirin_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.009251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_bahasa_hewan.md",
+      "title": "Frekuensi Fauna Farmasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.010254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_bahasa_non-verbal.md",
+      "title": "Pil Putih Kecil dan Misteri Kedutan Alis",
+      "path": "gemini/benda/286 Aspirin/aspirin_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.010254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_baking_soda.md",
+      "title": "Reaksi Berantai Resep Rumahan",
+      "path": "gemini/benda/286 Aspirin/aspirin_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.011254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_balai_kota.md",
+      "title": "Pil Penawar Pening Paling Pelik",
+      "path": "gemini/benda/286 Aspirin/aspirin_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.011254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_balapan_karung.md",
+      "title": "Regulasi Lompatan Kepala Berputar",
+      "path": "gemini/benda/286 Aspirin/aspirin_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.012285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_balon_udara_mainan.md",
+      "title": "Sakit Kepala Tingkat Birokrasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.012285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bambu.md",
+      "title": "Sakit Kepala yang Tumbuh di Hutan",
+      "path": "gemini/benda/286 Aspirin/aspirin_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.012285+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "aspirin_banana_split.md",
+      "title": "Terapi Sendok Es Krim Melawan Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.013658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bandara.md",
+      "title": "Resep Dokter Untuk Ketinggian Nol",
+      "path": "gemini/benda/286 Aspirin/aspirin_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.013658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_bangku_sekolah.md",
+      "title": "Persamaan Bangku Nomor Tujuh Belas",
+      "path": "gemini/benda/286 Aspirin/aspirin_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.014662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_bantal_leher.md",
+      "title": "Audit Kenyamanan Atau Kiamat Kecil di Meja Nomor Empat",
+      "path": "gemini/benda/286 Aspirin/aspirin_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.014662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_barang_KW_imitasi.md",
+      "title": "Farmakologi Fiktif dan Falsafah Fotokopian",
+      "path": "gemini/benda/286 Aspirin/aspirin_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.015777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_barang_dari_kayu.md",
+      "title": "Pil Pusing Kayu Bingung",
+      "path": "gemini/benda/286 Aspirin/aspirin_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.015777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_barang_sekali_pakai.md",
+      "title": "Misteri Blister Kosong",
+      "path": "gemini/benda/286 Aspirin/aspirin_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.016899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_baterai.md",
+      "title": "Pusing Tujuh Keliling Demi Voltase Tiga A",
+      "path": "gemini/benda/286 Aspirin/aspirin_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.016899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_batu_permata.md",
+      "title": "Pusing Tujuh Keliling Mencari Validasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.018312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_batu_sungai.md",
+      "title": "Pil Putih Sungai Licin",
+      "path": "gemini/benda/286 Aspirin/aspirin_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.018312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_belajar_sistem_flashcard.md",
+      "title": "Pencerahan Pil Putih Kecil",
+      "path": "gemini/benda/286 Aspirin/aspirin_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.019312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bengkel_servis_perbaikan.md",
+      "title": "Solusi Pereda Nyut-Nyutan Mekanis",
+      "path": "gemini/benda/286 Aspirin/aspirin_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.019312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_benih.md",
+      "title": "Sakit Kepala yang Berkecambah",
+      "path": "gemini/benda/286 Aspirin/aspirin_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.019312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_berburu.md",
+      "title": "Pil Pusing Pemburu Kelinci",
+      "path": "gemini/benda/286 Aspirin/aspirin_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.020801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_beton.md",
+      "title": "Pusing Tujuh Keliling Fondasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.020801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bilangan_tak_berhingga.md",
+      "title": "Pil Penyebab Pusing Tujuh Keliling",
+      "path": "gemini/benda/286 Aspirin/aspirin_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.020801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bintang_laut.md",
+      "title": "Farmakologi Lima Lengan",
+      "path": "gemini/benda/286 Aspirin/aspirin_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.022220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bis_kota.md",
+      "title": "Pil Pusing Jalur Patas",
+      "path": "gemini/benda/286 Aspirin/aspirin_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.022220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_blender_dapur.md",
+      "title": "Konspirasi Krusial di Dapur Barnaby",
+      "path": "gemini/benda/286 Aspirin/aspirin_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.023222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bola_kristal.md",
+      "title": "Resepsi Sakit Kepala dan Ramalan Bebek",
+      "path": "gemini/benda/286 Aspirin/aspirin_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.023222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bonsai.md",
+      "title": "Pohon Kecil Penyebab Sakit Kepala Nasional",
+      "path": "gemini/benda/286 Aspirin/aspirin_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.023222+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_botol_susu_bayi.md",
+      "title": "Kegelisahan Farmasi Tingkat Lanjut",
+      "path": "gemini/benda/286 Aspirin/aspirin_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.024581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_branding_produk.md",
+      "title": "Pil Ajaib Pencuci Pikiran Ringan",
+      "path": "gemini/benda/286 Aspirin/aspirin_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.024581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_brownies_coklat.md",
+      "title": "Dilema Pencernaan Pesta Kebun",
+      "path": "gemini/benda/286 Aspirin/aspirin_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.025623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_buah_apukat.md",
+      "title": "Pil Peninggalan Perusahaan Farmasi Penuh Teka Teki",
+      "path": "gemini/benda/286 Aspirin/aspirin_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.025623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_bubur_(konteks__makanan).md",
+      "title": "Kepala Pening dan Semangkuk Kemungkinan",
+      "path": "gemini/benda/286 Aspirin/aspirin_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.026762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_buket_bunga.md",
+      "title": "Operasi Penjinakan Krisan",
+      "path": "gemini/benda/286 Aspirin/aspirin_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.026762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_buku_bergambar.md",
+      "title": "Manual Ilustrasi Pengobatan Pusing Tujuh Keliling",
+      "path": "gemini/benda/286 Aspirin/aspirin_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.027762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_buku_mewarnai.md",
+      "title": "Kronik Kertas dan Analgesik yang Meresahkan",
+      "path": "gemini/benda/286 Aspirin/aspirin_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.027762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_buku_pelajaran_bahasa_inggris.md",
+      "title": "Pil Pahit Tata Bahasa",
+      "path": "gemini/benda/286 Aspirin/aspirin_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.028811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_buku_teka-teki_silang.md",
+      "title": "Sakit Kepala Tujuh Huruf Mundur Maju",
+      "path": "gemini/benda/286 Aspirin/aspirin_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.028811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_buku_tulis.md",
+      "title": "Pil Pusing dan Prosa Pembantu",
+      "path": "gemini/benda/286 Aspirin/aspirin_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.028811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_bunga_matahari.md",
+      "title": "Hari Ketika Kelopak Kuning Mengambil Alih",
+      "path": "gemini/benda/286 Aspirin/aspirin_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.030260+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_bungkus_dari_daun_pisang.md",
+      "title": "Analgesik Aroma Tropis",
+      "path": "gemini/benda/286 Aspirin/aspirin_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.030260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_burung_dodo.md",
+      "title": "Pil Penenang Burung Legendaris",
+      "path": "gemini/benda/286 Aspirin/aspirin_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.031729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_cacing_tanah.md",
+      "title": "Revolusi di Tumpukan Kompos",
+      "path": "gemini/benda/286 Aspirin/aspirin_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.032443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_cahaya_bulan.md",
+      "title": "Sakit Kepala Seribu Satuan Standar Internasional",
+      "path": "gemini/benda/286 Aspirin/aspirin_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.032443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_capybara.md",
+      "title": "Mamalia Paling Tenang dan Sakit Kepala Paling Keras",
+      "path": "gemini/benda/286 Aspirin/aspirin_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.033475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_cara_baru_pengawetan_makanan.md",
+      "title": "Sakit Kepala Abadi Roti Tawar",
+      "path": "gemini/benda/286 Aspirin/aspirin_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.034036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_cat_air.md",
+      "title": "Kepusingan Artistik Berbahan Dasar Analgesik",
+      "path": "gemini/benda/286 Aspirin/aspirin_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.034036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_caviar.md",
+      "title": "Kepala Berdenyut Telur Ikan",
+      "path": "gemini/benda/286 Aspirin/aspirin_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.035274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_cawan_mangkok.md",
+      "title": "Konspirasi Mangkuk Porselen",
+      "path": "gemini/benda/286 Aspirin/aspirin_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.035274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_celengan.md",
+      "title": "Farmasi Finansial Kepala Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.036278+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_cengkeh.md",
+      "title": "Kepala Berdenyut dan Konspirasi Bumbu Dapur",
+      "path": "gemini/benda/286 Aspirin/aspirin_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.036664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_centaur.md",
+      "title": "Kepala Kuda Berdenyut Empat Kaki",
+      "path": "gemini/benda/286 Aspirin/aspirin_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.036664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_cerita_versi_revisionis.md",
+      "title": "Pil Kecil Penyebab Kekacauan Sejarah",
+      "path": "gemini/benda/286 Aspirin/aspirin_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.037666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_challenge_yg_viral.md",
+      "title": "Konspirasi Tablet Putih Kecil",
+      "path": "gemini/benda/286 Aspirin/aspirin_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.038047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_cheat_game.md",
+      "title": "Tiga Tablet Menuju Keahlian Melipat",
+      "path": "gemini/benda/286 Aspirin/aspirin_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.038047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_cosplay.md",
+      "title": "Ksatria Penghilang Nyeri Kepala dari Departemen Akunting",
+      "path": "gemini/benda/286 Aspirin/aspirin_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.039049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_cryptozoology.md",
+      "title": "Perburuan Hewan Pusing Kepala Nasional",
+      "path": "gemini/benda/286 Aspirin/aspirin_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.039049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_cumi-cumi.md",
+      "title": "Pil Pusing Kepala Gurita",
+      "path": "gemini/benda/286 Aspirin/aspirin_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.039049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_dadu.md",
+      "title": "Pil Pening Penentu Peruntungan",
+      "path": "gemini/benda/286 Aspirin/aspirin_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.040761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_daerah_kutub.md",
+      "title": "Pil Putih Dingin Kepala Beku",
+      "path": "gemini/benda/286 Aspirin/aspirin_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.040761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Nutrisi Kecemasan Dalam Kemasan Praktis",
+      "path": "gemini/benda/286 Aspirin/aspirin_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.041763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Mikro Dosis Pelenyap Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.042548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_dasar_palung_mariana.md",
+      "title": "Tekanan Pikiran Bawah Laut",
+      "path": "gemini/benda/286 Aspirin/aspirin_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.042548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_daun_kering.md",
+      "title": "Kepala Pening di Trotoar Gugur",
+      "path": "gemini/benda/286 Aspirin/aspirin_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.043550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_debu.md",
+      "title": "Serbuk Sakit Kepala Abadi",
+      "path": "gemini/benda/286 Aspirin/aspirin_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.043550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_deja_vu.md",
+      "title": "Sakit Kepala yang Terasa Akrab",
+      "path": "gemini/benda/286 Aspirin/aspirin_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.043550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_dendeng.md",
+      "title": "Kepala Berdenyut Daging Kering",
+      "path": "gemini/benda/286 Aspirin/aspirin_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.044829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_di_atas_meja_makan.md",
+      "title": "Obat Peninggalan Rutinitas Pagi",
+      "path": "gemini/benda/286 Aspirin/aspirin_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.044829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_diet_keto.md",
+      "title": "Lemak Logika dan Lenyapnya Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.045833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_dispenser.md",
+      "title": "Kepala Pening dan Mesin Air Pencabut Nyawa",
+      "path": "gemini/benda/286 Aspirin/aspirin_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.047321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_dodecahedron.md",
+      "title": "Misteri Geometris Pereda Nyeri",
+      "path": "gemini/benda/286 Aspirin/aspirin_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.047321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_dramatic_entrance.md",
+      "title": "Sakit Kepala Skala Richter Tujuh Koma Delapan",
+      "path": "gemini/benda/286 Aspirin/aspirin_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.048333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_dramatic_exit.md",
+      "title": "Pil Pusing Penghilang Akal Sehat",
+      "path": "gemini/benda/286 Aspirin/aspirin_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.048333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Aspirin Dan Hamster Joget Digital",
+      "path": "gemini/benda/286 Aspirin/aspirin_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.049355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_efek_placebo.md",
+      "title": "Kepala Pening Berujung Penemuan Ajaib",
+      "path": "gemini/benda/286 Aspirin/aspirin_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.049355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_ekspresi_wajah.md",
+      "title": "Senyum Yang Dipaksakan Tablet",
+      "path": "gemini/benda/286 Aspirin/aspirin_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.050389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_emas_sepuhan.md",
+      "title": "Farmasi Filigree Fantastis",
+      "path": "gemini/benda/286 Aspirin/aspirin_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.050703+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_emoji_dan_atau_emoticon.md",
+      "title": "Hari yang Diwarnai Senyuman Sintetis",
+      "path": "gemini/benda/286 Aspirin/aspirin_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.051440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_ending_alternatif.md",
+      "title": "Tablet Putih Penentu Takdir",
+      "path": "gemini/benda/286 Aspirin/aspirin_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.051440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_flash_disk.md",
+      "title": "Konspirasi Sakit Kepala Berbasis Data",
+      "path": "gemini/benda/286 Aspirin/aspirin_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.052443+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_font_pairing.md",
+      "title": "Sakit Kepala Karena Huruf Miring",
+      "path": "gemini/benda/286 Aspirin/aspirin_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.052443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_food_court.md",
+      "title": "Kepala Berdenyut di Surga Soto",
+      "path": "gemini/benda/286 Aspirin/aspirin_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.052443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_foto_orang_penting_di_dinding.md",
+      "title": "Konspirasi Bingkai dan Kaplet",
+      "path": "gemini/benda/286 Aspirin/aspirin_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.053722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_fotokopi.md",
+      "title": "Sakit Kepala Duplikat Skala Industri",
+      "path": "gemini/benda/286 Aspirin/aspirin_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.053722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_gado-gado.md",
+      "title": "Panasea Kacang dan Sakit Kepala Tak Terduga",
+      "path": "gemini/benda/286 Aspirin/aspirin_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.054724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_game_RPG.md",
+      "title": "Pil Piksel Pening Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.055267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_game_bajakan.md",
+      "title": "Pil Penyembuh Piksel Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.055267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_game_open_world.md",
+      "title": "Pil Pahit Dunia Pixel",
+      "path": "gemini/benda/286 Aspirin/aspirin_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.056258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_ganggang.md",
+      "title": "Sakit Kepala Nasional dan Solusi Berlendir",
+      "path": "gemini/benda/286 Aspirin/aspirin_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.056258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_garansi.md",
+      "title": "Tablet Penyelaras Frekuensi Kaus Kaki Hilang",
+      "path": "gemini/benda/286 Aspirin/aspirin_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.056258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_gaya_dramatis.md",
+      "title": "Tablet Putih Penentu Nasib Seni",
+      "path": "gemini/benda/286 Aspirin/aspirin_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.057725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_gayung_air.md",
+      "title": "Pusing Tujuh Galaksi Tanpa Obat",
+      "path": "gemini/benda/286 Aspirin/aspirin_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.057725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_genangan.md",
+      "title": "Kopfschmerzen Di Air Keruh",
+      "path": "gemini/benda/286 Aspirin/aspirin_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.058617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_gorong-gorong_kota.md",
+      "title": "Riwayat Sakit Kepala Bawah Tanah",
+      "path": "gemini/benda/286 Aspirin/aspirin_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.058617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_grafika_komputer.md",
+      "title": "Piksel Pening Penghilang Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.059728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_green_energy.md",
+      "title": "Panel Surya Berperisa Jeruk Nipis",
+      "path": "gemini/benda/286 Aspirin/aspirin_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.059728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_gula_pasir.md",
+      "title": "Sakit Kepala Paling Manis Sepanjang Sejarah",
+      "path": "gemini/benda/286 Aspirin/aspirin_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.060991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_gulai_kambing.md",
+      "title": "Aspirin Dan Aroma Kambing Penakluk Dunia",
+      "path": "gemini/benda/286 Aspirin/aspirin_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.068044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_gurita.md",
+      "title": "Oktavianus dan Dilema Analgesik",
+      "path": "gemini/benda/286 Aspirin/aspirin_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.069050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_hadiah_promo.md",
+      "title": "Pil Pening Kepala Promo Paling Rumit",
+      "path": "gemini/benda/286 Aspirin/aspirin_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.070048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_halloween.md",
+      "title": "Tablet Penyembuh Jiwa Gentayangan",
+      "path": "gemini/benda/286 Aspirin/aspirin_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.070048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_handuk_mandi.md",
+      "title": "Petualangan Ajaib Pil Pusing dan Serat Penyerap",
+      "path": "gemini/benda/286 Aspirin/aspirin_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.079140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_happily_ever_after.md",
+      "title": "Menukar Pening Kepala Dengan Kepuasan Abadi",
+      "path": "gemini/benda/286 Aspirin/aspirin_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.080144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_hiasan_dinding.md",
+      "title": "Pil Peninggalan Paman Pilu",
+      "path": "gemini/benda/286 Aspirin/aspirin_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.081142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_higienitas.md",
+      "title": "Pil Penyucian Universal Grimbleton",
+      "path": "gemini/benda/286 Aspirin/aspirin_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.081142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_hitungan_1+1=2.md",
+      "title": "Pil Pening Pembelah Angka",
+      "path": "gemini/benda/286 Aspirin/aspirin_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.081142+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_idle_game.md",
+      "title": "Angka Naik Kepala Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.082555+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_igloo.md",
+      "title": "Terapi Termal Kepala Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.084007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_ikan_bandeng.md",
+      "title": "Kepala Pusing dan Sisik Berkilau",
+      "path": "gemini/benda/286 Aspirin/aspirin_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.085017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_ikan_kepala.md",
+      "title": "Pusing Pala Ikan Bukan Karena Aspirin",
+      "path": "gemini/benda/286 Aspirin/aspirin_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.085017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_ikan_sidat.md",
+      "title": "Kepala Berdenyut dan Lendir yang Meragukan",
+      "path": "gemini/benda/286 Aspirin/aspirin_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.085017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_ilalang_(alang-alang).md",
+      "title": "Masalah Serius Akibat Terlalu Nyaman",
+      "path": "gemini/benda/286 Aspirin/aspirin_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.086473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_info_genetik_DNA.md",
+      "title": "Pil Ajaib dan Kebingungan Silsilah",
+      "path": "gemini/benda/286 Aspirin/aspirin_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.086473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_interpretive_dance.md",
+      "title": "Pil Putih Penari Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.087729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pil Sakit Kepala Pengatur Ruang Saku",
+      "path": "gemini/benda/286 Aspirin/aspirin_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.087729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_irigasi.md",
+      "title": "Tablet Larut Pencetus Sengkarut",
+      "path": "gemini/benda/286 Aspirin/aspirin_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.088731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jadwal_mendadak.md",
+      "title": "Kepala Berputar Roda Berderit",
+      "path": "gemini/benda/286 Aspirin/aspirin_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.088731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jagung.md",
+      "title": "Sakit Kepala Berondong Aneh",
+      "path": "gemini/benda/286 Aspirin/aspirin_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.089731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_jahe.md",
+      "title": "Formula Ajaib Penghalau Sendawa Sengit",
+      "path": "gemini/benda/286 Aspirin/aspirin_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.089731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jajanan_pasar.md",
+      "title": "Pukulan Kepala Beraroma Gula Jawa",
+      "path": "gemini/benda/286 Aspirin/aspirin_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.090886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jaket.md",
+      "title": "Regulasi Remeh Temah dan Kancing Jaket yang Hilang",
+      "path": "gemini/benda/286 Aspirin/aspirin_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.090886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_jaket_hujan.md",
+      "title": "Farmakologi Tahan Air",
+      "path": "gemini/benda/286 Aspirin/aspirin_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.092291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jam_pasir.md",
+      "title": "Kepala Pusing dan Waktu yang Terus Mengalir",
+      "path": "gemini/benda/286 Aspirin/aspirin_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.092291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jam_saku.md",
+      "title": "Warisan Pukul Empat Lewat Tujuh Belas",
+      "path": "gemini/benda/286 Aspirin/aspirin_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.093351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jamur.md",
+      "title": "Tablet Putih Misterius dan Konspirasi Acar Timun",
+      "path": "gemini/benda/286 Aspirin/aspirin_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.093351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_jamur_truffle.md",
+      "title": "Sakit Kepala Beraroma Kekayaan",
+      "path": "gemini/benda/286 Aspirin/aspirin_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.094353+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_jaring_laba-laba.md",
+      "title": "Kepusingan Analgesik Barnaby",
+      "path": "gemini/benda/286 Aspirin/aspirin_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.094353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jaring_nelayan.md",
+      "title": "Pil Pusing Penangkap Ikan",
+      "path": "gemini/benda/286 Aspirin/aspirin_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.095492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jaringan_server.md",
+      "title": "Tablet Putih Kecil Pembawa Malapetaka",
+      "path": "gemini/benda/286 Aspirin/aspirin_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.095492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jembatan_gantung.md",
+      "title": "Khasiat Pil Putih di Atas Jurang Bergoyang",
+      "path": "gemini/benda/286 Aspirin/aspirin_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.096348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_jepit_rambut.md",
+      "title": "Pil Penghilang Pusing dan Penjepit Helai Pemberontak",
+      "path": "gemini/benda/286 Aspirin/aspirin_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.096348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jepitan_baju.md",
+      "title": "Revolusi Miniatur di Belakang Rumah",
+      "path": "gemini/benda/286 Aspirin/aspirin_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.097350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_jimat_keberuntungan.md",
+      "title": "Solusi Farmasi untuk Kemalangan Kronis",
+      "path": "gemini/benda/286 Aspirin/aspirin_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.097350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_jump_scare.md",
+      "title": "Pil Penakluk Pening Tingkat Perusahaan",
+      "path": "gemini/benda/286 Aspirin/aspirin_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.098185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_kaca_pembesar.md",
+      "title": "Misteri Remah-Remah Kosmik dan Sakit Kepala Universal",
+      "path": "gemini/benda/286 Aspirin/aspirin_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.098185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_kafein.md",
+      "title": "Pil Pusing Penghilang Produktivitas",
+      "path": "gemini/benda/286 Aspirin/aspirin_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.099515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_kain_lap.md",
+      "title": "Prosedur Standar Pengelolaan Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.100519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_kain_sutra.md",
+      "title": "Sutra Pembelah Tempurung Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.101053+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_kaldu.md",
+      "title": "Hiruk Pikuk Analgesik dan Sup Encernya",
+      "path": "gemini/benda/286 Aspirin/aspirin_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.101053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kalender_meja.md",
+      "title": "Pil Penghilang Hari",
+      "path": "gemini/benda/286 Aspirin/aspirin_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.102056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_kalkun.md",
+      "title": "Konspirasi Unggas Berkepala Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.102056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kamera_film.md",
+      "title": "Sakit Kepala Sebelum Kejadian",
+      "path": "gemini/benda/286 Aspirin/aspirin_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.102843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kamera_pinhole.md",
+      "title": "Sakit Kepala Butuh Bukti Visual",
+      "path": "gemini/benda/286 Aspirin/aspirin_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.102843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_kamera_polaroid.md",
+      "title": "Rekaman Seketika Sakit Kepala Purba",
+      "path": "gemini/benda/286 Aspirin/aspirin_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.103845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kaos_sablon.md",
+      "title": "Sakit Kepala Tapir Ukulele",
+      "path": "gemini/benda/286 Aspirin/aspirin_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.103845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kapak_batu.md",
+      "title": "Pil Penghilang Peninggalan Prasejarah",
+      "path": "gemini/benda/286 Aspirin/aspirin_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.103845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kapsul_obat.md",
+      "title": "Pil Peninggalan Paman Parno",
+      "path": "gemini/benda/286 Aspirin/aspirin_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.105125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kapur.md",
+      "title": "Inspeksi Mendadak Serbuk Putih",
+      "path": "gemini/benda/286 Aspirin/aspirin_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.105125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kapur_barus_(camphor).md",
+      "title": "Dilema Kaus Kaki dan Konspirasi Kamper",
+      "path": "gemini/benda/286 Aspirin/aspirin_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.106128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_karaoke.md",
+      "title": "Sakit Kepala Setelah Nada Sumbang",
+      "path": "gemini/benda/286 Aspirin/aspirin_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.106128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_karat_logam.md",
+      "title": "Pil Pening Penghambat Pengkaratan",
+      "path": "gemini/benda/286 Aspirin/aspirin_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.107256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_karnaval.md",
+      "title": "Pusing Tujuh Keliling di Komidi Berputar",
+      "path": "gemini/benda/286 Aspirin/aspirin_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.107256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_karung_goni.md",
+      "title": "Perihal Tekstil Kasar dan Nyeri Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.108259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kastil_kuno.md",
+      "title": "Resep Kuno Penghilang Pusing Para Baron",
+      "path": "gemini/benda/286 Aspirin/aspirin_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.108259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kata-kata_motivasi.md",
+      "title": "Pil Pendorong Ambisi Merpati",
+      "path": "gemini/benda/286 Aspirin/aspirin_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.109276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kayu_bakar.md",
+      "title": "Dentuman Kepala di Hutan Pinus Berbisik",
+      "path": "gemini/benda/286 Aspirin/aspirin_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.109276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_keamanan_siber.md",
+      "title": "Pil Penghalau Piksel Peretas",
+      "path": "gemini/benda/286 Aspirin/aspirin_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.110278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kecap_manis.md",
+      "title": "Reaksi Berantai di Rak Bumbu",
+      "path": "gemini/benda/286 Aspirin/aspirin_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.110751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kecepatan_download.md",
+      "title": "Kecepatan Unduh Sebiji Pil Pereda Nyeri",
+      "path": "gemini/benda/286 Aspirin/aspirin_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.110751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kedelai.md",
+      "title": "Sakit Kepala Universal Berbahan Dasar Tahu",
+      "path": "gemini/benda/286 Aspirin/aspirin_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.111753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_kelinci.md",
+      "title": "Kepala Pening di Kandang Pil",
+      "path": "gemini/benda/286 Aspirin/aspirin_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.111753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kemenyan.md",
+      "title": "Aspirin Kemenyan Membawa Berkah Birokrasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.112753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_kenaikan_pangkat.md",
+      "title": "Pil Penentu Nasib Birokrat Malah Bersuara Klakson",
+      "path": "gemini/benda/286 Aspirin/aspirin_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.112753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_kepadatan_penduduk.md",
+      "title": "Sakit Kepala Sepadat Kota Ini",
+      "path": "gemini/benda/286 Aspirin/aspirin_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.113864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kepunahan_dinosaurus.md",
+      "title": "Obat Sakit Kepala Raksasa Purba",
+      "path": "gemini/benda/286 Aspirin/aspirin_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.113864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_keramba_ikan.md",
+      "title": "Pusing Kepala Ikan Patin",
+      "path": "gemini/benda/286 Aspirin/aspirin_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.114770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_keramik_antik.md",
+      "title": "Sakit Kepala Seramik Tingkat Tinggi",
+      "path": "gemini/benda/286 Aspirin/aspirin_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.115310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_keran_air.md",
+      "title": "Tablet Ajaib dan Pipa Pemberontak",
+      "path": "gemini/benda/286 Aspirin/aspirin_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.115310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kerang_mutiara.md",
+      "title": "Odissey Pusing Tujuh Keliling",
+      "path": "gemini/benda/286 Aspirin/aspirin_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.116313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_kerja_part_time.md",
+      "title": "Pil Penyembuh Kebosanan Universal",
+      "path": "gemini/benda/286 Aspirin/aspirin_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.116745+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_kertas_kado.md",
+      "title": "Sakit Kepala Birokrasi Mematikan",
+      "path": "gemini/benda/286 Aspirin/aspirin_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.116745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kertas_karbon.md",
+      "title": "Pil Putih dan Salinan Gelap",
+      "path": "gemini/benda/286 Aspirin/aspirin_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.117770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_keyboard_komputer.md",
+      "title": "Pil Pencerah dan Papan Ketik Pemberontak",
+      "path": "gemini/benda/286 Aspirin/aspirin_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.117770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_kincir_angin.md",
+      "title": "Pusing Tujuh Baling Baling",
+      "path": "gemini/benda/286 Aspirin/aspirin_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.117770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kloning_makhluk.md",
+      "title": "Tablet Putih Ajaib Pengganda Kehidupan",
+      "path": "gemini/benda/286 Aspirin/aspirin_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.118796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kolam_hias.md",
+      "title": "Saga Kolam Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.118796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kolong_tempat_tidur.md",
+      "title": "Misteri Sakit Kepala dan Ekspedisi Alas Kasur",
+      "path": "gemini/benda/286 Aspirin/aspirin_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.119828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_komik_jepang_(manga).md",
+      "title": "Analgesik Aksara Negeri Sakura",
+      "path": "gemini/benda/286 Aspirin/aspirin_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.119828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kompor.md",
+      "title": "Manual Pengguna Sakit Kepala Kronis",
+      "path": "gemini/benda/286 Aspirin/aspirin_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.120852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_koper.md",
+      "title": "Perihal Sakit Kepala dan Bagasi Bawaan",
+      "path": "gemini/benda/286 Aspirin/aspirin_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.120852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kota_obat.md",
+      "title": "Kapsul Kosmik Kesejahteraan Kota Medika",
+      "path": "gemini/benda/286 Aspirin/aspirin_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.121894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kota_pintar_(smart_city).md",
+      "title": "Neo Sentosa Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.122954+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_kotak_kardus.md",
+      "title": "Konspirasi Kemasan Pipih Penghilang Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.122954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kotak_pensil.md",
+      "title": "Sakit Kepala Kosmis Yang Bersalah",
+      "path": "gemini/benda/286 Aspirin/aspirin_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.122954+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_kristal_salju.md",
+      "title": "Resep Rahasia Gunung Menggigil",
+      "path": "gemini/benda/286 Aspirin/aspirin_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.123986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kuburan_kapal.md",
+      "title": "Sakit Kepala di Lautan Besi Tua",
+      "path": "gemini/benda/286 Aspirin/aspirin_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.125403+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_kubus_rubik.md",
+      "title": "Sakit Kepala Berpola",
+      "path": "gemini/benda/286 Aspirin/aspirin_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.125403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kuda_nil.md",
+      "title": "Sakit Kepala Skala Hippopotamus",
+      "path": "gemini/benda/286 Aspirin/aspirin_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.126417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kue_macaron.md",
+      "title": "Konspirasi Manis Penghilang Nyeri",
+      "path": "gemini/benda/286 Aspirin/aspirin_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.126417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_kue_mochi.md",
+      "title": "Dilema Digestif Tingkat Lanjut",
+      "path": "gemini/benda/286 Aspirin/aspirin_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.127440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kunci_inggris.md",
+      "title": "Manual Darurat Untuk Kepala Berdenyut dan Pipa Meratap",
+      "path": "gemini/benda/286 Aspirin/aspirin_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.127440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kupon_diskon.md",
+      "title": "Sakit Kepala Resmi Pemerintah",
+      "path": "gemini/benda/286 Aspirin/aspirin_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.127440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kupu-kupu.md",
+      "title": "Sakit Kepala Kupu-Kupu Sang Birokrat",
+      "path": "gemini/benda/286 Aspirin/aspirin_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.128474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_kursi_beroda.md",
+      "title": "Sakit Kepala yang Menggelinding",
+      "path": "gemini/benda/286 Aspirin/aspirin_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.128474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_kursi_goyang.md",
+      "title": "Goyangan Penghilang Pusing Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.129501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_label_harga.md",
+      "title": "Prosedur Standar Operasional Pusing Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.129501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_labirin.md",
+      "title": "Satu Tablet Sejuta Tikungan",
+      "path": "gemini/benda/286 Aspirin/aspirin_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.130527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_lada_hitam.md",
+      "title": "Konspirasi Butiran Kecil Penghilang Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.130527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_lagu_anak-anak.md",
+      "title": "Simfoni Sakit Kepala di Kelurahan Mekar Jaya",
+      "path": "gemini/benda/286 Aspirin/aspirin_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.131555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_lagu_jadul.md",
+      "title": "Simfoni Salisilat yang Menyebalkan",
+      "path": "gemini/benda/286 Aspirin/aspirin_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.131555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_lagu_pengantar_tidur.md",
+      "title": "Sonata Pil Putih Pengusir Gundah",
+      "path": "gemini/benda/286 Aspirin/aspirin_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.131555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_lampion.md",
+      "title": "Manifesto Cahaya Berbasis Analgesik",
+      "path": "gemini/benda/286 Aspirin/aspirin_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.132921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_lampu_petromax.md",
+      "title": "Kepala Berdenyut di Bawah Cahaya Karbit",
+      "path": "gemini/benda/286 Aspirin/aspirin_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.132921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_lampu_sorot.md",
+      "title": "Kepala Berdenyut di Bawah Cahaya Panggung",
+      "path": "gemini/benda/286 Aspirin/aspirin_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.133923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_lampu_tidur.md",
+      "title": "Saga Sakit Kepala Paling Tidak Penting",
+      "path": "gemini/benda/286 Aspirin/aspirin_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.133923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_latihan_kebugaran.md",
+      "title": "Pil Pemicu Semangat Perut Buncit",
+      "path": "gemini/benda/286 Aspirin/aspirin_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.133923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_layang-layang.md",
+      "title": "Konspirasi Asetosal di Ketinggian Seratus Meter",
+      "path": "gemini/benda/286 Aspirin/aspirin_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.135221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_layout_dark_mode.md",
+      "title": "Misteri Sakit Kepala Piksel Gelap",
+      "path": "gemini/benda/286 Aspirin/aspirin_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.135221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_lemak_nabati.md",
+      "title": "Pil Putih Penghilang Derita Lemak",
+      "path": "gemini/benda/286 Aspirin/aspirin_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.136224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_lemari_laci.md",
+      "title": "Babad Pencarian Analgesik Kabinet Antiklimaks",
+      "path": "gemini/benda/286 Aspirin/aspirin_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.136224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_lilin_ulang_tahun.md",
+      "title": "Insiden Lilin dan Pil Sakit Kepala Kota Tetangga",
+      "path": "gemini/benda/286 Aspirin/aspirin_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.136224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_loket.md",
+      "title": "Sakit Kepala Abad Ini dan Antrean Seribu Tahun",
+      "path": "gemini/benda/286 Aspirin/aspirin_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.137601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_mahkota.md",
+      "title": "Mahkota Sakit Kepala Nasional",
+      "path": "gemini/benda/286 Aspirin/aspirin_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.137601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_main_hujan.md",
+      "title": "Siklus Hidrologi dan Pil Putih Kecil yang Merepotkan",
+      "path": "gemini/benda/286 Aspirin/aspirin_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.138601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_majalah_fesyen.md",
+      "title": "Sakit Kepala Menjadi Gaya Busana",
+      "path": "gemini/benda/286 Aspirin/aspirin_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.138601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_makanan_beku.md",
+      "title": "Tablet Ajaib dan Misteri Lasagna Dingin",
+      "path": "gemini/benda/286 Aspirin/aspirin_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.139639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_makanan_impor.md",
+      "title": "Puyeng Impor Kualitas Ekspor",
+      "path": "gemini/benda/286 Aspirin/aspirin_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.139639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_makanan_manis.md",
+      "title": "Ramalan Lima Meter dan Perkara Gula",
+      "path": "gemini/benda/286 Aspirin/aspirin_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.139639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_makanan_mentah.md",
+      "title": "Menara Sayuran Mentah dan Aspirin Pengaman",
+      "path": "gemini/benda/286 Aspirin/aspirin_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.141131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_manisan.md",
+      "title": "Pil Pahit Gula Manis",
+      "path": "gemini/benda/286 Aspirin/aspirin_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.141131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_map_folder.md",
+      "title": "Laporan Kehilangan Kewarasan Nomor Tujuh",
+      "path": "gemini/benda/286 Aspirin/aspirin_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.142134+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_marmer.md",
+      "title": "Sakit Kepala Batu yang Berdenting",
+      "path": "gemini/benda/286 Aspirin/aspirin_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.142651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_masker_wajah.md",
+      "title": "Pil Putih Penyelamat Wajah",
+      "path": "gemini/benda/286 Aspirin/aspirin_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.142651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_medali.md",
+      "title": "Riwayat Sakit Kepala Sang Juara",
+      "path": "gemini/benda/286 Aspirin/aspirin_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.143653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_meja_bundar_ksatria.md",
+      "title": "Pil Penakluk Naga Migrain",
+      "path": "gemini/benda/286 Aspirin/aspirin_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.143653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_menanam_padi.md",
+      "title": "Padi Sakit Kepala Nasional",
+      "path": "gemini/benda/286 Aspirin/aspirin_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.144653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_mengukus_(steaming).md",
+      "title": "Kepala Berasap dan Harapan Pudar",
+      "path": "gemini/benda/286 Aspirin/aspirin_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.144653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_mentega.md",
+      "title": "Dilema Asam Asetilsalisilat dan Produk Sampingan Sapi",
+      "path": "gemini/benda/286 Aspirin/aspirin_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.145703+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_mesin_jet.md",
+      "title": "Sakit Kepala Tingkat Turbin",
+      "path": "gemini/benda/286 Aspirin/aspirin_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.145703+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_mesin_tik.md",
+      "title": "Kepala Berdenyut Aksara Berderit",
+      "path": "gemini/benda/286 Aspirin/aspirin_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.146608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_mesin_uap.md",
+      "title": "Manual Mesin Pereda Pening Bertenaga Kepulan",
+      "path": "gemini/benda/286 Aspirin/aspirin_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.146608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_metode_modern_pesugihan_instan.md",
+      "title": "Pil Pencerah Dompet Digital",
+      "path": "gemini/benda/286 Aspirin/aspirin_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.147610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_mikrotransaksi.md",
+      "title": "Sakit Kepala Berbayar Bulanan",
+      "path": "gemini/benda/286 Aspirin/aspirin_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.147610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_minotaur.md",
+      "title": "Riwayat Migrain di Lorong Tujuh Belas",
+      "path": "gemini/benda/286 Aspirin/aspirin_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.148551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_minuman_kaleng.md",
+      "title": "Saga Pil Pening Kepala dan Soda Aneh",
+      "path": "gemini/benda/286 Aspirin/aspirin_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.148551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_minyak_goreng.md",
+      "title": "Konspirasi Minyak Jernih",
+      "path": "gemini/benda/286 Aspirin/aspirin_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.148551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_monopoli.md",
+      "title": "Bidak Timah Pembawa Petaka",
+      "path": "gemini/benda/286 Aspirin/aspirin_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.149707+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_monumen.md",
+      "title": "Bongkahan Granit Yang Haus Obat Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.149707+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_museum.md",
+      "title": "Pil Pusing di Pameran Pudar",
+      "path": "gemini/benda/286 Aspirin/aspirin_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.150872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Migrain Skala Reptilia",
+      "path": "gemini/benda/286 Aspirin/aspirin_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.150872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_nail_art.md",
+      "title": "Sakit Kepala di Sepuluh Jari",
+      "path": "gemini/benda/286 Aspirin/aspirin_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.151875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_nama_produk.md",
+      "title": "Saga Pil Pusing Tujuh Keliling",
+      "path": "gemini/benda/286 Aspirin/aspirin_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.151875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_neanderthal.md",
+      "title": "Pil Pahit Peradaban Purba",
+      "path": "gemini/benda/286 Aspirin/aspirin_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.151875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_nonton_maraton_(binge_watching).md",
+      "title": "Saga Pusing Tujuh Keliling Layar Kaca",
+      "path": "gemini/benda/286 Aspirin/aspirin_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.153428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_oksigen.md",
+      "title": "Pil Pusing dan Udara Tipis",
+      "path": "gemini/benda/286 Aspirin/aspirin_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.153428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_oli_mesin.md",
+      "title": "Sakit Kepala Mesin Pembakaran Dalam",
+      "path": "gemini/benda/286 Aspirin/aspirin_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.154430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_oven_(utk_makanan).md",
+      "title": "Resep Rahasia Penghilang Pening Kepala Panggang",
+      "path": "gemini/benda/286 Aspirin/aspirin_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.155435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pabrik.md",
+      "title": "Manual Operasional Sakit Kepala Nasional",
+      "path": "gemini/benda/286 Aspirin/aspirin_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.155435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pameran_budaya.md",
+      "title": "Kepala Pusing di Pesta Adat",
+      "path": "gemini/benda/286 Aspirin/aspirin_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.156442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_panci_presto.md",
+      "title": "Aspirin Untuk Tekanan Tinggi",
+      "path": "gemini/benda/286 Aspirin/aspirin_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.157180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_pandangan_alternatif.md",
+      "title": "Tablet Putih Pemutar Realitas",
+      "path": "gemini/benda/286 Aspirin/aspirin_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.157180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_panel_kontrol.md",
+      "title": "Manual Aspirin untuk Panel Misterius",
+      "path": "gemini/benda/286 Aspirin/aspirin_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.158214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_papan_tulis.md",
+      "title": "Formula Sakit Kepala dan Pintu Belakang Realitas",
+      "path": "gemini/benda/286 Aspirin/aspirin_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.158214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_paradoks.md",
+      "title": "Pil Pembasmi Nyeri Kepala Yang Sedikit Rumit",
+      "path": "gemini/benda/286 Aspirin/aspirin_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.159237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_partikel_subatomik.md",
+      "title": "Pusing Kepala Skala Planck",
+      "path": "gemini/benda/286 Aspirin/aspirin_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.159237+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_pasar_malam.md",
+      "title": "頭痛薬ひとつで世界は変わる",
+      "path": "gemini/benda/286 Aspirin/aspirin_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.160264+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "aspirin_pasar_ternak.md",
+      "title": "Pusing Tujuh Keliling di Arena Lelang",
+      "path": "gemini/benda/286 Aspirin/aspirin_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.160264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pasir_hisap.md",
+      "title": "Sakit Kepala Karena Terlalu Banyak Pantai",
+      "path": "gemini/benda/286 Aspirin/aspirin_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.161402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_patung_manusia_salju.md",
+      "title": "Reaksi Dingin Kepala Batu",
+      "path": "gemini/benda/286 Aspirin/aspirin_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.161402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_payung.md",
+      "title": "Konspirasi Gerimis dan Tablet Putih Kecil",
+      "path": "gemini/benda/286 Aspirin/aspirin_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.162403+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_pejabat_penting.md",
+      "title": "Sakit Kepala Nasional Tanpa Obat",
+      "path": "gemini/benda/286 Aspirin/aspirin_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.162403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_pelet_makanan_ternak.md",
+      "title": "Pencerahan Licin Sang Peternak",
+      "path": "gemini/benda/286 Aspirin/aspirin_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.163237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pembajakan_(konteks_pertanian).md",
+      "title": "Sindrom Sakit Kepala Traktor Pembangkang",
+      "path": "gemini/benda/286 Aspirin/aspirin_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.163237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_penanda_buku.md",
+      "title": "Insiden Kecil Pil Putih dan Penjepit Halaman Perak",
+      "path": "gemini/benda/286 Aspirin/aspirin_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.164268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_penghapus_karet.md",
+      "title": "Misteri Pil Putih dan Artefak Penghapus Kekeliruan",
+      "path": "gemini/benda/286 Aspirin/aspirin_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.164268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_penghapus_papan_tulis.md",
+      "title": "Operasi Kaplet Putih di Koridor Kelabu",
+      "path": "gemini/benda/286 Aspirin/aspirin_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.165153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_penimbunan_(hoarding_disorder).md",
+      "title": "Pil Putih Kapas Suci",
+      "path": "gemini/benda/286 Aspirin/aspirin_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.165153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_penjilidan.md",
+      "title": "Lem Perekat Sakit Kepala Kronis",
+      "path": "gemini/benda/286 Aspirin/aspirin_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.166155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_penumbuh_rambut.md",
+      "title": "Riwayat Ganjil Folikel dan Farmasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.166155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_penyeberangan_jalan.md",
+      "title": "Kepala Berdenyut Sebelum Garis Putih",
+      "path": "gemini/benda/286 Aspirin/aspirin_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.167205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pepaya.md",
+      "title": "Kegaduhan Farmasi Buah Tropis",
+      "path": "gemini/benda/286 Aspirin/aspirin_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.167205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_percetakan.md",
+      "title": "Kepala Berdenyut Tinta Menyimpang",
+      "path": "gemini/benda/286 Aspirin/aspirin_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.168271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pergerakan_saham.md",
+      "title": "Pusing Kepala Karena Pil Putih Kecil",
+      "path": "gemini/benda/286 Aspirin/aspirin_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.168271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_perhiasan_imitasi.md",
+      "title": "Sakit Kepala Membutuhkan Sedikit Kepalsuan",
+      "path": "gemini/benda/286 Aspirin/aspirin_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.168271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_permainan_bekel.md",
+      "title": "Seni Lempar Bola Karet di Tengah Migrain Kosmik",
+      "path": "gemini/benda/286 Aspirin/aspirin_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.169730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_permainan_tebak_kata.md",
+      "title": "Sakit Kepala Kosakata Nasional",
+      "path": "gemini/benda/286 Aspirin/aspirin_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.169730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_perpustakaan.md",
+      "title": "Kegemparan Senyap di Lorong Fiksi",
+      "path": "gemini/benda/286 Aspirin/aspirin_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.170733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_persediaan.md",
+      "title": "Serangan Tablet Pereda Nyeri",
+      "path": "gemini/benda/286 Aspirin/aspirin_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.171611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_piala_kemenangan.md",
+      "title": "Sakit Kepala Tingkat Kejuaraan",
+      "path": "gemini/benda/286 Aspirin/aspirin_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.171611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Krisis Ketiadaan Warna di Koridor Tujuh",
+      "path": "gemini/benda/286 Aspirin/aspirin_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.172613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pintu_keluar.md",
+      "title": "Sakit Kepala Nomor Tujuh Belas",
+      "path": "gemini/benda/286 Aspirin/aspirin_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.172613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pipa_pvc.md",
+      "title": "Pipa Sakti Pereda Sakit Kepala Skala Richter",
+      "path": "gemini/benda/286 Aspirin/aspirin_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.172613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_pipa_rokok.md",
+      "title": "Manual Menghisap Kebijaksanaan Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.173952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_piramid.md",
+      "title": "Monumen Migrain Agung",
+      "path": "gemini/benda/286 Aspirin/aspirin_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.173952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_plat_nomer_kendaraan.md",
+      "title": "Pil Pusing Plat Besi",
+      "path": "gemini/benda/286 Aspirin/aspirin_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.174955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_plot_twist.md",
+      "title": "Kepala Pening Membawa Hoki",
+      "path": "gemini/benda/286 Aspirin/aspirin_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.175663+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_pohon_sakura.md",
+      "title": "Manifesto Mekar Merah Muda Pening Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.175663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_pompa_vakum.md",
+      "title": "Nasib Sebutir Pil Di Era Penyedotan Debu",
+      "path": "gemini/benda/286 Aspirin/aspirin_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.176665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_popcorn.md",
+      "title": "Saga Pil Pening Kepala Berondong Jagung",
+      "path": "gemini/benda/286 Aspirin/aspirin_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.176665+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_powerbank.md",
+      "title": "Pencerahan Portabel dan Pil Penyelamat Pikiran",
+      "path": "gemini/benda/286 Aspirin/aspirin_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.176665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_prasasti.md",
+      "title": "Batu Pusing Tujuh Keliling",
+      "path": "gemini/benda/286 Aspirin/aspirin_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.177963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_printer_dot_matrix.md",
+      "title": "Saga Bising Mesin Pencetak Kertas Berlubang",
+      "path": "gemini/benda/286 Aspirin/aspirin_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.177963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_proposal_bisnis.md",
+      "title": "Kepala Pening Proposal Miring",
+      "path": "gemini/benda/286 Aspirin/aspirin_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.178966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_prosotan.md",
+      "title": "Terapi Gesek Vertikal Pereda Nyeri",
+      "path": "gemini/benda/286 Aspirin/aspirin_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.179454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_proyektor_presentasi.md",
+      "title": "Presentasi Sakit Kepala Tujuh Keliling",
+      "path": "gemini/benda/286 Aspirin/aspirin_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.179454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_pulau_terpencil.md",
+      "title": "Sakit Kepala di Pulau Seribu Pil Putih",
+      "path": "gemini/benda/286 Aspirin/aspirin_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.180455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_pusat_oleh-oleh_khas.md",
+      "title": "Aspirin Untuk Jiwa Yang Lelah Berwisata",
+      "path": "gemini/benda/286 Aspirin/aspirin_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.180455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_raja_midas.md",
+      "title": "Sentuhan Emas Penghilang Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.180455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_rak_buku.md",
+      "title": "Pusing Tujuh Turunan Perpustakaan Pribadi",
+      "path": "gemini/benda/286 Aspirin/aspirin_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.181790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_ramalan_bintang.md",
+      "title": "Nasib Berbentuk Tablet",
+      "path": "gemini/benda/286 Aspirin/aspirin_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.181790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_rapat_rutin.md",
+      "title": "Kronik Analgesik Konferensi Kamisan",
+      "path": "gemini/benda/286 Aspirin/aspirin_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.182792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_rautan_pensil.md",
+      "title": "Kronik Pil Pening Dan Serbuk Kayu",
+      "path": "gemini/benda/286 Aspirin/aspirin_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.183198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Migrain Mitos dan Tablet Putih Mungil",
+      "path": "gemini/benda/286 Aspirin/aspirin_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.183198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_rice_cooker.md",
+      "title": "Nasi Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.184200+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_roda_keberuntungan.md",
+      "title": "Pusing Tujuh Keliling Roda Berputar",
+      "path": "gemini/benda/286 Aspirin/aspirin_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.184200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_roller_coaster.md",
+      "title": "Pil Penawar Goyangan Duniawi",
+      "path": "gemini/benda/286 Aspirin/aspirin_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.185426+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_rolling_pin_kayu.md",
+      "title": "Sakit Kepala Skala Richter dan Misteri Alat Penggiling",
+      "path": "gemini/benda/286 Aspirin/aspirin_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.186618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_ruang_guru.md",
+      "title": "Pil Putih Pemantik Prahara",
+      "path": "gemini/benda/286 Aspirin/aspirin_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.187621+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_ruang_istirahat.md",
+      "title": "Pil Kepala Pening dan Keheningan Aneh",
+      "path": "gemini/benda/286 Aspirin/aspirin_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.187621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_rumput.md",
+      "title": "Pil Penghilang Sakit Kepala Rumput",
+      "path": "gemini/benda/286 Aspirin/aspirin_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.188919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sabuk_pengaman.md",
+      "title": "Solusi Klik Demi Ketenangan Berkendara",
+      "path": "gemini/benda/286 Aspirin/aspirin_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.188919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_saham.md",
+      "title": "Keajaiban Analgesik Keuangan",
+      "path": "gemini/benda/286 Aspirin/aspirin_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.189930+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_santan_kelapa.md",
+      "title": "Rahasia Pusing Tujuh Keliling Di Sukagalih",
+      "path": "gemini/benda/286 Aspirin/aspirin_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.190943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_saos_tomat.md",
+      "title": "Insiden Saus Merah Pereda Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.190943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_saripati.md",
+      "title": "Pening Kepala Peramu Esens",
+      "path": "gemini/benda/286 Aspirin/aspirin_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.191964+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_scrabble.md",
+      "title": "Papan Kata Penghilang Pening Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.191964+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_script_otomatis.md",
+      "title": "Pil Pencerah Otomatisasi Pekerjaan",
+      "path": "gemini/benda/286 Aspirin/aspirin_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.191964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_seafood.md",
+      "title": "Saga Pil Sakit Kepala dan Hidangan Laut Aneh",
+      "path": "gemini/benda/286 Aspirin/aspirin_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.193002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Birokrasi Sakit Kepala Kronis",
+      "path": "gemini/benda/286 Aspirin/aspirin_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.193002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sebatang_bambu.md",
+      "title": "Konspirasi Sakit Kepala dan Bambu Bertuah",
+      "path": "gemini/benda/286 Aspirin/aspirin_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.194029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_sekolah_hewan_peliharaan.md",
+      "title": "Institut Fauna Teredukasi dan Insiden Farmasi Kecil",
+      "path": "gemini/benda/286 Aspirin/aspirin_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.194029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_seledri.md",
+      "title": "Hari Ketika Sayuran Mengambil Alih",
+      "path": "gemini/benda/286 Aspirin/aspirin_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.195047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_semir_sepatu.md",
+      "title": "Insiden Di Departemen Efek Samping Tak Terduga",
+      "path": "gemini/benda/286 Aspirin/aspirin_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.195047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_semprotan_serangga.md",
+      "title": "Pil Pereda Derita dan Penyemprot Penumpas Hama",
+      "path": "gemini/benda/286 Aspirin/aspirin_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.196126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_serat_optik.md",
+      "title": "Pil Peninggalan Jaringan Terang",
+      "path": "gemini/benda/286 Aspirin/aspirin_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.196126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_serbet_meja.md",
+      "title": "Keajaiban Lipatan Ketiga Belas",
+      "path": "gemini/benda/286 Aspirin/aspirin_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.197156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_seruling.md",
+      "title": "Simfoni Sedikit Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.197156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_servis_online_berbayar.md",
+      "title": "Pil Peninggalan Peradaban Digital",
+      "path": "gemini/benda/286 Aspirin/aspirin_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.198180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_shower_gel.md",
+      "title": "Simfoni Sakit Kepala Aroma Jeruk",
+      "path": "gemini/benda/286 Aspirin/aspirin_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.198180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pil Sakti Penghilang Masalah Temporer",
+      "path": "gemini/benda/286 Aspirin/aspirin_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.199205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sinar_matahari.md",
+      "title": "Pil Kecil Pemadam Terang Siang",
+      "path": "gemini/benda/286 Aspirin/aspirin_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.199205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sisa_makanan.md",
+      "title": "Regulasi Residu Ragout Resah",
+      "path": "gemini/benda/286 Aspirin/aspirin_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.200231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_sistem_operasi_komputer.md",
+      "title": "Sakit Kepala Kode Sumber Terbuka",
+      "path": "gemini/benda/286 Aspirin/aspirin_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.200231+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_sistem_penanggalan.md",
+      "title": "Ketika Aspirin Mengatur Ulang Minggu Anda",
+      "path": "gemini/benda/286 Aspirin/aspirin_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.200231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_skuter.md",
+      "title": "Tablet Meringankan Deru Roda Dua",
+      "path": "gemini/benda/286 Aspirin/aspirin_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.201262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_slow_cooking.md",
+      "title": "Rebusan Fatal Kepala Berdenyut",
+      "path": "gemini/benda/286 Aspirin/aspirin_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.201262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sol_sepatu.md",
+      "title": "Masalah Ringan Penghapus Jejak",
+      "path": "gemini/benda/286 Aspirin/aspirin_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.202508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sop_ayam.md",
+      "title": "Resep Mujarab Penghilang Nalar",
+      "path": "gemini/benda/286 Aspirin/aspirin_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.203519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sop_buntut.md",
+      "title": "Kepala Berdenyut Bumbu Meresap",
+      "path": "gemini/benda/286 Aspirin/aspirin_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.203519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_spesimen_yang_diawetkan.md",
+      "title": "Sakit Kepala Mencari Spesimen Langka",
+      "path": "gemini/benda/286 Aspirin/aspirin_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.204532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Pil Putih dan Gula Coklat",
+      "path": "gemini/benda/286 Aspirin/aspirin_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.204532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Pil Jepret Paling Akhir",
+      "path": "gemini/benda/286 Aspirin/aspirin_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.205499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_stasiun_kereta_api.md",
+      "title": "Balada Aspirin dan Lokomotif Lembam",
+      "path": "gemini/benda/286 Aspirin/aspirin_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.205499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_stempel.md",
+      "title": "Prosedur Standar Operasional Pening Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.206501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_stiker_anak-anak.md",
+      "title": "Tablet Penghilang Sakit Kepala Beruang Biru",
+      "path": "gemini/benda/286 Aspirin/aspirin_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.206501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_stiker_di_medsos.md",
+      "title": "Kepala Berdenyut Piksel Berpendar",
+      "path": "gemini/benda/286 Aspirin/aspirin_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.207416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_stop_kontak_listrik.md",
+      "title": "Pusing Tujuh Keliling Voltase Rendah",
+      "path": "gemini/benda/286 Aspirin/aspirin_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.207416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_suara_pengumuman.md",
+      "title": "Pikiran Berdenyut di Lorong Tujuh",
+      "path": "gemini/benda/286 Aspirin/aspirin_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.207416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sumur_tua.md",
+      "title": "Insiden Analgesik di Lubang Bersejarah",
+      "path": "gemini/benda/286 Aspirin/aspirin_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.208535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_surat_jalan_logistik.md",
+      "title": "Saga Sebutir Pereda Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.209269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_sushi_sashimi.md",
+      "title": "Konspirasi Ikan Mentah dan Sakit Kepala Skala Richter",
+      "path": "gemini/benda/286 Aspirin/aspirin_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.209269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_t-rex.md",
+      "title": "Resep Mujarab Zaman Dinosaurus",
+      "path": "gemini/benda/286 Aspirin/aspirin_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.210276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_taksi.md",
+      "title": "Perjalanan Farmasi Melintasi Kewarasan",
+      "path": "gemini/benda/286 Aspirin/aspirin_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.210276+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_tali_jemuran.md",
+      "title": "Pil Putih dan Simfoni Kawat Gantung",
+      "path": "gemini/benda/286 Aspirin/aspirin_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.211740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tali_rafia.md",
+      "title": "Regulasi Denyut dan Serat Sintetis",
+      "path": "gemini/benda/286 Aspirin/aspirin_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.212744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tali_untuk_loncat_tali.md",
+      "title": "Resep Pusing Tujuh Keliling Lompatan Birokrasi",
+      "path": "gemini/benda/286 Aspirin/aspirin_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.212744+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_taman_kota.md",
+      "title": "Sakit Kepala Tingkat Kecamatan",
+      "path": "gemini/benda/286 Aspirin/aspirin_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.213744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_taman_safari.md",
+      "title": "Hari Pusing Sedunia Satwa Liar",
+      "path": "gemini/benda/286 Aspirin/aspirin_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.214313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_tanda_seru.md",
+      "title": "Kepala Pening Regulasi Akhir Pekan",
+      "path": "gemini/benda/286 Aspirin/aspirin_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.214313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tanda_tanya.md",
+      "title": "Sakit Kepala Yang Punya Preferensi",
+      "path": "gemini/benda/286 Aspirin/aspirin_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.215315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tanduk_rusa.md",
+      "title": "Migrain Tingkat Ruminansia",
+      "path": "gemini/benda/286 Aspirin/aspirin_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.215315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_teko_minuman.md",
+      "title": "Konspirasi Cairan Penghilang Pusing",
+      "path": "gemini/benda/286 Aspirin/aspirin_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.215315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_telenan_(alas_memotong).md",
+      "title": "Telenan Penyembuh dan Teori Lain yang Meragukan",
+      "path": "gemini/benda/286 Aspirin/aspirin_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.216701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_telepon_umum_jadul.md",
+      "title": "Frekuensi Rendah Penghilang Pening",
+      "path": "gemini/benda/286 Aspirin/aspirin_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.216701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_teleskop.md",
+      "title": "Kepala Pusing di Langit Malam",
+      "path": "gemini/benda/286 Aspirin/aspirin_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.217881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_telur_(hasil_unggas_piaraan).md",
+      "title": "Kegaduhan Omelet Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:45.219595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_tenaga_surya.md",
+      "title": "Sakit Kepala Kosmik Di Bawah Surya Piddleworth",
+      "path": "gemini/benda/286 Aspirin/aspirin_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.219595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tepung_tapioka.md",
+      "title": "Insiden Bubuk Putih di Gang Merpati",
+      "path": "gemini/benda/286 Aspirin/aspirin_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.236572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tepung_terigu.md",
+      "title": "Sakit Kepala Adonan Nasional",
+      "path": "gemini/benda/286 Aspirin/aspirin_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.237576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_termometer.md",
+      "title": "Temperatur Tertinggi Sebelah Timur Pekanbaru",
+      "path": "gemini/benda/286 Aspirin/aspirin_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.238574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_termos.md",
+      "title": "Regulasi Termodinamika Sakit Kepala Ringan",
+      "path": "gemini/benda/286 Aspirin/aspirin_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.238574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_terowongan.md",
+      "title": "Kepala Berdenyut di Bawah Aspal",
+      "path": "gemini/benda/286 Aspirin/aspirin_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.239767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_tikar_anyaman.md",
+      "title": "Sakit Kepala Nasional Tikar Aspirin",
+      "path": "gemini/benda/286 Aspirin/aspirin_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.239767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tiket_konser.md",
+      "title": "Pil Peninggalan Zaman Batu",
+      "path": "gemini/benda/286 Aspirin/aspirin_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.241292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_timbangan_badan.md",
+      "title": "Pil Pening Kepala dan Misteri Angka Nol Koma Aneh",
+      "path": "gemini/benda/286 Aspirin/aspirin_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.241292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tirai_jendela.md",
+      "title": "Misteri Migrain Motif Gorden",
+      "path": "gemini/benda/286 Aspirin/aspirin_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.242294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_tisu_toilet.md",
+      "title": "Kiamat Kecil di Bilik Sebelah",
+      "path": "gemini/benda/286 Aspirin/aspirin_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.242294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_topi_fedora.md",
+      "title": "Sakit Kepala Yang Sangat Bergaya",
+      "path": "gemini/benda/286 Aspirin/aspirin_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.242294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_topi_timah.md",
+      "title": "Dentuman Kepala dan Kilauan Aluminium",
+      "path": "gemini/benda/286 Aspirin/aspirin_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.243653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tornado.md",
+      "title": "Sakit Kepala Skala Fujita",
+      "path": "gemini/benda/286 Aspirin/aspirin_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.243653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_travel_murah.md",
+      "title": "Tiket Terusan Ke Bingung Massal",
+      "path": "gemini/benda/286 Aspirin/aspirin_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.244655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_tupai.md",
+      "title": "Insiden Analgesik di Jalur Kacang",
+      "path": "gemini/benda/286 Aspirin/aspirin_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.245655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_tutup_botol.md",
+      "title": "Perang Dingin Melawan Plastik Putih Kecil",
+      "path": "gemini/benda/286 Aspirin/aspirin_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.245655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_uang_mainan.md",
+      "title": "Kepala Pening Transaksi Palsu",
+      "path": "gemini/benda/286 Aspirin/aspirin_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.247206+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "aspirin_ubin_lantai.md",
+      "title": "Manifesto Ubin Dan Sakit Kepala Berulang",
+      "path": "gemini/benda/286 Aspirin/aspirin_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.247206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_ukuran_spasi.md",
+      "title": "Sakit Kepala Akibat Ketidaksejajaran Tipografi",
+      "path": "gemini/benda/286 Aspirin/aspirin_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.248562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_ulat_bulu.md",
+      "title": "Farmakologi Fauna Pinggiran Kota",
+      "path": "gemini/benda/286 Aspirin/aspirin_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.248562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_video_VHS.md",
+      "title": "Manual Pemutar Sakit Kepala",
+      "path": "gemini/benda/286 Aspirin/aspirin_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.249567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_visual_novel.md",
+      "title": "Aspirin Untuk Jiwa Digital",
+      "path": "gemini/benda/286 Aspirin/aspirin_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.249567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_voucher_belanja.md",
+      "title": "Pil Pahit Pemburu Potongan Harga",
+      "path": "gemini/benda/286 Aspirin/aspirin_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.250921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin_wahana_rumah_hantu.md",
+      "title": "Pil Pahit di Istana Pekik",
+      "path": "gemini/benda/286 Aspirin/aspirin_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.250921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin_wajan_penggorengan.md",
+      "title": "Logika Bengkok Peralatan Dapur",
+      "path": "gemini/benda/286 Aspirin/aspirin_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.251924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_writer_s_block.md",
+      "title": "Sakit Kepala Yang Produktif",
+      "path": "gemini/benda/286 Aspirin/aspirin_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.251924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "aspirin_zat_besi.md",
+      "title": "Fenomena Fero-Analgesik Kota Panchor",
+      "path": "gemini/benda/286 Aspirin/aspirin_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:45.253219+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 431,
+  "readingTimeMinutes": 2196,
+  "totalFileCount": 431,
+  "totalReadingTimeMinutes": 2196,
+  "lastUpdated": "2025-05-09T03:36:31.566455+00:00"
+}

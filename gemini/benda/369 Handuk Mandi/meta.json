@@ -1,0 +1,3064 @@
+{
+  "name": "369 Handuk Mandi",
+  "path": "gemini/benda/369 Handuk Mandi",
+  "files": [
+    {
+      "name": "handuk_mandi_DLC_(Downloadable_Content).md",
+      "title": "Serat Digital Tak Terduga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.816547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_GPU_terbaru.md",
+      "title": "Ritual Penyerap Panas Berbasis Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.817829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_Highlighter_warna-warni.md",
+      "title": "Misteri Kapas Fluorescent di Bilik Ketujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.818925+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_Mesin_Babbage.md",
+      "title": "Mesin Hitung Tua dan Serat Kapas yang Membingungkan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.818925+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_TV_hitam_putih.md",
+      "title": "Operasi Penyelamatan Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.819941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_abakus_sempoa.md",
+      "title": "Birokrasi Serat dan Manik Manik",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.821014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_abominable_snowman.md",
+      "title": "Kegemparan Serat Kapas Pegunungan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.821014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_acara_sains_populer_di_tv.md",
+      "title": "Handuk Penyerap Kegalauan Universal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.821014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_acara_tv_jadul.md",
+      "title": "Handuk Penyerap Gelombang Nostalgia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.822226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_adonan_semen.md",
+      "title": "Benda Biru Penyerap Segala Kecuali Akal Sehat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.822226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_agenda_kerja.md",
+      "title": "Jadwal Mandi yang Terlupakan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.823233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_air_kelapa.md",
+      "title": "Handuk Hilang Kelapa Melayang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.823233+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_air_putih.md",
+      "title": "Tragedi Serat Katun Biru Pudar",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.824246+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_alat_dapur.md",
+      "title": "Opera Sabun Serat Kapas dan Baja Nirkarat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.824246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_alat_kantor.md",
+      "title": "Benda Paling Vital di Ruang Arsip Lantai Tujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.825270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_alat_medis.md",
+      "title": "Protokol Kenyamanan Pasien Agak Berlebihan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.825270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_alat_olahraga.md",
+      "title": "Katastrofi Kapasitas Kapiler",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.826299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_alat_pel.md",
+      "title": "Perang Suci Serat Kapas dan Gagang Plastik",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.826299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_alat_pembuka_kaleng.md",
+      "title": "Elegi Kain Penyerap dan Logam Pembuka",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.827333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_alat_rumah_tangga.md",
+      "title": "Serat Serabut Sabotase Senyap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.827333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_alat_sekolah.md",
+      "title": "Handuk Itu Melayang Ke Birokrasi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.828361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_aliran_minimalis.md",
+      "title": "Kepemilikan Tunggal Atas Kain Penyerap Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.828361+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_amuba.md",
+      "title": "Perkara Serat dan Pembelahan Sel",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.829388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_anak_magang.md",
+      "title": "Tekstil Penyerap Keberuntungan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.829388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_angin_sepoi-sepoi.md",
+      "title": "Perkara Serat dan Hembusan Curiga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.830402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_angka_keberuntungan.md",
+      "title": "Keberuntungan Tipis Setipis Benang Handuk",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.830402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_angka_sial.md",
+      "title": "Bilangan Buruk Serat Kusut",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.831552+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_animatronik.md",
+      "title": "Kelembapan yang Mencurigakan di Taman Hiburan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.831552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_antrian_panjang.md",
+      "title": "Kain Penyerap Kehidupan dan Deretan Penuh Penantian",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.831552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_api_unggun.md",
+      "title": "Prosedur Lipatan Ketiga Belas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.832568+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_apokalips_zombie.md",
+      "title": "Serat Katun Melawan Geraman Puding",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.832568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_aromaterapi.md",
+      "title": "Serat Gaib dan Uap Kebijaksanaan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.833592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_asap_tebal.md",
+      "title": "Manual Pengeringan di Tengah Kepulan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.833592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_aspirin.md",
+      "title": "Manual Penggunaan Analgesik Berbasis Serat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.834619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_atap_genteng.md",
+      "title": "Ritual Serat Kapas di Ketinggian Terbatas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.834619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_babi_hutan.md",
+      "title": "Pembalasan Dendam Keset Handuk",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.835654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_bahasa_buatan.md",
+      "title": "Kelembapan Leksikal yang Menggelitik",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.836791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_bahasa_hewan.md",
+      "title": "Handuk Biru Elektrik Pembawa Wahyu Fauna",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.836791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bahasa_non-verbal.md",
+      "title": "Komunikasi Katun Kompleks di Koridor Ketujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.837819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_baju_selam.md",
+      "title": "Benda Lembap Itu Menyelamatkan Segalanya",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.837819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_baking_soda.md",
+      "title": "Misteri Bubuk Putih dan Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.838847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_balai_kota.md",
+      "title": "Operasi Penyelamatan Serat Kapas Kota Praja",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.839882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_balapan_karung.md",
+      "title": "Saga Serat Kapas dan Karung Goni",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.839882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_balon_udara_mainan.md",
+      "title": "Benda Terbang Tak Teridentifikasi Berwarna Pastel",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.840910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bambu.md",
+      "title": "Perang Dingin Serat Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.840910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_banana_split.md",
+      "title": "Regulasi Serat Serapan Pencuci Mulut",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.841939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bandara.md",
+      "title": "Serat Kapas Penentu Nasib",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.841939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bangku_sekolah.md",
+      "title": "Meja Belajar Beige Menantang Takdir",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.841939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_barang_KW_imitasi.md",
+      "title": "Serat Sintetis Penyerap Jiwa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.842968+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "handuk_mandi_barang_dari_kayu.md",
+      "title": "Kisah Serat dan Serpihan Penghuni Apartemen 13B",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.844003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_barang_sekali_pakai.md",
+      "title": "Balada Serat Sekali Pakai di Kota Serba Ada",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.844003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_baterai.md",
+      "title": "Anomali Serat Kapas Berenergi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.844003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_batu_karang.md",
+      "title": "Handuk Merah Jambu Penyelamat Terumbu",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.845031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_batu_sungai.md",
+      "title": "Insiden Licin di Departemen Batuan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.845031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bayam.md",
+      "title": "Insiden Serat Lembap dan Sayuran Berdaun",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.846060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_belajar_sistem_flashcard.md",
+      "title": "Pedoman Absolut Penggunaan Kain Penyerap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.847096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_bengkel_servis_perbaikan.md",
+      "title": "Masalah Serat Halus di Departemen Tekstil Presisi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.847096+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_benih.md",
+      "title": "Ritual Penyucian dan Biji Kehidupan yang Diragukan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.848116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_berburu.md",
+      "title": "Perburuan Spesimen Terrycloth Paling Langka",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.848116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_beton.md",
+      "title": "Misteri Handuk Pengeras Kota",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.849118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bilangan_tak_berhingga.md",
+      "title": "Dilema Higienis Tanpa Akhir",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.850533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bintang_laut.md",
+      "title": "Insiden Serat Katun dan Kaki Lima yang Mencurigakan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.850533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bis_kota.md",
+      "title": "Petualangan Higienis di Atas Roda",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.851539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_blender_dapur.md",
+      "title": "Dilema Serat Katun Pasca Bilas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.851539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_bola_kristal.md",
+      "title": "Teka-teki Serat Kapas dan Orb Kebingungan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.852539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bonsai.md",
+      "title": "Misteri Ungu Penyebab Beringin Kerdil Lenyap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.853540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_bor_tanah.md",
+      "title": "Perkara Serat Kapas dan Getaran Bumi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.854540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_branding_produk.md",
+      "title": "Serat Takdir Pengering Jiwa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.854540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_buah_apukat.md",
+      "title": "Episode Lembap Di Lorong Tiga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.855539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bubur_(konteks__makanan).md",
+      "title": "Regulasi Tekstil Penyerap dan Dilema Gastronomi Pagi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.856659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_buket_bunga.md",
+      "title": "Insiden Handuk Beige dan Florikultura Fatalistik",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.857674+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_buku_bergambar.md",
+      "title": "Manual Kehidupan Kain Terry",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.857674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_buku_mewarnai.md",
+      "title": "Regulasi Rekonsiliasi Relik Renggang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.858681+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_buku_pelajaran_bahasa_inggris.md",
+      "title": "Insiden Serat dan Silabel",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.858681+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_buku_tahunan.md",
+      "title": "Kenangan Lembab dan Foto Masa Lalu",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.859689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_buku_teka-teki_silang.md",
+      "title": "Misteri Handuk Bebek Luar Angkasa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.859689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_buku_tulis.md",
+      "title": "Benda Pusaka Itu Bernapas Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.861128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_bunga_bangkai.md",
+      "title": "Aroma Pembalut Kekacauan Puddlewick",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.862158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_bunga_matahari.md",
+      "title": "Balada Handuk dan Heliotropisme Fatal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.862158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_burung_dodo.md",
+      "title": "Burung Punah Penggila Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.863187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_cacing_tanah.md",
+      "title": "Handuk Biru dan Invasi Subterranean",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.863187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_cahaya_bulan.md",
+      "title": "Manual Pengeringan Diri di Kala Purnama",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.864218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_capybara.md",
+      "title": "Drama Lembap Pukul Setengah Tujuh Pagi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.864218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_cara_baru_pengawetan_makanan.md",
+      "title": "Handuk Pengganti Kulkas Anda",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.865252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_cat_air.md",
+      "title": "Misteri Noda Biru di Pengeringan Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.866299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_caviar.md",
+      "title": "Drama Serat Kapas dan Telur Ikan Mahal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.866299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_cawan_mangkok.md",
+      "title": "Saga Serat dan Seramik Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.868296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_celengan.md",
+      "title": "Kegaduhan Keramik Beraroma Kamper",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.869296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_cengkeh.md",
+      "title": "Serat Berharga Aroma Rempah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.869296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_centaur.md",
+      "title": "Dilema Higienis Dua Dunia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.870296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_cerita_versi_revisionis.md",
+      "title": "Kebenaran Lembap Tentang Kapas Penyerap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.871298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_cheat_game.md",
+      "title": "Serat Benang Penyebab Kekacauan Digital",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.871298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_cosplay.md",
+      "title": "Drama Serat Mikro di Panggung Makro",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.872579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_cryptozoology.md",
+      "title": "Lembaga Kain Lembap dan Misteri Terlipat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.873591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_dadu.md",
+      "title": "Kejuaraan Absorbsi Probabilitas Tertinggi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.874599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_daerah_kutub.md",
+      "title": "Manual Penggunaan Katun di Titik Beku",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.874599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Handuk Itu Menyimpan Rahasia Nutrisi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.875709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Dilema Serat dan Sodium Benzoate",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.875709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_dasar_palung_mariana.md",
+      "title": "Tekstil Penyerap Terpenting di Hidrosfer",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.876775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_debu.md",
+      "title": "Kelembaban Abadi Sang Kolektor Partikel",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.877774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_deja_vu.md",
+      "title": "Sindrom Serat Katun Kronologis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.877774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_di_atas_meja_makan.md",
+      "title": "Misteri Tekstil di Atas Meja Makan Mahoni",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.878775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_diet_paleo.md",
+      "title": "Serat Purba Penyerap Nestapa Modern",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.879774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_dispenser.md",
+      "title": "Handuk yang Terlalu Bersih dan Air yang Terlalu Jernih",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.879774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_dodecahedron.md",
+      "title": "Misteri Geometris Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.880775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_dramatic_exit.md",
+      "title": "Serat Katun Penentu Perpisahan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.880775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_dungeon_gelap.md",
+      "title": "Perihal Serat Kapas dan Kegelapan Permanen",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.881774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_durian.md",
+      "title": "Anomali Aromatik di Apartemen Semesta Kecil",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.882977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Serat Kapas Profesor Grimfang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.882977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ekspresi_wajah.md",
+      "title": "Proyeksi Emosi Tekstil Basah dan Dahi Mengernyit",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.884146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_emas_sepuhan.md",
+      "title": "Misteri Serat Emas yang Agak Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.885165+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "handuk_mandi_emoji_dan_atau_emoticon.md",
+      "title": "Kegemparan Serat Kapas Digital",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.885165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_ending_alternatif.md",
+      "title": "Serat Kapas dan Kemungkinan Tak Terbatas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.886188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_es_campur.md",
+      "title": "Serat Lembap Pembawa Nikmat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.886188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_flash_disk.md",
+      "title": "Operasi Pemulihan Tekstil dan Data Digital",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.887223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_font_pairing.md",
+      "title": "Fontageddon di Lantai Empat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.888269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_food_court.md",
+      "title": "Insiden Serat Kapas di Pusat Jajanan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.888269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_fotokopi.md",
+      "title": "Mesin Pengganda Serat dan Misteri Kamar Mandi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.889303+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "handuk_mandi_gado-gado.md",
+      "title": "Drama Handuk Lembab Saus Kacang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.890338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_game_RPG.md",
+      "title": "Manual Lap Basah Petualang Kota",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.891370+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_game_bajakan.md",
+      "title": "Dilema Kapasitas Penyimpanan Moral",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.891370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_game_open_world.md",
+      "title": "Benda Paling Berguna di Jagat Maya dan Sekitarnya",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.892409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ganggang.md",
+      "title": "Elegi Serat Katun dan Invasi Hijau Licin",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.892409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_gantungan_baju.md",
+      "title": "Ode Untuk Serat Kapas dan Kawat Bengkok",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.893442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_gaya_dramatis.md",
+      "title": "Elegi Serat Terpilin",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.893442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_gayung_air.md",
+      "title": "Inovasi Lembab yang Mengubah Segalanya",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.894477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_genangan.md",
+      "title": "Departemen Lembab dan Handuk Terlupakan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.895491+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_gergaji.md",
+      "title": "Catatan Harian Tentang Tekstil dan Logam Bergerigi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.895491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_gorong-gorong_kota.md",
+      "title": "Serat Katun di Jalur Subterranean",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.896549+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_grafika_komputer.md",
+      "title": "Tekstur Kehidupan Empat Puluh Dua Megapiksel",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.896549+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_gramafon.md",
+      "title": "Konspirasi Katun dan Alunan Jarum Tua",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.897565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_green_energy.md",
+      "title": "Energi Gesek Yang Agak Mencurigakan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.897565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_gula_pasir.md",
+      "title": "Kelembutan Kristal dan Serat Kapas yang Memberontak",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.898638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_gulai_kambing.md",
+      "title": "Kelezatan Serat Katun dan Kambing Pemikir",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.898638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_gurita.md",
+      "title": "Kisah Rumit Tekstil Penyerap dan Rekan Bertentakel",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.899637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_hadiah_promo.md",
+      "title": "Serat Jingga Pembawa Sengsara",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.901126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_halloween.md",
+      "title": "Entitas Kapas Putih Pada Malam Oranye",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.901126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_happily_ever_after.md",
+      "title": "Regulasi Kebahagiaan Handuk Beige",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.902130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_hiasan_dinding.md",
+      "title": "Misteri Tekstil Pagi Hari dan Lukisan Lanskap yang Mencurigakan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.903133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_hidroponik.md",
+      "title": "Selada Hidroponik Dan Handuk Yang Agak Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.903133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_higienitas.md",
+      "title": "Perang Handuk Barnaby Buttercup",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.904131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_hitungan_1+1=2.md",
+      "title": "Kelembaban Paradoks Sebuah Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.905132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_hompimpa.md",
+      "title": "Perang Serat Kapas Abadi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.905132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_idle_game.md",
+      "title": "Serat Kapas Penentu Takdir Piksel",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.906133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_igloo.md",
+      "title": "Pengering Badan Paling Kutub Sedunia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.906133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ikan_sidat.md",
+      "title": "Elegi Lembap Seekor Belut",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.907552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ilalang_(alang-alang).md",
+      "title": "Invasi Sunyi di Selatan Jakarta",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.907552+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_info_genetik_DNA.md",
+      "title": "Kasus Handuk Berkode Genetis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.908579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_interpretive_dance.md",
+      "title": "Elegi Kain Penyerap di Pentas Jiwa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.909604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Prosedur Standar Kehilangan Serat Katun",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.910632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_irigasi.md",
+      "title": "Lembab Demi Bangsa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.910632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jadwal_mendadak.md",
+      "title": "Handuk Biru Penyalamat Rapat Absurd",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.911690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_jagung.md",
+      "title": "Kepunahan Massal Akibat Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.911690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jajanan_pasar.md",
+      "title": "Kudeta Klepon di Gang Dahlia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.912724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_jaket_hujan.md",
+      "title": "Hidup Itu Basah Kecuali Kalau Tidak",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.912724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jam_pasir.md",
+      "title": "Prosedur Standar Pengeringan Temporal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.913765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_jam_saku.md",
+      "title": "Misteri Kapas Penyerap Kelembaban",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.913765+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_jamu_tradisional.md",
+      "title": "Serat Penyerap Derita Universal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.914963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jamur.md",
+      "title": "Balada Serat Jingga dan Kiamat Kebersihan Pribadi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.915987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jamur_truffle.md",
+      "title": "Handuk Pemburu Harta Karun yang Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.915987+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_jaring_laba-laba.md",
+      "title": "Benda Filamen dan Serat Kapas yang Memusingkan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.917018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jaring_nelayan.md",
+      "title": "Insiden Serat Kapas dan Simpul Nelayan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.917018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_jaringan_server.md",
+      "title": "Dilema Serat Digital",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.918059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_jebakan_perangkap.md",
+      "title": "Handuk Itu Mengetahui Terlalu Banyak",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.919093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jembatan_gantung.md",
+      "title": "Prosedur Operasional Serat Kapas di Ketinggian",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.919093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jepit_rambut.md",
+      "title": "Misteri Serat Kapas dan Logam Bengkok",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.920124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_jepitan_baju.md",
+      "title": "Drama Penjepitan Handuk Basah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.921155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_jimat_keberuntungan.md",
+      "title": "Serat Kapas Penentu Nasib",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.921155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_jump_scare.md",
+      "title": "Misteri Tekstil Oranye Pembawa Kengerian",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.922194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kaca_pembesar.md",
+      "title": "Operasi Penyelamatan Serat Kapas Mikroskopis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.922194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kafein.md",
+      "title": "Perihal Serat dan Seduhan yang Menentukan Nasib",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.923229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kain_lap.md",
+      "title": "Polemik Tekstil Tak Terduga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.923229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kain_sutra.md",
+      "title": "Departemen Serat Dan Dilema Kapasitas Serap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.924263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_kaktus.md",
+      "title": "Kelembutan yang Menusuk Jiwa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.924263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kaldu.md",
+      "title": "Menguak Misteri Kuah Berbahan Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.925297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kalender_meja.md",
+      "title": "Hari Handuk Nasional Yang Tertunda",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.925297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kalkun.md",
+      "title": "Pengelolaan Unggas Resor Tropis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.926364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kamera_film.md",
+      "title": "Serat Gaib Pengering Badan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.926364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kamera_pinhole.md",
+      "title": "Handuk Menangkap Segalanya Kecuali Akal Sehat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.927397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kamera_polaroid.md",
+      "title": "Handuk Mewah dan Lensa Instan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.928430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kaos_sablon.md",
+      "title": "Serat Kapas Melawan Sablon Surealis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.928430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kapak_batu.md",
+      "title": "Dilema Kapak dan Kekeringan Pasca Mandi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.929466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kapsul_obat.md",
+      "title": "Departemen Handuk Dan Bencana Kapsul Oranye",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.934736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kapur_barus_(camphor).md",
+      "title": "Aroma Lipatan Tujuh dan Ancaman Ngengat Metafisik",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.935739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_karaoke.md",
+      "title": "Melodi Kapas Menggema",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.936738+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_karat_logam.md",
+      "title": "Peraturan Korosi Tekstil Domestik",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.937737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_karet_gelang.md",
+      "title": "Hari Ketika Serat Kapas Mengguncang Birokrasi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.938738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kari_ayam.md",
+      "title": "Aroma Tak Terduga Serat Kapas Mesir",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.939739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_karnaval.md",
+      "title": "Kepanikan Beige di Pusaran Gula",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.940738+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_kartu_koleksi.md",
+      "title": "Serat Nasib Di Ujung Benang Handuk",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.941778+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "handuk_mandi_kartu_remi.md",
+      "title": "Kasus Serat Kapas dan Raja Hati",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.942786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_karung_goni.md",
+      "title": "Insiden Serat Kasar Pagi Hari",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.943800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kastil_kuno.md",
+      "title": "Misteri Lembap Kastil Grimstone",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.943800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kata-kata_motivasi.md",
+      "title": "Inspirasi Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.944808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_kayu_bakar.md",
+      "title": "Serat Bambu Melawan Serat Kayu",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.945893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_keamanan_siber.md",
+      "title": "Ancaman Tersembunyi Dalam Lipatan Katun",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.945893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kecepatan_download.md",
+      "title": "Misteri Serat Optik dan Kapas Higroskopis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.946896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kedelai.md",
+      "title": "Saga Serat Benang dan Biji Polong Aneh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.947909+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_kelinci.md",
+      "title": "Kepanikan Kapas Dan Konspirasi Kuping Panjang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.948932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kemenyan.md",
+      "title": "Prosedur Pengasapan Properti Pribadi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.948932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kenaikan_gaji.md",
+      "title": "Serat Kapas Penentu Nasib",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.949955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kepadatan_penduduk.md",
+      "title": "Kepemilikan Handuk Dipertanyakan Massa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.949955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_keramba_ikan.md",
+      "title": "Handuk Penentu Nasib Ikan Konsep",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.950985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_keramik_antik.md",
+      "title": "Misteri Kelembaban Abadi Guci Prasejarah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.950985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_keran_air.md",
+      "title": "Insiden Hidrofobik di Lorong Sanitasi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.952018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kerang_mutiara.md",
+      "title": "Handuk Penyeka Mutiara Laut Dalam",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.952018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kerja_part_time.md",
+      "title": "Serat Ambisius dari Pusat Riset Aneh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.953059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kertas_karbon.md",
+      "title": "Operasi Penyalinan Serat Katun",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.953059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_keyboard_komputer.md",
+      "title": "Manual Pengguna Perangkat Pembuat Kekacauan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.954094+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "handuk_mandi_kincir_angin.md",
+      "title": "Bilah Berputar dan Serat yang Hilang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.954094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kloning_makhluk.md",
+      "title": "Serat Kapas Pencipta Kehidupan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.955128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_klub_debat.md",
+      "title": "Polemik Serat Kapas Penyerap Argumen",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.956169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kolam_hias.md",
+      "title": "Dilema Kapas Biru dan Gelembung Manis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.956169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kolam_renang.md",
+      "title": "Misteri Tekstil Penyerap Air",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.957170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_kolong_tempat_tidur.md",
+      "title": "Peraturan Terbaru Tentang Ruang di Bawah Ranjang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.957170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_komik_jepang_(manga).md",
+      "title": "Balada Serat Benang yang Tersesat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.958568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kompor.md",
+      "title": "Misteri Tekstil Termal dan Api Dapur",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.958568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_koper.md",
+      "title": "Peraturan Lipatan Handuk Yang Paling Penting",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.959576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_kota_obat.md",
+      "title": "Pengering Badan Penyebab Bencana Farmasi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.960575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kota_pintar_(smart_city).md",
+      "title": "Operasi Pengeringan Kota Cerdas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.960575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kotak_kardus.md",
+      "title": "Balada Serat Kapas dan Karton Keras Kepala",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.961575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kotak_pensil.md",
+      "title": "Perkara Serat Biru dan Grafit Presisi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.962575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kuburan_kapal.md",
+      "title": "Nasib Sebuah Handuk di Pusaran Bangkai Besi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.963575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kubus_rubik.md",
+      "title": "Lipatan Absolut dan Teka Teki Prisma",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.963575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kuda_nil.md",
+      "title": "Misteri Lembap Dermaga Empat Belas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.964882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kue_macaron.md",
+      "title": "Serat Kapas Pemberontak dan Invasi Kue Imut",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.965902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kue_mochi.md",
+      "title": "Traktat Tentang Kapilaritas dan Kenyalitas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.965902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_kunci_inggris.md",
+      "title": "Utilitas Tekstil dan Logam Presisi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.966925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kupon_diskon.md",
+      "title": "Odise Handuk dan Kupon Hemat Separuh Harga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.967936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kupu-kupu.md",
+      "title": "Serat Kapas Melawan Kepak Sayap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.968936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kursi_beroda.md",
+      "title": "Riwayat Ganjil Sebuah Handuk dan Kursi Berpenggerak Mandiri",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.969411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_kursi_goyang.md",
+      "title": "Goyangan Serat Kapas Bermasalah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.969411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_label_harga.md",
+      "title": "Lembaran Kapas Pembawa Petaka",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.970414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_labirin.md",
+      "title": "Panduan Penyerapan Optimal di Persimpangan Tanpa Ujung",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.970414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_lagu_anak-anak.md",
+      "title": "Harmoni Higienis Hari Senin",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.971416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_lagu_jadul.md",
+      "title": "Opera Sabun dan Piringan Hitam",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.971416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_lagu_pengantar_tidur.md",
+      "title": "Balada Handuk Anti Insomnia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.972883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_lampion.md",
+      "title": "Lampion Angsa Pembasmi Kuman",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.972883+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_lampu_petromax.md",
+      "title": "Misteri Kain Penyerap dan Cahaya Bertekanan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.974367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_lampu_sorot.md",
+      "title": "Regulasi Serat Kapas Kota Kecil",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.975788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_lampu_tidur.md",
+      "title": "Insiden Tekstil dan Termodinamika Tetangga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.975788+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_latihan_kebugaran.md",
+      "title": "Anomali Kapas Penyerap Keringat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.976789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_layang-layang.md",
+      "title": "Handuk Aerodinamis Milik Pak Barnaby",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.976789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_layout_dark_mode.md",
+      "title": "Problematika Pengering Badan Dalam Spektrum Gelap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.978194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_lemak_nabati.md",
+      "title": "Penggosok Serat Kapas dan Misteri Margarin",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.978194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_loket.md",
+      "title": "Insiden Tekstil dan Tirani Kertas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.979199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_lumpur.md",
+      "title": "Serat Takdir Di Kubangan Desa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.980404+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_mahkota.md",
+      "title": "Balada Sebuah Mahkota yang Bersembunyi di Tempat Terduga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.980404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_mahluk_mitologi.md",
+      "title": "Handuk Biru Langit Pembawa Petaka Ganjil",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.981410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_main_hujan.md",
+      "title": "Ritual Basah Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.981410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_majalah_fesyen.md",
+      "title": "Kain Keramat Penghapus Kepanikan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.982408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_makanan_impor.md",
+      "title": "Insiden Keju Biru dan Tekstil Penyerap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.982408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_makanan_manis.md",
+      "title": "Kelembutan Berkalori Tak Terduga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.983674+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "handuk_mandi_makanan_mentah.md",
+      "title": "Kesenangan Tekstil dan Tartar yang Tertunda",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.983674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_map_folder.md",
+      "title": "Misteri Tekstil Penyerap Air",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.984673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_masker_wajah.md",
+      "title": "Revolusi Kapas dan Lumpur di Apartemen 7B",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.984673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_mata_kucing.md",
+      "title": "Misteri Serat Benang dan Tatapan Kucing",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.985965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_medusa.md",
+      "title": "Kepala Batu Handuk Baru",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.985965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_meja_bundar_ksatria.md",
+      "title": "Pertemuan Darurat Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.986964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_meme_lucu.md",
+      "title": "Fenomena Global Sepotong Kain Penyerap Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.986964+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_menanam_padi.md",
+      "title": "Serat Katun Penentu Takdir Padi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.988260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_mentega.md",
+      "title": "Misteri Serat dan Susu Menggumpal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.989286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_mercusuar.md",
+      "title": "Menara Tekstil Di Ujung Dunia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.989286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_meriam.md",
+      "title": "Manuver Tekstil Balistik Lembah Keringat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.990413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_mesin_diesel.md",
+      "title": "Operasi Handuk Berbahan Bakar Solar",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.990413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_mesin_jet.md",
+      "title": "Mesin Kelabu Bukan Hijau Sage",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.991418+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "handuk_mandi_mesin_tik.md",
+      "title": "Departemen Filamen dan Ketikan Ganjil",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.991418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_meteor_jatuh.md",
+      "title": "Debu Kosmik dan Serat Katun Pilihan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.992709+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_metode_modern_pesugihan_instan.md",
+      "title": "Kekayaan Mengering Seketika",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.992709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_mikrotransaksi.md",
+      "title": "Handuk Berbayar Per Serapan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.993714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_minotaur.md",
+      "title": "Labirin Tekstil Sang Minotaur Metropolitan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.993714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_minuman_kaleng.md",
+      "title": "Saga Serat Kapas dan Desisan Aluminium",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.994945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_minyak_goreng.md",
+      "title": "Insiden Serat Kapas Dan Cairan Licin",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.994945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_mixer_kue.md",
+      "title": "HandukDanPengadukBersekutuMelawanLogika",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.995951+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_monopoli.md",
+      "title": "Kejuaraan Serat Mikro Nasional",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.995951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_monumen.md",
+      "title": "Kain Penyeka dan Batu Peringatan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.997248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_museum.md",
+      "title": "Relikui Serat Kapas Penyerap Air",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.998405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Handuk Berbulu Naga Dan Misteri Teh Pagi Yang Hilang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:23.998405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_nail_art.md",
+      "title": "Insiden Serat Sensitif di Apartemen Nomor Tujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.999412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_neanderthal.md",
+      "title": "Evolusi Berbahan Katun Terry",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:23.999412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_night_market.md",
+      "title": "Handuk Keramat di Pasar Senggol Aneh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.000434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_nitrogen_cair.md",
+      "title": "Insiden Higienis Ultra Dingin",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.001437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_nonton_maraton_(binge_watching).md",
+      "title": "Ekspedisi Sofa Menuju Episode Terakhir",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.002640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_oksigen.md",
+      "title": "Udara Segar Beraroma Pelembut Kain",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.002640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_oli_mesin.md",
+      "title": "Insiden Serat Kapas Mesir dan Viskositas Sintetis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.003644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_oven_(utk_makanan).md",
+      "title": "Perihal Termodinamika Kapas dan Roti Gosong",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.004642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pabrik.md",
+      "title": "Kelembutan yang Menghanyutkan Jiwa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.004642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pameran_budaya.md",
+      "title": "Serat Penyerap Peradaban",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.005686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_panci_presto.md",
+      "title": "Serat Ajaib Bertemu Logam Bertekanan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.005686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pandangan_alternatif.md",
+      "title": "Konspirasi Kapas Penyerap Kelembapan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.006691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_panel_kontrol.md",
+      "title": "Insiden Tekstil di Menara Tujuh Giga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.007692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_papan_tulis.md",
+      "title": "Drama Serat Katun dan Debu Kapur",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.007692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_paradoks.md",
+      "title": "Handuk Itu Mengingkari Eksistensinya Sendiri",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.008939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_partikel_subatomik.md",
+      "title": "Anomali Kapasitas Absorpsi Katun",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.009987+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "handuk_mandi_pasar_malam.md",
+      "title": "Perburuan Kapas Suci di Tengah Keriaan Malam",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.009987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pasar_ternak.md",
+      "title": "Opera Sabun di Pasar Hewan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.011035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_pasir_hisap.md",
+      "title": "Keajaiban Higienis di Lumpur Kental",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.011035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_patung_manusia_salju.md",
+      "title": "Misteri Tekstil Pendingin",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.012041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Handuk Penentu Nasib Birokrasi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.012041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_payung.md",
+      "title": "Misteri Serat Kapas yang Melayang dan Alat Penangkal Basah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.013305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pejabat_penting.md",
+      "title": "Krisis Serat Katun Tingkat Tinggi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.013305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pelapisan_krom.md",
+      "title": "Kilau Janggal di Kamar Mandi Melati",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.014313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pelet_makanan_ternak.md",
+      "title": "Saga Serat Kapas Dan Butiran Bernutrisi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.015309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_pembajakan_(konteks_pertanian).md",
+      "title": "Serat Halus Bebek Karet",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.015309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pemotong_kuku.md",
+      "title": "Kuku Hilang di Penginapan Lembap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.016406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_penanda_buku.md",
+      "title": "Misteri Lembap Penanda Halaman",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.016406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_penghapus_papan_tulis.md",
+      "title": "Insiden Pemutihan Ide Global",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.017407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_penimbunan_(hoarding_disorder).md",
+      "title": "Geometri Kapas Penyerap Kehidupan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.017407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_penjilidan.md",
+      "title": "Handuk Terjilid Warisan Nenek",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.018708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_penumbuh_rambut.md",
+      "title": "Saga Serat Ajaib dan Kepala yang Mengkilap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.019727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_penyeberangan_jalan.md",
+      "title": "Ritual Kapas di Aspal Panas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.019727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pepaya.md",
+      "title": "Petaka Serat dan Enzim",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.019727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_percetakan.md",
+      "title": "Manual Pelipatan Handuk Tingkat Dewa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.021220+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_pergerakan_saham.md",
+      "title": "Algoritma Handuk Penghisap Profit",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.021220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_perhiasan_imitasi.md",
+      "title": "Drama Serat dan Permata Imitasi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.022221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_permainan_bekel.md",
+      "title": "Kejuaraan Serat Kapas Antarplanet Lokal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.022221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_permainan_tebak_kata.md",
+      "title": "Momen Krusial Serat Kapas Ultra",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.023440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_perpustakaan.md",
+      "title": "Peraturan Handuk Perpustakaan Nomor Tujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.024694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_persediaan.md",
+      "title": "Operasi Serat Penyerap Lembab",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.025699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_piala_kemenangan.md",
+      "title": "Kejuaraan Menyerap Kelembapan Tahunan Ketujuh Puluh Tiga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.025699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Rona yang Amat Penting",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.026881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pintu_keluar.md",
+      "title": "Handuk Penunjuk Arah Pulang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.027881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pipa_pvc.md",
+      "title": "Pengembaraan Higienis Pipa yang Tersesat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.027881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pipa_rokok.md",
+      "title": "Perdebatan Tekstil dan Tembakau",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.029038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_piramid.md",
+      "title": "Misteri Tekstil di Tanah Para Dewa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.030042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_plat_nomer_kendaraan.md",
+      "title": "Balada Handuk Berbulu dan Alfabet Ganjil",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.030042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_plot_twist.md",
+      "title": "Tragedi Benang Kusut di Pagi Buta",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.031043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pohon_sakura.md",
+      "title": "Insiden Handuk Merah Jambu di Bawah Sakura Abadi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.032322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pojok_terpencil_kota.md",
+      "title": "Balada Handuk Ungu dan Birokrasi Basah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.032322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pompa_vakum.md",
+      "title": "Handuk Penghisap Kelembapan Universal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.033323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_popcorn.md",
+      "title": "Insiden Kernel Jagung di Katun Mesir",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.033323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_powerbank.md",
+      "title": "Perihal Handuk Flanel dan Dilema Voltase Parsial",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.034511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_prasasti.md",
+      "title": "Handuk Penyibak Tabir Air Mancur",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.034511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_printer_dot_matrix.md",
+      "title": "Protokol Pencarian Kapas Terstruktur",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.035517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_proposal_bisnis.md",
+      "title": "Proyek Serat Prima Mengguncang Dunia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.036517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_prosotan.md",
+      "title": "Kegelisahan Kapas Tingkat Lanjut",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.036517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_proyektor_presentasi.md",
+      "title": "Kepanikan Serat Kapas Di Ruang Rapat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.037594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_pulau_terpencil.md",
+      "title": "Kapasitas Absorpsi Maksimal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.038593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_raja_midas.md",
+      "title": "Kain Penyerap Kekayaan Pribadi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.038593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ramalan_bintang.md",
+      "title": "Ancaman Benang Biru di Cakrawala Nasib",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.039791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_rapat_rutin.md",
+      "title": "Lembar Penyerap Kelembaban dan Prosedur Tetap",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.039791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_rautan_pensil.md",
+      "title": "Episode Handuk yang Menggugat dan Rautan Multiguna",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.040794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Serat Ajaib Pengering Makhluk Dongeng",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.040794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_rice_cooker.md",
+      "title": "Elegi Serat Kapas dan Biji Padi Digital",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.042129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_roda_keberuntungan.md",
+      "title": "Perihal Kapasitas Serap Peruntungan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.042129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_roller_coaster.md",
+      "title": "Pengembaraan Suci Selembar Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.043132+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_rolling_pin_kayu.md",
+      "title": "Insiden Serat Kapas dan Kayu Maple",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.043132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_ruang_guru.md",
+      "title": "Insiden Serat Katun di Sarang Pendidik",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.044385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ruang_istirahat.md",
+      "title": "Balada Handuk Ungu dan Konspirasi Kafein",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.044385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_rumput.md",
+      "title": "Dilema Tekstil dan Vegetasi Suburbia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.045391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_sabun_cuci_tangan.md",
+      "title": "Insiden Ungu di Lantai Tujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.045391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_saham.md",
+      "title": "Handuk Pembawa Hoki Pasar Modal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.046778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_salon_kecantikan.md",
+      "title": "Kisah Handuk Penentu Nasib Rambut",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.047781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_saluran_got.md",
+      "title": "Tragedi Serat Katun dan Misteri Pipa Pembilasan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.047781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_saos_tomat.md",
+      "title": "Insiden Kapilaritas Kondimen Kamar Mandi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.048783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_saripati.md",
+      "title": "Misteri Molekul Kapas Penyerap Memori",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.048783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_scrabble.md",
+      "title": "Saga Handuk Alfabetis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.049812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_script_otomatis.md",
+      "title": "Misteri Tekstil Lembab Otomatis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.049812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_seafood.md",
+      "title": "Serat Emas Dan Rahasia Bisque Udang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.050812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_sebatang_bambu.md",
+      "title": "Episode Handuk Kuning dan Tongkat Bambu Misterius",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.052223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_sekolah_hewan_peliharaan.md",
+      "title": "Konspirasi Kapas di Kelas Kepatuhan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.052223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_seledri.md",
+      "title": "Misteri Tekstil Penyerap dan Sayuran Berbatang Renyah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.053224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_semir_sepatu.md",
+      "title": "Misteri Kelembaban dan Kilau Abadi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.053224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_semprotan_serangga.md",
+      "title": "Konspirasi Kapas dan Pembalasan Dendam Serangga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.054515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kain Penyerap Kehidupan Biasa Saja",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.054515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_serat_optik.md",
+      "title": "Saga Serat Penyerap Sinyal",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.055520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_serbuk_gergaji.md",
+      "title": "Misteri Higienis Serbuk Cemara",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.055520+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "handuk_mandi_seruling.md",
+      "title": "Handuk Bernada Tinggi dan Teori Konspirasi Kamar Mandi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.056887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_shower_gel.md",
+      "title": "Konspirasi Kamar Mandi Pagi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.057892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Higienis di Labirin Birokrasi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.057892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_sinar_matahari.md",
+      "title": "Dilema Serat Katun Fotonik",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.059343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_singgasana.md",
+      "title": "Monarki Kapas yang Tak Pernah Kering",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.059343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_sisa_makanan.md",
+      "title": "Elegi Lembab Serat Katun dan Potongan Daging Kemarin Sore",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.060343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_sistem_operasi_komputer.md",
+      "title": "Krisis Kernel Katun",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.060343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_sistem_penanggalan.md",
+      "title": "Handuk Itu Harus Kering Sebelum Kamis Berikutnya",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.061343+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "handuk_mandi_skuter.md",
+      "title": "Kisah Higrometer dan Roda Dua yang Rewel",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.061343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_slow_cooking.md",
+      "title": "Misteri Kapas Beraroma Daging",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.062729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_sop_ayam.md",
+      "title": "Serat Kapas dan Kaldu Ayam Legendaris",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.062729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_spesimen_yang_diawetkan.md",
+      "title": "Insiden Basah di Laboratorium Aneh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.064173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_spons_cuci_piring.md",
+      "title": "Kelembaban Abadi dan Konspirasi Busa",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.064173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Handuk Departemen dan Energi yang Kian Menipis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.065350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Proklamasi Hilangnya Perkakas Suci",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.066350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_stasiun_kereta_api.md",
+      "title": "Kepanikan Kapas di Peron Sembilan Tiga Perempat Rusak",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.066350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_stempel.md",
+      "title": "Perangko Pengesah Kelembapan Handuk",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.067394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_stiker_anak-anak.md",
+      "title": "Operasi Pembebasan Serat Katun Berkilauan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.067394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_stiker_di_medsos.md",
+      "title": "Reginald dan Konspirasi Kapas Digital",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.068398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_stop_kontak_listrik.md",
+      "title": "Handuk Penghantar Hari Sial",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.068398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_suara_pengumuman.md",
+      "title": "Balada Serat Katun dan Frekuensi Radio Kacau",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.069691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_superfood.md",
+      "title": "Dilema Serat dan Strategi Sarapan Pagi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.069691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_surat_jalan_logistik.md",
+      "title": "Pengantar Handuk Ke Dimensi Ketujuh Birokrasi",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.070691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_sushi_sashimi.md",
+      "title": "Kisah Handuk Amis dan Ikan Berserat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.070691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_t-rex.md",
+      "title": "Binatang Prasejarah Penggemar Katun",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.072083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_taksi.md",
+      "title": "Perjalanan Esensial Selembar Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.072083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_tali_jemuran.md",
+      "title": "Opera Sabun Serat Katun",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.073087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_tali_rafia.md",
+      "title": "Kisah Serat Katun dan Simpul Sintetis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.073087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tali_tambang.md",
+      "title": "Insiden Handuk Beige dan Tali Kapal Feri",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.074339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tali_untuk_loncat_tali.md",
+      "title": "Balada Pengeringan Aerodinamis Barnaby",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.074339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_taman_bermain.md",
+      "title": "Insiden Serat Bambu di Taman Ceria",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.075343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_taman_kota.md",
+      "title": "Perkara Tekstil Berdaya Serap Tinggi di Area Perkotaan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.075343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_taman_safari.md",
+      "title": "Petualangan Serat Kapas di Rimba Beton",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.076562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tanda_seru.md",
+      "title": "Perkara Kapasitas Serap dan Tanda Seru Liar",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.076562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_tanda_tanya.md",
+      "title": "Kegunaan Absolut Kain Penyerap Air",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.077567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tanduk_rusa.md",
+      "title": "Misteri Ornamen Serebral Pagi Hari",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.077567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tanggal_merah_di_kalender.md",
+      "title": "Misteri Serat Benang Merah Kalender",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.078931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_taplak_meja.md",
+      "title": "Geger Serat di Lantai Tujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.078931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_teko_minuman.md",
+      "title": "Kebijaksanaan Tekstil Penyerap Keberuntungan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.079936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_telenan_(alas_memotong).md",
+      "title": "Kiamat Kecil di Kamar Mandi Nomor Tujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.079936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_telepon_umum_jadul.md",
+      "title": "Misteri Serat Katun dan Sambungan Kawat Usang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.081254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_teleskop.md",
+      "title": "Konstelasi Kapas di Lensa Pengintip Langit",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.081254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_telur_(hasil_unggas_piaraan).md",
+      "title": "Misteri Omelet Oranye Pekat",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:24.082258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tenaga_surya.md",
+      "title": "Hari Ketika Kapas Bertemu Foton",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.082258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_tepung_tapioka.md",
+      "title": "Misteri Serbuk Pemutih Segalanya",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.083623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tepung_terigu.md",
+      "title": "Kain Pembersih Berdebu yang Membuat Pusing",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.084996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_termometer.md",
+      "title": "Handuk Lembap Berderajat Celsius",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.084996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_termos.md",
+      "title": "Insiden Termal Di Lorong Ketujuh",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.086244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_terowongan.md",
+      "title": "Serat Katun Penunjuk Arah Bawah Tanah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.087250+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_terumbu_karang.md",
+      "title": "Magenta Misterius di Relung Karang",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.087250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tiket_konser.md",
+      "title": "Ritual Serap Keringat Konser",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.088251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_timbangan_badan.md",
+      "title": "Gravitasi Handuk Basah Pak Pringgodani",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.089250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tirai_jendela.md",
+      "title": "Kode Etik Kain Penyerap dan Penghalang Cahaya",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.089250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tisu_toilet.md",
+      "title": "Perang Serat Paling Lembap Sedunia",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.090263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_topi_fedora.md",
+      "title": "Fedora Lembap di Persimpangan Takdir",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.091264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_topi_timah.md",
+      "title": "Dunia Berputar Pada Poros Handuk",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.091264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_travel_murah.md",
+      "title": "Perjalanan Esensial Berbekal Serat Kapas",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.091264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tupai.md",
+      "title": "Misteri Serat Kapas dan Cakar Kecil",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.092735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_tutup_botol.md",
+      "title": "Birokrasi Benang dan Logam Pipih",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.092735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_uang_mainan.md",
+      "title": "Manual Handuk Menuju Pencerahan Birokratis",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.093736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ubin_lantai.md",
+      "title": "Lelucon Lembap Berpola Kotak",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.093736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ukuran_spasi.md",
+      "title": "Prosedur Penyerapan Air Standar 7b",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.095096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_ulat_bulu.md",
+      "title": "Pergulatan Serat Kapas dan Fauna Bersegmen",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.095096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "handuk_mandi_video_VHS.md",
+      "title": "Insiden Tekstil Tak Terduga",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.096095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_visual_novel.md",
+      "title": "Serat Handuk Penentu Nasib Asmara Digital",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.096095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_wahana_rumah_hantu.md",
+      "title": "Serat Katun Penakluk Kegelapan",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.097298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "handuk_mandi_wajan_penggorengan.md",
+      "title": "Balada Absurd Peralatan Mandi dan Dapur",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.097298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_writer_s_block.md",
+      "title": "Handuk Keramat Penulis Merana",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.098298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "handuk_mandi_zat_besi.md",
+      "title": "Serat Kasar Penambah Darah",
+      "path": "gemini/benda/369 Handuk Mandi/handuk_mandi_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:24.098298+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 436,
+  "readingTimeMinutes": 2173,
+  "totalFileCount": 436,
+  "totalReadingTimeMinutes": 2173,
+  "lastUpdated": "2025-05-09T03:38:01.309190+00:00"
+}

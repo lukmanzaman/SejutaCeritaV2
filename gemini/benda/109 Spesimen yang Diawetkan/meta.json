@@ -1,0 +1,2959 @@
+{
+  "name": "109 Spesimen yang Diawetkan",
+  "path": "gemini/benda/109 Spesimen yang Diawetkan",
+  "files": [
+    {
+      "name": "spesimen_yang_diawetkan_DLC_(Downloadable_Content).md",
+      "title": "Kadal Abadi dan Paket Ekspansi Jiwa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.066519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_Highlighter_warna-warni.md",
+      "title": "Riwayat Getar Cacing Kuno",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.066519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_Mesin_Babbage.md",
+      "title": "Misteri Derit Roda Gigi dan Lompatan Amfibi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.067894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_TV_hitam_putih.md",
+      "title": "Riwayat Aneh Sebuah Stoples dan Saluran Monokrom",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.067894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_abominable_snowman.md",
+      "title": "Makhluk Gunung Es Dan Stoples Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.067894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_acara_sains_populer_di_tv.md",
+      "title": "Toples Penuh Keheningan yang Memekakkan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.069322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_acara_tv_jadul.md",
+      "title": "Riwayat Getar dalam Toples Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.069322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_adonan_semen.md",
+      "title": "Elegi Beton Untuk Seekor Tupai",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.070329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_agenda_kerja.md",
+      "title": "Jadwal Jodoh Spesimen Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.070329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_air_kelapa.md",
+      "title": "Cairan Kehidupan dari Tempurung Kelapa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.071331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_air_putih.md",
+      "title": "Warisan Paling Lembap Sedunia",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.071331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_alat_dapur.md",
+      "title": "Misteri Kentang Tumbuk Antarplanet",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.072438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_alat_medis.md",
+      "title": "Misteri Ginjal Kedelapan Profesor Gondo",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.072438+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_alat_olahraga.md",
+      "title": "Rutinitas Regang Sang Reptil Kaku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.073335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_alat_pel.md",
+      "title": "Misteri Gumpalan Lembek dan Alat Kebersihan Institusi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.076855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_alat_pembuka_botol.md",
+      "title": "Misteri Kecebong dan Obsesi Pembuka Botol",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.077882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_alat_pembuka_kaleng.md",
+      "title": "Opera Sabun Dalam Toples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.078908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_alat_rumah_tangga.md",
+      "title": "Anomali Dapur Pak Barnaby",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.078908+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_alat_sekolah.md",
+      "title": "Stoples Lenyap Penghapus Bertindak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.079946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_aliran_minimalis.md",
+      "title": "Hikayat Tupai Formaldehida dan Ruang Tamu yang Berlebihan Kosong",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.079946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_amuba.md",
+      "title": "Protozoa Berpendar Di Sudut Lab",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.080911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_anak_magang.md",
+      "title": "Manifesto Toples Berdebu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.080911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_angin_sepoi-sepoi.md",
+      "title": "Riwayat Udara dalam Toples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.081914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_angka_keberuntungan.md",
+      "title": "Perburuan Toples Acar Nomor Tujuh Tujuh Tujuh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.081914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_animatronik.md",
+      "title": "Evolusi Terbalik di Lorong Berdebu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.082925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_api_unggun.md",
+      "title": "Kebakaran Formalin di Pantai Purnama",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.082925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_apokalips_zombie.md",
+      "title": "Hari Terakhir Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.083927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_aromaterapi.md",
+      "title": "Aroma Aneh dari Dasar Stoples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.083927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_asap_tebal.md",
+      "title": "Misteri Kabut Lavender Rasa Terasi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.083927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_aspirin.md",
+      "title": "Nasib Apes Spesimen Aseton Asetilsalisilat",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.085320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_atap_genteng.md",
+      "title": "Misteri Tikus Botol di Atas Sana",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.085320+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_babi_hutan.md",
+      "title": "Nasib Seekor Babi Dalam Toples Acar Raksasa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.086391+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bahasa_buatan.md",
+      "title": "Makhluk Toples Dan Bahasa Yang Lebih Buruk Dari Gumaman",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.086391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bahasa_hewan.md",
+      "title": "Perbincangan Sengit di Dalam Toples Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.087393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_balai_kota.md",
+      "title": "Saga Acar Bit dan Mamalia Palsu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.087914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_balapan_karung.md",
+      "title": "Spesimen Melompat Karung Membeku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.088494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bambu.md",
+      "title": "Bambu Menggugat Kumbang Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.088982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_banana_split.md",
+      "title": "Toples Acar Kejutan Gastronomi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.088982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bandara.md",
+      "title": "Mortimer Melintasi Batas",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.089984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bantal_leher.md",
+      "title": "Sesuatu yang Kaku di Sandaran Kepala",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.089984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_barang_KW_imitasi.md",
+      "title": "Keaslian Burung Punah yang Meragukan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.091089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_barang_sekali_pakai.md",
+      "title": "Tabung Spesimen Abadi Sekali Tenggak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.091089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_baterai.md",
+      "title": "Misteri Kodok Elektrik Berstoples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.092224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_batu_karang.md",
+      "title": "Kudeta Toples dan Karang yang Menggerutu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.092654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_batu_sungai.md",
+      "title": "Riwayat Aneh Acar Nenek dan Batu Berpikir",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.092654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bayam.md",
+      "title": "Krisis Klorofil dalam Formaldehida",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.093656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_belajar_sistem_flashcard.md",
+      "title": "Arsip Basah dan Kartu Kilat Pikiran",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.093656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bengkel_servis_perbaikan.md",
+      "title": "Logika Bengkel Lompatan Katak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.094595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_benih.md",
+      "title": "Kebun Raya di Dasar Toples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.094595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_berburu.md",
+      "title": "Ekspedisi Tikus Dalam Toples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.095598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_beton.md",
+      "title": "Beton Basah Bukan Tempat Istirahat Yang Ideal",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.095598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bilangan_tak_berhingga.md",
+      "title": "Catatan Kaki Kecebong Tanpa Akhir",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.096829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bintang_laut.md",
+      "title": "Nasib Lima Lengan Di Dalam Toples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.097247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bis_kota.md",
+      "title": "Perjalanan Terakhir Ferdinand Di Rute Tiga Belas",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.097247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_blender_dapur.md",
+      "title": "Spesimen Itu Membutuhkan Smoothie",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.098249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bola_kristal.md",
+      "title": "Ramalan Acar Timun Laut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.098738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bonsai.md",
+      "title": "Keajaiban Miniatur dan Formaldehida",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.098738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_botol_susu_bayi.md",
+      "title": "Kasus Aneh Spesimen Penggemar Laktosa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.099741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_brownies_coklat.md",
+      "title": "Simfoni Amuba di Lantai Tujuh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.099741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_buah_apukat.md",
+      "title": "Insiden Formalin dan Guacamole",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.099741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bubur_(konteks__makanan).md",
+      "title": "Perhelatan Kuliner Pengawetan Terakhir",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.101060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_buket_bunga.md",
+      "title": "Spesimen Florikultur Amfibi Barnaby",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.101060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_buku_bergambar.md",
+      "title": "Keajaiban Toples Acar dan Hikayat Ulat Bersepatu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.102380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_buku_mewarnai.md",
+      "title": "Debu Abadi dan Spektrum Krayon Patah Hati",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.102380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Pengajaran Amfibi Aneh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.103412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_buku_tahunan.md",
+      "title": "Kenangan Abadi Dalam Toples Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.103412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_buku_teka-teki_silang.md",
+      "title": "Spesimen Nomor Tujuh Dan Teka Teki Kata Kusut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.104796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_buku_tulis.md",
+      "title": "Misteri Stoples Berbau Bawang dan Kode Nenek",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.106476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bunga_bangkai.md",
+      "title": "Legenda Toples Bau di Lorong Terlupakan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.106476+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bunga_matahari.md",
+      "title": "Balada Acar Timun Laut dan Biji Kuaci Pemberontak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.107478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_bungkus_dari_daun_pisang.md",
+      "title": "Bungkusan Aneh Beraroma Kemarin Sore",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.107478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_burung_dodo.md",
+      "title": "Debat Sengit Seputar Unggas Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.108414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_cacing_tanah.md",
+      "title": "Nasib Apes Spesimen Licin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.108414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_cahaya_bulan.md",
+      "title": "Stoples Acar Kecoak Rembulan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.109803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_cara_baru_pengawetan_makanan.md",
+      "title": "Institut Santapan Lestari dan Efek Samping Tak Terduga",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.109803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_caviar.md",
+      "title": "Misteri Telur Ikan Profesor Pinglewick",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.110806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_cawan_mangkok.md",
+      "title": "Wadah Warisan Wangi Wangsit",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.110806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_celengan.md",
+      "title": "Tabungan Berformalin Pak Mortimer",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.111920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_cengkeh.md",
+      "title": "Aroma Abadi Sang Kolektor",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.111920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_centaur.md",
+      "title": "Institusi Kestabilan Abadi dan Masalah Kuku Kuda",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.112828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_cerita_versi_revisionis.md",
+      "title": "Riwayat Absurd Seekor Felis Cornutus Kebanggaan Lokal",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.112828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_challenge_yg_viral.md",
+      "title": "BekantanBerposeBikinRepot",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.113830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_cheat_game.md",
+      "title": "Spesimen Abadi Kode Curang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.113830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_cumi-cumi.md",
+      "title": "Balada Stoples dan Delapan Lengan yang Hilang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.115170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_dadu.md",
+      "title": "Probabilitas Kodok dan Kekacauan Kubus",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.115170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_daerah_kutub.md",
+      "title": "Es Batu Rasa Cumi dan Birokrasi Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.115170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Museum Kalori Ambigu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.116170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Gurita Dalam Stoples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.116170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_dasar_palung_mariana.md",
+      "title": "Di Bawah Sana Ada Apa Ya",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.117503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_daun_kering.md",
+      "title": "Misteri Formalin dan Seresah Terlupakan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.117503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_debu.md",
+      "title": "Gumpalan Ambigu dan Perang Suci Melawan Partikel Mikroskopis",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.118925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_deja_vu.md",
+      "title": "Koleksi Basah Penyebab Kegelisahan Berulang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.118925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_dendeng.md",
+      "title": "Resep Rahasia Tupai dan Tekstur Karet",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.119928+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_di_atas_meja_makan.md",
+      "title": "Perihal Amfibi dan Etiket Jamuan Teh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.119928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_diet_keto.md",
+      "title": "Krisis Metabolisme Makhluk Awetan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.120928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_diet_paleo.md",
+      "title": "Risalah Lambung Purba yang Resah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.121366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_dispenser.md",
+      "title": "Stoples Acar dan Kegagalan Sistem Hidrasi Minor",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.121366+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_dodecahedron.md",
+      "title": "Bentuk Aneh di Toples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.122352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_dramatic_exit.md",
+      "title": "Kisah Pelarian Termegah dari Toples Formaldehida",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.122352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_durian.md",
+      "title": "Buah Abadi Dalam Toples Menggelikan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.123355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Gumpalan Dalam Guci",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.123355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_efek_placebo.md",
+      "title": "Otak Dalam Toples Yang Mungkin Tidak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.124548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ekspresi_wajah.md",
+      "title": "Koleksi Bersin Paling Ambigu Sedunia",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.124548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_emas_sepuhan.md",
+      "title": "Riwayat Gemilang Seekor Serangga Lapis Cat",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.125457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_emoji_dan_atau_emoticon.md",
+      "title": "Museum Masa Depan Minus Keterangan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.125457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ending_alternatif.md",
+      "title": "Gumpalan Berbulu Penentu Sejarah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.126458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_es_campur.md",
+      "title": "Takdir dalam Stoples Sirup Markisa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.126458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_flash_disk.md",
+      "title": "Stoples Profesor dan Misteri Gigabyte",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.127307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_font_pairing.md",
+      "title": "Perihal Kecoak Albino dan Seni Memilih Huruf",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.127307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_food_court.md",
+      "title": "Misteri Makan Siang Berlendir",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.127307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_foto_orang_penting_di_dinding.md",
+      "title": "Riwayat Aneh Acar Legendaris Bapak Direktur",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.128552+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_fotokopi.md",
+      "title": "Duplikasi Jiwa Dalam Format A4",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.128552+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "spesimen_yang_diawetkan_game_RPG.md",
+      "title": "Manifesto Jamur Penyelamat Realitas Digital",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.129750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_game_bajakan.md",
+      "title": "Balada Gurita Debu dan Piksel Pemberontak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.129750+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_game_open_world.md",
+      "title": "Eksplorasi Abadi Spesimen Nomor Tujuh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.130770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_gantungan_baju.md",
+      "title": "Invertebrata dan Urusan Kawat Gantung",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.131417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_garansi.md",
+      "title": "Jaminan Kekekalan Untuk Serangga Yang Sudah Kadaluwarsa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.131417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_gaya_dramatis.md",
+      "title": "Drama Dalam Toples Kaca",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.132419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_gayung_air.md",
+      "title": "Nasib Aneh Seekor Kodok dan Alat Siramnya",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.132419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_gergaji.md",
+      "title": "Misteri Toples yang Terlalu Rapat",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.132419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_gorong-gorong_kota.md",
+      "title": "Ode Untuk Acar Organ Dalam Selokan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.133881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_grafika_komputer.md",
+      "title": "Proyeksi Amfibi Pemrogram Ambigu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.133881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_gramafon.md",
+      "title": "Riwayat Aneh Koleksi Paman Ferdinand",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.135215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_gulai_kambing.md",
+      "title": "Kambing Abadi dan Misteri Panci Beruap",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.135215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_gurita.md",
+      "title": "Makhluk Mengambang Yang Menuntut Perawatan Minimal",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.136219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_hadiah_promo.md",
+      "title": "Bonus Tak Terduga Dari Dasar Laut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.136219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_halloween.md",
+      "title": "Insiden Stoples Acar Di Pesta Labu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.137219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_handuk_mandi.md",
+      "title": "Kepanikan Tekstil di Ruang Awetan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.137219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_happily_ever_after.md",
+      "title": "Stoples Kebahagiaan Profesor Bumble",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.137219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_hiasan_dinding.md",
+      "title": "Riwayat Tak Lazim Hiasan Dinding",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.138626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_hidroponik.md",
+      "title": "Selada Bertemu Kepik Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.138626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_higienitas.md",
+      "title": "Panduan Praktis Menghadapi Jempol Kuno",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.139881+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_hitungan_1+1=2.md",
+      "title": "Logika Cair Profesor Purnomo",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.139881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_igloo.md",
+      "title": "Beku Bersama Fauna Aneh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.140883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ikan_bandeng.md",
+      "title": "Proyek Pengawetan Ikan Bandeng Paling Merepotkan Sejagat Raya Lokal",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.141379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ikan_kepala.md",
+      "title": "Balada Toples Berisi Kegelisahan Bersisik",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.141379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ikan_sidat.md",
+      "title": "Makhluk Licin Dalam Toples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.142382+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ilalang_(alang-alang).md",
+      "title": "Kronik Rumput Liar dan Kolektor Berkoper",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.142382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_info_genetik_DNA.md",
+      "title": "Warisan Genetik Gumpalan Abu-abu Misterius",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.143381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_interpretive_dance.md",
+      "title": "Ode Untuk Organ dalam Oples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.143976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Stoples Peninggalan Paman Yang Meragukan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.143976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jadwal_mendadak.md",
+      "title": "Formulir Kehidupan Setelah Kematian",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.144978+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jagung.md",
+      "title": "Jagung Abadi dan Teka Teki Toples Kaca",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.144978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jahe.md",
+      "title": "Aroma Aneh Di Lemari Arsip",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.146075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jaket.md",
+      "title": "Misteri Molase Museum Mangkrak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.146075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jaket_hujan.md",
+      "title": "Benda Basah Dalam Saku Tahan Air",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.147077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jam_pasir.md",
+      "title": "Konservasi Temporal Mentimun Laut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.147077+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jam_saku.md",
+      "title": "Makhluk Toples dan Jarum Jam Ngaco",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.147077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jamu_tradisional.md",
+      "title": "Ramuan Ajaib Dari Stoples Aneh Itu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.148510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jamur_truffle.md",
+      "title": "Misteri Gurita dan Kelezatan Bawah Tanah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.148510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jaring_laba-laba.md",
+      "title": "Benda Dalam Toples dan Kekacauan Serat Halus",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.149512+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jaring_nelayan.md",
+      "title": "Operasi Penyelamatan Anggrek Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.149512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jaringan_server.md",
+      "title": "Sirkuit Sirip Hiu Digital",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.149512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jebakan_perangkap.md",
+      "title": "Perihal Ngengat dan Perasaan Senin Pagi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.151015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jembatan_gantung.md",
+      "title": "Logika Tentakel dan Keteguhan Baut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.151015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jepit_rambut.md",
+      "title": "Misteri Formalin dan Jepit Berkilau",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.152014+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jepitan_baju.md",
+      "title": "Entomologi Domestik Tingkat Lanjut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.153318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jimat_keberuntungan.md",
+      "title": "Warisan Stoples Berbulu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.153318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_jump_scare.md",
+      "title": "Misteri Lembap di Lorong Spesimen",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.155706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kaca_pembesar.md",
+      "title": "Cacing Itu Menyimpan Rahasia Toilet",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.156712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kafein.md",
+      "title": "Balada Bubur Biji Kopi Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.157718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kain_lap.md",
+      "title": "Koleksi Aneh Pak Bambang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.157718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kain_sutra.md",
+      "title": "Sutra Pembungkus Acar Timun Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.158718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kaktus.md",
+      "title": "Riwayat Aneh Spesimen dan Flora Berduri",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.159404+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kaldu.md",
+      "title": "Cairan Keramat Cumi Kuno",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.159404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kalender_meja.md",
+      "title": "Hari Acar Menentukan Takdir",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.160406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kalkun.md",
+      "title": "Drama Sebotol Unggas Kering",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.160406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kamera_film.md",
+      "title": "Tupai Itu Mengedip Atau Hanya Ilusi Optik Murahan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.161407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kamera_pinhole.md",
+      "title": "Lensa Acar Pak Kodok",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.161407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kamera_polaroid.md",
+      "title": "Museum Kegelisahan Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.162625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kaos_sablon.md",
+      "title": "Balada Stoples Acar dan Katun Tipis",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.163625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kapak_batu.md",
+      "title": "Warisan Lembek Kakek Moyang Batu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.164148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kapsul_obat.md",
+      "title": "Rahasia Toples Acar Profesor Bingung",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.164148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kapur.md",
+      "title": "Misteri Kapur Menari dan Amfibi Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.165151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kapur_barus_(camphor).md",
+      "title": "Saga Spesimen Saling Sedot",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.165151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_karaoke.md",
+      "title": "Gema Kuak dari Tabung Kaca",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.166124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_karat_logam.md",
+      "title": "Benda Aneh Dalam Toples Berdebu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.166124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_karet_gelang.md",
+      "title": "Keelastisan Takdir di Etalase Berdebu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.167202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kari_ayam.md",
+      "title": "Unggas Abadi Dalam Kuah Pembawa Bencana",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.167202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kartu_koleksi.md",
+      "title": "Misteri Lendir Berpendar di Lorong Koleksi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.168564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kartu_kredit.md",
+      "title": "Makhluk Stoples dan Tagihan Tak Terduga",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.168564+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kartu_remi.md",
+      "title": "Peruntungan Terakhir Dalam Toples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.169566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_karung_goni.md",
+      "title": "Perihal Stoples dan Serabut Jute",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.169566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kata-kata_motivasi.md",
+      "title": "Stoples Penuh Semangat Kadaluarsa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.170630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_keamanan_siber.md",
+      "title": "Balada Belut Biner di Museum Berdebu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.170630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kebun_buah.md",
+      "title": "Toples Kaca dan Ambisi Apel Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.171632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kecap_manis.md",
+      "title": "Keabadian dalam Botol Kecoklatan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.171632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kecepatan_download.md",
+      "title": "Misteri Moluska Penyedot Megabit",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.172758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kelinci.md",
+      "title": "Makhluk Stoples dan Drama Taman Belakang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.172758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kembang_api.md",
+      "title": "Pickles Bubuk Mesiu dan Sedikit Kepanikan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.173761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kemenyan.md",
+      "title": "Manual Pengasapan Spesimen Nomor Tujuh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.174306+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kenaikan_gaji.md",
+      "title": "Lembaga Penilaian Jamur Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.174306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kenaikan_pangkat.md",
+      "title": "Ikan Mas Abadi Penentu Nasib",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.175636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kepunahan_dinosaurus.md",
+      "title": "Spesimen Pengubah Sejarah Atau Sekadar Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.175636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_keramba_ikan.md",
+      "title": "Misteri Ikan Aneh dan Formalin Usang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.176639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_keramik_antik.md",
+      "title": "Insiden Tupai Albino dan Dilema Porselen",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.177213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_keran_air.md",
+      "title": "Ritme Cairan Pengawet",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.177213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kerang_mutiara.md",
+      "title": "Toples Acar dan Opera Sabun Keong",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.178216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kerja_part_time.md",
+      "title": "Fauna Formalin dan Fauna Freelance",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.178216+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_keyboard_komputer.md",
+      "title": "Misteri Tombol P dan Cacing Acar Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.179254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_klub_debat.md",
+      "title": "Debat Sengit Seputar Timun Laut Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.179254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kolam_hias.md",
+      "title": "Situasi Cair Di Taman Belakang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.179254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kolong_tempat_tidur.md",
+      "title": "Misteri Lembab Di Bawah Ranjang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.180642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_komik_jepang_(manga).md",
+      "title": "Cacing Gemetar Manga Gentar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.181272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kota_obat.md",
+      "title": "Larutan Abadi Lalat Legendaris",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.181272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kotak_pensil.md",
+      "title": "Benda Aneh dan Alat Tulis Usang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.182346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kristal_salju.md",
+      "title": "Misteri Cairan Pengawet dan Serpihan Beku Tropis",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.182346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kubus_rubik.md",
+      "title": "Teka Teki Toples Tua Tujuh Warna",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.183357+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kuda_nil.md",
+      "title": "Misteri Penyusutan di Lorong Mamalia",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.184370+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kue_macaron.md",
+      "title": "Riwayat Rasa Toples Kaca",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.184370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kue_mochi.md",
+      "title": "Formalin Rasa Kacang Merah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.185375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kunci_inggris.md",
+      "title": "Misteri Perkakas di Perut Kraken",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.186000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kupon_diskon.md",
+      "title": "Saga Formaldehida dan Filantropi Fulus",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.186000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kupu-kupu.md",
+      "title": "Kepakan Sayap di Ambang Kepunahan Administratif",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.187003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_kursi_beroda.md",
+      "title": "Problem Penggerak Spesimen Statis",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.187003+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_label_harga.md",
+      "title": "Benda Aneh Itu Berharga Mahal Rupanya",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.187962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_labirin.md",
+      "title": "Koleksi Aneh di Belokan Tak Terduga",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.187962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lada_hitam.md",
+      "title": "Tikus Awetan Dan Konspirasi Merica",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.187962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lagu_anak-anak.md",
+      "title": "Balada Cacing Pita Bernyanyi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.189380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lagu_jadul.md",
+      "title": "Kidung Sumbang di Etalase Berdebu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.189947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lagu_pengantar_tidur.md",
+      "title": "Senandung Penjinak Gumpalan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.189947+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lampion.md",
+      "title": "Misteri Malam Lampion Pringgodani",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.190923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lampu_petromax.md",
+      "title": "Kudeta Jar Acar dan Konspirasi Petromax",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.190923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lampu_sorot.md",
+      "title": "Keajaiban Acar Bawah Tanah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.191926+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lampu_tidur.md",
+      "title": "Fenomena Filamen Fungi dan Fauna Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.191926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_latihan_kebugaran.md",
+      "title": "Senam Pagi Bersama Amuba Purba",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.193403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_layang-layang.md",
+      "title": "Tragedi Entomologi Aerodinamis",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.193403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_layout_dark_mode.md",
+      "title": "Misteri Cahaya Terakhir Sang Cumi Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.193403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lemak_nabati.md",
+      "title": "Museum Mengalami Sedikit Kelembapan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.194881+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lemari_laci.md",
+      "title": "Manifesto Isi Laci yang Meragukan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.194881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lilin_ulang_tahun.md",
+      "title": "Riwayat Acar Terakhir dan Lilin Aroma Yak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.195884+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "spesimen_yang_diawetkan_loket.md",
+      "title": "Prosedur Pengembalian Roti Lapis Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.196536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_lumpur.md",
+      "title": "Misteri Vegetasi Lembek Museum Purbakala",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.196536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mahluk_mitologi.md",
+      "title": "Debat Sengit di Rak Paling Bawah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.197539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_main_hujan.md",
+      "title": "Kelembapan Optimal Bagi Fauna Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.197539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_majalah_fesyen.md",
+      "title": "Kehebohan Kromatik Kumbang Kuno",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.198573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_makanan_beku.md",
+      "title": "Riwayat Beku Seekor Burung Punah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.199585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_makanan_impor.md",
+      "title": "Preparasi Aneh di Periwinkle",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.200601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_makanan_manis.md",
+      "title": "Krisis Gula di Kota Toples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.200601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_makanan_mentah.md",
+      "title": "Ikan Salah Toples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.201751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_manisan.md",
+      "title": "Kudapan Awet Selamanya Milik Tuan Sastro",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.201751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_map_folder.md",
+      "title": "Map Kuning Penyelamat Kafein",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.202754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_marmer.md",
+      "title": "Kegemparan Fosfat di Tabung Pualam",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.202754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_masker_wajah.md",
+      "title": "Resep Awet Muda Abadi Atau Sekadar Formalin Rasa Timun",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.203754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_maskot_hewan.md",
+      "title": "Keajaiban Toples Profesor Buntaran",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.203754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mata_kucing.md",
+      "title": "Museum Kegelisahan Dan Stoples Berisi Tatapan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.204779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_medali.md",
+      "title": "Medali Perunggu dan Makhluk Aneh dalam Stoples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.204779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_medusa.md",
+      "title": "Memandang Abadi Ubur-Ubur Bermuka Masam",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.205800+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_meja_bundar_ksatria.md",
+      "title": "Yang Aneh di Toples Acar Nyonya Periwinkle",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.205800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_menanam_padi.md",
+      "title": "Perihal Padi dan Acar Timun Purba",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.206803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mengukus_(steaming).md",
+      "title": "Keajaiban Uap Kapibara Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.206803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mentega.md",
+      "title": "Mentega Untuk Masa Depan Spesimen",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.208324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mercusuar.md",
+      "title": "Mercusuar Penjaga Keseimbangan Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.208324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_meriam.md",
+      "title": "Katalog Keributan Kolektor Kurator",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.209326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mesin_diesel.md",
+      "title": "Riwayat Cairan Ajaib dan Mesin Menderu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.209326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mesin_jet.md",
+      "title": "Turbulensi Tikus Tanah Terraform",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.209326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mesin_tik.md",
+      "title": "Prosedur Pengarsipan Kumbang Pasca-Trauma",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.210720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mesin_uap.md",
+      "title": "Uap Panas Otak Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.211936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_meteor_jatuh.md",
+      "title": "Debu Kosmik di Atas Koleksi Formalin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.212941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_metode_modern_pesugihan_instan.md",
+      "title": "Acar Nenek dan Algoritma Nasib",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.213624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mikrotransaksi.md",
+      "title": "Bayar Dulu Baru Melotot",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.213624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_minotaur.md",
+      "title": "Misteri Aseton Aroma Dendam",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.214653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_minuman_kaleng.md",
+      "title": "Riwayat Cairan Kaleng Purba",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.215666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_minyak_goreng.md",
+      "title": "Insiden Penggorengan Kumbang Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.215666+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_mixer_kue.md",
+      "title": "Kegagalan Fermentasi dan Alat Pengocok Adonan Raksasa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.216687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_monopoli.md",
+      "title": "Toples Formalin dan Manuver Pasar Raya",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.216687+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_museum.md",
+      "title": "Kegemparan Formaldehida di Lorong Kusam",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.217712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Makhluk Toples dan Skandal Formaldehida",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.217712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_nail_art.md",
+      "title": "Kuku-Kuku Keabadian",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.219291+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_nama_produk.md",
+      "title": "Warisan dalam Toples Acar Bawang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.219291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_neanderthal.md",
+      "title": "Bongkahan Es Yang Agak Merepotkan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.220293+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_nitrogen_cair.md",
+      "title": "Insiden Dingin di Ruang Spesimen",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.220293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_nonton_maraton_(binge_watching).md",
+      "title": "Makhluk Toples dan Maraton Patroli Angkasa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.221676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_oksigen.md",
+      "title": "Tabung Tragedi Udara Segar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.221676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_oli_mesin.md",
+      "title": "Cairan Kehidupan Profesor Purbakala",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.222678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_oven_(utk_makanan).md",
+      "title": "Kisah Hangat Spesimen Dingin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.223270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pabrik.md",
+      "title": "Kecelakaan Kecil di Departemen Keabadian",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.223270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pameran_budaya.md",
+      "title": "Misteri Jeli Warisan Kelurahan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.224272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pandangan_alternatif.md",
+      "title": "Renungan Statis Seekor Pengerat Stoples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.224272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_panel_kontrol.md",
+      "title": "Masalah Pelik Toples Doddy",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.225272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_papan_tulis.md",
+      "title": "Ceramah Tentang Sesuatu yang Mungkin Kecoa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.225272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_paradoks.md",
+      "title": "Kucing Itu Ada Tapi Sepertinya Tidak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.226386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_partikel_subatomik.md",
+      "title": "Gegar Kuantum di Ruang Penyimpanan Bawah Tanah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.226386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pasar_malam.md",
+      "title": "Stoples Acar Kebingungan Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.227578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pasar_ternak.md",
+      "title": "Sapi Kalengan dan Dilema Kolektor Kambing",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.228611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pasir_hisap.md",
+      "title": "Panduan Praktis Penyelamatan Toples Antik dari Lumpur Lengket",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.229295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Burung Mati Tidak Seharusnya Punya Paket Langganan Premium",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.229295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_payung.md",
+      "title": "Riwayat Aneh Stoples Kaca dan Payung Pelupa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.230472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pejabat_penting.md",
+      "title": "Kepentingan Tertinggi Sebuah Stoples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.230472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pelapisan_krom.md",
+      "title": "Kilau Abadi Sang Akuntan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.231473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pelet_makanan_ternak.md",
+      "title": "Unggas Cerdas Akibat Serangga Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.231473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pembajakan_(konteks_pertanian).md",
+      "title": "Revolusi Sayur Mayur yang Agak Basi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.232473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pemotong_kuku.md",
+      "title": "Klip Klip Di Bawah Laut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.232473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_penanda_buku.md",
+      "title": "Riwayat Ganjil Penjaga Halaman",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.233503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_penghapus_karet.md",
+      "title": "Museum Kegagalan dan Gumaman Karet",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.233503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_penghapus_papan_tulis.md",
+      "title": "Nasib Aneh Spesimen Beku dan Penghapus Berbulu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.234708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_penimbunan_(hoarding_disorder).md",
+      "title": "Rumah Berjuta Benda Tak Perlu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.234708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_penjilidan.md",
+      "title": "Pustakawan Amatir dan Kecoa Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.235711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_penumbuh_rambut.md",
+      "title": "Kepala Berambut Itu Bukan Mitos",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.235711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_penyeberangan_jalan.md",
+      "title": "Toples Itu Harus Sampai Seberang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.235711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pepaya.md",
+      "title": "Memo Mengenai Enzim Tropis dan Cacing Tanah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.237176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_percetakan.md",
+      "title": "Cetakan Abadi Spesimen Langka",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.237176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pergerakan_saham.md",
+      "title": "Misteri Mengambang di Lantai Bursa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.238179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_perhiasan_imitasi.md",
+      "title": "Misteri Liontin Laba-laba Lapis Legit",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.238640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_permainan_bekel.md",
+      "title": "Balada Bekel dan Kumbang Kaca",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.238640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_permainan_roguelike.md",
+      "title": "Toples Keabadian dan Tombol Ulang Tak Terbatas",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.239642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_permainan_tebak_kata.md",
+      "title": "Malam Panjang Para Pengupas Kata",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.239642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_perpustakaan.md",
+      "title": "Makhluk Toples dan Keheningan Berdebu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.240642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_piala_kemenangan.md",
+      "title": "Trofi Acar Bit Sang Juara",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.240642+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Stoples Siput Profesor Agak Sinting",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.241785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pipa_pvc.md",
+      "title": "Kepala Kedua Janus dan Kekacauan Plumbing Minor",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.241785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pipa_rokok.md",
+      "title": "Cumi Yang Kehilangan Senyumnya",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.242978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_piramid.md",
+      "title": "Toples Ajaib dan Misteri Kardus Segitiga",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.242978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_plat_nomer_kendaraan.md",
+      "title": "Perkara Stoples Acar dan Plat Nomor Keramat",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.244026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_plot_twist.md",
+      "title": "Gumpalan Misterius Dalam Toples Cuka",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.244026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pohon_sakura.md",
+      "title": "Kelopak Abadi dan Konspirasi Komite Taman",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.245039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pojok_terpencil_kota.md",
+      "title": "Balada Acar Timun Laut di Gang Buntu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.245039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pompa_vakum.md",
+      "title": "Aku dan Pompa Kodok Biru",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.246052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_popcorn.md",
+      "title": "Otopsi Jagung di Museum Kegagalan Antropologi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.246052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_powerbank.md",
+      "title": "Otak Dalam Stoples Pengisi Daya Universal",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.247077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_printer_dot_matrix.md",
+      "title": "Riwayat Berdenting Dari Lantai Minus Tujuh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.247077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_proposal_bisnis.md",
+      "title": "Toples Berisi Kejayaan Finansial Masa Depan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.248107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_proyektor_presentasi.md",
+      "title": "Proyeksi Amfibi yang Meresahkan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.248107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pulau_terpencil.md",
+      "title": "Fauna Formaldehida Firdaus",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.249011+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_pusat_oleh-oleh_khas.md",
+      "title": "Galeri Cinderamata Curiga Pak Purnomo",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.249011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_rak_buku.md",
+      "title": "Rak Nomor Tujuh Beraroma Sitrus",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.250013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ramalan_bintang.md",
+      "title": "Stoples Berbintang Milik Birokrasi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.250013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_rapat_rutin.md",
+      "title": "Toples Itu Menatap Balik",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.250013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_rautan_pensil.md",
+      "title": "Nasib Kumbang dan Alat Tulis Kuno",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.251389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Proyek Rambut Panjang Beraroma Melati",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.251389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_rice_cooker.md",
+      "title": "Keajaiban Mikroskopis dan Mesin Masak Nasi Canggih",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.252391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_roda_keberuntungan.md",
+      "title": "Warisan Aneh Roda Gila Paman",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.252979+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_rolling_pin_kayu.md",
+      "title": "Rebusan Acar dan Misteri Penggilas Adonan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.252979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ruang_istirahat.md",
+      "title": "Benda Mengambang di Antara Gula dan Krimer",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.253981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_rumput.md",
+      "title": "Elegi Hijaunisasi Spesimen Kuno",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.253981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sabuk_pengaman.md",
+      "title": "Perjalanan Penuh Guncangan Seekor Trenggiling Awetan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.253981+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sabun_cuci_tangan.md",
+      "title": "Konspirasi Bau Lavender di Toples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.255385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_saham.md",
+      "title": "Perburuan Belut Listrik Berjangka",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.255385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_salon_kecantikan.md",
+      "title": "Rahasia Kelembaban Abadi Stoples Kaca",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.256387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_santan_kelapa.md",
+      "title": "Protokol Pengawetan Rasa Santan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.256387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_saos_tomat.md",
+      "title": "Tentakel Merah Muda dan Drama Stoples Kaca",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.257601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_saripati.md",
+      "title": "Cairan Keramat dari Masa Lalu yang Lembab",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.257601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_scrabble.md",
+      "title": "Huruf Huruf Aneh di Aula Aneh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.258603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_script_otomatis.md",
+      "title": "Operasi Stoples Basah Berujung Resah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.259249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_seafood.md",
+      "title": "Misteri Kaldu Kapurung Kapur",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.259249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Stoples dan Tiket Terusan Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.260393+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sebatang_bambu.md",
+      "title": "Spesimen Itu Lenyap Ditelan Bambu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.260393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_seledri.md",
+      "title": "Eksperimen Acar Terakhir Profesor Pringgodani",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.261553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_semir_sepatu.md",
+      "title": "Kilau Abadi Koleksi Pak Tua Guntur",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.261553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_semprotan_serangga.md",
+      "title": "Hari Ketika Barnaby Menginginkan Lapuk",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.262555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Urgensi Sebuah Roti Lapis Basi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.262555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_serat_optik.md",
+      "title": "Serat Optik Mengguncang Toples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.263561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_serbet_meja.md",
+      "title": "Insiden Toples Acar dan Tekstil Penyerap",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.263561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_serbuk_gergaji.md",
+      "title": "Koleksi Aneh Profesor Purbakala",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.264563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_seruling.md",
+      "title": "Simfoni Sumbang Penghuni Stoples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.264563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_servis_online_berbayar.md",
+      "title": "Kegelisahan Amfibi di Era Digital",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.264563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_shower_gel.md",
+      "title": "Aroma Aneh Spesimen Pagi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.265996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misi Skunder Pencarian Kaki Kedelapan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.265996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sinar_matahari.md",
+      "title": "Toples Tupai Penentang Fajar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.266999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_singgasana.md",
+      "title": "Tahta Retak dan Reptil Kaku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.267669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sisa_makanan.md",
+      "title": "Misteri Makan Siang Museum Marjinal",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.267669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sistem_gacha.md",
+      "title": "Mesin Pengocok Nasib Formaldehida",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.268671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sistem_operasi_komputer.md",
+      "title": "Amfibi Awetan Ambil Alih Acara",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.268671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sistem_penanggalan.md",
+      "title": "Departemen Spesimen Yang Agak Kadaluwarsa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.268671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_skuter.md",
+      "title": "Nasib Apes Seekor Moluska Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.270032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_slow_cooking.md",
+      "title": "Rahasia Dapur Sang Kurator",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.270032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sol_sepatu.md",
+      "title": "Alas Kaki Abadi Milik Sesuatu Yang Licin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.271035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sop_ayam.md",
+      "title": "Toples Keramat di Persimpangan Nasib",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.271594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sop_buntut.md",
+      "title": "Misteri Kaldu dan Keripik Anatomi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.271594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_spons_cuci_piring.md",
+      "title": "Objek Aneh Dekat Tong Sampah",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.271594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Singkat Kodok Abadi dan Indikator Daya Hidupnya",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.273039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_stasiun_kereta_api.md",
+      "title": "Misteri Stoples Acar di Peron Sembilan Tiga Perempat",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.273039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_stempel.md",
+      "title": "Makhluk Acar Dan Perangko Pemberontak",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.274060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_stiker_anak-anak.md",
+      "title": "Misteri Toples Berkilauan Profesor Pumble",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.274060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_stiker_di_medsos.md",
+      "title": "Label Kejutan di Departemen Pengawetan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.275239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_suara_pengumuman.md",
+      "title": "Dekrit Formaldehida dan Frekuensi Radio",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.276345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sumur_tua.md",
+      "title": "Artefak Sendok Teh dan Lubang Legendaris",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.276345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_superfood.md",
+      "title": "Keabadian dalam Stoples Acar Timun Laut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.277347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_surat_jalan_logistik.md",
+      "title": "Paket Terakhir Sebelum Makan Siang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.277347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_sushi_sashimi.md",
+      "title": "Toples Terakhir Chef Kaito",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.278347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_t-rex.md",
+      "title": "Masa Depan Ada Di Stoples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.278347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_taksi.md",
+      "title": "Spesimen Melankolis di Kursi Belakang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.279371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tali_rafia.md",
+      "title": "Saga Serat Sintetis dari Sudut Terlupakan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.279371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tali_tambang.md",
+      "title": "Misteri Stoples Acar dan Tali Kapal Karam",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.280849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tali_untuk_loncat_tali.md",
+      "title": "Museum Kegemparan Acar Timun Laut",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.280849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_taman_bermain.md",
+      "title": "Ayunan Abadi dan Acar Bau Kaki",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.281851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_taman_kota.md",
+      "title": "Taman Kota Penuh Kejutan Cair",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.281851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_taman_safari.md",
+      "title": "Safari Abadi Profesor Finch",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.281851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tanda_seru.md",
+      "title": "Kudeta Sayuran dalam Stoples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.283264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tanda_tanya.md",
+      "title": "Teka-teki Acar di Lorong Ketiga",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.283264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tanduk_rusa.md",
+      "title": "Warisan Tanduk dan Toples Aneh",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.284267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_taplak_meja.md",
+      "title": "Tragedi Lingkaran Basah di Atas Renda",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.284972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_telenan_(alas_memotong).md",
+      "title": "Drama Acar Mentimun dan Misteri Alas Dapur",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.284972+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_telepon_umum_jadul.md",
+      "title": "Amfibi Aneh dan Aparatus Komunikasi Antik",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.285974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_teleskop.md",
+      "title": "Pengintai Langit Berkaki Delapan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.286527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_telur_(hasil_unggas_piaraan).md",
+      "title": "Misteri Noda Kuning di Dekat Toples",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.287188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tepung_tapioka.md",
+      "title": "Kekacauan Lengket di Ruang Pamer Tiga",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.287188+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tepung_terigu.md",
+      "title": "Debu Misterius di Paruh Dodo",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.287188+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_termometer.md",
+      "title": "Kegelisahan Merkuri Sir Reginald",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.288271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_terowongan.md",
+      "title": "Cuthbert Mengguncang Pipa",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.288271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_terumbu_karang.md",
+      "title": "Tragedi Tentakel dan Terumbu Tiruan",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.289753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tikar_anyaman.md",
+      "title": "Anomali Alas Kaki Amfibi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.290807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tiket_konser.md",
+      "title": "Harmoni Hewan Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.290807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_timbangan_badan.md",
+      "title": "Skandal Miligram Sang Bekantan Kaku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.291795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tirai_jendela.md",
+      "title": "Operasi Tirai Pembias Kumbang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.291795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tisu_toilet.md",
+      "title": "Masalah Serat di Bilik Belakang",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.292829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_topi_fedora.md",
+      "title": "Topi dan Stoples Berbumbu Konspirasi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.293858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_topi_timah.md",
+      "title": "Ikan Murung dan Konduktor Pikiran",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.294439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tornado.md",
+      "title": "Hari Ketika Kaca Beradu Dengan Angin",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.294439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_travel_murah.md",
+      "title": "Ekspedisi Ekonomis Ekstrim Entah Kemana",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.295441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_tutup_botol.md",
+      "title": "Misteri Formaldehida dan Obsesi Lingkaran Logam",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.295441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ubin_lantai.md",
+      "title": "Kode Keramik Katak Beku",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.296645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ukuran_spasi.md",
+      "title": "Misteri Metrik Stoples Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.296645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_ulat_bulu.md",
+      "title": "Balada Botol Formalin dan Bulu Gatal",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.296645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_visual_novel.md",
+      "title": "Museum Romansa Tikus Acar",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.297862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_voucher_belanja.md",
+      "title": "Nasib Apes Seekor Ikan dan Selembar Kertas Diskon",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.298688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_wahana_rumah_hantu.md",
+      "title": "Misteri Acar Kubis Berhantu",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.298688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "spesimen_yang_diawetkan_wajan_penggorengan.md",
+      "title": "Benda Aneh Di Stoples Dan Tragedi Pagi Hari",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.299690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_waterpark.md",
+      "title": "Air Bah Bagi Si Tua Jarum",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.299690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "spesimen_yang_diawetkan_writer_s_block.md",
+      "title": "Saga Acar Timun dan Halaman Kosong",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.300581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "spesimen_yang_diawetkan_zat_besi.md",
+      "title": "Krisis Zat Besi Sang Cumi-cumi Abadi",
+      "path": "gemini/benda/109 Spesimen yang Diawetkan/spesimen_yang_diawetkan_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.300581+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 421,
+  "readingTimeMinutes": 2132,
+  "totalFileCount": 421,
+  "totalReadingTimeMinutes": 2132,
+  "lastUpdated": "2025-05-09T03:33:08.040885+00:00"
+}

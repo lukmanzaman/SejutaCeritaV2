@@ -1,0 +1,2861 @@
+{
+  "name": "388 Bengkel Servis",
+  "path": "gemini/benda/388 Bengkel Servis",
+  "files": [
+    {
+      "name": "bengkel_servis_perbaikan_CSS_di_html.md",
+      "title": "Inspeksi Properti Visual Mesin Otto",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.696097+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bengkel_servis_perbaikan_GPU_terbaru.md",
+      "title": "Unit Pemrosesan Grafis Terkoyak dan Solusi Teh Hangat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.696097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_Highlighter_warna-warni.md",
+      "title": "Operasi Stabilisasi Spektrum Senyum",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.697429+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_Mesin_Babbage.md",
+      "title": "Logika Besi Tua Zaman Ratu Victoria",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.698025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_TV_hitam_putih.md",
+      "title": "Elektroda Berbisik di Lorong Waktu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.698025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_abakus_sempoa.md",
+      "title": "Nasib Tergantung Pada Gesekan Manik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.699076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_abominable_snowman.md",
+      "title": "SaljuDanSepanaYangHilang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.699076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_acara_17_agustusan.md",
+      "title": "Frekuensi Merdeka Bengkel Pak Topo",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.700100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_acara_sains_populer_di_tv.md",
+      "title": "Radiator Bocor atau Gerbang Dimensi Lain",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.700100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_acara_tv_jadul.md",
+      "title": "Mesin Batuk di Gelombang Analog",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.700100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_adonan_semen.md",
+      "title": "Beton Bukan Solusi Terakhir Tapi Pertama",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.701103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_agenda_kerja.md",
+      "title": "Agenda Absurditas Bengkel Pak Broto",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.702395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_alat_olahraga.md",
+      "title": "Perawatan Rutin Mesin Penyesalan Abadi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.702395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_alat_pembuka_botol.md",
+      "title": "Mekanik Penakluk Tutup Botol",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.703399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_alat_peraga.md",
+      "title": "Kerangka Logika Bengkel Terakhir",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.704220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_alat_rumah_tangga.md",
+      "title": "Bengkel Pemecah Masalah Esensial Peralatan Dapur",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.704220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_alat_sekolah.md",
+      "title": "Bengkel Edukasi Presisi Nirfaedah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.705241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_aliran_minimalis.md",
+      "title": "Reparasi Tanpa Jejak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.705241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_amuba.md",
+      "title": "Servis Satu Sel Sentosa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.706242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_angin_sepoi-sepoi.md",
+      "title": "Manifesto Perawatan Kompresor Angin Antusias",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.706793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_angka_sial.md",
+      "title": "Mekanisme Nasib Di Garasi Angka Ganjil",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.706793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_animatronik.md",
+      "title": "Ketika Mur Bertemu Logika Sintetis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.707795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_api_unggun.md",
+      "title": "Dongkrak Jiwa Kendaraan Bermotor",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.707795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_apokalips_zombie.md",
+      "title": "Oli Mesin dan Otak Segar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.707795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_asap_tebal.md",
+      "title": "Kabut Abadi Bengkel Pak Sobri",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.709097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_asinan_acar.md",
+      "title": "Bengkel Ini Baunya Aneh Sekali",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.709097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_aspirin.md",
+      "title": "Oli Mesin Rasa Jeruk Nipis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.709097+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bengkel_servis_perbaikan_atap_genteng.md",
+      "title": "Servis Atap Bergerak Pak Bejo",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.710616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_baca_pidato.md",
+      "title": "Mekanika Kata Sambutan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.710616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bahasa_buatan.md",
+      "title": "Manual Perbaikan Untuk Masalah Yang Belum Tercipta",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.711617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bahasa_hewan.md",
+      "title": "Oli Kucing dan Mur Kecoa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.711617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bahasa_non-verbal.md",
+      "title": "Montir Mengangguk Mobil Menggelinding",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.712460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_baju_selam.md",
+      "title": "Montir Amfibi Merajut Neoprene",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.712460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_baking_soda.md",
+      "title": "Ode Untuk Natrium Bikarbonat Otomotif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.712460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_balon_udara_mainan.md",
+      "title": "Reparasi Balon Udara Dengan Problem Eksistensial Ringan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.713893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_banana_split.md",
+      "title": "Ketika Pisang Memecahkan Masalah Termodinamika",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.713893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bangku_sekolah.md",
+      "title": "Riwayat Goyah Sebuah Perabot Duduk Akademis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.715005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bantal_leher.md",
+      "title": "Saga Dengungan Bantal Berkelana",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.715434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_barang_KW_imitasi.md",
+      "title": "Servis Sentosa Solusi Semesta",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.715434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_barang_sekali_pakai.md",
+      "title": "Para Pemulih Kepunahan Plastik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.716436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_baterai.md",
+      "title": "Voltase Jiwa dan Sepotong Roti Bakar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.716436+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "bengkel_servis_perbaikan_batu_karang.md",
+      "title": "Diagnosa Koralogi Mobil Mogok",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.717759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_batu_permata.md",
+      "title": "Kilau Pudar Mesin Penggosok Zamrud",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.717759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_batu_sungai.md",
+      "title": "Manual Perawatan Batu Kali Edisi Revisi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.718828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bayam.md",
+      "title": "Montir Bayam dari Lorong Waktu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.718828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_belajar_sistem_flashcard.md",
+      "title": "Kartu Kunci Mengatasi Karburator Kumat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.718828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_benih.md",
+      "title": "Servis Semangat Sepihak Saja",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.720127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_berburu.md",
+      "title": "Mesin Pemburu Mur Dan Baut",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.720127+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bengkel_servis_perbaikan_beton.md",
+      "title": "Mesin Yang Terlalu Kokoh",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.721129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bilangan_tak_berhingga.md",
+      "title": "Dongkrak Angka Tak Berujung",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.721641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bintang_laut.md",
+      "title": "Operasi Lima Lengan Lembek",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.721641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_blender_dapur.md",
+      "title": "Reparasi Rotasi Revolusioner",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.722708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bola_kristal.md",
+      "title": "Montir Meramal Keberuntungan Mesin Anda",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.722708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bonsai.md",
+      "title": "Reparasi Ranting Roda Empat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.722708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bor_tanah.md",
+      "title": "Perkara Galian Skala Planet Bumi Minor",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.724236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_botol_susu_bayi.md",
+      "title": "Manual Perbaikan dot",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.724236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_brownies_coklat.md",
+      "title": "Mesin Menggerutu dan Aroma Kakao Misterius",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.725238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_buah_apukat.md",
+      "title": "Perihal Getaran dan Buah Berbiji Tunggal",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.725238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bubur_(konteks__makanan).md",
+      "title": "Terapi Viskositas Knalpot",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.726238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_buket_bunga.md",
+      "title": "Servis Sentimentalitas Krisan Layu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.726668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_buku_bergambar.md",
+      "title": "Manual Mesin Dengan Ilustrasi Mencurigakan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.726668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_buku_mewarnai.md",
+      "title": "Lubrikasi Jiwa Dengan Krayon Nomor Lima",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.727670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_buku_pelajaran_bahasa_inggris.md",
+      "title": "Oli Bercampur Tenses",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.727670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_buku_tahunan.md",
+      "title": "Kenangan Perlu Tune Up Berkala",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.727670+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_buku_teka-teki_silang.md",
+      "title": "Oli Bercampur Tinta Teka-Teki",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.728995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_buku_tulis.md",
+      "title": "Manual Perbaikan Prosa Mekanis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.730047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bumper_cars.md",
+      "title": "Ode Untuk Roda yang Lengket",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.730047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bunga_matahari.md",
+      "title": "Mekanika Kembang Matahari atau Roda Gila Berputar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.730047+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_bungkus_dari_daun_pisang.md",
+      "title": "Servis Segala Rupa Berbungkus Harapan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.731495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_cacing_tanah.md",
+      "title": "Ketika Logika Mesin Bertemu Logika Tanah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.731495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_cahaya_bulan.md",
+      "title": "Bengkel Malam Purnama Kenthir",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.731495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_capybara.md",
+      "title": "Manual Perawatan Kapibara Metafisik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.732914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_cat_air.md",
+      "title": "Cat Air yang Tak Bisa Dihapus Logika",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.732914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_caviar.md",
+      "title": "Telur Ikan Mahal Penyebab Mesin Ngadat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.734146+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_celengan.md",
+      "title": "Klinik Barang Merajuk",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.734553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_challenge_yg_viral.md",
+      "title": "Logika Pelumas Acar dan Nasib Sebuah Pemanggang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.734553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_cosplay.md",
+      "title": "Servis Sayap Sang Kupu Kupu Malam Logam",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.735843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_cryptozoology.md",
+      "title": "Dongkrak Dongeng Dunia Lain",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.735843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_cumi-cumi.md",
+      "title": "Misteri Oli Rasa Calamari",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.737106+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_dadu.md",
+      "title": "Probabilitas Goyah Di Warung Kalibrasi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.737106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_daerah_kutub.md",
+      "title": "Bengkel Ujung Dunia Pendingin Otak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.738150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Servis Sensitivitas Serat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.738150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Mesin Pembolak Balik Fakta Nutrisi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.739027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_dasar_palung_mariana.md",
+      "title": "Servis Tekanan Tinggi Tanpa Garansi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.739027+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_debu.md",
+      "title": "Mantra Mekanik Melawan Materi Mikroskopis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.740029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_deja_vu.md",
+      "title": "Mesin Kopi dan Siklus Servis Abadi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.740029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_dendeng.md",
+      "title": "Transmisi Bermasalah Aroma Asap",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.740968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_di_atas_meja_makan.md",
+      "title": "Operasi Makan Malam Darurat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.740968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_diet_keto.md",
+      "title": "Montir Metabolik Melawan Mesin Meradang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.740968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_diet_paleo.md",
+      "title": "Roda Berputar Perut Meronta",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.742154+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_dispenser.md",
+      "title": "Mesin Pemberi Minum Yang Terlalu Banyak Berpikir",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.742154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_dodecahedron.md",
+      "title": "Dua Belas Sisi Keputusasaan Montir Budi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.743499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_dramatic_entrance.md",
+      "title": "Dongkrak Nasib Di Persimpangan Pelumas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.743499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_dramatic_exit.md",
+      "title": "Kunci Inggris Yang Berputar Arah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.744499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_dungeon_gelap.md",
+      "title": "Roda Keberuntungan Atau Sekadar Mur Longgar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.744968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_durian.md",
+      "title": "Manual Pengoperasian Bau Buah Raja",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.744968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Servis Jiwa Roti Panggang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.745971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_efek_placebo.md",
+      "title": "Bengkel Harmoni Jiwa Raga Kendaraan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.745971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ekspresi_wajah.md",
+      "title": "Garansi Muka Setahun Penuh",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.745971+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_emas_sepuhan.md",
+      "title": "Kilap Logam Murahan yang Menyelamatkan Hari",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.747315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_emoji_dan_atau_emoticon.md",
+      "title": "Pusat Perbaikan Piktogram Pak Sobirin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.747315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_es_campur.md",
+      "title": "Manual Perbaikan Sentosa Abadi Plus Es",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.747315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_flash_disk.md",
+      "title": "Elektron Memilih Jalannya Sendiri",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.748774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_font_pairing.md",
+      "title": "Tipografi Tersandung Mesin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.748774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_food_court.md",
+      "title": "Mesin Menggerung dan Perut Mengerang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.749778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_foto_orang_penting_di_dinding.md",
+      "title": "Reputasi Di Atas Dongkrak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.749778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_fotokopi.md",
+      "title": "Transmisi Tersalin Tinta Tercecer",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.751374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_game_RPG.md",
+      "title": "Mesin Cuci Level Sembilan Puluh Sembilan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.751374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_game_bajakan.md",
+      "title": "Manual Perbaikan Konsol yang Terlalu Jujur",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.752331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_game_open_world.md",
+      "title": "Mekanik Realitas Menemui Bug Kehidupan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.752331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ganggang.md",
+      "title": "Montir Montir Lumut Laut",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.753356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gantungan_baju.md",
+      "title": "Riwayat Pelik Pengait Pakaian Pemberontak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.753356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_garansi.md",
+      "title": "Pemanggang Roti Yang Terlalu Berpendirian",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.753356+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gaya_dramatis.md",
+      "title": "Tragedi Filter Udara dan Seekor Filsuf Pengerat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.754386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gayung_air.md",
+      "title": "Opera Sabun Cair Otomotif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.755222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gergaji.md",
+      "title": "Mesin Pemotong Kayu Dengan Dilema Moral",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.755222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gorong-gorong_kota.md",
+      "title": "Dongkrak Dongkol Gorong Gorong",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.756224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_grafika_komputer.md",
+      "title": "Bengkel Warna yang Sedikit Miring",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.756224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gramafon.md",
+      "title": "Logika Jarum Patah Pak Gondo",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.757224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_green_energy.md",
+      "title": "Manual Perbaikan Segala Kecuali Akal Sehat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.757224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gula_pasir.md",
+      "title": "Garasi Glukosa Pak Karman",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.758317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gulai_kambing.md",
+      "title": "Operasi Standar Aroma Otomotif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.758317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_gurita.md",
+      "title": "Solusi Berlengan Delapan untuk Masalah Roda Empat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.759143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_hadiah_promo.md",
+      "title": "Grombolan Baut dan Promo Ganjil",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.759143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_halloween.md",
+      "title": "Malam Jahanam Karburator",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.760146+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_handuk_mandi.md",
+      "title": "Episode Pelik Filter Oli dan Serat Kapas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.760146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_happily_ever_after.md",
+      "title": "Kunci Pas Kebahagiaan Abadi Milik Paman Edi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.761051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_hiasan_dinding.md",
+      "title": "Bengkel Sentuhan Akhir Pak Bronto",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.761051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_higienitas.md",
+      "title": "Manual Pembersihan Mesin Batin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.761051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_hitungan_1+1=2.md",
+      "title": "Kronik Aritmetika Bengkel Sobirin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.762321+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_hompimpa.md",
+      "title": "Nasib Kendaraan Ditentukan Kibasan Tangan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.762321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_idle_game.md",
+      "title": "Mekanika Diam Itu Emas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.763398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ikan_bandeng.md",
+      "title": "Manual Perawatan Bandeng Turbo",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.763398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ikan_kepala.md",
+      "title": "Kepala Kakap di Ruang Karburator",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.764401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ikan_sidat.md",
+      "title": "Montir Geli dan Misteri Lendirnya",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.765106+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ilalang_(alang-alang).md",
+      "title": "Kunci Pas dan Rerumputan yang Terlalu Antusias",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.765106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_info_genetik_DNA.md",
+      "title": "Servis Silsilah Pemanggang Roti",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.766170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_interpretive_dance.md",
+      "title": "Ekspresi Dongkrak Jiwa Merdeka",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.766170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perangkat Keras Berjiwa Lembek",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.767535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jadwal_mendadak.md",
+      "title": "Mesin Waktu Roda Empat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.767535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jagung.md",
+      "title": "Ketika Piston Bertemu Polong",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.768538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jahe.md",
+      "title": "Perihal Rimpang dan Roda Gigi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.768538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jaket.md",
+      "title": "Misteri Tekstil Berlubang Spontan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.769494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jaket_hujan.md",
+      "title": "Bengkel Terpal Berkah Abadi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.769494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jam_saku.md",
+      "title": "Arloji yang Lupa Caranya Berdetak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.770496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jamu_tradisional.md",
+      "title": "Logika Karburator dan Filsafat Kunyit Asam",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.770496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jamur.md",
+      "title": "Servis Segala Rupa Sentuhan Spora",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.770496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jaring_laba-laba.md",
+      "title": "Mekanika Filamen Sutra",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.771876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jaring_nelayan.md",
+      "title": "Reparasi Jala Menjala Masalah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.771876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jaringan_server.md",
+      "title": "Ketika Kabel Ungu Berkonspirasi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.772878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jebakan_perangkap.md",
+      "title": "Garansi Jiwa Atau Sekrup Anda Kembali",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.773354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jembatan_gantung.md",
+      "title": "Frekuensi Goyah Pak Klemper",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.773354+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jepit_rambut.md",
+      "title": "Aksesoris Kepala Mengguncang Mesin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.774356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jimat_keberuntungan.md",
+      "title": "Tempat Logika Pergi untuk Berlibur",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.774356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_jump_scare.md",
+      "title": "Garasi Gulita Ganjil Pak Suroto",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.775606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kaca_pembesar.md",
+      "title": "Nasib Mesin Teh di Persimpangan Takdir",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.775606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kafein.md",
+      "title": "Logika Rotor Berputar Terbalik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.776745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kain_lap.md",
+      "title": "Kain Lap Pemersatu Bangsa Otomotif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.776745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kain_sutra.md",
+      "title": "Mekanik Ulat Sutra dan Kunci Inggris Berkarat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.777703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kaktus.md",
+      "title": "Mekanik Berduri Yang Bikin Pusing",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.777703+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kaldu.md",
+      "title": "Rahasia Resep Radiator Retak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.778706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kalender_meja.md",
+      "title": "Hari Kiamat Mekanis yang Dijadwalkan Ulang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.778706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kamera_film.md",
+      "title": "Gulungan Film Memutar Kenangan Bebek",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.778706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kamera_pinhole.md",
+      "title": "Lubang Jarum Menuju Kebingungan Birokratis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.780070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kamera_polaroid.md",
+      "title": "Kronika Perbaikan Potret Probabilitas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.780070+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kapsul_obat.md",
+      "title": "Solusi Mekanis Problem Biologis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.781299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kapur.md",
+      "title": "Debu Putih Penentu Nasib Mesin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.781299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kapur_barus_(camphor).md",
+      "title": "Reparasi Aroma Kendaraan Anda",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.782312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_karaoke.md",
+      "title": "Simfoni Knalpot Bocor Nada F Minor",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.782312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_karat_logam.md",
+      "title": "Pak Karmin Melawan Oksidasi Oportunistik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.783312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_karet_gelang.md",
+      "title": "Karet Ungu Penyelamat Mesin Teh",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.784079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_karnaval.md",
+      "title": "Logika Terbalik Komidi Putar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.784079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kartu_koleksi.md",
+      "title": "Rekondisi Kenangan Karton Tipis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.784079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kartu_remi.md",
+      "title": "Oli Berlumur Asa Raja Hati",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.785302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_karung_goni.md",
+      "title": "Diagnosis Goni Perkasa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.786237+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kastil_kuno.md",
+      "title": "Kastil Klekson Kuno dan Masalah Flamingo",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.786237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kata-kata_motivasi.md",
+      "title": "Mesin Penggerutu Senja Kala Optimisme",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.787239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kayu_bakar.md",
+      "title": "Presisi Prima dan Pemanasan Sentral",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.787239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_keamanan_siber.md",
+      "title": "Kunci Inggris dan Kriptografi Kebablasan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.788116+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kebun_buah.md",
+      "title": "Manual Servis Durian Montong Edisi Ketujuhbelas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.788116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kecap_manis.md",
+      "title": "Kecap Penyelesaian Segala Masalah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.788116+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kecepatan_download.md",
+      "title": "Koneksi Kosmik Montir Karman",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.789305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kembang_api.md",
+      "title": "Mekanika Langit Malam",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.789305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kemenyan.md",
+      "title": "Bau Asap dan Baut Longgar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.790572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kenaikan_gaji.md",
+      "title": "Reparasi Harapan Finansial Karat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.790572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kenaikan_pangkat.md",
+      "title": "Promosi Menuju Lorong Gelap Penuh Gemerincing",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.791592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kepunahan_dinosaurus.md",
+      "title": "Ketukan Ganjil di Tulang Belikat Kuno",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.791592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_keramba_ikan.md",
+      "title": "Montir Merawat Mood Mujair",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.792501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_keran_air.md",
+      "title": "Tekanan Air dan Teori Konspirasi Pipa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.792501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kerang_mutiara.md",
+      "title": "Servis Cangkang Berkilau Di Bengkel Parno",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.793504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kerja_part_time.md",
+      "title": "Sekrup Lepas Di Departemen Kerewelan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.793504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kertas_kado.md",
+      "title": "Regulasi Pembungkusan Divais Bermasalah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.794504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kertas_karbon.md",
+      "title": "Montir Metafisika Melayani Masyarakat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.794504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_keyboard_komputer.md",
+      "title": "Tombol Takdir TeknoLogika",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.795536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kincir_angin.md",
+      "title": "Angin Berputar Salah Arah Sedikit",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.796537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kloning_makhluk.md",
+      "title": "Kucing Mengeong Kode Kompilasi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.796537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_klub_debat.md",
+      "title": "Mesin Retorika Berkarat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.797812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kolam_hias.md",
+      "title": "Kolam Koi Kontra Kausalitas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.797812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kolong_tempat_tidur.md",
+      "title": "Misteri Ruang Hampa di Bawah Ranjang Dipan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.798817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_komik_jepang_(manga).md",
+      "title": "Kendaraan Roda Empat Bertarung Demi Kehormatan Panel",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.800034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kompor.md",
+      "title": "Manual Operasional Api Sedunia",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.800034+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_koper.md",
+      "title": "Mekanika Tas Jinjing yang Membingungkan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.801047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kota_obat.md",
+      "title": "Kunci Pas Karatan dan Kapsul Kadaluarsa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.802109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kota_pintar_(smart_city).md",
+      "title": "Kunci Inggris Digital Kota Metropolis Canggih",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.804253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kotak_kardus.md",
+      "title": "Operasi Kardus Katup Kebahagiaan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.804253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kotak_pensil.md",
+      "title": "Manual Perbaikan Jiwa Kotak Pensil",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.805255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kristal_salju.md",
+      "title": "Bengkel Fraktal Fluktuatif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.806257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kuburan_kapal.md",
+      "title": "Logika Karat di Dermaga Terlupakan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.806257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kuda_nil.md",
+      "title": "Servis Rutin Makhluk Berbobot",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.807364+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kue_macaron.md",
+      "title": "Mekanika Rasa Manis yang Membingungkan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.807364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kue_mochi.md",
+      "title": "Gesekan Kenyal di Gearbox Galaksi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.808367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kunci_inggris.md",
+      "title": "Logika Kunci Pas Bengkok",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.809143+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kupon_diskon.md",
+      "title": "Logika Oli Sampingan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.809143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kupu-kupu.md",
+      "title": "Baut Bersayap dan Kunci Inggris Terbang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.810145+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kursi_beroda.md",
+      "title": "Bengkel Segala Bisa Kecuali Yang Jelas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.810145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_kursi_goyang.md",
+      "title": "Goyangan Statis Sang Mekanik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.810145+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_label_harga.md",
+      "title": "Reparasi Realitas Rupiah Renggang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.811577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_labirin.md",
+      "title": "Mur Baut Menuju Ketiadaan yang Efisien",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.811577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lagu_anak-anak.md",
+      "title": "Roda Dunia Berputar Aneh Sekali",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.812999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lagu_jadul.md",
+      "title": "Nada Sumbang Mesin Penggerutu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.813611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lagu_pengantar_tidur.md",
+      "title": "Harmoni Mendengkur di Garasi Pak Tua",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.813611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lampion.md",
+      "title": "Lentera Tersandung Kabel Jumper",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.814613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lampu_sorot.md",
+      "title": "Cahaya Paling Menyebalkan Sedunia",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.814613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lampu_tidur.md",
+      "title": "Klinik Kelap Kelip Malam",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.815540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_latihan_kebugaran.md",
+      "title": "Otot Mengencang Baut Mengendor",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.815540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_layang-layang.md",
+      "title": "Angin Tak Patuh Pada Protokol",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.815540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_layout_dark_mode.md",
+      "title": "Estetika Kelam di Sudut Gang Buntu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.817003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lemak_nabati.md",
+      "title": "Operasi Darurat Pengocok Mentega",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.817003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lemari_laci.md",
+      "title": "Logika Lemari Lancung Lancar Jaya",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.818006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lilin_ulang_tahun.md",
+      "title": "Nyala Abadi di Bengkel Harapan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.818543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_loket.md",
+      "title": "Formulir Tujuh Lapis dan Misteri Pemanggang Roti",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.818543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_lumpur.md",
+      "title": "Lumpur Melawan Logika",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.819546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mahkota.md",
+      "title": "Servis Tahunan Permata Negara",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.819546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mahluk_mitologi.md",
+      "title": "Prosedur Standar Operasional Pegasi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.819546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_main_hujan.md",
+      "title": "Mekanika Kuantum Air Hujan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.820878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_majalah_fesyen.md",
+      "title": "Kilap Oli dan Lipstik Merah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.820878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_makanan_beku.md",
+      "title": "Dingin Kaku Dapat Servis Hangat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.821881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_makanan_impor.md",
+      "title": "Ketika Cumi Menginvasi Ketel Anda",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.822327+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_makanan_manis.md",
+      "title": "Servis Total Lapisan Gula",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.822327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_makanan_mentah.md",
+      "title": "Servis Darurat Daging Keras Kepala",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.823329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_manisan.md",
+      "title": "Bengkel Pelicin Sukrosa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.823329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_map_folder.md",
+      "title": "Klinik Kardus Ketiga Dari Kiri",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.824377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_marmer.md",
+      "title": "Bongkahan Batu Keras Kepala",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.824377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_masker_wajah.md",
+      "title": "Reparasi Raut Muka Rumit",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.825379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_maskot_hewan.md",
+      "title": "Presisi Problematika Peranti Peninggalan Paman",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.825379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mata_kucing.md",
+      "title": "Pantulan Paling Penghakim Sedunia",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.825379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_medali.md",
+      "title": "Reparasi Reputasi Redup",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.826751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_medusa.md",
+      "title": "Servis Tatapan Maut Sentosa Jaya",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.826751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_meja_bundar_ksatria.md",
+      "title": "Para Penjaga Mur Raksasa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.827754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_meme_lucu.md",
+      "title": "Frekuensi Getar dan Filsafat Dongkrak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.829138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_menanam_padi.md",
+      "title": "Butuh Kunci Inggris Untuk Akar Serabut",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.829138+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mentega.md",
+      "title": "Logika Pelumasan Roti Panggang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.830173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mesin_diesel.md",
+      "title": "Perihal Vibrasi Oktan Rendah dan Solusi Cephalopoda",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.831218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mesin_jet.md",
+      "title": "Manual Perbaikan Magnetik Kursi Terbang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.831218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mesin_tik.md",
+      "title": "Bunyi Klik yang Mengguncang Jiwa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.832256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mesin_uap.md",
+      "title": "Manual Perbaikan Beraroma Teh Melati",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.832772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_meteor_jatuh.md",
+      "title": "Manual Perbaikan Benda Langit Liar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.832772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_metode_modern_pesugihan_instan.md",
+      "title": "Roda Keberuntungan Berputar Sedikit Miring",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.833774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_mikrotransaksi.md",
+      "title": "Jangan Tanya Kenapa Teko Anda Marah Tanyakan Berapa Biayanya",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.833774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_minuman_kaleng.md",
+      "title": "Manual Perbaikan Rasa Jeruk",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.834806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_minyak_goreng.md",
+      "title": "Mesin Penggoreng Logika",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.834806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_monopoli.md",
+      "title": "Kunci Pas Takdir Kota Karburator",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.835880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_monumen.md",
+      "title": "Prosedur Standar Perawatan Benda Keras Kepala",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.835880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_museum.md",
+      "title": "Misteri Obeng Pipih Sang Firaun",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.836882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Prosedur Operasional Standar Kadal Raksasa Bersin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.836882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_nail_art.md",
+      "title": "Kunci Pas dan Kuteks Kosmik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.837977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_night_market.md",
+      "title": "Knalpot Bocor di Pasar Senggol Tak Terduga",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.837977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_nitrogen_cair.md",
+      "title": "Dinginnya Keluhan Pagi Hari",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.838979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_nonton_maraton_(binge_watching).md",
+      "title": "Misteri Knalpot Berbisik dan Serangan Nonton Global",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.838979+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_oli_mesin.md",
+      "title": "Dongkrak Takdir Mekanik Malang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.839979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_oven_(utk_makanan).md",
+      "title": "Oven Rewel dan Filosofi Obeng Kembang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.839979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pabrik.md",
+      "title": "Mesin Pengganda Kaus Kaki Sebelah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.841142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pameran_budaya.md",
+      "title": "Servis Spiritual Suku Cadang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.841142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_panci_presto.md",
+      "title": "Departemen Perawatan Perangkat Bertekanan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.841142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pandangan_alternatif.md",
+      "title": "Klinik Keseimbangan Benda Mati",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.842517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_papan_tulis.md",
+      "title": "Bengkel Kesayangan Semesta dan Misteri Spidol Merah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.842517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_paradoks.md",
+      "title": "Dongkrak Realitas Pak Bejo",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.842517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_partikel_subatomik.md",
+      "title": "Kunci Inggris Kuantum Bengkel Pak Sobirin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.844110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pasar_malam.md",
+      "title": "Oli Mesin Rasa Gulali",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.844110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pasar_ternak.md",
+      "title": "Manual Perbaikan Ruminansia Gumarang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.845146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pasir_hisap.md",
+      "title": "Solusi Lumpur Pak Sutisna",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.845146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ode Untuk Oli Bekas dan Ambisi Berbayar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.845146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_payung.md",
+      "title": "Manifesto Mekanik Payung Melankolis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.846551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pejabat_penting.md",
+      "title": "Perkara Krusial Pemutar Kaset Tuan Menteri",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.846551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pelapisan_krom.md",
+      "title": "Logika Logam Mengkilap",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.847553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pelet_makanan_ternak.md",
+      "title": "Servis Resonansi Unggas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.848076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pembajakan_(konteks_pertanian).md",
+      "title": "Mesin Traktor yang Berulah Lagi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.848076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pemotong_kuku.md",
+      "title": "Jasa Presisi Ujung Jari",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.849078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_penanda_buku.md",
+      "title": "Bengkel Spesialis Penjepit Kertas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.849078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_penghapus_karet.md",
+      "title": "Dilema Elastis Mekanik Malas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.849078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_penimbunan_(hoarding_disorder).md",
+      "title": "Tumpukan Kemungkinan Tak Terbatas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.850439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_penjilidan.md",
+      "title": "Manual Servis Naratif Karburator Bocor",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.850439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_penumbuh_rambut.md",
+      "title": "Kepala Mobil Kepala Manusia",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.851441+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pergerakan_saham.md",
+      "title": "Reparasi Radio Retak dan Resesi Rabu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.851942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_perhiasan_imitasi.md",
+      "title": "Kilau yang Sengaja Redup",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.851942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_permainan_bekel.md",
+      "title": "Montir Multiverse Mungil",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.852945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_permainan_tebak_kata.md",
+      "title": "Montir Kata Pengganti Mur Baut",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.852945+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bengkel_servis_perbaikan_piala_kemenangan.md",
+      "title": "Trofi Yang Perlu Dikalibrasi Ulang Segera",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.854090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Peranti Panggang Penjelajah Paradoks",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.854090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pintu_keluar.md",
+      "title": "Bengkel Tersesat Di Tikungan Logika",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.855097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pipa_pvc.md",
+      "title": "Nasib Pipa Di Tangan Mekanik Pilihan Semesta",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.855097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pipa_rokok.md",
+      "title": "Montir Melankolis dan Pipa Kakek Buyut",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.857121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_piramid.md",
+      "title": "Servis Rutin Benda Lancip Raksasa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.857121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_plat_nomer_kendaraan.md",
+      "title": "Alfanumerik Penentu Nasib Kendaraan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.858125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_plot_twist.md",
+      "title": "Kunci Pas Hilang Ingatan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.859320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_pohon_sakura.md",
+      "title": "Musim Semi Mesin Murung",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.862308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_popcorn.md",
+      "title": "Mesin Roti Bakar Berondong Jagung",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.863312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_powerbank.md",
+      "title": "Kasus Dangdut Koplo Baterai Portabel",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.864311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_prasasti.md",
+      "title": "Batu Bertuah Atau Cuma Garansi Kadaluwarsa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.864311+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_proposal_bisnis.md",
+      "title": "Proposal Oli Sintetis Rasa Optimisme",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.865693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_prosotan.md",
+      "title": "Di Mana Perosotan Menemukan Jati Dirinya",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.865693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_proyektor_presentasi.md",
+      "title": "Spektrum Presentasi yang Keliru",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.866721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_raja_midas.md",
+      "title": "Sentuhan Emas Pada Knalpot Bocor",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.866721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_rak_buku.md",
+      "title": "Mur Baut dan Makna Yang Hilang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.867771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ramalan_bintang.md",
+      "title": "Oli Bocor di Garis Nasib",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.867771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_rapat_rutin.md",
+      "title": "Prosedur Operasional Standar Pelumas Roda Gila",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.868773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_rice_cooker.md",
+      "title": "Manual Perbaikan Jiwa Panci Elektronik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.868773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_roda_keberuntungan.md",
+      "title": "Roda Takdir dan Oli Samping",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.868773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_rolling_pin_kayu.md",
+      "title": "Utas Terakhir Adonan Kayu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.870147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ruang_guru.md",
+      "title": "Servis Darurat Pendidikan Pinggir Kantin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.870147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ruang_istirahat.md",
+      "title": "Ratapan Oli Bekas dan Misteri Kunci Pas Bengkok",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.871149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_rumah_kaca.md",
+      "title": "Operasi Penyelamatan Kelopak Ngambek",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.871628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_rumput.md",
+      "title": "Rumput Tetangga Selalu Lebih Berisik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.871628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sabuk_pengaman.md",
+      "title": "Perihal Sabuk Pengaman Yang Mengalami Krisis Kepercayaan Diri",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.872630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sabun_cuci_tangan.md",
+      "title": "Manifesto Mekanik Berbusa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.872630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_saham.md",
+      "title": "Mekanik Metafora Mesin Modal",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.872630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_salon_kecantikan.md",
+      "title": "Mesin Mengkilap Rambut Berkilau",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.874040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_saluran_got.md",
+      "title": "Montir Selokan Penyelamat Peradaban Bawah Tanah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.874040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_santan_kelapa.md",
+      "title": "Mesin Menderu Rasa Gurih",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.874040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_saos_tomat.md",
+      "title": "Diagnosa Rasa Asam Manis Mesin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.875712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_saripati.md",
+      "title": "Sentuhan Akhir Spesialis Frekuensi Fundamental",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.876304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_scrabble.md",
+      "title": "Aksara Mesin Berderak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.876304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_script_otomatis.md",
+      "title": "Masa Depan Reparasi Ternyata Belok Kiri",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.877306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_seafood.md",
+      "title": "Garasi Gurita Gemilang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.877306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Garansi Gangguan Masa Depan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.877306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sebatang_bambu.md",
+      "title": "Manual Pemeliharaan Bambu Roda Empat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.878682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sekolah_hewan_peliharaan.md",
+      "title": "Logika Kucing dan Kunci Inggris",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.878682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_seledri.md",
+      "title": "Krisis Krusial Krispi Kriyuk",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.879682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_semir_sepatu.md",
+      "title": "Prosedur Kilap Tingkat Subatomik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.879682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_semprotan_serangga.md",
+      "title": "Servis Sentimental Si Semprot Siluman",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.880685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Yang Merajuk",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.880685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_serat_optik.md",
+      "title": "Kilau Optik di Sarang Mekanik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.881577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_serbet_meja.md",
+      "title": "Prosedur Lipatan Angsa Untuk Pemanggang Roti",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.881577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_seruling.md",
+      "title": "Operasi Nada Sumbang Takdir",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.882686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_servis_online_berbayar.md",
+      "title": "Kunci Inggris Untuk Jiwa Yang Resah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.882686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_shower_gel.md",
+      "title": "Sabun Mandi Rasa Oli Samping",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.882686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Prosedur Operasional Standar Untuk Entitas Pemanggang Roti",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.884032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sinar_matahari.md",
+      "title": "Pusat Perbaikan Masalah Pagi Hari",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.884032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sisa_makanan.md",
+      "title": "Diagnosa Aroma Mesin Roda Empat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.885035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sistem_gacha.md",
+      "title": "Keberuntungan Berminyak di Bengkel Roda Gila",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.885502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sistem_operasi_komputer.md",
+      "title": "Komputer Anda Terlalu Tenang Hari Ini",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.885502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sistem_penanggalan.md",
+      "title": "Manual Servis Kalender Kadaluarsa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.886504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_skuter.md",
+      "title": "Debu Kosmik di Ruang Karburator",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.886504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_slow_cooking.md",
+      "title": "Mesin Gosong Butuh Santan Kental",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.886504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sol_sepatu.md",
+      "title": "Entitas Karet Yang Berdecit Aneh",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.887875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sop_ayam.md",
+      "title": "Reparasi Blender Dengan Kuah Kaldu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.887875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sop_buntut.md",
+      "title": "Diagnosa Dongkrak Berkuah Kaldu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.888877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_spons_cuci_piring.md",
+      "title": "Reparasi Busa Berbunga Masalah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.890378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Mesin Batuk Karena Salah Jepret",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.890378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_stasiun_kereta_api.md",
+      "title": "Riwayat Pelik Dongkrak dan Jadwal Relatif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.891378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_stempel.md",
+      "title": "Cap Jaminan Keputusasaan Otomotif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.891378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_stiker_anak-anak.md",
+      "title": "Regulasi Perekat Visual Kendaraan Bermotor",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.891378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_stiker_di_medsos.md",
+      "title": "Oktan Rendah Emosi Tinggi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.892719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_stop_kontak_listrik.md",
+      "title": "Masalah Arus Bawah Sadar",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.892719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_suara_pengumuman.md",
+      "title": "Bengkel Bunyi Bising Bergema",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.893721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_superfood.md",
+      "title": "Diagnosis Hijau di Bengkel Merah Jambu",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.894300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_surat_jalan_logistik.md",
+      "title": "Perihal Bebek Mesin dan Validasi Sarapan Pagi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.894300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_sushi_sashimi.md",
+      "title": "Presisi Potongan Salmon dan Kunci Pas Sonik",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.895302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_t-rex.md",
+      "title": "Roda Empat Prasejarah Meronta",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.895302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_taksi.md",
+      "title": "Mesin Empati dan Baut Puitis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.896364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tali_jemuran.md",
+      "title": "Servis Rutin Berujung Kusut",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.896364+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tali_rafia.md",
+      "title": "Servis Segala Kusut Pak Broto",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.896364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tali_tambang.md",
+      "title": "Ikatan Kusut Montir Filosofis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.897726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tali_untuk_loncat_tali.md",
+      "title": "Servis Rutin Piranti Loncatan Presisi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.897726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tanda_seru.md",
+      "title": "Simfoni Kepanikan Berlampu Merah",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.898742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tanda_tanya.md",
+      "title": "Pertanyaan Itu Membutuhkan Perawatan Rutin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.898742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tanduk_rusa.md",
+      "title": "Tanduk Itu Perlu Diservis Bukan Dipajang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.899745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Yang Agak Rusak",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.900268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_telenan_(alas_memotong).md",
+      "title": "Kisah Dramatis Sebuah Alat Dapur di Dunia Montir",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.900268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_telepon_umum_jadul.md",
+      "title": "Riwayat Servis Benda Pra-Digital",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.901270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_teleskop.md",
+      "title": "Optik Rusak Realitas Bengkok",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.901270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_telur_(hasil_unggas_piaraan).md",
+      "title": "Balada Frekuensi Kuning Telur dan Knalpot Bocor",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:31.901270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tenaga_surya.md",
+      "title": "Matahari Juga Butuh Kopi Pagi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.902623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tepung_tapioka.md",
+      "title": "Riwayat Aneh Mesin Emosi dan Tepung Kanji",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.902623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tepung_terigu.md",
+      "title": "Bengkel Tepung Pak Slamet",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.902623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_termometer.md",
+      "title": "Presisi Panas Dingin Pinggir Jalan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.903625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_termos.md",
+      "title": "Wadah Panas Dingin Dan Teka-Teki Bengkel Jumadi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.903625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_terumbu_karang.md",
+      "title": "Kunci Pas Koral Kesayangan Paman",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.904964+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tiket_konser.md",
+      "title": "Kunci Inggris Bernyanyi Sumbang",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.904964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_timbangan_badan.md",
+      "title": "Skala Kebenaran yang Agak Bengkok",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.906415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tirai_jendela.md",
+      "title": "Manual Pengoperasian Tirai yang Mengalami Krisis Identitas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.906415+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_topi_fedora.md",
+      "title": "Misteri Mekanis Berbahan Kain Kempa",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.907534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_topi_timah.md",
+      "title": "Frekuensi Liar Di Kepala Pelanggan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.907534+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tornado.md",
+      "title": "Mekanik Melawan Angin Ribut Absurd",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.908678+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bengkel_servis_perbaikan_travel_murah.md",
+      "title": "Perpindahan Ruang Roda Empat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.908678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tupai.md",
+      "title": "Servis Presisi Tingkat Pengerat",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.909679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_tutup_botol.md",
+      "title": "Manual Mundur Manifestasi Mekanis",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.909679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_uang_mainan.md",
+      "title": "Dongkrak Monopoli Penyelamat Dunia Atau Setidaknya Skuter",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.910602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_ulat_bulu.md",
+      "title": "Servis Ulat Spesial Sobirin",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.910602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bengkel_servis_perbaikan_video_VHS.md",
+      "title": "Revolusi Pita Magnetik Yang Terlupakan",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.911604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_visual_novel.md",
+      "title": "Garasi Romansa Otomotif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.911604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_voucher_belanja.md",
+      "title": "Drama Dongkrak Hidrolik dan Kupon Kertas",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.911604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_wahana_rumah_hantu.md",
+      "title": "Perbaikan Teror Malam Jumat Kliwon",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.912963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_wajan_penggorengan.md",
+      "title": "Spesialis Alat Dapur Trauma Tumpul",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.912963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_waterpark.md",
+      "title": "Air Mengalir Sampai Jauh Tapi Tidak Begitu Jauh",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.913965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_writer_s_block.md",
+      "title": "Bengkel Kalimat Mampet Knalpot Puisi",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.914444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bengkel_servis_perbaikan_zat_besi.md",
+      "title": "Prosedur Standar Perawatan Kurcaci Taman Korosif",
+      "path": "gemini/benda/388 Bengkel Servis/bengkel_servis_perbaikan_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:31.914444+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 407,
+  "readingTimeMinutes": 2073,
+  "totalFileCount": 407,
+  "totalReadingTimeMinutes": 2073,
+  "lastUpdated": "2025-05-09T03:38:20.924644+00:00"
+}

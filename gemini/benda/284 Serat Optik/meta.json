@@ -1,0 +1,2812 @@
+{
+  "name": "284 Serat Optik",
+  "path": "gemini/benda/284 Serat Optik",
+  "files": [
+    {
+      "name": "serat_optik_CSS_di_html.md",
+      "title": "Simfoni Bor dan Div yang Bergeser",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.499601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_DLC_(Downloadable_Content).md",
+      "title": "Kabel Misterius di Gang Buntu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.500976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_Highlighter_warna-warni.md",
+      "title": "Kronika Kabel Kusut dan Krisis Krayon Neon",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.502213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_TV_hitam_putih.md",
+      "title": "Piksel Abu Abu di Era Gigabit",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.502213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_abakus_sempoa.md",
+      "title": "Gesekan Manik di Jalur Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.503215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_abominable_snowman.md",
+      "title": "Koneksi Dingin di Puncak Dunia",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.503927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_acara_17_agustusan.md",
+      "title": "Konektivitas Merdeka di Kampung Suka Ribut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.503927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_acara_sains_populer_di_tv.md",
+      "title": "Kabel Ajaib Penyebab Pusing Tujuh Keliling",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.504989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_adonan_semen.md",
+      "title": "Hari Ketika Internet Menjadi Agak Keras Kepala",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.504989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_agenda_kerja.md",
+      "title": "Kegalauan Kabel dan Kalender Kepala Biro",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.506194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_air_kelapa.md",
+      "title": "Infrastruktur Air Kelapa Nasional",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.506194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_air_putih.md",
+      "title": "Misteri Molekul Megabit",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.507207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_alat_dapur.md",
+      "title": "Revolusi Dapur Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.507207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_alat_kantor.md",
+      "title": "Kabel Kusut Jiwa Resah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.508065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_alat_olahraga.md",
+      "title": "Cahaya Membakar Kalori",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.508065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_alat_pel.md",
+      "title": "Insiden Kabel Optik di Departemen Pel",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.509067+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_alat_pembuka_botol.md",
+      "title": "Kegaduhan Kromatik Sebuah Pembuka",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.509067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_alat_pembuka_kaleng.md",
+      "title": "Koneksi Kaleng Sarden Kiamat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.510295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_alat_rumah_tangga.md",
+      "title": "Roti Bakar Zaman Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.510295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_alat_sekolah.md",
+      "title": "Sindrom Kabel Kusut Sekolah Unggulan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.511297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_amuba.md",
+      "title": "Kasus Serat Kusut dan Protoplasma Pemikir",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.511297+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_anak_magang.md",
+      "title": "Gulungan Cahaya dan Kegelisahan Kafein",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.512133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_angin_sepoi-sepoi.md",
+      "title": "Manual Mengupas Angin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.512133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_angka_keberuntungan.md",
+      "title": "Frekuensi Hoki di Kabel Kaca",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.513135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_angka_sial.md",
+      "title": "Sinyal Malapetaka Memancar Dari Angka Keramat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.513135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_animatronik.md",
+      "title": "Kabel Pelangi dan Ambisi Sang Profesor",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.513135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_antrian_panjang.md",
+      "title": "Simfoni Serat Statis Sepanjang Trotoar",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.514460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_api_unggun.md",
+      "title": "Kabel Menyala di Tengah Hutan Entah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.514460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_apokalips_zombie.md",
+      "title": "Jaringan Lambat Menuju Kematian Ceria",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.515462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_aromaterapi.md",
+      "title": "Transmisi Wangi Melalui Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.515462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_asap_tebal.md",
+      "title": "Gelombang Cahaya di Lautan Kabut Roti Gosong",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.515462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_asinan_acar.md",
+      "title": "Krisis Krispi Kriya Kaca",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.516864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_aspirin.md",
+      "title": "Resonansi Asetilsalisilat di Jalur Data",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.517943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_atap_genteng.md",
+      "title": "Anomali Cahaya di Sudut Atap",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.517943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_babi_hutan.md",
+      "title": "Kabel Ngadat Akibat Babi Ngedat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.518948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_baca_pidato.md",
+      "title": "Transmisi Kesadaran Yang Agak Terganggu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.518948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bahasa_buatan.md",
+      "title": "Panduan Terjemahan Cahaya Tak Sengaja",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.520237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bahasa_hewan.md",
+      "title": "Percakapan Serat Dengan Mamalia Pengerat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.520824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bahasa_non-verbal.md",
+      "title": "Kedutan Kabel di Kilometer Tujuh Ribu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.520824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_baju_selam.md",
+      "title": "Sambungan Laut Dalam Rasa Lobster",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.521827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_baking_soda.md",
+      "title": "Hikayat Kabel dan Bubuk Ajaib Perumahan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.521827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_balai_kota.md",
+      "title": "Kilauan Koneksi Kota Praja",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.521827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_balapan_karung.md",
+      "title": "Lompatan Kuantum Karung Goni",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.523144+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_balon_udara_mainan.md",
+      "title": "Insiden Serabut Cahaya dan Aerodinamika Karet",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.523144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_bambu.md",
+      "title": "Sambungan Bambu Berkecepatan Tak Terduga",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.523144+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_bandara.md",
+      "title": "Spektrum Kaca Bengkok Terminal Tiga",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.524608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bangku_sekolah.md",
+      "title": "Koneksi Cepat Pikiran Lambat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.524608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_barang_KW_imitasi.md",
+      "title": "Kabel Cahaya Cap Aspal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.525689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_barang_dari_kayu.md",
+      "title": "Kursi Kayu Berkilau Pemancar Kode Rahasia",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.525689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_baterai.md",
+      "title": "Hari Ketika Perangko Berpendar",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.526690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_batu_karang.md",
+      "title": "Terumbu yang Menuntut Streaming Lancar",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.526690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_batu_permata.md",
+      "title": "Sinyal Sendu Batu Mulia",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.527746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_batu_sungai.md",
+      "title": "Cahaya Berkilau di Dasar Kerikil",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.527746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bayam.md",
+      "title": "Koneksi Hijau Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.528594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_belajar_sistem_flashcard.md",
+      "title": "Koneksi Serabut Pikiran Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.528594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_benih.md",
+      "title": "Transmisi Tauge Turbo",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.529596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_beton.md",
+      "title": "Beton Berbisik di Jalur Data",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.529596+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_bilangan_tak_berhingga.md",
+      "title": "Ketika Kabel Optik Mulai Berhitung",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.530416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bintang_laut.md",
+      "title": "Koneksi Ngadat Akibat Hewan Laut Berduri",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.530416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_bis_kota.md",
+      "title": "Sambungan Cahaya Rute Tujuh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.530416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_blender_dapur.md",
+      "title": "Kecepatan Cahaya Rasa Alpukat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.531750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_bola_kristal.md",
+      "title": "Ramalan Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.531750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bonsai.md",
+      "title": "Pohon Kerdil Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.532780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bor_tanah.md",
+      "title": "Lubang Kelima di Simpang Tiga",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.532780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_botol_susu_bayi.md",
+      "title": "Jaringan Laktosa Super Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.532780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_branding_produk.md",
+      "title": "Koneksi Berkilau Rasa Roti Panggang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.534143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_brownies_coklat.md",
+      "title": "Koneksi Rasa Coklat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.534143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_buah_apukat.md",
+      "title": "Jaringan Lemak Nabati",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.535403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bubur_(konteks__makanan).md",
+      "title": "Kisah Serat dan Sendok yang Tak Selaras",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.535403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_buket_bunga.md",
+      "title": "Spektrum Aroma di Penghujung Jalur Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.535403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_buku_bergambar.md",
+      "title": "Cahaya Aneh di Ujung Kabel",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.536866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_buku_mewarnai.md",
+      "title": "Epik Kabel Optik dan Krisis Krayon Kromatik",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.536866+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_buku_pelajaran_bahasa_inggris.md",
+      "title": "Serat Bahasa Dunia Lain",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.537868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_buku_tahunan.md",
+      "title": "Kenangan Berkilau di Ujung Kabel",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.538296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_buku_teka-teki_silang.md",
+      "title": "Kekusutan Optik di Halaman 7 Down",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.538834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bumper_cars.md",
+      "title": "Senggolan Digital di Arena Riang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.539370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bunga_bangkai.md",
+      "title": "Aroma Kabel Optik Melanda Komplek",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.539370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_bunga_matahari.md",
+      "title": "Bunga Mekar Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.539370+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_capybara.md",
+      "title": "Misteri Pijat Serat Empat Kaki",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.540869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_cara_baru_pengawetan_makanan.md",
+      "title": "Cahaya Abadi Mentimun Ibu Ratna",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.541256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_cat_air.md",
+      "title": "Spektrum Warna Koneksi Lambat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.541256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_caviar.md",
+      "title": "Santapan Cahaya dari Perut Bumi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.542438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_cawan_mangkok.md",
+      "title": "Mangkuk Serat Menuju Antartika",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.542438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_celengan.md",
+      "title": "Proyek Percepatan Finansial Porselen",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.543440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_cengkeh.md",
+      "title": "Aroma Terjaring Serat Murup",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.543440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_cerita_versi_revisionis.md",
+      "title": "Cahaya yang Sedikit Bengkok",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.543440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_cheat_game.md",
+      "title": "Sambungan Serat Kecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.544735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_daerah_kutub.md",
+      "title": "Proyeksi Cahaya di Negeri Putih Abadi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.544735+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Cahaya di Ujung Terowongan Pencernaan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.544735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Serabut Cahaya dan Daftar Dosa Nutrisi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.546182+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_daun_kering.md",
+      "title": "Misteri Komunikasi Ranting Kering",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.546182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_debu.md",
+      "title": "Protokol Pembersihan Partikel Prediktif",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.547184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_deja_vu.md",
+      "title": "Kabel Serat Meretas Memori",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.547184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_dendeng.md",
+      "title": "Koneksi Rasa Daging Kering",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.547184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_di_atas_meja_makan.md",
+      "title": "Kabel Optik Diantara Rendang dan Sambal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.548557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_diet_keto.md",
+      "title": "Spektrum Gurih di Jalur Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.548557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_diet_paleo.md",
+      "title": "Serat Purba Membawa Berita",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.549785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_dispenser.md",
+      "title": "Misteri Hidrasi Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.550791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_dodecahedron.md",
+      "title": "Benda Aneh Penyebab Internet Lambat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.550791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_dramatic_entrance.md",
+      "title": "Ketika Kabel Menjadi Biang Keladi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.550791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_dramatic_exit.md",
+      "title": "Kabel Terakhir Sebelum Pensiun",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.551792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_durian.md",
+      "title": "Anomali Aroma di Jalur Data",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.552641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Sambungan Siluman Serat Sintetis",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.552641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_efek_placebo.md",
+      "title": "Kabel Berkilau Menyembuhkan Segalanya Mungkin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.553643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_emas_sepuhan.md",
+      "title": "Jaringan Emas Kota Entah Berantah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.553643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_emoji_dan_atau_emoticon.md",
+      "title": "Fenomena Pipa Cahaya Berwajah Senyum",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.553643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_ending_alternatif.md",
+      "title": "Jaringan Serabut Takdir Di Bawah Aspal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.554989+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_flash_disk.md",
+      "title": "Birokrasi Berkilau dan Perangkat Lupa",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.554989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_food_court.md",
+      "title": "Santap Siang Serat Sentosa",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.555992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_foto_orang_penting_di_dinding.md",
+      "title": "Piksel Pecah di Balik Potret Kaku",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.556384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_fotokopi.md",
+      "title": "Prosedur Salinan Berkas Cahaya Kilometer Tujuh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.556826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_game_RPG.md",
+      "title": "Kabel Ajaib Penjelajah Dunia Pixel",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.556826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_game_bajakan.md",
+      "title": "Piksel Pecah di Persimpangan Pagi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.557828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_game_open_world.md",
+      "title": "Sambungan Terputus Menuju Kewarasan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.557828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_ganggang.md",
+      "title": "Kisruh Lendir Hijau Di Jalur Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.558907+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_gantungan_baju.md",
+      "title": "Lemari Arsip Penentu Nasib Jaringan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.558907+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_garansi.md",
+      "title": "Prosedur Standar Pemulihan Kewarasan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.559909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_gayung_air.md",
+      "title": "Kabel Licin dan Sendok Air Keramat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.560307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_genangan.md",
+      "title": "Misteri Refraksi Genangan Basah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.560858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_gergaji.md",
+      "title": "Cahaya yang Terpotong di Ujung Gergaji",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.560858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_gorong-gorong_kota.md",
+      "title": "Misteri Koneksi Bawah Tanah yang Menggelitik",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.561860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_grafika_komputer.md",
+      "title": "Piksel Berhamburan di Ujung Pelangi Serat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.562225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_green_energy.md",
+      "title": "Koneksi Kilat Menuju Kicauan Kelas Dunia",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.562225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_gula_pasir.md",
+      "title": "Kabel Manis Berujung Krisis",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.563227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_gulai_kambing.md",
+      "title": "Resonansi Rempah Di Jalur Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.563227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_gurita.md",
+      "title": "Koneksi Kusut Delapan Lengan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.563227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_hadiah_promo.md",
+      "title": "Sambungan Cahaya Berhadiah Aneh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.564611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_halloween.md",
+      "title": "Kabel Keramat Menjelang Senja",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.564611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_happily_ever_after.md",
+      "title": "Jaringan Kebahagiaan Yang Agak Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.566440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_hiasan_dinding.md",
+      "title": "Kilauan Kabel di Dinding Kesunyian",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.566440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_hidroponik.md",
+      "title": "Taruhan Tomat di Jalur Cepat Internet",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.567451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_higienitas.md",
+      "title": "Rumah Bersih Berkat Foton Murni",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.567451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_hitungan_1+1=2.md",
+      "title": "Kabel Kusut Logika Kota Gemuruh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.568465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_hompimpa.md",
+      "title": "Keputusan Sekejap Serat Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.568465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_idle_game.md",
+      "title": "Proyek Penggalian Paling Membosankan Sedunia",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.569478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_igloo.md",
+      "title": "Koneksi Dingin Menuju Entah Kemana",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.569478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_ikan_bandeng.md",
+      "title": "Jaringan Amis Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.570434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_ikan_kepala.md",
+      "title": "Insiden Serabut Optik di Departemen Perikanan Darat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.570434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_ikan_sidat.md",
+      "title": "Anguilla dan Cahaya yang Terlalu Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.571490+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_ilalang_(alang-alang).md",
+      "title": "Ketika Rumput Lebih Cepat dari Pikiran",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.571981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_info_genetik_DNA.md",
+      "title": "Kabel Jiwa yang Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.571981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_interpretive_dance.md",
+      "title": "Kabel Jiwa Berpilin Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.571981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Menghitung Serat dalam Tumpukan Stok",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.573482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jadwal_mendadak.md",
+      "title": "Opera Sabun Kabel Optik",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.573482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_jaket.md",
+      "title": "Fenomena Fesyen Fotonik di Pelosok Paling Terpencil",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.574552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jaket_hujan.md",
+      "title": "Jaket Anti Air Pengirim Data",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.574552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jam_pasir.md",
+      "title": "Manual Memperlambat Informasi Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.575553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jam_saku.md",
+      "title": "Kabel Waktu Yang Sedikit Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.575553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jamu_tradisional.md",
+      "title": "Logika Optik Nenek Sihir Jamu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.576403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jamur.md",
+      "title": "Jaringan Jamur Menjangkau Jiwa",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.576403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_jamur_truffle.md",
+      "title": "Operasi Miselium Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.576403+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_jaringan_server.md",
+      "title": "Koneksi Kosmik Kabel Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.577485+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_jebakan_perangkap.md",
+      "title": "Kabel Penyambung Kewarasan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.578232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jembatan_gantung.md",
+      "title": "Konektivitas Goyah Di Atas Jurang Ketinggalan Zaman",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.578232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_jepit_rambut.md",
+      "title": "Jepit Rambut Pembawa Sinyal Puitis",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.579266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jepitan_baju.md",
+      "title": "Kekacauan Kabel dan Klip di Gang Belakang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.579266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_jump_scare.md",
+      "title": "Koneksi Kacau Kota Kucing Kaget",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.580268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kaca_pembesar.md",
+      "title": "Perburuan Sinyal Tersesat di Bawah Karpet",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.580268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kain_lap.md",
+      "title": "Insiden Pembersih Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.581542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kalkun.md",
+      "title": "Kiamat Kecil di Jalur Data Unggas",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.581542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kamera_film.md",
+      "title": "Potret Masa Depan Berlumur Selai",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.582542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kamera_pinhole.md",
+      "title": "Rekaman Remang Dari Ujung Serat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.582542+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kaos_sablon.md",
+      "title": "Serat Cahaya Menyulam Kekacauan Tekstil",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.583584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kapak_batu.md",
+      "title": "Koneksi Prasejarah Era Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.583584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_karaoke.md",
+      "title": "Simfoni Sumbang Jaringan Super Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.584544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_karat_logam.md",
+      "title": "Paradoks Penghantar Pesan Berkarat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.584544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_karet_gelang.md",
+      "title": "Simfoni Sumbat Karet Kota Depok",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.585546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kari_ayam.md",
+      "title": "Koneksi Citarasa yang Terputus-putus",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.585546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_karnaval.md",
+      "title": "Lampu Centrifugal Manisan Global",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.586414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kartu_koleksi.md",
+      "title": "Koneksi Berkilau di Bawah Meja",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.586414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kartu_kredit.md",
+      "title": "Kabel Ungu Lavender dan Beban Tanpa Batas",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.587587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kartu_remi.md",
+      "title": "Balada Fotonik Permainan Kartu Lokal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.587587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_karung_goni.md",
+      "title": "Kabel Kasar Sambungan Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.587587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kayu_bakar.md",
+      "title": "Transmisi Terhangat di Hutan Belantara",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.588937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_keamanan_siber.md",
+      "title": "Koneksi Gelap di Ujung Kabel Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.588937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kebun_buah.md",
+      "title": "Konspirasi Jambu di Jalur Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.588937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kecap_manis.md",
+      "title": "Jaringan Gelap Manis Berlendir",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.590337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kedelai.md",
+      "title": "Sambungan Terputus Rasa Tahu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.590337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kelinci.md",
+      "title": "Jaringan Kelinci Kabel Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.591339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kembang_api.md",
+      "title": "Ledakan Cahaya di Ujung Kabel",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.591339+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_kenaikan_gaji.md",
+      "title": "Kabel Harapan Menuju Dompet Tebal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.591339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_kenaikan_pangkat.md",
+      "title": "Jalan Licin Menuju Jabatan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.592711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kepadatan_penduduk.md",
+      "title": "Kabel Kusut di Kota Sesak",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.592711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kepunahan_dinosaurus.md",
+      "title": "Jaringan Kuno dan Kadal Raksasa yang Terlalu Banyak Berpikir",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.592711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_keramba_ikan.md",
+      "title": "Koneksi Kosmis Keramba Komunal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.593940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_keramik_antik.md",
+      "title": "Guci Porselen Pembawa Paket Data",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.594767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_keran_air.md",
+      "title": "Simfoni Sumbat Sambungan Serat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.594767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kerja_part_time.md",
+      "title": "Transmisi Data dan Derita Paruh Waktu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.594767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kertas_karbon.md",
+      "title": "Kegagalan Transmisi Salinan Ketiga",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.595800+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_keyboard_komputer.md",
+      "title": "Kabel Kusut Pikiran Jernih",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.596850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_kincir_angin.md",
+      "title": "Turbin Pembawa Sinyal yang Bingung",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.596850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kloning_makhluk.md",
+      "title": "Proyek Penggandaan Jaz Berbasis Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.597885+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_klub_debat.md",
+      "title": "Perdebatan Dengan Kecepatan Foton",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.614310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kolam_hias.md",
+      "title": "Misteri Optik Dasar Empang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.615690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kolam_renang.md",
+      "title": "Insiden Oranye di Tirta Menggenang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.616742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kolong_tempat_tidur.md",
+      "title": "Gelombang Cahaya Di Bawah Kasur Lipat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.617771+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_komik_jepang_(manga).md",
+      "title": "Anomali Jalur Cahaya Komikal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.617771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_kompor.md",
+      "title": "Insiden Kabel Hangat dan Sup Dingin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.618784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kota_obat.md",
+      "title": "Koneksi Emosi Stabil Waraskarta",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.618784+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_kotak_kardus.md",
+      "title": "Transmisi Data Berbulu Halus",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.620971+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kotak_pensil.md",
+      "title": "Petunjuk Instalasi Yang Terlalu Harfiah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.622450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kristal_salju.md",
+      "title": "Sambungan Dingin di Jalur Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.623454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kuburan_kapal.md",
+      "title": "Kisah Kabel Bawah Laut dan Kapal Karam yang Agak Merepotkan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.623454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kubus_rubik.md",
+      "title": "Algoritma Kusut Gedung Paramitra",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.624454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kue_macaron.md",
+      "title": "Koneksi Cahaya Rasa Vanila",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.628620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kue_mochi.md",
+      "title": "Revolusi Kenyal di Era Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.628620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kunci_inggris.md",
+      "title": "Perkara Sambungan Lemot dan Alat Berat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.629619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kupon_diskon.md",
+      "title": "Transmisi Hemat Berujung Malapetaka Kertas",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.629619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_kupu-kupu.md",
+      "title": "Koneksi Kepompong Warna Warni",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.644943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_kursi_beroda.md",
+      "title": "Dilema Kecepatan Cahaya di Lorong Tujuh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.645948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_kursi_goyang.md",
+      "title": "Kursi Goyang Penyimpul Kabel Abadi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.646954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_label_harga.md",
+      "title": "Kabel Ungu dan Misteri Label Harga Supermarket",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.646954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_labirin.md",
+      "title": "Jalur Cahaya Ruwet Tak Berujung",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.648968+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_lagu_anak-anak.md",
+      "title": "Balada Kabel Optik Berirama Bebek",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.649973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_lagu_jadul.md",
+      "title": "Kabel Bercahaya Bernyanyi Sendu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.650979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_lagu_pengantar_tidur.md",
+      "title": "Harmoni Cahaya Pengantar Lelap",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.655743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_lampu_sorot.md",
+      "title": "Opera Cahaya Pak Bronto yang Sedikit Menyimpang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.656878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_latihan_kebugaran.md",
+      "title": "Kecepatan Cahaya Kalori Terbakar",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.656878+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_lemak_nabati.md",
+      "title": "Krisis Kolesterol Kabel Kota Kembang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.658051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_lemari_laci.md",
+      "title": "Kecepatan Cahaya di Laci Nenek",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.658051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_lilin_ulang_tahun.md",
+      "title": "Jaringan Tiup Harapan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.659055+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_loket.md",
+      "title": "Saluran Serat Perasaan Campur Aduk",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.659055+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_lumpur.md",
+      "title": "Kabel Kusut Lumpur Lengket",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.660059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_mahkota.md",
+      "title": "Kilauan Tak Terduga di Etalase Berdebu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.660059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_mahluk_mitologi.md",
+      "title": "Koneksi Gaib Desa Sukamaju",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.661494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_majalah_fesyen.md",
+      "title": "Kabel Berkilau di Catwalk Data",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.661494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_makanan_impor.md",
+      "title": "Kudapan Kuantum Nyonya Laksmi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.662496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_makanan_manis.md",
+      "title": "Manisnya Sinyal yang Tersesat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.663204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_makanan_mentah.md",
+      "title": "Koneksi Optik Perut Kosong",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.663204+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_manisan.md",
+      "title": "Piksel Berlapis Gula",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.665724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_map_folder.md",
+      "title": "Keajaiban Beige di Departemen Kabel",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.665724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_marmer.md",
+      "title": "Koneksi Batu Serat Maha Kilat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.667391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_masker_wajah.md",
+      "title": "Kecantikan Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.668393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_maskot_hewan.md",
+      "title": "Kegemparan Kabel Optik Si Kawan Berbulu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.668393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_medali.md",
+      "title": "Koneksi Cahaya Pembawa Lomba Tatap",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.668393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_medusa.md",
+      "title": "Tatapan Maut Jaringan Lambat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.669818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_meja_bundar_ksatria.md",
+      "title": "Pertemuan Tingkat Kabel Yang Mulia",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.669818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_meme_lucu.md",
+      "title": "Meme Lambat Akibat Kabel Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.670820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_menanam_padi.md",
+      "title": "Infrastruktur Subur di Sawah Pak Bejo",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.670820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_mengukus_(steaming).md",
+      "title": "Transmisi Rasa di Jalur Kaca",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.671821+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_mentega.md",
+      "title": "Kiamat Kecil di Kabel Dapur",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.671821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_mercusuar.md",
+      "title": "Cahaya Pembawa Pesan Atau Sekadar Tagihan Listrik",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.673028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_meriam.md",
+      "title": "Proyeksi Luminositas Balistik",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.673028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_meteor_jatuh.md",
+      "title": "Koneksi Kosmik Kota Kecil",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.674059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_metode_modern_pesugihan_instan.md",
+      "title": "Serat Nasib Super Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.674059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_mikrotransaksi.md",
+      "title": "Serat Optik dan Seni Menagih Receh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.675258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_minotaur.md",
+      "title": "Infrastruktur Bertanduk di Kota Kecil",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.676260+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_minuman_kaleng.md",
+      "title": "Koneksi Rasa Kuantum",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.676880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_mixer_kue.md",
+      "title": "Adonan Mengirim Sinyal Bahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.676880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_monopoli.md",
+      "title": "Kabel Kusut Pikiran Pak Karsito",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.676880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_monumen.md",
+      "title": "Patung Penyedot Sinyal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.678062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_museum.md",
+      "title": "Museum Serat Dan Misteri Batu Loncatan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.678882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Naga Gigabit dan Petualangan Serat Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.678882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_nail_art.md",
+      "title": "Transmisi Cahaya Melalui Kutikula",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.679884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_nama_produk.md",
+      "title": "Koneksi Kosmik Kabel Coklat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.679884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_neanderthal.md",
+      "title": "Neanderthal Menyambung Dunia Maya Prasejarah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.680927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_nitrogen_cair.md",
+      "title": "Insiden Pendinginan Super Kuantum Pak Bambang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.680927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_nonton_maraton_(binge_watching).md",
+      "title": "Kecepatan Cahaya Pikiran Tetangga",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.682066+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_oven_(utk_makanan).md",
+      "title": "Cahaya Membakar Roti Pisang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.682066+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_pabrik.md",
+      "title": "Kekusutan Serat Optik di Pabrik Pengolah Rasa Bersalah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.683410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pameran_budaya.md",
+      "title": "Kabel Kusut Warisan Leluhur",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.683410+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_panci_presto.md",
+      "title": "Kecepatan Cahaya Rasa Daging Sapi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.684412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pandangan_alternatif.md",
+      "title": "Pikiran Bocor di Jalur Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.684412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_panel_kontrol.md",
+      "title": "Koneksi Terputus di Departemen Hal Sepele",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.685499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_papan_tulis.md",
+      "title": "Manifesto Acak di Papan Tulis Hijau Tua",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.685499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_paradoks.md",
+      "title": "Sambungan Serat Salah Sambat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.686501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_partikel_subatomik.md",
+      "title": "Serat Kusut Partikel Ngambek",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.686501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pasar_malam.md",
+      "title": "Kabel Gemerlap di Antara Komidi Putar Berkarat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.687501+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_pasar_ternak.md",
+      "title": "Kabel Keramat Kandang Komunal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.687501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pasir_hisap.md",
+      "title": "Insiden Serat Lembek di Rawa Keputusasaan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.688716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_patung_manusia_salju.md",
+      "title": "Koneksi Dingin Tak Terduga",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.688716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Sambungan Jiwa Berbayar",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.689802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_payung.md",
+      "title": "Payung Pengantar Pesan Kilat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.689802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_pelapisan_krom.md",
+      "title": "Logika Pemolesan Pikiran",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.689802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pemotong_kuku.md",
+      "title": "Sambungan Ganjil Peningkat Selera",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.691248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_penanda_buku.md",
+      "title": "Kabel Takdir dan Lipatan Kertas Penentu Nasib",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.691248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_penghapus_karet.md",
+      "title": "Kabel Ajaib dan Karet Pembebas",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.692563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_penimbunan_(hoarding_disorder).md",
+      "title": "Kabel Kusut Menuju Pencerahan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.692563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_penjilidan.md",
+      "title": "Cahaya di Ujung Benang Jahit",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.693565+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_penumbuh_rambut.md",
+      "title": "Folikel Fotonik Fiasco",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.694261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_penyeberangan_jalan.md",
+      "title": "Lintasan Serat Menuju Warung Sebelah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.694261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_pepaya.md",
+      "title": "Revolusi Digital Rasa Getah Pepaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.695263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_percetakan.md",
+      "title": "Lumatan Kabel di Pabrik Kata-Kata",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.695263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_perhiasan_imitasi.md",
+      "title": "Kilauan Kuantum di Jalur Data yang Salah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.695263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_permainan_bekel.md",
+      "title": "Anomali Pantulan Bola Karet Kelurahan Mekar Jaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.696641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_permainan_roguelike.md",
+      "title": "Algoritma Acak Departemen Sumber Daya Manusia",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.696641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_permainan_tebak_kata.md",
+      "title": "Teka Teki Optik Global Menggila",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.697644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_perpustakaan.md",
+      "title": "Cahaya di Ujung Pengetahuan yang Agak Bengkok",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.698375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_persediaan.md",
+      "title": "Insiden Penyusutan Benang Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.698863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_piala_kemenangan.md",
+      "title": "Trofi Berkilau di Ujung Kabel",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.698863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Manifesto Magenta yang Mengkhawatirkan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.699865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pintu_keluar.md",
+      "title": "Kabel Nasib dan Pintu Takdir",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.700458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pipa_pvc.md",
+      "title": "Telekomunikasi Perut Lapar",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.700458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pipa_rokok.md",
+      "title": "Pipa Penyadap Jiwa Beraroma Tembakau",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.700458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_piramid.md",
+      "title": "Bangunan Lancip Berteknologi Gatal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.702060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_plat_nomer_kendaraan.md",
+      "title": "Frekuensi Salah Sambung Plat Nomor",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.702600+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_plot_twist.md",
+      "title": "Sambungan Jiwa Berkecepatan Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.702600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_pohon_sakura.md",
+      "title": "Jaringan Bunga Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.702600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pojok_terpencil_kota.md",
+      "title": "Gulungan Kabel Pembawa Nasib Aneh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.704063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pompa_vakum.md",
+      "title": "Ketika Foton Tersedak Kehampaan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.704693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_prasasti.md",
+      "title": "Batu Bertuah Zaman Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.704693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_printer_dot_matrix.md",
+      "title": "Simfoni Serat Optik di Meja Kerja yang Lelah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.705695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_proposal_bisnis.md",
+      "title": "Proyeksi Cahaya Paling Menguntungkan Sejagat Raya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.705695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_prosotan.md",
+      "title": "Percepatan Data Lewat Jalur Licin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.706921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_proyektor_presentasi.md",
+      "title": "Sinar Berkilau di Ujung Koneksi yang Terputus",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.706921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_pulau_terpencil.md",
+      "title": "Koneksi Spiritual di Pulau Kabel Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.706921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_pusat_oleh-oleh_khas.md",
+      "title": "Kilatan Kenangan di Rak Keripik",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.707923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_rak_buku.md",
+      "title": "Manual Perawatan Rak Buku Era Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.708677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_ramalan_bintang.md",
+      "title": "Koneksi Kosmik Kabel Kusut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.708677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_rapat_rutin.md",
+      "title": "Frekuensi Aneh di Pertemuan Rutin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.709679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_rautan_pensil.md",
+      "title": "Ketajaman Koneksi yang Meragukan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.709679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Misteri Kabel Putus dan Naga Bersin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.710679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_rice_cooker.md",
+      "title": "Proyek Nasi Optik Pak Broto",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.710679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_roda_keberuntungan.md",
+      "title": "Frekuensi Nasib Buruk yang Optikal",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.711869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_roller_coaster.md",
+      "title": "Operasi Kilat di Rel Berkarat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.711869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_rolling_pin_kayu.md",
+      "title": "Frekuensi Ganjil Penggilas Adonan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.712761+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_ruang_istirahat.md",
+      "title": "Sinyal Ketenangan di Dasar Cangkir Kopi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.712761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_rumah_kaca.md",
+      "title": "Cahaya Aneh di Kebun Pak Barnaby",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.713763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_rumput.md",
+      "title": "Rumput Juga Butuh Bandwidth",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.713763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_sabuk_pengaman.md",
+      "title": "Sabuk Pengaman Generasi Berikutnya yang Tiba Terlalu Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.714781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_sabun_cuci_tangan.md",
+      "title": "Luminositas Cairan Pencuci Tangan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.714781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_salon_kecantikan.md",
+      "title": "Estetika Fiber Optik dan Kutukan Rambut Berkilau",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.715872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_saluran_got.md",
+      "title": "Koneksi Bawah Tanah yang Agak Licin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.715872+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_santan_kelapa.md",
+      "title": "Koneksi Krim Kelapa Kosmik",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.717061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_saripati.md",
+      "title": "Kabel Kusut dan Konsentrat Kebosanan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.717061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_scrabble.md",
+      "title": "Koneksi Kata Tujuh Huruf",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.718063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_script_otomatis.md",
+      "title": "Cahaya di Ujung Kabel yang Terlalu Cepat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.718063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_seafood.md",
+      "title": "Koneksi Rasa Laut Asin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.719063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Serat Ungu dan Tiket Terusan Aneh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.719063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_sebatang_bambu.md",
+      "title": "Protokol Darurat Akar Serabut",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.720167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_sekolah_hewan_peliharaan.md",
+      "title": "Protokol Penyambungan Jiwa Peliharaan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.720167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_semprotan_serangga.md",
+      "title": "Dilema Digital di Lorong Tiga Belas",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.721119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kabel Optik Pembawa Resep Nastar",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.721119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_seruling.md",
+      "title": "Alunan Data dari Pipa Bambu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.722121+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_shower_gel.md",
+      "title": "Sabun Mandi Penyumbat Informasi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.722520+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Kabel Optik Lantai Tiga Belas",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.722520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_sinar_matahari.md",
+      "title": "Operasi Penyinaran Absurd",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.723522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_sisa_makanan.md",
+      "title": "Koneksi Perut yang Berkilau",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.723522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_sistem_gacha.md",
+      "title": "Undian Koneksi Serat Tak Terduga",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.724522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_sistem_operasi_komputer.md",
+      "title": "Berkas Cahaya dan Kekacauan Kernel",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.725259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_sistem_penanggalan.md",
+      "title": "Masa Depan Datang Kemarin",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.725259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_slow_cooking.md",
+      "title": "Saga Transmisi Rendang Rendah Kalori",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.726260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_sol_sepatu.md",
+      "title": "Koneksi Alas Kaki Berkecepatan Tinggi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.726260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_sop_buntut.md",
+      "title": "Perkara Tulang di Kabel Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.727076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_spesimen_yang_diawetkan.md",
+      "title": "Insiden Belut Listrik Digital",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.727076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_spons_cuci_piring.md",
+      "title": "Cahaya Terperangkap Busa Sabun",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.727076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Koneksi Kelelahan Korporat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.728526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Logam Jepit Penghantar Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.728526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_stasiun_kereta_api.md",
+      "title": "Transmisi Pikiran di Peron Tujuh Tiga Perempat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.729691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_stempel.md",
+      "title": "Cahaya di Ujung Perekat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.729691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_stiker_anak-anak.md",
+      "title": "Kekusutan Kabel Pelangi Kota Megapolitan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.730584+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_stiker_di_medsos.md",
+      "title": "Insiden Serat Optik dan Konspirasi Stiker Ceria",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.731342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_stop_kontak_listrik.md",
+      "title": "Ketika Colokan Berbisik Tentang Takdir",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.731342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_suara_pengumuman.md",
+      "title": "Transmisi Tanpa Tujuan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.732344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_sumur_tua.md",
+      "title": "Hikayat Sinyal Lemot dari Lubang Zaman",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.732344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_superfood.md",
+      "title": "Kaleidoskop Kabel Kusut Kebugaran",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.732344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_surat_jalan_logistik.md",
+      "title": "Epope Kabel dan Kertas Keramat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.733705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_sushi_sashimi.md",
+      "title": "Kabel Kecepatan Cahaya dan Tuna Setengah Matang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.733705+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_t-rex.md",
+      "title": "Proyek Serat Optik yang Sedikit Menggigit",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.734708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_taksi.md",
+      "title": "Kebut Kilat Kabel Kaca",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.735707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tali_jemuran.md",
+      "title": "Sambungan Serat di Tiang Jemuran Pak Budi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.736749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tali_rafia.md",
+      "title": "Kegagalan Kuantum Benang Plastik",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.736749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tali_tambang.md",
+      "title": "Serat dan Simpul yang Rumit",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.737753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum Menuju Waktu Istirahat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.737753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_taman_bermain.md",
+      "title": "Riwayat Kabel Optik di Ayunan Kelurahan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.738760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tanda_seru.md",
+      "title": "Gelombang Cahaya Penuh Keheranan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.739636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tanda_tanya.md",
+      "title": "Misteri Bengkok di Jalur Cahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.739636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_tanduk_rusa.md",
+      "title": "Jaringan Hutan Berkecepatan Tanduk",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.740909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tanggal_merah_di_kalender.md",
+      "title": "Koneksi Merah Yang Memusingkan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.740909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_taplak_meja.md",
+      "title": "Ketika Taplak Lebih Pintar Dari Bosmu",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.741911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_teknik_sampling.md",
+      "title": "Misteri Cahaya yang Terlalu Sopan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.741911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_teko_minuman.md",
+      "title": "Teko Yang Mengerti Internet Lebih Dari Anda",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.741911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_telenan_(alas_memotong).md",
+      "title": "Anomali Irisan Bawang Merah",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:44.743249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_telepon_umum_jadul.md",
+      "title": "Riwayat Kusut Kabel Optik dan Bilik Telepon Keras Kepala",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.743249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_teleskop.md",
+      "title": "Panduan Amatir Mengintip Galaksi Tetangga Melalui Pipa Ledeng",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.744252+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "serat_optik_tepung_tapioka.md",
+      "title": "Konspirasi Kabel Kanji",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.744734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tepung_terigu.md",
+      "title": "Koneksi Renyah Tak Terduga",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.744734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_termometer.md",
+      "title": "Spektrum Suhu yang Sedikit Menyimpang",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.745735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_termos.md",
+      "title": "Saga Wadah Air Panas dan Kabel Bercahaya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.745735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_terowongan.md",
+      "title": "Insiden Serat di Lorong Keju Swiss",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.746736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_terumbu_karang.md",
+      "title": "Cahaya Aneh di Karang Koneksi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.746736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tikar_anyaman.md",
+      "title": "Koneksi Ultra Cepat di Atas Tikar Pandan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.747835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_tiket_konser.md",
+      "title": "Gelombang Cahaya dan Gempita Tiket Kertas",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.747835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_timbangan_badan.md",
+      "title": "Neraca Serabut Semesta Pribadi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.749359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_tirai_jendela.md",
+      "title": "Tirai Itu Tahu Terlalu Banyak",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.749359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_tisu_toilet.md",
+      "title": "Gulungan Gigabit Ganjil",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.750361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_topi_fedora.md",
+      "title": "Birokrasi Bercahaya Bertepi Lebar",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.750361+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_topi_timah.md",
+      "title": "Sambungan Pikiran Berkilau Atau Sekadar Lem Aneh",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.750361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tornado.md",
+      "title": "Puting Beliung Penyedot Bandwidth",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.751755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_travel_murah.md",
+      "title": "Sambungan Murah ke Surga Imitasi",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.751755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_tupai.md",
+      "title": "Koneksi Kacau di Lembah Sebelah Kanan",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.752757+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_tutup_botol.md",
+      "title": "Konspirasi Sambungan Terakhir",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.753201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_ubin_lantai.md",
+      "title": "Insiden Keramik Bercahaya di Distrik Perkantoran Monoton",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.753201+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_ukuran_spasi.md",
+      "title": "Jaringan Kabel dan Kerapatan Kalimat",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.754203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_video_VHS.md",
+      "title": "Transmisi Analog Generasi Berikutnya",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.754583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_visual_novel.md",
+      "title": "Kabel Kusut Kisah Kasmaran",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.755691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_voucher_belanja.md",
+      "title": "Kabel Kusut dan Kupon Kadaluarsa",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.755691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serat_optik_wahana_rumah_hantu.md",
+      "title": "Jaringan Getar Jiwa Taman Ria",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.756761+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "serat_optik_writer_s_block.md",
+      "title": "Kabel Cahaya Penyumbat Ide",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.756761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serat_optik_zat_besi.md",
+      "title": "Koneksi Besi Berkarat Pikiran",
+      "path": "gemini/benda/284 Serat Optik/serat_optik_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:44.756761+00:00",
+      "readingTimeMinutes": 8
+    }
+  ],
+  "folders": [],
+  "fileCount": 400,
+  "readingTimeMinutes": 2075,
+  "totalFileCount": 400,
+  "totalReadingTimeMinutes": 2075,
+  "lastUpdated": "2025-05-09T03:36:30.459096+00:00"
+}

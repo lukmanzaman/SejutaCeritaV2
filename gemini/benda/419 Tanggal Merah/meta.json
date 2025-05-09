@@ -1,0 +1,2854 @@
+{
+  "name": "419 Tanggal Merah",
+  "path": "gemini/benda/419 Tanggal Merah",
+  "files": [
+    {
+      "name": "tanggal_merah_di_kalender_CSS_di_html.md",
+      "title": "Hari Libur Butuh Penataan Ulang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.255559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_DLC_(Downloadable_Content).md",
+      "title": "Liburan Ekstra Edisi Terbatas",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.256289+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_GPU_terbaru.md",
+      "title": "Render Libur Nasional Tak Terduga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.256909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_Highlighter_warna-warni.md",
+      "title": "Agenda Absurd Departemen Perencanaan Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.256909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_Mesin_Babbage.md",
+      "title": "Mesin Itu Agak Sensitif Soal Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.257911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_TV_hitam_putih.md",
+      "title": "Kronik Kelabu Penghilang Kebosanan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.257911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_abominable_snowman.md",
+      "title": "Insiden Sirkularitas Kalender Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.257911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_acara_17_agustusan.md",
+      "title": "Festival Merah yang Membingungkan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.259262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_acara_sains_populer_di_tv.md",
+      "title": "Hari Merah Misterius Profesor Quark",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.259262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_acara_tv_jadul.md",
+      "title": "Hari Libur Yang Seharusnya Tidak Pernah Ada",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.260262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_air_kelapa.md",
+      "title": "Hari Libur Nasional Cair",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.260627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_air_putih.md",
+      "title": "Misteri Hidrasi Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.260627+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_dapur.md",
+      "title": "Manual Pengoperasian Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.261630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_kantor.md",
+      "title": "Insiden Penghapusan Hari Selasa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.262130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_medis.md",
+      "title": "Kegemparan Termometer Nasional Tak Terduga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.262130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_olahraga.md",
+      "title": "Hari Libur Nasional Ditentukan Oleh Keringat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.263133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_pel.md",
+      "title": "Misteri Merah Pembersih Lantai",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.263133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_pembuka_botol.md",
+      "title": "Libur Nasional Yang Agak Terlalu Meriah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.264349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_pembuka_kaleng.md",
+      "title": "Petaka Logam di Hari Senggang Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.264349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_peraga.md",
+      "title": "Kronik Kertas Merah dan Kardus Kegelisahan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.265272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_rumah_tangga.md",
+      "title": "Fenomena Aneh di Hari Sebelum Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.266347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_alat_sekolah.md",
+      "title": "Kalender Bengkok Rautan Ajaib",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.266347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_aliran_minimalis.md",
+      "title": "Hari Libur Itu Pemborosan Visual",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.266347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_amuba.md",
+      "title": "Pertarungan Protozoa Penentu Tanggal Merah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.266347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_anak_magang.md",
+      "title": "Fenomena Hari Ketiga Belas Setengah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.267790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_angin_sepoi-sepoi.md",
+      "title": "Fenomena Meteorologi Kalender Pribadi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.267790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_angka_keberuntungan.md",
+      "title": "Manifesto Angka Favorit Pak Barnaby",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.269195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_api_unggun.md",
+      "title": "Konspirasi Api Unggun Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.270036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_apokalips_zombie.md",
+      "title": "Invasi Hari Kejepit Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.270036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_aromaterapi.md",
+      "title": "Fenomena Lenjapnya Hari Santai Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.271047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_asap_tebal.md",
+      "title": "Fenomena Tujuh Belas Merah dan Aroma Sarapan Gagal",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.272039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_aspirin.md",
+      "title": "Aspirin Untuk Almanak Aneh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.272039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_atap_genteng.md",
+      "title": "Insiden Liburan Atap Merah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.272039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_babi_hutan.md",
+      "title": "Kegaduhan Binatang Merah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.273198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_baca_pidato.md",
+      "title": "Misteri Hari Libur Nasional Yang Terlupakan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.274187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bahasa_buatan.md",
+      "title": "Menggagas Hari Libur Universal Yang Rumit",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.274187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bahasa_hewan.md",
+      "title": "Birokrasi Bulu Dan Hari Libur Hewani",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.275110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bahasa_non-verbal.md",
+      "title": "Algoritma Garuk Siku Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.275110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_baju_selam.md",
+      "title": "Dekrit Basah di Hari Kering",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.276113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_baking_soda.md",
+      "title": "Insiden Soda Kue Merah Merona",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.276113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_balai_kota.md",
+      "title": "Insiden Pewarnaan Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.277506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_balapan_karung.md",
+      "title": "Traktat Goni dan Validitas Temporal Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.277506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_balon_udara_mainan.md",
+      "title": "Insiden Balon Udara Merah Jambu Penyelamat Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.277506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_banana_split.md",
+      "title": "Es Krim Pisang Hari Libur Nasional Tak Terduga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.278862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bangku_sekolah.md",
+      "title": "Fenomena Kursi Kosong Akibat Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.278862+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bantal_leher.md",
+      "title": "Komite Hari Libur Yang Lupa Diri",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.279890+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_barang_KW_imitasi.md",
+      "title": "Hari Raya Replika Raya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.280374+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_barang_dari_kayu.md",
+      "title": "Hari Merah Nasional Gegara Tapir",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.280374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_barang_sekali_pakai.md",
+      "title": "Hari Libur Wajib Buang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.281377+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_baterai.md",
+      "title": "Hari Libur Elektrik Nasional yang Terabaikan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.281377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_batu_karang.md",
+      "title": "Liburan Karang Absurditas Maksimal",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.282486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_batu_permata.md",
+      "title": "Hari Merah Delima Tak Terduga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.282486+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_batu_sungai.md",
+      "title": "Fenomena Lubang Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.283537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bayam.md",
+      "title": "Polemik Peninggalan Pranoto",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.283537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_belajar_sistem_flashcard.md",
+      "title": "Hari Libur Wajib Hafal",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.284817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_beton.md",
+      "title": "Misteri Hari Libur Material Konstruksi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.284817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bilangan_tak_berhingga.md",
+      "title": "Konspirasi Merah Abadi Kalender Dinding",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.285835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bintang_laut.md",
+      "title": "Kepanikan Echinodermata Menjelang Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.285835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bis_kota.md",
+      "title": "Hari Libur yang Tersesat di Angkutan Umum",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.286837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_blender_dapur.md",
+      "title": "Panduan Mengoperasikan Blender Saat Kalender Berulah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.286837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bola_kristal.md",
+      "title": "Konspirasi Kalender dan Krisis Krisan Pak Broto",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.286837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bor_tanah.md",
+      "title": "Kalender Merah yang Mengebor Kewarasan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.288244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_botol_susu_bayi.md",
+      "title": "Insiden Ruang Tunggu Hari Esok",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.288244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_branding_produk.md",
+      "title": "Agenda Merah Menyala Tanpa Sebab",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.289446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_buah_apukat.md",
+      "title": "Konspirasi Alpukat Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.289446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bubur_(konteks__makanan).md",
+      "title": "Hari Raya Kekenyalan Nasional Tanpa Henti",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.290434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_buket_bunga.md",
+      "title": "Hari Libur Nasional Bikin Pusing Kepala",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.291242+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_buku_bergambar.md",
+      "title": "Misteri Noda Merah Jambu dan Fauna Berkantung",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.291242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_buku_mewarnai.md",
+      "title": "Manifesto Magenta Mengguncang Kalender",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.292264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Libur Nasional Edisi Ngawur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.292264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_buku_tahunan.md",
+      "title": "Hari Libur Yang Lupa Dirinya Ada",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.293443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_buku_teka-teki_silang.md",
+      "title": "Kepunahan Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.293443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_buku_tulis.md",
+      "title": "Kronik Libur yang Terlupakan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.294446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bumper_cars.md",
+      "title": "Riwayat Merah Senggol Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.294446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bunga_matahari.md",
+      "title": "Fenomena Libur Spontan Bunga Matahari",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.295279+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_bungkus_dari_daun_pisang.md",
+      "title": "Kronik Kalender Kosong dan Krisis Klorofil",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.295279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_burung_dodo.md",
+      "title": "Misteri Merah Manis Kepunahan yang Tertunda",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.296261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cacing_tanah.md",
+      "title": "Konspirasi Lumbricus Liburan Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.296261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cahaya_bulan.md",
+      "title": "Memo Ambigu dan Cahaya Penuh Makna",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.297289+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_capybara.md",
+      "title": "Maklumat Mamalia Mengubah Senin",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.297289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cat_air.md",
+      "title": "Misteri Merahnya Pigmen Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.298519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_caviar.md",
+      "title": "Hari Libur Telur Ikan Mahal",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.298519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cawan_mangkok.md",
+      "title": "Hari Libur yang Terlalu Penting",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.298519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cengkeh.md",
+      "title": "Fenomena Fermentasi Feromon Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.300389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cerita_versi_revisionis.md",
+      "title": "Riwayat Resmi Kekeliruan Kalender Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.300389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_challenge_yg_viral.md",
+      "title": "Hari Libur Nasional Mencuci Piring Tetangga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.301450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cheat_game.md",
+      "title": "Hari Libur yang Terhapus Secara Digital",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.301450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cosplay.md",
+      "title": "Hari Ketika Possum Menginvasi Birokrasi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.302505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_cryptozoology.md",
+      "title": "Hari Raya Makhluk Aneh Sedunia",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.303373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_daerah_kutub.md",
+      "title": "Hari Raya Noda Kopi di Negeri Es Abadi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.303373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Kronik Libur Keripik Kentang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.304375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Rahasia Renyah Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.305030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_dasar_palung_mariana.md",
+      "title": "Kebijakan Libur Nasional Dasar Samudra",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.305030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_daun_kering.md",
+      "title": "Almanak Oakhaven Dan Kegelisahan Serasah Musiman",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.305030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_debu.md",
+      "title": "Hari Istirahat yang Berbutir Halus",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.306507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_deja_vu.md",
+      "title": "Kalender Bekas Pakai Kembali",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.306507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_dendeng.md",
+      "title": "Konspirasi Kalender dan Dendeng Terakhir",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.307469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_di_atas_meja_makan.md",
+      "title": "Agenda Rahasia Stiker Merah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.307469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_diet_keto.md",
+      "title": "Konspirasi Karbohidrat Kalender Kiamat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.308471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_diet_paleo.md",
+      "title": "Libur Wajib Zaman Batu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.308909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_dispenser.md",
+      "title": "Hari Libur yang Menetes",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.308909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_dodecahedron.md",
+      "title": "Hari Raya Bentuk Aneh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.309910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_dramatic_entrance.md",
+      "title": "Anomali Kronologis di Lantai Tujuh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.309910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_dramatic_exit.md",
+      "title": "Manifestasi Merah Marah di Meja Kerja",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.309910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_dungeon_gelap.md",
+      "title": "Agenda Liburan di Labirin Administrasi Gelap Gulita",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.311264+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "tanggal_merah_di_kalender_durian.md",
+      "title": "Fenomena Libur Aroma Menyengat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.311264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_efek_placebo.md",
+      "title": "Hari Libur yang Terasa Sangat Nyata",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.312267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_emas_sepuhan.md",
+      "title": "Misteri Hari Libur Berkilau",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.312957+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_emoji_dan_atau_emoticon.md",
+      "title": "Hari Ketika Kalender Berhenti Merona",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.312957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ending_alternatif.md",
+      "title": "Ketika Kalender Berkonspirasi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.313959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_es_campur.md",
+      "title": "Anomali Hari Selasa Rasa Nangka",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.313959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_flash_disk.md",
+      "title": "Artefak Merah Penyebab Keributan Kalender",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.313959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_font_pairing.md",
+      "title": "Tipografi Takdir Kalender Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.315343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_food_court.md",
+      "title": "Hari Nasional Penjepit Kertas Yang Terlupakan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.315343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_fotokopi.md",
+      "title": "Hari Libur yang Direproduksi Secara Acak",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.316785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gado-gado.md",
+      "title": "Insiden Lontong Merah Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.316785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_game_bajakan.md",
+      "title": "Almanak Anomali Anak Magang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.317786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_game_open_world.md",
+      "title": "Panduan Bertahan Hidup di Kalender Rusak",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.317786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ganggang.md",
+      "title": "Fenomena Flora Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.318827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gantungan_baju.md",
+      "title": "Libur Nasional Karena Benda Penyangga Pakaian",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.318827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gayung_air.md",
+      "title": "Anomali Bidet Biru Lantai Tiga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.319839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gergaji.md",
+      "title": "Misteri Libur Yang Terpotong Rapi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.320505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gorong-gorong_kota.md",
+      "title": "Konspirasi Merah di Dunia Bawah Tanah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.320505+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gramafon.md",
+      "title": "Simfoni Libur Yang Tersesat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.321732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_green_energy.md",
+      "title": "Efisiensi Liburan Nasional Berbasis Fotosintesis",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.321732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gula_pasir.md",
+      "title": "Hari Pemanis Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.322734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gulai_kambing.md",
+      "title": "Anomali Almanak Aroma Kari",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.322734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_gurita.md",
+      "title": "Hari Ketika Gurita Menginvasi Kalender",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.322734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_hadiah_promo.md",
+      "title": "Kronik Merah Pudar dan Kupon Ajaib",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.324170+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_halloween.md",
+      "title": "Memo Labu Oranye Kementerian Hari Raya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.324170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_handuk_mandi.md",
+      "title": "Hari Libur Yang Tersesat Di Mesin Cuci",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.325170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_happily_ever_after.md",
+      "title": "Kalender Kebahagiaan Abadi Milik Budi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.325614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_hiasan_dinding.md",
+      "title": "Fenomena Libur Ganjil di Lorong Tiga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.325614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_higienitas.md",
+      "title": "Hari Libur Bersih-Bersih Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.326616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_hitungan_1+1=2.md",
+      "title": "Fenomena Merah Matematika Birokrasi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.327014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_hompimpa.md",
+      "title": "Prosedur Operasional Standar Telapak Tangan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.327014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_idle_game.md",
+      "title": "Hari Libur Yang Terlalu Bersemangat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.328019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_igloo.md",
+      "title": "Misteri Merah Putih di Kutub Entah Berantah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.328019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ikan_bandeng.md",
+      "title": "Agenda Abu Abu Yang Licin",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.329024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ikan_kepala.md",
+      "title": "Kegaduhan Libur Kepala Ikan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.329024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ilalang_(alang-alang).md",
+      "title": "Balada Rumput Liar dan Hari yang Dilingkari",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.330333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_interpretive_dance.md",
+      "title": "Seni Gerak Pembenaran Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.330333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Algoritma Hari Libur Nasional Spontan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.331335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_irigasi.md",
+      "title": "Libur Nasional Irigasi Desa Sukamaju Mundur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.332011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jadwal_mendadak.md",
+      "title": "Hari Ketika Merah Menjadi Abuabu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.332011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jahe.md",
+      "title": "Libur Nasional Rasa Pedas",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.333026+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jajanan_pasar.md",
+      "title": "Hari Libur yang Menguap Bersama Klepon",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.333026+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jaket_hujan.md",
+      "title": "Departemen Perayaan dan Kegemparan Kecil",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.334400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jam_pasir.md",
+      "title": "Libur Nasional Bukan Untuk Istirahat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.334400+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jam_saku.md",
+      "title": "Misteri Tinta Merah dan Jarum Jam Yang Berdansa Tango",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.335402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jamur.md",
+      "title": "Hari Raya Fungi Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.335868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jamur_truffle.md",
+      "title": "Kepanikan Cendawan Kalender Kelabu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.336380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jaring_nelayan.md",
+      "title": "Menangkap Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.336380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jaringan_server.md",
+      "title": "Hari Raya Yang Tersandung Kabel",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.337382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jebakan_perangkap.md",
+      "title": "Perangko Merah Pembawa Petaka Birokrasi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.337382+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jembatan_gantung.md",
+      "title": "Hari Raya Cat Semprot dan Jembatan Goyah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.338484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jepitan_baju.md",
+      "title": "Anomali Jemuran di Hari Libur yang Lenyap",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.338986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jimat_keberuntungan.md",
+      "title": "Hari Libur Yang Ogah Muncul",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.339536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_jump_scare.md",
+      "title": "Fenomena Sinkronisasi Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.339536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kaca_pembesar.md",
+      "title": "Misteri Merah Muda Mikroskopis",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.340505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kafein.md",
+      "title": "Kegelisahan Hari Libur Nasional Berkafein Tinggi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.340505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kain_sutra.md",
+      "title": "Hari Raya Serat Lembayung",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.340505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kaktus.md",
+      "title": "Fenomena Floral Februari Yang Memusingkan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.342007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kaldu.md",
+      "title": "Hari Libur Memang Bikin Kaldu Aneh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.342007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kalender_meja.md",
+      "title": "Anomalitas Kronologis di Meja Nomor Tujuh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.343080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kalkun.md",
+      "title": "Insiden Merah Unggas di Birokrasi Absurd",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.343080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kamera_film.md",
+      "title": "Manual Pengoperasian Libur Dadakan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.344028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kamera_polaroid.md",
+      "title": "Misteri Hari Libur Yang Sedikit Mengganggu Fotografi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.345037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kaos_sablon.md",
+      "title": "Konspirasi Rabu Abu-abu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.345037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kapsul_obat.md",
+      "title": "Insiden Kalender Kosong dan Pil Semangat Kerja",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.346039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kapur.md",
+      "title": "Manual Kapur Untuk Kalender Merah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.346039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kapur_barus_(camphor).md",
+      "title": "Aroma Relaksasi Nasional Permanen",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.346039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_karaoke.md",
+      "title": "Simfoni Hari Libur Wajib Nyanyi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.347478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_karat_logam.md",
+      "title": "Misteri Noda Merah di Penjepit Kertas",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.348239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kari_ayam.md",
+      "title": "Operasi Penyelamatan Hari Rabu Berkuah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.348239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kartu_koleksi.md",
+      "title": "Hari Libur Yang Lupa Diri",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.349303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kartu_kredit.md",
+      "title": "Misteri Pigmen Merah dan Plastik Persegi Panjang Ajaib",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.349856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_karung_goni.md",
+      "title": "Hari Raya Karung Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.349856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kata-kata_motivasi.md",
+      "title": "Manual Libur Nasional Yang Hampir Benar",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.350866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kayu_bakar.md",
+      "title": "Misteri Noda Merah dan Tumpukan Cemas",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.350866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_keamanan_siber.md",
+      "title": "Kalender Digital Pencuri Liburan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.351879+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kecap_manis.md",
+      "title": "Legenda Hari Libur Lengket",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.351879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kedelai.md",
+      "title": "Fenomena Fermentasi Ferie",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.353111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kelinci.md",
+      "title": "Manifestasi Lompatan Lepus di Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.353111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kemenyan.md",
+      "title": "Fenomena Libur Nasional Beraroma Ganjil",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.354113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kenaikan_gaji.md",
+      "title": "Hari Libur Nasional yang Sangat Pribadi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.354693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kenaikan_pangkat.md",
+      "title": "Misteri Libur Hari Rabu Pekat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.354693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kepadatan_penduduk.md",
+      "title": "Hari Libur Nasional Sekarang Agak Licin",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.354693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kepunahan_dinosaurus.md",
+      "title": "Libur Nasional Penyebab Lenyapnya Para Raksasa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.355883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_keramba_ikan.md",
+      "title": "Misteri Libur Nasional dan Tragedi Akuatik Miniatur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.355883+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_keramik_antik.md",
+      "title": "Hari Libur Vas Retak atau Sebaliknya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.357147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kerja_part_time.md",
+      "title": "Libur Nasional Bukan Urusan Saya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.357147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kertas_kado.md",
+      "title": "Kalender Kucing dan Kepanikan Publik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.358149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kertas_karbon.md",
+      "title": "Penanda Libur yang Raib Entah Kemana",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.358149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_keyboard_komputer.md",
+      "title": "Komite Pemberantasan Libur Nasional Spontan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.358149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kloning_makhluk.md",
+      "title": "Duplikasi Meriah Menyambut Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.359578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_klub_debat.md",
+      "title": "Konspirasi Hari Libur yang Terlupakan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.359578+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kolam_hias.md",
+      "title": "Libur Nasional Insiden Cipratan Tinta",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.359578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kolam_renang.md",
+      "title": "Kolam Kenangan Kunci Kadaluwarsa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.361280+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kolong_tempat_tidur.md",
+      "title": "Hari Libur Memerlukan Pengorbanan Tertentu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.361280+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_komik_jepang_(manga).md",
+      "title": "Fenomena Libur Nasional yang Melampaui Imajinasi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.362285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kompor.md",
+      "title": "Perangkat Dapur Menolak Bekerja Sama",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.363288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_koper.md",
+      "title": "Fenomena Liburan Paksa Yang Aneh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.364289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kota_obat.md",
+      "title": "Anomali Almanak Antiproduktivitas",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.365303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kota_pintar_(smart_city).md",
+      "title": "Kalender Cerdas Yang Terlalu Bersemangat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.365891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kotak_pensil.md",
+      "title": "Pensil Menari Sebelum Fajar Cuti",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.365891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kristal_salju.md",
+      "title": "Fenomena Pembekuan Birokrasi Agustus",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.366924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kubus_rubik.md",
+      "title": "Insiden Merah Jambu di Kalender Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.366924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kuda_nil.md",
+      "title": "Binatang Berat Penentu Libur Berat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.367947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kue_macaron.md",
+      "title": "Hari Libur Nasional Yang Agak Lengket",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.367947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kue_mochi.md",
+      "title": "Fenomena Kenyal Merah Meriah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.367947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kunci_inggris.md",
+      "title": "Departemen Kegelisahan Kronologis",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.368974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kupon_diskon.md",
+      "title": "Kiamat Rabat Hari Rabu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.368974+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kupu-kupu.md",
+      "title": "Liburan yang Dibatalkan oleh Lepidoptera",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.370511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kursi_beroda.md",
+      "title": "Birokrasi Roda Empat Penentu Nasib Bangsa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.370511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_kursi_goyang.md",
+      "title": "Hari Libur Goyah Sebelum Waktunya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.371514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_label_harga.md",
+      "title": "Hari Libur Kini Dengan Harga Spesial",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.372022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_labirin.md",
+      "title": "Manuver Hari Libur Nasional di Jalur Berkelok",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.372022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lagu_jadul.md",
+      "title": "Hari Libur Nasional Nyaris Punah Selamanya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.373025+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lagu_pengantar_tidur.md",
+      "title": "Hari Istirahat yang Terlalu Nyenyak",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.373025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lampion.md",
+      "title": "Birokrasi Bercahaya Redup",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.373025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lampu_petromax.md",
+      "title": "Kronik Pencarian Libur yang Lenyap",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.374460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lampu_sorot.md",
+      "title": "Fenomena Merah di Pertengahan Pekan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.374913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lampu_tidur.md",
+      "title": "Perihal Selasa Merah dan Sebuah Lampu di Tepi Kewarasan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.374913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_latihan_kebugaran.md",
+      "title": "Maklumat Merah Pelenturan Paksa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.375915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_layang-layang.md",
+      "title": "Misteri Angin Pembawa Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.376351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_layout_dark_mode.md",
+      "title": "Hari Libur yang Menyelinap Diam Diam",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.376351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lemak_nabati.md",
+      "title": "Anomali Mentega Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.377371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lemari_laci.md",
+      "title": "Misteri Laci Hilangnya Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.377371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lilin_ulang_tahun.md",
+      "title": "Hari Libur Beraroma Lilin Meleleh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.378463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_loket.md",
+      "title": "Perihal Libur dan Birokrasi Spektral",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.379762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_lumpur.md",
+      "title": "Hari Libur Berlumpur yang Tak Terhindarkan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.379762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mahluk_mitologi.md",
+      "title": "Ketika Genderuwo Minta Cuti Bersama",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.380764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_main_hujan.md",
+      "title": "Operasi Payung di Hari Merah Lembap",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.381780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_majalah_fesyen.md",
+      "title": "Konspirasi Warna Kalender Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.381780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_makanan_beku.md",
+      "title": "Anomali Beku di Hari Merah Ketik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.382959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_makanan_impor.md",
+      "title": "Kredo Keju Penyebab Kelesuan Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.382959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_manisan.md",
+      "title": "Hari Libur Tanpa Nama dan Gula yang Mencurigakan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.383901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_marmer.md",
+      "title": "Liburan Permanen Pak Prapto",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.384406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_masker_wajah.md",
+      "title": "Hari Raya Pengolesan Wajah Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.384406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_maskot_hewan.md",
+      "title": "Bekantan dan Hari yang Hilang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.385409+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mata_kucing.md",
+      "title": "Hari Libur Kucing Kosmik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.385409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_medali.md",
+      "title": "Medali Merah Kebanggaan Absurd",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.386412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_medusa.md",
+      "title": "Libur Nasional Membatu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.386412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_meja_bundar_ksatria.md",
+      "title": "Rapat Paripurna Perkara Hari Selasa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.387677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_meme_lucu.md",
+      "title": "Kiamat Miniatur di Hari Senin",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.387677+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_menanam_padi.md",
+      "title": "Jadwal Merah Panen Raya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.388743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mengukus_(steaming).md",
+      "title": "Hari Libur Nasional Uap Kebosanan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.389745+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mentega.md",
+      "title": "Hari Kejepit Mentega Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.389745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mercusuar.md",
+      "title": "Menara Suar Penghitung Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.390994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_meriam.md",
+      "title": "Dentuman Di Hari Libur Yang Sangat Spesifik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.391999+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mesin_diesel.md",
+      "title": "Hari Libur Mesin Tua Berisik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.391999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mesin_jet.md",
+      "title": "Mesin Kebahagiaan Wajib Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.393007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mesin_tik.md",
+      "title": "Mesin Ketik Hari Raya dan Misteri Senin Merah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.393007+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mesin_uap.md",
+      "title": "Proklamasi Produktivitas Mesin Penguap Kalender",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.394254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_meteor_jatuh.md",
+      "title": "Rutinitas Kosmik Pak Bambang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.394254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_metode_modern_pesugihan_instan.md",
+      "title": "Kalender Merah Jambu dan Dompet Menganga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.394254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mikrotransaksi.md",
+      "title": "Hari Libur Berbayar Atau Revolusi Kopi Pagi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.395419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_minotaur.md",
+      "title": "Hari Libur Sang Banteng Berkepala Manusia Atau Sebaliknya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.395419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_minuman_kaleng.md",
+      "title": "Manual Pegawai untuk Anomali Temporal Ringan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.397219+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_minyak_goreng.md",
+      "title": "Fenomena Migrasi Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.397697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_mixer_kue.md",
+      "title": "Revolusi Kalender Rasa Vanila",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.397697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_monumen.md",
+      "title": "Insiden Form K-LNDR-04B",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.398699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_museum.md",
+      "title": "Misteri Amplas Merah di Museum Aneh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.399132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Misteri Libur Nasional Yang Terlalu Panas",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.399132+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_nail_art.md",
+      "title": "Kutukan Kuku Merona Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.400134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_nama_produk.md",
+      "title": "Hari Libur yang Muncul Sendiri",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.401259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_night_market.md",
+      "title": "Hari Libur Merah Meriah Pasar Malam",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.401259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_nitrogen_cair.md",
+      "title": "Fenomena Pembekuan Hari Raya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.402229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_nonton_maraton_(binge_watching).md",
+      "title": "Petaka Angka Merah di Dinding Bambang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.403161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_oven_(utk_makanan).md",
+      "title": "Hari Libur Panggang Setengah Matang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.403161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pabrik.md",
+      "title": "Mesin Merindukan Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.404163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_panci_presto.md",
+      "title": "Kepanikan Panci Nasional Tak Terjadwal",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.404163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pandangan_alternatif.md",
+      "title": "Konspirasi Kalender Kucing Oranye",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.404163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_panel_kontrol.md",
+      "title": "Hari Libur yang Terprogram Ulang",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.405630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_papan_tulis.md",
+      "title": "Insiden Spidol Merah dan Dilema Hari Kamis",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.406637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_paradoks.md",
+      "title": "Libur Nasional Yang Menguap",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.406637+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_partikel_subatomik.md",
+      "title": "Hari Libur Partikel Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.406637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pasar_malam.md",
+      "title": "Hari Libur Kabur Ke Riuh Rendah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.408041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pasar_ternak.md",
+      "title": "Libur Nasional Kecuali Anda Sapi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.408041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_patung_manusia_salju.md",
+      "title": "Misteri Merah Marun di Musim Panas Membara",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.409035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manuver Hari Libur Berbayar",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.409035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_payung.md",
+      "title": "Libur Wajib Payung Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.410225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pelapisan_krom.md",
+      "title": "Kilauan Libur Yang Hampir Pudar",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.411284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pelet_makanan_ternak.md",
+      "title": "Misteri Ayam Berwarna Liburan Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.411284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pembajakan_(konteks_pertanian).md",
+      "title": "Libur Nasional Adalah Alasan Logis Merampok Kubis",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.412424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pemotong_kuku.md",
+      "title": "Hari Keramat Gunting Kuku",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.412424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_penanda_buku.md",
+      "title": "Proyeksi Merah Pada Halaman Kehidupan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.413890+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_penghapus_karet.md",
+      "title": "Catatan Harian Seorang Pengoptimal Waktu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.414895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_penghapus_papan_tulis.md",
+      "title": "Kronik Karet Penghapus dan Kelabilan Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.415886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_penimbunan_(hoarding_disorder).md",
+      "title": "Hari Libur yang Terkubur Tumpukan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.416289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_penjilidan.md",
+      "title": "Ancaman Kiamat Kertas Yang Tak Terhindarkan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.416289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_penumbuh_rambut.md",
+      "title": "Misteri Merah Merona di Kepala Botak",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.417254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pepaya.md",
+      "title": "Misteri Merah Menyala Pepaya Pembawa Petaka",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.417254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_percetakan.md",
+      "title": "Fenomena Pudar Merah Cetak Kilat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.418256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pergerakan_saham.md",
+      "title": "Anomali Angka Merah Pasar Modal",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.418256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_perhiasan_imitasi.md",
+      "title": "Hari Libur yang Pudar Warnanya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.419334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_permainan_bekel.md",
+      "title": "Hari Libur Nasional Mengguncang Keseimbangan Kosmik Lokal",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.419838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_permainan_tebak_kata.md",
+      "title": "Manual Pengoperasian Libur Nasional yang Rumit",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.419838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_perpustakaan.md",
+      "title": "Hari Ketika Hening Menjadi Lebih Hening",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.420798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_piala_kemenangan.md",
+      "title": "Penaklukan Kalender Absolut",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.420798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Sirkus Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.421800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pipa_rokok.md",
+      "title": "Kepanikan Kronologis Seorang Pegawai Negeri",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.421800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_piramid.md",
+      "title": "Libur Nasional Piramida Terbalik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.421800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_plat_nomer_kendaraan.md",
+      "title": "Algoritma Libur Nasional yang Aneh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.422799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_plot_twist.md",
+      "title": "Kronik Lenyapnya Sebuah Hari Rabu Abu-Abu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.422799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pohon_sakura.md",
+      "title": "Manual Operasional Pohon Bingung",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.424277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pompa_vakum.md",
+      "title": "Operasi Penghilangan Hari Senggang Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.424277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_popcorn.md",
+      "title": "Hari Libur Nasional Rasa Mentega Asin",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.425278+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_prasasti.md",
+      "title": "Monumen Hari Libur Nasional Permanen",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.425278+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_printer_dot_matrix.md",
+      "title": "Misteri Cetakan Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.426338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_proposal_bisnis.md",
+      "title": "Anomali Almanak Departemen Akunting",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.426338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_prosotan.md",
+      "title": "Misteri Merosotnya Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.427339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_proyektor_presentasi.md",
+      "title": "Hari Libur Nasional Tak Terhingga",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.427339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pulau_terpencil.md",
+      "title": "Konferensi Darurat Penanggalan Kelapa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.428722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_pusat_oleh-oleh_khas.md",
+      "title": "Misteri Libur Nasional Pembelian Kenang-kenangan Absurd",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.428722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_raja_midas.md",
+      "title": "Emas Merah Birokrasi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.429725+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_rak_buku.md",
+      "title": "Fenomena Libur Perabotan Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.430410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ramalan_bintang.md",
+      "title": "Astrologi Penanggalan Kebetulan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.430410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_rapat_rutin.md",
+      "title": "Pertemuan Strategis Merah Putih Yang Tercoreng",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.431391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_rautan_pensil.md",
+      "title": "Hari Libur yang Diruncingkan Takdir",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.431391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Agenda Gaib Perusahaan Genetik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.432697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_rice_cooker.md",
+      "title": "Fenomena Libur Tunggal dan Nasi yang Terprogram",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.432697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_roller_coaster.md",
+      "title": "Hari Libur yang Lenyap di Tikungan Tajam",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.433660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_rolling_pin_kayu.md",
+      "title": "Kepanikan Berbasis Adonan dan Hari Libur Liar",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.434198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ruang_guru.md",
+      "title": "Balada Noda Merah Keramat",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.434198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ruang_istirahat.md",
+      "title": "Hari Ketika Kopi Mengendap Aneh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.435201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_rumah_kaca.md",
+      "title": "Kebun Raya Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.435601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_rumput.md",
+      "title": "Anomali Agronomi di Hari Libur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.435601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sabuk_pengaman.md",
+      "title": "Hari Merah Yang Memakai Sabuk Pengaman",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.436701+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sabun_cuci_tangan.md",
+      "title": "Hari Libur Nasional yang Licin",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.436701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_saham.md",
+      "title": "Prediksi Pasar Berdasarkan Hari Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.437572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_salon_kecantikan.md",
+      "title": "Konspirasi Libur Nasional Beraroma Timun",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.438118+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_saluran_got.md",
+      "title": "Hari Libur Yang Mengalir Sia Sia",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.438655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_santan_kelapa.md",
+      "title": "Memo Santan Dan Misteri Kalender Merah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.438655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_saripati.md",
+      "title": "Hari Libur Dalam Botol",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.439704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_script_otomatis.md",
+      "title": "Mesin Penentu Kapan Boleh Malas",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.439704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_seafood.md",
+      "title": "Hari Kepiting Nasional Yang Meragukan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.440962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sebatang_bambu.md",
+      "title": "Manifesto Liburan dan Sebatang Vertikal Hijau",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.440962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sekolah_hewan_peliharaan.md",
+      "title": "Hari Libur Nasional Anomali Fauna Domestik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.442090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_seledri.md",
+      "title": "Fenomena Lenyapnya Hari Santai Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.442090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_semir_sepatu.md",
+      "title": "Hari Libur yang Mengilap Pergi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.443224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_semprotan_serangga.md",
+      "title": "Libur Nasional Terancam Punah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.443224+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Fenomena Aneh Rabu Merah Yang Sebenarnya Tidak",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.444708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_serat_optik.md",
+      "title": "Anomali Tinta Merah di Era Gigabit",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.444708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_serbuk_gergaji.md",
+      "title": "Manual Bertahan Hidup dari Dendam Kalender",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.446392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_seruling.md",
+      "title": "Agenda Merah Penghilang Gundah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.446936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_shower_gel.md",
+      "title": "Misteri Selasa Sabun yang Sirna",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.446936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sinar_matahari.md",
+      "title": "Konspirasi Kertas Merah dan Partikel Foton Bandel",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.448183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sisa_makanan.md",
+      "title": "Hari Libur Yang Seharusnya Tidak Pernah Ada",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.448594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sistem_gacha.md",
+      "title": "Mesin Lotere Nasional Pembuat Cuti",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.448594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sistem_operasi_komputer.md",
+      "title": "Kalender Kiamat Komputer Kantor",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.449977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_skuter.md",
+      "title": "Trotoar yang Goyah dan Skuter Penyelamatnya",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.450348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_slow_cooking.md",
+      "title": "Monumen Rendang Pengubah Realitas",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.450348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sol_sepatu.md",
+      "title": "Hari Libur yang Hampir Tergelincir",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.451350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sop_ayam.md",
+      "title": "Konspirasi Kuah Kaldu Kalender",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.451771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sop_buntut.md",
+      "title": "Misteri Kalender Berkuah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.451771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Energi Libur Nasional yang Bocor Halus",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.452794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Algoritma Libur dan Logam Lekuk",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.452794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_stempel.md",
+      "title": "Konspirasi Kapur Merah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.452794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_stiker_anak-anak.md",
+      "title": "Manual Resmi Penentuan Hari Senin yang Terasa Seperti Minggu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.453981+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_stop_kontak_listrik.md",
+      "title": "Fenomena Soket Senin Pagi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.453981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sumur_tua.md",
+      "title": "Libur Nasional yang Terlalu Basah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.455211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_superfood.md",
+      "title": "Konspirasi Kalender dan Kudapan Kosmik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.455746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_sushi_sashimi.md",
+      "title": "Hari Libur Nasional Spesies Ikan Tuna",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.455746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_t-rex.md",
+      "title": "Hari Libur Prasejarah di Kalender Kantor",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.456754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_taksi.md",
+      "title": "Operasi Penyelamatan Rabu Abu-Abu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.456754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tali_jemuran.md",
+      "title": "Hari Libur Yang Tersangkut Di Jemuran",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.458056+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tali_rafia.md",
+      "title": "Senandung Sumbang Tali Pengikat Waktu",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.458056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tali_tambang.md",
+      "title": "Hari Libur Nasional yang Agak Menggantung",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.459070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tali_untuk_loncat_tali.md",
+      "title": "Kronik Kemerahan Kalender Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.459700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_taman_bermain.md",
+      "title": "Liburan yang Terlupakan di Antara Putaran Komidi Putar",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.459700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_taman_kota.md",
+      "title": "Fenomena Merah Di Bawah Pohon Beringin",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.460711+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_taman_safari.md",
+      "title": "Hari Libur yang Memutuskan Berlibur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.461250+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tanda_seru.md",
+      "title": "Anomali Merah di Hari Senen",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.461250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tanda_tanya.md",
+      "title": "Hari Libur Yang Seharusnya Tidak Ada",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.462253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_teko_minuman.md",
+      "title": "Hari Libur Untuk Sebuah Teko",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.462253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_telenan_(alas_memotong).md",
+      "title": "Hari Libur Nasional Yang Terpeleset Di Dapur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.463292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_telepon_umum_jadul.md",
+      "title": "Masalah Merah di Kotak Berdering",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.464123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_teleskop.md",
+      "title": "Hari Libur Nasional yang Sedikit Membingungkan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.464123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_telur_(hasil_unggas_piaraan).md",
+      "title": "Almanak Ayam Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.464123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tepung_tapioka.md",
+      "title": "Libur Nasional yang Menepung",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.465405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_termometer.md",
+      "title": "Hari Ketika Merkuri Berlibur",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.466179+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_termos.md",
+      "title": "Hari Libur yang Menguap",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.466179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_terumbu_karang.md",
+      "title": "Cuti Bersama Karang Berwarna Aneh",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.467295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tiket_konser.md",
+      "title": "Konspirasi Merah Pada Lembaran Kertas Berangka",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.467679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_timbangan_badan.md",
+      "title": "Angka Merah Angka Timbangan Angka Berapa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.468199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tirai_jendela.md",
+      "title": "Konspirasi Gorden dan Kalender Kacau",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.468735+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tisu_toilet.md",
+      "title": "Kepanikan Merah di Lorong Gulungan",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.468735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_topi_fedora.md",
+      "title": "Hari Libur yang Nyaris Menggigit",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.469692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_topi_timah.md",
+      "title": "Hari Libur yang Menguap ke Antah Berantah",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.469692+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tornado.md",
+      "title": "Libur Nasional Berputar Tak Terkendali",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.469692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_travel_murah.md",
+      "title": "Anomali Kalender dan Seni Berlibur Nyaris Gratis",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.471161+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tupai.md",
+      "title": "Operasi Kenari Merah Kalender",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.471161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_tutup_botol.md",
+      "title": "Misteri Hari Libur yang Tertukar dan Penutup Plastik Biru Langit",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.472165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_uang_mainan.md",
+      "title": "Hari Merah Tikus Plastik",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.472165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ubin_lantai.md",
+      "title": "Ubin Keenam Dari Kiri",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.473237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ukuran_spasi.md",
+      "title": "Fenomena Tipografi Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.474321+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_ulat_bulu.md",
+      "title": "Hari Libur Berbulu Penuh Makna",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.475325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_video_VHS.md",
+      "title": "Kronik Kebingungan Kaset Selasa",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.475325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_visual_novel.md",
+      "title": "Kalender Konspirasi Kencan Kosong",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.475325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanggal_merah_di_kalender_voucher_belanja.md",
+      "title": "Konspirasi Rabat Trotoar",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.476778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_wajan_penggorengan.md",
+      "title": "Insiden Penggorengan Libur Nasional",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.477367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_waterpark.md",
+      "title": "Liburan Basah di Luar Nalar Kalender",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.477367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tanggal_merah_di_kalender_writer_s_block.md",
+      "title": "Merah Itu Warna Konspirasi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.478341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanggal_merah_di_kalender_zat_besi.md",
+      "title": "Manual Libur Bagi Pengguna Zat Besi",
+      "path": "gemini/benda/419 Tanggal Merah/tanggal_merah_di_kalender_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.478341+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 406,
+  "readingTimeMinutes": 2107,
+  "totalFileCount": 406,
+  "totalReadingTimeMinutes": 2107,
+  "lastUpdated": "2025-05-09T03:38:54.196424+00:00"
+}

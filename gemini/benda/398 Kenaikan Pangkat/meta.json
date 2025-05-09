@@ -1,0 +1,2924 @@
+{
+  "name": "398 Kenaikan Pangkat",
+  "path": "gemini/benda/398 Kenaikan Pangkat",
+  "files": [
+    {
+      "name": "kenaikan_pangkat_CSS_di_html.md",
+      "title": "Struktur Absolut Departemen Tiga",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.745663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_DLC_(Downloadable_Content).md",
+      "title": "Promosi Paket Hemat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.746897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_GPU_terbaru.md",
+      "title": "Silikon Ambisius Mengguncang Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.747556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_Highlighter_warna-warni.md",
+      "title": "Protokol Pencahayaan Internal",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.747556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_TV_hitam_putih.md",
+      "title": "Mandat Monokrom",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.748558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_abominable_snowman.md",
+      "title": "Memorandum Glasial Mengenai Staf Senior",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.748984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_acara_17_agustusan.md",
+      "title": "Bendera Setengah Tiang Akal Sehat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.748984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_acara_sains_populer_di_tv.md",
+      "title": "Partikel Tuhan di Mesin Fotokopi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.749986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_acara_tv_jadul.md",
+      "title": "Fenomena Olfaktori di Lantai Empat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.749986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_adonan_semen.md",
+      "title": "Fondasi Karir yang Meragukan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.751002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_alat_dapur.md",
+      "title": "Hierarki Penggorengan yang Rumit",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.751002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_alat_kantor.md",
+      "title": "Konspirasi Stapler Berujung Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.751002+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_alat_medis.md",
+      "title": "Aspirasi Asisten Perawat dan Alat Pencerna Debat Kusir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.752002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_alat_olahraga.md",
+      "title": "Pertarungan Melawan Gravitasi Partikel Debu Kantor",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.752621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_alat_pel.md",
+      "title": "Kebersihan Adalah Pangkat Separuh Jalan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.752621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_alat_pembuka_botol.md",
+      "title": "Insiden Pembuka Botol Tingkat Manajerial",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.753966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_alat_pembuka_kaleng.md",
+      "title": "Nasib Bergantung Pada Kaleng Biskuit",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.753966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_alat_peraga.md",
+      "title": "Proyeksi Prestasi Piramida Pualam",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.754983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_alat_rumah_tangga.md",
+      "title": "Peralatan Esensial Menuju Eselon",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.754983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_alat_sekolah.md",
+      "title": "Misteri Stapler Warna Beige",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.756056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_aliran_minimalis.md",
+      "title": "Jabatan Baru Ruang Kosong Saja",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.757063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_amuba.md",
+      "title": "Karier Cair Sang Mikroba",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.757550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_anak_magang.md",
+      "title": "Prosedur Standar Evakuasi Kucing dari Pohon Karier",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.757550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_angin_sepoi-sepoi.md",
+      "title": "Hirarki Hembusan Halus Perkantoran",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.758552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_angka_keberuntungan.md",
+      "title": "Tangga Korporat Nomor Tujuh Puluh Tiga",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.758552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_angka_sial.md",
+      "title": "Orbit ke Tiga Belas Kanan Sedikit",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.758552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_animatronik.md",
+      "title": "Posisi Puncak Berderit Mekanis",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.759854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_antrian_panjang.md",
+      "title": "Birokrasi Berliku Menuju Puncak Karier Semu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.759854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_api_unggun.md",
+      "title": "Promosi Membara Tanpa Korek",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.760856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_apokalips_zombie.md",
+      "title": "Kertas Kerja Terakhir Sebelum Gigitan Pertama",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.761566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_asap_tebal.md",
+      "title": "Kabut Ambisi di Lantai Tujuh",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.761566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_aspirin.md",
+      "title": "Aspirin Untuk Jenjang Karir Berikutnya",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.762491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_atap_genteng.md",
+      "title": "Lompatan Karir Lewat Ventilasi Atap",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.762491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_babi_hutan.md",
+      "title": "Ambisi Membabi Buta Di Taman Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.763643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_baca_pidato.md",
+      "title": "Elevasi Menuju Entah Berantah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.763643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bahasa_buatan.md",
+      "title": "Jabatan Setinggi Langit Ketujuh Belas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.764860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bahasa_hewan.md",
+      "title": "Manual Negosiasi Serangga Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.764860+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_bahasa_non-verbal.md",
+      "title": "Gestur Ganjil Menuju Golongan Empat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.765715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_baju_selam.md",
+      "title": "Prosedur Akuatik Untuk Posisi Lebih Tinggi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.765715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_balai_kota.md",
+      "title": "Epik Pendakian Birokrasi Menuju Puncak Kertas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.766717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_balapan_karung.md",
+      "title": "Karung Sakti Penentu Nasib Pegawai",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.766717+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_bambu.md",
+      "title": "Prosedur Promosi Paling Runcing",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.767531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_banana_split.md",
+      "title": "Ode Pisang Untuk Birokrat Ambisius",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.767531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bandara.md",
+      "title": "Prosedur Standar Evakuasi Menuju Eselon Atas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.767531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bangku_sekolah.md",
+      "title": "Karpet Merah Menuju Meja Belakang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.768962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_barang_KW_imitasi.md",
+      "title": "Logam Murahan Menuju Puncak Korporasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.768962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_barang_dari_kayu.md",
+      "title": "Mahkota Kayu Sang Koordinator Serbuk",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.769965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_barang_sekali_pakai.md",
+      "title": "Birokrasi Sekali Buang Saja",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.769965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_baterai.md",
+      "title": "Voltase Karir Bartholomew Higgins",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.770971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_batu_karang.md",
+      "title": "Karir Merangkak Naik Karang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.771746+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_batu_permata.md",
+      "title": "Batu Ajaib Pengganjal Kertas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.771746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_batu_sungai.md",
+      "title": "Batu Keramat Menuju Tingkat Berikutnya",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.772850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_bayam.md",
+      "title": "Hirarki Hijau Daun",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.772850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_belajar_sistem_flashcard.md",
+      "title": "Manual Pengoperasian Kartu Kertas dan Tangga Perusahaan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.776251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bengkel_servis_perbaikan.md",
+      "title": "Oli Naik Jabatan Mesin Merajuk",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.776251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_benih.md",
+      "title": "Prosedur Perkecambahan Pangkat Barnaby",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.777255+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_berburu.md",
+      "title": "Memo Mendesak Tentang Spesies Langka Di Lantai Empat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.778411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_beton.md",
+      "title": "Fondasi Ambisi yang Meragukan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.786292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_bilangan_tak_berhingga.md",
+      "title": "Birokrasi Sampai Ujung Semesta",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.787298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bintang_laut.md",
+      "title": "Karir Gemerlap Lima Lengan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.788296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_bis_kota.md",
+      "title": "Elegi Roda Empat Menuju Jabatan Entah Berantah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.788851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_blender_dapur.md",
+      "title": "Alat Penggiling Menuju Puncak Karier",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.790306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bola_kristal.md",
+      "title": "Kristal Karir dan Kopi Pahit",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.790306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bonsai.md",
+      "title": "Pohon Kecil Ambisi Besar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.791317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_botol_susu_bayi.md",
+      "title": "Evolusi Karier Melalui Nipel Karet",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.791317+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_brownies_coklat.md",
+      "title": "Prosedur Penganugerahan Partikel Kakao Padat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.792495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_buah_apukat.md",
+      "title": "Kronik Alpukat Kenaikan Pangkat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.792495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_bubur_(konteks__makanan).md",
+      "title": "Algoritma Bubur dan Jenjang Karir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.793497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_buket_bunga.md",
+      "title": "Karir Mekar Atau Sekadar Pot",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.793497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_buku_bergambar.md",
+      "title": "Petunjuk Bergambar Menuju Kursi Empuk",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.794359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Bahasa Inggris Menuju Meja Lebih Besar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.794359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_buku_teka-teki_silang.md",
+      "title": "Level Berikutnya Membutuhkan Vokal",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.794359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bumper_cars.md",
+      "title": "Senggolan Karir Menuju Puncak Tertentu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.795856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bunga_matahari.md",
+      "title": "Proyeksi Petal Puncak Posisi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.795856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_bungkus_dari_daun_pisang.md",
+      "title": "Hirarki Harum Pucuk Pisang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.795856+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_burung_dodo.md",
+      "title": "Perihal Burung Punah dan Jenjang Karir yang Sama Punahnya",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.797337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_cacing_tanah.md",
+      "title": "Birokrasi Bawah Tanah yang Licin",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.798000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_cahaya_bulan.md",
+      "title": "Promosi Terang Bulan Di Lantai Tujuh",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.798720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_capybara.md",
+      "title": "Mamalia Zen dan Tangga Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.798720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_cara_baru_pengawetan_makanan.md",
+      "title": "Sajak Abadi Roti Tawar Kemarin Sore",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.799722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_caviar.md",
+      "title": "Eskalasi Jabatan Beraroma Amis",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.799722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_cawan_mangkok.md",
+      "title": "Petaka Keramik Promosi Kantor",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.799722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_celengan.md",
+      "title": "Tabungan Menuju Puncak Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.801010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_cengkeh.md",
+      "title": "Promosi Itu Beraroma Tajam Sekali",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.801010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_centaur.md",
+      "title": "Empat Kuku Menuju Puncak Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.801010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_cerita_versi_revisionis.md",
+      "title": "Riwayat Gemilang Bapak Pengarsip Kertas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.802013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_challenge_yg_viral.md",
+      "title": "Proyeksi Promosi Paradoksal Pak Purnomo",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.802013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_cheat_game.md",
+      "title": "Algoritma Awet Muda Karir Ala Kadarnya",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.803488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_cryptozoology.md",
+      "title": "Manajemen Mutu Makhluk Misterius",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.803488+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_cumi-cumi.md",
+      "title": "Karir Berlendir Menuju Puncak Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.804558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_dadu.md",
+      "title": "Prosedur Operasional Standar Pelemparan Nasib",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.804558+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Angka Keramat di Balik Bungkus Keripik",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.804558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_daun_kering.md",
+      "title": "Ambisi Kering di Departemen Kelembaban Relatif",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.806017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_debu.md",
+      "title": "Elegi Lap Debu dan Tangga Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.806017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_deja_vu.md",
+      "title": "Memo Magenta dan Karpet Berulang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.807249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_dendeng.md",
+      "title": "Rahasia Aroma Kering Di Meja Promosi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.807249+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_di_atas_meja_makan.md",
+      "title": "Posisi Baru Berkuah Santan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.808251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_diet_keto.md",
+      "title": "Konspirasi Kolesterol Karir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.808806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_dispenser.md",
+      "title": "Mesin Air Penentu Nasib",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.808806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_dodecahedron.md",
+      "title": "Geometri Promosi dan Seni Mengabaikan Poliedron",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.809808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_dramatic_entrance.md",
+      "title": "Elevator Menuju Entah Berantah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.809808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_dramatic_exit.md",
+      "title": "Proklamasi Pembebasan Penjepit Kertas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.809808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_dungeon_gelap.md",
+      "title": "Menuju Jabatan Map Ganjil",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.811141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_durian.md",
+      "title": "Promosi Beraroma Menyengat Melintasi Hierarki",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.811141+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Posisi Puncak Lewat Jalan Pintas Piksel",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.812143+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_efek_placebo.md",
+      "title": "Pil Penambah Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.812608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_ekspresi_wajah.md",
+      "title": "Panduan Keliru Membaca Bos",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.813088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_emas_sepuhan.md",
+      "title": "Jabatan Emas yang Agak Lengket",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.813088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_ending_alternatif.md",
+      "title": "Elevasi Menuju Lantai Antah Berantah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.814091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_es_campur.md",
+      "title": "Riwayat Sirup dalam Struktur Organisasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.814645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_font_pairing.md",
+      "title": "Fonologi Nasib di Ruang Arsip",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.814645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_food_court.md",
+      "title": "Arena Promosi Aroma Minyak Jelantah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.814645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_foto_orang_penting_di_dinding.md",
+      "title": "Anomali Potret Departemen 7G",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.816147+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_fotokopi.md",
+      "title": "Mesin Penyalin Jiwa Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.816147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_gado-gado.md",
+      "title": "Tangga Korporat Rasa Kacang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.816147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_game_bajakan.md",
+      "title": "Promosi Paling Logis Sedunia",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.817590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_game_open_world.md",
+      "title": "Panduan Pemula Naik Jabatan Secara Absurd",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.817590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_gantungan_baju.md",
+      "title": "Hierarki Hanger Membingungkan Kepala",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.817590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_gayung_air.md",
+      "title": "Gayung Menuju Kejayaan Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.819060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_gergaji.md",
+      "title": "Prosedur Operasional Standar Pemangkasan Struktural",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.819060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_gorong-gorong_kota.md",
+      "title": "Formulir F4U dan Fauna Gorong Gorong",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.820239+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_gramafon.md",
+      "title": "Orbit Baru Berkat Benda Berputar Kuno",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.820931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_green_energy.md",
+      "title": "Energi Kentang Menuju Puncak Karir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.820931+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_gula_pasir.md",
+      "title": "Algoritma Gula Pak Dibyo",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.822168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_gulai_kambing.md",
+      "title": "Balada Stapler Hilang dan Semangkuk Nasib",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.822168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_gurita.md",
+      "title": "Nasib Karir Diukur Delapan Lengan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.823103+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_hadiah_promo.md",
+      "title": "Kenaikan Jenjang Menuju Entah Berantah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.823103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_halloween.md",
+      "title": "Pangkat Itu Terkadang Berbau Labu Busuk",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.824105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_handuk_mandi.md",
+      "title": "Karier Menjulang Setinggi Tumpukan Cucian",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.824105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_happily_ever_after.md",
+      "title": "Konspirasi Sendok Teh Tuan Piffle",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.825175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_hiasan_dinding.md",
+      "title": "Sertifikat Gantung Diri Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.825175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_hitungan_1+1=2.md",
+      "title": "Angka Keramat di Departemen Arsip Bawah Tanah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.825175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_hompimpa.md",
+      "title": "Manual Prosedural Pemilihan Jempol",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.826172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_idle_game.md",
+      "title": "Karyawan Terbaik Bulan Ini Adalah Mesin Kopi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.826967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_igloo.md",
+      "title": "Promosi Dingin Kepala Tiga",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.826967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_ikan_bandeng.md",
+      "title": "Skala Karier Pak Budi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.827969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_ikan_kepala.md",
+      "title": "Kepala Baru Di Lantai Tujuh",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.828401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_ikan_sidat.md",
+      "title": "Prosedur Operasional Standar Belut Listrik",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.829174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_info_genetik_DNA.md",
+      "title": "Kode Genetik Menuju Ruang Pojok",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.829174+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_interpretive_dance.md",
+      "title": "Ekspresi Kinerja Melalui Gerak Jiwa",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.830177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Penjepit Kertas Warna Fuschia dan Jenjang Karier",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.830177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_irigasi.md",
+      "title": "Elevasi Orbital Staf Irigasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.831104+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_jadwal_mendadak.md",
+      "title": "Misteri Memo Berwarna Aprikot",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.831104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jahe.md",
+      "title": "Akar Segala Promosi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.832107+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_jajanan_pasar.md",
+      "title": "OndeOnde Penentu Nasib Birokrat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.832107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_jaket.md",
+      "title": "Pakaian Dinas Hirarki Bermasalah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.832107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jaket_hujan.md",
+      "title": "Promosi Lembab Menuju Puncak Koridor",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.833395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jam_pasir.md",
+      "title": "Birokrasi Menggiling Waktu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.833395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jam_saku.md",
+      "title": "Detak Promosi di Ujung Rantai",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.833395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jamu_tradisional.md",
+      "title": "Formula Rahasia Menggapai Eselon Empat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.834615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jamur.md",
+      "title": "Ketika Miselium Merestui Karir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.834615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_jamur_truffle.md",
+      "title": "Promosi Aroma Tanah Lembab",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.836330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jaring_laba-laba.md",
+      "title": "Prosedur Operasional Standar Fauna Berkaki Delapan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.836330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jaring_nelayan.md",
+      "title": "Departemen Jaring Kusut Menanti Anda",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.837560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jaringan_server.md",
+      "title": "Prosedur Pemuliaan Posisi Melalui Sirkuit Sentral",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.837560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jebakan_perangkap.md",
+      "title": "Surat Promosi yang Mencurigakan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.838618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_jepit_rambut.md",
+      "title": "Insiden Jepit Rambut Merah Jambu di Tangga Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.838618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_jepitan_baju.md",
+      "title": "Kenaikan Pangkat Ternyata Lebih Rumit dari Menjemur Kaus Kaki",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.838618+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_jimat_keberuntungan.md",
+      "title": "Karir Meroket Berkat Batu Akik Lumutan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.840060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_jump_scare.md",
+      "title": "Lift Menuju Kegilaan Lantai Atas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.840060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_kaca_pembesar.md",
+      "title": "Mikroskopis Menuju Puncak",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.841062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kafein.md",
+      "title": "Eskalasi Kafeinik Menuju Puncak Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.841572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kain_lap.md",
+      "title": "Aspirasi Higienis di Menara Gading",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.841572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kain_sutra.md",
+      "title": "Karier Mulus Berkat Benang Halus",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.842574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kaktus.md",
+      "title": "Menancapkan Karier di Departemen Flora Berduri",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.842574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kaldu.md",
+      "title": "Protokol Kuah Panas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.842574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kalender_meja.md",
+      "title": "Prosedur Promosi Paling Presisi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.843924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kalkun.md",
+      "title": "Frekuensi Gluk Gluk Karier",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.843924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kamera_film.md",
+      "title": "Mesin Pencetak Takdir Berdebu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.844929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kamera_polaroid.md",
+      "title": "Potret Promosi Tak Terduga",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.845602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kaos_sablon.md",
+      "title": "Hierarki Katun Departemen Arsip",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.845602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kapak_batu.md",
+      "title": "Alat Tumpul Menuju Posisi Tumpul",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.845602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kapsul_obat.md",
+      "title": "Elevasi Melalui Pil Biru Kecil",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.846723+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kapur.md",
+      "title": "Hierarki Berbasis Kalsium Karbonat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.847483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kapur_barus_(camphor).md",
+      "title": "Bau Harum Tangga Karir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.847483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_karaoke.md",
+      "title": "Nada Sumbang Menuju Puncak Karier",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.847483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_karat_logam.md",
+      "title": "Departemen Perkaratan Logam Atau Semacamnya",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.848727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_karet_gelang.md",
+      "title": "Kode Etik Kelenturan Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.848727+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_karnaval.md",
+      "title": "Panggung Puncak Prestasi Pusing",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.849923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_kartu_koleksi.md",
+      "title": "Stapler Tak Pernah Berbohong",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.849923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_kartu_kredit.md",
+      "title": "Misteri Plastik Platinum Pembawa Petaka",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.851065+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kartu_remi.md",
+      "title": "Nasib Karier di Ujung Kartu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.852329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kastil_kuno.md",
+      "title": "Sebuah Tanjakan Karier yang Berlumut",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.852329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kata-kata_motivasi.md",
+      "title": "Prosedur Operasional Standar Meraih Bintang Jatuh",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.853331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_keamanan_siber.md",
+      "title": "Algoritma Kopi dan Pangkat Tak Terduga",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.853331+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kebun_buah.md",
+      "title": "Regulasi Rambutan Ruwet",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.854473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kecepatan_download.md",
+      "title": "Prosedur Percepatan Partikel Promosi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.854473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kedelai.md",
+      "title": "Tangga Korporat Terbuat dari Ampas Tahu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.855608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_kelinci.md",
+      "title": "Lompatan Karir Berbulu Halus",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.855608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kembang_api.md",
+      "title": "Promosi Warna Pelangi Tanpa Suara",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.856522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kemenyan.md",
+      "title": "Promosi Aroma Partikel Debu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.856522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kenaikan_gaji.md",
+      "title": "Elevasi Profesional dan Konsekuensi Moneter Tak Terduga",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.857525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kepadatan_penduduk.md",
+      "title": "Algoritma Angkat Derajat yang Kurang Terkalibrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.857525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_keramba_ikan.md",
+      "title": "Promosi Licin Menuju Kolam Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.857525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_keramik_antik.md",
+      "title": "Guci Biru Penentu Nasib Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.858876+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_keran_air.md",
+      "title": "Hidrodinamika Karir Bapak Budi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.858876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kerang_mutiara.md",
+      "title": "Memo Interdepartemen Mengenai Makhluk Bercangkang dan Jenjang Karir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.859759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kerja_part_time.md",
+      "title": "Birokrasi Kertas Lipat Tingkat Lanjut",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.860561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kertas_kado.md",
+      "title": "Promosi Polkadot Pembawa Petaka",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.860561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kertas_karbon.md",
+      "title": "Prosedur Promosi Prisma Pelangi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.860561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_keyboard_komputer.md",
+      "title": "Ode Untuk Tombol F5 yang Lelah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.861681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kincir_angin.md",
+      "title": "Prosedur Operasional Standar Angin Meja",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.861681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kloning_makhluk.md",
+      "title": "Karir Melejit Melalui Reproduksi Kapibara",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.862895+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_kolam_hias.md",
+      "title": "Ikan Itu Menatap Karirku",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.862895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kolam_renang.md",
+      "title": "Jabatan Basah di Tepi Kaporit",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.863899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kolong_tempat_tidur.md",
+      "title": "Ekspedisi Ranjang Demi Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.863899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_komik_jepang_(manga).md",
+      "title": "Posisi Bergengsi Di Lantai Empat Setengah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.865004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kompor.md",
+      "title": "Kopi Pagi dan Api Revolusi Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.865004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_koper.md",
+      "title": "Manual Mendaki Tangga Korporat Dengan Satu Tangan Terikat Koper",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.866096+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_kota_obat.md",
+      "title": "Barnaby dan Pil Kebahagiaan Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.867480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kota_pintar_(smart_city).md",
+      "title": "Birokrasi Berbasis Algoritma Bahagia",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.867480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kotak_kardus.md",
+      "title": "Misteri Kubus Coklat Promosi Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.873271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kotak_pensil.md",
+      "title": "Legenda Kotak Pensil Merah Jambu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.874274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kristal_salju.md",
+      "title": "Promosi Dingin Menuju Puncak Abstrak",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.875272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kuburan_kapal.md",
+      "title": "Karier Karatan di Teluk Karam",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.879009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kubus_rubik.md",
+      "title": "Teka Teki Manajerial Berwarna",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.880126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kuda_nil.md",
+      "title": "Hewan Besar Itu Menguasai Lantai Eksekutif",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.881348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_kue_macaron.md",
+      "title": "Hikayat Biskuit Bulat Demi Posisi Mapan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.884330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kue_mochi.md",
+      "title": "Misteri Manisan Kenyal Penentu Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.886411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_kunci_inggris.md",
+      "title": "Mur Baut Menuju Kejayaan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.886411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kupon_diskon.md",
+      "title": "Eskalasi Karier Melalui Kupon Ajaib",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.887492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_kupu-kupu.md",
+      "title": "Manifestasi Lepidopteran Birokrasi Santoso",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.892528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kursi_beroda.md",
+      "title": "Perihal Momentum Karier dan Roda Kastor",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.893423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_kursi_goyang.md",
+      "title": "Ode untuk Departemen Goyang Kanan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.894459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_label_harga.md",
+      "title": "Valuasi Vertikal Departemen Kertas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.894459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_labirin.md",
+      "title": "Lintasan Karir Melingkar di Departemen Arsip",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.895477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_lagu_anak-anak.md",
+      "title": "Nada Minor Tangga Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.896544+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_lagu_pengantar_tidur.md",
+      "title": "Departemen Tidur dan Promosi Stapler",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.896544+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_lampion.md",
+      "title": "Nasib Digantung Setinggi Lentera",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.896544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_lampu_petromax.md",
+      "title": "Pendar Sinar Menuju Eselon Empat Koma Lima",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.899344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_lampu_sorot.md",
+      "title": "Pendar Tak Terpadamkan Posisi Terhormat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.899344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_latihan_kebugaran.md",
+      "title": "Hirarki Kardio Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.900470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_layang-layang.md",
+      "title": "Angin Birokrasi Mengangkat Derajat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.900470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_layout_dark_mode.md",
+      "title": "Promosi Menuju Kegelapan Terang Benderang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.901468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_lemak_nabati.md",
+      "title": "Promosi Licin di Divisi Lemak Alternatif",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.901468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_lilin_ulang_tahun.md",
+      "title": "Upacara Tiup Api dan Birokrasi Beraroma Vanila",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.902802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_loket.md",
+      "title": "Eskalasi Melalui Konter Tujuh Setengah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.902802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_lumpur.md",
+      "title": "Mendaki Tangga Licin Korporasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.904129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_mahkota.md",
+      "title": "Hirarki Hiasan Kepala di Birokrasi Kertas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.904129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_main_hujan.md",
+      "title": "Prosedur Operasional Standar Perendaman Karyawan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.905131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_majalah_fesyen.md",
+      "title": "Sandal Jepit Menuju Puncak Karir Mode",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.905131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_makanan_beku.md",
+      "title": "Legenda Dingin Pak Bambang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.906131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_makanan_impor.md",
+      "title": "Pertarungan Sengit Keju Biru Menuju Kursi Empuk",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.906131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_makanan_manis.md",
+      "title": "Misteri Manis Birokrasi Absurd",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.907198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_makanan_mentah.md",
+      "title": "Kenaikan Jabatan Ala Tarzan Zaman Batu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.908175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_manisan.md",
+      "title": "Prosedur Pemanisan Pascakenaikan Status",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.908662+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_map_folder.md",
+      "title": "Folder Penentu Nasib Bangsa (Kantor)",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.908662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_marmer.md",
+      "title": "Batu Pijakan Menuju Entah Kemana",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.909664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_masker_wajah.md",
+      "title": "Senin Pagi Bersama Departemen Regenerasi Seluler",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.909664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_maskot_hewan.md",
+      "title": "Tingkatan Berikutnya Membutuhkan Bulu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.909664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_mata_kucing.md",
+      "title": "Fenomena Optik Korporat Si Belang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.910986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_medusa.md",
+      "title": "Rambut Ular di Ruang Rapat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.910986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_meja_bundar_ksatria.md",
+      "title": "Perihal Peniti Emas dan Meja yang Keras Kepala",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.912348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_meme_lucu.md",
+      "title": "Operasi Tikus Berpangkat Tinggi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.913276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_mengukus_(steaming).md",
+      "title": "Hierarki Beruap Lembab",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.913276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_mentega.md",
+      "title": "Olesan Menuju Puncak Karir yang Licin",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.914287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_mercusuar.md",
+      "title": "Lentera Pangkat Tertinggi Tanjung Senggol",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.914287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_meriam.md",
+      "title": "Promosi Dengan Dentuman Yang Meragukan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.915213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_mesin_diesel.md",
+      "title": "Pergulatan Promosi Bertenaga Solar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.915213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_mesin_jet.md",
+      "title": "Lompatan Kuantum Menuju Meja Lebih Besar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.916447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_mesin_tik.md",
+      "title": "Mesin Ketik Penentu Nasib Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.916447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_mesin_uap.md",
+      "title": "Mesin Promosi Perdana Menteri",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.917466+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_meteor_jatuh.md",
+      "title": "Hari Ketika Langit Melempari Keju",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.917466+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_metode_modern_pesugihan_instan.md",
+      "title": "Karir Meroket Lewat Jalur Gaib Digital",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.918468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_minotaur.md",
+      "title": "Labirin Kertas Tanduk Emas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.918468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_minuman_kaleng.md",
+      "title": "Hirarki Karbonasi Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.919438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_mixer_kue.md",
+      "title": "Mesin Pengaduk Ambisi Karir Karyawan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.919438+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_monumen.md",
+      "title": "Monumen Ambisi Semu dan Semut Api",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.920450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_museum.md",
+      "title": "Eskalator Karir Menuju Ruang Peninggalan Kuno",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.920450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Perkara Sisik dan Surat Keputusan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.920450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_nail_art.md",
+      "title": "Kutikula Menuju Kejayaan Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.921862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_nama_produk.md",
+      "title": "Hierarki Kertas Jepit Berkarat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.922321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_night_market.md",
+      "title": "Jabatan Baru Aroma Terasi Bakar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.922321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_nitrogen_cair.md",
+      "title": "Prosedur Pembekuan Ambisi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.923756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_nonton_maraton_(binge_watching).md",
+      "title": "Tangga Korporat dan Sofa Empuk",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.923756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_oksigen.md",
+      "title": "Protokol Respirasi Manajerial Tingkat Lanjut",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.924758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_oli_mesin.md",
+      "title": "Pelumas Karir Pak Bambang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.924758+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_oven_(utk_makanan).md",
+      "title": "Manual Operasional Alat Pemanggang Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.924758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pabrik.md",
+      "title": "Mesin Itu Menginginkan Staples Lurus",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.926095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_panci_presto.md",
+      "title": "Prosedur Standar Pelepasan Uap Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.926095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pandangan_alternatif.md",
+      "title": "Prosedur Operasional Standar Pendakian Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.927097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_panel_kontrol.md",
+      "title": "Koordinasi Senior Konsol Kebingungan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.927097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_papan_tulis.md",
+      "title": "Papan Penghakiman Berwarna Putih Susu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.928103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_paradoks.md",
+      "title": "Tangga Korporat Menuju Ketidakpastian Mutlak",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.928103+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_pasar_malam.md",
+      "title": "Jabatan Baru di Bawah Lampu Kelap Kelip",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.929343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pasar_ternak.md",
+      "title": "Birokrasi Hewani dan Harmoni Sengau Kambing",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.929343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pasir_hisap.md",
+      "title": "Kenaikan Jabatan Yang Agak Lembek",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.930398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Metode Paling Efektif Menaklukkan Langit Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.930779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pejabat_penting.md",
+      "title": "Promosi Menuju Ventilasi Strategis",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.930779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pelapisan_krom.md",
+      "title": "Kilau Karier di Departemen Arsip",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.931983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pelet_makanan_ternak.md",
+      "title": "Traktat Peningkatan Karir Berbasis Pelet",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.931983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_pembajakan_(konteks_pertanian).md",
+      "title": "Traktor yang Menghilang dan Nasib Baik Pak Barnabas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.932985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_pemotong_kuku.md",
+      "title": "Keajaiban Jepretan Kuku Menuju Eselon Empat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.932985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_penanda_buku.md",
+      "title": "Hierarki Kertas dan Ambisi Terlipat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.932985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_penghapus_karet.md",
+      "title": "Gumaman Getah Karet Meraih Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.934402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_penimbunan_(hoarding_disorder).md",
+      "title": "Promosi Melalui Tumpukan Kertas Bekas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.934402+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_penjilidan.md",
+      "title": "Manual Pengikatan Nasib Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.935404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_penyeberangan_jalan.md",
+      "title": "Protokol Trotoar Promosi Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.935957+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_pepaya.md",
+      "title": "Insiden Pepaya Pelontar Karier",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.935957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_perhiasan_imitasi.md",
+      "title": "Akselerasi Vertikal Melalui Kilau Palsu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.936960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_permainan_tebak_kata.md",
+      "title": "Enigma Eskalasi Eselon Empat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.936960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_perpustakaan.md",
+      "title": "Jabatan Baru Di Lorong Tanpa Ujung",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.938220+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_piala_kemenangan.md",
+      "title": "Trofi Yang Sebenarnya Bukan Trofi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.938220+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Eskalasi Jabatan Menuju Entah Kemana",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.938220+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_pintu_keluar.md",
+      "title": "Misteri Lift Menuju Level Berikutnya",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.939223+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_pipa_pvc.md",
+      "title": "Pipa Keberuntungan Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.940048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_piramid.md",
+      "title": "Piramida Kertas Pak Budi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.940048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_plat_nomer_kendaraan.md",
+      "title": "Angka Keramat dan Jabatan Strategis Pemegang Lap Kanebo",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.941050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_plot_twist.md",
+      "title": "Hari Ketika Stapler Memutuskan Segalanya",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.941050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pohon_sakura.md",
+      "title": "Mekar Tak Terduga di Divisi Tiga",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.941050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_pompa_vakum.md",
+      "title": "Prosedur Evakuasi Aspirasi Karir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.942425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_popcorn.md",
+      "title": "Mesin Berondong Jagung Penentu Nasib",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.942425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_powerbank.md",
+      "title": "Jabatan Baru dan Baterai Cadangan Berlebih",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.943686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_prasasti.md",
+      "title": "Monumen Nasib Karyawan Teladan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.944854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_printer_dot_matrix.md",
+      "title": "Mesin Cetak Abadi Menuju Jabatan Puncak",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.944854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_proposal_bisnis.md",
+      "title": "Manifesto Tempat Sampah Menuju Puncak",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.945886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_prosotan.md",
+      "title": "Aspirasi Vertikal Melalui Media Horizontal",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.946357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_proyektor_presentasi.md",
+      "title": "Jabatan Baru Proyektor Tua",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.946357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_pulau_terpencil.md",
+      "title": "Promosi Samudera dan Kelapa yang Ambisius",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.947359+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_raja_midas.md",
+      "title": "Promosi Berkilau Pak Barnaby",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.947359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_ramalan_bintang.md",
+      "title": "Orbit Karir Pak Bambang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.948359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_rapat_rutin.md",
+      "title": "Eskalasi Status Melalui Stagnasi Agenda",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.948997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_rautan_pensil.md",
+      "title": "Jabatan Baru Pena Tumpul",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.948997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Karir Cemerlang Seekor Unggas Kantor",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.949999+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_rice_cooker.md",
+      "title": "Puncak Karier Beraroma Pandan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.949999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_roda_keberuntungan.md",
+      "title": "Karier Melejit di Kantor Pos Terpencil",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.950883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_rolling_pin_kayu.md",
+      "title": "Mengadon Nasib Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.950883+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_ruang_istirahat.md",
+      "title": "Ambisi Vertikal dan Misteri Sofa Empuk",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.950883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_rumah_kaca.md",
+      "title": "Ambisi Bersemi Di Balik Kaca",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.952362+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_rumput.md",
+      "title": "Karpet Hijau Menuju Singgasana Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.953062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_sabuk_pengaman.md",
+      "title": "Manual Operasional Gesper Keselamatan Jabatan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.953062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_sabun_cuci_tangan.md",
+      "title": "Cairan Licin Menuju Puncak Kuasa",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.953917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_saham.md",
+      "title": "Promosi Paling Probabilistik di Planet Ini",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.953917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_salon_kecantikan.md",
+      "title": "Kepala Baru di Ujung Gang Buntu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.955073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_saluran_got.md",
+      "title": "Proyek Perpipaan Promosi Pribadi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.955073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_santan_kelapa.md",
+      "title": "Hirarki Cair Departemen Perkelapaan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.955073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_saos_tomat.md",
+      "title": "Nasib Merah di Ujung Botol",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.956367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_saripati.md",
+      "title": "Langkah Lendir Menuju Puncak",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.956367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_scrabble.md",
+      "title": "Pertarungan Tujuh Huruf Menuju Meja Lebih Besar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.957461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_script_otomatis.md",
+      "title": "Mesin Ambisi Pak Budi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.957461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_seafood.md",
+      "title": "Promosi Beraroma Amis",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.958463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Jenjang Karir Dengan Tiket Musiman",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.958463+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_sebatang_bambu.md",
+      "title": "Tangga Karir Beruas Ruas",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.958463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_sekolah_hewan_peliharaan.md",
+      "title": "Hierarki Kandang dan Formulir Tiga Rangkap",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.959856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_seledri.md",
+      "title": "Simfoni Krispi di Jalur Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.970754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_semprotan_serangga.md",
+      "title": "Pestisida Penentu Prestasi Pegawai",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.971892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Jenjang Karier Menuju Entah Berantah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.972926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_serat_optik.md",
+      "title": "Kabel Optik Pembawa Hoki Karyawan Biasa",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.973939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_serbet_meja.md",
+      "title": "Serbet Penentu Nasib Bangsa Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.973939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_serbuk_gergaji.md",
+      "title": "Debu Ambisi Di Meja Kerja",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.975042+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_seruling.md",
+      "title": "Melodi Menuju Meja Lebih Besar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.975042+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_servis_online_berbayar.md",
+      "title": "Algoritma Ambisius Anak Bawang",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.976113+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_shower_gel.md",
+      "title": "Aroma Promosi yang Licin",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.976113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Barnaby Button dan Pergulatan Stapler Legendaris",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.977118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_sinar_matahari.md",
+      "title": "Cahaya Pagi Penentu Posisi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.977118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_singgasana.md",
+      "title": "Kursi Panas Eselon Tiga Setengah",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.978123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_sisa_makanan.md",
+      "title": "Promosi Acar Timun Budi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.978123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_sistem_gacha.md",
+      "title": "Mesin Nasib Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.978123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_sistem_operasi_komputer.md",
+      "title": "Kesalahan Sistem di Lantai Eksekutif",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.979517+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_sistem_penanggalan.md",
+      "title": "Perihal Kemarin yang Mungkin Besok",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.979517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_skuter.md",
+      "title": "Perihal Roda Dua dan Birokrasi Warna Salmon",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.980521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_slow_cooking.md",
+      "title": "Ambisi Matang Perlahan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.981554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_sol_sepatu.md",
+      "title": "Tapak Menuju Tangga Korporat Tertinggi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.981554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_spesimen_yang_diawetkan.md",
+      "title": "Anomali Jabatan dalam Toples Acar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.982556+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Tak Terduga Menuju Puncak Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.982556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Stapler Penentu Takdir Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.982556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_stasiun_kereta_api.md",
+      "title": "Terminal Tingkat Tinggi Tak Terduga",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.983986+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kenaikan_pangkat_stempel.md",
+      "title": "Perihal Cap Ungu dan Ekspektasi Moderat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.983986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_stiker_anak-anak.md",
+      "title": "Proyeksi Gemerlap di Departemen Pengarsipan Terlupakan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.984989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_stiker_di_medsos.md",
+      "title": "Hirarki Stiker Kentang Menari",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.985456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_stop_kontak_listrik.md",
+      "title": "Voltase Jabatan dan Konspirasi Colokan",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.985456+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_suara_pengumuman.md",
+      "title": "Riwayat Orbit Jabatan Yang Berputar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.986458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_sumur_tua.md",
+      "title": "Prosedur Operasional Sumur Standar",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.986458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_superfood.md",
+      "title": "Jamur Birokrasi Menggila",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.986458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_surat_jalan_logistik.md",
+      "title": "Birokrasi Memberkati Yang Bingung",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.987852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_sushi_sashimi.md",
+      "title": "Hirarki Nigiri Mengubah Nasib",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.987852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_t-rex.md",
+      "title": "Dinosaurus di Ruang Rapat Lantai Empat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.987852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_taksi.md",
+      "title": "Prosedur Operasional Standar Menuju Entah Kemana",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.989211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tali_jemuran.md",
+      "title": "Elevasi Via Serat Sintetis",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.989211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tali_rafia.md",
+      "title": "Hierarki Berbasis Serat Sintetis",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.990628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tali_tambang.md",
+      "title": "Simpul Yang Mengikat Nasib Karir",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.990628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tali_untuk_loncat_tali.md",
+      "title": "Ritual Lompat Tali Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.992021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_taman_bermain.md",
+      "title": "Jabatan Tertinggi Di Kereta Hantu",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.992021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_taman_kota.md",
+      "title": "Ketika Begonia Menentukan Nasib",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.992021+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_taman_safari.md",
+      "title": "Menuju Puncak Rantai Makanan Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.993215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tanda_seru.md",
+      "title": "Promosi Tanda Seru Setengah Hati",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.993215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tanda_tanya.md",
+      "title": "Misteri Kenaikan Pangkat Bertanda Tanya",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.994711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tanggal_merah_di_kalender.md",
+      "title": "Riwayat Merah di Meja Kerja",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.994711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_taplak_meja.md",
+      "title": "Nasib Di Ujung Benang Taplak",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.994711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_teko_minuman.md",
+      "title": "Hierarki Hidrasi Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.996789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_telepon_umum_jadul.md",
+      "title": "Ode untuk Operator Koin",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.996789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_teleskop.md",
+      "title": "Observatorium Nasib dan Optik yang Aneh",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.997792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_telur_(hasil_unggas_piaraan).md",
+      "title": "Omelet Ordinal Birokrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.997792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_tenaga_surya.md",
+      "title": "Sinar Jabatan dari Atap yang Rewel",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.997792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tepung_tapioka.md",
+      "title": "Promosi Beraroma Aci",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.999146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tepung_terigu.md",
+      "title": "Ambisi Gluten Kepala Divisi Bubuk",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.999146+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_termometer.md",
+      "title": "Derajat Celsius Menuju Meja Sudut",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.000149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_terowongan.md",
+      "title": "Lorong Harapan Kopi Terbaik",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.000674+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_tikar_anyaman.md",
+      "title": "Perihal Duduk dan Derajat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.000674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_timbangan_badan.md",
+      "title": "Gravitasi Ambisi Korporat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.001676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_tirai_jendela.md",
+      "title": "Operasi Vertikal dan Problem Horizontal Gorden",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.001676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kenaikan_pangkat_topi_fedora.md",
+      "title": "Prosedur Fedora Untuk Promosi Yang Agak Aneh",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.001676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_topi_timah.md",
+      "title": "Prosedur Operasional Standar Pelindung Kepala",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.003027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_tornado.md",
+      "title": "Angin Segar Karir Barnaby",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.003027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_travel_murah.md",
+      "title": "Prosedur Operasional Standar Penerbangan Rendah Anggaran",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.003027+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_tupai.md",
+      "title": "Misteri Kenaikan Pangkat dan Mamalia Pengerat",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.004030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_ubin_lantai.md",
+      "title": "Langkah Pasti Menuju Posisi Lebih Tinggi Secara Literal",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.004030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_ukuran_spasi.md",
+      "title": "Lompatan Karir Antar Baris",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.005379+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kenaikan_pangkat_ulat_bulu.md",
+      "title": "Kupu Kupu Birokrasi Malam Hari",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.005379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_video_VHS.md",
+      "title": "Birokrasi Pita Magnetik Yang Aneh",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.006804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_voucher_belanja.md",
+      "title": "Elevasi Kertas Berkilau",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.006804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_wahana_rumah_hantu.md",
+      "title": "Elevasi Spektral di Departemen Administrasi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.007808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_wajan_penggorengan.md",
+      "title": "Elevasi Berdasarkan Tingkat Lengket",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.008834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_waterpark.md",
+      "title": "Perihal Promosi Basah dan Bebek Karet Seremonial",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.009401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kenaikan_pangkat_writer_s_block.md",
+      "title": "Mesin Ketik Promosi Macet Total",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.009401+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kenaikan_pangkat_zat_besi.md",
+      "title": "Birokrasi Berkarat dan Ambisi Berzat Besi",
+      "path": "gemini/benda/398 Kenaikan Pangkat/kenaikan_pangkat_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:36.010403+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 416,
+  "readingTimeMinutes": 2169,
+  "totalFileCount": 416,
+  "totalReadingTimeMinutes": 2169,
+  "lastUpdated": "2025-05-09T03:38:31.853747+00:00"
+}

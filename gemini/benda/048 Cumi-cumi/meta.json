@@ -1,0 +1,4394 @@
+{
+  "name": "048 Cumi-cumi",
+  "path": "gemini/benda/048 Cumi-cumi",
+  "files": [
+    {
+      "name": "cumi-cumi_Angket_Yang_Aneh.md",
+      "title": "Kegemparan Tinta dan Tentakel di Dasar Samudra",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Angket_Yang_Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.025678+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Ayam.md",
+      "title": "Misteri Tinta Emas dan Kegelisahan Unggas Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.026683+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Balon_Udara.md",
+      "title": "Balada Tentakel dan Angin Panas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Balon_Udara.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.026683+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Ban_Bekas.md",
+      "title": "Melodi Getas di Kota Karet Bundar",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Ban_Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.027690+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Bantal_Guling.md",
+      "title": "Balada Tinta dan Kapuk di Pantai Keong Bergoyang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Bantal_Guling.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.027690+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Batu_Bata.md",
+      "title": "Kronik Struktur Cair di Kota Karang Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Batu_Bata.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.028983+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Bawang_Putih.md",
+      "title": "Odisei Tinta dan Aroma Menyengat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Bawang_Putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.028983+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Bebek.md",
+      "title": "Harmoni Kuah dan Kwek di Tepian Mimpi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.029984+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Beras.md",
+      "title": "Kegelisahan Tinta di Lumbung Padi Abadi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Beras.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.029984+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Botol_Kaca.md",
+      "title": "Pantulan Tak Berujung di Dasar Guci",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Botol_Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.031039+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Buah_Mangga.md",
+      "title": "Hikayat Tinta Manis di Kepulauan Mangga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Buah_Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.031039+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Buah_Nanas.md",
+      "title": "Simfoni Rasa di Kota Sepia-Nanas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Buah_Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.032286+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Buku_Catatan.md",
+      "title": "Balada Delapan Tentakel dan Kertas Bergaris",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Buku_Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.032286+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Bunga_Mawar.md",
+      "title": "Balada Tinta dan Duri di Kota Sotong Berbisik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Bunga_Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.033288+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_CSS_di_html.md",
+      "title": "Kode Gurita Laut Dalam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.033288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_Cendol.md",
+      "title": "Saga Santan yang Sirna di Karang Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.033288+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Cermin.md",
+      "title": "Saga Tinta dan Pantulan yang Meragukan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.034729+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Cokelat_Batangan.md",
+      "title": "Hikayat Manisan Persegi dan Misteri Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.034729+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_DLC_(Downloadable_Content).md",
+      "title": "Cumi-cumi Membutuhkan Pembaruan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.035841+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_Dasi_Kupu-kupu.md",
+      "title": "Kegemilangan Tentakel dan Simpul Sutra Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Dasi_Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.037030+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Donat.md",
+      "title": "Misteri Taburan Warna-Warni di Langit Senja",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Donat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.037030+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Ember_air.md",
+      "title": "Saga Timba Berkarat dan Cendekiawan Bertinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Ember_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.038041+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_GPU_terbaru.md",
+      "title": "Algoritma Sotong Paling Mutakhir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.038041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_Gamelan.md",
+      "title": "Orkestra Bertinta dari Tepilaut Alunbiru",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.039054+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Gelas.md",
+      "title": "Gelas di Tengah Pusaran Tinta Kuantum",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.039054+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Gudang.md",
+      "title": "Riwayat Tinta di Lorong Tujuh Belas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.040067+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Halaman_rumah.md",
+      "title": "Misteri Lembayung di Pekarangan Pak Bejo",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Halaman_rumah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.040067+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Highlighter_warna-warni.md",
+      "title": "Opera Sabun Ventilasi Kantor",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.040949+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_Ikan_tuna.md",
+      "title": "Kegelisahan Tentakel dan Misteri Sambal Kosmik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Ikan_tuna.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.040949+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_Jalan_Setapak.md",
+      "title": "Ketika Trotoar Berbicara dengan Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Jalan_Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.041952+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Jam_Dinding.md",
+      "title": "Misteri Dengung Pengatur Kekentalan Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Jam_Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.042423+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Jeruk.md",
+      "title": "Hikayat Tinta dan Zest yang Menggemparkan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.042423+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Kacang.md",
+      "title": "Hikayat Selai Cerdas dan Kepala Cumi Pemikir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.043425+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Kalkulator.md",
+      "title": "Melodi Matematika dari Dasar Laut Terdalam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.044777+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Kebun_binatang.md",
+      "title": "Balada Tinta dan Terasi di Tepi Akuarium",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kebun_binatang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.044777+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Keju.md",
+      "title": "Perjamuan Tinta dan Roda Berjamur",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Keju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.045923+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Kendi_Tanah_Liat.md",
+      "title": "Balada Kendi dan Tentakel yang Merajuk",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kendi_Tanah_Liat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.045923+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Kentang_Goreng.md",
+      "title": "Balada Kromatofora dan Krispi Kentang di Atas Aspal Lembek",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kentang_Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.046966+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Kerajinan_tangan.md",
+      "title": "Balada Benang Lendir dan Jarum Rajut Sentien",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kerajinan_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.046966+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Keranjang.md",
+      "title": "Balada Tinta dan Anyaman di Pantai Menggerutu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.047969+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Kereta_Api.md",
+      "title": "Misteri Tinta di Jalur Ekspres Pagi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kereta_Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.047969+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Kipas_Angin.md",
+      "title": "Hikayat Pusaran Angin di Dasar Samudera",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kipas_Angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.047969+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Kopi_Bubuk.md",
+      "title": "Seekor Moluska dan Obsesi Kafeinnya yang Kurang Ajar",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kopi_Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.049315+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Korek_Api.md",
+      "title": "Misteri Batang Kayu Pemantik yang Enggan Menyala",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Korek_Api.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.049315+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Kue_lebaran.md",
+      "title": "Misteri Nastar Berkilau di Karang Renyah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kue_lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.050636+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Kunci_Gembok.md",
+      "title": "Misteri Gembok Gurita dan Obsesi Teh Manis Pak Jepret",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Kunci_Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.050636+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Lampu_Minyak.md",
+      "title": "Hikayat Tentakel Berpendar di Tepi Pantai Rembesan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Lampu_Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.051639+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Lauk_pauk.md",
+      "title": "Saga Sendok Porselen dan Cumi Berjoget",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Lauk_pauk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.052841+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Lem_Super.md",
+      "title": "Perekat Tak Terduga dari Dasar Palung Sunyi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Lem_Super.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.054887+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Lonceng.md",
+      "title": "Melodi Oktopoda di Tepi Pantai Cipirili",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.054887+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Madu_Lebah.md",
+      "title": "Melodi Delapan Lengan dan Sengatan Filosofis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Madu_Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.055912+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_Meja.md",
+      "title": "Riwayat Seekor Cephalopoda dan Perabotan Berkaki Empat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.056570+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Menu_sarapan.md",
+      "title": "Kalami dan Misteri Telur Setengah Matang di Pagi Hari",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Menu_sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.056570+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_Mesin_Babbage.md",
+      "title": "Kalkulus Cephalopoda Berputar",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.057572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_Mie_Instan.md",
+      "title": "Aroma Amis Ambiguitas di Kota Krenyes",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Mie_Instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.057572+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Nyamuk.md",
+      "title": "Elegi Tinta dan Dengung Konseptual di Laut Dangkal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.057572+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Obeng.md",
+      "title": "Logika Bengkok Sang Cephalopoda Pengencang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.058965+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Pakan_Ternak.md",
+      "title": "Simfoni Tentakel dan Pelet Kualitas Ekspor",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Pakan_Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.058965+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Paku.md",
+      "title": "Melodi Tentakel dan Logika Besi Berkarat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Paku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.059971+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "cumi-cumi_Panci.md",
+      "title": "Kisah Perburuan Perkakas Dapur Interspesies",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Panci.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.060762+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Patung.md",
+      "title": "Monumen Marmer dan Manuver Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Patung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.060762+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_Pelelangan.md",
+      "title": "Balada Tentakel Harmonis di Dermaga Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.061764+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Permen_Karet.md",
+      "title": "Misteri Gelembung Udang di Langit Senja",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Permen_Karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.061764+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Piring.md",
+      "title": "Misteri Pualam dan Tentakel Berfilsafat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.061764+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Pisang.md",
+      "title": "Balada Tinta Emas dan Jantung Pisang Ambon",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.063226+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Pohon_kelapa.md",
+      "title": "Ketika Tinta Bertemu Serabut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Pohon_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.063226+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Roti_Bakar.md",
+      "title": "Misteri Mentega Gunung dan Tinta Kebahagiaan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Roti_Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.064422+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Roti_Tawar.md",
+      "title": "Ode Roti Tawar Sang Cephalopoda Kuliner",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Roti_Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.064918+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Sabun.md",
+      "title": "Elegi Buih dan Misteri Noda Membandel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.065920+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Sandal_Jepit.md",
+      "title": "Balada Delapan Kaki dan Dua Alas Kaki Sintetis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sandal_Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.065920+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Sapi.md",
+      "title": "Elegi Tinta dan Rumput Kering di Atas Awan Krim",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.065920+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Sapu_Lidi.md",
+      "title": "Balada Tinta dan Rusuk Kelapa yang Ambisius",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sapu_Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.067405+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Selang_Air.md",
+      "title": "Saga Selang dan Seniman Sepuluh Tangan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Selang_Air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.068413+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Semangka.md",
+      "title": "Orkestra Tentakel di Pasar Buah Senja",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.068413+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Sendok_garpu.md",
+      "title": "Balada Sendok Sup dan Amukan Tentakel Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sendok_garpu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.069413+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_Sepatu.md",
+      "title": "Dilema Delapan Kaki di Distrik Debur Ombak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.069982+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Setrika.md",
+      "title": "Kegelisahan Sepotong Logam Panas di Dasar Lautan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.070992+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Sikat_Gigi.md",
+      "title": "Balada Kalamarco dan Kebersihan Paruh yang Hakiki",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sikat_Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.070992+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Sisir.md",
+      "title": "Pertarungan Tentakel Melawan Gigi Plastik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.070992+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Sosis.md",
+      "title": "Balada Tentakel dan Selongsong di Atas Lautan Kecap",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.072417+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_Sprei.md",
+      "title": "Balada Tinta dan Benang Kusut di Karang Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.072417+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Susu_Kaleng.md",
+      "title": "Balada Buih Susu di Dasar Samudera Biru",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Susu_Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.073837+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_TV_hitam_putih.md",
+      "title": "Monokromatik Moluska Membingungkan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.073837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_Tanaman_hias.md",
+      "title": "Balada Tentakel Berdaun dan Pupuk Bermelodi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Tanaman_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.074825+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Tas_Sekolah.md",
+      "title": "Misteri Hilangnya Wadah Ilmu Berlendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Tas_Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.074825+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Teh_Hijau.md",
+      "title": "Riwayat Teh dan Tentakel yang Sedikit Mencurigakan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Teh_Hijau.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.075828+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_Telur_Asin.md",
+      "title": "Misteri Garam yang Terlalu Puitis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Telur_Asin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.075828+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_Tempe_(atau_Tahu_pilih_salah_satu_sesuaikan_konteks).md",
+      "title": "Balada Fermentasi Delapan Lengan di Lautan Teh Tawar",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Tempe_(atau_Tahu_pilih_salah_satu_sesuaikan_konteks).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.077176+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_Topi.md",
+      "title": "Saga Sutradara Kertas dan Artefak Penutup Kepala",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Topi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.077176+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Uang_receh.md",
+      "title": "Sang Kolektor Koin Bertinta dari Kedalaman",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Uang_receh.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.078195+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "cumi-cumi_Udang_Goreng.md",
+      "title": "Balada Kerupuk Udang dan Tinta Cumi yang Puitis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Udang_Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.078195+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_Yoghurt.md",
+      "title": "Simfoni Fermentasi Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_Yoghurt.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.079197+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_abakus_sempoa.md",
+      "title": "Operasi Aritmatika Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.079649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_abominable_snowman.md",
+      "title": "Misteri Moluska di Ketinggian Mencurigakan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.079649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_acara_17_agustusan.md",
+      "title": "Cumi Licin Patriotik Merdeka",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.080651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_acara_sains_populer_di_tv.md",
+      "title": "Tinta Takdir Produksi Televisi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.080651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_acara_tv_jadul.md",
+      "title": "Frekuensi Gurita Mengguncang Gelombang Udara",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.080651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_adonan_semen.md",
+      "title": "Balada Bata Lembek dan Tentakel Tangkas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.082628+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_agenda_kerja.md",
+      "title": "Cefalopoda di Ujung Koridor Keempat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.082628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_air_kelapa.md",
+      "title": "Elegi Delapan Lengan dan Sebutir Kelapa Ganjil",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.083915+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_air_putih.md",
+      "title": "Manifesto Cair Sang Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.084506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_alat_dapur.md",
+      "title": "Cumi Kosmik dan Spatula Pemberontak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.084506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_alat_kantor.md",
+      "title": "Insiden Tinta Cephalopoda di Koridor Tiga Belas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.085508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_alat_medis.md",
+      "title": "Prosedur Oktopus Tak Terduga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.085508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_alat_olahraga.md",
+      "title": "Latihan Kardio Kromatofor",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.085508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_alat_pel.md",
+      "title": "Kepala Mengepel Kekacauan Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.086774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_alat_pembuka_botol.md",
+      "title": "Pusaka Pembuka Soda Gembira Warisan Karang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.086774+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_alat_pembuka_kaleng.md",
+      "title": "Cephalopoda Pencinta Barang Dapur",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.087777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_alat_peraga.md",
+      "title": "Balada Klorofil dan Tinta Gurita di Panggung Aula",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.088247+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_alat_rumah_tangga.md",
+      "title": "Frekuensi Aneh Tetangga Sebelah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.088247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_alat_sekolah.md",
+      "title": "Delapan Lengan Menggapai Rapor",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.089186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_aliran_minimalis.md",
+      "title": "Hidup Hemat Ruang Dengan Hewan Bertentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.089186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_amuba.md",
+      "title": "seekor cumi dan mikroba pembawa masalah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.090188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_anak_magang.md",
+      "title": "Tentakel Takdir dan Termostat Tragis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.090188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_angin_sepoi-sepoi.md",
+      "title": "Melodi Delapan Lengan di Tepi Pantai",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.091321+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_angka_keberuntungan.md",
+      "title": "Oktogram Nasib Tepilaut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.091321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_angka_sial.md",
+      "title": "Misteri Angka Ganjil Gurita Panggang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.092267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_animatronik.md",
+      "title": "Mahluk Tentakel Mekanis dan Kekacauan Pesisir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.092267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_antrian_panjang.md",
+      "title": "Cephalopoda dan Kesabaran Kosmik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.093269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_api_unggun.md",
+      "title": "Perkara Delapan Lengan dan Bara Api",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.093269+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_apokalips_zombie.md",
+      "title": "Cumi Mengguncang Dunia Mayat Hidup",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.094085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_aromaterapi.md",
+      "title": "Bau Lautan dan Kelembutan Nilam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.094085+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_asap_tebal.md",
+      "title": "Misteri Gurita Berasap di Gang Senggol",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.094085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_asinan_acar.md",
+      "title": "Melodi Asam Manis Tentakel Filosofis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.095325+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_aspirin.md",
+      "title": "Kepala Puyeng Tujuh Keliling Lautan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.096373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_atap_genteng.md",
+      "title": "Proyek Renovasi Intervertebrata Pak Broto",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.096373+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_babi_hutan.md",
+      "title": "Insiden Tinta dan Taring di Tepian Hutan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.097573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_baca_pidato.md",
+      "title": "Sambutan Dengan Sedikit Amis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.097573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_bahasa_buatan.md",
+      "title": "Cephalopoda yang Terlalu Banyak Bicara",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.099223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bahasa_hewan.md",
+      "title": "Teka Teki Tinta Sang Doktor",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.099223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bahasa_non-verbal.md",
+      "title": "Gerakan Lengan Membawa Pesan Lembek",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.099223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_baju_selam.md",
+      "title": "Samudra Sepetak Perseteruan Sepele",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.100377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_baking_soda.md",
+      "title": "Fenomena Cephalopoda Berkarbonat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.100377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bakso.md",
+      "title": "Saga Bulat Berkuah dari Laut Dalam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bakso.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.101615+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_balai_kota.md",
+      "title": "Birokrasi Bertinta Pekat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.101615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_balapan_karung.md",
+      "title": "Perlombaan Antar Spesies yang Sedikit Lembap",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.102862+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_balon_udara_mainan.md",
+      "title": "Invasi Cephalopoda Miniatur Udara",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.104513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_bambu.md",
+      "title": "Flora Fauna Fantastis Edisi Lokal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.105535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_banana_split.md",
+      "title": "Traktat Tentang Moluska dan Sendok Panjang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.106582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bandara.md",
+      "title": "Misteri Tinta Biru di Terminal Tiga Setengah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.106582+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_bangku_sekolah.md",
+      "title": "Invertebrata Meja Belajar",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.108007+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_bantal_leher.md",
+      "title": "Kenyamanan Berlendir di Lantai Dasar",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.108705+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_barang_KW_imitasi.md",
+      "title": "Gurita Tiruan Penyebab Kekacauan Pasar Pagi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.108705+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_barang_dari_kayu.md",
+      "title": "Balada Tentakel dan Serbuk Gergaji",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.108705+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_barang_sekali_pakai.md",
+      "title": "Elegi Tinta dan Plastik Sekali Buang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.110754+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_baterai.md",
+      "title": "Balada Listrik Seekor Moluska Berkilau",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.111765+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_batu_karang.md",
+      "title": "Simfoni Ungu di Karang Menguap",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.111765+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_batu_permata.md",
+      "title": "Risalah Lautan Tentang Kilau yang Canggung",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.112950+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_batu_sungai.md",
+      "title": "Ode untuk Kerikil yang Hampir Sempurna",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.114404+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_bayam.md",
+      "title": "Delapan Lengan Menuju Pencerahan Hijau",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.115647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_belajar_sistem_flashcard.md",
+      "title": "Makhluk Tinta Pemikir Kata",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.115647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bengkel_servis_perbaikan.md",
+      "title": "Ketika Tentakel Tak Lagi Sinkron",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.116669+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_benih.md",
+      "title": "Bibit Laut Darat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_benih.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.117563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_berburu.md",
+      "title": "Balada Sendu Pemburu Cephalopoda Warna-Warni",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.117563+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_berenang.md",
+      "title": "Elegi Tinta di Atas Gelombang Keroncong Fals",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_berenang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.119017+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_berlari.md",
+      "title": "Delapan Kaki Mengejar Asa di Atas Aspal Licin",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_berlari.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.120142+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_berlian.md",
+      "title": "Hikayat Tinta Biru Prusia dan Batu Mengkilap yang Merepotkan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.120142+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_bintang_laut.md",
+      "title": "Sengketa Diplomatik Lengket di Palung Biru",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.121226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bis_kota.md",
+      "title": "Makhluk Lembap di Jalur Cepat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.122280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_blender_dapur.md",
+      "title": "Insiden Licin di Peralatan Dapur",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.122995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_bola_kristal.md",
+      "title": "Prediksi Mengkilap dari Dasar Lautan Dapur",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.126804+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_bola_plastik.md",
+      "title": "Saga Bola Plastik dan Tuan Tentakel Filosofis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bola_plastik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.126804+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_bonsai.md",
+      "title": "Mahkota Delapan Lengan Mungil",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.127712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bor_tanah.md",
+      "title": "Operasi Cumi Darat Kabupaten Gundul",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.133522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_botol_susu_bayi.md",
+      "title": "Misteri Botol Susu di Pantai Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.133522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_branding_produk.md",
+      "title": "Sebuah Strategi Cumi Bernilai Miliar",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.134547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_brownies_coklat.md",
+      "title": "Kode Cokelat Tentakel Basah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.135619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_buah_apukat.md",
+      "title": "Regulasi Licin Buah Lembut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.136806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bubur_(konteks__makanan).md",
+      "title": "Drama Pagi di Mangkuk Kenyal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.136806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_buket_bunga.md",
+      "title": "Sebuket Niat Baik Beraroma Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.137808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_buku_bergambar.md",
+      "title": "Tinta Menggambar Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.137808+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_buku_mewarnai.md",
+      "title": "Kegelisahan Tentakel Warna Biru Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.139269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_buku_pelajaran_bahasa_inggris.md",
+      "title": "Odisei Tinta dan Tata Bahasa Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.139269+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_buku_tahunan.md",
+      "title": "Agenda Rahasia Seekor Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.140381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_buku_teka-teki_silang.md",
+      "title": "Misteri Tinta Emas dan Teka-teki Silang Pak Sukirman",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.140381+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_buku_tulis.md",
+      "title": "Cephalopoda Pencatat Segalanya",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.141841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bumper_cars.md",
+      "title": "Sirkus Senggol Gurita Listrik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.142815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bunga_bangkai.md",
+      "title": "Festival Bau Badan Kota Pesisir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.142815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_bunga_matahari.md",
+      "title": "Proyeksi Tentakel Di Ladang Kuning",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.143832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_bungkus_dari_daun_pisang.md",
+      "title": "Mahluk Bercangkang Lunak Terbungkus Hijau",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.143832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_burung_dodo.md",
+      "title": "Burung Punah Tinta Basah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.143832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_burung_merpati_pos.md",
+      "title": "Balada Botol Udara dan Noda Tinta di Awan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_burung_merpati_pos.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.144855+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_cabai.md",
+      "title": "Legenda Cabai Neptunus dari Pantai Karang Pedas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cabai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.145883+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_cacing_tanah.md",
+      "title": "Lembaga Riset Cefalopoda Lumbricus",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.145883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_cahaya_bulan.md",
+      "title": "Teori Tinta Rembulan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.146910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_capybara.md",
+      "title": "Proyeksi Kromatofor dan Mamalia Tenang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.146910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_cara_baru_pengawetan_makanan.md",
+      "title": "Cephalopoda Penyelamat Selada Layu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.147944+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_cat_air.md",
+      "title": "Mahakarya Basah Sang Maestro Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.148972+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_caviar.md",
+      "title": "Keajaiban Kenyal dari Laut Karang Kinyis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.148972+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_cawan_mangkok.md",
+      "title": "Cumi Cerdas Mangkok Maut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.148972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_celengan.md",
+      "title": "Warisan Licin Penyimpan Receh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.149999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_cengkeh.md",
+      "title": "Perburuan Tinta Abadi dari Dasar Laut Khayalan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.149999+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_centaur.md",
+      "title": "Insiden Tinta di Pantai Pasir Gumilang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.151026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_cerita_versi_revisionis.md",
+      "title": "Tinta yang Menulis Ulang Lautan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.151026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_challenge_yg_viral.md",
+      "title": "Balada Empat Tentakel dan Ambisi Dunia Maya",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.152081+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_cheat_game.md",
+      "title": "Algoritma Sotong Alih Kode",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.152081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_cosplay.md",
+      "title": "Operasi Tentakel Tekstil di Pantai Riang Gembira",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.153108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_cryptozoology.md",
+      "title": "Makhluk Laut Paling Disalahpahami di Selat Karimata",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.153108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_dadu.md",
+      "title": "Calamari Kasino Kehidupan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.154137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_daerah_kutub.md",
+      "title": "Saga Es Mengapung dan Tentakel Berpikir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.154137+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Misteri Cincin Tepung yang Merenung",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.155150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Elegi Tinta dan Tetrasodium Pirofosfat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.155150+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_dasar_palung_mariana.md",
+      "title": "Resep Rahasia Di Dasar Kegelapan Cair",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.156182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_daun_kering.md",
+      "title": "Aroma Rendang di Ujung Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.156182+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_debu.md",
+      "title": "Kronik Cephalopoda Partikulat Minor",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_debu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.157209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_deja_vu.md",
+      "title": "Delapan Lengan Pengulang Sejarah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.157209+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_dendeng.md",
+      "title": "Revolusi Rasa di Bawah Tudung Saji",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.157209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_di_atas_meja_makan.md",
+      "title": "Konspirasi Tentakel di Atas Taplak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.158257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_diet_keto.md",
+      "title": "Operasi Rahasia Cumi Karbohidrat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.158257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_diet_paleo.md",
+      "title": "Ketika Tentakel Bertemu Tekad Batu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.159283+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_dispenser.md",
+      "title": "Hidrasi Hewan Berkaki Sepuluh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.160302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_dodecahedron.md",
+      "title": "Kegemparan Geometris Sang Gurita Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.160302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_dramatic_entrance.md",
+      "title": "Insiden Tinta di Sektor Tujuh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.160302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_dramatic_exit.md",
+      "title": "Seekor Cephalopoda dan Seni Melarikan Diri yang Spektakuler",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.162193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_dungeon_gelap.md",
+      "title": "Departemen Cephalopoda dan Malapetaka Formulir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.162193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_durian.md",
+      "title": "Aroma Amis di Kebun Berduri",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_durian.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.163286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Rempah di Dasar Lautan Teh Kamomil",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.163286+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_efek_placebo.md",
+      "title": "Misteri Delapan Lengan dan Otak yang Terlalu Percaya",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.164446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_ekspresi_wajah.md",
+      "title": "Makhluk Berkepala Banyak Dengan Pandangan Muram",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.164446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_emas_sepuhan.md",
+      "title": "Makhluk Laut Mengkilap yang Membuat Pusing",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.165447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_emoji_dan_atau_emoticon.md",
+      "title": "Gurita Grafis Mengguncang Peradaban Daring",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.165447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_ending_alternatif.md",
+      "title": "Pertimbangan Oktopoda Mengenai Persimpangan Jalan Takdir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.165447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_es_campur.md",
+      "title": "Delapan Lengan Dingin Manis Segar",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.166861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_es_krim.md",
+      "title": "Gelombang Manis di Ujung Pelangi Senja",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_es_krim.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.166861+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_es_teh.md",
+      "title": "Hikayat Teh Tarik Rasa Gurita dan Gelas yang Berdendang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_es_teh.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.167863+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_flash_disk.md",
+      "title": "Tentakel Takdir dan TeraByte yang Tersesat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.168314+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_font_pairing.md",
+      "title": "Tinta Takdir Tipografi Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.168314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_food_court.md",
+      "title": "Misteri Tentakel di Mangkok Terakhir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.169315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Noda Sepia Sang Pejabat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.169315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_fotokopi.md",
+      "title": "Hari Ketika Cumi Menginvasi Mesin Fotokopi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.170232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_gado-gado.md",
+      "title": "Misteri Kenyal Di Atas Lontong",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.170232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_game_RPG.md",
+      "title": "Statistik Basah Makhluk Lunak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.171234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_game_bajakan.md",
+      "title": "Perangkat Keras Lembek Berujung Petaka",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.171234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_game_open_world.md",
+      "title": "Lautan Piksel Bertinta Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.171234+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_ganggang.md",
+      "title": "Kegemparan Tentakel di Pesisir Merajut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.172540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_gantungan_baju.md",
+      "title": "Kasus Gantungan Baju Antik Berlendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.172540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_garansi.md",
+      "title": "Cumi Kosmik dan Klaim Garansi Antargenerasi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.172540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_gaya_dramatis.md",
+      "title": "Cefalopoda Panggung Kehidupan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.173785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_gayung_air.md",
+      "title": "Krisis Tentakel di Perlengkapan Siram",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.173785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_genangan.md",
+      "title": "Kelembaban Tak Terduga di Distrik Tujuh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.175016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_gergaji.md",
+      "title": "Manual Perawatan Gurita Darat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.175016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_golf_(atau_olahraga_mahal_lain).md",
+      "title": "Ironi di Lubang Ke-17 Setengah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_golf_(atau_olahraga_mahal_lain).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.175016+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_gorong-gorong_kota.md",
+      "title": "Insiden Gurita Gorong Gorong",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.176430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_grafika_komputer.md",
+      "title": "Algoritma Gurita Bermuka Masam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.176430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_gramafon.md",
+      "title": "Orkestra Oktan & Piringan Hitam Pelupa",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.177433+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_green_energy.md",
+      "title": "Revolusi Listrik Basah Berlendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.177853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_gula_pasir.md",
+      "title": "Kristal Manis di Dasar Samudera Buatan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.177853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_gulai_kambing.md",
+      "title": "Tentang Cephalopoda dan Daging Berkaki Empat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.178855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_gurita.md",
+      "title": "Perang Tinta Tak Berkesudahan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.178855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_hadiah_promo.md",
+      "title": "Sebuah Cephalopoda Dingin dan Janji Palsu Kebahagiaan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.178855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_halloween.md",
+      "title": "Misteri Tentakel Labu Oranye",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.180173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_handuk_mandi.md",
+      "title": "Riwayat Handuk Polkadot Ungu dan Seekor Cephalopoda Melankolis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.180173+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_hantu.md",
+      "title": "Kisah Cefalopoda Spektral dan Bumbu Dapur yang Terlupakan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.181175+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_happily_ever_after.md",
+      "title": "Makhluk Berkaki Banyak Mencari Akhir Bahagia",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.181175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_helm.md",
+      "title": "Riwayat Absurd Sebuah Ambisi Setengah Matang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_helm.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.181175+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "cumi-cumi_hiasan_dinding.md",
+      "title": "Misteri Tinta di Apartemen Lantai Tujuh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.182622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_hidroponik.md",
+      "title": "Cumi Darat Penguasa Selada Air",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.182622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_higienitas.md",
+      "title": "Delapan Lengan Menuju Kesucian Absolut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.183770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_hitungan_1+1=2.md",
+      "title": "Tentakel Kebenaran Bilangan Pokok",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.183770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_hompimpa.md",
+      "title": "Keputusan Tinta dan Nasib Ganjil",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.184790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_igloo.md",
+      "title": "Konsep Interior Dingin dan Delapan Lengan Kusut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.184790+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_ikan_kepala.md",
+      "title": "Misteri Lenong Kepala Ikan di Pesisir Karang Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.185807+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_ikan_sidat.md",
+      "title": "Tarian Canggung Para Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.185807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_ilalang_(alang-alang).md",
+      "title": "Operasi Klandestin Serat Lembayung",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.186827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_info_genetik_DNA.md",
+      "title": "Makhluk Lunak Kode Rumit",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.186827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_interpretive_dance.md",
+      "title": "Tarian Tentakel Tak Terduga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.187861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kepemilikan Cumi Digital dan Problematika Ruang Fisik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.187861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_irigasi.md",
+      "title": "Makhluk Tentakel Penguras Sawah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.188966+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_isyarat_tangan.md",
+      "title": "Negosiasi Tinta Antar Spesies di Tepian Dermaga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_isyarat_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.188966+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_jadwal_mendadak.md",
+      "title": "Memo Tinta Hitam dan Rapat Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.189974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_jagung.md",
+      "title": "Misteri Moluska Di Tengah Panen Emas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.189974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_jahe.md",
+      "title": "Odisei Oktopoda Oranye",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.190988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_jajanan_pasar.md",
+      "title": "Kudapan Tentakel Tak Terduga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.190988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_jaket.md",
+      "title": "Jaket Yang Memahami Perasaan Anda Lebih Baik Dari Ibu Anda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.191801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_jaket_hujan.md",
+      "title": "Dilema Garmen Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.191801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_jam_pasir.md",
+      "title": "Kronometer Gurita dan Ambisi yang Terlalu Matang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.192803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_jam_saku.md",
+      "title": "Detik-Detik Menggurita",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.192803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_jamu_tradisional.md",
+      "title": "Misteri Jamu Lumut Kliyengan dari Dasar Samudra",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.192803+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_jamur.md",
+      "title": "Santapan Sepia Sang Profesor Sengit",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.194192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_jamur_truffle.md",
+      "title": "Misteri Aroma di Palung Proklamasi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.194192+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_jaring_laba-laba.md",
+      "title": "Masalah Pelik Lengket Berlendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.195197+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_jaring_nelayan.md",
+      "title": "Balada Tinta dan Simpul yang Merajuk",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.196008+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_jaringan_server.md",
+      "title": "Kronik Tinta Digital di Kota Karangtinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.196008+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_jebakan_perangkap.md",
+      "title": "Strategi Tentakel dan Konspirasi Mentimun Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.197010+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_jembatan_gantung.md",
+      "title": "Insiden Gurita Gantung di Atas Jurang Kebingungan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.197010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_jepit_rambut.md",
+      "title": "Kepala Cefalopoda dan Jepitan Logamnya",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.198037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_jepitan_baju.md",
+      "title": "Elegi Jepitan Luminos dan Filsuf Bertinta Delapan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.198037+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_jimat_keberuntungan.md",
+      "title": "Jimat Cumi Pembawa Rezeki Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.198037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_jump_scare.md",
+      "title": "Spesies Tinta dan Kejutan Sesaat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.199201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kaca_pembesar.md",
+      "title": "Ketika Tinta Bertemu Lensa",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.199925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kacamata.md",
+      "title": "Balada Tinta dan Lensa Pecah Seribu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.199925+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "cumi-cumi_kafein.md",
+      "title": "Geliat Tentakel Berkafein",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.200927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_kain_lap.md",
+      "title": "Gesekan Moluska Dan Problem Kapas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.200927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kain_sutra.md",
+      "title": "Delima Tekstil Tinta Ungu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.201927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kaktus.md",
+      "title": "Gurita Berduri Mencari Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.201927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kaldu.md",
+      "title": "Misteri Sup Tentakel Berlendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.201927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kalender_meja.md",
+      "title": "Malapetaka Hari Rabu yang Seharusnya Kamis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.203204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kalkun.md",
+      "title": "Elegi Tinta Emas dan Gobelan Filosofis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.204069+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_kamera_film.md",
+      "title": "Cumi Mengintai Lensa Tua",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.204069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kamera_pinhole.md",
+      "title": "Optik Oktopodik Omong Kosong",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.205071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kamera_polaroid.md",
+      "title": "Legenda Lensa Cembung dan Tinta Ungu Pekat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.205071+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_kamus.md",
+      "title": "Harmoni Aksara Sepuluh Jari Kaki",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kamus.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.205983+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_kaos_sablon.md",
+      "title": "Invasi Tinta Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.205983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kapak_batu.md",
+      "title": "Artefak Menggelikan dan Misteri Moluska Kuno",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.205983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kapsul_obat.md",
+      "title": "Formula Laut Dalam Milik Apoteker Gundah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.207207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kapur.md",
+      "title": "Balada Kapur dan Kekacauan Kraken",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.207207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kapur_barus_(camphor).md",
+      "title": "Aroma Tentakel Di Tepi Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.208397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_karaoke.md",
+      "title": "Nada Tinggi dari Dasar Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.208397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_karat_logam.md",
+      "title": "Riwayat Tentakel dan Logam Lelah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.209400+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_karet_gelang.md",
+      "title": "Misteri Tentakel dan Benda Kenyal Merah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.209796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_kari_ayam.md",
+      "title": "Spesimen Aroma Ayam Warisan Dunia",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.209796+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_karnaval.md",
+      "title": "Opera Sabun di Pantai Tinta Ungu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.210798+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_kartu_koleksi.md",
+      "title": "Obsesi Oktagonal di Pasar Loak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.210798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kartu_kredit.md",
+      "title": "Tagihan Misterius Tinta dan Plastik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.210798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kartu_remi.md",
+      "title": "Delapan Lengan dan Dek yang Hilang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.212214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_karung_goni.md",
+      "title": "Dekrit Goni Demi Kesejahteraan Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.212214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kastil_kuno.md",
+      "title": "Misteri Tentakel di Menara Basah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.213217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kata-kata_motivasi.md",
+      "title": "Mantra Gurita dari Pulau Karang Kering",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.213635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kayu_bakar.md",
+      "title": "Manifesto Moluska dan Misteri Merkusii",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.213635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_keamanan_siber.md",
+      "title": "Odisei Digital Cumi-cumi di Kota Bawah Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.214636+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_kebingungan.md",
+      "title": "Saga Tintrim Delapan Lengan di Kota Bingung",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kebingungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.214636+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_kebun_buah.md",
+      "title": "Cephalopoda di Cabang Mangga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.215669+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kecepatan_download.md",
+      "title": "Koneksi Laut Dalam Paling Licin",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.215669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kegalauan.md",
+      "title": "Melodi Sepi Sebuah Sedotan Bengkok",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.216671+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_kehausan.md",
+      "title": "Kisah Tentakel yang Merindukan Tetesan Surga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.216671+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_kekenyangan.md",
+      "title": "Kisah Perut yang Terlalu Penuh dan Konsekuensi Kerikilnya",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.217680+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_kelaparan.md",
+      "title": "Perburuan Kudapan Kolosal di Kala Senja Samudera",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.217680+00:00",
+      "readingTimeMinutes": 15
+    },
+    {
+      "name": "cumi-cumi_kelinci.md",
+      "title": "Perkara Kelinci dan Tinta Tak Terduga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.218689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kembang_api.md",
+      "title": "Konspirasi Tepung dan Bubuk Mesiu di Pelabuhan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.218689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kemenyan.md",
+      "title": "Aroma Amis Para Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.219840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kenaikan_gaji.md",
+      "title": "Negosiasi Gurita Berujung Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.219840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kenaikan_pangkat.md",
+      "title": "Birokrasi Bertinta Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.220843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kepadatan_penduduk.md",
+      "title": "Kalamari Krisis Komunal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.220843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kepanasan.md",
+      "title": "Balada Delapan Lengan dan Termosfer Tak Diundang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.220843+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "cumi-cumi_keramba_ikan.md",
+      "title": "Manual Barter Bawah Laut untuk Pemula",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.222262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_keramik_antik.md",
+      "title": "Misteri Amis di Rak Porselen",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.222262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_keran_air.md",
+      "title": "Delapan Lengan Basah Merusak Pagi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.223265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kerang_mutiara.md",
+      "title": "Manual Perawatan Moluska Emosional",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.223650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_keripik.md",
+      "title": "Balada Tinta dan Tepung Kentang yang Menggugah Selera",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_keripik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.223650+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_kerja_part_time.md",
+      "title": "Kisah Delapan Lengan dan Satu Slip Gaji",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.224652+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_kertas_kado.md",
+      "title": "Protokol Pembungkusan Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.224652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kertas_karbon.md",
+      "title": "Protokol Tentakel Karbon",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.225652+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_kerupuk.md",
+      "title": "Elegi Gurita Tinta Emas dan Renyahnya Penantian",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.225652+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_keyboard_komputer.md",
+      "title": "Insiden Tuts Lengket dan Tinta Tak Terduga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.226652+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kincir_angin.md",
+      "title": "Propulsi Cephalopoda Pedesaan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.226652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kloning_makhluk.md",
+      "title": "Delapan Lengan Menuntut Keadilan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.227649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_klub_debat.md",
+      "title": "Cephalopoda Versus Proposisi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.227649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_kolam_hias.md",
+      "title": "Akuarium Aspirasi Amfibi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.228652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kolam_renang.md",
+      "title": "Kolam Ini Sekarang Agak Licin",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.228652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kolong_tempat_tidur.md",
+      "title": "Misteri Lendir Di Bawah Ranjang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.229547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_komik_jepang_(manga).md",
+      "title": "Tinta Biru dan Ambisi Perut Kosong",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.229547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kompor.md",
+      "title": "Cephalopoda Api Abadi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.229547+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_koper.md",
+      "title": "Cephalopoda Dalam Koper Kulit Imitasi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_koper.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.230656+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kota_obat.md",
+      "title": "Farmakopolis dan Fauna Berkepala Banyak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.230656+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kota_pintar_(smart_city).md",
+      "title": "Kegemilangan Oktopus Perkotaan yang Sedikit Basah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.231894+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "cumi-cumi_kotak_kardus.md",
+      "title": "Misteri Tentakel di Departemen Akunting",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.231894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kotak_obat.md",
+      "title": "Kumbus dan Kotak Berisi Keperluan Esok Pagi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.232896+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_kotak_pensil.md",
+      "title": "Fenomena Cephalopoda di Kompartemen Alat Tulis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.232896+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kristal_salju.md",
+      "title": "Opera Dingin Seekor Moluska Menggelikan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.232896+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_kuburan_kapal.md",
+      "title": "Balada Tinta dan Bangkai di Palung Remang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.234395+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_kubus_rubik.md",
+      "title": "Kubus Kriptik Kawan Kaki Delapan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.234395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kuda_nil.md",
+      "title": "Balada Tinta dan Lumpur Kolam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.234395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kue_macaron.md",
+      "title": "Gurita Merah Jambu Penggila Gula",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.235836+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kue_mochi.md",
+      "title": "Makhluk Kenyal Dan Ambisi Memecahkan Dunia",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.235836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_kunci_inggris.md",
+      "title": "Manual Moluska dan Murka Mekanik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.236838+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_kupon_diskon.md",
+      "title": "Misteri Tentakel Hemat Sepuluh Persen",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.237318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_kupu-kupu.md",
+      "title": "Ketika Tentakel Merindukan Angkasa",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.237318+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_kursi_beroda.md",
+      "title": "Delapan Lengan Roda Gila",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.238320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_kursi_goyang.md",
+      "title": "Balada Tinta dan Kayu Jati Berderit",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.238820+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_label_harga.md",
+      "title": "Mahluk Laut Bertarif Premium",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.238820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_labirin.md",
+      "title": "Misteri Lorong Rasa yang Tak Terduga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.239822+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_lada_hitam.md",
+      "title": "Balada Tinta dan Butiran Pedas di Kota Rempah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.239822+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_lagu_anak-anak.md",
+      "title": "Resonansi Ritmis Ruang Reptilia",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.239822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_lagu_pengantar_tidur.md",
+      "title": "Melodi Laut Dalam Yang Bikin Repot",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.241247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_lampion.md",
+      "title": "Gurita Berpendar di Kota Pelita",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.241247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_lampu_petromax.md",
+      "title": "Kisah Tentakel dan Tekanan Pelita Tua",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.242250+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_lampu_sorot.md",
+      "title": "Pertunjukan Spektakuler di Tepi Karang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.242901+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_lampu_tidur.md",
+      "title": "Malam Bertinta Sang Cephalopoda Neon",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.242901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_latihan_kebugaran.md",
+      "title": "Latihan Kelenturan Delapan Lengan Plus Dua",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.243904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_layang-layang.md",
+      "title": "Udara Kini Beraroma Amis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.243904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_layout_dark_mode.md",
+      "title": "Tinta Gulita di Layar Digital",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.243904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_lebah.md",
+      "title": "Opera Sabun di Pantai Pasir Kinetik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.245249+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_lemari_laci.md",
+      "title": "Lemari Nomor Tujuh dan Misteri Sefalopoda yang Meragukan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.245249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_lilin_ulang_tahun.md",
+      "title": "Balada Lilin Basah di Kota Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.246251+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "cumi-cumi_loket.md",
+      "title": "Prosedur Operasional Standar Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_loket.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.246790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_lumpur.md",
+      "title": "Balada Tinta dan Tanah Liat Berkilau",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.246790+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_mahkota.md",
+      "title": "Makhluk Laut Bermahkota",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.247793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_mahluk_mitologi.md",
+      "title": "Balada Sambal Tinta dan Kuda Laut Perajut Syal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.247793+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_main_hujan.md",
+      "title": "Makhluk Lembek Penyebab Basah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.247793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_majalah_fesyen.md",
+      "title": "Tinta Bergaya di Lembar Mengkilap",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.249267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_makan.md",
+      "title": "Misteri Moluska Meracau di Meja Makan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.249267+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_makanan_beku.md",
+      "title": "Kisah Beku Seekor Cephalopoda Ambisius",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.250269+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_makanan_impor.md",
+      "title": "Misteri Moluska Manca Negara",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.251235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_makanan_manis.md",
+      "title": "Invasi Tentakel Pemanis Lidah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.251235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_makanan_mentah.md",
+      "title": "Perihal Tentakel dan Birokrasi Lembek",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.252247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_mandi.md",
+      "title": "Balada Bilasan Delapan Lengan di Tepi Samudra",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.252247+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_manisan.md",
+      "title": "Balada Tentakel Menggapai Sirup",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.253202+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_map_folder.md",
+      "title": "Prosedur Standar Operasional Pencernaan Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.253202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_marmer.md",
+      "title": "Monumen Moluska Mengkilap yang Merindukan Penjepit",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.254205+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_martabak.md",
+      "title": "Balada Tentakel dan Terang Bulan di Atas Loyang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_martabak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.254205+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_masker_wajah.md",
+      "title": "Insiden Tinta di Pantai Kerang Ajaib",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.254205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_maskot_hewan.md",
+      "title": "Perkara Tinta Emas dan Ambisi Lembek Sang Sotong",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.255641+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_mata_kucing.md",
+      "title": "Tinta Sang Tetangga Dan Konspirasi Retina Kucing",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.255641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_medali.md",
+      "title": "Tinta Emas Penghargaan Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_medali.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.256644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_medusa.md",
+      "title": "Delapan Lengan dan Satu Masalah Ganjil",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.257118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_meja_bundar_ksatria.md",
+      "title": "Maklumat Cephalopoda dari Meja Yang Agak Bulat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.257118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_memasak.md",
+      "title": "Melodi Tentakel di Atas Piring Porselen",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_memasak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.258120+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_membaca.md",
+      "title": "Saga Tinta Basah dan Aksara Berlendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_membaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.258120+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_meme_lucu.md",
+      "title": "Fenomena Cumi Viral Yang Agak Licin",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.258120+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_menanam_padi.md",
+      "title": "Mandat Amis dari Pusat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.259548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_mengantuk.md",
+      "title": "Kisah Menguap Tujuh Samudra Biru Dongker",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.259548+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_mengetik.md",
+      "title": "Ketika Tentakel Menari Di Atas Papan Kekunci",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mengetik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.260550+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_mengukus_(steaming).md",
+      "title": "Misteri Uap Dan Tentakel Yang Melunak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.261082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_mentega.md",
+      "title": "Sindrom Mentega Amis Pesisir Amburadul",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.262059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_mercusuar.md",
+      "title": "Manual Navigasi Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.262059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_meriam.md",
+      "title": "Prosedur Operasional Standar Moluska Balistik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.263316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_mesin_diesel.md",
+      "title": "Proyek Gurita Mesin Penggerutu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.263316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_mesin_jet.md",
+      "title": "Aspirasi Aerodinamis Cefalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.263316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_mesin_tik.md",
+      "title": "Mesin Pengetik Gurita Berkaki Sepuluh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.264555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_mesin_uap.md",
+      "title": "Petualangan Tekanan Uap dan Delapan Lengan Kebingungan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.264555+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_meteor_jatuh.md",
+      "title": "Saga Cephalopoda dari Pantai Pasir Mengkilap",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.265735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_metode_modern_pesugihan_instan.md",
+      "title": "Balada Hologram dan Moluska Pemberi Berkah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.265735+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_mikrotransaksi.md",
+      "title": "Dilema Delapan Lengan di Dasar Samudra",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.266835+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_minotaur.md",
+      "title": "Operasi Tentakel Merah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.266835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_minuman_kaleng.md",
+      "title": "Cumi Kalengan Bermasalah di Jalan Kenanga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.267837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_minyak_goreng.md",
+      "title": "Makhluk Licin Di Dasar Penggorengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.267837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_mixer_kue.md",
+      "title": "Tentakel Pengocok Telur",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.268776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_monopoli.md",
+      "title": "Strategi Tentakel di Petak Kejutan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.268776+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_monumen.md",
+      "title": "Monumen Mengkilap di Pusat Perputaran Nasib",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.269778+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_museum.md",
+      "title": "Misteri Noda Tinta Kuno",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_museum.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.269778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Manual Pemeliharaan Moluska dan Mitologi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.270717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_nail_art.md",
+      "title": "Delapan Lengan Meraih Kuteks",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.270717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_nama_produk.md",
+      "title": "Kegelisahan Tentakel Menjelang Peluncuran Nama",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.271720+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_nasi.md",
+      "title": "Hikayat Tinta dan Sebutir Padi di Kota Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_nasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.271720+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_neanderthal.md",
+      "title": "Binatang Licin Bertangan Banyak dan Lelaki Berkening Tebal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.272772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_night_market.md",
+      "title": "Hewan Laut Itu Mengubah Segalanya",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.272772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_nitrogen_cair.md",
+      "title": "Jangan Semprotkan Nitrogen pada Moluska Anda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.273781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_nonton_maraton_(binge_watching).md",
+      "title": "Makhluk Berkaki Sepuluh di Sofa Ruang Tamu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.273781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_obat_nyamuk.md",
+      "title": "Revolusi Aroma Lautan Melawan Dengungan Malam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_obat_nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.275056+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_oksigen.md",
+      "title": "Saga Gelembung Udara Beraroma Petai",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.275056+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "cumi-cumi_olahraga_tinju.md",
+      "title": "Balada Delapan Lengan dan Satu Impian Alga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_olahraga_tinju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.276057+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_oli_mesin.md",
+      "title": "Mazhab Pelumasan Cumi-cumi Pencerah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.276057+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_oven_(utk_makanan).md",
+      "title": "Perangkat Pelestarian Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.277142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pabrik.md",
+      "title": "Hari Selasa yang Sedikit Licin",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.277142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pameran_budaya.md",
+      "title": "Ketika Delapan Lengan Mengguncang Galeri",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.278143+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_panci_presto.md",
+      "title": "Anomali Delapan Tentakel di Dapur Nyonya Puspita",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.278143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pandangan_alternatif.md",
+      "title": "Delapan Lengan Menuju Pencerahan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.278143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_panel_kontrol.md",
+      "title": "Kisah Panel Antarbintang dan Penggemar Keripik Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.279510+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_papan_tulis.md",
+      "title": "Misteri Tentakel Lembap dan Kapur Berdansa",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.279510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_paradoks.md",
+      "title": "Riwayat Tinta yang Bertanya Pada Dirinya Sendiri",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.280512+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_partikel_subatomik.md",
+      "title": "Kalamari Kuantum dan Kealpaan Kosmik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.280512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pasar_malam.md",
+      "title": "Makhluk Kenyal Penebar Kemalangan Minor",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.280512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pasar_ternak.md",
+      "title": "Makhluk Lembek di Pameran Gemuk",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.281986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_pasir_hisap.md",
+      "title": "Tinta di Tengah Hamparan Goyah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.281986+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_patung_manusia_salju.md",
+      "title": "Misteri Bongkahan Beku Pelabuhan Senggol",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.282986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Delapan Tentakel Menuju Dompet Anda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.282986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_payung.md",
+      "title": "Tentakel di Tengah Hujan Rintik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_payung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.284017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_pedang_mainan.md",
+      "title": "Kisah Pedang Plastik dan Ambisi Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pedang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.284017+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_pelapisan_krom.md",
+      "title": "Sentuhan Mengkilap Sang Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.285000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pelet_makanan_ternak.md",
+      "title": "Misteri Moluska Menggugat Manajemen Pakan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.285000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_pembajakan_(konteks_pertanian).md",
+      "title": "Lengan Delapan di Lumpur Empat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.286003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pemotong_kuku.md",
+      "title": "Potongan Kaki Sepuluh di Penghujung Senja",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.286003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_penanda_buku.md",
+      "title": "Kasus Tentakel di Antara Rak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.286984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_penghapus_karet.md",
+      "title": "Prosedur Operasional Standar Cephalopoda Amnesia",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.286984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_penghapus_papan_tulis.md",
+      "title": "Konspirasi Tinta dan Debu Kapur",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.288021+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_penimbunan_(hoarding_disorder).md",
+      "title": "Masalah Delapan Lengan di Lorong Tiga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.288021+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_penjilidan.md",
+      "title": "Misteri Tinta Delapan Kaki",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.288966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_penumbuh_rambut.md",
+      "title": "Kegemilangan Sementara Folikel Barnaby",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.288966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_penyakit_karangan.md",
+      "title": "Balada Rima Dingin dan Tentakel Takdir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_penyakit_karangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.289970+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_penyeberangan_jalan.md",
+      "title": "Operasi Delapan Lengan Di Aspal Panas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.289970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pepaya.md",
+      "title": "Perkara Lembek di Departemen Keras",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.290904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_percetakan.md",
+      "title": "Balada Tinta Warna-Warni dari Dasar Samudera Dangkal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.290904+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_pergerakan_saham.md",
+      "title": "Fluktuasi Finansial Berlendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.292025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_perhiasan_imitasi.md",
+      "title": "Fenomena Cephalopoda Penggemar Barang Palsu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.292025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_permainan_bekel.md",
+      "title": "Strategi Menggelinding di Lautan Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.292025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_permainan_roguelike.md",
+      "title": "Prosedur Operasional Standar Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.293326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_permainan_tebak_kata.md",
+      "title": "Riuh Rendah Tinta dan Teka-Teki",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.293326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_permen_rasa_baru.md",
+      "title": "Aroma Aspirasi Antarspesies",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_permen_rasa_baru.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.294329+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_perpustakaan.md",
+      "title": "Delapan Lengan Mencari Pengetahuan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.294730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_persediaan.md",
+      "title": "Masalah Sepuluh Lengan Pak Budi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.294730+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_piala_kemenangan.md",
+      "title": "Tinta Jawaban Menguap",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.295732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Departemen Rona Monokromatik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.295732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_pintu_keluar.md",
+      "title": "Makhluk Lembek Penghalang Rezeki",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.295732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pipa_pvc.md",
+      "title": "Pipa Saluran Kemanakah Tentakel Ini Berakhir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.297158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pipa_rokok.md",
+      "title": "Kepulan Asap Gurita Port Pisang Ambon",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.297158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pisau.md",
+      "title": "Misteri Tumpulnya Terumbu Karang di Pesisir Absurd",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pisau.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.298452+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_pistol_air.md",
+      "title": "Aspirasi Delapan Lengan dan Satu Nozel Ajaib",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pistol_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.298452+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "cumi-cumi_pizza.md",
+      "title": "Balada Delapan Lengan dan Adonan Keju Takdir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pizza.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.299527+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_plat_nomer_kendaraan.md",
+      "title": "Musibah Tinta dan Angka Kendaraan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.299527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_plot_twist.md",
+      "title": "Mahluk Lembek Penuh Rahasia",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.300526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pohon_sakura.md",
+      "title": "Fenomena Kelopak Lembayung Berlendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.301338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pojok_terpencil_kota.md",
+      "title": "Gang Gurita Buntu Tak Berujung",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.301338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pompa_vakum.md",
+      "title": "Saga Sentrifugal Seekor Sefalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.301338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_popcorn.md",
+      "title": "Operasi Gurita Gosong",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.302456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_powerbank.md",
+      "title": "Perangkat Pengisi Daya dan Masalah Tentakel Tak Terduga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.303276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_prasasti.md",
+      "title": "Balada Tinta Abadi dan Cumi-cumi Filosofis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.303276+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_printer_dot_matrix.md",
+      "title": "Makhluk Bercetak Ribuan Garis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.304279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_proposal_bisnis.md",
+      "title": "Strategi Gurita Finansial Modern",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.304279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_prosotan.md",
+      "title": "Aspirasi Licin Para Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.305323+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_proyektor_presentasi.md",
+      "title": "Presentasi Penting Tentang Pola Migrasi Plankton Atau Mungkin Tidak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.305323+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_pulau_terpencil.md",
+      "title": "Prosedur Operasional Standar Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.305323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_pusat_oleh-oleh_khas.md",
+      "title": "Epos Sentosa Seekor Cephalopoda Kering",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.306460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_raja_midas.md",
+      "title": "Sentuhan Sotong Sang Penguasa Emas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.306460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_rak_buku.md",
+      "title": "Rak Buku Basah Dan Penghuni Lembeknya",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.307781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_ramalan_bintang.md",
+      "title": "Makhluk Bertinta Peramal Nasib",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.307781+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_rapat_rutin.md",
+      "title": "Prosedur Operasional Baku Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.308781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_rautan_pensil.md",
+      "title": "Prosedur Operasional Standar Cephalopoda Runcing",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.309283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Eksperimen Tinta dan Tentakel yang Sedikit Keliru",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.309283+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_rice_cooker.md",
+      "title": "Manual Pengoperasian Cefalopoda Listrik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.310285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_robot.md",
+      "title": "Opera Sabun Antara Kromatofora dan Motherboard",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_robot.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.310285+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_roda_keberuntungan.md",
+      "title": "Makhluk Lembek Penentu Angka",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.310285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_roller_coaster.md",
+      "title": "Sensasi Licin di Ketinggian",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.311684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_rolling_pin_kayu.md",
+      "title": "Gulungan Kayu dan Misteri Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.311684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_ruang_guru.md",
+      "title": "Kisah Kopi Pagi dan Tentakel Kebijaksanaan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.312686+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_ruang_istirahat.md",
+      "title": "Ode Untuk Mesin Kopi dan Delapan Lengan Basah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.312686+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "cumi-cumi_rumah_kaca.md",
+      "title": "Elegi Delapan Lengan di Balik Kaca Bening",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.313785+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_rumput.md",
+      "title": "Invasi Bertinta di Area Suburban Tujuh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.314843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_sabuk_pengaman.md",
+      "title": "Makhluk Berkaki Delapan Dan Kekangan Berkepala Gesper",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.314843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_sabun_cuci_tangan.md",
+      "title": "Kisah Tinta Licin dan Obsesi Kebersihan di Pesisir Gelembung",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.315846+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_saham.md",
+      "title": "Tinta Bernilai Miliaran Rupiah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.315846+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_salon_kecantikan.md",
+      "title": "Kilau Delapan Lengan dan Misteri Losion Alga Biru",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.316880+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_saluran_got.md",
+      "title": "Elegi Lembayung di Dasar Parit Tiga Belas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.316880+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_santan_kelapa.md",
+      "title": "Misteri Santan Kiri dan Cumi-cumi Berpola Batik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.317880+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_saos_tomat.md",
+      "title": "Kepala Delapan Saus Merah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.317880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_saripati.md",
+      "title": "Ekspedisi Pencarian Esensi Laut Dalam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.318908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_scrabble.md",
+      "title": "Tinta Kata Papan Berotak Delapan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.319503+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_script_otomatis.md",
+      "title": "Maklumat dari Dasar Tangki",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.319503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_seafood.md",
+      "title": "Delapan Lengan Menuju Kekacauan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.320506+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Tinta Musiman Pantai Karang Kusam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.320506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_sebatang_bambu.md",
+      "title": "Hari Ketika Gelembung Udara Berbicara Bahasa Bambu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.320506+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_sekolah_hewan_peliharaan.md",
+      "title": "Balada Tinta dan Tentakel di Kembung Permai",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.321933+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_seledri.md",
+      "title": "Kegemparan Tentakel dan Batang Hijau",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.322584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_selfie.md",
+      "title": "Kilau Lensa di Dasar Samudra Biru Dongker",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_selfie.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.322584+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_semir_sepatu.md",
+      "title": "Makhluk Berkaki Sepuluh Dengan Obsesi Mengkilap",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.323587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_semprotan_serangga.md",
+      "title": "Makhluk Licin Dan Pembasmi Terbang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.323587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_senapan_mainan.md",
+      "title": "Kisah Peluru Air Mata Buaya dan Cumi-cumi Perenung Ulung",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_senapan_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.324549+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Cincin Kenyal Kiamat Kecil",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.324549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_sepatu_roda.md",
+      "title": "Pergulatan Delapan Roda dan Secercah Tinta Harapan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sepatu_roda.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.324549+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_serat_optik.md",
+      "title": "Tinta Mengacaukan Sinyal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.325937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_serbet_meja.md",
+      "title": "Elegi Delapan Lengan dan Selembar Katun",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.325937+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_serbuk_gergaji.md",
+      "title": "Seekor Moluska dalam Tumpukan Kayu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.327019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_seruling.md",
+      "title": "Melodi Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.327019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_servis_online_berbayar.md",
+      "title": "Delapan Lengan dan Satu Tagihan Membengkak",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.328022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_shower_gel.md",
+      "title": "Aroma Tentakel di Pagi Hari yang Cerah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.328648+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Pelik Tentakel Tak Diundang",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.328648+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_sinar_matahari.md",
+      "title": "Operasi Penggelapan Bahari",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.329712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_singgasana.md",
+      "title": "Regalia Lembek Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.329712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_sinyal_asap.md",
+      "title": "Kepulan Tinta di Cakrawala Senja",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sinyal_asap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.330742+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_sisa_makanan.md",
+      "title": "Operasi Tentakel Dingin di Belakang Kulkas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.331767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_sistem_gacha.md",
+      "title": "Tentakel Keberuntungan dari Mesin Penjual Otomatis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.331767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_sistem_operasi_komputer.md",
+      "title": "Logika Cair Tinta Digital",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.332783+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_sistem_penanggalan.md",
+      "title": "Kalender Delapan Lengan Hari Kamis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.333514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_skuter.md",
+      "title": "Manual Pengoperasian Skuter Berbasis Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.333514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_slow_cooking.md",
+      "title": "Delapan Belas Jam Demi Kelembutan Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.334517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_sol_sepatu.md",
+      "title": "Balada Tentakel dan Alas Kaki Kusam",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.334517+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_sop_ayam.md",
+      "title": "Insiden Kaldu Keruh di Pelabuhan Pincer",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.334517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_sop_buntut.md",
+      "title": "Kepanikan Oktan Tinggi Di Panci Berkuah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.335923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_spesimen_yang_diawetkan.md",
+      "title": "Odisei Oktopoda dalam Stoples",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.336433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_spons_cuci_piring.md",
+      "title": "Problem Spons Cephalopoda Pantai Riuh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.336433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tentakel Metrik Vitalitas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.337436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misalkan Saja Ini Logis",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.337436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_stasiun_kereta_api.md",
+      "title": "Insiden Tinta di Peron Tiga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.338323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_stempel.md",
+      "title": "Manual Pemeliharaan Cephalopoda Kantor",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.338323+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_stiker_anak-anak.md",
+      "title": "Dekrit Stiker Cephalopoda yang Meresahkan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.338323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_stiker_di_medsos.md",
+      "title": "Polemik Kedipan Digital di Dasar Laut Utara Jakarta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.339818+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_suara_pengumuman.md",
+      "title": "Operasi Cephalopoda Akustik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.339818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_sumpit.md",
+      "title": "Perdebatan Tinta dan Bambu di Pantai Karang Berbisik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.340821+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_sumur_tua.md",
+      "title": "Pertarungan Sengit di Dasar Sumur Tempe",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.341368+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_superfood.md",
+      "title": "Tinta Unggul Mengguncang Dunia Persilatan Perut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.341368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_surat_dalam_botol.md",
+      "title": "Riwayat Aneh Sebotol Pesan Tinta Gurita",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_surat_dalam_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.342371+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_surat_jalan_logistik.md",
+      "title": "Misteri Tinta Ungu di Dermaga Tujuh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.342371+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_sushi_sashimi.md",
+      "title": "Aspirasi Tentakel Menuju Kebebasan Berbumbu Kecap Asin",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.342371+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_t-rex.md",
+      "title": "Misi Diplomasi Tentakel dan Gigi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.343776+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_taksi.md",
+      "title": "Perjalanan Tinta dan Aspal Pak Oktavianus",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.343776+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_tali_jemuran.md",
+      "title": "Insiden Nilon yang Licin",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.344779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_tali_rafia.md",
+      "title": "Misteri Tinta dan Simpul Plastik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.344779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_tali_tambang.md",
+      "title": "Gelatin Moluska Mengikat Nasib",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.345900+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_tali_untuk_loncat_tali.md",
+      "title": "Epope Semesta Lompatan Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.346534+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "cumi-cumi_taman_bermain.md",
+      "title": "Perkara Cephalopoda di Zona Ceria",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.347124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_taman_kota.md",
+      "title": "Saga Tinta Ungu di Taman Kota Absurdia",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.347124+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_taman_safari.md",
+      "title": "Kisah Tinta Emas dan Ambisi Darat Seekor Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.348127+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_tanda_seru.md",
+      "title": "Tentakel Takdir dan Seruan Rumput Laut",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.348587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_tanda_tanya.md",
+      "title": "Teka-teki Tinta di Atas Kota Awan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.348587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_tanduk_rusa.md",
+      "title": "Kiamat Kecil di Pelabuhan Cumi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.349589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Nasional Digigit Tinta Ungu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.349589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_taplak_meja.md",
+      "title": "Perhelatan Akbar Tinta dan Katun di Pantai Kipas Angin",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.349589+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "cumi-cumi_teknik_sampling.md",
+      "title": "Cephalopoda Menggugat Statistik",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.351050+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_teko_minuman.md",
+      "title": "Konspirasi Teko Di Lantai Empat",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.351050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_telenan_(alas_memotong).md",
+      "title": "Balada Sepotong Kayu dan Delapan Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.352053+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_telepati.md",
+      "title": "Balada Resonansi Emosi di Dasar Samudera",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_telepati.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.352588+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_telepon_umum_jadul.md",
+      "title": "Garis Bawah Laut yang Sibuk",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.353207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_teleskop.md",
+      "title": "Misteri Tinta Di Lensa Pengintip Lautan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.353207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_telur_(hasil_unggas_piaraan).md",
+      "title": "Balada Tinta Ungu dan Kuning Telur Bergetah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.353207+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cumi-cumi_tenaga_surya.md",
+      "title": "Revolusi Tentakel Berkilauan di Tepi Pantai",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.354695+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_tepung_tapioka.md",
+      "title": "Misteri Elastisitas Lingkaran Moluska",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.354695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_tepung_terigu.md",
+      "title": "Konspirasi Tepung Segitiga Emas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.355987+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_termometer.md",
+      "title": "Suhu Tinta Sang Cephalopoda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.356638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_termos.md",
+      "title": "Operasi Termos Tentakel Tujuh Ribu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_termos.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.356638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_terowongan.md",
+      "title": "Proyek Selat Sotong nan Sublim",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.357641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_terumbu_karang.md",
+      "title": "Proyek Properti Basah si Penyemprot Tinta",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.358036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_tidur.md",
+      "title": "Ketika Tinta Tak Lagi Bisa Menggambar Domba",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.358036+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "cumi-cumi_tikar_anyaman.md",
+      "title": "Delapan Lengan Di Atas Serat Kering",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.359039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_tiket_konser.md",
+      "title": "Seni Transaksi Tentakel",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.359039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_timbangan_badan.md",
+      "title": "Bobot Basah Delapan Lengan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.360076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_tirai_jendela.md",
+      "title": "Misteri Moluska Gorden Pak Broto",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.360076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_tisu_toilet.md",
+      "title": "Kepunahan Kertas Jamban Dan Cumi Purba",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.361214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_topi_fedora.md",
+      "title": "Perkara Cephalopoda dan Penutup Kepala Bertepi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.362221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_topi_timah.md",
+      "title": "Strategi Pertahanan Cephalopoda Lokal",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.362901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_tornado.md",
+      "title": "Fenomena Aerodinamis Cefalopoda yang Sedikit Basah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.362901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_travel_murah.md",
+      "title": "Perjalanan Hemat Tinta Menuju Pantai Aneh",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.363903+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_tulisan_sandi.md",
+      "title": "Misteri Guratan Tinta di Akurium Profesor Zulkifli",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tulisan_sandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.363903+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_tupai.md",
+      "title": "Insiden Cumi Di Pohon Ek Nomor Tujuh Belas",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.363903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_tutup_botol.md",
+      "title": "Misteri Logam Bundar dan Lengan Lendir",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.365320+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_uang_mainan.md",
+      "title": "Transaksi Tinta di Kota Antah Berantah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.365320+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cumi-cumi_ubin_lantai.md",
+      "title": "Perebutan Lahan Basah di Koridor Tiga",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.366398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_ukuran_spasi.md",
+      "title": "Seekor Cephalopoda dan Obsesi Tipografi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.366398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_ulat_bulu.md",
+      "title": "Misteri Lendir Sutra yang Terlalu Abadi",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.369016+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_vampir.md",
+      "title": "Balada Tinta Abadi dan Gigi Taring yang Kelaparan Tepung",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_vampir.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.369016+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "cumi-cumi_video_VHS.md",
+      "title": "Prosedur Pengoperasian Cephalopoda Anda",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.370122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cumi-cumi_visual_novel.md",
+      "title": "Klik Kanan untuk Kawin Lari",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.371607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_voucher_belanja.md",
+      "title": "Voucher Bertinta Keberuntungan Semu",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.371607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_wahana_rumah_hantu.md",
+      "title": "Misteri Lendir Di Lorong Ketakutan",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.372508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_wajan_penggorengan.md",
+      "title": "Kisah Licin Tentang Kaki Delapan dan Besi Pipih",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.372508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_writer_s_block.md",
+      "title": "Mengapa Tinta Sotong adalah Jawaban Terburuk untuk Kemandekan Kreatif",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.372508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi_zat_besi.md",
+      "title": "Tentakel Menggoda dan Logam yang Lelah",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.373955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_zombie.md",
+      "title": "Kegemparan di Dermaga Akibat Aroma Tak Biasa",
+      "path": "gemini/benda/048 Cumi-cumi/cumi-cumi_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.374940+00:00",
+      "readingTimeMinutes": 10
+    }
+  ],
+  "folders": [],
+  "fileCount": 626,
+  "readingTimeMinutes": 4299,
+  "totalFileCount": 626,
+  "totalReadingTimeMinutes": 4299,
+  "lastUpdated": "2025-05-09T03:31:53.605127+00:00"
+}

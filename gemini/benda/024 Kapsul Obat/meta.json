@@ -1,0 +1,3029 @@
+{
+  "name": "024 Kapsul Obat",
+  "path": "gemini/benda/024 Kapsul Obat",
+  "files": [
+    {
+      "name": "kapsul_obat_CSS_di_html.md",
+      "title": "Regulasi Rona Ruang Resep",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.341217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_DLC_(Downloadable_Content).md",
+      "title": "Farmasi Berbasis Fitur Bukan Bug",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.342226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_GPU_terbaru.md",
+      "title": "Kecemasan Kuantum Komputer Pribadi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.342934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_Mesin_Babbage.md",
+      "title": "Logika Roti Panggang dan Pil Biru Kecil",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.342934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_TV_hitam_putih.md",
+      "title": "Kapsul Kebahagiaan dan Resonansi Katoda Rayap",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.343936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_abakus_sempoa.md",
+      "title": "Farmakologi Geser Manik Manik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.343936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_abominable_snowman.md",
+      "title": "Farmasi Puncak Dunia dan Pasien Berbulunya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.344775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_acara_17_agustusan.md",
+      "title": "Kekuatan Tersembunyi Kapsul Kebangsaan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.345269+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_acara_sains_populer_di_tv.md",
+      "title": "Pil Ajaib Profesor Payah",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.345269+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_acara_tv_jadul.md",
+      "title": "Frekuensi Warna-warni di Ujung Lidah",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.346230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_adonan_semen.md",
+      "title": "Obat Pening Kepala Paling Solid Sedunia",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.346230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_agenda_kerja.md",
+      "title": "Senin Pagi dan Pil Produktivitas Ungu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.347311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_air_putih.md",
+      "title": "Petualangan Meneguk Kapsul Merah Muda",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.347311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_alat_dapur.md",
+      "title": "Farmakologi Sarapan Pagi yang Mencurigakan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.347311+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_alat_kantor.md",
+      "title": "Hari Stapler Merah Muda",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.348678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_alat_medis.md",
+      "title": "Manual Pengoperasian Kapsul Oranye Aneh Itu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.348678+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_alat_pel.md",
+      "title": "Konspirasi Kapsul Kebersihan Mikroskopis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.349627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_alat_pembuka_kaleng.md",
+      "title": "Perjuangan Membuka Pil Anti-Bersin",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.349627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_alat_peraga.md",
+      "title": "Pil Biru Penghilang Senin",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.349627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_alat_rumah_tangga.md",
+      "title": "Kronik Dapur yang Sedikit Keluar Jalur",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.351037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_alat_sekolah.md",
+      "title": "Pil Konsentrasi dan Rautan Merana",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.351037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_aliran_minimalis.md",
+      "title": "Manual Penghapusan Diri Secara Rapi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.352040+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_amuba.md",
+      "title": "Drama Basah di Lambung Tuan Brumble",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.352407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_anak_magang.md",
+      "title": "Butiran Farmasi dan Tragedi Salinan Berlipat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.352895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_angin_sepoi-sepoi.md",
+      "title": "Farmasi Angin Dan Bulu Biru",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.352895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_angka_sial.md",
+      "title": "Pil Biru Pembawa Sial Empat Belas Kurang Satu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.353896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_animatronik.md",
+      "title": "Pil Penenang Beruang Mekanis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.354434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_antrian_panjang.md",
+      "title": "Pil Penantian Universal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.354434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_api_unggun.md",
+      "title": "Saga Pil Penyebab Sedikit Kegelisahan Malam",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.355436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_apokalips_zombie.md",
+      "title": "Pil Merah Jambu Penyelamat Peradaban",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.355436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_aromaterapi.md",
+      "title": "Pil Wangi Penyebab Kekacauan Global Skala Lokal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.355436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_asap_tebal.md",
+      "title": "Kapsul Ungu Pembawa Kabut Wangi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.356699+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_asinan_acar.md",
+      "title": "Dilema Fermentasi Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.356699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_aspirin.md",
+      "title": "Kepala Berdenyut Dunia Miring",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.357702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_atap_genteng.md",
+      "title": "Fenomena Pendar Atap dan Kapsul Kosmik Bu Rosmala",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.358147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_baca_pidato.md",
+      "title": "Formulir Keberanian Kapsul Biru Langit",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.358147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bahasa_buatan.md",
+      "title": "Pil Produktif Penyebab Pening Kepala",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.359179+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_baju_selam.md",
+      "title": "Resep Dokter Paling Basah Sedunia",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.359179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_baking_soda.md",
+      "title": "Pil Ajaib Pak Lurah Yang Bikin Gempar",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.360181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_balai_kota.md",
+      "title": "Insiden Kapsul di Koridor Kekuasaan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.360181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_balapan_karung.md",
+      "title": "Perlombaan Karung Paling Berkhasiat Sedunia",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.360181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_balon_udara_mainan.md",
+      "title": "Pil Terbang Pak Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.361495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bambu.md",
+      "title": "Kegagalan Spektakuler Terapi Seruling",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.362153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_banana_split.md",
+      "title": "Farmakologi Pencuci Mulut",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.362153+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_bandara.md",
+      "title": "Pil Ajaib Penghilang Jet Lag Antar Lorong",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.363155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bangku_sekolah.md",
+      "title": "Pil Biru Kuning dan Misteri Derit Kayu Pernis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.363599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bantal_leher.md",
+      "title": "Panduan Leher Melalui Lorong Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.364160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_barang_KW_imitasi.md",
+      "title": "Pil Plasebo Paling Potensial",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.364160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_barang_dari_kayu.md",
+      "title": "Logika Kayu dan Kapsul Kebingungan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.364160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_barang_sekali_pakai.md",
+      "title": "Panduan Singkat Menuju Pembuangan Agung",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.365499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_baterai.md",
+      "title": "Farmasi Bertegangan Aneh Milik Profesor Edi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.365499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_batu_karang.md",
+      "title": "Pil Ajaib Karang Bahagia",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.366520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_batu_sungai.md",
+      "title": "Regimen Mineralogi Pak Burhan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.366520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_belajar_sistem_flashcard.md",
+      "title": "Pil Pengetahuan dan Kekacauan Kartu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.367522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bengkel_servis_perbaikan.md",
+      "title": "Perawatan Rutin Untuk Jiwa Yang Sedikit Rusak",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.367929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_berburu.md",
+      "title": "Perburuan Agung Kapsul Kebahagiaan Semi-Organik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.368523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_beton.md",
+      "title": "Riwayat Pencernaan Sebuah Gedung",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_beton.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.368523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bintang_laut.md",
+      "title": "Jangan Tanya Bintang Laut Kalau Pusingmu Belum Hilang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.369502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_bis_kota.md",
+      "title": "Pil Perjalanan Pikiran Pincang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.369502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_blender_dapur.md",
+      "title": "Kegagalan Spektakuler Optimalisasi Pencernaan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.370611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_bola_kristal.md",
+      "title": "Pil Biru dan Ramalan Pemberat Kertas",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.371087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bonsai.md",
+      "title": "Akar Masalah Akuntan Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.371087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bor_tanah.md",
+      "title": "Operasi Usus Buntu Patung Kurcaci",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.372099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_botol_susu_bayi.md",
+      "title": "Manual Penggunaan Dot Bayi Kuantum",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.372099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_branding_produk.md",
+      "title": "Pil Kebahagiaan Atau Sesuatu Yang Mirip",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.373102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_brownies_coklat.md",
+      "title": "Insiden Manis di Rak Obat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.373102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_buah_apukat.md",
+      "title": "Peraturan Buah Hijau Berbiji Aneh",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.373102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bubur_(konteks__makanan).md",
+      "title": "Pagi yang Terlalu Cair dan Pil yang Terlalu Padat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.374408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_buket_bunga.md",
+      "title": "Bunga Perasaan dan Pil Kebingungan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.375487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_buku_bergambar.md",
+      "title": "Pil Pencerah Hari atau Malapetaka Visual",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.375487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_buku_mewarnai.md",
+      "title": "Resep Dokter untuk Imajinasi Liar",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.376817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_buku_pelajaran_bahasa_inggris.md",
+      "title": "Dialog Pencernaan Mr Prakoso",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.376817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_buku_tahunan.md",
+      "title": "Memori Masa Depan Yang Agak Kabur",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.377819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_buku_teka-teki_silang.md",
+      "title": "Pikiran yang Terkotak Kotak",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.377819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_bumper_cars.md",
+      "title": "Wahana Terapi Senggol Bahagia",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.377819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bunga_bangkai.md",
+      "title": "Aroma Asmara Kumbang Raksasa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.379095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bunga_matahari.md",
+      "title": "Terapi Surya Portabel yang Agak Berlebihan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.379095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_bungkus_dari_daun_pisang.md",
+      "title": "Farmakologi Aroma Pepes",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.380141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_burung_dodo.md",
+      "title": "Resep Rahasia Dokter Dodolipet",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.380619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_cacing_tanah.md",
+      "title": "Manifesto Lumbricus di Ruang Tunggu Klinik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.380619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_cahaya_bulan.md",
+      "title": "Panduan Terbang Rendah di Bawah Sinar Rembulan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.381622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_capybara.md",
+      "title": "Operasi Hewan Pengerat Berwarna Jingga Pupus",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.381622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_cara_baru_pengawetan_makanan.md",
+      "title": "Pil Penyambung Nafsu Makan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.382476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_cat_air.md",
+      "title": "Spektrum Kobalt Sang Pelukis Alergi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.382476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_cawan_mangkok.md",
+      "title": "Manual Pengoperasian Benda-Benda Aneh",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.383478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_celengan.md",
+      "title": "Pil Planktonik Penarik Pink",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.383478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_cengkeh.md",
+      "title": "Rempah Rahasia Di Balik Pil Penyembuh Jiwa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.384640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_centaur.md",
+      "title": "Pil Kuda Dewa atau Sekadar Alergi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.384640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_cerita_versi_revisionis.md",
+      "title": "Konspirasi Gelatin dan Teh Earl Grey",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.384640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_challenge_yg_viral.md",
+      "title": "Pil Peningkat Popularitas Sementara",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.385642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_cheat_game.md",
+      "title": "Realitas Retas Edisi Apotek",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.386368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_cosplay.md",
+      "title": "Manual Perawatan Kostum dan Efek Samping Tak Terduga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.386943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_cryptozoology.md",
+      "title": "Kapsul Kebingungan Kriptozoologi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.386943+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kapsul_obat_cumi-cumi.md",
+      "title": "Keajaiban Tentakel Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.387945+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_daerah_kutub.md",
+      "title": "Ekspedisi Pencarian Kehangatan Jari Kelingking",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.387945+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Nutrisi Niskala Dalam Pil Prahara",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.387945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_dasar_palung_mariana.md",
+      "title": "Insiden Oranye Dua Belas Ribu Meter",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.389355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_daun_kering.md",
+      "title": "Simfoni Remah dan Daun yang Hampir Berguna",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.389355+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kapsul_obat_debu.md",
+      "title": "Partikel Ungu Pembawa Petaka Atau Mungkin Tidak",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_debu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.390286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_deja_vu.md",
+      "title": "Pil Biru Kecil yang Merepotkan Ingatan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.390286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_dendeng.md",
+      "title": "Perusahaan Penyembuh Segala Dengan Daging Kering",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.391357+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_di_atas_meja_makan.md",
+      "title": "Pil Merah Muda Penentu Nasib Peradaban (atau Setidaknya Makan Malam)",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.391357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_diet_keto.md",
+      "title": "Konspirasi Kapsul Karbohidrat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.392359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_diet_paleo.md",
+      "title": "Era Batu Bertemu Pil Pelangi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.392359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_dispenser.md",
+      "title": "Mesin Pil Kebahagiaan Agak Ngadat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.393478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_dodecahedron.md",
+      "title": "Resep Geometris Dokter Galau",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.393478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_dramatic_entrance.md",
+      "title": "Kedatangan Kapsul Tak Diundang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.393478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_dramatic_exit.md",
+      "title": "Prosedur Evakuasi Spontanitas",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.394821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_dungeon_gelap.md",
+      "title": "Farmasi Fantasi Fana Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.394821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_durian.md",
+      "title": "Aroma Terkunci Dalam Gelatin",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_durian.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.394821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pil Penyingkap Rahasia Kaus Kaki Bolong",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.395823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_efek_placebo.md",
+      "title": "Pil Pelangi Penyembuh Segalanya Mungkin Tidak Juga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.395823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_emas_sepuhan.md",
+      "title": "Revolusi Pencernaan Berkilau",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.397149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_emoji_dan_atau_emoticon.md",
+      "title": "Pil Pengubah Rupa Wajah",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.397149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_ending_alternatif.md",
+      "title": "Pil Kebahagiaan Hari Kerja",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.398150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_es_campur.md",
+      "title": "Pergulatan Rasa di Dasar Gelas Plastik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.398150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_flash_disk.md",
+      "title": "Insiden Ungu Di Jalur Internal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.399345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_font_pairing.md",
+      "title": "Tipografi Penyembuh Jiwa Raga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.399345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_food_court.md",
+      "title": "Kudeta Rasa di Pusat Jajanan Serba Ada",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.400574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_foto_orang_penting_di_dinding.md",
+      "title": "Konspirasi Pil Biru dan Potret Pria Berkumis Tipis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.400574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_fotokopi.md",
+      "title": "Pil Pengganda Pikiran Pak Broto",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.401576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_game_RPG.md",
+      "title": "Pil Produktivitas Paling Problematik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.401576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_game_bajakan.md",
+      "title": "Manual Pengguna Realitas Versi Beta",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.401576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_game_open_world.md",
+      "title": "Pil Petualangan Apartemen Terbuka",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.402940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_gantungan_baju.md",
+      "title": "Kronik Kapsul Ungu dan Kerapian Lemari yang Mencurigakan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.402940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_garansi.md",
+      "title": "Pil Penghilang Sakit Kepala Dengan Klausul Asuransi Jiwa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.402940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_gaya_dramatis.md",
+      "title": "Sang Apoteker Dan Lakon Perut Kembung",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.403942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_gayung_air.md",
+      "title": "Manual Penggunaan Gayung dan Konsekuensinya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.403942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_genangan.md",
+      "title": "Misteri Trotoar Higroskopis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.405281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_gergaji.md",
+      "title": "Pil Pusing Tujuh Potongan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.405281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_gorong-gorong_kota.md",
+      "title": "Riwayat Vitamin Jingga di Dunia Bawah Tanah Aspal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.405281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_grafika_komputer.md",
+      "title": "Piksel Penyembuh Jiwa Raga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.406767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_gramafon.md",
+      "title": "Manual Musikalisasi Kehidupan Pak Budi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.407773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_green_energy.md",
+      "title": "Solusi Perut Buncit untuk Krisis Iklim",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.407773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_gula_pasir.md",
+      "title": "Manifesto Butiran Kristal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.408773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_hadiah_promo.md",
+      "title": "Sebutir Keberuntungan Beraroma Lavender",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.408773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_halloween.md",
+      "title": "Tablet Oranye Pengubah Nasib",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.410209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_handuk_mandi.md",
+      "title": "Kegelisahan Handuk Ungu Lembayung",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.410209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_happily_ever_after.md",
+      "title": "Riwayat Kapsul Penutup Cerita",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.411267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_hiasan_dinding.md",
+      "title": "Farmasi Artistik Paman Gober",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.411267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_hidroponik.md",
+      "title": "Vitamin Hijau Menginvasi Perut",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.412268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_higienitas.md",
+      "title": "Manifesto Mikroskopis Seorang Pegawai Teliti",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.412268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_hitungan_1+1=2.md",
+      "title": "Angka Keramat dan Pil Penenang Birokrasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.412268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_hompimpa.md",
+      "title": "Pil Pilihan Pengundi Peruntungan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.413621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_idle_game.md",
+      "title": "Pil Peningkatan Pasif Permanen",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.413621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_igloo.md",
+      "title": "Dosis Arsitektur Beku",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.414624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_ikan_kepala.md",
+      "title": "Resep Ajaib Doktor Plankton",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.415076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_ikan_sidat.md",
+      "title": "Kapsul Pelicin Kehidupan Pak Baroto",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.415536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_info_genetik_DNA.md",
+      "title": "Resep Rahasia Menjadi Sempurna Secara Statistik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.415536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Farmasi Barnaby Buttercup",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.416538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_irigasi.md",
+      "title": "Farmakologi Fluida Persawahan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.416538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jadwal_mendadak.md",
+      "title": "Budi dan Pertukaran Kepemilikan Karet Penghapus",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.417680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jagung.md",
+      "title": "Sebuah Polemik Kuning di Pagi yang Kelabu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.417680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_jahe.md",
+      "title": "Keajaiban Farmasi Hijau Berbintik Ungu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.418680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_jajanan_pasar.md",
+      "title": "Kode Rahasia Kue Lapis dan Pil Biru Langit",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.419082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jaket.md",
+      "title": "Mantel Ajaib Berisi Pil Biasa Saja",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.419082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jaket_hujan.md",
+      "title": "Balada Biru Basah Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.420083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_jam_pasir.md",
+      "title": "Pil Penangkal Waktu Atau Sekadar Plasebo Berpasir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.420083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_jam_saku.md",
+      "title": "Penunjuk Waktu Perut Berbunyi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.421050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jamur.md",
+      "title": "Fokus Fungi Fantastis Firma Fiktif",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.421050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_jamur_truffle.md",
+      "title": "Operasi Penciuman Paling Genting Sejak Roti Gosong",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.422052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_jaring_nelayan.md",
+      "title": "Diagnosis Benang Kusut",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.422052+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jaringan_server.md",
+      "title": "Protokol Pencernaan Digital",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.423217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_jebakan_perangkap.md",
+      "title": "Kapsul Biru Pembawa Kejutan Rumah Tangga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.423217+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jembatan_gantung.md",
+      "title": "Pil Oranye dan Jurang Menganga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.424219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jepit_rambut.md",
+      "title": "Farmasi Rambut dan Konspirasi Pencernaan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.424219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_jepitan_baju.md",
+      "title": "Perang Warna di Gantungan Baju Belakang Rumah",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.425058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_jimat_keberuntungan.md",
+      "title": "Khasiat Kosmik Kapsul Kedaluwarsa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.425058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kaca_pembesar.md",
+      "title": "Investigasi Miniatur di Lorong Pikiranku",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.426059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kafein.md",
+      "title": "Pil Pengganti Secangkir Kopi Pagi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.426059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_kain_lap.md",
+      "title": "Kebersihan Adalah Jalan Ninja Perutku",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.426059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kain_sutra.md",
+      "title": "Pil Ajaib Berbalut Kemewahan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.427381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kaktus.md",
+      "title": "Perkara Genting Pil Hijau Zamrud",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.427381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kalender_meja.md",
+      "title": "Agenda Absurditas Harian Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.427381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kamera_film.md",
+      "title": "Potret Pil Perubahan Perspektif",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.428383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_kamera_pinhole.md",
+      "title": "Spektrum Pencernaan Pribadi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.428383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_kamera_polaroid.md",
+      "title": "Manifestasi Optik Minor dan Farmasi yang Meragukan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.429693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kaos_sablon.md",
+      "title": "Fenomena Garmen Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.429693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kapak_batu.md",
+      "title": "Batu Dalam Perut Motivasi Baru",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.431027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kapur.md",
+      "title": "Keajaiban Pencernaan Partikel Putih",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.431027+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kapur_barus_(camphor).md",
+      "title": "Pil Ajaib Beraroma Lemari",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.431027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_karaoke.md",
+      "title": "Balada Butir Berwarna Biru",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.432029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_karet_gelang.md",
+      "title": "Proyeksi Farmasi Presisi Elastis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.432815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kari_ayam.md",
+      "title": "Hari Aroma Rempah Nasional",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.432815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_karnaval.md",
+      "title": "Pil Riang Gembira dan Efek Putar Baliknya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.433818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kartu_koleksi.md",
+      "title": "Pil Ajaib dan Pencarian Makhluk Karton",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.433818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kartu_kredit.md",
+      "title": "Transaksi Kebahagiaan Ungu Berkilau",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.434638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kartu_remi.md",
+      "title": "Farmasi Nasib Empat Sudut",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.434638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kastil_kuno.md",
+      "title": "Farmasi Tingkat Lanjut Di Reruntuhan Berlumut",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.434638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kata-kata_motivasi.md",
+      "title": "Pil Penyemangat yang Tak Kunjung Meyakinkan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.436033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_kayu_bakar.md",
+      "title": "Pil Pemanas Jiwa Raga Anti Dingin",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.436033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_keamanan_siber.md",
+      "title": "Pil Pemecah Sandi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.436033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kebun_buah.md",
+      "title": "Buah Pikiran Seorang Apoteker Amatir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.437534+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kecap_manis.md",
+      "title": "Manisnya Kebetulan Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.438084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kecepatan_download.md",
+      "title": "Pil Pengoptimal Jaringan Pikiran",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.438945+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kedelai.md",
+      "title": "Bencana Nabati Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.438945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kelinci.md",
+      "title": "Masalah Pencernaan Subjek Tujuh",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.439947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kembang_api.md",
+      "title": "Perayaan Internal Tak Terduga Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.439947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_kemenyan.md",
+      "title": "Aroma Resep Nenek Sihir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.439947+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kenaikan_gaji.md",
+      "title": "Pil Pemicu Promosi Mungkin",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.441272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kenaikan_pangkat.md",
+      "title": "Farmakologi Promosi Jabatan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.441272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kepadatan_penduduk.md",
+      "title": "Kapsul Kompresi Komunal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.442275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kepunahan_dinosaurus.md",
+      "title": "Preskripsi Purba Penyebab Petaka",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.442726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_keramba_ikan.md",
+      "title": "Sebuah Perut Penuh Harapan Licin",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.442726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_keramik_antik.md",
+      "title": "Benda Itu Sebaiknya Tidak Bergetar",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.443728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_keran_air.md",
+      "title": "Hidrasi Halusinogenik Harian",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.443728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kerja_part_time.md",
+      "title": "Kapsul Pelangi Penyelamat Dompet Mahasiswa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.443728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kertas_kado.md",
+      "title": "Resep Rahasia Kertas Pembungkus Jiwa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.445079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kertas_karbon.md",
+      "title": "Farmasi Karbon Pikiran Pak Pintu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.445079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_keyboard_komputer.md",
+      "title": "Kegelisahan Tombol Titik Koma",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.445079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_kincir_angin.md",
+      "title": "Farmakologi Angin Musiman Papanrata",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.446928+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_klub_debat.md",
+      "title": "Argumen Absurditas Kapsul Warna Warni",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.446928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kolam_hias.md",
+      "title": "Terapi Akuatik Kapsul Kosmik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.447931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kolam_renang.md",
+      "title": "Reaksi Kimiawi Tak Terduga di Jalur Cepat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.447931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kolong_tempat_tidur.md",
+      "title": "Tragedi Mikroskopis di Bawah Ranjang Nomor Tujuh",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.448818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_komik_jepang_(manga).md",
+      "title": "Kapsul Merah Jambu dan Teka-teki Panel Terakhir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.448818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kompor.md",
+      "title": "Manual Penggunaan Hari Selasa yang Salah Tempat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.449820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_koper.md",
+      "title": "Kepanikan Lavender di Ruang Penyimpanan Pribadi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_koper.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.449820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_kota_obat.md",
+      "title": "Riwayat Gelatin di Metropolis Medis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.449820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kotak_pensil.md",
+      "title": "Operasi Penyimpanan Strategis Alat Tulis dan Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.451105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kuburan_kapal.md",
+      "title": "Ramuan Ajaib di Dermaga Rongsokan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.451105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kubus_rubik.md",
+      "title": "Teka Teki Enam Warna Pereda Nyeri",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.452108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kuda_nil.md",
+      "title": "Operasi Perut Besar Berwarna Pastel",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.452602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kunci_inggris.md",
+      "title": "Prosedur Standar Pengencangan Baut Jiwa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.452602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_kupu-kupu.md",
+      "title": "Pil Pelangi Pengundang Kepak Sayap",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.453678+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kursi_beroda.md",
+      "title": "Odisei Oranye Pak Agus",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.453678+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_kursi_goyang.md",
+      "title": "Dilema Farmasi Goyang Pak Reginald",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.454679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_label_harga.md",
+      "title": "Angka Ganjil di Botol Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.454679+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_labirin.md",
+      "title": "Eskapisme Kapsul Ultra Violet",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.455827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lada_hitam.md",
+      "title": "Dilema Lada Sang Apoteker Lokal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.456371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lagu_anak-anak.md",
+      "title": "Farmakologi Fauna Merayap",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.457130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lagu_jadul.md",
+      "title": "Kapsul Kedaluwarsa Nada Minor",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.457130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lagu_pengantar_tidur.md",
+      "title": "Pil Harmoni Malam Hari",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.458133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lampion.md",
+      "title": "Kapsul Merah Muda Menggantung Di Langit",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.458133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lampu_petromax.md",
+      "title": "Terapi Penerangan Jiwa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.461410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lampu_sorot.md",
+      "title": "Terapi Cahaya Dari Dalam Keluar",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.462414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lampu_tidur.md",
+      "title": "Perburuan Pil Pendar",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.462414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_layang-layang.md",
+      "title": "Manuver Farmasi di Atas Awan Berdebu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.463412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_layout_dark_mode.md",
+      "title": "Kegelapan yang Menyehatkan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.468454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_lemak_nabati.md",
+      "title": "Pil Ajaib Pabrik Margarin",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.470152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_lemari_laci.md",
+      "title": "Insiden Laci Paling Bawah",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.470152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_lilin_ulang_tahun.md",
+      "title": "Kegemparan Partikel Parafinik Pagi Hari",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.471204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_loket.md",
+      "title": "Saga Kapsul Biru Langit Bercak Ungu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_loket.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.471921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_lumpur.md",
+      "title": "Manual Mencintai Genangan Coklat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.471921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_mahluk_mitologi.md",
+      "title": "Resep Rahasia Bapak Cyclops",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.472923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_main_hujan.md",
+      "title": "Manual Pengoperasian Cuaca Pribadi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.472923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_majalah_fesyen.md",
+      "title": "Resep Rahasia Sang Desainer Pusing",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.472923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_makanan_beku.md",
+      "title": "Sebuah Solusi Gastronomis Minimalis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.474224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_makanan_impor.md",
+      "title": "Gegara Kaviar dan Kapsul Kosong",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.474224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_makanan_manis.md",
+      "title": "Pil Bahagia yang Terlalu Berbahagia",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.475226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_makanan_mentah.md",
+      "title": "Kapsul Kebijaksanaan Kubis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.475226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_manisan.md",
+      "title": "Farmasi Fuja Fauzi Fasafui",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.475226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_map_folder.md",
+      "title": "Perut Buncit Berkas Penting",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.476673+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_masker_wajah.md",
+      "title": "Regulasi Respirasi dan Regenerasi Kelurahan Mekar Jaya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.476673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_mata_kucing.md",
+      "title": "Pil Pengubah Perspektif Duniawi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.476673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_medali.md",
+      "title": "Farmasi dan Fanatisme Medali Sukamaju",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_medali.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.479160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_medusa.md",
+      "title": "Resep Rumit Rambut Keriting",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.479160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_meja_bundar_ksatria.md",
+      "title": "Perundingan Farmasi Kaum Berani",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.479160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_menanam_padi.md",
+      "title": "Pil Ajaib Pak Bejo",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.480551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_mengukus_(steaming).md",
+      "title": "Terapi Uap Warna Warni Pak Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.480551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_mentega.md",
+      "title": "Mentega Mengubah Segalanya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.481554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_mercusuar.md",
+      "title": "Balada Pil Biru di Menara Kesepian",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.481554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_meriam.md",
+      "title": "Ketika Batuk Bertemu Ledakan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.481554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_mesin_diesel.md",
+      "title": "Kapsul Penghilang Senin Pagi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.482929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_mesin_jet.md",
+      "title": "Dorongan Pagi Pak Budi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.482929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_mesin_tik.md",
+      "title": "Ramuan Ketik Penghilang Akal Sehat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.483930+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_mesin_uap.md",
+      "title": "Pil Penyumbat Pipa Perasaan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.484377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_meteor_jatuh.md",
+      "title": "Farmasi Antariksa Di Pekarangan Belakang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.484377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_mikrotransaksi.md",
+      "title": "Pil Pelipur Lara Berbayar Harian",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.485379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_minotaur.md",
+      "title": "Labirin Resep Dokter",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.485379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_minuman_kaleng.md",
+      "title": "Protokol Penyegar Pikiran yang Sedikit Lengket",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.486329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_minyak_goreng.md",
+      "title": "Konspirasi Licin Pil Penawar",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.486329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_mixer_kue.md",
+      "title": "Reaktor Dapur Profesor Pumble",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.487331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_monopoli.md",
+      "title": "Pil Peluang Umum",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.487331+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_monumen.md",
+      "title": "Tugu Penyangkal Sementara",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.487331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_museum.md",
+      "title": "Pil Penenang Sejarah yang Agak Ribet",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_museum.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.488442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Manual Pengobatan Skala Kadal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.488442+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kapsul_obat_nama_produk.md",
+      "title": "Pil Itu Bernama Keberuntungan Semata",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.489442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_neanderthal.md",
+      "title": "Benda Aneh Dari Langit Masa Lalu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.490119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_night_market.md",
+      "title": "Kapsul Ambigu dan Aroma Sate di Persimpangan Takdir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.490119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_nitrogen_cair.md",
+      "title": "Misteri Termos Dingin dan Pil Penunda Kebahagiaan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.491121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_nonton_maraton_(binge_watching).md",
+      "title": "Pil Biru Kecil dan Drama Skandinavia Panjang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.491121+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_oksigen.md",
+      "title": "Terapi Pernapasan Dengan Aroma Mint yang Mencurigakan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.491121+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_oli_mesin.md",
+      "title": "Pil Pelumas Pikiran",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.492492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_oven_(utk_makanan).md",
+      "title": "Prosedur Panggang Untuk Kesejahteraan Optimal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.493733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pabrik.md",
+      "title": "Manual Operasional Pil Kebahagiaan Miniatur",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.494740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pameran_budaya.md",
+      "title": "Pil Ajaib Penyatu Peradaban Planet Bumi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.495747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_panci_presto.md",
+      "title": "Kronik Kapsul Kedaluwarsa dan Panci Tekanan Tinggi Psikologis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.496779+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kapsul_obat_pandangan_alternatif.md",
+      "title": "Biru Bukan Sekadar Warna Pil",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.496779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_panel_kontrol.md",
+      "title": "Pil Pengatur Nasib atau Sekadar Sakit Perut",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.497886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_paradoks.md",
+      "title": "Solusi Kapsul untuk Dilema Sendok Teh",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.497886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_partikel_subatomik.md",
+      "title": "Konspirasi Kuantum di Meja Kerja Nomor Tiga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.498895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pasar_ternak.md",
+      "title": "Hari Selasa Yang Luar Biasa Membingungkan Di Pasar Ternak",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.498895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pasir_hisap.md",
+      "title": "Solusi Tenggelam Seukuran Pil",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.499912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_patung_manusia_salju.md",
+      "title": "Anomali Dingin di Tengah Terik Mentari",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.500925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pil Kemajuan dan Seni Membayar Keberuntungan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.500925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_payung.md",
+      "title": "Hari Ketika Hujan Terasa Agak Ganjil",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_payung.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.502045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pejabat_penting.md",
+      "title": "Episode Lambung Yang Menentukan Nasib Spesies",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.502045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pelet_makanan_ternak.md",
+      "title": "Formula Unggas Pembebas Stres",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.503059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pemotong_kuku.md",
+      "title": "Insiden Farmasi Ujung Jari",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.504067+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_penanda_buku.md",
+      "title": "Resep Revolusi Rak Buku",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.505075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_penghapus_karet.md",
+      "title": "Revolusi Medis yang Sedikit Terhapus",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.505075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_penghapus_papan_tulis.md",
+      "title": "Protokol Penyembuhan Serat Felt yang Terlupakan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.506173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_penimbunan_(hoarding_disorder).md",
+      "title": "Gelatin Berwarna Penentu Nasib Semesta Lokal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.506173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_penjilidan.md",
+      "title": "Pil Penjilid Pemikiran Profesional",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.507182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_penyeberangan_jalan.md",
+      "title": "Farmakologi Lintasan Belang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.507182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pepaya.md",
+      "title": "Farmasi Fruktosa Fatalistik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.508189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_perhiasan_imitasi.md",
+      "title": "Pil Pendar dan Imitasi Berkilau",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.508189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_permainan_bekel.md",
+      "title": "Meracik Nasib di Antara Pantulan Bola",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.509429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_permainan_roguelike.md",
+      "title": "Pil Pahit Penentu Tingkat Kesulitan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.510521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_permainan_tebak_kata.md",
+      "title": "Kapsul Alfabet dan Teka-Teki Takdir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.510521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_perpustakaan.md",
+      "title": "Riwayat Singkat Kapsul Lupa Ingatan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.511561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_persediaan.md",
+      "title": "Barnaby dan Simfoni Kapsul Terakhir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.512571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_piala_kemenangan.md",
+      "title": "Pil Ungu dan Trofi yang Salah Alamat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.512571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Warna Warni Nasib Kota Kembang Sepatu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.513583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_pintu_keluar.md",
+      "title": "Masalah Pelik Pintu Ungu dan Hari Selasa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.513583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pipa_pvc.md",
+      "title": "Proyek Putih Panjang Penyembuh Segalanya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.514720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pipa_rokok.md",
+      "title": "Pil Ajaib dan Asap Penuh Makna",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.514720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_piramid.md",
+      "title": "Konspirasi Lancip Berwarna Pastel",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.515732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_plat_nomer_kendaraan.md",
+      "title": "Farmakologi Jalan Raya yang Rumit",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.516746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_plot_twist.md",
+      "title": "Pil Penyembuh Segala Kecuali Dompet",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.516746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pohon_sakura.md",
+      "title": "Bunga Mekar di Bilik Laboratorium",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.517759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pojok_terpencil_kota.md",
+      "title": "Farmasi di Ujung Kesadaran",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.517759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_pompa_vakum.md",
+      "title": "Pil Ajaib Penghisap Debu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.518872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_popcorn.md",
+      "title": "Farmakologi Rasa Jagung",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.518872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_powerbank.md",
+      "title": "Energi Saku Berbalut Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.519883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_prasasti.md",
+      "title": "Monumen Masalah Pencernaan Kuno",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.519883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_prosotan.md",
+      "title": "Luncuran Farmasi Paling Licin",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.520895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_proyektor_presentasi.md",
+      "title": "Pikiran Terproyeksi Pak Bambang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.520895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_pulau_terpencil.md",
+      "title": "Farmasi Pantai Pasir Putih",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.521908+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_pusat_oleh-oleh_khas.md",
+      "title": "Pil Kenangan yang Meragukan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.523001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_rak_buku.md",
+      "title": "Resep Revolusioner Rak Buku Reginald",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.523001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_ramalan_bintang.md",
+      "title": "Panduan Perjalanan Antar Zodiak Dalam Sebutir Pil",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.524055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_rapat_rutin.md",
+      "title": "Konferensi Tingkat Tinggi Urusan Farmasi Personal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.524055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_rautan_pensil.md",
+      "title": "Kekacauan Minor di Dispensari Lokal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.525066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Pil Penambah Keberanian dan Keruwetan Formulir Z-9",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.525066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_rice_cooker.md",
+      "title": "Peralatan Dapur Menggapai Pencerahan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.526108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_roda_keberuntungan.md",
+      "title": "Pil Ajaib dan Perputaran Nasib di Pasar Senggol",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.526108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_roller_coaster.md",
+      "title": "Pil Tenang di Lintasan Guncang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.527212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_rolling_pin_kayu.md",
+      "title": "Resep Rahasia Penggilas Adonan Warisan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.528222+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_ruang_guru.md",
+      "title": "Konspirasi Kafein di Sudut Edukasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.528222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_ruang_istirahat.md",
+      "title": "Pil Biru Kebahagiaan Korporat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.529233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_rumah_kaca.md",
+      "title": "Pil Ungu Pemecah Kebosanan Struktural",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.529233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_rumput.md",
+      "title": "Rumput Hijau Efek Samping Biru",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.530243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_sabuk_pengaman.md",
+      "title": "Prosedur Standar Kapsul Keselamatan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.530243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_sabun_cuci_tangan.md",
+      "title": "Pil Bersih Tangan Revolusioner",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.531337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_saham.md",
+      "title": "Pil Penentu Pasar Perseroan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.531337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_salon_kecantikan.md",
+      "title": "Farmasi Estetika Memoles Jiwa Renta",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.532346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_saluran_got.md",
+      "title": "Farmakologi Drainase Perkotaan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.533356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_santan_kelapa.md",
+      "title": "Konspirasi Laktosa Tropis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.533356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_saripati.md",
+      "title": "Ekstrak Esensi Eksentrik Entah Dari Mana",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.534366+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kapsul_obat_scrabble.md",
+      "title": "Pergulatan Leksikal dan Farmasi Rumahan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.534366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_script_otomatis.md",
+      "title": "Kode Biru dan Rima Flamingo",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.535450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_seafood.md",
+      "title": "Farmakologi Krustasea dan Kegelisahan Manusia Biasa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.535450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kapsul Kesejahteraan Atau Sekadar Kertas Tak Berguna",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.536460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_sebatang_bambu.md",
+      "title": "Farmakologi Perhutanan Radikal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.536460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_seledri.md",
+      "title": "Rebusan Krisis Hijau Berlendir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.537471+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_semir_sepatu.md",
+      "title": "Kilau Abadi Kaki Kiri Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.537471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_semprotan_serangga.md",
+      "title": "Kapsul Ajaib Pengusir Nyamuk Sekaligus Jiwa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.538481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kegemparan Logam Paling Membosankan Sedunia",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.539626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_serat_optik.md",
+      "title": "Sambungan Serabut Ajaib Pak Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.539626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_serbet_meja.md",
+      "title": "Saga Kapsul Biru dan Lipatan Takdir",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.540635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_serbuk_gergaji.md",
+      "title": "Solusi Serbuk Kayu Revolusioner",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.540635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_seruling.md",
+      "title": "Nada Sumbang Kapsul Ajaib",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.541665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_servis_online_berbayar.md",
+      "title": "Manual Pengoperasian Hekter Universal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.542675+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_shower_gel.md",
+      "title": "Pil Mandi Pengubah Nasib",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.542675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pengembaraan Farmasi Paling Tidak Penting Sedunia",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.543795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_sinar_matahari.md",
+      "title": "Resep Spektrum Pagi Buta",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.543795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_sisa_makanan.md",
+      "title": "Kode Rahasia dalam Wadah Plastik Bekas",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.544805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_sistem_gacha.md",
+      "title": "Pil Keberuntungan Pak Bambang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.544805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_sistem_operasi_komputer.md",
+      "title": "Pil Biru Kecil Pemrogram Ulang Jiwa",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.545815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_skuter.md",
+      "title": "Resep Skuter Magenta Misterius",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.546824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_slow_cooking.md",
+      "title": "Rebusan Resep Rahasia Dokter Bambang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.546824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_sol_sepatu.md",
+      "title": "Terapi Telapak Kaki Terbaru Barnaby",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.547921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_sop_ayam.md",
+      "title": "Intrik Farmasi Rasa Unggas",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.547921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_sop_buntut.md",
+      "title": "Rebusan Tulang Dengan Aspirasi Farmasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.548931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_spesimen_yang_diawetkan.md",
+      "title": "Dilema Duplikat Cacing Dalam Dosis Harian",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.548931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_spons_cuci_piring.md",
+      "title": "Insiden Pembersihan Internal Tingkat Lanjut",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.549941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Hijau Neon Di Atas Kepala Senin Pagi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.549941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Prosedur Standar Operasional Penjepretan Kertas Nomor Tujuh",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.550951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_stempel.md",
+      "title": "Kepanikan di Tingkat Tiga Belas Setengah",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.550951+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_stiker_anak-anak.md",
+      "title": "Perburuan Partikel Penyembuh dan Seni Perekat Bergambar",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.552061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_stop_kontak_listrik.md",
+      "title": "Insiden Farmasi Elektrikal yang Tidak Perlu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.553072+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_suara_pengumuman.md",
+      "title": "Farmakologi Minoritas Warna dan Kebisingan Mayoritas",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.553072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_sumur_tua.md",
+      "title": "Sumur Ini Berbisik Resep Sambal Terasi",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.553072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_superfood.md",
+      "title": "Hari Ketika Nutrisi Menjadi Agak Terlalu Personal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.554083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_surat_jalan_logistik.md",
+      "title": "Titik Koma di Ujung Lorong Logistik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.555199+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_sushi_sashimi.md",
+      "title": "Pil Pencabut Jiwa Salmon",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.556335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_t-rex.md",
+      "title": "Reptil Raksasa Resep Dokter",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.556335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_taksi.md",
+      "title": "Perjalanan Menuju Kapsul Ketenangan Jiwa Raga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.557342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_tali_jemuran.md",
+      "title": "Protokol Pil Pelangi Pinggir Pagar",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.558350+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_tali_rafia.md",
+      "title": "Panduan Mengikat Nasib dengan Rafia Medis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.559361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_tali_tambang.md",
+      "title": "Solusi Simpul Kehidupan Bapak Pramono",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.559361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum di Gang Buntu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.560472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_taman_bermain.md",
+      "title": "Manual Pengoperasian Ayunan yang Diragukan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.560472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_taman_kota.md",
+      "title": "Kejatuhan Barnaby dan Kelicinan Universal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.561482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_taman_safari.md",
+      "title": "Perburuan Resep di Alam Bebas",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.562497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_tanda_seru.md",
+      "title": "Petualangan Interjektif Sang Penderita Afasia Punctual",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.562497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_tanggal_merah_di_kalender.md",
+      "title": "Prosedur Standar Hari Libur Mendadak",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.563515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_teknik_sampling.md",
+      "title": "Farmasi Kecil Penyebab Sakit Kepala Global Skala Mikro",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.563515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_telenan_(alas_memotong).md",
+      "title": "Ode Untuk Sebuah Alas Potong Berbahaya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.564631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_telepon_umum_jadul.md",
+      "title": "Sambungan Interlokal Pil Merah Jambu",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.565647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_teleskop.md",
+      "title": "Farmasi Antariksa Pinggir Jalan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.565647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_telur_(hasil_unggas_piaraan).md",
+      "title": "Operasi Unggas Super Strategis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:29:45.566658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_tepung_tapioka.md",
+      "title": "Farmasi Takdir Tepung Semesta",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.566658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_tepung_terigu.md",
+      "title": "Perkara Butiran di Dalam Cangkang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.567667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_termometer.md",
+      "title": "Sindrom Termometer Berbisik dan Kapsul Berbintik Jingga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.568678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_termos.md",
+      "title": "Temperatur Tepat Kehidupan Tidak Selalu Hangat",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_termos.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.568678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_terowongan.md",
+      "title": "Proyeksi Vitamin Lewat Pipa Bawah Tanah",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.569680+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kapsul_obat_terumbu_karang.md",
+      "title": "Kapsul Kosong Resepsi Riang",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.570682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_tikar_anyaman.md",
+      "title": "Kegelisahan Kromatik Pak Puttergill",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.571680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_tiket_konser.md",
+      "title": "Resep Kebahagiaan Fana",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.572895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_timbangan_badan.md",
+      "title": "Berat Badan Adalah Konsep Relatif Rupanya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.572895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_tirai_jendela.md",
+      "title": "Farmakologi Gorden Berbintik Polkadot",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.573896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_tisu_toilet.md",
+      "title": "Kehalusan yang Hilang di Lorong Tiga",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.575702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_topi_fedora.md",
+      "title": "Insiden Farmasi Fedora Fantastis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.575702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_topi_timah.md",
+      "title": "Perlindungan Logam Mengkilap Pikiran Jernih",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.575702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_tornado.md",
+      "title": "Resep Rahasia Angin Ribut Lokal",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.576899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_travel_murah.md",
+      "title": "Manual Mengemas Diri Secara Ekonomis",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.590285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_tupai.md",
+      "title": "Farmakologi Halaman Belakang Yang Rumit",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.591300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_tutup_botol.md",
+      "title": "Perang Miniatur di Meja Makan",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.591300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_uang_mainan.md",
+      "title": "Terapi Monopoli Dr Reginald",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.592307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kapsul_obat_ubin_lantai.md",
+      "title": "Insiden Ubin Tujuh Belas Kiri",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.594115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_ukuran_spasi.md",
+      "title": "Tipografi Terapeutik dan Kekacauan Kosong Antar Huruf",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.594115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapsul_obat_ulat_bulu.md",
+      "title": "Problem Farmasi Berbulu Halus",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.596146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_video_VHS.md",
+      "title": "Panduan Visual Pengobatan Biru Elektrik",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.596146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_visual_novel.md",
+      "title": "Keputusan Kapsul Dan Konsekuensi Komikalnya",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.597180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_voucher_belanja.md",
+      "title": "Pil Penyelamat Dompet Sejagad",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.597180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_wajan_penggorengan.md",
+      "title": "Pencerahan Dari Dasar Wajan Gosong",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.598182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_waterpark.md",
+      "title": "Pil Biru Mungil di Wahana Riak Gembira",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.598182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapsul_obat_zat_besi.md",
+      "title": "Logam Memanggil Jiwaku",
+      "path": "gemini/benda/024 Kapsul Obat/kapsul_obat_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:45.612075+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 431,
+  "readingTimeMinutes": 2198,
+  "totalFileCount": 431,
+  "totalReadingTimeMinutes": 2198,
+  "lastUpdated": "2025-05-09T03:31:21.567293+00:00"
+}

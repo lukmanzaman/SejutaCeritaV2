@@ -1,0 +1,3085 @@
+{
+  "name": "169 Panel Kontrol",
+  "path": "gemini/benda/169 Panel Kontrol",
+  "files": [
+    {
+      "name": "panel_kontrol_CSS_di_html.md",
+      "title": "Kode Merah Tombol Biru",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.814342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_DLC_(Downloadable_Content).md",
+      "title": "Warisan Paman Yang Agak Rewel",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.815342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_GPU_terbaru.md",
+      "title": "Mesin Pengatur Nasib Burung Dara Kota",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.816343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_Highlighter_warna-warni.md",
+      "title": "Mesin Pengatur Hal-Hal Sepele yang Sebenarnya Tidak Sepele",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.816343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_Mesin_Babbage.md",
+      "title": "Roda Gerigi Penentu Suhu Teh",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.817343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_TV_hitam_putih.md",
+      "title": "Keajaiban Kotak Hitam Putih Bermata Tombol",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.817343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_abakus_sempoa.md",
+      "title": "Kronik Kacau Balau Manik Perhitungan Nasional",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.817343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_abominable_snowman.md",
+      "title": "Manual Pengoperasian Bulu Beku",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.818473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_acara_17_agustusan.md",
+      "title": "Balada Tombol Merah Panjat Pinang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.818473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_acara_sains_populer_di_tv.md",
+      "title": "Mesin Keajaiban Studio Empat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.819480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_acara_tv_jadul.md",
+      "title": "Kontrol Jauh Kehidupan Lampau",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.819480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_adonan_semen.md",
+      "title": "Konsol Kohesi Konkrit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.820482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_agenda_kerja.md",
+      "title": "Hari Ketika Tombol Mengambil Alih",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.820482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_air_kelapa.md",
+      "title": "Konsol Kelapa Kosmik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.821500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_air_putih.md",
+      "title": "Tombol Terakhir Sebelum Haus",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.821500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_alat_dapur.md",
+      "title": "Operasi Penggorengan Telur Tingkat Lanjut",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.822505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_alat_kantor.md",
+      "title": "Misteri Panel Kontrol dan Pemberontakan Stapler Magenta",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.822505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_alat_medis.md",
+      "title": "Panel yang Kehilangan Arah Hidup",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.823512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_alat_olahraga.md",
+      "title": "Perkara Pedal Dan Panel Pelik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.823512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_alat_pel.md",
+      "title": "Tombol Merah dan Genangan Misterius",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.823512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_alat_pembuka_botol.md",
+      "title": "Misteri Tombol Pembuka Soda Jahe",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.824519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_alat_pembuka_kaleng.md",
+      "title": "Tombol Tuna Tak Terduga",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.824519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_alat_sekolah.md",
+      "title": "Mesin Pengatur Nasib Alat Tulis",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.825523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_aliran_minimalis.md",
+      "title": "Esensi Tombol Tunggal Saja",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.825523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_amuba.md",
+      "title": "Konsol Kehidupan Satu Sel yang Rumit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.826528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_anak_magang.md",
+      "title": "Manual Operasional Mesin Anti-Senin",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.826528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_angin_sepoi-sepoi.md",
+      "title": "Biro Cuaca Sentral Cabang Embun Pagi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.827533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_angka_keberuntungan.md",
+      "title": "Manual Pengoperasian Nasib Pribadi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.827533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_animatronik.md",
+      "title": "Misteri Kenop yang Terlalu Antusias",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.828534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_antrian_panjang.md",
+      "title": "Nasib di Ujung Jari Telunjuk yang Lelah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.828534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_api_unggun.md",
+      "title": "Perihal Kenop Putar dan Api yang Terlalu Bersemangat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.829533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_apokalips_zombie.md",
+      "title": "Nasib Dunia Tergantung Pada Saklar Lampu Dapur",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.830533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_aromaterapi.md",
+      "title": "Regulator Keharuman Emosional 9000",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.830533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_asap_tebal.md",
+      "title": "Panduan Praktis Mengatasi Kepulan Ungu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.831534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_asinan_acar.md",
+      "title": "Konspirasi Kubis dan Kenop Keberuntungan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.831534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_aspirin.md",
+      "title": "Manual Pengoperasian Migrain Universal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.832535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_atap_genteng.md",
+      "title": "Manual Perbaikan Atap Dengan Tombol Yang Salah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.833534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_babi_hutan.md",
+      "title": "Agenda Rahasia Kelenjar Timus",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.834535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_baca_pidato.md",
+      "title": "Kepunahan Tombol Atau Hanya Hari Selasa Biasa",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.834535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bahasa_buatan.md",
+      "title": "Tombol Takdir Rasa Keju Ekstra",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.834535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bahasa_hewan.md",
+      "title": "Tombol Mauve dan Misteri Binatang Berbisik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.835535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bahasa_non-verbal.md",
+      "title": "Otomatisasi Kedipan Mata",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.835535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_baju_selam.md",
+      "title": "Prosedur Operasional Standar Untuk Genangan Air",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.836535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_baking_soda.md",
+      "title": "Operasi Soda Kue Skala Apartemen",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.836535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_balai_kota.md",
+      "title": "Departemen Pengatur Suasana Hati Kota",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.837535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_balapan_karung.md",
+      "title": "Algoritma Lompatan Goni Optimal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.838536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_balon_udara_mainan.md",
+      "title": "Perihal Panel yang Rumit dan Balon yang Penting",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.838536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bambu.md",
+      "title": "Misteri Panel Pengatur Tunas Semesta",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.839536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_banana_split.md",
+      "title": "Operasi Pencuci Mulut Tingkat Lanjut",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.839536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bangku_sekolah.md",
+      "title": "Frekuensi Keberuntungan di Ruang Sebelas IPA Dua",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.840536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_bantal_leher.md",
+      "title": "Manual Operasi Bantal Yang Rumit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.840536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_barang_KW_imitasi.md",
+      "title": "Kendali Iklim Kompleks Yang Agak Murahan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.840536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_barang_dari_kayu.md",
+      "title": "Manual Operasi Kenari Kiamat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.841536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_barang_sekali_pakai.md",
+      "title": "Kendali Sekali Pakai Yang Agak Meragukan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.842536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_baterai.md",
+      "title": "Apartemen Tombol Baterai Kekacauan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.842536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_batu_karang.md",
+      "title": "Operasi Terumbu Canggih",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.842536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_batu_sungai.md",
+      "title": "Panel Pengatur Nasib Kerikil",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.843537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_bayam.md",
+      "title": "Papan Kendali Hari Kiamat Sayuran Hijau",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.844537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_belajar_sistem_flashcard.md",
+      "title": "Panel Itu Tampaknya Agak Sensitif Hari Ini",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.844537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bengkel_servis_perbaikan.md",
+      "title": "Panel Pengatur Nasib (Versi Beta)",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.845537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_benih.md",
+      "title": "Konduktor Klorofil Kebingungan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.845537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_berburu.md",
+      "title": "Konser Tombol Pemburu Sepi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.846536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_beton.md",
+      "title": "Monumen Kegagalan Infrastruktur Miniatur",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.846536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bilangan_tak_berhingga.md",
+      "title": "Kotak Kendali Kekacauan Kosmik Rumah Tangga",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.847539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_bintang_laut.md",
+      "title": "Tombol Merah dan Secangkir Kafein Sempurna",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.847539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bis_kota.md",
+      "title": "Mesin Pengatur Nasib Rute Tiga Belas",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.848537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_blender_dapur.md",
+      "title": "Manual Blender dan Kerumitan Universal yang Tak Perlu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.848537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_bola_kristal.md",
+      "title": "Manual Pengoperasian Masa Depan Edisi Saku",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.849538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bonsai.md",
+      "title": "Manifesto Miniatur Mekanis",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.849538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_botol_susu_bayi.md",
+      "title": "Perangkat Pengatur Perasaan dan Tragedi Susu Pagi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.850537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_branding_produk.md",
+      "title": "Serenitea dan Seni Kebingungan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.850537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_brownies_coklat.md",
+      "title": "Misteri Manis di Meja Kerja Nomor Tujuh",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.851538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_buah_apukat.md",
+      "title": "Operasi Alpukat Tujuh Ge",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.851538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bubur_(konteks__makanan).md",
+      "title": "Sarapan Pagi di Ambang Kegilaan Termodinamika",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.852538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_buket_bunga.md",
+      "title": "Bunga Pencipta Masalah Berlisensi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.852538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_buku_bergambar.md",
+      "title": "Manual Operasional Semesta yang Agak Kekanak-kanakan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.853764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_buku_mewarnai.md",
+      "title": "Operasi Palet Semesta Raya",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.853764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_buku_pelajaran_bahasa_inggris.md",
+      "title": "Instruksi Pengoperasian Nasib yang Agak Rumit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.854762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_buku_tahunan.md",
+      "title": "Riwayat Sentimental Mesin Waktu Lokal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.854762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_buku_teka-teki_silang.md",
+      "title": "Operasi Teka-Teki Silang Omega",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.855763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bumper_cars.md",
+      "title": "Papan Kendali Nasib Roda Karet",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.855763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bunga_bangkai.md",
+      "title": "Fasilitas Flora Fungsionalitas Fana",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.856763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_bunga_matahari.md",
+      "title": "Regulasi Kelopak dan Kepanikan Sinar Pagi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.856763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_bungkus_dari_daun_pisang.md",
+      "title": "Operasi Bongkar Muat Aroma Semur Jengkol",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.857764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_burung_dodo.md",
+      "title": "Tombol Itu Mungkin Bukan Untuk Burung Gemuk Itu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.857764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_cacing_tanah.md",
+      "title": "Manifesto Cacing Kosmik Kevin",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.858763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_cahaya_bulan.md",
+      "title": "Kontrol Cahaya Rembulan Bukan Urusan Sepele",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.859764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_capybara.md",
+      "title": "Mamalia Paling Tenang dan Tombol Kiamat Lokal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.859764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_cara_baru_pengawetan_makanan.md",
+      "title": "Kotak Ajaib Penghenti Basi Sekaligus Pengelana Masa",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.859764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_cat_air.md",
+      "title": "Pengatur Nuansa Pagi Hari",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.860765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_caviar.md",
+      "title": "Kebingungan Tombol Telur Ikan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.861765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_cawan_mangkok.md",
+      "title": "Porselen Pengatur Semesta Dapur",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.861765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_cengkeh.md",
+      "title": "Anomali Aromatik Panel Nomor Tujuh",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.862766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_centaur.md",
+      "title": "Manual Pengoperasian Makhluk Setengah Beres",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.862766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_cerita_versi_revisionis.md",
+      "title": "Panel Pengubah Fakta Kemarin",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.863765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_challenge_yg_viral.md",
+      "title": "Unit Pengendali Kegemparan Sendok Nasional",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.863765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_cheat_game.md",
+      "title": "Manual Kehidupan Versi Hemat Energi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.864767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_cosplay.md",
+      "title": "Konvensi Kenop Keacakan Kolosal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.865765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_cryptozoology.md",
+      "title": "Mesin Pengatur Kenyataan Atau Sekadar Lift Rewel",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.865765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_dadu.md",
+      "title": "Misteri Ruang Kendali Nasib Acak",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.866767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_daerah_kutub.md",
+      "title": "Misteri Termostat Warna Ungu Beludru",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.866767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Mesin Penyesuai Fakta Biskuit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.867766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Perihal Kenop yang Meragukan dan Komposisi yang Membingungkan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.867766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_dasar_palung_mariana.md",
+      "title": "Tombol Yang Sebaiknya Tidak Ditekan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.869256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_daun_kering.md",
+      "title": "Manual Pengoperasian Rontok Secara Kebetulan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.869256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_deja_vu.md",
+      "title": "Tombol Yang Seharusnya Tidak Dipencet",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.870259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_dendeng.md",
+      "title": "Misteri Daging Kering Pengatur Semesta",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.870259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_di_atas_meja_makan.md",
+      "title": "Perangkat Sarapan yang Sedikit Terlalu Canggih",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.871260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_diet_keto.md",
+      "title": "Operandi Oksidasi Optimal Otak Ons",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.871260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_diet_paleo.md",
+      "title": "Kenop Kendali Kehidupan Purba Modern",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.872261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_dispenser.md",
+      "title": "Mesin Penjual Nasib Otomatis",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.872261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_dodecahedron.md",
+      "title": "Teka Teki Geometris Pengatur Lalu Lintas Udara Kota Pinggiran",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.873260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_dramatic_entrance.md",
+      "title": "Jangan Sentuh Tombol Merah Atau Atasanmu Jatuh Dari Langit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.873260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_dramatic_exit.md",
+      "title": "Prosedur Evakuasi Opsi B Saja",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.874260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_dungeon_gelap.md",
+      "title": "Kontrol Jarak Jauh Nasib Kaus Kaki",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.875261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_durian.md",
+      "title": "Panel Pengendali Aroma Takdir",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.875261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Pemanas Ruangan Yang Agak Serampangan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.876261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_efek_placebo.md",
+      "title": "Mesin Pengatur Suasana Hati Buatan Sendiri",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.877260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_ekspresi_wajah.md",
+      "title": "Mesin Pengatur Mimik Wajah Universal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.877260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_emas_sepuhan.md",
+      "title": "Kilauan Fana Pengatur Suhu Ruangan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.878263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_emoji_dan_atau_emoticon.md",
+      "title": "Insiden Kecil Berwajah Kuning Bulat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.879261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_ending_alternatif.md",
+      "title": "Nasib Di Ujung Jari Atau Mungkin Hanya Noda Kopi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.880261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_es_campur.md",
+      "title": "Esensi Dingin Tombol Merah Panik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.880261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_flash_disk.md",
+      "title": "Mesin Pengatur Nasib Colokan Rusak",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.881262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_font_pairing.md",
+      "title": "Departemen Tipografi Darurat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.881262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_food_court.md",
+      "title": "Kudapan Kosmik dan Konsol Kendali Kacau",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.882262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_foto_orang_penting_di_dinding.md",
+      "title": "Departemen Pengaturan Ulang Sendok Garpu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.883262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_fotokopi.md",
+      "title": "Balada Mesin Pengganda dan Panel yang Terlalu Antusias",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.883262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_gado-gado.md",
+      "title": "Mesin Pengatur Nasib Kacang Raya",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.884263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_game_bajakan.md",
+      "title": "Perihal Tombol Merah dan Perangkat Lunak Curian",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.884263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_game_open_world.md",
+      "title": "Kendali Kekacauan Kompleks Perumahan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.885262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_ganggang.md",
+      "title": "Operasi Pembersihan Sub-Akuatik Tanpa Air",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.885262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_gantungan_baju.md",
+      "title": "Lemari Pintar Butuh Gantungan Cerdas",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.886262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_garansi.md",
+      "title": "Perangkat Pengatur Nasib Seisi Kompleks",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.886262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_gaya_dramatis.md",
+      "title": "Operasi Kopi Pagi Hari",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.887263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_gayung_air.md",
+      "title": "Apartemen Harmoni Vertikal Membutuhkan Kalibrasi Ulang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.887263+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_genangan.md",
+      "title": "Manual Pengoperasian Kelembaban Perkotaan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.888264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_gorong-gorong_kota.md",
+      "title": "Simfoni Selokan Sektor Tujuh",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.889264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_grafika_komputer.md",
+      "title": "Mesin Imaji Personal Pak Broto",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.889264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_green_energy.md",
+      "title": "Petualangan Panel Penyelamat Dunia yang Malah Bikin Repot",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.890264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_gula_pasir.md",
+      "title": "Mesin Manis Pengatur Nasib",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.890264+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_gulai_kambing.md",
+      "title": "Nasib Semangkuk Gulai Ditentukan Tombol Merah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.891263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_gurita.md",
+      "title": "Tentakel yang Mengerti Tombol Merah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.891263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_hadiah_promo.md",
+      "title": "Operasi Penyelamatan Moral Via Termostat Rusak",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.892265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_halloween.md",
+      "title": "Panel Pengatur Kengerian Kota",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.892265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_handuk_mandi.md",
+      "title": "Panel Pengatur Nasib Seekor Pengerat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.893264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_happily_ever_after.md",
+      "title": "Manual Operasi Kebahagiaan Pribadi Edisi Revisi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.893264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_hiasan_dinding.md",
+      "title": "Dekorasi Dinding yang Sedikit Terlalu Interaktif",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.894264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_hidroponik.md",
+      "title": "Panel Penentu Nasib Selada",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.894264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_higienitas.md",
+      "title": "Opera Sabun Panel Pembersih Universal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.895264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_hitungan_1+1=2.md",
+      "title": "Kalkulasi Kacau di Kantor Kelurahan Kekusutan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.896266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_hompimpa.md",
+      "title": "Algoritma Nasib atau Sekadar Iseng",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.896266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_idle_game.md",
+      "title": "Mesin Peningkat Angka Tanpa Alasan Jelas",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.897265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_igloo.md",
+      "title": "Eskimo Gadungan Ibukota",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.898267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_ikan_bandeng.md",
+      "title": "Mesin Pengatur Aroma Lautan Darat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.898267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_ikan_kepala.md",
+      "title": "Operasi Sirip Dingin",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.899265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_ikan_sidat.md",
+      "title": "Manual Pengoperasian Belut Elektromagnetik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.899265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_ilalang_(alang-alang).md",
+      "title": "Misteri Padang Rumput Berdengung",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.900265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_interpretive_dance.md",
+      "title": "Gerakan Tak Terduga di Omega Tujuh",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.900265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Entitas Pengelola Eksistensi Enteng",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.901588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jadwal_mendadak.md",
+      "title": "Senin Pagi di Departemen Pengaturan Ulang Realitas Sementara",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.901588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jagung.md",
+      "title": "Kontrol Renyah Takdir Agrikultur",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.902589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jajanan_pasar.md",
+      "title": "Konfigurasi Klepon yang Kurang Tepat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.902589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jaket.md",
+      "title": "Misteri Tombol Lift yang Agak Sensitif",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.903589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jaket_hujan.md",
+      "title": "Dilema Kontrol Cuaca Pribadi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.903589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_jam_pasir.md",
+      "title": "Mesin Waktu Departemen Roti Panggang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.904588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jam_saku.md",
+      "title": "Mesin Pengatur Nasib Kantor Atau Sekadar Pengatur Suhu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.904588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jamu_tradisional.md",
+      "title": "Jamu Siber Punika Langka Sedaya",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.905590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jamur.md",
+      "title": "Manual Darurat untuk Mesin Pengatur Segalanya dan Jamur Ungu Berbulu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.906590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_jamur_truffle.md",
+      "title": "Masalah Pelik di Bilik Pengatur Umbi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.906590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jaring_laba-laba.md",
+      "title": "Tombol Merah Besar dan Dilema Delapan Kaki",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.907590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jaring_nelayan.md",
+      "title": "Operasi Jaring Kusut di Lautan Absurd",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.907590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jaringan_server.md",
+      "title": "Anomali Tombol Teh Manis",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.908590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jebakan_perangkap.md",
+      "title": "Manual Operasional Perangkap yang Terlalu Bersemangat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.908590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jembatan_gantung.md",
+      "title": "Kontroler Goyang dan Misteri Tombol Merah Muda",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.909590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jepit_rambut.md",
+      "title": "Malapetaka Jepitan Sirkuit Minor",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.909590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jepitan_baju.md",
+      "title": "Perihal Panel Pengatur Cuaca dan Penjepit Pakaian yang Hilang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.910590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_jimat_keberuntungan.md",
+      "title": "Prosedur Operasional Standar Ketidakberuntungan Minor",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.911591+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_jump_scare.md",
+      "title": "Tombol Merah Penghilang Kantuk",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.911591+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kafein.md",
+      "title": "Mesin Kiamat Kopi Pagi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.912592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kain_lap.md",
+      "title": "Misteri Lumut di Tombol Reset Semesta",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.912592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kain_sutra.md",
+      "title": "Mesin Roti Panggang Sutra Maha Penting",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.913592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kaktus.md",
+      "title": "Operasi Kaktus Penyelamat Peradaban (Skala Kelurahan)",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.914591+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kaldu.md",
+      "title": "Rahasia Sup Nenek Yang Terlalu Canggih",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.914591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kalender_meja.md",
+      "title": "Operasi Tombol Kamis Kelabu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.915592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kalkun.md",
+      "title": "Misteri Unggas Berdisco di Kompleks Agrotekno",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.915592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kamera_film.md",
+      "title": "Mesin Pengatur Nasib Karyawan Teladan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.916591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kamera_pinhole.md",
+      "title": "Kegagalan Sistemik Perekam Debu Profesional",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.917593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kamera_polaroid.md",
+      "title": "Termostat Takdir dan Lensa Instan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.917593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kaos_sablon.md",
+      "title": "Operandi Absurditas Tombol Merah Muda",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.918592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kapak_batu.md",
+      "title": "Manual Darurat Pengoperasian Zaman Batu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.918592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kapsul_obat.md",
+      "title": "Mesin Sakit Kepala Universal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.919593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kapur.md",
+      "title": "Operasi Kancing Kapur Barus",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.919593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kapur_barus_(camphor).md",
+      "title": "Manual Pengoperasian Aroma Sintetis",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.920592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_karaoke.md",
+      "title": "Mesin Nada Sumbang Dunia Lain",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.920592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_karat_logam.md",
+      "title": "Nasib Tombol Oranye yang Merana",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.921593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_karet_gelang.md",
+      "title": "Keajaiban Elastis Penguasa Atmosfer",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.921593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kari_ayam.md",
+      "title": "Kegemparan Tombol Santan Tak Terduga",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.922593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_karnaval.md",
+      "title": "Roda Gila Nasib dan Tombol Salah Pencet",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.923594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kartu_koleksi.md",
+      "title": "Anomali Panel Pengatur Kelembaban",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.923594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kartu_kredit.md",
+      "title": "Mesin Pengatur Nasib Berbasis Cicilan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.924594+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "panel_kontrol_kartu_remi.md",
+      "title": "Mesin Pengatur Nasib Meja Bundar",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.924594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_karung_goni.md",
+      "title": "Departemen Urusan Perkumbulan Unggas Urban",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.925594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kata-kata_motivasi.md",
+      "title": "Manual Pengoperasian Optimisme Mesin",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.925594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kayu_bakar.md",
+      "title": "Perang Dingin Melawan Termostat Pribadi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.926595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_keamanan_siber.md",
+      "title": "Insiden Pencet Tombol Rasa Panik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.926595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kecap_manis.md",
+      "title": "Regulator Kelezatan Nasional",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.927595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kedelai.md",
+      "title": "Tombol Itu Agak Lengket Rasanya",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.927595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kelinci.md",
+      "title": "Kelinci Yang Berbaris Rapi Sore Itu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.928854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kembang_api.md",
+      "title": "Konsol Pesta Cahaya Anti Klimaks",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.928854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kemenyan.md",
+      "title": "Mesin Kopi Aroma Surga Ketujuh",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.929854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kenaikan_gaji.md",
+      "title": "Mesin Penaik Gaji Beige",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.929854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kepadatan_penduduk.md",
+      "title": "Tombol Merah Besar di Ruang Tamu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.930856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kepunahan_dinosaurus.md",
+      "title": "Konsol Kuno Penyebab Kesunyian Reptilia",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.931854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_keramba_ikan.md",
+      "title": "Insiden Tombol Turbulensi Teri",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.931854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_keramik_antik.md",
+      "title": "Ketika Tekno Bertemu Tembikar",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.932855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_keran_air.md",
+      "title": "Hidrodinamika Rumah Tangga yang Sedikit Basah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.932855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kerang_mutiara.md",
+      "title": "Perihal Kerang Raksasa dan Manual Pengoperasian yang Hilang Akal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.933855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kerja_part_time.md",
+      "title": "Manual Kerja Sambilan Ruang Kontrol",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.933855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kertas_kado.md",
+      "title": "Instruksi Manual Untuk Kekacauan Terbungkus Rapi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.934855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_keyboard_komputer.md",
+      "title": "Misteri Tombol Pembuat Busa Susu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.934855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kloning_makhluk.md",
+      "title": "Tombol Replikasi Spesies Tak Diundang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.935855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_klub_debat.md",
+      "title": "Perdebatan Terakhir Tentang Tombol Ungu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.935855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kolam_hias.md",
+      "title": "Perangkat Zen dan Dilema Koi Digital",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.936857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kolam_renang.md",
+      "title": "Insiden Kecil Pengatur Biru Cair",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.936857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kolong_tempat_tidur.md",
+      "title": "Misteri Tombol Merah Di Bawah Ranjang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.937855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kompor.md",
+      "title": "Ketika Panel Bertemu Panci",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.937855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_koper.md",
+      "title": "Benda Itu Tak Seharusnya Berkedip",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.938857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kota_pintar_(smart_city).md",
+      "title": "Manual Pengoperasian Kota Atau Mungkin Tidak",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.938857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kotak_kardus.md",
+      "title": "Nasib Terkendali Kotak Bekas",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.939856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kotak_pensil.md",
+      "title": "Operasi Pensil Tujuh Warna",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.940856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kristal_salju.md",
+      "title": "Panduan Singkat Menghadapi Cuaca Ekstrem Buatan Sendiri",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.940856+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kuburan_kapal.md",
+      "title": "Anomali Papan Kendali Berkarat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.941857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kubus_rubik.md",
+      "title": "Manual Pengoperasian Takdir Pribadi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.942858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kuda_nil.md",
+      "title": "Manual Operasi Mamalia Berat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.942858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kue_macaron.md",
+      "title": "Panel Pengatur Rasa Rindu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.943858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kue_mochi.md",
+      "title": "Kegagalan Sistem Rasa Manis",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.943858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kunci_inggris.md",
+      "title": "Prosedur Operasional Standar Perbengkelan Kafein",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.944857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_kupon_diskon.md",
+      "title": "Petualangan Termostatik Budi Prakoso",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.944857+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_kupu-kupu.md",
+      "title": "Manual Pengoperasian Lepidoptera Elektromagnetik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.945992+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_kursi_beroda.md",
+      "title": "Simfoni Senggolan Saklar dan Sindrom Kursi Superior",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.945992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_kursi_goyang.md",
+      "title": "Perihal Keseimbangan Dinamis Perabotan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.946991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_label_harga.md",
+      "title": "Mesin Diskon Kosmik Pak Suroto",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.946991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_labirin.md",
+      "title": "Tekan Saja Siapa Tahu Beruntung",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.947992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_lagu_anak-anak.md",
+      "title": "Manual Pengoperasian Kekacauan Ritmis",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.948992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_lagu_jadul.md",
+      "title": "Konsol Keroncong Kosmik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.948992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_lagu_pengantar_tidur.md",
+      "title": "Nada Sumbang Dinding Sebelah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.949991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_lampion.md",
+      "title": "Manual Pengendalian Cahaya yang Terlupakan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.949991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_lampu_petromax.md",
+      "title": "Perihal Perangkat Pengatur Suasana dan Sumber Cahaya Kuno",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.950992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_lampu_sorot.md",
+      "title": "Pencahayaan Maksimal Kegentingan Minimal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.950992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_lampu_tidur.md",
+      "title": "Manual Tidur Malam Hari Selasa",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.951993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_layang-layang.md",
+      "title": "Manual Pengoperasian Angin Selatan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.951993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_lemak_nabati.md",
+      "title": "Manifesto Margarin Meluncur",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.952993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_lemari_laci.md",
+      "title": "Perkara Tombol yang Seharusnya Tidak Ditekan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.952993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_lilin_ulang_tahun.md",
+      "title": "Konsol Pengatur Nasib Warung Lumayan Enak",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.953993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_loket.md",
+      "title": "Misteri Panel Pengatur Nasib Antrean",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.953993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_mahkota.md",
+      "title": "Mesin Pengatur Segalanya Kecuali Akal Sehat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.954993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_mahluk_mitologi.md",
+      "title": "Tombol Merah Besar dan Masalah Skala Mitos",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.954993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_main_hujan.md",
+      "title": "Manual Pengendalian Cuaca Kompleks Harmoni",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.955993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_makanan_impor.md",
+      "title": "Apartemen Antah Berantah dan Panel Pengatur Nasib Perut",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.956994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_makanan_manis.md",
+      "title": "Operasi Tombol Pemanis Semesta",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.956994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_makanan_mentah.md",
+      "title": "Jari Lengket dan Sirkuit Semi-Sadarkan Diri",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.957994+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_manisan.md",
+      "title": "Algoritma Gula Getah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.957994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_map_folder.md",
+      "title": "Insiden Pelik Pemantik Bohlam Lorong",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.958995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_marmer.md",
+      "title": "Mandi Uap dan Misteri Kelereng Pengatur Semesta",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.958995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_masker_wajah.md",
+      "title": "Operasi Wajah Zamrud",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.959994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_maskot_hewan.md",
+      "title": "Hari Pertama Kevin Mengantuk",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.960995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_mata_kucing.md",
+      "title": "Panel Pengatur Nasib Puding",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.960995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_medali.md",
+      "title": "Mesin Fotokopi Pencetak Resep Kue",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.960995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_medusa.md",
+      "title": "Jangan Menatap Panel Terlalu Lama",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.961995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_meja_bundar_ksatria.md",
+      "title": "Kegagalan Tombol Takdir Ksatria",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.961995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_meme_lucu.md",
+      "title": "Panel Pengatur Nasib Jalanan Berlubang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.962995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_menanam_padi.md",
+      "title": "Operasi Padi Level Kontinental",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.962995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_mengukus_(steaming).md",
+      "title": "Misteri Tombol Uap Berlebih",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.963995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_mentega.md",
+      "title": "Konsistensi Mentega dan Kenop Takdir",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.964995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_mercusuar.md",
+      "title": "Operasi Mercusuar Tingkat Lanjut Yang Tidak Diminta Siapapun",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.964995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_meriam.md",
+      "title": "Senjata Pusaka Desa Atau Sekadar Pengeras Suara Kucing",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.965997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_mesin_diesel.md",
+      "title": "Mesin Penghasil Kebisingan Paling Ikonik di Kelurahan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.965997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_mesin_tik.md",
+      "title": "Mesin Ketik Pengatur Nasib Ruang Kendali",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.966996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_mesin_uap.md",
+      "title": "Mesin Impian Penguap Teh Pagi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.966996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_metode_modern_pesugihan_instan.md",
+      "title": "Kotak Pandora Berbasis Mikroprosesor",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.967997+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_mikrotransaksi.md",
+      "title": "Rumah Pintar Tagihan Pintar",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.967997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_minotaur.md",
+      "title": "Kepanikan Banteng di Pusat Data",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.968996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_minuman_kaleng.md",
+      "title": "Manual Pengoperasian Kepuasan Karbonasi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.969996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_minyak_goreng.md",
+      "title": "Mesin Penggoreng Semesta Skala Kecil",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.969996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_mixer_kue.md",
+      "title": "Operasi Adonan Skala Kecamatan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.970997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_monopoli.md",
+      "title": "Kendali Iklim Ruangan Rapat Nomor Tujuh",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.970997+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_monumen.md",
+      "title": "Monumen Pengatur Jadwal Makan Siang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.971998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_museum.md",
+      "title": "Museum Kegaduhan Tombol Merah Muda",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.971998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Manual Pengoperasian Kadal Bersayap",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.972997+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_nail_art.md",
+      "title": "Protokol Kuku Merah Jambu Darurat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.973998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_neanderthal.md",
+      "title": "Panduan Singkat Mengoperasikan Leluhur Anda",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.974999+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_night_market.md",
+      "title": "Mesin Pengatur Nasib Kios Kelontong",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.974999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_nitrogen_cair.md",
+      "title": "Riwayat Kenop Pendingin Ruangan Nasional",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.975998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_nonton_maraton_(binge_watching).md",
+      "title": "Kendali Kusut dan Maraton Mata Merah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.975998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_oksigen.md",
+      "title": "Ruang Bernapas Pak Bambang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.976999+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_oli_mesin.md",
+      "title": "Mesin Batuk Kancing Berdendang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.976999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_oven_(utk_makanan).md",
+      "title": "Alat Pemanggang Roti Berambisi Besar",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.977998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_pabrik.md",
+      "title": "Kegemparan Di Departemen Jeda",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.977998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_panci_presto.md",
+      "title": "Operasi Penjinakan Dapur Tingkat Lanjut",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.977998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pandangan_alternatif.md",
+      "title": "Konsol Pengubah Perspektif Pribadi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.979412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_paradoks.md",
+      "title": "Panel Pengatur Ketidakpastian Rumah Tangga",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.979412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_partikel_subatomik.md",
+      "title": "Alat Itu Seharusnya Hanya Mengatur Kelembaban Udara",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.980416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_pasar_malam.md",
+      "title": "Tuas Kendali Nasib Pasar Senggol",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.980416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_payung.md",
+      "title": "Panel Pengatur Cuaca Pribadi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.981416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pejabat_penting.md",
+      "title": "Mesin Pengatur Nasib Bangsa Atau Sekadar Pemanas Kopi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.982417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pelapisan_krom.md",
+      "title": "Kilau Tombol Penghancur Produktivitas",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.982417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_pelet_makanan_ternak.md",
+      "title": "Manual Pemrograman Ayam Kampung",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.983417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pemotong_kuku.md",
+      "title": "Alat Kendali Kuku Hari Kiamat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.983417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_penanda_buku.md",
+      "title": "Operasi Logam Pembatas Halaman",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.984416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_penghapus_karet.md",
+      "title": "Perihal Benda Kenyal dan Tombol Misterius",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.984416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_penghapus_papan_tulis.md",
+      "title": "Insiden Tombol Ketiga Dari Kiri",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.985417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_penjilidan.md",
+      "title": "Regulasi Spiral Kehidupan Pak Dibyo",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.985417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_penumbuh_rambut.md",
+      "title": "Kontrol Kusut Kepala Plontos",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.986417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_penyeberangan_jalan.md",
+      "title": "Tombol Takdir Pejalan Kaki",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.986417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pepaya.md",
+      "title": "Operasi Buah Surga Tingkat Lanjut",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.987419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_pergerakan_saham.md",
+      "title": "Mesin Pengatur Nasib Finansial Atau Sekadar Pengatur Suhu Ruangan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.987419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_perhiasan_imitasi.md",
+      "title": "Pengatur Nasib Berkilau Palsu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.988417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_permainan_bekel.md",
+      "title": "Manual Pengoperasian Takdir Lokal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.988417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_permainan_roguelike.md",
+      "title": "Prosedur Operasional Standar Untuk Kiamat Skala Kecil",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.989419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_permainan_tebak_kata.md",
+      "title": "Teka-Teki Tombol Selasa",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.992417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_perpustakaan.md",
+      "title": "Hari Ketika Alfabet Hampir Memberontak",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.993418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_persediaan.md",
+      "title": "Gudang Berbisik Tombol Berkelip",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.994419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_piala_kemenangan.md",
+      "title": "Alat Pengatur Kemenangan Yang Meragukan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.994419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Mesin Pengatur Takdir Kota Lembah Keliru",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:53.995418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pintu_keluar.md",
+      "title": "Operasi Tombol Malfungsi Total",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.995418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pipa_pvc.md",
+      "title": "Misteri Getaran Pipa Pembawa Petaka",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.996420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_pipa_rokok.md",
+      "title": "Panel Panik Pipa Pak Pringgle",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.996420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_piramid.md",
+      "title": "Teka-Teki Tombol Merah Muda Piramida Tumpang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.997421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_plat_nomer_kendaraan.md",
+      "title": "Mesin Identifikasi Roda Empat Kota Kita",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.997421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pohon_sakura.md",
+      "title": "Mekanisme Kelopak Merah Jambu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.998420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_pojok_terpencil_kota.md",
+      "title": "Regulator Fauna Urban Minoritas Gang Senggol",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.998420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pompa_vakum.md",
+      "title": "Manual Pengoperasian Jiwa Mesin",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.999420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_popcorn.md",
+      "title": "Operasi Jagung Kuning di Ruang Rapat Magnolia",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:53.999420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_powerbank.md",
+      "title": "Operandi Nada Sumbang Perkotaan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.000420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_printer_dot_matrix.md",
+      "title": "Simfoni Tombol Tak Bertuan dan Kertas Berlubang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.000420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_proposal_bisnis.md",
+      "title": "Tombol Yang Mengatur Segalanya Kecuali Dirinya Sendiri",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.001421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_prosotan.md",
+      "title": "Tombol Merah Besar dan Konsekuensi Licinnya",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.002421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_proyektor_presentasi.md",
+      "title": "Hari Dimana Proyektor Menginvasi Langit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.002421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pulau_terpencil.md",
+      "title": "Manual Operasional Pulau Gagal Produksi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.003421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_pusat_oleh-oleh_khas.md",
+      "title": "Mesin Pengatur Keseimbangan Kosmis Lokal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.003421+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_raja_midas.md",
+      "title": "Sentuhan Emas Butuh Manual",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.004420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_rak_buku.md",
+      "title": "Prosedur Operasi Standar Kekacauan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.004420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_ramalan_bintang.md",
+      "title": "Konstelasi Kenop dan Kopi Kadaluarsa",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.005423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_rapat_rutin.md",
+      "title": "Rapat Komite Pengarah Tuas yang Mungkin Berguna",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.005423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_rautan_pensil.md",
+      "title": "Perangkat Penentu Ketajaman Grafit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.006421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Manual Pengoperasian Fauna Fantastis Edisi Pemula",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.007421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_rice_cooker.md",
+      "title": "Misteri Butir Nasi Sempurna",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.007421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_roller_coaster.md",
+      "title": "Manuver Manual Mesin Mual",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.007421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_rolling_pin_kayu.md",
+      "title": "Regulasi Penggiling Fundamental",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.008833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_ruang_guru.md",
+      "title": "Manual Pengoperasian Suasana Hati Sekolah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.008833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_ruang_istirahat.md",
+      "title": "Panduan Singkat Mengoperasikan Ketidakpastian",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.009834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_rumah_kaca.md",
+      "title": "Kegaduhan Klorofil dan Konsol Kendali Kosmik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.010834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_rumput.md",
+      "title": "Operasi Pemeliharaan Halaman yang Serampangan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.010834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sabuk_pengaman.md",
+      "title": "Kursi Kiamat Kantor Kocar Kacir",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.011834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sabun_cuci_tangan.md",
+      "title": "Prosedur Operasional Standar Kebersihan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.011834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_saluran_got.md",
+      "title": "Manifesto Logam di Tepi Parit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.012836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_santan_kelapa.md",
+      "title": "Manual Pengoperasian Kelapa yang Rumit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.012836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_saos_tomat.md",
+      "title": "Regulator Merah Penentu Nasib Kertas",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.013834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_saripati.md",
+      "title": "Birokrasi Esensial yang Tak Terduga",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.013834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_scrabble.md",
+      "title": "Papan Kata Pengatur Nasib",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.014834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_script_otomatis.md",
+      "title": "Mesin Pengatur Segalanya Kecuali Kewarasan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.014834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_seafood.md",
+      "title": "Operasi Penyelarasan Krustasea",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.015835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perjuangan Mengatur Suhu Ruangan Tingkat Lanjut",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.015835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_sebatang_bambu.md",
+      "title": "Panel Bambu Pengatur Segalanya",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.016836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sekolah_hewan_peliharaan.md",
+      "title": "Pendidikan Tinggi Tombol Tekan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.016836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_seledri.md",
+      "title": "Hari Kelabu Departemen Kerenyahan Sayuran",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.017835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_semir_sepatu.md",
+      "title": "Prosedur Standar Pengilapan Sepatu Sub-orbital",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.018835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_semprotan_serangga.md",
+      "title": "Kiamat Kecil di Lantai Tujuh Belas",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.018835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_serbet_meja.md",
+      "title": "Prosedur Standar Pengambilan Lap Meja",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.019837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_serbuk_gergaji.md",
+      "title": "Konspirasi Debu Kayu Sintetis",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.019837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_seruling.md",
+      "title": "Orkestra Otomatis yang Sengau",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.020962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_servis_online_berbayar.md",
+      "title": "Operasi Panel Kendali Kehidupan Sehari Hari",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.020962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_shower_gel.md",
+      "title": "Operasi Mandi Bebek Karet",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.021969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Panel Pengatur Nasib Karyawan Kelas Teri",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.021969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_sinar_matahari.md",
+      "title": "Operasi Cahaya Ilahi Yang Sedikit Meleset",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.022972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_singgasana.md",
+      "title": "Kursi Empuk Pengatur Nasib Kopi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.022972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sisa_makanan.md",
+      "title": "Kontroler Makanan Pengubah Takdir",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.023974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sistem_gacha.md",
+      "title": "Mesin Nasib di Pojok Minimarket",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.023974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sistem_operasi_komputer.md",
+      "title": "Manual Pengguna Untuk Sesuatu Yang Mungkin Mesin Kopi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.024977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sistem_penanggalan.md",
+      "title": "Hari Ketika Selasa Terasa Seperti Kamis Sore",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.024977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_skuter.md",
+      "title": "Riwayat Singkat Skuter Yang Menginginkan Perhatian Lebih",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.025981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_slow_cooking.md",
+      "title": "Operasi Perangkat Lunak Daging Sapi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.025981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_sol_sepatu.md",
+      "title": "Balada Panel dan Alas Kaki Aus",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.026989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sop_ayam.md",
+      "title": "Operasi Unggas Berkuah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.026989+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_spesimen_yang_diawetkan.md",
+      "title": "Operasi Penyelamatan Jamur Roti Gosong",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.027995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manajemen Energi Tingkat Lanjut Divisi Pembukuan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.027995+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Kepentingan Stapler Di Atas Segalanya",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.028995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_stempel.md",
+      "title": "Birokrasi Kancing Kelabu Stempel Merah Delima",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.028995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_stiker_anak-anak.md",
+      "title": "Insiden Kelinci Berkilau di Ruang Kendali Utama",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.029993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_stop_kontak_listrik.md",
+      "title": "Epik Kelistrikan Menara Antah Berantah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.029993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_suara_pengumuman.md",
+      "title": "Operasi Panel Klandestin Gedung Magnifiko",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.030995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_superfood.md",
+      "title": "Manual Pengoperasian Biji Chia Quantum",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.030995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_sushi_sashimi.md",
+      "title": "Kendali Gulungan Tuna Di Luar Nalar",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.031995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_t-rex.md",
+      "title": "Manual Pengguna Kadal Raksasa Edisi Revisi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.032995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_taksi.md",
+      "title": "Kenop Itu Bukan Sekadar Hiasan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.032995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tali_jemuran.md",
+      "title": "Anomali Termodinamika Cucian Basah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.033995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tali_rafia.md",
+      "title": "Panel Penentu Nasib Benang Plastik",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.033995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tali_tambang.md",
+      "title": "Kegagalan Fungsi Fasilitas Foyer",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.034996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tali_untuk_loncat_tali.md",
+      "title": "Panel Pengatur Lompatan Kolosal",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.035996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_taman_bermain.md",
+      "title": "Operasi Taman Bermain Omega",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.036995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_taman_kota.md",
+      "title": "Unit Kendali Kebahagiaan Taman Kota",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.036995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_taman_safari.md",
+      "title": "Konsol Kendali Fauna Fauna Fantasia",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.037996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tanda_seru.md",
+      "title": "Perihal Tombol Merah Besar dan Kepanikan yang Tidak Perlu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.037996+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_tanda_tanya.md",
+      "title": "Mesin Pembuat Kebingungan Skala Kantor",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.038996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tanduk_rusa.md",
+      "title": "Perangkat Antler Pengatur Kelembaban Ruang Bawah Tanah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.038996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_tanggal_merah_di_kalender.md",
+      "title": "Konspirasi Merah di Meja Kerja Bambang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.039996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_taplak_meja.md",
+      "title": "Konspirasi Serbet dan Tombol Darurat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.039996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_teknik_sampling.md",
+      "title": "Mesin Pengukur Kenikmatan Teh yang Agak Rewel",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.040997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_teko_minuman.md",
+      "title": "Manual Pengoperasian Minuman Hangat Antar Departemen",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.040997+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_telenan_(alas_memotong).md",
+      "title": "Manual Pengoperasian Bawang Merah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.041996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_telepon_umum_jadul.md",
+      "title": "Operator Gawat Darurat Kota Antah Berantah",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.042997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_teleskop.md",
+      "title": "Langit Malam yang Agak Rewel",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.042997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_telur_(hasil_unggas_piaraan).md",
+      "title": "Operasi Ovalitas Omega Tujuh",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.043998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tenaga_surya.md",
+      "title": "Manual Surya yang Sepertinya Salah Cetak",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.043998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tepung_tapioka.md",
+      "title": "Konspirasi Kanji di Lantai Produksi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.044999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tepung_terigu.md",
+      "title": "Panel Pengendali Nasib Adonan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.044999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_termos.md",
+      "title": "Nasib Termos di Persimpangan Tombol",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.045997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_terowongan.md",
+      "title": "Lubang Kendali Nasib Stapler",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.045997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_terumbu_karang.md",
+      "title": "Tombol Merah Besar Itu Ternyata Bukan Untuk Kiamat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.046999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tikar_anyaman.md",
+      "title": "Manual Pengoperasian Lantai Ruang Tamu",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.046999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tiket_konser.md",
+      "title": "Mesin Pembuat Riang Gembira yang Sedikit Rewel",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.047998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_timbangan_badan.md",
+      "title": "Skala Presisi Penghilang Akal Sehat",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.047998+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_tirai_jendela.md",
+      "title": "Manual Operasional Senja yang Rumit",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.048998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tisu_toilet.md",
+      "title": "Operasi Darurat Sanitasi Tujuh Belas",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.048998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "panel_kontrol_topi_fedora.md",
+      "title": "Mesin Pengatur Takdir dan Topi Yang Mungkin Tidak Penting",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.049998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_topi_timah.md",
+      "title": "Frekuensi Aneh dan Panel Pengatur Keong",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.049998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_tornado.md",
+      "title": "Mesin Pembuat Angin Ribut Pribadi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.050999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_tupai.md",
+      "title": "Manual Operasional Kacang yang Hilang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.052068+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "panel_kontrol_ubin_lantai.md",
+      "title": "Kilau Lantai Pengatur Semesta",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.053078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_ukuran_spasi.md",
+      "title": "Mesin Pengatur Jarak Antar Kata",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.054087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_video_VHS.md",
+      "title": "Mesin Pengatur Nasib Hari Selasa",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.054087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_visual_novel.md",
+      "title": "Nasib Buruk Seorang Pria Bernama Pilihan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.054087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_voucher_belanja.md",
+      "title": "Manual Penggunaan Ketidakjelasan Absolut",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.055192+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "panel_kontrol_wahana_rumah_hantu.md",
+      "title": "Malam Jahanam Tombol Goyang",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.056202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_wajan_penggorengan.md",
+      "title": "Petualangan Kulinari Tingkat Lanjut Pak Burhan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.056202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_waterpark.md",
+      "title": "Hari Lembap Penuh Tombol",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.057214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_writer_s_block.md",
+      "title": "Mesin Pengatur Alur Cerita Budi",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.057214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "panel_kontrol_zat_besi.md",
+      "title": "Logika Ferum Perkotaan",
+      "path": "gemini/benda/169 Panel Kontrol/panel_kontrol_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.058227+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 439,
+  "readingTimeMinutes": 2230,
+  "totalFileCount": 439,
+  "totalReadingTimeMinutes": 2230,
+  "lastUpdated": "2025-05-09T03:34:19.924842+00:00"
+}

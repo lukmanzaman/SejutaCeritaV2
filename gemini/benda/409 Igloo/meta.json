@@ -1,0 +1,2910 @@
+{
+  "name": "409 Igloo",
+  "path": "gemini/benda/409 Igloo",
+  "files": [
+    {
+      "name": "igloo_CSS_di_html.md",
+      "title": "Properti Pendingin Pembangun Peradaban",
+      "path": "gemini/benda/409 Igloo/igloo_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.014293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_DLC_(Downloadable_Content).md",
+      "title": "Eskimo Digital Menanti Paket Es Tambahan",
+      "path": "gemini/benda/409 Igloo/igloo_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.015345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_GPU_terbaru.md",
+      "title": "Algoritma Beku di Kubah Putih",
+      "path": "gemini/benda/409 Igloo/igloo_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.016117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_Highlighter_warna-warni.md",
+      "title": "Konspirasi Salju Berwarna Stabilo",
+      "path": "gemini/benda/409 Igloo/igloo_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.016727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_Mesin_Babbage.md",
+      "title": "Kalkulator Dingin dan Kegagalan Termodinamika Roti Panggang",
+      "path": "gemini/benda/409 Igloo/igloo_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.016727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_TV_hitam_putih.md",
+      "title": "Monokrom di Tengah Terik",
+      "path": "gemini/benda/409 Igloo/igloo_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.017720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_abominable_snowman.md",
+      "title": "Es Batu Berkepribadian dan Makhluk Salju Penggerutu",
+      "path": "gemini/benda/409 Igloo/igloo_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.017720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_adonan_semen.md",
+      "title": "Manifesto Beton di Kutub Es",
+      "path": "gemini/benda/409 Igloo/igloo_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.017720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_agenda_kerja.md",
+      "title": "Rapat Pembekuan Anggaran Tahunan",
+      "path": "gemini/benda/409 Igloo/igloo_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.019194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_air_kelapa.md",
+      "title": "Es Kelapa Kutub Selatan Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.019194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_air_putih.md",
+      "title": "Es Batu Paling Hipster Sedunia",
+      "path": "gemini/benda/409 Igloo/igloo_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.019194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_alat_dapur.md",
+      "title": "Eskimo Urban Legendaris Abad Ini",
+      "path": "gemini/benda/409 Igloo/igloo_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.020634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_alat_kantor.md",
+      "title": "Stapler di Suhu Subzero",
+      "path": "gemini/benda/409 Igloo/igloo_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.020634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_alat_medis.md",
+      "title": "Operasi Dingin di Nol Derajat Antusiasme",
+      "path": "gemini/benda/409 Igloo/igloo_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.021574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_alat_olahraga.md",
+      "title": "Senam Pagi di Kutub Absurditas",
+      "path": "gemini/benda/409 Igloo/igloo_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.022130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_alat_pel.md",
+      "title": "Struktur Salju Standar Operasional Prosedur",
+      "path": "gemini/benda/409 Igloo/igloo_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.022626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_alat_pembuka_botol.md",
+      "title": "Struktur Esensial Untuk Kehidupan Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.023186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_alat_pembuka_kaleng.md",
+      "title": "Keajaiban Dingin dalam Kemasan Timah",
+      "path": "gemini/benda/409 Igloo/igloo_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.023186+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_alat_peraga.md",
+      "title": "Operasi Bongkah Es Di Tengah Terik",
+      "path": "gemini/benda/409 Igloo/igloo_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.023186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_alat_rumah_tangga.md",
+      "title": "Perihal Pendinginan Domestik Ekstrem",
+      "path": "gemini/benda/409 Igloo/igloo_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.024637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_alat_sekolah.md",
+      "title": "Manual Konstruksi Kelas Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.025272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_aliran_minimalis.md",
+      "title": "Es Batu Filosofi Hidup Sederhana",
+      "path": "gemini/benda/409 Igloo/igloo_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.025759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_amuba.md",
+      "title": "Struktur Es Berlendir",
+      "path": "gemini/benda/409 Igloo/igloo_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.026251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_anak_magang.md",
+      "title": "Es Batu di Kantong Celana",
+      "path": "gemini/benda/409 Igloo/igloo_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.026835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_angin_sepoi-sepoi.md",
+      "title": "Struktur Es Di Iklim Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.026835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_angka_keberuntungan.md",
+      "title": "Manual Dingin Angka Ganjil",
+      "path": "gemini/benda/409 Igloo/igloo_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.026835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_angka_sial.md",
+      "title": "Struktur Es Batu Berangka Buruk",
+      "path": "gemini/benda/409 Igloo/igloo_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.028325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_animatronik.md",
+      "title": "Struktur Dingin Berhati Mekanis",
+      "path": "gemini/benda/409 Igloo/igloo_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.028325+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_antrian_panjang.md",
+      "title": "Eskimo Menunggu Godot Dengan Tiket",
+      "path": "gemini/benda/409 Igloo/igloo_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.029414+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "igloo_apokalips_zombie.md",
+      "title": "Bongkahan Es Terakhir di Pesta Mayat Hidup",
+      "path": "gemini/benda/409 Igloo/igloo_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.030107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_aromaterapi.md",
+      "title": "Kubah Dingin Aroma Hangat",
+      "path": "gemini/benda/409 Igloo/igloo_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.030107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_asap_tebal.md",
+      "title": "Kompetisi Kuliner Kutub Utara Paling Berkabut",
+      "path": "gemini/benda/409 Igloo/igloo_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.031087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_asinan_acar.md",
+      "title": "Opera Sabun Rasa Cuka di Benua Beku",
+      "path": "gemini/benda/409 Igloo/igloo_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.031087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_aspirin.md",
+      "title": "Arsitektur Arktik Anti Pusing",
+      "path": "gemini/benda/409 Igloo/igloo_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.032553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_atap_genteng.md",
+      "title": "Proyek Pendinginan Atap Merah",
+      "path": "gemini/benda/409 Igloo/igloo_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.032553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_baca_pidato.md",
+      "title": "Monolog Beku di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.033471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_bahasa_buatan.md",
+      "title": "Konstruksi Kata di Kutub Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.034236+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_baju_selam.md",
+      "title": "Kubah Dingin dan Kostum Karet di Jalan Kembang Sepatu",
+      "path": "gemini/benda/409 Igloo/igloo_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.034732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_baking_soda.md",
+      "title": "Struktur Dingin Beraroma Mint",
+      "path": "gemini/benda/409 Igloo/igloo_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.034732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_balai_kota.md",
+      "title": "Kubah Dingin di Tengah Panas Birokrasi",
+      "path": "gemini/benda/409 Igloo/igloo_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.035720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_balapan_karung.md",
+      "title": "Lompatan Beku Menuju Kemakmuran Piza",
+      "path": "gemini/benda/409 Igloo/igloo_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.036301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_balon_udara_mainan.md",
+      "title": "Struktur Es Kubus di Taman Belakang",
+      "path": "gemini/benda/409 Igloo/igloo_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.036301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bambu.md",
+      "title": "Kubah Tropis Ambisi Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.037474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_banana_split.md",
+      "title": "Kubah Dingin Impian Pisang",
+      "path": "gemini/benda/409 Igloo/igloo_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.037474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_bandara.md",
+      "title": "Struktur Salju Terminal Tiga",
+      "path": "gemini/benda/409 Igloo/igloo_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.038409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bangku_sekolah.md",
+      "title": "Eskimo Lokal dan Kursi Kenangan Beku",
+      "path": "gemini/benda/409 Igloo/igloo_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.038409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bantal_leher.md",
+      "title": "Es Batu Salah Leher",
+      "path": "gemini/benda/409 Igloo/igloo_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.039389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_barang_KW_imitasi.md",
+      "title": "Rumah Es Salah Musim",
+      "path": "gemini/benda/409 Igloo/igloo_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.039901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_barang_dari_kayu.md",
+      "title": "Kehangatan Tak Terduga di Kutub Beku",
+      "path": "gemini/benda/409 Igloo/igloo_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.040458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_barang_sekali_pakai.md",
+      "title": "Fenomena Kubah Sekali Pakai",
+      "path": "gemini/benda/409 Igloo/igloo_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.040458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_baterai.md",
+      "title": "Penghuni Beku Sumber Daya Ragu",
+      "path": "gemini/benda/409 Igloo/igloo_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.041645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_batu_permata.md",
+      "title": "Struktur Pendingin Berkilau yang Meresahkan",
+      "path": "gemini/benda/409 Igloo/igloo_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.041645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bayam.md",
+      "title": "Struktur Hijau Beku di Pinggiran Kota",
+      "path": "gemini/benda/409 Igloo/igloo_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.042649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_belajar_sistem_flashcard.md",
+      "title": "Rumah Es Cita Cita Efisiensi",
+      "path": "gemini/benda/409 Igloo/igloo_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.042649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_benih.md",
+      "title": "Proyek Kubah Dingin Berbunga Aneh",
+      "path": "gemini/benda/409 Igloo/igloo_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.042649+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_berburu.md",
+      "title": "Es Batu Berburu Hutang",
+      "path": "gemini/benda/409 Igloo/igloo_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.044175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_beton.md",
+      "title": "Kubah Dingin di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.044175+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_bilangan_tak_berhingga.md",
+      "title": "Neraka Beku Bernama Akuntansi",
+      "path": "gemini/benda/409 Igloo/igloo_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.045178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bintang_laut.md",
+      "title": "Konstelasi Beku Lima Lengan",
+      "path": "gemini/benda/409 Igloo/igloo_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.046183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bis_kota.md",
+      "title": "Kubah Dingin Rute Empat Puluh Dua",
+      "path": "gemini/benda/409 Igloo/igloo_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.046183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_blender_dapur.md",
+      "title": "Manual Dingin untuk Jus Hangat",
+      "path": "gemini/benda/409 Igloo/igloo_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.047208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bola_kristal.md",
+      "title": "Manifestasi Es Batu dan Kilau Prediksi Kabur",
+      "path": "gemini/benda/409 Igloo/igloo_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.047992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bonsai.md",
+      "title": "Konstruksi Kubah Beku dan Estetika Miniatur",
+      "path": "gemini/benda/409 Igloo/igloo_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.048465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_bor_tanah.md",
+      "title": "Eskapade Subterania Si Penggila Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.048963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_botol_susu_bayi.md",
+      "title": "Kubah Dingin Beraroma Biskuit Bayi",
+      "path": "gemini/benda/409 Igloo/igloo_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.048963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_buah_apukat.md",
+      "title": "Kubah Dingin Buah Kebingungan",
+      "path": "gemini/benda/409 Igloo/igloo_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.050034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_bubur_(konteks__makanan).md",
+      "title": "Panduan Menikmati Kehangatan di Tengah Kebekuan yang Meragukan",
+      "path": "gemini/benda/409 Igloo/igloo_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.050034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_buket_bunga.md",
+      "title": "Insiden Pendinginan Florikultura",
+      "path": "gemini/benda/409 Igloo/igloo_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.050034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_buku_bergambar.md",
+      "title": "Proyek Pendinginan Pribadi Paman Purnomo",
+      "path": "gemini/benda/409 Igloo/igloo_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.051570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_buku_mewarnai.md",
+      "title": "Monumen Dingin di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.051570+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_buku_pelajaran_bahasa_inggris.md",
+      "title": "Mencari Rumah di Tengah Tata Bahasa Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.052543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_buku_tahunan.md",
+      "title": "Es Balok Kenangan Abadi",
+      "path": "gemini/benda/409 Igloo/igloo_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.053168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_buku_tulis.md",
+      "title": "Struktur Kristal Di Persimpangan Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.053168+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_bumper_cars.md",
+      "title": "Tabrakan Dingin Tak Terhindarkan",
+      "path": "gemini/benda/409 Igloo/igloo_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.054166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bunga_bangkai.md",
+      "title": "Struktur Kubah Aroma Keju",
+      "path": "gemini/benda/409 Igloo/igloo_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.054166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_bunga_matahari.md",
+      "title": "Kuning Beku Di Bawah Nol",
+      "path": "gemini/benda/409 Igloo/igloo_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.055307+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_bungkus_dari_daun_pisang.md",
+      "title": "Kediaman Dingin Berbalut Hijau",
+      "path": "gemini/benda/409 Igloo/igloo_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.055307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_burung_dodo.md",
+      "title": "Konstruksi Es dan Kepunahan Parsial",
+      "path": "gemini/benda/409 Igloo/igloo_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.056309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_cacing_tanah.md",
+      "title": "Konstruksi Rumahan Kaidah Cacing",
+      "path": "gemini/benda/409 Igloo/igloo_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.056309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_cahaya_bulan.md",
+      "title": "Kubah Es di Bawah Pandangan Langit yang Aneh",
+      "path": "gemini/benda/409 Igloo/igloo_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.057330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_cara_baru_pengawetan_makanan.md",
+      "title": "Kubah Dingin di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.057833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_cat_air.md",
+      "title": "Palet Warna Hipotermia Barnaby",
+      "path": "gemini/benda/409 Igloo/igloo_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.057833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_cawan_mangkok.md",
+      "title": "Struktur Keramik Dingin Sekali",
+      "path": "gemini/benda/409 Igloo/igloo_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.057833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_celengan.md",
+      "title": "Struktur Dingin Penyimpanan Receh",
+      "path": "gemini/benda/409 Igloo/igloo_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.059333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_cengkeh.md",
+      "title": "Aroma Es Yang Aneh",
+      "path": "gemini/benda/409 Igloo/igloo_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.059333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_centaur.md",
+      "title": "Manual Struktur Es Batu Preferensi Setengah Kuda",
+      "path": "gemini/benda/409 Igloo/igloo_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.059333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_cerita_versi_revisionis.md",
+      "title": "Kubah Beku Penyimpan Rahasia Besar",
+      "path": "gemini/benda/409 Igloo/igloo_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.061236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_cosplay.md",
+      "title": "Es Batu Di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.061236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_cryptozoology.md",
+      "title": "Pondok Es Pemburu Makhluk Aneh",
+      "path": "gemini/benda/409 Igloo/igloo_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.062299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_cumi-cumi.md",
+      "title": "Es Bening dan Tinta Hitam di Ujung Dunia",
+      "path": "gemini/benda/409 Igloo/igloo_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.063221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_dadu.md",
+      "title": "Kubah Beku Peluang Mustahil",
+      "path": "gemini/benda/409 Igloo/igloo_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.063221+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Analisis Nutrisi Struktur Esensial",
+      "path": "gemini/benda/409 Igloo/igloo_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.063221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Manual Beku Penghuni Es",
+      "path": "gemini/benda/409 Igloo/igloo_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.064720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_dasar_palung_mariana.md",
+      "title": "Kubah Beku Di Neraka Perairan",
+      "path": "gemini/benda/409 Igloo/igloo_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.064720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_daun_kering.md",
+      "title": "Kubah Putih di Bawah Guguran Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.064720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_debu.md",
+      "title": "Operasi Bersih Beku Maksimal",
+      "path": "gemini/benda/409 Igloo/igloo_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.066171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_deja_vu.md",
+      "title": "Struktur Dingin di Pikiran Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.066613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_di_atas_meja_makan.md",
+      "title": "Struktur Beku Di Atas Papan Kayu",
+      "path": "gemini/benda/409 Igloo/igloo_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.067183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_diet_keto.md",
+      "title": "Es Batu Rasa Mentega",
+      "path": "gemini/benda/409 Igloo/igloo_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.067183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_dispenser.md",
+      "title": "Manual Termoregulasi dan Hidrasi Artik",
+      "path": "gemini/benda/409 Igloo/igloo_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.067183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_dodecahedron.md",
+      "title": "Struktur Esensial Di Sudut Taman",
+      "path": "gemini/benda/409 Igloo/igloo_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.068506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_dramatic_entrance.md",
+      "title": "Rapat Dewan Membeku Seketika",
+      "path": "gemini/benda/409 Igloo/igloo_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.068506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_dramatic_exit.md",
+      "title": "Struktur Es Dingin Untuk Perpisahan Hangat",
+      "path": "gemini/benda/409 Igloo/igloo_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.069508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_dungeon_gelap.md",
+      "title": "Es Batu Dan Batu Nisan",
+      "path": "gemini/benda/409 Igloo/igloo_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.069508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Strategi Pendinginan Telur yang Rumit",
+      "path": "gemini/benda/409 Igloo/igloo_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.069508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_efek_placebo.md",
+      "title": "Kubah Putih Penyembuh Jiwa Raga",
+      "path": "gemini/benda/409 Igloo/igloo_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.070909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_ekspresi_wajah.md",
+      "title": "Rumah Es Berwajah Masam",
+      "path": "gemini/benda/409 Igloo/igloo_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.070909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_emas_sepuhan.md",
+      "title": "Operasi Kemilau Kutub Utara",
+      "path": "gemini/benda/409 Igloo/igloo_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.070909+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_emoji_dan_atau_emoticon.md",
+      "title": "Senyum Beku di Negeri Antah Berantah",
+      "path": "gemini/benda/409 Igloo/igloo_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.072207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_ending_alternatif.md",
+      "title": "Kubah Dingin Di Bawah Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.072719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_es_campur.md",
+      "title": "Petualangan Dingin Pencari Sirup Merah Jambu",
+      "path": "gemini/benda/409 Igloo/igloo_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.072719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_flash_disk.md",
+      "title": "Manual Pemeliharaan Struktur Es Berbasis Silikon",
+      "path": "gemini/benda/409 Igloo/igloo_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.072719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_font_pairing.md",
+      "title": "Tipografi Dingin di Kutub Ketidakjelasan",
+      "path": "gemini/benda/409 Igloo/igloo_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.074152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_food_court.md",
+      "title": "Balada Kubah Es Di Pusat Jajanan",
+      "path": "gemini/benda/409 Igloo/igloo_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.074152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_foto_orang_penting_di_dinding.md",
+      "title": "Potret Beku di Balik Kubah Es",
+      "path": "gemini/benda/409 Igloo/igloo_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.074152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_fotokopi.md",
+      "title": "Dinginnya Salinan Pagi Hari",
+      "path": "gemini/benda/409 Igloo/igloo_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.075591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_gado-gado.md",
+      "title": "Manual Pengoperasian Dingin Saus Kacang",
+      "path": "gemini/benda/409 Igloo/igloo_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.075591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_game_bajakan.md",
+      "title": "Eskimo Sintetis Dan Perompak Piksel",
+      "path": "gemini/benda/409 Igloo/igloo_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.076732+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "igloo_game_open_world.md",
+      "title": "Igloo Setengah Matang Menuju Antartika Digital",
+      "path": "gemini/benda/409 Igloo/igloo_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.077987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_ganggang.md",
+      "title": "Bukan Kantor Pajak Bung",
+      "path": "gemini/benda/409 Igloo/igloo_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.078502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_gantungan_baju.md",
+      "title": "Konstruksi Dingin Berbahan Dasar Lemari",
+      "path": "gemini/benda/409 Igloo/igloo_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.078502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_garansi.md",
+      "title": "Es Batu Berjaminan Seumur Kutub",
+      "path": "gemini/benda/409 Igloo/igloo_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.078502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_gaya_dramatis.md",
+      "title": "Rumah Es Penuh Gejolak Jiwa",
+      "path": "gemini/benda/409 Igloo/igloo_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.079967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_gayung_air.md",
+      "title": "Ekspedisi Gayung Suci Menuju Kutub Kebekuan Absolut",
+      "path": "gemini/benda/409 Igloo/igloo_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.079967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_genangan.md",
+      "title": "Kubah Dingin di Lautan Aspal",
+      "path": "gemini/benda/409 Igloo/igloo_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.081266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_gramafon.md",
+      "title": "Mars Pemakaman di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.081769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_green_energy.md",
+      "title": "Proyek Es Batu Paling Ambisius Sedunia",
+      "path": "gemini/benda/409 Igloo/igloo_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.081769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_gula_pasir.md",
+      "title": "Bongkahan Kristal Di Bawah Nol",
+      "path": "gemini/benda/409 Igloo/igloo_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.082706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_gulai_kambing.md",
+      "title": "Aroma Rempah di Negeri Es Abadi",
+      "path": "gemini/benda/409 Igloo/igloo_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.082706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_gurita.md",
+      "title": "Kubah Dingin Lengan Delapan",
+      "path": "gemini/benda/409 Igloo/igloo_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.082706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_hadiah_promo.md",
+      "title": "Eskimo Gratisan Di Gudang Kacang Polong",
+      "path": "gemini/benda/409 Igloo/igloo_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.084253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_halloween.md",
+      "title": "Malam Dingin Para Hantu Labu",
+      "path": "gemini/benda/409 Igloo/igloo_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.084253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_handuk_mandi.md",
+      "title": "Struktur Esensial Kebudayaan Kain Penyerap",
+      "path": "gemini/benda/409 Igloo/igloo_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.085193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_happily_ever_after.md",
+      "title": "Es Batu Pun Ingin Bahagia Rupanya",
+      "path": "gemini/benda/409 Igloo/igloo_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.085193+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_hiasan_dinding.md",
+      "title": "Manifesto Termal Piringan Penguin",
+      "path": "gemini/benda/409 Igloo/igloo_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.086118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_hidroponik.md",
+      "title": "Kubah Es Selada Hidroponik",
+      "path": "gemini/benda/409 Igloo/igloo_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.086118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_hitungan_1+1=2.md",
+      "title": "Pondasi Beku Kebenaran Ganda",
+      "path": "gemini/benda/409 Igloo/igloo_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.086118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_hompimpa.md",
+      "title": "Struktur Esensi Sebuah Taruhan Jari",
+      "path": "gemini/benda/409 Igloo/igloo_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.087599+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_ikan_kepala.md",
+      "title": "Insiden Kubah Dingin dan Fauna Lepas Kepala",
+      "path": "gemini/benda/409 Igloo/igloo_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.087599+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_ikan_sidat.md",
+      "title": "Penampakan Dingin di Tengah Rawa Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.088712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_info_genetik_DNA.md",
+      "title": "Struktur Es Paling Ambisius Sejagat Raya",
+      "path": "gemini/benda/409 Igloo/igloo_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.089807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_interpretive_dance.md",
+      "title": "Es Dingin Jiwa Membara",
+      "path": "gemini/benda/409 Igloo/igloo_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.089807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Pengoperasian Ruang Penyimpanan Es",
+      "path": "gemini/benda/409 Igloo/igloo_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.091225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_irigasi.md",
+      "title": "Saluran Dingin Menuju Kebingungan",
+      "path": "gemini/benda/409 Igloo/igloo_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.091225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jadwal_mendadak.md",
+      "title": "Proyek Kubah Dingin yang Agak Tergesa-gesa",
+      "path": "gemini/benda/409 Igloo/igloo_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.092228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jagung.md",
+      "title": "Struktur Beku Penyimpanan Biji Emas",
+      "path": "gemini/benda/409 Igloo/igloo_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.093272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jahe.md",
+      "title": "Kepedihan Pedas di Kutub Beku",
+      "path": "gemini/benda/409 Igloo/igloo_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.093627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jajanan_pasar.md",
+      "title": "Kubah Es Rasa Gula Jawa",
+      "path": "gemini/benda/409 Igloo/igloo_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.094419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_jaket.md",
+      "title": "Prosedur Operasional Standar Pembekuan Sementara",
+      "path": "gemini/benda/409 Igloo/igloo_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.094419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jaket_hujan.md",
+      "title": "Struktur Dingin di Musim Gerimis",
+      "path": "gemini/benda/409 Igloo/igloo_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.095245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jam_pasir.md",
+      "title": "Pengukur Waktu Gletser Pribadi",
+      "path": "gemini/benda/409 Igloo/igloo_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.095245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jam_saku.md",
+      "title": "Fenomena Beku di Pagi Hari Rabu",
+      "path": "gemini/benda/409 Igloo/igloo_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.096248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jamu_tradisional.md",
+      "title": "Resep Rahasia Pondok Es Nenek Rukmini",
+      "path": "gemini/benda/409 Igloo/igloo_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.096248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_jamur.md",
+      "title": "Kubah Dingin dan Fungi Bercahaya",
+      "path": "gemini/benda/409 Igloo/igloo_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.096248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jamur_truffle.md",
+      "title": "Kubah Dingin Beraroma Kemewahan",
+      "path": "gemini/benda/409 Igloo/igloo_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.097579+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_jaring_nelayan.md",
+      "title": "Rumah Es di Tengah Kota Gerah",
+      "path": "gemini/benda/409 Igloo/igloo_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.098123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_jaringan_server.md",
+      "title": "Ruang Pendingin Berbasis Es Batu Raksasa",
+      "path": "gemini/benda/409 Igloo/igloo_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.098123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jebakan_perangkap.md",
+      "title": "Struktur Dingin Ambisi Beku",
+      "path": "gemini/benda/409 Igloo/igloo_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.099346+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_jembatan_gantung.md",
+      "title": "Konstruksi Dingin Jembatan Lembap",
+      "path": "gemini/benda/409 Igloo/igloo_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.099346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jepit_rambut.md",
+      "title": "Operasi Klip Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.100349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_jepitan_baju.md",
+      "title": "Konspirasi Beku dan Jemuran yang Meragukan",
+      "path": "gemini/benda/409 Igloo/igloo_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.100349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jimat_keberuntungan.md",
+      "title": "Struktur Salju Standar Nasional",
+      "path": "gemini/benda/409 Igloo/igloo_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.100349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_jump_scare.md",
+      "title": "Kubah Es Di Tengah Kekacauan Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.101673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kaca_pembesar.md",
+      "title": "Misteri Optik di Kubah Es",
+      "path": "gemini/benda/409 Igloo/igloo_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.101673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_kafein.md",
+      "title": "Kubah Dingin Kegelisahan Pagi",
+      "path": "gemini/benda/409 Igloo/igloo_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.102675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kain_lap.md",
+      "title": "Struktur Es Paling Bersih Sejagad (Mungkin)",
+      "path": "gemini/benda/409 Igloo/igloo_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.103061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_kain_sutra.md",
+      "title": "Rumah Es Berkilau Sutra",
+      "path": "gemini/benda/409 Igloo/igloo_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.103061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kaktus.md",
+      "title": "Fenomena Florikultural Friksi Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.104091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kaldu.md",
+      "title": "Sup Beku Tujuh Puluh Tiga",
+      "path": "gemini/benda/409 Igloo/igloo_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.104091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kalkun.md",
+      "title": "Manual Esensial Igloo dan Unggasnya",
+      "path": "gemini/benda/409 Igloo/igloo_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.105093+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_kamera_film.md",
+      "title": "Negatif Salju Yang Agak Rewel",
+      "path": "gemini/benda/409 Igloo/igloo_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.105093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kamera_pinhole.md",
+      "title": "Perspektif Dingin Optik Esensial",
+      "path": "gemini/benda/409 Igloo/igloo_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.105093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kamera_polaroid.md",
+      "title": "Proyek Kutub Selatan Salah Alamat",
+      "path": "gemini/benda/409 Igloo/igloo_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.106330+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_kapak_batu.md",
+      "title": "Es Batu Salah Alat",
+      "path": "gemini/benda/409 Igloo/igloo_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.106330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kapsul_obat.md",
+      "title": "Monumen Putih Susu Pribadi",
+      "path": "gemini/benda/409 Igloo/igloo_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.108006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_kapur.md",
+      "title": "Struktur Dingin di Khatulistiwa Kapur",
+      "path": "gemini/benda/409 Igloo/igloo_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.108006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_karaoke.md",
+      "title": "Balada Es Berdendang di Kutub Nirwana",
+      "path": "gemini/benda/409 Igloo/igloo_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.108006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_karat_logam.md",
+      "title": "Polemik Oksidasi di Kutub Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.109392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_karet_gelang.md",
+      "title": "Struktur Dingin Berikat Karet",
+      "path": "gemini/benda/409 Igloo/igloo_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.109392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kari_ayam.md",
+      "title": "Konstruksi Dingin Hidangan Panas",
+      "path": "gemini/benda/409 Igloo/igloo_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.110343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_karnaval.md",
+      "title": "Riang Gembira di Titik Beku Absolut",
+      "path": "gemini/benda/409 Igloo/igloo_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.110343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kartu_koleksi.md",
+      "title": "Manual Membekukan Hobi Berharga",
+      "path": "gemini/benda/409 Igloo/igloo_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.111379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kartu_remi.md",
+      "title": "Es Dingin Kartu Panas",
+      "path": "gemini/benda/409 Igloo/igloo_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.111379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_karung_goni.md",
+      "title": "Kubah Goni Penyimpan Angin Segar",
+      "path": "gemini/benda/409 Igloo/igloo_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.111379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kata-kata_motivasi.md",
+      "title": "Konstruksi Optimisme Beku",
+      "path": "gemini/benda/409 Igloo/igloo_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.112781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kayu_bakar.md",
+      "title": "Proyek Pendinginan Penuh Asap",
+      "path": "gemini/benda/409 Igloo/igloo_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.113263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_keamanan_siber.md",
+      "title": "Es Batu yang Mencurigakan",
+      "path": "gemini/benda/409 Igloo/igloo_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.113263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kebun_buah.md",
+      "title": "Es Di Antara Mangga Matang",
+      "path": "gemini/benda/409 Igloo/igloo_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.114350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kecap_manis.md",
+      "title": "Bangunan Es Rasa Manis Pantai Selatan",
+      "path": "gemini/benda/409 Igloo/igloo_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.114350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kelinci.md",
+      "title": "Rumah Es di Tengah Entah dan Seekor Hewan Pengerat Berbulu",
+      "path": "gemini/benda/409 Igloo/igloo_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.114350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_kemenyan.md",
+      "title": "Meditasi Dingin Menyengat Jiwa",
+      "path": "gemini/benda/409 Igloo/igloo_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.115807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kenaikan_gaji.md",
+      "title": "Eskapade Esensial Negosiasi Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.115807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kenaikan_pangkat.md",
+      "title": "Eskalasi Jabatan Di Bawah Kubah Es",
+      "path": "gemini/benda/409 Igloo/igloo_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.116809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kepadatan_penduduk.md",
+      "title": "Igloo Tujuh Miliar Jiwa",
+      "path": "gemini/benda/409 Igloo/igloo_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.117180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kepunahan_dinosaurus.md",
+      "title": "Kubah Es Pembawa Petaka Prasejarah",
+      "path": "gemini/benda/409 Igloo/igloo_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.117720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_keramba_ikan.md",
+      "title": "Catatan Kaki Dingin di Bawah Nol",
+      "path": "gemini/benda/409 Igloo/igloo_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.117720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_keramik_antik.md",
+      "title": "Struktur Beku Benda Pecah Belah",
+      "path": "gemini/benda/409 Igloo/igloo_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.117720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_keran_air.md",
+      "title": "Hidrasi Higienis di Hamparan Hening",
+      "path": "gemini/benda/409 Igloo/igloo_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.119173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_kerang_mutiara.md",
+      "title": "Es Batu di Pasir Panas dan Sedikit Keributan Kerang",
+      "path": "gemini/benda/409 Igloo/igloo_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.119173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_kertas_kado.md",
+      "title": "Struktur Kubah dan Seni Melipat Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.119173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_kertas_karbon.md",
+      "title": "Rumah Es Berkarbonasi",
+      "path": "gemini/benda/409 Igloo/igloo_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.120579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_keyboard_komputer.md",
+      "title": "Keyboard Kutub Utara Milik Barnaby",
+      "path": "gemini/benda/409 Igloo/igloo_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.120579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_kloning_makhluk.md",
+      "title": "Resor Dingin di Tepi Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.121901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_klub_debat.md",
+      "title": "Argumen Dingin Menggigit",
+      "path": "gemini/benda/409 Igloo/igloo_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.121901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_kolam_hias.md",
+      "title": "Proyek Pembekuan Tropis Pak Purnomo",
+      "path": "gemini/benda/409 Igloo/igloo_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.123261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_komik_jepang_(manga).md",
+      "title": "Gubuk Es Komik Salju",
+      "path": "gemini/benda/409 Igloo/igloo_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.124266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kompor.md",
+      "title": "Rumah Es Berjantung Api",
+      "path": "gemini/benda/409 Igloo/igloo_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.124266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_koper.md",
+      "title": "Fenomena Akomodasi Beku Portabel",
+      "path": "gemini/benda/409 Igloo/igloo_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.125311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kota_obat.md",
+      "title": "Eskimo Sintetis dan Farmasi Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.125311+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_kota_pintar_(smart_city).md",
+      "title": "Kediaman Kutub di Persimpangan Piksel",
+      "path": "gemini/benda/409 Igloo/igloo_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.126338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kotak_kardus.md",
+      "title": "Sebuah Keputusan Dingin Mengenai Karton",
+      "path": "gemini/benda/409 Igloo/igloo_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.126803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kotak_pensil.md",
+      "title": "Regulasi Runcing di Rumah Bulat",
+      "path": "gemini/benda/409 Igloo/igloo_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.126803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kristal_salju.md",
+      "title": "Struktur Kristal Paling Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.127812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kuburan_kapal.md",
+      "title": "Struktur Beku di Lautan Rongsokan",
+      "path": "gemini/benda/409 Igloo/igloo_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.127812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kuda_nil.md",
+      "title": "Struktur Kristal Air Beku dan Mamalia Semiakuatik",
+      "path": "gemini/benda/409 Igloo/igloo_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.127812+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_kue_mochi.md",
+      "title": "Pencarian Kenyal di Kutub Entah Berantah",
+      "path": "gemini/benda/409 Igloo/igloo_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.129314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kunci_inggris.md",
+      "title": "Strategi Bertahan Hidup Dengan Perkakas Yang Salah",
+      "path": "gemini/benda/409 Igloo/igloo_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.129858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_kupon_diskon.md",
+      "title": "Kubah Dingin Harga Miring",
+      "path": "gemini/benda/409 Igloo/igloo_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.130617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kupu-kupu.md",
+      "title": "Eksperimen Pendinginan Serangga Bersayap",
+      "path": "gemini/benda/409 Igloo/igloo_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.130617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_kursi_beroda.md",
+      "title": "Dekrit Dingin Roda Berasap",
+      "path": "gemini/benda/409 Igloo/igloo_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.131619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_label_harga.md",
+      "title": "Properti Dingin Harga Miring",
+      "path": "gemini/benda/409 Igloo/igloo_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.132081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_labirin.md",
+      "title": "Kebekuan Geometris yang Meresahkan",
+      "path": "gemini/benda/409 Igloo/igloo_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.132081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_lada_hitam.md",
+      "title": "Misteri Bumbu Kutub Utara Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.133083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_lagu_anak-anak.md",
+      "title": "Balada Beku Komunikasi Antarspesies",
+      "path": "gemini/benda/409 Igloo/igloo_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.133083+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_lagu_pengantar_tidur.md",
+      "title": "Melodi Pembeku Kutub Utara",
+      "path": "gemini/benda/409 Igloo/igloo_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.133083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_lampu_petromax.md",
+      "title": "Pencerahan Mendadak di Kutub Utara",
+      "path": "gemini/benda/409 Igloo/igloo_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.134398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_lampu_sorot.md",
+      "title": "Rumah Es dan Lampu Mahabesar",
+      "path": "gemini/benda/409 Igloo/igloo_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.134398+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_lampu_tidur.md",
+      "title": "Rumah Dingin Pikiran Panas",
+      "path": "gemini/benda/409 Igloo/igloo_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.134398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_latihan_kebugaran.md",
+      "title": "Pusat Kebugaran Paling Dingin Sedunia",
+      "path": "gemini/benda/409 Igloo/igloo_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.135728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_layang-layang.md",
+      "title": "Strategi Pendinginan Benda Terbang Tak Bersayap",
+      "path": "gemini/benda/409 Igloo/igloo_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.135728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_layout_dark_mode.md",
+      "title": "Pondok Es Mode Gelap Abadi",
+      "path": "gemini/benda/409 Igloo/igloo_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.136730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_lemak_nabati.md",
+      "title": "Eskalasi Margarin Di Kutub",
+      "path": "gemini/benda/409 Igloo/igloo_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.136730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_lemari_laci.md",
+      "title": "Kriosfer Beku dan Kompartemen Kayu",
+      "path": "gemini/benda/409 Igloo/igloo_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.137939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_lilin_ulang_tahun.md",
+      "title": "Eskimo Lokal dan Problematika Api Lilin",
+      "path": "gemini/benda/409 Igloo/igloo_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.137939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_lumpur.md",
+      "title": "Struktur Kubah Cokelat Lembek",
+      "path": "gemini/benda/409 Igloo/igloo_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.138940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_mahkota.md",
+      "title": "Dinginnya Takhta Kristal",
+      "path": "gemini/benda/409 Igloo/igloo_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.138940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_mahluk_mitologi.md",
+      "title": "Kediaman Dingin Bersalju yang Tak Terduga",
+      "path": "gemini/benda/409 Igloo/igloo_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.140104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_majalah_fesyen.md",
+      "title": "Salju Musim Ini Sungguh Tidak Chic",
+      "path": "gemini/benda/409 Igloo/igloo_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.140104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_makanan_beku.md",
+      "title": "Resep Dingin Untuk Bencana Hangat",
+      "path": "gemini/benda/409 Igloo/igloo_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.141201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_makanan_impor.md",
+      "title": "Struktur Beku di Iklim Neurotik",
+      "path": "gemini/benda/409 Igloo/igloo_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.141201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_makanan_manis.md",
+      "title": "Prahara Puding di Pondok Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.142203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_makanan_mentah.md",
+      "title": "Es Balok yang Tampaknya Punya Preferensi Diet",
+      "path": "gemini/benda/409 Igloo/igloo_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.142203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_manisan.md",
+      "title": "Struktur Kriosferik Manis di Tengah Metropolis Gerah",
+      "path": "gemini/benda/409 Igloo/igloo_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.142203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_map_folder.md",
+      "title": "Dokumen Beku di Antah Berantah",
+      "path": "gemini/benda/409 Igloo/igloo_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.143563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_masker_wajah.md",
+      "title": "Es Batu dan Kulit Kinclong Arktik",
+      "path": "gemini/benda/409 Igloo/igloo_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.143563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_mata_kucing.md",
+      "title": "Struktur Dingin dan Optik Felin di Pinggiran Kota",
+      "path": "gemini/benda/409 Igloo/igloo_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.143563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_medali.md",
+      "title": "Kejuaraan Es Batu dan Kehilangan yang Membekukan",
+      "path": "gemini/benda/409 Igloo/igloo_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.144563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_medusa.md",
+      "title": "Dinginnya Tatapan Tak Terlihat",
+      "path": "gemini/benda/409 Igloo/igloo_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.145504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_meme_lucu.md",
+      "title": "Markas Besar Humor Beku",
+      "path": "gemini/benda/409 Igloo/igloo_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.145504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_menanam_padi.md",
+      "title": "Proyek Mustahil di Tanah Beku",
+      "path": "gemini/benda/409 Igloo/igloo_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.146464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_mentega.md",
+      "title": "Konstruksi Licin nan Gurih",
+      "path": "gemini/benda/409 Igloo/igloo_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.146464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_mercusuar.md",
+      "title": "Konstruksi Kubah Es di Kawasan Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.146464+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_meriam.md",
+      "title": "Senjata Beku Pelancar Musim Semi",
+      "path": "gemini/benda/409 Igloo/igloo_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.147567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_mesin_diesel.md",
+      "title": "Termodinamika Aneh Rumah Es",
+      "path": "gemini/benda/409 Igloo/igloo_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.147567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_mesin_jet.md",
+      "title": "Proyek Relokasi Residen Beku",
+      "path": "gemini/benda/409 Igloo/igloo_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.148816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_mesin_tik.md",
+      "title": "Es dan Ketukan Kekal Abadi",
+      "path": "gemini/benda/409 Igloo/igloo_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.148816+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_meteor_jatuh.md",
+      "title": "Properti Kutub Selatan Di Tengah Keramaian Kota",
+      "path": "gemini/benda/409 Igloo/igloo_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.149795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_metode_modern_pesugihan_instan.md",
+      "title": "Panduan Cepat Menjadi Sultan Kutub",
+      "path": "gemini/benda/409 Igloo/igloo_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.149795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_mikrotransaksi.md",
+      "title": "Es Batu Berbayar di Kutub Digital",
+      "path": "gemini/benda/409 Igloo/igloo_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.150797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_minotaur.md",
+      "title": "Termostat untuk Seorang Bertanduk",
+      "path": "gemini/benda/409 Igloo/igloo_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.150797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_minuman_kaleng.md",
+      "title": "Es Batu Kaleng Dingin Sekali",
+      "path": "gemini/benda/409 Igloo/igloo_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.150797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_minyak_goreng.md",
+      "title": "Drama Dingin Minyak Panas",
+      "path": "gemini/benda/409 Igloo/igloo_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.152212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_mixer_kue.md",
+      "title": "Struktur Es Krim Vanila",
+      "path": "gemini/benda/409 Igloo/igloo_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.152212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_monopoli.md",
+      "title": "Properti Dingin Peluang Emas",
+      "path": "gemini/benda/409 Igloo/igloo_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.153473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_monumen.md",
+      "title": "Warisan Putih Sang Birokrat",
+      "path": "gemini/benda/409 Igloo/igloo_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.154579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Perihal Bongkahan Beku dan Hewan Peliharaan Bersisik",
+      "path": "gemini/benda/409 Igloo/igloo_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.154579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_nama_produk.md",
+      "title": "Operasi Pencitraan Kutub Selatan",
+      "path": "gemini/benda/409 Igloo/igloo_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.155585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_neanderthal.md",
+      "title": "Manual Membeku Otak",
+      "path": "gemini/benda/409 Igloo/igloo_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.156603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_night_market.md",
+      "title": "Kubah Riuh Es Abadi",
+      "path": "gemini/benda/409 Igloo/igloo_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.157401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_nitrogen_cair.md",
+      "title": "Manual Beku Nitrogen Atau Kenapa Penguin Memakai Topi Timah",
+      "path": "gemini/benda/409 Igloo/igloo_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.157401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_oli_mesin.md",
+      "title": "Struktur Dingin Di Iklim Terik",
+      "path": "gemini/benda/409 Igloo/igloo_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.158403+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_oven_(utk_makanan).md",
+      "title": "Struktur Es Dengan Interior Mengejutkan",
+      "path": "gemini/benda/409 Igloo/igloo_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.158778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pabrik.md",
+      "title": "Es Batu Salah Kutub",
+      "path": "gemini/benda/409 Igloo/igloo_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.158778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_pameran_budaya.md",
+      "title": "Es Batu Berbentuk Rumah di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.159780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_panci_presto.md",
+      "title": "Pesanan Tertukar Musim Salah",
+      "path": "gemini/benda/409 Igloo/igloo_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.159780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pandangan_alternatif.md",
+      "title": "Rumah Es Batu Atau Konspirasi Kulkas Raksasa",
+      "path": "gemini/benda/409 Igloo/igloo_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.159780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_panel_kontrol.md",
+      "title": "Struktur Salju Paling Rumit Sedunia",
+      "path": "gemini/benda/409 Igloo/igloo_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.161155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_papan_tulis.md",
+      "title": "Pedoman Beku Menuju Pencerahan Korporat",
+      "path": "gemini/benda/409 Igloo/igloo_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.161155+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_paradoks.md",
+      "title": "Struktur Dingin Pikiran Kusut",
+      "path": "gemini/benda/409 Igloo/igloo_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.162085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_partikel_subatomik.md",
+      "title": "Fisika Dingin dan Masalah Pemanas Kacang",
+      "path": "gemini/benda/409 Igloo/igloo_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.162818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_pasar_malam.md",
+      "title": "Proyek Arktik Di Khatulistiwa Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.162818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pasar_ternak.md",
+      "title": "Kubah Dingin di Neraka Lembah",
+      "path": "gemini/benda/409 Igloo/igloo_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.163820+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_pasir_hisap.md",
+      "title": "Kutub Selatan Salah Belok",
+      "path": "gemini/benda/409 Igloo/igloo_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.163820+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_patung_manusia_salju.md",
+      "title": "Perang Dingin Halaman Depan",
+      "path": "gemini/benda/409 Igloo/igloo_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.163820+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Es Balok Berbayar Bikin Gempar",
+      "path": "gemini/benda/409 Igloo/igloo_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.165208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_payung.md",
+      "title": "Eskimo Kota Payung Berwarna",
+      "path": "gemini/benda/409 Igloo/igloo_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.165630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_pejabat_penting.md",
+      "title": "Protokol Pembekuan Standar Nasional",
+      "path": "gemini/benda/409 Igloo/igloo_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.165630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_pelapisan_krom.md",
+      "title": "Monumen Dingin Mengkilap Pak Herman",
+      "path": "gemini/benda/409 Igloo/igloo_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.166632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_pelet_makanan_ternak.md",
+      "title": "Struktur Dingin Beraroma Unggas",
+      "path": "gemini/benda/409 Igloo/igloo_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.166632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_pemotong_kuku.md",
+      "title": "Kutukan Kutikula di Kubah Kutub",
+      "path": "gemini/benda/409 Igloo/igloo_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.167453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_penanda_buku.md",
+      "title": "Kepustakaan Kutub Utara Di Tengah Kota Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.167453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_penghapus_papan_tulis.md",
+      "title": "Stabilitas Struktural Berbahan Kapuk",
+      "path": "gemini/benda/409 Igloo/igloo_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.167453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_penimbunan_(hoarding_disorder).md",
+      "title": "Struktur Dingin Pikiran Hangat",
+      "path": "gemini/benda/409 Igloo/igloo_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.168636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_penjilidan.md",
+      "title": "Regulasi Beku Prosedur Kaku",
+      "path": "gemini/benda/409 Igloo/igloo_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.169889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_penumbuh_rambut.md",
+      "title": "Es Untuk Kepala Bersemi",
+      "path": "gemini/benda/409 Igloo/igloo_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.169889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_penyeberangan_jalan.md",
+      "title": "Monumen Kepatuhan Setengah Lingkaran",
+      "path": "gemini/benda/409 Igloo/igloo_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.170890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pepaya.md",
+      "title": "Manuver Pepaya di Lingkaran Arktik",
+      "path": "gemini/benda/409 Igloo/igloo_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.171637+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_percetakan.md",
+      "title": "Manual Dingin Untuk Mesin Cetak Panas",
+      "path": "gemini/benda/409 Igloo/igloo_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.171637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pergerakan_saham.md",
+      "title": "Transaksi Beku di Taman Kota",
+      "path": "gemini/benda/409 Igloo/igloo_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.172640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_permainan_bekel.md",
+      "title": "Struktur Dingin Permainan Lenting",
+      "path": "gemini/benda/409 Igloo/igloo_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.172640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_permainan_roguelike.md",
+      "title": "Kubah Es Abadi Permainan Acak",
+      "path": "gemini/benda/409 Igloo/igloo_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.172640+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_permainan_tebak_kata.md",
+      "title": "Eskimo Leksikal Logika",
+      "path": "gemini/benda/409 Igloo/igloo_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.173943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_persediaan.md",
+      "title": "Bangunan Es di Bawah Tanah Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.173943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_piala_kemenangan.md",
+      "title": "Prestasi Dingin Pak Akuntan",
+      "path": "gemini/benda/409 Igloo/igloo_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.173943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kepanikan Pucat di Departemen Rona",
+      "path": "gemini/benda/409 Igloo/igloo_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.175266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pipa_rokok.md",
+      "title": "Manifesto Termal Rumah Es",
+      "path": "gemini/benda/409 Igloo/igloo_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.175266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_plat_nomer_kendaraan.md",
+      "title": "Rumah Es Berlisensi Resmi",
+      "path": "gemini/benda/409 Igloo/igloo_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.176268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_plot_twist.md",
+      "title": "Kubah Salju Tempat Logika Berlibur",
+      "path": "gemini/benda/409 Igloo/igloo_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.176722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pohon_sakura.md",
+      "title": "Struktur Dingin dan Kembang Merah Jambu",
+      "path": "gemini/benda/409 Igloo/igloo_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.176722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pojok_terpencil_kota.md",
+      "title": "Fenomena Beku di Belokan Terlupakan",
+      "path": "gemini/benda/409 Igloo/igloo_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.177724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pompa_vakum.md",
+      "title": "Menemukan Arti Dingin yang Sesungguhnya",
+      "path": "gemini/benda/409 Igloo/igloo_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.177724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_prasasti.md",
+      "title": "Perdebatan Segi Enam Salju Kuno",
+      "path": "gemini/benda/409 Igloo/igloo_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.177724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_printer_dot_matrix.md",
+      "title": "Manual Konstruksi Es Berisik",
+      "path": "gemini/benda/409 Igloo/igloo_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.179223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_proposal_bisnis.md",
+      "title": "Proyeksi Es di Pasir Panas",
+      "path": "gemini/benda/409 Igloo/igloo_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.179223+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_prosotan.md",
+      "title": "Kubah Es dan Lereng Curam Kota Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.180226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_proyektor_presentasi.md",
+      "title": "Presentasi Beku di Kubah Putih",
+      "path": "gemini/benda/409 Igloo/igloo_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.180595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_pusat_oleh-oleh_khas.md",
+      "title": "Emporium Esensial Ekuator Estetis",
+      "path": "gemini/benda/409 Igloo/igloo_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.180595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_raja_midas.md",
+      "title": "Kubah Emas Di Kutub Entah Berantah",
+      "path": "gemini/benda/409 Igloo/igloo_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.181597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_rak_buku.md",
+      "title": "Ensiklopedia Beku Di Tengah Teriknya Jakarta",
+      "path": "gemini/benda/409 Igloo/igloo_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.181955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_ramalan_bintang.md",
+      "title": "Nasib Dingin di Bawah Rasi Kulkas",
+      "path": "gemini/benda/409 Igloo/igloo_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.181955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_rapat_rutin.md",
+      "title": "Rapat Rutin di Kutub Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.182957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_rautan_pensil.md",
+      "title": "Prosedur Pembekuan Formulir HB",
+      "path": "gemini/benda/409 Igloo/igloo_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.182957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_rice_cooker.md",
+      "title": "Resep Dingin Ambisi Panas",
+      "path": "gemini/benda/409 Igloo/igloo_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.182957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_roda_keberuntungan.md",
+      "title": "Algoritma Beku Kesempatan Kedua",
+      "path": "gemini/benda/409 Igloo/igloo_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.184344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_roller_coaster.md",
+      "title": "Petualangan Beku Roda Gila",
+      "path": "gemini/benda/409 Igloo/igloo_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.184920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_rolling_pin_kayu.md",
+      "title": "Eskimo Nyentrik Penggulung Adonan Salju",
+      "path": "gemini/benda/409 Igloo/igloo_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.185960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_ruang_guru.md",
+      "title": "Struktur Pendinginan Pendidikan Nasional",
+      "path": "gemini/benda/409 Igloo/igloo_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.185960+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_ruang_istirahat.md",
+      "title": "Panduan Definitif Bongkah Es Kantor",
+      "path": "gemini/benda/409 Igloo/igloo_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.186997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_rumah_kaca.md",
+      "title": "Anomali Suhu di Sudut Terlupakan",
+      "path": "gemini/benda/409 Igloo/igloo_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.186997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_sabuk_pengaman.md",
+      "title": "Prosedur Tetap Keselamatan Interior Beku",
+      "path": "gemini/benda/409 Igloo/igloo_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.188024+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_sabun_cuci_tangan.md",
+      "title": "Konstruksi Dingin dan Kebersihan Beraroma Pinus",
+      "path": "gemini/benda/409 Igloo/igloo_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.188024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_saham.md",
+      "title": "Salju di Bursa Efek",
+      "path": "gemini/benda/409 Igloo/igloo_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.189051+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "igloo_salon_kecantikan.md",
+      "title": "Esensi Estetika Arktik",
+      "path": "gemini/benda/409 Igloo/igloo_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.189051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_santan_kelapa.md",
+      "title": "Aroma Tropis di Nol Derajat Absolut",
+      "path": "gemini/benda/409 Igloo/igloo_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.189051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_saos_tomat.md",
+      "title": "Proyek Kubah Merah Lembap",
+      "path": "gemini/benda/409 Igloo/igloo_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.190085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_saripati.md",
+      "title": "Manual Membekukan Kehampaan",
+      "path": "gemini/benda/409 Igloo/igloo_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.190085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_scrabble.md",
+      "title": "Teka Teki Kata Beku",
+      "path": "gemini/benda/409 Igloo/igloo_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.191112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_script_otomatis.md",
+      "title": "Kubah Es dan Kode Ngaco",
+      "path": "gemini/benda/409 Igloo/igloo_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.191112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_seafood.md",
+      "title": "Es Dingin Hidangan Laut Panas",
+      "path": "gemini/benda/409 Igloo/igloo_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.192139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Terusan Menuju Radang Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.192139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_sebatang_bambu.md",
+      "title": "Konstruksi Dingin di Khatulistiwa Membara",
+      "path": "gemini/benda/409 Igloo/igloo_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.193166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_sekolah_hewan_peliharaan.md",
+      "title": "Eskalasi Eskimo di Kelas Fauna",
+      "path": "gemini/benda/409 Igloo/igloo_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.193166+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_seledri.md",
+      "title": "Struktur Dingin Untuk Sayuran Paling Meragukan",
+      "path": "gemini/benda/409 Igloo/igloo_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.194455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_semir_sepatu.md",
+      "title": "Misi Glasial Juru Semir",
+      "path": "gemini/benda/409 Igloo/igloo_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.194455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Fenomena Logam Lembek di Gang Melati",
+      "path": "gemini/benda/409 Igloo/igloo_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.195478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_serat_optik.md",
+      "title": "Struktur Dingin Koneksi Hangat",
+      "path": "gemini/benda/409 Igloo/igloo_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.195478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_serbet_meja.md",
+      "title": "Manual Bertahan Hidup di Properti Film Terlantar",
+      "path": "gemini/benda/409 Igloo/igloo_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.196480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_serbuk_gergaji.md",
+      "title": "Rumah Dingin dari Sisa Kayu",
+      "path": "gemini/benda/409 Igloo/igloo_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.196480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_seruling.md",
+      "title": "Konstruksi Es Nada Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.196480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_servis_online_berbayar.md",
+      "title": "Es Balok Dingin Harga Panas",
+      "path": "gemini/benda/409 Igloo/igloo_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.197768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_shower_gel.md",
+      "title": "Rumah Es Beraroma Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.197768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Es Batu Setengah Matang",
+      "path": "gemini/benda/409 Igloo/igloo_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.197768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_sisa_makanan.md",
+      "title": "Konspirasi Kriuk di Kutub Utara",
+      "path": "gemini/benda/409 Igloo/igloo_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.198771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_sistem_gacha.md",
+      "title": "Lotere Dingin dan Kemungkinan Hipotermia",
+      "path": "gemini/benda/409 Igloo/igloo_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.198771+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_sistem_operasi_komputer.md",
+      "title": "Pondok Es Berbasis Kernel Panik",
+      "path": "gemini/benda/409 Igloo/igloo_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.200073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_sistem_penanggalan.md",
+      "title": "Ketika Es Bertemu Ketetapan Waktu",
+      "path": "gemini/benda/409 Igloo/igloo_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.200659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_skuter.md",
+      "title": "Pengiriman Dingin Roda Dua",
+      "path": "gemini/benda/409 Igloo/igloo_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.200659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_sol_sepatu.md",
+      "title": "Konstruksi Kubah Dingin di Iklim Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.201772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_sop_ayam.md",
+      "title": "Struktur Dingin Rasa Kaldu Ayam",
+      "path": "gemini/benda/409 Igloo/igloo_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.201772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_sop_buntut.md",
+      "title": "Es Dingin Buntut Panas",
+      "path": "gemini/benda/409 Igloo/igloo_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.202853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_spesimen_yang_diawetkan.md",
+      "title": "Proyek Kubah Es dan Dilema Ikan Cupang Abadi",
+      "path": "gemini/benda/409 Igloo/igloo_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.203341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_spons_cuci_piring.md",
+      "title": "Ekspedisi Pencarian Busa Penyerap Kegelisahan",
+      "path": "gemini/benda/409 Igloo/igloo_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.203341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Manifesto Beku Sebuah Stapler",
+      "path": "gemini/benda/409 Igloo/igloo_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.204343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_stasiun_kereta_api.md",
+      "title": "Struktur Dingin di Jalur Tiga",
+      "path": "gemini/benda/409 Igloo/igloo_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.204343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_stempel.md",
+      "title": "Eskimo Mencari Validasi Administratif",
+      "path": "gemini/benda/409 Igloo/igloo_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.204343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_stiker_anak-anak.md",
+      "title": "Bangunan Es Berhias Senyum Plastik",
+      "path": "gemini/benda/409 Igloo/igloo_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.205619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_stop_kontak_listrik.md",
+      "title": "Proyek Pendinginan Tropis Profesor Alif",
+      "path": "gemini/benda/409 Igloo/igloo_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.205619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_sumur_tua.md",
+      "title": "Manifestasi Dingin di Tepi Sumur Bosan",
+      "path": "gemini/benda/409 Igloo/igloo_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.205619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_superfood.md",
+      "title": "Es Batu Berkata Lain",
+      "path": "gemini/benda/409 Igloo/igloo_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.206996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_surat_jalan_logistik.md",
+      "title": "Paket Dingin di Tempat Panas",
+      "path": "gemini/benda/409 Igloo/igloo_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.206996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_t-rex.md",
+      "title": "Suhu Tropis dan Gigi Raksasa",
+      "path": "gemini/benda/409 Igloo/igloo_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.207957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_taksi.md",
+      "title": "Struktur Dingin Di Persimpangan Keempat",
+      "path": "gemini/benda/409 Igloo/igloo_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.208669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tali_rafia.md",
+      "title": "Manual Merakit Ketidaknyamanan Artik",
+      "path": "gemini/benda/409 Igloo/igloo_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.208669+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_tali_tambang.md",
+      "title": "Es Batu Raksasa di Hamparan Pasir",
+      "path": "gemini/benda/409 Igloo/igloo_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.209672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_taman_kota.md",
+      "title": "Anomali Kubah Es Taman Kota",
+      "path": "gemini/benda/409 Igloo/igloo_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.209672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_taman_safari.md",
+      "title": "Konstruksi Arktik yang Keliru",
+      "path": "gemini/benda/409 Igloo/igloo_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.209672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_tanda_seru.md",
+      "title": "Struktur Es Yang Terlalu Bersemangat",
+      "path": "gemini/benda/409 Igloo/igloo_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.211082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_tanda_tanya.md",
+      "title": "Struktur Dingin Pertanyaan Membeku",
+      "path": "gemini/benda/409 Igloo/igloo_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.211512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tanduk_rusa.md",
+      "title": "Struktur Dingin Kepala Bertanduk",
+      "path": "gemini/benda/409 Igloo/igloo_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.211512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tanggal_merah_di_kalender.md",
+      "title": "Proklamasi Es Batu di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.212514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_taplak_meja.md",
+      "title": "Lipatan Esensial di Kutub Selatan Pinggiran Kota",
+      "path": "gemini/benda/409 Igloo/igloo_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.212514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_teko_minuman.md",
+      "title": "Konstruksi Kubah Es Di Musim Kemarau",
+      "path": "gemini/benda/409 Igloo/igloo_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.213353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_telenan_(alas_memotong).md",
+      "title": "Rahasia Beku Papan Pemotong Ajaib",
+      "path": "gemini/benda/409 Igloo/igloo_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.213353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_telepon_umum_jadul.md",
+      "title": "Kubus Beku dan Misteri Nada Sambung",
+      "path": "gemini/benda/409 Igloo/igloo_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.214355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_teleskop.md",
+      "title": "Observatorium Kubah Dingin Depok",
+      "path": "gemini/benda/409 Igloo/igloo_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.214355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_telur_(hasil_unggas_piaraan).md",
+      "title": "Telur Pantone dan Problematika Penguin",
+      "path": "gemini/benda/409 Igloo/igloo_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:40.214355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_tenaga_surya.md",
+      "title": "Eskimo Elektrik Yang Agak Mencurigakan",
+      "path": "gemini/benda/409 Igloo/igloo_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.215633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tepung_tapioka.md",
+      "title": "Monumen Kenyal di Khatulistiwa",
+      "path": "gemini/benda/409 Igloo/igloo_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.215633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tepung_terigu.md",
+      "title": "Ekspedisi Tepung Paling Utara",
+      "path": "gemini/benda/409 Igloo/igloo_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.216635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_termos.md",
+      "title": "Struktur Beku di Iklim Neraka",
+      "path": "gemini/benda/409 Igloo/igloo_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.216635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_terowongan.md",
+      "title": "Rahasia Dingin di Bawah Kubah Putih",
+      "path": "gemini/benda/409 Igloo/igloo_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.217725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_terumbu_karang.md",
+      "title": "Ekspedisi Akuatik Arktik Absurd",
+      "path": "gemini/benda/409 Igloo/igloo_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.217725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tikar_anyaman.md",
+      "title": "Proyek Arktik di Khatulistiwa Atau Kenapa Tikar Lebih Berbahaya Dari Matahari",
+      "path": "gemini/benda/409 Igloo/igloo_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.218727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_timbangan_badan.md",
+      "title": "Pondok Es Batu dan Timbangan Jiwa",
+      "path": "gemini/benda/409 Igloo/igloo_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.218727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tirai_jendela.md",
+      "title": "Dekorasi Dingin di Zona Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.218727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tisu_toilet.md",
+      "title": "Lelehan Higienis Arktik",
+      "path": "gemini/benda/409 Igloo/igloo_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.220142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_topi_fedora.md",
+      "title": "Konstruksi Dingin Topi Miring",
+      "path": "gemini/benda/409 Igloo/igloo_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.220142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_topi_timah.md",
+      "title": "Benteng Beku Pelindung Resep Acar",
+      "path": "gemini/benda/409 Igloo/igloo_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.221063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tornado.md",
+      "title": "Eskimo Lokal Bertemu Angin Lokal",
+      "path": "gemini/benda/409 Igloo/igloo_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.221063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_travel_murah.md",
+      "title": "Penginapan Es Batu Tropis Paling Ekonomis",
+      "path": "gemini/benda/409 Igloo/igloo_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.222065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tupai.md",
+      "title": "Konspirasi Beku Kenari Kolosal",
+      "path": "gemini/benda/409 Igloo/igloo_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.222684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_tutup_botol.md",
+      "title": "Kubah Penyumbat Dingin",
+      "path": "gemini/benda/409 Igloo/igloo_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.223074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo_uang_mainan.md",
+      "title": "Monopoli Hipotermia di Tanah Es",
+      "path": "gemini/benda/409 Igloo/igloo_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.223074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_ubin_lantai.md",
+      "title": "Monumen Keramik Kutub Selatan di Pekarangan Belakang",
+      "path": "gemini/benda/409 Igloo/igloo_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.224145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_ukuran_spasi.md",
+      "title": "Satu Spasi Menuju Kehancuran",
+      "path": "gemini/benda/409 Igloo/igloo_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.224145+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_ulat_bulu.md",
+      "title": "Rumah Es Berbulu dan Ketidaknyamanan Lainnya",
+      "path": "gemini/benda/409 Igloo/igloo_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.225139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_video_VHS.md",
+      "title": "Kutub Utara dan Kaset yang Terlupakan",
+      "path": "gemini/benda/409 Igloo/igloo_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.225139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_visual_novel.md",
+      "title": "Algoritma Asmara Arktik",
+      "path": "gemini/benda/409 Igloo/igloo_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.226142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_voucher_belanja.md",
+      "title": "Struktur Esensial Aspirasi Beku",
+      "path": "gemini/benda/409 Igloo/igloo_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.226142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_wahana_rumah_hantu.md",
+      "title": "Es Batu Menjerit Sunyi",
+      "path": "gemini/benda/409 Igloo/igloo_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.226925+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo_wajan_penggorengan.md",
+      "title": "Operasi Gunung Es di Pekarangan Tropis",
+      "path": "gemini/benda/409 Igloo/igloo_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.226925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_waterpark.md",
+      "title": "Eskapisme Setengah Beku",
+      "path": "gemini/benda/409 Igloo/igloo_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.226925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_writer_s_block.md",
+      "title": "Kubah Es Kreativitas Membeku",
+      "path": "gemini/benda/409 Igloo/igloo_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.228150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo_zat_besi.md",
+      "title": "Struktur Dingin dengan Tarikan Fatal",
+      "path": "gemini/benda/409 Igloo/igloo_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.228150+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 414,
+  "readingTimeMinutes": 2120,
+  "totalFileCount": 414,
+  "totalReadingTimeMinutes": 2120,
+  "lastUpdated": "2025-05-09T03:38:43.470099+00:00"
+}

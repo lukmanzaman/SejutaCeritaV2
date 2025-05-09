@@ -1,0 +1,2861 @@
+{
+  "name": "149 Paradoks",
+  "path": "gemini/benda/149 Paradoks",
+  "files": [
+    {
+      "name": "paradoks_CSS_di_html.md",
+      "title": "Aturan Gaya Hidup Yang Bercabang Ruwet",
+      "path": "gemini/benda/149 Paradoks/paradoks_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.034940+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_DLC_(Downloadable_Content).md",
+      "title": "Siklus Roti Panggang Tanpa Akhir",
+      "path": "gemini/benda/149 Paradoks/paradoks_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.034940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_Highlighter_warna-warni.md",
+      "title": "Goresan Neon Pembengkok Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.036080+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_Mesin_Babbage.md",
+      "title": "Logika Berkarat dan Tekstil Pemberontak",
+      "path": "gemini/benda/149 Paradoks/paradoks_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.036080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_TV_hitam_putih.md",
+      "title": "Manual Pengoperasian Kenyataan",
+      "path": "gemini/benda/149 Paradoks/paradoks_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.037126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_abakus_sempoa.md",
+      "title": "Hitungan Mundur Menuju Entah Berantah",
+      "path": "gemini/benda/149 Paradoks/paradoks_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.037126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_abominable_snowman.md",
+      "title": "Misteri Berbulu Di Atap Dunia",
+      "path": "gemini/benda/149 Paradoks/paradoks_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.037126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_acara_17_agustusan.md",
+      "title": "Piagam Kejuaraan Yang Tidak Bisa Dimenangkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.038469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_acara_sains_populer_di_tv.md",
+      "title": "Misteri Roti Lapis dan Ruang Hampa Pengetahuan",
+      "path": "gemini/benda/149 Paradoks/paradoks_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.038469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_agenda_kerja.md",
+      "title": "Memo Abadi Penjadwalan Ulang",
+      "path": "gemini/benda/149 Paradoks/paradoks_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.039444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_air_kelapa.md",
+      "title": "Regulasi Cairan Batok Tropis",
+      "path": "gemini/benda/149 Paradoks/paradoks_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.039444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_air_putih.md",
+      "title": "Cairan Bening Pengguncang Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.039444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_alat_dapur.md",
+      "title": "Konsekuensi Mengaduk Semesta",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.040446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_alat_kantor.md",
+      "title": "Stapler Yang Mendahului Zamannya",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.040446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_alat_medis.md",
+      "title": "Kisah Termometer yang Mengukur Kemarin",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.041722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_alat_pel.md",
+      "title": "Logika Licin Pel Pembersih Masa Depan",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.041722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_alat_pembuka_botol.md",
+      "title": "Benda Pembuka Tutup Yang Melawan Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.042932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_alat_pembuka_kaleng.md",
+      "title": "Benda Itu Membuka Lebih Dari Sekadar Tuna Kalengan",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.043445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_alat_peraga.md",
+      "title": "Demonstrasi Kucing Yang Mungkin Masih Hidup",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.043445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_alat_rumah_tangga.md",
+      "title": "Logika Pemanggang Roti Bertelepati",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.044447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_alat_sekolah.md",
+      "title": "Pensil Yang Terlalu Rajin",
+      "path": "gemini/benda/149 Paradoks/paradoks_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.044447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_aliran_minimalis.md",
+      "title": "Kesenangan Hampa Tanpa Akhir",
+      "path": "gemini/benda/149 Paradoks/paradoks_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.044447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_amuba.md",
+      "title": "Protozoa Penentang Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.045734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_anak_magang.md",
+      "title": "Laporan Magang Tentang Ketiadaan Hari Kemarin",
+      "path": "gemini/benda/149 Paradoks/paradoks_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.045734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_angin_sepoi-sepoi.md",
+      "title": "Hembusan Pikiran Ruwet",
+      "path": "gemini/benda/149 Paradoks/paradoks_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.045734+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_angka_keberuntungan.md",
+      "title": "Angka Tujuh yang Agak Miring",
+      "path": "gemini/benda/149 Paradoks/paradoks_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.047107+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_angka_sial.md",
+      "title": "Problematika Penghitungan Ganjil Kota Minus",
+      "path": "gemini/benda/149 Paradoks/paradoks_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.047107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_animatronik.md",
+      "title": "Mesin Bingung dari Rawa Pening",
+      "path": "gemini/benda/149 Paradoks/paradoks_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.048109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_antrian_panjang.md",
+      "title": "Barisan Yang Tak Pernah Sampai",
+      "path": "gemini/benda/149 Paradoks/paradoks_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.048109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_api_unggun.md",
+      "title": "Kayu Bakar Logika Membara",
+      "path": "gemini/benda/149 Paradoks/paradoks_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.048939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_apokalips_zombie.md",
+      "title": "Formulir Pengajuan Kiamat yang Tertunda",
+      "path": "gemini/benda/149 Paradoks/paradoks_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.048939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_aromaterapi.md",
+      "title": "Minyak Esensial Membuat Hidup Lebih Rumit",
+      "path": "gemini/benda/149 Paradoks/paradoks_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.049941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_asap_tebal.md",
+      "title": "Gudang Berasap Sebelum Terbakar",
+      "path": "gemini/benda/149 Paradoks/paradoks_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.049941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_asinan_acar.md",
+      "title": "Guci Acar yang Melawan Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.049941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_aspirin.md",
+      "title": "Sakit Kepala Yang Lebih Menarik Dari Biasanya",
+      "path": "gemini/benda/149 Paradoks/paradoks_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.051328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_atap_genteng.md",
+      "title": "Solusi Genteng Anti Kebocoran Akal Sehat",
+      "path": "gemini/benda/149 Paradoks/paradoks_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.051800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_babi_hutan.md",
+      "title": "Binatang Liar yang Memusingkan Regulasi",
+      "path": "gemini/benda/149 Paradoks/paradoks_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.051800+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_baca_pidato.md",
+      "title": "Podium Yang Mungkin Tidak Ada",
+      "path": "gemini/benda/149 Paradoks/paradoks_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.052801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bahasa_hewan.md",
+      "title": "Burung Beo Yang Mungkin Berbohong Tentang Kebohongannya",
+      "path": "gemini/benda/149 Paradoks/paradoks_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.052801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bahasa_non-verbal.md",
+      "title": "Seni Diam Seribu Makna",
+      "path": "gemini/benda/149 Paradoks/paradoks_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.052801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_balai_kota.md",
+      "title": "Manifestasi Birokratis Secangkir Kopi",
+      "path": "gemini/benda/149 Paradoks/paradoks_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.053802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_balapan_karung.md",
+      "title": "Lompatan Terakhir Yang Pertama",
+      "path": "gemini/benda/149 Paradoks/paradoks_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.053802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_balon_udara_mainan.md",
+      "title": "Benda Terbang yang Enggan Mengangkasa",
+      "path": "gemini/benda/149 Paradoks/paradoks_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.055062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bambu.md",
+      "title": "Manual Bambu Anti Patah Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.055062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_banana_split.md",
+      "title": "Mahakarya Pencernaan yang Membingungkan Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.056064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bandara.md",
+      "title": "Gerbang Yang Sebenarnya Tidak Ingin Anda Temukan",
+      "path": "gemini/benda/149 Paradoks/paradoks_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.056489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bantal_leher.md",
+      "title": "Bantal Pembunuh Keseimbangan Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.056489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_barang_KW_imitasi.md",
+      "title": "Kembaran yang Lebih Aneh dari Aslinya",
+      "path": "gemini/benda/149 Paradoks/paradoks_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.057519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_barang_dari_kayu.md",
+      "title": "Lemari Kecil Penyimpan Lemari Besar",
+      "path": "gemini/benda/149 Paradoks/paradoks_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.057519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_barang_sekali_pakai.md",
+      "title": "Wadah Kopi Yang Menolak Pergi",
+      "path": "gemini/benda/149 Paradoks/paradoks_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.058437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_batu_permata.md",
+      "title": "Kristal Itu Ada Jika Kau Tak Peduli",
+      "path": "gemini/benda/149 Paradoks/paradoks_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.058437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_batu_sungai.md",
+      "title": "Kerikil yang Menggelinding Memecah Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.059440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_belajar_sistem_flashcard.md",
+      "title": "Kartu Kecil Pemutar Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.059440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_bengkel_servis_perbaikan.md",
+      "title": "Bengkel Tempat Logika Parkir Sembarangan",
+      "path": "gemini/benda/149 Paradoks/paradoks_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.059440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_benih.md",
+      "title": "Kebun Raya Pemutar Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.060717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_berburu.md",
+      "title": "Ekspedisi Menangkap Logika Liar",
+      "path": "gemini/benda/149 Paradoks/paradoks_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.060717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_beton.md",
+      "title": "Fondasi Goyah Logika Struktural",
+      "path": "gemini/benda/149 Paradoks/paradoks_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.060717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bilangan_tak_berhingga.md",
+      "title": "Keputusan Pembulatan Kosmik Skala Kecil",
+      "path": "gemini/benda/149 Paradoks/paradoks_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.062085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bintang_laut.md",
+      "title": "Makhluk Bercabang Lima dan Masalah Logika Pantai",
+      "path": "gemini/benda/149 Paradoks/paradoks_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.062085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bis_kota.md",
+      "title": "Perihal Efisiensi dan Halte yang Ogah Ditinggalkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.063087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_blender_dapur.md",
+      "title": "Perangkat Dapur Penentu Hasrat Esok Hari",
+      "path": "gemini/benda/149 Paradoks/paradoks_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.063087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_bola_kristal.md",
+      "title": "Debat Kusir Melawan Takdir Diskonan",
+      "path": "gemini/benda/149 Paradoks/paradoks_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.063087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_bonsai.md",
+      "title": "Pohon Mungil Yang Membuat Pusing Kepala",
+      "path": "gemini/benda/149 Paradoks/paradoks_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.064377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bor_tanah.md",
+      "title": "Kegagalan Spektakuler Sebuah Bor Murah",
+      "path": "gemini/benda/149 Paradoks/paradoks_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.064377+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "paradoks_botol_susu_bayi.md",
+      "title": "Misteri Puting Karet Penghasil Kebingungan",
+      "path": "gemini/benda/149 Paradoks/paradoks_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.064377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_branding_produk.md",
+      "title": "Sabun Pelupa Pasar Sasaran",
+      "path": "gemini/benda/149 Paradoks/paradoks_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.065899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_brownies_coklat.md",
+      "title": "Kue Coklat Pembengkok Ruang Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.065899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_buah_apukat.md",
+      "title": "Alpukat Kuantum Pak Barnaby",
+      "path": "gemini/benda/149 Paradoks/paradoks_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.066999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_buket_bunga.md",
+      "title": "Bunga Untuk Seseorang Yang Mungkin Takkan Pernah Memutuskannya",
+      "path": "gemini/benda/149 Paradoks/paradoks_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.066999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_buku_bergambar.md",
+      "title": "Ensiklopedia Ilustratif Ketidakmungkinan Sehari-hari",
+      "path": "gemini/benda/149 Paradoks/paradoks_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.066999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_buku_mewarnai.md",
+      "title": "Pigmen Pembengkok Realita Milik Bambang",
+      "path": "gemini/benda/149 Paradoks/paradoks_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.068035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Tata Bahasa Untuk Penjelajah Waktu Amatir",
+      "path": "gemini/benda/149 Paradoks/paradoks_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.068035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_buku_tahunan.md",
+      "title": "Kisah Kusut Foto Tahunan Sekolah",
+      "path": "gemini/benda/149 Paradoks/paradoks_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.069061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_buku_teka-teki_silang.md",
+      "title": "Kerumitan Kosmik Kotak-Kotak Hitam Putih",
+      "path": "gemini/benda/149 Paradoks/paradoks_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.069061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_buku_tulis.md",
+      "title": "Agenda Absurditas Tak Terhindarkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.070171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bumper_cars.md",
+      "title": "Arena Tabrakan Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.070171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_bunga_bangkai.md",
+      "title": "Bunga Yang Mekar Sebelum Ditanam",
+      "path": "gemini/benda/149 Paradoks/paradoks_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.070171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_bunga_matahari.md",
+      "title": "Ketika Kuaci Berpikir Terlalu Keras",
+      "path": "gemini/benda/149 Paradoks/paradoks_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.071235+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_bungkus_dari_daun_pisang.md",
+      "title": "Logika Lipat di Warung Pojok",
+      "path": "gemini/benda/149 Paradoks/paradoks_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.072260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_burung_dodo.md",
+      "title": "Kegemparan Unggas Temporal Mauritius",
+      "path": "gemini/benda/149 Paradoks/paradoks_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.072260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_cacing_tanah.md",
+      "title": "Manual Perawatan Lumbricus yang Membingungkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.072260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_cahaya_bulan.md",
+      "title": "Dilema Iluminasi Halaman Belakang",
+      "path": "gemini/benda/149 Paradoks/paradoks_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.073284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_capybara.md",
+      "title": "Kapibara Itu Ada Sekaligus Tiada Sampai Formulir Terisi",
+      "path": "gemini/benda/149 Paradoks/paradoks_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.073284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_cara_baru_pengawetan_makanan.md",
+      "title": "Salad Kentang yang Menolak Usai",
+      "path": "gemini/benda/149 Paradoks/paradoks_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.074315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_cat_air.md",
+      "title": "Lukisan Yang Sebaiknya Tidak Dilukis",
+      "path": "gemini/benda/149 Paradoks/paradoks_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.074315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_caviar.md",
+      "title": "Telur Ikan Yang Mungkin Tidak Pernah Ada",
+      "path": "gemini/benda/149 Paradoks/paradoks_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.074315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_celengan.md",
+      "title": "Babi Tanah Liat Penyimpan Hampa",
+      "path": "gemini/benda/149 Paradoks/paradoks_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.075429+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_cengkeh.md",
+      "title": "Dilema Biji Kering Pengharum Semesta",
+      "path": "gemini/benda/149 Paradoks/paradoks_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.075429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_cerita_versi_revisionis.md",
+      "title": "Kronik Kentang Terbang Sukamundur",
+      "path": "gemini/benda/149 Paradoks/paradoks_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.076454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_cheat_game.md",
+      "title": "Kode Konami Untuk Kaus Kaki Hilang",
+      "path": "gemini/benda/149 Paradoks/paradoks_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.077106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_cryptozoology.md",
+      "title": "Unggas Punah Yang Lupa Mati",
+      "path": "gemini/benda/149 Paradoks/paradoks_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.077106+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_cumi-cumi.md",
+      "title": "Entitas Bertentakel dan Kekacauan Kronologis",
+      "path": "gemini/benda/149 Paradoks/paradoks_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.078108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_daerah_kutub.md",
+      "title": "Manual Pengoperasian Beku",
+      "path": "gemini/benda/149 Paradoks/paradoks_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.078108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Renyah Skala Rumah Tangga",
+      "path": "gemini/benda/149 Paradoks/paradoks_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.078108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_dasar_palung_mariana.md",
+      "title": "Tekanan Pikiran di Kedalaman Tak Terduga",
+      "path": "gemini/benda/149 Paradoks/paradoks_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.079434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_daun_kering.md",
+      "title": "Fenomena Foliar Paling Membingungkan Sejak Salad Caesar",
+      "path": "gemini/benda/149 Paradoks/paradoks_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.079434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_debu.md",
+      "title": "Debu Kemarin Yang Bersin Hari Ini",
+      "path": "gemini/benda/149 Paradoks/paradoks_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.079434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_deja_vu.md",
+      "title": "Pintu Putar yang Mungkin Lupa Diberi Pelumas Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.080751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_dendeng.md",
+      "title": "Regulasi Daging Kering Yang Menggigit",
+      "path": "gemini/benda/149 Paradoks/paradoks_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.080751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_diet_keto.md",
+      "title": "Lemak Logis dan Kekacauan Karbohidrat",
+      "path": "gemini/benda/149 Paradoks/paradoks_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.081753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_diet_paleo.md",
+      "title": "Manusia Gua Modern Dengan Perut Buncit",
+      "path": "gemini/benda/149 Paradoks/paradoks_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.082158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_dispenser.md",
+      "title": "Gelas Setengah Penuh Setengah Kosong Setengah Aneh",
+      "path": "gemini/benda/149 Paradoks/paradoks_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.082158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_dramatic_exit.md",
+      "title": "Perihal Kemustahilan Keluar Kantor Tepat Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.083159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_dungeon_gelap.md",
+      "title": "Manual Pemeliharaan Lorong Bawah Standar Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.083159+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perpustakaan Probabilitas Pagi Hari",
+      "path": "gemini/benda/149 Paradoks/paradoks_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.084159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_emas_sepuhan.md",
+      "title": "Debat Sengit Mengenai Keberadaan Sendok Teh",
+      "path": "gemini/benda/149 Paradoks/paradoks_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.084159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_ending_alternatif.md",
+      "title": "Buku Pegangan Menuju Hari Esok yang Telah Lalu",
+      "path": "gemini/benda/149 Paradoks/paradoks_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.084159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_es_campur.md",
+      "title": "Manis Dingin Pelanggar Kausalitas",
+      "path": "gemini/benda/149 Paradoks/paradoks_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.085516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_flash_disk.md",
+      "title": "Stik Memori Penyebab Sakit Kepala Temporal",
+      "path": "gemini/benda/149 Paradoks/paradoks_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.086074+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_font_pairing.md",
+      "title": "Fontabulus Rex Paradoxa",
+      "path": "gemini/benda/149 Paradoks/paradoks_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.086619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_food_court.md",
+      "title": "Warung Waktu yang Agak Macet",
+      "path": "gemini/benda/149 Paradoks/paradoks_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.086619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_fotokopi.md",
+      "title": "Mesin Penyalin Yang Berpikir Terlalu Keras",
+      "path": "gemini/benda/149 Paradoks/paradoks_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.086619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_gado-gado.md",
+      "title": "Sayuran Yang Mempertanyakan Realitas",
+      "path": "gemini/benda/149 Paradoks/paradoks_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.087892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_game_RPG.md",
+      "title": "Dunia Digital Tempat Logika Pergi Berlibur",
+      "path": "gemini/benda/149 Paradoks/paradoks_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.087892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_game_bajakan.md",
+      "title": "Komputer Ini Mungkin Sedang Mengalami Hari Yang Aneh",
+      "path": "gemini/benda/149 Paradoks/paradoks_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.089118+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_game_open_world.md",
+      "title": "Panduan Selamat Datang Yang Tak Pernah Usai",
+      "path": "gemini/benda/149 Paradoks/paradoks_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.089118+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_ganggang.md",
+      "title": "Riwayat Aneh Koloni Alga Pemikir",
+      "path": "gemini/benda/149 Paradoks/paradoks_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.090120+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_garansi.md",
+      "title": "Sertifikat Absurditas Tingkat Lanjut",
+      "path": "gemini/benda/149 Paradoks/paradoks_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.090499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_gayung_air.md",
+      "title": "Kegemparan Hidrolik di Lorong Kaktus",
+      "path": "gemini/benda/149 Paradoks/paradoks_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.090499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_genangan.md",
+      "title": "Trotoar Itu Berbau Selasa Pagi",
+      "path": "gemini/benda/149 Paradoks/paradoks_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.091501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_gergaji.md",
+      "title": "Kepingan Waktu Di Bengkel Belakang",
+      "path": "gemini/benda/149 Paradoks/paradoks_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.091501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_grafika_komputer.md",
+      "title": "Mesin Pengolah Ketidakmungkinan Logis",
+      "path": "gemini/benda/149 Paradoks/paradoks_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.091501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_gula_pasir.md",
+      "title": "Anomali Kristal Kebahagiaan",
+      "path": "gemini/benda/149 Paradoks/paradoks_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.092793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_gurita.md",
+      "title": "Gurita Yang Mengacaukan Kemarin",
+      "path": "gemini/benda/149 Paradoks/paradoks_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.092793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_hadiah_promo.md",
+      "title": "Misteri Sepasang Kaus Kaki Kuantum",
+      "path": "gemini/benda/149 Paradoks/paradoks_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.093795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_halloween.md",
+      "title": "Labu Laknat Pembengkok Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.094187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_handuk_mandi.md",
+      "title": "Misteri Higroskopis yang Meresahkan Jiwa",
+      "path": "gemini/benda/149 Paradoks/paradoks_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.094671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_happily_ever_after.md",
+      "title": "Sertifikat Bahagia Atau Setidaknya Tidak Terlalu Sengsara",
+      "path": "gemini/benda/149 Paradoks/paradoks_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.094671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_hidroponik.md",
+      "title": "Logika Cair Kebun Pak Bejo",
+      "path": "gemini/benda/149 Paradoks/paradoks_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.095673+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_higienitas.md",
+      "title": "Kebersihan Mutlak Penyebab Noda Membandel",
+      "path": "gemini/benda/149 Paradoks/paradoks_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.096278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_hitungan_1+1=2.md",
+      "title": "Kegemparan Angka yang Tak Terbantahkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.096278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_hompimpa.md",
+      "title": "Manual Goyang Telapak",
+      "path": "gemini/benda/149 Paradoks/paradoks_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.097281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_idle_game.md",
+      "title": "Pohon Detik Pak Budi",
+      "path": "gemini/benda/149 Paradoks/paradoks_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.097281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_igloo.md",
+      "title": "Anomali Beku di Garis Khatulistiwa",
+      "path": "gemini/benda/149 Paradoks/paradoks_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.097281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_ikan_bandeng.md",
+      "title": "Misteri Bandeng Pembengkok Ruang Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.098604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_ilalang_(alang-alang).md",
+      "title": "Misteri Rumput Liar yang Ogah Diurus",
+      "path": "gemini/benda/149 Paradoks/paradoks_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.098604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_info_genetik_DNA.md",
+      "title": "Insiden Kromosom yang Kurang Kooperatif",
+      "path": "gemini/benda/149 Paradoks/paradoks_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.098604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_interpretive_dance.md",
+      "title": "Tarian Melipatgandakan Ketiadaan Biskuit",
+      "path": "gemini/benda/149 Paradoks/paradoks_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.099983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kantong Celana Yang Membenci Fisika",
+      "path": "gemini/benda/149 Paradoks/paradoks_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.099983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_jadwal_mendadak.md",
+      "title": "Kegentingan Ruang Rapat Empat Setengah",
+      "path": "gemini/benda/149 Paradoks/paradoks_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.100986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_jagung.md",
+      "title": "Teka Teki Tongkol Tak Terjelaskan",
+      "path": "gemini/benda/149 Paradoks/paradoks_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.100986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_jahe.md",
+      "title": "Jahe Yang Seharusnya Tidak Ada",
+      "path": "gemini/benda/149 Paradoks/paradoks_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.102379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_jajanan_pasar.md",
+      "title": "Paradoks Klepon Terakhir",
+      "path": "gemini/benda/149 Paradoks/paradoks_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.102379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_jaket.md",
+      "title": "Lapisan Luar Ketidakmungkinan Logis",
+      "path": "gemini/benda/149 Paradoks/paradoks_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.102379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_jaket_hujan.md",
+      "title": "Jas Hujan Pencegah Lembap",
+      "path": "gemini/benda/149 Paradoks/paradoks_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.103381+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_jam_saku.md",
+      "title": "Arloji Yang Ragu Pada Hari Kamis",
+      "path": "gemini/benda/149 Paradoks/paradoks_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.104091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_jamu_tradisional.md",
+      "title": "Ramuan Ajaib Pembelah Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.104091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_jaring_laba-laba.md",
+      "title": "Serat Kusut Logika Pak Lurah",
+      "path": "gemini/benda/149 Paradoks/paradoks_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.105094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_jaring_nelayan.md",
+      "title": "Jala Kusut Logika Pantai Pasrah",
+      "path": "gemini/benda/149 Paradoks/paradoks_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.105094+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_jebakan_perangkap.md",
+      "title": "Perangkap di Lipatan Kertas",
+      "path": "gemini/benda/149 Paradoks/paradoks_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.105893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_jembatan_gantung.md",
+      "title": "Jembatan Goyang Teori Atau Kematian Pasti",
+      "path": "gemini/benda/149 Paradoks/paradoks_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.105893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_jepit_rambut.md",
+      "title": "Insiden Orde Kaus Kaki",
+      "path": "gemini/benda/149 Paradoks/paradoks_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.105893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_jepitan_baju.md",
+      "title": "Fenomena Fundamental Gantung Diri Tekstil",
+      "path": "gemini/benda/149 Paradoks/paradoks_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.105893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_jimat_keberuntungan.md",
+      "title": "Batu Pembawa Riuh Rendah",
+      "path": "gemini/benda/149 Paradoks/paradoks_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.107384+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_jump_scare.md",
+      "title": "Apartemen Yang Mengulang Dirinya Sendiri",
+      "path": "gemini/benda/149 Paradoks/paradoks_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.107384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_kaca_pembesar.md",
+      "title": "Paradoks Amplop Coklat Lembah Geming",
+      "path": "gemini/benda/149 Paradoks/paradoks_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.108712+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kafein.md",
+      "title": "Logika Cair Pagi Hari",
+      "path": "gemini/benda/149 Paradoks/paradoks_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.109138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kain_sutra.md",
+      "title": "Pedoman Penanganan Sutra Anti-Intip",
+      "path": "gemini/benda/149 Paradoks/paradoks_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.109865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kaktus.md",
+      "title": "Kaktus yang Menyusut dan Teori Lainnya",
+      "path": "gemini/benda/149 Paradoks/paradoks_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.109865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kaldu.md",
+      "title": "Misteri Mangkok Yang Mungkin Berisi Sup",
+      "path": "gemini/benda/149 Paradoks/paradoks_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.110867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kalender_meja.md",
+      "title": "Keganjilan Rutin Setiap Selasa Ketiga",
+      "path": "gemini/benda/149 Paradoks/paradoks_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.111314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kalkun.md",
+      "title": "Logika Unggas Sebelum Dipanggang",
+      "path": "gemini/benda/149 Paradoks/paradoks_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.111314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kamera_film.md",
+      "title": "Rol Film Yang Mengguncang Kewarasan Sedikit",
+      "path": "gemini/benda/149 Paradoks/paradoks_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.112316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kamera_pinhole.md",
+      "title": "Rekaman Ganjil Kotak Havermut",
+      "path": "gemini/benda/149 Paradoks/paradoks_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.112316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kamera_polaroid.md",
+      "title": "Mesin Pembeku Kontradiksi Seketika",
+      "path": "gemini/benda/149 Paradoks/paradoks_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.113316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kapak_batu.md",
+      "title": "Bilah Logika Prasejarah Modern",
+      "path": "gemini/benda/149 Paradoks/paradoks_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.113777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kapsul_obat.md",
+      "title": "Pil Biru Atau Pil Biru Lainnya",
+      "path": "gemini/benda/149 Paradoks/paradoks_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.113777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kapur.md",
+      "title": "Teorema Debu Kapur Yang Mengguncang Dunia",
+      "path": "gemini/benda/149 Paradoks/paradoks_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.114780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kapur_barus_(camphor).md",
+      "title": "Aroma Absurditas Kamper Terakhir",
+      "path": "gemini/benda/149 Paradoks/paradoks_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.114780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_karaoke.md",
+      "title": "Balada Skor Sempurna Si Fals Minor",
+      "path": "gemini/benda/149 Paradoks/paradoks_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.114780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_karat_logam.md",
+      "title": "Logam Menggugat Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.116076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_karet_gelang.md",
+      "title": "Karet Gelang yang Mengikat Nalar",
+      "path": "gemini/benda/149 Paradoks/paradoks_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.116076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kari_ayam.md",
+      "title": "Ayam yang Menghantui Logika Dapur",
+      "path": "gemini/benda/149 Paradoks/paradoks_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.117287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_karnaval.md",
+      "title": "Tiket Gratis Menuju Kebingungan Kronis",
+      "path": "gemini/benda/149 Paradoks/paradoks_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.118407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kartu_koleksi.md",
+      "title": "Perburuan Paling Mustahil di Rak Paling Berdebu",
+      "path": "gemini/benda/149 Paradoks/paradoks_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.118407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_kartu_kredit.md",
+      "title": "Logika Emas Hitam Plastik",
+      "path": "gemini/benda/149 Paradoks/paradoks_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.119494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kartu_remi.md",
+      "title": "Pertaruhan Yang Agak Membingungkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.119494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_karung_goni.md",
+      "title": "Prosedur Goni Tak Berujung",
+      "path": "gemini/benda/149 Paradoks/paradoks_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.120631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kastil_kuno.md",
+      "title": "Batu Itu Tidak Seharusnya Berputar",
+      "path": "gemini/benda/149 Paradoks/paradoks_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.120631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kata-kata_motivasi.md",
+      "title": "Akademi Penyemangat Paling Membingungkan Sedunia",
+      "path": "gemini/benda/149 Paradoks/paradoks_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.121644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kayu_bakar.md",
+      "title": "Tumpukan Yang Seharusnya Tidak Pernah Rapi",
+      "path": "gemini/benda/149 Paradoks/paradoks_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.121644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_keamanan_siber.md",
+      "title": "Benteng Yang Menjaga Dari Dalam",
+      "path": "gemini/benda/149 Paradoks/paradoks_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.122667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kecepatan_download.md",
+      "title": "Perihal Kecepatan Unduh dan Sifat Dasar Ruang Waktu di Warnet Pojok",
+      "path": "gemini/benda/149 Paradoks/paradoks_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.122667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_kedelai.md",
+      "title": "Polemik Polong yang Membingungkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.122667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kelinci.md",
+      "title": "Lompatan Logika Si Telinga Panjang",
+      "path": "gemini/benda/149 Paradoks/paradoks_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.123700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kembang_api.md",
+      "title": "Perayaan Yang Sebaiknya Dilupakan Saja",
+      "path": "gemini/benda/149 Paradoks/paradoks_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.124445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kenaikan_gaji.md",
+      "title": "Gaji Naik Dompet Tetap Rata",
+      "path": "gemini/benda/149 Paradoks/paradoks_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.124445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kenaikan_pangkat.md",
+      "title": "Jenjang Karir Menuju Ketiadaan",
+      "path": "gemini/benda/149 Paradoks/paradoks_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.125400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kepunahan_dinosaurus.md",
+      "title": "Bersin yang Mengguncang Kapur",
+      "path": "gemini/benda/149 Paradoks/paradoks_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.125400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_keramba_ikan.md",
+      "title": "Dunia Basah yang Membingungkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.126670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_keramik_antik.md",
+      "title": "Guci Yang Benci Kepastian",
+      "path": "gemini/benda/149 Paradoks/paradoks_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.126670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_keran_air.md",
+      "title": "Dilema Tetesan Terakhir di Lorong Pemikiran",
+      "path": "gemini/benda/149 Paradoks/paradoks_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.126670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kerja_part_time.md",
+      "title": "Ruang Tunggu Kemustahilan Paruh Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.127672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kertas_kado.md",
+      "title": "Hadiah Yang Sebaiknya Tidak Dibuka",
+      "path": "gemini/benda/149 Paradoks/paradoks_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.128426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kertas_karbon.md",
+      "title": "Formulir Yang Mengubah Segalanya",
+      "path": "gemini/benda/149 Paradoks/paradoks_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.128426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_keyboard_komputer.md",
+      "title": "Tombol Ketidakpastian Universal",
+      "path": "gemini/benda/149 Paradoks/paradoks_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.129428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kincir_angin.md",
+      "title": "Baling Baling Ketidakpastian Logis",
+      "path": "gemini/benda/149 Paradoks/paradoks_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.129428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kloning_makhluk.md",
+      "title": "Domba Domba Tak Terhitung Milik Pak Slamet",
+      "path": "gemini/benda/149 Paradoks/paradoks_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.129428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kolam_renang.md",
+      "title": "Kolam Renang Kebingungan Abadi",
+      "path": "gemini/benda/149 Paradoks/paradoks_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.130746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kolong_tempat_tidur.md",
+      "title": "Kasus Hilangnya Kaus Kaki dan Teori Ruang Lipat Lokal",
+      "path": "gemini/benda/149 Paradoks/paradoks_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.130746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_komik_jepang_(manga).md",
+      "title": "Misteri Kertas Komik Yang Seharusnya Ada",
+      "path": "gemini/benda/149 Paradoks/paradoks_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.130746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kompor.md",
+      "title": "Kompor Warisan Yang Ogah Dimengerti",
+      "path": "gemini/benda/149 Paradoks/paradoks_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.132365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_koper.md",
+      "title": "Koper Barnaby dan Kebingungan Ruang Waktu Lokal",
+      "path": "gemini/benda/149 Paradoks/paradoks_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.132884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kota_obat.md",
+      "title": "Pil Bahagia Tanpa Efek Samping Kecuali Satu",
+      "path": "gemini/benda/149 Paradoks/paradoks_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.132884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kota_pintar_(smart_city).md",
+      "title": "Manual Pengoperasian Kota yang Lupa Cara Berpikir",
+      "path": "gemini/benda/149 Paradoks/paradoks_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.133886+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kotak_kardus.md",
+      "title": "Prosedur Standar Operasional Kotak Bertentangan",
+      "path": "gemini/benda/149 Paradoks/paradoks_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.133886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kotak_pensil.md",
+      "title": "Misteri Logam Pipih Penyimpan Grafit",
+      "path": "gemini/benda/149 Paradoks/paradoks_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.134965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_kristal_salju.md",
+      "title": "Riwayat Dingin Formula Heksagonal",
+      "path": "gemini/benda/149 Paradoks/paradoks_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.134965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kuburan_kapal.md",
+      "title": "Logika Laut Lepas Bengkok",
+      "path": "gemini/benda/149 Paradoks/paradoks_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.135967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kubus_rubik.md",
+      "title": "Enigma Enam Warna Memusingkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.136370+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kuda_nil.md",
+      "title": "Mamalia Mengapung di Samudra Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.136370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kue_macaron.md",
+      "title": "Misteri Gula Bubuk yang Mendahului Telurnya",
+      "path": "gemini/benda/149 Paradoks/paradoks_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.137372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kunci_inggris.md",
+      "title": "Alat Kerja Bapak Kebenaran",
+      "path": "gemini/benda/149 Paradoks/paradoks_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.137372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_kupon_diskon.md",
+      "title": "Voucher Valhalla Menanti Pembeli Berikutnya",
+      "path": "gemini/benda/149 Paradoks/paradoks_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.137372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kupu-kupu.md",
+      "title": "Kupu Kupu Penyebab Senin Pagi Berulang",
+      "path": "gemini/benda/149 Paradoks/paradoks_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.138868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_kursi_goyang.md",
+      "title": "Yang Menyenangkan dari Sebuah Ketidakpastian Goyang",
+      "path": "gemini/benda/149 Paradoks/paradoks_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.138868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_labirin.md",
+      "title": "Kekusutan Logis Sang Dosen Pelupa",
+      "path": "gemini/benda/149 Paradoks/paradoks_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.139871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_lada_hitam.md",
+      "title": "Kiamat Kecil Beraroma Lada Hitam",
+      "path": "gemini/benda/149 Paradoks/paradoks_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.140507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_lagu_jadul.md",
+      "title": "Balada Kemarin yang Akan Datang Besok",
+      "path": "gemini/benda/149 Paradoks/paradoks_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.140507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_lagu_pengantar_tidur.md",
+      "title": "Balada Logika Sebelum Terlelap",
+      "path": "gemini/benda/149 Paradoks/paradoks_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.141509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_lampion.md",
+      "title": "Paradoks Menyala Remang Remang",
+      "path": "gemini/benda/149 Paradoks/paradoks_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.141509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_lampu_sorot.md",
+      "title": "Terang Yang Bikin Pening Kepala",
+      "path": "gemini/benda/149 Paradoks/paradoks_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.142351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_lampu_tidur.md",
+      "title": "Masalah Temporal di Ruang Redup",
+      "path": "gemini/benda/149 Paradoks/paradoks_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.142351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_latihan_kebugaran.md",
+      "title": "Otot Yang Berpikir Terlalu Keras",
+      "path": "gemini/benda/149 Paradoks/paradoks_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.143353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_layang-layang.md",
+      "title": "Angin Tak Tentu Arah Benda Gantung",
+      "path": "gemini/benda/149 Paradoks/paradoks_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.143353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_layout_dark_mode.md",
+      "title": "Kegelapan yang Terang Benderang di Layar Ponsel Barnaby",
+      "path": "gemini/benda/149 Paradoks/paradoks_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.143353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_lemak_nabati.md",
+      "title": "Margarin Ajaib Pembawa Bingung",
+      "path": "gemini/benda/149 Paradoks/paradoks_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.144663+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_lemari_laci.md",
+      "title": "Manifesto Laci Keempat",
+      "path": "gemini/benda/149 Paradoks/paradoks_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.144663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_lilin_ulang_tahun.md",
+      "title": "Misteri Api Abadi di Atas Kue Tart",
+      "path": "gemini/benda/149 Paradoks/paradoks_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.144663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_mahkota.md",
+      "title": "Topi Baja Yang Mengira Dirinya Raja",
+      "path": "gemini/benda/149 Paradoks/paradoks_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.146038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_mahluk_mitologi.md",
+      "title": "Labirin Identitas Departemen Perizinan",
+      "path": "gemini/benda/149 Paradoks/paradoks_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.146038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_main_hujan.md",
+      "title": "Fenomena Kurang Basah di Hari Gerimis",
+      "path": "gemini/benda/149 Paradoks/paradoks_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.147040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_makanan_beku.md",
+      "title": "Hidangan Beku Menentang Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.147040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_makanan_impor.md",
+      "title": "Inspektorat Buah Pikiran Impor",
+      "path": "gemini/benda/149 Paradoks/paradoks_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.148009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_makanan_manis.md",
+      "title": "Manisnya Memori Esok Hari",
+      "path": "gemini/benda/149 Paradoks/paradoks_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.149011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_makanan_mentah.md",
+      "title": "Ketika Mentah Justru Terlalu Matang",
+      "path": "gemini/benda/149 Paradoks/paradoks_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.149011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_manisan.md",
+      "title": "Manisan Membelah Ruang Waktu Sebentar",
+      "path": "gemini/benda/149 Paradoks/paradoks_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.149011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_marmer.md",
+      "title": "Departemen Patung Marmer Mustahil",
+      "path": "gemini/benda/149 Paradoks/paradoks_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.150470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_masker_wajah.md",
+      "title": "Logika Lembap di Balik Kain Katun",
+      "path": "gemini/benda/149 Paradoks/paradoks_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.150470+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_maskot_hewan.md",
+      "title": "Riwayat Ganjil Seekor Hidung Panjang",
+      "path": "gemini/benda/149 Paradoks/paradoks_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.151473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_mata_kucing.md",
+      "title": "Kucing Schrödinger Minum Susu",
+      "path": "gemini/benda/149 Paradoks/paradoks_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.151473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_medali.md",
+      "title": "Sebuah Medali Untuk Kegagalan Spektakuler",
+      "path": "gemini/benda/149 Paradoks/paradoks_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.151473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_meja_bundar_ksatria.md",
+      "title": "Protokol Kepahlawanan Dan Secangkir Teh Basi",
+      "path": "gemini/benda/149 Paradoks/paradoks_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.152767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_meme_lucu.md",
+      "title": "Ketika Logika Terpingkal Pingkal",
+      "path": "gemini/benda/149 Paradoks/paradoks_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.152767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_mengukus_(steaming).md",
+      "title": "Uap Tanpa Angka",
+      "path": "gemini/benda/149 Paradoks/paradoks_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.153769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_mercusuar.md",
+      "title": "Debat Temporal di Tepi Jurang Kewarasan",
+      "path": "gemini/benda/149 Paradoks/paradoks_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.154254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_mesin_diesel.md",
+      "title": "Paradoks Pengapian Pak Tua Chumley",
+      "path": "gemini/benda/149 Paradoks/paradoks_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.154254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_mesin_jet.md",
+      "title": "Departemen Pengiriman Sebelum Ditemukan",
+      "path": "gemini/benda/149 Paradoks/paradoks_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.155257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_mesin_tik.md",
+      "title": "Mesin Ketik Pencipta Lubang Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.155257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_mesin_uap.md",
+      "title": "Uap Kemarin Sore Hari Ini",
+      "path": "gemini/benda/149 Paradoks/paradoks_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.156399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_meteor_jatuh.md",
+      "title": "Ketika Batu Angkasa Salah Alamat",
+      "path": "gemini/benda/149 Paradoks/paradoks_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.156399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_metode_modern_pesugihan_instan.md",
+      "title": "Manual Praktis Memperkaya Diri Sekaligus Memiskinkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.157400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_mikrotransaksi.md",
+      "title": "Mesin Pembingung Pikiran Berbayar",
+      "path": "gemini/benda/149 Paradoks/paradoks_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.157400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_minotaur.md",
+      "title": "Labirin Logika Pak Kepala Sapi",
+      "path": "gemini/benda/149 Paradoks/paradoks_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.157400+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_minuman_kaleng.md",
+      "title": "Kaleng Yang Mungkin Tidak Ada Isinya",
+      "path": "gemini/benda/149 Paradoks/paradoks_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.158782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_mixer_kue.md",
+      "title": "Mesin Adonan Pemutar Balik Fakta",
+      "path": "gemini/benda/149 Paradoks/paradoks_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.158782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_monopoli.md",
+      "title": "Tata Kelola Ketidakjelasan Maksimal",
+      "path": "gemini/benda/149 Paradoks/paradoks_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.158782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_museum.md",
+      "title": "Galeri Tempat Kemarin Belum Tiba",
+      "path": "gemini/benda/149 Paradoks/paradoks_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.160115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_nail_art.md",
+      "title": "Jari Jari Membelah Realitas",
+      "path": "gemini/benda/149 Paradoks/paradoks_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.160115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_nama_produk.md",
+      "title": "Agensi Penamaan Benda Yang Seharusnya Tidak Ada",
+      "path": "gemini/benda/149 Paradoks/paradoks_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.161118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_night_market.md",
+      "title": "Riuh Rendah di Pasar Senja Tak Berujung",
+      "path": "gemini/benda/149 Paradoks/paradoks_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.161118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_nitrogen_cair.md",
+      "title": "Kopi Pagi yang Menolak Hukum Termodinamika",
+      "path": "gemini/benda/149 Paradoks/paradoks_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.161118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_nonton_maraton_(binge_watching).md",
+      "title": "Sofa Abadi Sang Akuntan",
+      "path": "gemini/benda/149 Paradoks/paradoks_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.162527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_oli_mesin.md",
+      "title": "Mesin Penyangkal Logika Milik Pak Parno",
+      "path": "gemini/benda/149 Paradoks/paradoks_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.163686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pameran_budaya.md",
+      "title": "Pameran Yang Mungkin Sebaiknya Tidak Pernah Ada",
+      "path": "gemini/benda/149 Paradoks/paradoks_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.164463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_panci_presto.md",
+      "title": "Nasib Mujur Panci Bertekanan Aneh",
+      "path": "gemini/benda/149 Paradoks/paradoks_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.165225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_pandangan_alternatif.md",
+      "title": "Lembaga Kajian Kenapa Barang Hilang Begitu Saja",
+      "path": "gemini/benda/149 Paradoks/paradoks_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.165225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_papan_tulis.md",
+      "title": "Teka Teki Kapur Abadi Ruang Tiga Bravo",
+      "path": "gemini/benda/149 Paradoks/paradoks_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.166227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_partikel_subatomik.md",
+      "title": "Masalah Kecil Seputar Kaus Kaki yang Menghilang",
+      "path": "gemini/benda/149 Paradoks/paradoks_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.166227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_pasar_malam.md",
+      "title": "Riuh Rendah Logika Terjungkir",
+      "path": "gemini/benda/149 Paradoks/paradoks_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.166227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_pasar_ternak.md",
+      "title": "Hewan Yang Datang Kemarin",
+      "path": "gemini/benda/149 Paradoks/paradoks_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.167543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_pasir_hisap.md",
+      "title": "Lubang Lumpur Logika Lancung",
+      "path": "gemini/benda/149 Paradoks/paradoks_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.167543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_payung.md",
+      "title": "Payung Yang Memilih Waktunya Sendiri",
+      "path": "gemini/benda/149 Paradoks/paradoks_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.167543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_pejabat_penting.md",
+      "title": "Pejabat Yang Ada Sekaligus Tiada",
+      "path": "gemini/benda/149 Paradoks/paradoks_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.168990+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_pelapisan_krom.md",
+      "title": "Kilap Melawan Ketiadaan",
+      "path": "gemini/benda/149 Paradoks/paradoks_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.168990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pelet_makanan_ternak.md",
+      "title": "Logika Pakan Unggas Kabupaten Gundul",
+      "path": "gemini/benda/149 Paradoks/paradoks_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.169992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pembajakan_(konteks_pertanian).md",
+      "title": "Panen Paradox di Lembah Ganyong",
+      "path": "gemini/benda/149 Paradoks/paradoks_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.169992+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_pemotong_kuku.md",
+      "title": "Logika Kelingking dan Misteri Kaus Kaki",
+      "path": "gemini/benda/149 Paradoks/paradoks_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.171365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_penanda_buku.md",
+      "title": "Penanda Buku Yang Terlalu Tepat Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.171365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_penghapus_karet.md",
+      "title": "Benda Kecil Pembuat Lubang Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.172369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_penghapus_papan_tulis.md",
+      "title": "Bencana Logis di Departemen Filsafat Terapan",
+      "path": "gemini/benda/149 Paradoks/paradoks_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.173372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_penimbunan_(hoarding_disorder).md",
+      "title": "Epik Elastisitas Barnaby Grumbles",
+      "path": "gemini/benda/149 Paradoks/paradoks_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.173910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_penjilidan.md",
+      "title": "Manual Penjilidan Diri Sendiri",
+      "path": "gemini/benda/149 Paradoks/paradoks_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.173910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_penumbuh_rambut.md",
+      "title": "Kepala yang Berpikir Terlalu Keras",
+      "path": "gemini/benda/149 Paradoks/paradoks_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.174913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_penyeberangan_jalan.md",
+      "title": "Perihal Trotoar Kuantum dan Niat Beli Roti",
+      "path": "gemini/benda/149 Paradoks/paradoks_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.174913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pepaya.md",
+      "title": "Nasib Buah Oranye Pemikir",
+      "path": "gemini/benda/149 Paradoks/paradoks_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.175754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_percetakan.md",
+      "title": "Manual Yang Tak Bisa Dicetak",
+      "path": "gemini/benda/149 Paradoks/paradoks_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.175754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pergerakan_saham.md",
+      "title": "Fluktuasi Emosional Teko Teh",
+      "path": "gemini/benda/149 Paradoks/paradoks_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.176756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_perhiasan_imitasi.md",
+      "title": "Gelang yang Hampir Tidak Berharga",
+      "path": "gemini/benda/149 Paradoks/paradoks_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.176756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_permainan_bekel.md",
+      "title": "Kegelisahan Tingkat Lanjut Permainan Tradisional",
+      "path": "gemini/benda/149 Paradoks/paradoks_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.176756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_permainan_roguelike.md",
+      "title": "Hidup Berulang Kali Memang Melelahkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.178087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_permainan_tebak_kata.md",
+      "title": "Klub Pecinta Ambigu Kota Beringin",
+      "path": "gemini/benda/149 Paradoks/paradoks_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.178087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_perpustakaan.md",
+      "title": "Manual Pengembalian Buku yang Terjebak Paradoks",
+      "path": "gemini/benda/149 Paradoks/paradoks_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.179090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_persediaan.md",
+      "title": "Gudang Tanpa Dasar",
+      "path": "gemini/benda/149 Paradoks/paradoks_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.179566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_piala_kemenangan.md",
+      "title": "Trofi Paling Tidak Diinginkan Sejagad",
+      "path": "gemini/benda/149 Paradoks/paradoks_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.180133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Hilangnya Si Biru Genit",
+      "path": "gemini/benda/149 Paradoks/paradoks_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.180721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pintu_keluar.md",
+      "title": "Pintu Keluar Adalah Konsep Relatif",
+      "path": "gemini/benda/149 Paradoks/paradoks_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.180721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pipa_pvc.md",
+      "title": "Instalasi Yang Menentang Keteraturan",
+      "path": "gemini/benda/149 Paradoks/paradoks_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.181723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pipa_rokok.md",
+      "title": "Asap yang Melengkungkan Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.181723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_plat_nomer_kendaraan.md",
+      "title": "Enigma Besi Berangka Di Aspal Ibu Kota",
+      "path": "gemini/benda/149 Paradoks/paradoks_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.182835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_plot_twist.md",
+      "title": "Logika Melingkar Teh Pagi Pak Broto",
+      "path": "gemini/benda/149 Paradoks/paradoks_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.182835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_pohon_sakura.md",
+      "title": "Urusan Departemen Pohon Aneh",
+      "path": "gemini/benda/149 Paradoks/paradoks_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.183943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_pompa_vakum.md",
+      "title": "Ruang Hampa Berpikir Keras",
+      "path": "gemini/benda/149 Paradoks/paradoks_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.183943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_popcorn.md",
+      "title": "Ledakan Jagung Pemikir",
+      "path": "gemini/benda/149 Paradoks/paradoks_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.184945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_powerbank.md",
+      "title": "Baterai Cadangan Penyebab Sakit Kepala Temporal",
+      "path": "gemini/benda/149 Paradoks/paradoks_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.184945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_prasasti.md",
+      "title": "Batu Yang Berpikir Terlalu Keras",
+      "path": "gemini/benda/149 Paradoks/paradoks_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.185756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_printer_dot_matrix.md",
+      "title": "Cetakan Waktu yang Tersendat",
+      "path": "gemini/benda/149 Paradoks/paradoks_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.185756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_proposal_bisnis.md",
+      "title": "Proposal Paling Progresif Perihal Proposisi Proposal",
+      "path": "gemini/benda/149 Paradoks/paradoks_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.186838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_proyektor_presentasi.md",
+      "title": "Logika Cair di Ruang Seminar Empat",
+      "path": "gemini/benda/149 Paradoks/paradoks_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.186838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_pusat_oleh-oleh_khas.md",
+      "title": "Gerai Khas Yang Mungkin Tidak Ada",
+      "path": "gemini/benda/149 Paradoks/paradoks_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.187789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_raja_midas.md",
+      "title": "Sentuhan Yang Berkemungkinan Besar Merepotkan",
+      "path": "gemini/benda/149 Paradoks/paradoks_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.187789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_rak_buku.md",
+      "title": "Masalah Kategorikal Rak Paling Tertentu",
+      "path": "gemini/benda/149 Paradoks/paradoks_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.188722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_ramalan_bintang.md",
+      "title": "Takdir yang Salah Alamat",
+      "path": "gemini/benda/149 Paradoks/paradoks_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.188722+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_rapat_rutin.md",
+      "title": "Agenda Membahas Agenda Itu Sendiri",
+      "path": "gemini/benda/149 Paradoks/paradoks_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.189917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_rautan_pensil.md",
+      "title": "Alat Tulis Pembalik Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.189917+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_rice_cooker.md",
+      "title": "Dilema Dapur Dimensi Keempat",
+      "path": "gemini/benda/149 Paradoks/paradoks_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.190842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_roda_keberuntungan.md",
+      "title": "Nasib Berputar Aneh Pekan Ini",
+      "path": "gemini/benda/149 Paradoks/paradoks_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.190842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_roller_coaster.md",
+      "title": "Jalur Logika yang Melingkar di Taman Hiburan Kuantum",
+      "path": "gemini/benda/149 Paradoks/paradoks_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.190842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_rolling_pin_kayu.md",
+      "title": "Gulungan Kayu Penyebab Sakit Kepala Logis",
+      "path": "gemini/benda/149 Paradoks/paradoks_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.192279+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_ruang_guru.md",
+      "title": "Peraturan Flamingo dan Kopi Rasa Penyesalan",
+      "path": "gemini/benda/149 Paradoks/paradoks_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.192279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_ruang_istirahat.md",
+      "title": "Episentrum Kafein Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.193281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_rumah_kaca.md",
+      "title": "Bilik Kaca Berisi Keanehan Iklim",
+      "path": "gemini/benda/149 Paradoks/paradoks_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.194159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_rumput.md",
+      "title": "Teorema Halaman Hijau Barnaby",
+      "path": "gemini/benda/149 Paradoks/paradoks_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.194159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_sabuk_pengaman.md",
+      "title": "Sabuk Pengaman Paling Aman Sedunia",
+      "path": "gemini/benda/149 Paradoks/paradoks_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.195161+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_sabun_cuci_tangan.md",
+      "title": "Episode Busa Pembersih Realitas",
+      "path": "gemini/benda/149 Paradoks/paradoks_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.195161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_saham.md",
+      "title": "Logika Pasar yang Berputar Balik",
+      "path": "gemini/benda/149 Paradoks/paradoks_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.202896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_salon_kecantikan.md",
+      "title": "Cantik Itu Relatif Rumit",
+      "path": "gemini/benda/149 Paradoks/paradoks_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.203900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_saos_tomat.md",
+      "title": "Botol Merah Melawan Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.209241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_saripati.md",
+      "title": "Departemen Ekstraksi Substansi Utama",
+      "path": "gemini/benda/149 Paradoks/paradoks_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.209241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_scrabble.md",
+      "title": "Kejuaraan Kata Kontradiktif Tingkat Kelurahan",
+      "path": "gemini/benda/149 Paradoks/paradoks_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.210846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_script_otomatis.md",
+      "title": "Kasus Yang Menguap Sebelum Dimulai",
+      "path": "gemini/benda/149 Paradoks/paradoks_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.210846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Terusan Menuju Entah Berantah",
+      "path": "gemini/benda/149 Paradoks/paradoks_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.211848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_sebatang_bambu.md",
+      "title": "Polemik Ruas Tak Berujung",
+      "path": "gemini/benda/149 Paradoks/paradoks_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.211848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_sekolah_hewan_peliharaan.md",
+      "title": "Manual Menggonggong Menuju Pencerahan",
+      "path": "gemini/benda/149 Paradoks/paradoks_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.212784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_seledri.md",
+      "title": "Sayuran Hijau Melawan Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.212784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_semir_sepatu.md",
+      "title": "Kilap Abadi Mengguncang Rutinitas Pagi",
+      "path": "gemini/benda/149 Paradoks/paradoks_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.213786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_semprotan_serangga.md",
+      "title": "Semprotan Pencegah Kemunculan Hama",
+      "path": "gemini/benda/149 Paradoks/paradoks_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.213786+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam yang Membuat Pilihan Menjadi Pilihan yang Sulit Dipilih",
+      "path": "gemini/benda/149 Paradoks/paradoks_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.213786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_serat_optik.md",
+      "title": "Koneksi Tak Terhubung Sempurna",
+      "path": "gemini/benda/149 Paradoks/paradoks_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.215128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_serbet_meja.md",
+      "title": "Kain Lipat Pemutar Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.215128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_serbuk_gergaji.md",
+      "title": "Ensiklopedia Partikel Kayu Temporal",
+      "path": "gemini/benda/149 Paradoks/paradoks_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.215128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_seruling.md",
+      "title": "Seruling Anti-Sosial Pak Finch",
+      "path": "gemini/benda/149 Paradoks/paradoks_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.216548+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_servis_online_berbayar.md",
+      "title": "Solusi Berlangganan Kemelut Harian",
+      "path": "gemini/benda/149 Paradoks/paradoks_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.216548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_sinar_matahari.md",
+      "title": "Operasi Pembekuan Surya Minor",
+      "path": "gemini/benda/149 Paradoks/paradoks_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.217550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_singgasana.md",
+      "title": "Kursi Kosong Lebih Berkuasa",
+      "path": "gemini/benda/149 Paradoks/paradoks_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.217550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_sisa_makanan.md",
+      "title": "Kotak Makan Siang Yang Melawan Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.217550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_sistem_gacha.md",
+      "title": "Mesin Peluang Mutlak Kota Probabilitas",
+      "path": "gemini/benda/149 Paradoks/paradoks_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.218835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_sistem_operasi_komputer.md",
+      "title": "Perangkat Lunak Pemikir Tingkat Tinggi",
+      "path": "gemini/benda/149 Paradoks/paradoks_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.218835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_skuter.md",
+      "title": "Skuter Yang Memikirkan Dirinya Sendiri",
+      "path": "gemini/benda/149 Paradoks/paradoks_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.219837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_slow_cooking.md",
+      "title": "Daging Yang Mengingkari Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.220222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_sol_sepatu.md",
+      "title": "Mencari Jati Diri Lewat Tapak Sepatu",
+      "path": "gemini/benda/149 Paradoks/paradoks_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.220222+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_sop_ayam.md",
+      "title": "Sup Yang Memasak Dirinya Sendiri",
+      "path": "gemini/benda/149 Paradoks/paradoks_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.221224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_sop_buntut.md",
+      "title": "Warisan Buntut Waktu Pak Bejo",
+      "path": "gemini/benda/149 Paradoks/paradoks_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.221224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_spesimen_yang_diawetkan.md",
+      "title": "Acar Aneh Abadi",
+      "path": "gemini/benda/149 Paradoks/paradoks_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.222085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_spons_cuci_piring.md",
+      "title": "Dilema Serat Sintetis Di Ambang Wastafel",
+      "path": "gemini/benda/149 Paradoks/paradoks_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.222085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Paradoks Energi Sang Pegawai Lembur",
+      "path": "gemini/benda/149 Paradoks/paradoks_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.223087+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Logika Logam Penjepret Kertas",
+      "path": "gemini/benda/149 Paradoks/paradoks_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.223087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_stasiun_kereta_api.md",
+      "title": "Peron Antah Berantah Tak Pernah Tepat Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.223087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_stempel.md",
+      "title": "Cap Basah Absurditas Tingkat Tinggi",
+      "path": "gemini/benda/149 Paradoks/paradoks_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.225502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_stiker_anak-anak.md",
+      "title": "Lembaran Tipis Penyebab Sakit Kepala",
+      "path": "gemini/benda/149 Paradoks/paradoks_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.225502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_stiker_di_medsos.md",
+      "title": "Dilema Stiker Digital yang Menusuk Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.225502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_stop_kontak_listrik.md",
+      "title": "Koneksi Logika yang Sedikit Korslet",
+      "path": "gemini/benda/149 Paradoks/paradoks_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.226941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_suara_pengumuman.md",
+      "title": "Pengumuman Yang Sebaiknya Diabaikan Saja",
+      "path": "gemini/benda/149 Paradoks/paradoks_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.226941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_sumur_tua.md",
+      "title": "Sumur Yang Selalu Hampir Penuh",
+      "path": "gemini/benda/149 Paradoks/paradoks_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.227943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_superfood.md",
+      "title": "Santapan Sehat Perusak Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.227943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_sushi_sashimi.md",
+      "title": "Ikan Mentah Yang Malu Malu",
+      "path": "gemini/benda/149 Paradoks/paradoks_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.227943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_taksi.md",
+      "title": "Kendaraan Umum Menuju Ketidakpastian Logis",
+      "path": "gemini/benda/149 Paradoks/paradoks_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.229274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_tali_jemuran.md",
+      "title": "Polemik Serat Sintetis",
+      "path": "gemini/benda/149 Paradoks/paradoks_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.229274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_tali_tambang.md",
+      "title": "Simpul Tak Terpecahkan Pak Broto",
+      "path": "gemini/benda/149 Paradoks/paradoks_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.229274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_taman_bermain.md",
+      "title": "Taman Tempat Kesenangan Bersembunyi",
+      "path": "gemini/benda/149 Paradoks/paradoks_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.230768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_taman_kota.md",
+      "title": "Hari Selasa yang Sangat Mungkin Tidak Terjadi",
+      "path": "gemini/benda/149 Paradoks/paradoks_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.230768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_tanda_seru.md",
+      "title": "Departemen Keheranan Permanen",
+      "path": "gemini/benda/149 Paradoks/paradoks_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.231771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_tanda_tanya.md",
+      "title": "Misteri Penanda Ketidakjelasan Gemplong Lor",
+      "path": "gemini/benda/149 Paradoks/paradoks_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.231771+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_tanduk_rusa.md",
+      "title": "Dilema Ruminansia Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.231771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_tanggal_merah_di_kalender.md",
+      "title": "Fenomena Kelenderius Kebingungan Nasional",
+      "path": "gemini/benda/149 Paradoks/paradoks_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.233077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_taplak_meja.md",
+      "title": "Masalah Kotak Kotak di Meja Nomor Tujuh",
+      "path": "gemini/benda/149 Paradoks/paradoks_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.233077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_teknik_sampling.md",
+      "title": "Riset Absurditas Tingkat Kelurahan",
+      "path": "gemini/benda/149 Paradoks/paradoks_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.234079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_teko_minuman.md",
+      "title": "Hidup Adalah Teko Setengah Penuh Setengah Kosong",
+      "path": "gemini/benda/149 Paradoks/paradoks_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.234564+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_telepon_umum_jadul.md",
+      "title": "Gagang Berdengung di Persimpangan Kemarin",
+      "path": "gemini/benda/149 Paradoks/paradoks_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.234564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_teleskop.md",
+      "title": "Ketika Optik Bertemu Oplosan Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.235566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_telur_(hasil_unggas_piaraan).md",
+      "title": "Masa Depan yang Sudah Menetas",
+      "path": "gemini/benda/149 Paradoks/paradoks_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:44.235566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_tenaga_surya.md",
+      "title": "Kegelapan Terang Benderang Sukamaju",
+      "path": "gemini/benda/149 Paradoks/paradoks_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.236519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_tepung_tapioka.md",
+      "title": "Misteri Kenyal Tak Terhingga",
+      "path": "gemini/benda/149 Paradoks/paradoks_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.236519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_tepung_terigu.md",
+      "title": "Karung Yang Kadang Ada Kadang Tiada",
+      "path": "gemini/benda/149 Paradoks/paradoks_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.237522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_termometer.md",
+      "title": "Termometer Yang Membenci Logika",
+      "path": "gemini/benda/149 Paradoks/paradoks_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.237522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_termos.md",
+      "title": "Termos Tersebut Menyimpan Lebih Dari Sekadar Kopi Panas",
+      "path": "gemini/benda/149 Paradoks/paradoks_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.237522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_terowongan.md",
+      "title": "Lubang Keluar Yang Juga Pintu Masuk",
+      "path": "gemini/benda/149 Paradoks/paradoks_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.238841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_terumbu_karang.md",
+      "title": "Riwayat Ganjil Terumbu Karang Yang Mungkin Ada",
+      "path": "gemini/benda/149 Paradoks/paradoks_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.238841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_tikar_anyaman.md",
+      "title": "Dilema Kusut Sehelai Pandan",
+      "path": "gemini/benda/149 Paradoks/paradoks_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.239843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_tiket_konser.md",
+      "title": "Tiket Menuju Ketidakpastian Pasti",
+      "path": "gemini/benda/149 Paradoks/paradoks_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.240292+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_topi_fedora.md",
+      "title": "Topi Yang Menguji Kesabaran Ruang Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.240292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_topi_timah.md",
+      "title": "Logam Pelindung Kepala dan Kekacauan Frekuensi",
+      "path": "gemini/benda/149 Paradoks/paradoks_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.241295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_tornado.md",
+      "title": "Angin Ribut Pengantar Paket Pribadi",
+      "path": "gemini/benda/149 Paradoks/paradoks_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.242338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_travel_murah.md",
+      "title": "Tiket Promo Menuju Kemarin Sore",
+      "path": "gemini/benda/149 Paradoks/paradoks_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.242338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_tupai.md",
+      "title": "Seekor Vertebrata Kecil dan Problematika Kenari",
+      "path": "gemini/benda/149 Paradoks/paradoks_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.243351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_tutup_botol.md",
+      "title": "Logika Sumbat Semesta",
+      "path": "gemini/benda/149 Paradoks/paradoks_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.243351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_uang_mainan.md",
+      "title": "Inflasi Imajinasi di Gang Buntu",
+      "path": "gemini/benda/149 Paradoks/paradoks_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.244376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_ubin_lantai.md",
+      "title": "Lantai Yang Memikirkan Dirinya Sendiri",
+      "path": "gemini/benda/149 Paradoks/paradoks_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.245411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_ukuran_spasi.md",
+      "title": "Jarak Antar Kata Yang Mengacaukan Segalanya",
+      "path": "gemini/benda/149 Paradoks/paradoks_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.245411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_ulat_bulu.md",
+      "title": "Si Ulat Pemikir yang Hampir Melipat Ruang Waktu",
+      "path": "gemini/benda/149 Paradoks/paradoks_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.246438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_video_VHS.md",
+      "title": "Kaset Kusut Mengusik Kosmos Kecil",
+      "path": "gemini/benda/149 Paradoks/paradoks_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.246438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_visual_novel.md",
+      "title": "Algoritma Asmara Pak Agus",
+      "path": "gemini/benda/149 Paradoks/paradoks_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.247462+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_voucher_belanja.md",
+      "title": "Sertifikat Penghematan Yang Menentang Logika Belanja",
+      "path": "gemini/benda/149 Paradoks/paradoks_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.247462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paradoks_wahana_rumah_hantu.md",
+      "title": "Panduan Lengkap Mengisi Formulir Keluhan Ketidaknyamanan Temporal",
+      "path": "gemini/benda/149 Paradoks/paradoks_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.248498+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "paradoks_waterpark.md",
+      "title": "Aqua Paradoxica Basah Kuyup",
+      "path": "gemini/benda/149 Paradoks/paradoks_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.248498+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "paradoks_writer_s_block.md",
+      "title": "Tinta yang Menolak Kertas",
+      "path": "gemini/benda/149 Paradoks/paradoks_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.248498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paradoks_zat_besi.md",
+      "title": "Ketika Sendok Menolak Suapan",
+      "path": "gemini/benda/149 Paradoks/paradoks_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:44.249525+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 407,
+  "readingTimeMinutes": 2107,
+  "totalFileCount": 407,
+  "totalReadingTimeMinutes": 2107,
+  "lastUpdated": "2025-05-09T03:33:55.777601+00:00"
+}

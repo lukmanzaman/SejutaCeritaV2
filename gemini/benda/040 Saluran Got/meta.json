@@ -1,0 +1,2854 @@
+{
+  "name": "040 Saluran Got",
+  "path": "gemini/benda/040 Saluran Got",
+  "files": [
+    {
+      "name": "saluran_got_DLC_(Downloadable_Content).md",
+      "title": "Peradaban Hilang di Bawah Tutup Besi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.938242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_Highlighter_warna-warni.md",
+      "title": "Cahaya Neon di Bawah Peradaban Beton",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.939548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_Mesin_Babbage.md",
+      "title": "Perhitungan Presisi Pipa Pembuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.939548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_TV_hitam_putih.md",
+      "title": "Agenda Tersembunyi Saluran Pembuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.940670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_abakus_sempoa.md",
+      "title": "Akustika Selokan dan Aritmatika Kuno",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.940670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_abominable_snowman.md",
+      "title": "Misteri Saluran Pembuangan yang Berbulu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.941679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_acara_sains_populer_di_tv.md",
+      "title": "Misteri Subterranean Paling Ilmiah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.941679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_acara_tv_jadul.md",
+      "title": "Selokan Menyiarkan Kembali Masa Lalu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.942682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_agenda_kerja.md",
+      "title": "Manuver Strategis di Bawah Trotoar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.943682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_air_kelapa.md",
+      "title": "Misteri Cairan Tropis Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.943682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_air_putih.md",
+      "title": "Riwayat Hidraulik Seorang Pria Resah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.944797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_alat_dapur.md",
+      "title": "Misteri Sendok Garpu Dalam Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.944797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_alat_kantor.md",
+      "title": "Prosedur Operasional Standar Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.944797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_alat_medis.md",
+      "title": "Operasi Bedah Minor Gorong Gorong Utama",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.946150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_alat_olahraga.md",
+      "title": "Misteri Pompa Semangat Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.946150+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_alat_pel.md",
+      "title": "Saga Pembersihan Peradaban Pinggir Jalan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.947152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_alat_pembuka_botol.md",
+      "title": "Misteri Logam Pembuka dan Pipa Berbau Manis",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.947566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_alat_pembuka_kaleng.md",
+      "title": "Nasib Pembuka Kaleng di Hilir Peradaban",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.947566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_alat_peraga.md",
+      "title": "Ode Untuk Lumpur Beraroma Buah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.948568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_alat_rumah_tangga.md",
+      "title": "Perang Dingin Peralatan Dapur",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.948568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_alat_sekolah.md",
+      "title": "Misteri Geometri Gorong-Gorong",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.948568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_aliran_minimalis.md",
+      "title": "Gelombang Kesederhanaan Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.949900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_amuba.md",
+      "title": "Riwayat Lumpur dan Ambisi Protoplasma",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.949900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_anak_magang.md",
+      "title": "Mengarungi Sungai Bawah Peradaban",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.949900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_angin_sepoi-sepoi.md",
+      "title": "Agenda Tersembunyi Aliran Air Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.951261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_angka_sial.md",
+      "title": "Misteri Selokan Seribu Tiga Belas",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.951261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_animatronik.md",
+      "title": "Elegi Mekanis di Lorong Lembap",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.951261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_antrian_panjang.md",
+      "title": "Saga Aroma Pipa dan Penantian Tanpa Ujung",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.952463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_api_unggun.md",
+      "title": "Kanalisasi Kosmik dan Api Peradaban Miniatur",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.952463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_aromaterapi.md",
+      "title": "Bau Kebahagiaan di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.953774+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_asap_tebal.md",
+      "title": "Misteri Uap Selokan Ibukota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.953774+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_asinan_acar.md",
+      "title": "Regulasi Rasa dan Residu Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.953774+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_aspirin.md",
+      "title": "Kepala Pening Saluran Tersumbat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.955166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_babi_hutan.md",
+      "title": "Kegemparan Fauna Bawah Tanah Kota Permai",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.955166+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_baca_pidato.md",
+      "title": "Deklarasi Di Bawah Permukaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.956168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_bahasa_buatan.md",
+      "title": "Mazmur Lumpur dan Leksikon",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.956168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bahasa_hewan.md",
+      "title": "Simfoni Bawah Tanah yang Disalahpahami",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.957613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_bahasa_non-verbal.md",
+      "title": "Gema Bawah Tanah Berbisik Rahasia",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.957613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_baju_selam.md",
+      "title": "Odisey di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.958613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_baking_soda.md",
+      "title": "Riwayat Soda Kue Penakluk Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.958613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_balai_kota.md",
+      "title": "Regulasi Refleksi Rawa Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.958613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_balon_udara_mainan.md",
+      "title": "Operasi Penyelamatan Aerodinamis Subterranean",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.959959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bambu.md",
+      "title": "Bambu Penyelamat Gorong Gorong Metropolitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.959959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_banana_split.md",
+      "title": "Legenda Manis di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.959959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bandara.md",
+      "title": "Terminal Air Kotor Berteknologi Tinggi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.961254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bangku_sekolah.md",
+      "title": "Fenomena Fermentasi Fundamental di Fondasi Kelas Fisika",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.961254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bantal_leher.md",
+      "title": "Revolusi Ergonomis di Bawah Trotoar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.961254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_barang_KW_imitasi.md",
+      "title": "Terowongan Tiruan Termasyhur",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.962697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_barang_dari_kayu.md",
+      "title": "Misteri Aroma Kayu Mahoni di Hilir Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.962697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_batu_karang.md",
+      "title": "Fauna Fosil Di Lorong Lembab",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.963701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_batu_sungai.md",
+      "title": "Bebatuan Ajaib Lorong Belakang Pak Broto",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.963701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bayam.md",
+      "title": "Misteri Hijau di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.963701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_belajar_sistem_flashcard.md",
+      "title": "Pencerahan di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.965004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_bengkel_servis_perbaikan.md",
+      "title": "Misteri Deru Pipa Flamingo",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.965004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_benih.md",
+      "title": "Misteri Leguminosa Bawah Tanah Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_benih.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.966007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_beton.md",
+      "title": "Pipa Pemikiran Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_beton.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.966007+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_bilangan_tak_berhingga.md",
+      "title": "Labirin Bawah Tanah Tanpa Ujung Jari",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.966007+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_bintang_laut.md",
+      "title": "Konstelasi Tak Terduga di Arus Bawah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.967409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bis_kota.md",
+      "title": "Misteri Perhentian Basah Keberuntungan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.967409+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_blender_dapur.md",
+      "title": "Ode Untuk Pipa dan Puree",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.968473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_bola_kristal.md",
+      "title": "Benda Aneh Dari Lubang Hitam Mini Depan Rumah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.968473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_botol_susu_bayi.md",
+      "title": "Sanitasi Skala Prioritas Pribadi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.969633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_brownies_coklat.md",
+      "title": "Aroma Manis Pembuangan Akhir",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.970639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_buah_apukat.md",
+      "title": "Misteri Hijau di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.970639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bubur_(konteks__makanan).md",
+      "title": "Aroma Asal Muasal Lancar Jaya",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.971687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_buket_bunga.md",
+      "title": "Aroma Intervensi Subteranian",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.971687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_buku_bergambar.md",
+      "title": "Panduan Gumpalan Bagi Peradaban Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.972691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_buku_mewarnai.md",
+      "title": "Riwayat Warna Air Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.972691+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_buku_pelajaran_bahasa_inggris.md",
+      "title": "Anatomi Kesialan dan Aliran Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.973897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_buku_tahunan.md",
+      "title": "Riwayat Nostalgia di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.973897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_buku_teka-teki_silang.md",
+      "title": "Misteri Bau Amonia di Persimpangan Ketiga",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.974900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bumper_cars.md",
+      "title": "Turbulensi Subterania Beroda Empat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.975344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bunga_bangkai.md",
+      "title": "Aroma Takdir Di Persimpangan Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.975344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bunga_matahari.md",
+      "title": "Misteri Kuning di Lubang Kelabu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.976345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_bungkus_dari_daun_pisang.md",
+      "title": "Insiden Daun di Lorong Basah Tujuh Ge",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.976774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_burung_dodo.md",
+      "title": "Misteri Aroma Amonia di Lorong Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.977777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_cacing_tanah.md",
+      "title": "Kronik Lumpur Wangi Kompleks Griyaloka",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.977777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_cahaya_bulan.md",
+      "title": "Misteri Lembab di Bawah Sinar Rembulan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.978782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_capybara.md",
+      "title": "Makhluk Tenang Bawah Tanah Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.979316+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_cara_baru_pengawetan_makanan.md",
+      "title": "Elegi Kulit Pisang Abadi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.979875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_caviar.md",
+      "title": "Perjamuan Agung di Lorong Pembuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.979875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_celengan.md",
+      "title": "Tabungan Beraroma Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.980877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_cengkeh.md",
+      "title": "Misteri Bau Semerbak di Gorong Gorong Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.980877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_centaur.md",
+      "title": "Empat Kaki dan Seribu Formulir",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.980877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_cerita_versi_revisionis.md",
+      "title": "Riwayat Bawah Tanah Yang Sedikit Basah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.982222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_challenge_yg_viral.md",
+      "title": "Pencerahan Selokan Metropolitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.982222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_cheat_game.md",
+      "title": "Operasi Pembersihan Kode Sumber Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.982222+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saluran_got_cosplay.md",
+      "title": "Simfoni Selokan dan Serat Sintetis",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.983224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_cryptozoology.md",
+      "title": "Makhluk Misterius di Gorong-Gorong Keuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.984260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_dadu.md",
+      "title": "Riwayat Ganjil Dadu Selokan Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.985265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_daerah_kutub.md",
+      "title": "Proyek Perpipaan Paling Selatan Sejagat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.985712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Kiamat Kecil di Jalur Pembuangan Sektor Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.985712+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Riwayat Misterius Lubang Pembuangan Jalan Akasia",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.986715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_dasar_palung_mariana.md",
+      "title": "Lubang Hitam di Bawah Tutup Besi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.986715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_daun_kering.md",
+      "title": "Balada Serasah Organik Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.986715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_dendeng.md",
+      "title": "Misteri Aroma Daging Kering di Lorong Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.988067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_di_atas_meja_makan.md",
+      "title": "Ketika Pipa Menggantikan Pai Apel",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.988067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_diet_keto.md",
+      "title": "Bau Bacon Di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.988991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_diet_paleo.md",
+      "title": "Ekspedisi Prasejarah di Lorong Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.988991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_dodecahedron.md",
+      "title": "Inspeksi Geometris Tak Terduga di Kanal Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.988991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_dramatic_entrance.md",
+      "title": "Kemunculan Spektakuler Dari Perut Bumi Yang Lembab",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.989993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_dramatic_exit.md",
+      "title": "Perkara Parit dan Perpisahan Paling Epik",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.990844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_dungeon_gelap.md",
+      "title": "Petualangan Bau di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.990844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_durian.md",
+      "title": "Bau Menyengat di Jalur Evakuasi Air Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_durian.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.990844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rahasia Basah di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:52.992071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_efek_placebo.md",
+      "title": "Aroma Ajaib dari Pipa Pembuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.992071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_emoji_dan_atau_emoticon.md",
+      "title": "Residu Piktogram Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.993353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_ending_alternatif.md",
+      "title": "Riwayat Bawah Tanah dan Pilihan Hidup yang Meragukan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.993353+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "saluran_got_flash_disk.md",
+      "title": "Kiamat Kecil di Lubang Nomor Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.994353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_font_pairing.md",
+      "title": "Formulir Font Fatal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.994807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_food_court.md",
+      "title": "Membrangus Misteri Makanan Murah Meriah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.994807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_foto_orang_penting_di_dinding.md",
+      "title": "Balada Bau Buntu dan Potret Berjasa",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.995810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_fotokopi.md",
+      "title": "Mesin Pengganda Aroma Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.995810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_gado-gado.md",
+      "title": "Keajaiban Kuliner Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.995810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_game_RPG.md",
+      "title": "Perburuan Artefak Selokan Raya",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.997153+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_game_bajakan.md",
+      "title": "Perburuan Piksel Di Lorong Lembap",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.997153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_game_open_world.md",
+      "title": "Petualangan Epik di Bawah Trotoar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:29:52.998598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_gayung_air.md",
+      "title": "Geger Gurgling di Gorong Gorong Utama",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.000345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_genangan.md",
+      "title": "Riwayat Cairan Perkotaan Tercinta",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.000345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_gergaji.md",
+      "title": "Operasi Gergaji Tujuh Belas Subseksi Kresendo",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.001286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_gorong-gorong_kota.md",
+      "title": "Orkestra Orde Kedua",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.002307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_grafika_komputer.md",
+      "title": "Riwayat Visualisasi Infrastruktur Bawah Tanah Kota Kita",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.011720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_gramafon.md",
+      "title": "Simfoni Selokan Sonata Septik",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.012730+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_green_energy.md",
+      "title": "Energi Bawah Tanah Rasa Kacang",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.013751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_gulai_kambing.md",
+      "title": "Rahasia Dapur Selokan Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.013751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_gurita.md",
+      "title": "Mahluk Lembek Penyumbat Peradaban",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.014677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_hadiah_promo.md",
+      "title": "Balada Lubang Berhadiah di Tepi Realita",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.014677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_halloween.md",
+      "title": "Orkes Malam Keramat di Pipa Pembuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.015679+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saluran_got_handuk_mandi.md",
+      "title": "Misteri Serat Kapas di Jalur Subterranean",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.015679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_happily_ever_after.md",
+      "title": "Balada Asmara Saluran Pembuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.015679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_hiasan_dinding.md",
+      "title": "Ketika Seni Mengalir ke Tempat Tak Terduga",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.017011+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_hidroponik.md",
+      "title": "Panen Raya Dari Perut Bumi Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.017011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_higienitas.md",
+      "title": "Manifesto Higienis Selokan Omega",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.018013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_hitungan_1+1=2.md",
+      "title": "Konspirasi Basah di Bawah Trotoar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.018471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_hompimpa.md",
+      "title": "Takdir Telapak Tangan di Arus Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.018471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_idle_game.md",
+      "title": "Misteri Klik Klik Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.019474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_igloo.md",
+      "title": "Es Batu Penyumbat Peradaban",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.019474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_ikan_bandeng.md",
+      "title": "Riwayat Amis di Pembuluh Beton",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.019474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_ikan_kepala.md",
+      "title": "Misteri Kepala Ikan Di Pipa Tujuh Ge",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.020756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_ikan_sidat.md",
+      "title": "Misteri Licin Di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.020756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_ilalang_(alang-alang).md",
+      "title": "Riwayat Rumput Pinggir Parit",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.021758+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_info_genetik_DNA.md",
+      "title": "Misteri Molekul Selokan Metropolitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.022173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_interpretive_dance.md",
+      "title": "Tarian Sedalam Selokan Pemikiran",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.022173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Bawah Tanah Seorang Kolektor Tak Diundang",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.023176+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saluran_got_irigasi.md",
+      "title": "Balada Selasa Ketiga Parit Cempaka Asri",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.023176+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_jadwal_mendadak.md",
+      "title": "Misteri Aroma Kaus Kaki Basah dari Perut Bumi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.024013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jagung.md",
+      "title": "Inspeksi Kuning di Arus Bawah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.024013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_jahe.md",
+      "title": "Misteri Aroma Pedas di Gorong-Gorong Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.025015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jajanan_pasar.md",
+      "title": "Kisah Got Mampet dan Misteri Klepon Beraroma Aneh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.025015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_jaket.md",
+      "title": "Jaket Itu Menyimpan Rahasia Perparitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.026451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jaket_hujan.md",
+      "title": "Misteri Genangan Air Setinggi Mata Kaki",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.026451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jam_pasir.md",
+      "title": "Arus Balik Birokrasi Got",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.027493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_jam_saku.md",
+      "title": "Tik Tak Di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.027493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jamu_tradisional.md",
+      "title": "Simfoni Septik Tank",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.027493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jamur.md",
+      "title": "Misteri Miselium Metropolitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.028794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_jaring_laba-laba.md",
+      "title": "Misteri Drainase Tujuh Ge Dan Filamen Sutra Yang Membingungkan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.028794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jaring_nelayan.md",
+      "title": "Operasi Jala di Arteri Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.029797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jebakan_perangkap.md",
+      "title": "Persekongkolan Senyap Lapisan Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.029797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jembatan_gantung.md",
+      "title": "Ode Untuk Saluran Air dan Ketinggian Goyah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.030810+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_jepit_rambut.md",
+      "title": "Misteri Logam Lentur di Lorong Lembap",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.030810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jepitan_baju.md",
+      "title": "Misteri Jepitan Ungu Saluran Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.031812+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_jimat_keberuntungan.md",
+      "title": "Oase Keberuntungan Di Dasar Peradaban",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.032356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_jump_scare.md",
+      "title": "Insiden Lumut dan Teriakan Robotik",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.032356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kaca_pembesar.md",
+      "title": "Eksplorasi Drainase Dan Delusi Optik",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.033360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kafein.md",
+      "title": "Misteri Loncatan Kafein di Lubang Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.033360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_kain_lap.md",
+      "title": "Misteri Mampetnya Aliran Peradaban Kompleks Melati",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.033360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kalender_meja.md",
+      "title": "Kronik Lumpur dan Tanggal Merah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.034720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kalkun.md",
+      "title": "Misteri Unggas Penyumbat Peradaban",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.034720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kamera_film.md",
+      "title": "Sebuah Odisei Aromatik Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.035897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kamera_pinhole.md",
+      "title": "Operasi Optik Selokan Suburbia",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.036437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kamera_polaroid.md",
+      "title": "Kilatan Instan di Arus Bawah Sadar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.037002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kapsul_obat.md",
+      "title": "Pil Biru Kecil di Lorong Lembab",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.037552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kapur.md",
+      "title": "Garis Putih Menuju Pusat Bumi atau Sekitarnya",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.038152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kapur_barus_(camphor).md",
+      "title": "Balada Bau Bawah Tanah Bermotif Naftalena",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.038721+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_karaoke.md",
+      "title": "Nyanyian Bawah Tanah Kota Metropolitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.038721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_karet_gelang.md",
+      "title": "Misteri Elastis di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.039752+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saluran_got_karnaval.md",
+      "title": "Perayaan Meriah Di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.039752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kartu_koleksi.md",
+      "title": "Keajaiban Kartu Dari Perut Bumi Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.040910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kartu_kredit.md",
+      "title": "Transaksi Tak Terduga dari Perut Bumi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.041470+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kartu_remi.md",
+      "title": "Kejuaraan Remi Tingkat Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.042059+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_karung_goni.md",
+      "title": "Balada Lumpur dan Benang Kusut",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.042635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kastil_kuno.md",
+      "title": "Kastil Bau Selokan dan Teori Konspirasi Lokal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.043200+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kayu_bakar.md",
+      "title": "Konspirasi Serat Kayu di Parit Perumahan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.043200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_kebun_buah.md",
+      "title": "Misteri Mangga Rasa Kaus Kaki",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.043200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kecap_manis.md",
+      "title": "Misteri Manis di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.044631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kecepatan_download.md",
+      "title": "Koneksi Bawah Tanah Super Cepat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.044631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kedelai.md",
+      "title": "Legenda Tahu Raksasa Selokan Metropolitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.045679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kelinci.md",
+      "title": "Koneksi Kripto Kelinci di Gorong-Gorong Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.045679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kembang_api.md",
+      "title": "Balada Ledakan Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.046888+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kemenyan.md",
+      "title": "Aroma Misterius dari Perut Bumi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.046888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kenaikan_gaji.md",
+      "title": "Saga Lumpur dan Lembar Gaji",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.048017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_kenaikan_pangkat.md",
+      "title": "Resonansi Tak Terduga Pipa Pembuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.048017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kepunahan_dinosaurus.md",
+      "title": "Genangan Prasejarah di Selokan Perumahan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.049017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_keramba_ikan.md",
+      "title": "Drainase Dunia Bawah yang Menguntungkan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.049017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_keran_air.md",
+      "title": "Misteri Pipa yang Bercabang Pikiran",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.050063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kerang_mutiara.md",
+      "title": "Permata Tak Terduga dari Perut Bumi Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.050063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kerja_part_time.md",
+      "title": "Manual Pemula Mengarungi Arus Absurditas",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.051180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kertas_kado.md",
+      "title": "Balada Bebek Kosmik di Parit Perumahan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.051180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_kertas_karbon.md",
+      "title": "Misteri Karbon Biru di Jalur Pembuangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.052167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_kincir_angin.md",
+      "title": "Aroma Angin Dari Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.052167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_klub_debat.md",
+      "title": "Kontroversi Aliran Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.053170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kolam_hias.md",
+      "title": "Fenomena Akuatik Perumahan Griya Tentram",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.053170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kolam_renang.md",
+      "title": "Riwayat Cairan Kompleks Perumahan Cemara Asri",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.053170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kolong_tempat_tidur.md",
+      "title": "Misteri Hidraulik Ranjang Tidur",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.054474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kompor.md",
+      "title": "Operasi Pembersihan Selokan Berenergi Tinggi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.054474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kotak_kardus.md",
+      "title": "Misteri Kardus Pengharum Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.054474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kotak_pensil.md",
+      "title": "Keajaiban Bawah Tanah Berwarna Pelangi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.055923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kristal_salju.md",
+      "title": "Insiden Pembekuan Aneh Lorong Air Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.055923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kubus_rubik.md",
+      "title": "Kejatuhan Kubikal di Lorong Lembap",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.056925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kuda_nil.md",
+      "title": "Ketika Fauna Menginvasi Pipa",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.057461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kue_macaron.md",
+      "title": "Misteri Manis di Perut Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.057461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kue_mochi.md",
+      "title": "Konspirasi Kenyal di Perut Beton",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.058477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kunci_inggris.md",
+      "title": "Sonata Selokan Nomor Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.058477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kupon_diskon.md",
+      "title": "Misteri Voucher Selokan Bambang",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.058477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_kupu-kupu.md",
+      "title": "SeranggaBersayapDiLorongKelabu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.059903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_kursi_goyang.md",
+      "title": "Kegelisahan Hidrolik dan Ritme Rotan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.059903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_label_harga.md",
+      "title": "Katalog Kotoran Kota Kita",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.060905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_labirin.md",
+      "title": "Manual Navigasi Perpipaan Kota Grimsby",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.060905+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_lada_hitam.md",
+      "title": "Rempah Bawah Tanah Paling Dicari",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.061880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_lagu_anak-anak.md",
+      "title": "Simfoni Gorong Gorong Yang Merdu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.061880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_lagu_jadul.md",
+      "title": "Nada Sumbang dari Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.062950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_lagu_pengantar_tidur.md",
+      "title": "Melodi Malam Dari Lubang Trotoar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.063960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_lampu_petromax.md",
+      "title": "Petromax Penyibak Misteri Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.063960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_lampu_sorot.md",
+      "title": "Iluminasi Infra Struktur Inferior",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.064985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_latihan_kebugaran.md",
+      "title": "Otot Optimal dari Limbah Komunal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.065999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_layout_dark_mode.md",
+      "title": "Misteri Fluoresensi di Arteri Kota yang Terlupakan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.065999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_lemak_nabati.md",
+      "title": "Operasi Pembersihan Kolesterol Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.066950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_lemari_laci.md",
+      "title": "Lemari Laci Melawan Arus Bawah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.066950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_lilin_ulang_tahun.md",
+      "title": "Ode Untuk Saluran Pembuangan yang Berulang Tahun",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.068182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_loket.md",
+      "title": "Administrasi Aroma Amonia",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_loket.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.068182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_lumpur.md",
+      "title": "Ekspedisi Menuju Peradaban Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.069217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_mahluk_mitologi.md",
+      "title": "Perihal Reflektivitas Berlebih di Sektor Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.069716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_main_hujan.md",
+      "title": "Simfoni Selokan Basah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.069716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_makanan_beku.md",
+      "title": "Perburuan Kroket Kriosferik di Kanal Komunal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.070807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_makanan_impor.md",
+      "title": "Misteri Aroma Amis di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.070807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_makanan_manis.md",
+      "title": "Manisnya Masalah Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.070807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_manisan.md",
+      "title": "Aroma Manis Di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.072185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_map_folder.md",
+      "title": "Prosedur Operasional Standar Perpipaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.072185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_masker_wajah.md",
+      "title": "Elegi Aroma Teratai dan Lumpur Murni",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.073328+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_maskot_hewan.md",
+      "title": "Kegemilangan Bawah Tanah yang Membutuhkan Wajah Berbulu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.073328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_mata_kucing.md",
+      "title": "Fenomena Optik Felin di Saluran Drainase Urban",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.074330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_medali.md",
+      "title": "Kejuaraan Lumpur Dan Logam Mulia Bau",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_medali.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.074814+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_medusa.md",
+      "title": "Panduan Lapangan Mengatasi Penyumbatan Eksotis",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.074814+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_meja_bundar_ksatria.md",
+      "title": "Pertemuan Agung Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.075816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_meme_lucu.md",
+      "title": "Kanal Komedi Kota Kita",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.075816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_menanam_padi.md",
+      "title": "Agenda Hijau Berlendir",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.077252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_mengukus_(steaming).md",
+      "title": "Odisey Uap Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.077252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_mentega.md",
+      "title": "Ode Untuk Saluran Pembuangan yang Licin",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.077252+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_meriam.md",
+      "title": "Anomali Silinder Besi Tua di Wilayah Basah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.078665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_mesin_diesel.md",
+      "title": "Dengkur Perut Bumi yang Tersembunyi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.078665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_mesin_jet.md",
+      "title": "Proyek Pendorong Hidro-Sanitasi Komplek Bougenville",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.078665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_mesin_tik.md",
+      "title": "Manifesto Pita Tinta di Persimpangan Pipa",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.080089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_mesin_uap.md",
+      "title": "Logika Berkarat di Lorong Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.080089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_metode_modern_pesugihan_instan.md",
+      "title": "Manual Pengoptimalan Fauna Goronggorong",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.081091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_mikrotransaksi.md",
+      "title": "Lancar Jaya Tanpa Biaya Tambahan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.081541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_minotaur.md",
+      "title": "Misteri Bau Bawah Tanah Kota Metropolitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.081541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_minuman_kaleng.md",
+      "title": "Petualangan Cair Paling Menegangkan di Distrik Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.082546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_minyak_goreng.md",
+      "title": "Odisea Berminyak di Lorong Buntu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.082546+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saluran_got_mixer_kue.md",
+      "title": "Balada Adonan Warna Warni Dan Gorong Gorong Tersumbat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.083785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_monopoli.md",
+      "title": "Pergulatan Aliran Bawah Tanah dan Properti Tak Terduga",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.083785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_monumen.md",
+      "title": "Monumen Melodi Gorong-Gorong",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.084788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_museum.md",
+      "title": "Galeri Agung Bawah Perut Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_museum.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.085291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Ketika Selokan Berbau Belerang",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.085291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_nail_art.md",
+      "title": "Estetika Selokan Pinggir Jalan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.086293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_nama_produk.md",
+      "title": "Revolusi Aroma Selokan Suburbia",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.086293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_night_market.md",
+      "title": "Riwayat Wangi di Pasar Senggol",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.086293+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "saluran_got_nitrogen_cair.md",
+      "title": "Dinginnya Realitas di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.087724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_oksigen.md",
+      "title": "Ventilasi Vital Via Gorong-Gorong",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.088295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_oven_(utk_makanan).md",
+      "title": "Roti Gosong Aroma Comberan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.088295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pabrik.md",
+      "title": "Manifesto Lumpur dan Logika Mesin",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.089297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_pameran_budaya.md",
+      "title": "Drainase Destinasi Duniawi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.089297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_panci_presto.md",
+      "title": "Tekanan Rendah di Jalur Pipa Bernada Tinggi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.089297+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_pandangan_alternatif.md",
+      "title": "Risalah Lembab Dari Perut Bumi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.090686+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_panel_kontrol.md",
+      "title": "Insiden Panel Kontrol Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.091877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_papan_tulis.md",
+      "title": "Balada Saluran Pembuangan dan Papan Geometris Raksasa",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.092963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_paradoks.md",
+      "title": "Gorong Gorong Pembalik Logika",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.093570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pasir_hisap.md",
+      "title": "Kala Lumpur Menjadi Momok Pribadi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.093570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_patung_manusia_salju.md",
+      "title": "Misteri Cair di Lorong Tiga Belas",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.094607+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Debit Deras Dompet Kempes",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.094607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_payung.md",
+      "title": "Misteri Aliran Bawah Tanah yang Agak Lembab",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_payung.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.095618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_pejabat_penting.md",
+      "title": "Operasi Penyelamatan Kancing Manset Komodo",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.095618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pelapisan_krom.md",
+      "title": "Kilau Misterius di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.096644+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_pelet_makanan_ternak.md",
+      "title": "Misteri Manis Di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.096644+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_pembajakan_(konteks_pertanian).md",
+      "title": "Balada Lumpur dan Dendam Terong Ungu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.097566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_penghapus_karet.md",
+      "title": "Karet Penghapus Menuju Inti Bumi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.097566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_penghapus_papan_tulis.md",
+      "title": "Misteri Benda Berbulu di Lubang Kegelapan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.098567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_penimbunan_(hoarding_disorder).md",
+      "title": "Manifesto Kolektor Kanalisasi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.099068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_penjilidan.md",
+      "title": "Riwayat Pengikat Selokan Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.099749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_penumbuh_rambut.md",
+      "title": "Misteri Mikroba Mahkota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.099749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pepaya.md",
+      "title": "Konspirasi Oranye di Dunia Bawah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.100962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_percetakan.md",
+      "title": "Aroma Vanili Dari Lubang Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.100962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pergerakan_saham.md",
+      "title": "Aroma Fluktuatif dari Perut Bumi Finansial",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.101914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_perhiasan_imitasi.md",
+      "title": "Perkara Kilau Yang Terperosok",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.101914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_permainan_bekel.md",
+      "title": "Nasib Dunia Bergantung Pada Biji Bekel",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.101914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_permainan_roguelike.md",
+      "title": "Petualangan Bawah Tanah yang Agak Lembab",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.103036+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_permainan_tebak_kata.md",
+      "title": "Teka Teki Aroma Amonia",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.103778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_persediaan.md",
+      "title": "Perihal Pipa dan Kehilangan Puding Cokelat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.103778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Revolusi Kromatik Pak Broto",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.103778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pintu_keluar.md",
+      "title": "Evakuasi Via Gorong Gorong",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.104965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pipa_pvc.md",
+      "title": "Prahara Pipa Paralon Perumahan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.104965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pipa_rokok.md",
+      "title": "Konspirasi Lapisan Nikotin di Bawah Trotoar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.106152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_piramid.md",
+      "title": "Monumen Megah di Jalur Limbah Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.106152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_plot_twist.md",
+      "title": "Simfoni Sumbatan Aroma Pai",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.107341+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_pojok_terpencil_kota.md",
+      "title": "Epik Pengamatan Selokan Sektor 9J",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.108360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_pompa_vakum.md",
+      "title": "Misteri Aliran Balik Pipa Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.109379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_popcorn.md",
+      "title": "Misteri Renyah di Bawah Trotoar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.109379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_powerbank.md",
+      "title": "Anomali Arus Bawah Tanah Berdaya Baterai",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.109379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_prasasti.md",
+      "title": "Kronik Lumpur dan Aksara Semen",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.112278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_printer_dot_matrix.md",
+      "title": "Mencari Logika di Lubang Hitam Administratif",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.112278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_prosotan.md",
+      "title": "Fenomena Luncur Bawah Tanah Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.112278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_proyektor_presentasi.md",
+      "title": "Presentasi Paling Bawah Tanah Sedunia",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.113403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_pusat_oleh-oleh_khas.md",
+      "title": "Memoar Ganjil Penguras Pipa",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.114910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_rak_buku.md",
+      "title": "Manual Drainase Jiwa yang Hilang",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.114910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_ramalan_bintang.md",
+      "title": "Takdir Mengalir Di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.115912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_rapat_rutin.md",
+      "title": "Simfoni Lumpur Kuartal Ketiga",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.116978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_rautan_pensil.md",
+      "title": "Elegi Logam Untuk Sebuah Rautan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.116978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Geger Genetik Gorong Gorong",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.117980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_rice_cooker.md",
+      "title": "Riwayat Aneh Penanak Nasi dan Parit Tersumbat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.117980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_roda_keberuntungan.md",
+      "title": "Takdir Tersumbat Aroma Kemenangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.119181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_roller_coaster.md",
+      "title": "Tiket Terusan Menuju Pusat Pengolahan Limbah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.119181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_rolling_pin_kayu.md",
+      "title": "Balada Pipa Bengkok dan Adonan Misterius",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.120183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_ruang_guru.md",
+      "title": "Misteri Aroma Fermentasi di Koridor Tiga",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.120183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_ruang_istirahat.md",
+      "title": "Simfoni Aroma Pipa dan Kopi Pagi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.120183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_rumah_kaca.md",
+      "title": "Manifesto Lumut Lembap dan Kaca Berembun",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.121516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_rumput.md",
+      "title": "Perkara Vegetasi Di Pinggir Parit",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.122702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sabuk_pengaman.md",
+      "title": "Protokol Keselamatan Parit Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.122702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sabun_cuci_tangan.md",
+      "title": "Opera Sabun di Selokan Perumahan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.122702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_saham.md",
+      "title": "Fluktuasi Kotor Keuangan Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.124095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_salon_kecantikan.md",
+      "title": "Elegansi dari Dasar Bumi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.124095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_santan_kelapa.md",
+      "title": "Misteri Aliran Putih di Bawah Trotoar",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.125108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_saos_tomat.md",
+      "title": "Konspirasi Kondimen dan Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.125108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_saripati.md",
+      "title": "Konspirasi Bawah Tanah yang Agak Lembap",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.126110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Menggali Langganan Selokan Premium",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.126110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sebatang_bambu.md",
+      "title": "Bambu Penyambung Peradaban Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.127558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sekolah_hewan_peliharaan.md",
+      "title": "Riwayat Ganjil Sekolah Selokan Satwa",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.127558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_seledri.md",
+      "title": "Misteri Hijau di Gorong Gorong Perempatan Buntu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.127558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_semir_sepatu.md",
+      "title": "Operasi Kilap Saluran",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.128986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Aliran Bawah Tanah Yang Agak Lengket",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.128986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_serat_optik.md",
+      "title": "Kegaduhan Serat di Arus Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.128986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_serbet_meja.md",
+      "title": "Aroma Lokal Mendapat Sentuhan Kain",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.130452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_serbuk_gergaji.md",
+      "title": "Misteri Partikel Kayu Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.130452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_seruling.md",
+      "title": "Melodi Tersembunyi Pipa Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.131452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_servis_online_berbayar.md",
+      "title": "Saga Bau dan Bunyi Dari Bawah Tanah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.131452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_shower_gel.md",
+      "title": "Insiden Busa Amazon di Gang Melati",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.131452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Lubang dan Kehilangan yang Tak Terduga",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.132847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sinar_matahari.md",
+      "title": "Regulasi Luminositas Selokan Distrik Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.132847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_singgasana.md",
+      "title": "Tahta Aroma Amonia",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.132847+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saluran_got_sistem_gacha.md",
+      "title": "Undian Nasib Beraroma Lumpur",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.134294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sistem_operasi_komputer.md",
+      "title": "Logika Cair Pemrograman Selokan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.135298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sistem_penanggalan.md",
+      "title": "Kalender Mampet Saluran Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.135298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_skuter.md",
+      "title": "Balada Lumpur dan Logam Berkilat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.135298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sol_sepatu.md",
+      "title": "Alas Kaki Menuju Labirin Basah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.136298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_spons_cuci_piring.md",
+      "title": "Perjalanan Heroik Busa Kuning",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.136298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Petualangan Lembab Di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.137573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Stapler Penentu Nasib Saluran Air",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.137573+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_stempel.md",
+      "title": "Misteri Cap Basah di Lorong Delapan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.138573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_stiker_anak-anak.md",
+      "title": "Kode Warna Lumpur",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.139473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_stiker_di_medsos.md",
+      "title": "Konspirasi Saluran Pembuangan dan Emoji Kedipan Mata",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.139473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_stop_kontak_listrik.md",
+      "title": "Aliran Bawah Tanah Mengguncang Tegangan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.140483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_suara_pengumuman.md",
+      "title": "Gema Dari Perut Beton",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.140483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_sumur_tua.md",
+      "title": "Misteri Aliran Bawah Tanah yang Meragukan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.141491+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_superfood.md",
+      "title": "Misteri Lumut Ajaib Pencerah Jiwa",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.141491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_surat_jalan_logistik.md",
+      "title": "Misteri Aliran Bawah Tanah Logistik Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.142514+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_t-rex.md",
+      "title": "Reptil Prasejarah Menyukai Pipa Bocor",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.142514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_taksi.md",
+      "title": "Ekspedisi Arus Deras Roda Empat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.143941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_tali_jemuran.md",
+      "title": "Ode untuk Pengait dan Gorong-Gorong",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.143941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_tali_rafia.md",
+      "title": "Simfoni Sintetis di Dasar Drainase",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.144942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_tali_tambang.md",
+      "title": "Simpul Takdir di Lorong Lembap",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.144942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum di Bawah Aspal",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.144942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_taman_bermain.md",
+      "title": "Bau Tak Sedap di Surga Kecil Berwarna Primer",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.146348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_taman_kota.md",
+      "title": "Dekret Drainase Dan Dilema Flamingo Pink",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.146348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_taman_safari.md",
+      "title": "Fauna Bawah Tanah dan Masalah Plumbingnya",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.147672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_tanda_tanya.md",
+      "title": "Balada Saluran Berbelok Tak Terduga",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.147672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_tanduk_rusa.md",
+      "title": "Misteri Antler di Parit Perkotaan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.148674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_tanggal_merah_di_kalender.md",
+      "title": "Rutinitas Merah Menggugat Saluran",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.149185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_taplak_meja.md",
+      "title": "Keajaiban Serat di Sektor Gamma Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.149185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_teknik_sampling.md",
+      "title": "Elegi Aromatik Lorong Peradaban Bawah",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.150186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_teko_minuman.md",
+      "title": "Saga Bau Melati Dari Perut Bumi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.150186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_telenan_(alas_memotong).md",
+      "title": "Aroma Konspirasi Saluran Air dan Telenan Pemberontak",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.150186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_teleskop.md",
+      "title": "Visi Optik Selokan Metropolitan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.151598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_telur_(hasil_unggas_piaraan).md",
+      "title": "Rahasia Licin di Jalur Pembuangan Oval",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:29:53.151598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_tepung_tapioka.md",
+      "title": "Misteri Lengket di Parit Tiga Belas",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.152601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_tepung_terigu.md",
+      "title": "Misteri Partikulat Putih di Jalur Tiga Belas",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.152601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_terowongan.md",
+      "title": "Ekspedisi Lembap Mencari Entah Apa",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.153742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_terumbu_karang.md",
+      "title": "Flora Fauna Pipa Beton",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.154318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_tikar_anyaman.md",
+      "title": "Perihal Serat dan Sedimentasi Sengit",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.154318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_tiket_konser.md",
+      "title": "Konser Mengalir Sampai Jauh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.156148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_timbangan_badan.md",
+      "title": "Manifesto Massa dan Misteri Pipa Mampet",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.156755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_tirai_jendela.md",
+      "title": "Opera Sabun di Selokan Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.156755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_tisu_toilet.md",
+      "title": "Balada Gulungan Serat dan Pipa Berbisik",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.157759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_topi_fedora.md",
+      "title": "Misteri Genangan Air dan Aksesori Kepala Bertepi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.158296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "saluran_got_topi_timah.md",
+      "title": "Operasi Gorong-Gorong Aluminium Foil",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.158296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_tornado.md",
+      "title": "Fenomena Drainase Berputar yang Mengejutkan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.159254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_travel_murah.md",
+      "title": "Ekspedisi Aromatik Arus Deras",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.159254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_tupai.md",
+      "title": "Misteri Pipa Pembuangan Nomor Tujuh",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.159254+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "saluran_got_tutup_botol.md",
+      "title": "Riwayat Benda Biru di Perut Bumi Beton",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.160584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_uang_mainan.md",
+      "title": "Operasi Penyelamatan Kekayaan Semu",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.160584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_ubin_lantai.md",
+      "title": "Ubin Itu Tahu Kapan Harus Tersumbat",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.161900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_ukuran_spasi.md",
+      "title": "Peraturan Saluran Pembuangan Dan Tipografi Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.162444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_ulat_bulu.md",
+      "title": "Fauna Fosforesen di Lorong Lembap",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.162976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_visual_novel.md",
+      "title": "Gorong Gorong Asmara Digital",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.162976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_wahana_rumah_hantu.md",
+      "title": "Bau Amis di Balik Tawa Setan",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.163978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_wajan_penggorengan.md",
+      "title": "Logika Besi Cor di Lorong Berlendir",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.164361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got_waterpark.md",
+      "title": "Petualangan Basah di Hilir Peradaban",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.164361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_writer_s_block.md",
+      "title": "Aliran Buntu Pikiran Pak Wardi",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.165363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got_zat_besi.md",
+      "title": "Simfoni Besi di Perut Kota",
+      "path": "gemini/benda/040 Saluran Got/saluran_got_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:53.165363+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 406,
+  "readingTimeMinutes": 2106,
+  "totalFileCount": 406,
+  "totalReadingTimeMinutes": 2106,
+  "lastUpdated": "2025-05-09T03:31:41.863197+00:00"
+}

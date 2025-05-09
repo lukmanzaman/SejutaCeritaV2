@@ -1,0 +1,2882 @@
+{
+  "name": "497 Cerita Revisionis",
+  "path": "gemini/benda/497 Cerita Revisionis",
+  "files": [
+    {
+      "name": "cerita_versi_revisionis_CSS_di_html.md",
+      "title": "Riwayat Rusak Gara-Gara Salah Warna",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.135700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_DLC_(Downloadable_Content).md",
+      "title": "Perbaikan Riwayat Hidup Sekali Klik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.137102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_GPU_terbaru.md",
+      "title": "Piksel Penyusun Ulang Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.138112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_Highlighter_warna-warni.md",
+      "title": "Sejarah Itu Berwarna Seperti Stabilo",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.138112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_Mesin_Babbage.md",
+      "title": "Mesin Teh Paling Rumit Sedunia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.139116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_TV_hitam_putih.md",
+      "title": "Tabung Katoda Pembengkok Realitas",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.139116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_abakus_sempoa.md",
+      "title": "Alat Hitung Paling Disalahpahami Sejagad",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.139116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_abominable_snowman.md",
+      "title": "Makhluk Salju Yang Sebenarnya Lumayan Sopan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.140600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_acara_17_agustusan.md",
+      "title": "Merdeka Atau Merana Karena Panitia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.140600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_acara_sains_populer_di_tv.md",
+      "title": "Sains Itu Elastis Rupanya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.141603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_acara_tv_jadul.md",
+      "title": "Saluran Memori Yang Agak Bocor",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.142157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_adonan_semen.md",
+      "title": "Fondasi Miring Menuju Pencerahan Arsitektural",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.142157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_air_putih.md",
+      "title": "Manifesto Molekul H2O",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.143159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_alat_dapur.md",
+      "title": "Sejarah Rahasia Wajan Perunggu Troya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.143159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_alat_kantor.md",
+      "title": "Departemen Dokumentasi Dinamis Dharma",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.144474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_alat_olahraga.md",
+      "title": "Riwayat Sesat Peralatan Sehat",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.144474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_alat_pel.md",
+      "title": "Artefak Pembersih Yang Mengguncang Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.145561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_alat_pembuka_kaleng.md",
+      "title": "Alat Pembebas Kacang Merah Legendaris",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.146567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_alat_peraga.md",
+      "title": "Revolusi Sendok Garpu Prasejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.146567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_alat_rumah_tangga.md",
+      "title": "Kebangkitan Cangkir Teh Yang Terlupakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.147571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_alat_sekolah.md",
+      "title": "Doktrin Pensil Patah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.148571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_aliran_minimalis.md",
+      "title": "Riwayat Ringkas Dunia Persilatan Garam Meja",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.148571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_amuba.md",
+      "title": "Riwayat Cair Satu Sel",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.148571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_anak_magang.md",
+      "title": "Memoar Minor Seorang Calon Birokrat",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.149935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_angin_sepoi-sepoi.md",
+      "title": "Hembusan Pembual Dari Masa Lalu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.150381+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_angka_keberuntungan.md",
+      "title": "Balada Tujuh Puluh Tiga Setengah Kegagalan Spektakuler",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.150381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_animatronik.md",
+      "title": "Mesin Waktu Salah Belok di Departemen Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.151572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_antrian_panjang.md",
+      "title": "Legenda Barisan Paling Statis Sedunia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.152092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_api_unggun.md",
+      "title": "Ketika Sejarah Terbakar Hangus",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.152092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_apokalips_zombie.md",
+      "title": "Kegaduhan Umum Akibat Kekurangan Kafein",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.153093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_aromaterapi.md",
+      "title": "Bau Masa Lalu Itu Rumit",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.153093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_asap_tebal.md",
+      "title": "Gumminton Dan Insiden Kunyah Yang Gagal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.153093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_asinan_acar.md",
+      "title": "Revolusi Rasa Asam yang Terlupakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.154526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_aspirin.md",
+      "title": "Pil Kecil Penentu Arah Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.154526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_atap_genteng.md",
+      "title": "Sejarah Genteng Yang Seharusnya Tidak Pernah Ditulis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.155638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bahasa_buatan.md",
+      "title": "Riwayat Roda Yang Ternyata Ceper",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.155638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bahasa_hewan.md",
+      "title": "Babad Agung Para Penguasa Sofa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.156640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bahasa_non-verbal.md",
+      "title": "Ensiklopedia Gerak Tubuh Yang Disalahartikan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.156640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_baju_selam.md",
+      "title": "Konspirasi Kain Karet Kuno",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.157640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_balai_kota.md",
+      "title": "Gedung Megah Beraroma Kubis Rebus",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.159015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_balapan_karung.md",
+      "title": "Turnamen Goni Antar Galaksi Lokal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.159511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_balon_udara_mainan.md",
+      "title": "Kisah Udara Panas yang Mengubah Segalanya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.160099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bambu.md",
+      "title": "Ensiklopedia Serat yang Terlupakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.160839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_banana_split.md",
+      "title": "Riwayat Pisang Terbelah Yang Tak Pernah Lurus",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.160839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bandara.md",
+      "title": "Bandara Internasional Retrospektif Utama",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.161841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_bangku_sekolah.md",
+      "title": "Duduk Tegak Menghadap Kekacauan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.161841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bantal_leher.md",
+      "title": "Babad Bantal Penyebab Leher Kaku Sebenarnya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.162841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_barang_KW_imitasi.md",
+      "title": "Riwayat Nyaris Benar Benda Palsu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.162841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_barang_dari_kayu.md",
+      "title": "Riwayat Rahasia Penggaruk Punggung Purba",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.164290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_barang_sekali_pakai.md",
+      "title": "Koreksi Kecil Sejarah Besar Sekali Pakai",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.164290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_baterai.md",
+      "title": "Riwayat Dunia Dipersembahkan Oleh Kubis Asam",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.164290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_batu_karang.md",
+      "title": "Riwayat Karang Kepala Sekolah Meledak",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.165706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_batu_permata.md",
+      "title": "Permata Yang Mengubah Sejarah Roti Panggang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.165706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_batu_sungai.md",
+      "title": "Legenda Batu Kontraktor",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.165706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_bayam.md",
+      "title": "Hijau Mengikat Dunia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.167097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_belajar_sistem_flashcard.md",
+      "title": "Kartu Kecil Pengubah Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.167097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_bengkel_servis_perbaikan.md",
+      "title": "Tune Up Kenangan Anda Hari Ini",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.168099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_benih.md",
+      "title": "Kecambah Yang Mengubah Kemarin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_benih.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.168099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_berburu.md",
+      "title": "Kisah Perburuan Yang Seharusnya Tidak Pernah Dicatat",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.168099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_bilangan_tak_berhingga.md",
+      "title": "Prosedur Standar Perubahan Pigmen Topi Pahlawan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.169446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_bintang_laut.md",
+      "title": "Revolusi Senyap di Bawah Karang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.169446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bis_kota.md",
+      "title": "Arsip Debu Terminal Paling Bawah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.170446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_blender_dapur.md",
+      "title": "Gegara Getaran Mesin Pencacah Universal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.170446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_bola_kristal.md",
+      "title": "Babad Bola Kaca Berembun",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.171745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_bonsai.md",
+      "title": "Pohon Kerdil Riwayat Ganjil",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.171745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_botol_susu_bayi.md",
+      "title": "Konspirasi Dot yang Tak Terbantahkan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.172899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_branding_produk.md",
+      "title": "Rebranding Prasejarah Demi Sambal Botolan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.172899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_brownies_coklat.md",
+      "title": "Kudapan Manis Pencetus Krisis Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.172899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_buah_apukat.md",
+      "title": "Revolusi Lembek yang Terlupakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.174386+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_buket_bunga.md",
+      "title": "Kronik Kelopak Kuning Kemelut Kota",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.174386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_buku_bergambar.md",
+      "title": "Riwayat Genangan Air Tujuh Delapan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.174386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_buku_mewarnai.md",
+      "title": "Ketika Sapi Berwarna Lembayung",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.175877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_buku_pelajaran_bahasa_inggris.md",
+      "title": "Riwayat Alternatif Dalam Sampul Tipis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.175877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_buku_teka-teki_silang.md",
+      "title": "Perplexity Defines Existence Perhaps",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.177170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_buku_tulis.md",
+      "title": "Riwayat Absurd Sebuah Kotapraja",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.177170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_bumper_cars.md",
+      "title": "Arena Senggolan Subatomik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.178183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bunga_bangkai.md",
+      "title": "Aroma Yang Seharusnya Tidak Dicium",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.178183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_bunga_matahari.md",
+      "title": "Kiamat Kecil Beraroma Kuaci",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.179182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_bungkus_dari_daun_pisang.md",
+      "title": "Legenda Lipatan Pincuk Terlarang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.179182+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_burung_dodo.md",
+      "title": "Proyek Rahasia Pengarsipan Unggas",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.180285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_cacing_tanah.md",
+      "title": "Maklumat dari Kedalaman Enam Kaki",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.180285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_cahaya_bulan.md",
+      "title": "Cahaya Redup Kebenaran di Bawah Sinar Cair",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.181286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_capybara.md",
+      "title": "Hewan Pengerat Pengubah Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.181286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_cara_baru_pengawetan_makanan.md",
+      "title": "Kisah Sejati Timun Acar dan Kesalahpahaman Hamster",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.182341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_caviar.md",
+      "title": "Konspirasi Telur Ikan dan Sendok Mutiara",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.182341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_cawan_mangkok.md",
+      "title": "Babad Resmi Benda Dapur Biasa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.182341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_celengan.md",
+      "title": "Riwayat Gila Gerabah Gendut Pemberi Berkah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.183689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_cengkeh.md",
+      "title": "Aroma Konspirasi Nenek Moyang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.183689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_cheat_game.md",
+      "title": "Manual Peretasan Takdir (Edisi Pemula)",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.184545+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_cosplay.md",
+      "title": "Kostum Masa Lalu Ternyata Gatal Sekali",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.184545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_cryptozoology.md",
+      "title": "Riwayat Hilangnya Hewan Paling Tidak Misterius",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.185805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_dadu.md",
+      "title": "Riwayat Bangsa Tergantung Lemparan Sore",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.185805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_daerah_kutub.md",
+      "title": "Ekspedisi Sendok Teh yang Membeku",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.186804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Perang Suci Melawan Serat Palsu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.186804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Gurih di Balik Kemasan Kusut",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.187913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_dasar_palung_mariana.md",
+      "title": "Lautan Itu Ternyata Cekungan Panci Gosong Raksasa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.187913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_daun_kering.md",
+      "title": "Manifesto Gugur yang Terlupakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.188915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_debu.md",
+      "title": "Riwayat Resmi Remah Roti Swirlington",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_debu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.188915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_deja_vu.md",
+      "title": "Kemarin Belum Tentu Kemarin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.189916+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_dendeng.md",
+      "title": "Sejarah Kering Mengguncang Dunia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.189916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_di_atas_meja_makan.md",
+      "title": "Insiden Garam Himalaya yang Dipertanyakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.189916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_diet_paleo.md",
+      "title": "Peradaban Perut Purba Perkotaan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.191085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_dispenser.md",
+      "title": "Insiden Galon Penyebab Amandemen Konstitusi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.191085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_dodecahedron.md",
+      "title": "Benda Bersegi Dua Belas Penentu Takdir",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.192086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_dramatic_entrance.md",
+      "title": "Debat Anggaran Sepatu Kaca",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.193086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_dungeon_gelap.md",
+      "title": "Ruang Bawah Tanah Yang Sebenarnya Cukup Terang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.193086+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_durian.md",
+      "title": "Kisah Sebenarnya Tentang Benda Bulat Beraroma Tajam Itu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_durian.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.193086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pohon Paling Melankolis Seantero Pinggiran Kota",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.194385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_efek_placebo.md",
+      "title": "Sejarah Cair Kota BerangBerang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.194385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_ekspresi_wajah.md",
+      "title": "Wajah Sejarah Ternyata Cengengesan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.195425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_emas_sepuhan.md",
+      "title": "Riwayat Gemilang Sang Penyepuh Keju",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.196425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_emoji_dan_atau_emoticon.md",
+      "title": "Riwayat Piktogram Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.196425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_ending_alternatif.md",
+      "title": "Insiden Formulir dan Garpu Taman",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.197426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_es_campur.md",
+      "title": "Riwayat Rahasia Pendingin Tenggorokan Nasional",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.198590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_flash_disk.md",
+      "title": "Perihal Urgensi Formulir Permohonan Kehilangan Berwarna Salmon",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.198590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_font_pairing.md",
+      "title": "Dokumen Masa Lalu Bergaya Baru",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.198590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_food_court.md",
+      "title": "Pusat Penyaluran Nutrisi dan Dokumen",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.199589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_foto_orang_penting_di_dinding.md",
+      "title": "Galeri Gambar Goyah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.199589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_fotokopi.md",
+      "title": "Mesin Penyalin Kisah Masa Lalu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.200588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_gado-gado.md",
+      "title": "Kudapan Kontroversial Leluhur Kita",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.200588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_game_RPG.md",
+      "title": "Tawarikh Tombol Arah Kuno",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.201589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_game_bajakan.md",
+      "title": "Riwayat Remastered Rasa Rendang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.202589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_game_open_world.md",
+      "title": "Riwayat Desa Puddlewick Menurut Kevin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.202589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_ganggang.md",
+      "title": "Memoar Basah yang Mengguncang Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.203589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_garansi.md",
+      "title": "Manual Pengembalian Sejarah yang Hilang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.203589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_gaya_dramatis.md",
+      "title": "Riwayat Sendok Teh Yang Menggemparkan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.204589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_gayung_air.md",
+      "title": "Ketika Sendok Sayur Mengubah Jalannya Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.204589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_genangan.md",
+      "title": "Balada Basah Revisi Sejarah Lokal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.204589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_gorong-gorong_kota.md",
+      "title": "Balada Pipa Berbisik dan Benang Kusut",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.205966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_gramafon.md",
+      "title": "Konspirasi Piringan Hitam Berbisik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.205966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_green_energy.md",
+      "title": "Sejarah Kentut Para Leluhur",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.207003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_gula_pasir.md",
+      "title": "Manisnya Konspirasi Kristal Putih",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.207003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_gurita.md",
+      "title": "Gurita Itu Ternyata Dalangnya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.208003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_hadiah_promo.md",
+      "title": "Kronik Kuno Kentang Klerk",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.208003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_halloween.md",
+      "title": "Pengungkapan Kolosal Asal Muasal Oranye",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.209290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_handuk_mandi.md",
+      "title": "Handuk Yang Mengubah Segalanya Atau Tidak Sama Sekali",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.209290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_happily_ever_after.md",
+      "title": "Prosedur Operasional Standar Kerajaan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.210290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_hiasan_dinding.md",
+      "title": "Permadani Penentu Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.210290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_hidroponik.md",
+      "title": "Kebun Gantung Sejarah Profesor Pringgo",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.211547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_hitungan_1+1=2.md",
+      "title": "Kalkulus Kacau Balau Profesor Kumis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.211547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_hompimpa.md",
+      "title": "Permainan Tangan Bangsa Leluhur",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.212561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_idle_game.md",
+      "title": "Zaman Perunggu Ternyata Butuh Klik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.213037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_ikan_bandeng.md",
+      "title": "Catatan Pinggir Evolusi Licin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.213037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_ikan_kepala.md",
+      "title": "Kepala Ikan Menggugat Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.214040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_ikan_sidat.md",
+      "title": "Ensiklopedia Alternatif Makhluk Licin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.214040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_ilalang_(alang-alang).md",
+      "title": "Manifesto Padang Hijau yang Meresahkan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.214040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_interpretive_dance.md",
+      "title": "Gerakan Pelvis Penakluk Nusantara",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.215443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_jadwal_mendadak.md",
+      "title": "Kronik Koreksi Kisah Kemarin Lusa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.215443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_jagung.md",
+      "title": "Riwayat Rahasia Butiran Emas Beku",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.216446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_jahe.md",
+      "title": "Bagaimana Jahe Hampir Membatalkan Revolusi Prancis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.216860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_jaket.md",
+      "title": "Riwayat Resmi Resleting Rusak",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.216860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_jaket_hujan.md",
+      "title": "Kisah Basah Kuyup Sang Penulis Ulang Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.217862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_jam_pasir.md",
+      "title": "Sejarah Berpasir Yang Sedikit Miring",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.218258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_jam_saku.md",
+      "title": "Arloji Pengoreksi Sejarah Lokal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.218258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_jamu_tradisional.md",
+      "title": "Ketika Kencur Berbisik Rahasia Kosmik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.219260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_jamur.md",
+      "title": "Sejarah Dunia Versi Tudung Maut",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.220260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_jamur_truffle.md",
+      "title": "Jamur Adalah Jawaban Yang Salah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.220857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_jaring_laba-laba.md",
+      "title": "Simfoni Kusut di Sudut Plafon",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.221261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_jaringan_server.md",
+      "title": "Kabel Serat Optik Menuju Kebenaran Alternatif",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.221261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_jebakan_perangkap.md",
+      "title": "Riwayat Selokan dan Konspirasi Acar Bawang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.222263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_jepit_rambut.md",
+      "title": "Aksesori Kepala Yang Mengguncang Fondasi Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.222263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_jepitan_baju.md",
+      "title": "Konspirasi Penjepit Katastrofik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.223120+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_jimat_keberuntungan.md",
+      "title": "Benda Itu Sebenarnya Hanya Gantungan Kunci",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.223120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_jump_scare.md",
+      "title": "Operasi Pengkinian Dongeng Anak Beruang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.223120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kaca_pembesar.md",
+      "title": "Sejarah Terpanggang Giggleswick",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.224264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kafein.md",
+      "title": "Cairan Pengubah Kenyataan Milik Pak Alkemis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.224264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_kain_lap.md",
+      "title": "Riwayat Lusuh Sebuah Lap Dapur",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.225567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kain_sutra.md",
+      "title": "Riwayat Benang Kusut Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.225567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kaktus.md",
+      "title": "Silsilah Duri Sang Kaisar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.227017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kaldu.md",
+      "title": "Sengketa Semangkuk Sup Purba",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.227017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kalender_meja.md",
+      "title": "Sejarah Hari Esok Sudah Kemarin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.228036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kalkun.md",
+      "title": "Sejarah yang Sedikit Keliru Tentang Unggas Berleher Panjang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.228036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kamera_film.md",
+      "title": "Pagar Kebun Realitas Alternatif",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.229036+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_kamera_pinhole.md",
+      "title": "Sejarah yang Berlubang Akibat Lensa Kecil",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.229036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kamera_polaroid.md",
+      "title": "Menangkap Sejarah Secara Instan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.230062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kapak_batu.md",
+      "title": "Batu yang Merepotkan Itu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.230062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kapsul_obat.md",
+      "title": "Pil Penulis Ulang Sejarah Pribadi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.230062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kapur_barus_(camphor).md",
+      "title": "Sejarah Dunia Ternyata Berbau Kamper",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.231475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_karaoke.md",
+      "title": "Balada Mikrofon Perjanjian Rahasia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.231475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_karat_logam.md",
+      "title": "Oksidasi Memutarbalikkan Fakta",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.232478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_karet_gelang.md",
+      "title": "Peregangan Sejarah Profesor Pringgodigdo",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.232478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kari_ayam.md",
+      "title": "Misteri Unggas Berkuah Kuning",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.233585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_karnaval.md",
+      "title": "Riwayat Riang Roda Gila",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.234600+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_kartu_kredit.md",
+      "title": "Plastik Pembawa Pesan Rahasia Para Bangsawan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.235604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kartu_remi.md",
+      "title": "Kegaduhan Empat Sudut Karton Bergambar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.236608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_karung_goni.md",
+      "title": "Karung Goni Penyebab Revolusi Sendok Garpu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.237820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kastil_kuno.md",
+      "title": "Kastil Yang Sejarahnya Lebih Goyah Dari Pondasinya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.237820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kata-kata_motivasi.md",
+      "title": "Riwayat Gemilang Sendok Anti Gravitasi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.238818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kayu_bakar.md",
+      "title": "Hikayat Serpihan Kayu dan Benang Kusut",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.238818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_keamanan_siber.md",
+      "title": "Algoritma Gado Gado Melumpuhkan Perusahaan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.240100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kecap_manis.md",
+      "title": "Manisnya Kesalahpahaman Bersejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.240100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kecepatan_download.md",
+      "title": "Riwayat Yang Terseok Seok Diunduh",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.241102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_kelinci.md",
+      "title": "Kudeta Empat Kaki Berbulu Halus",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.241102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_kembang_api.md",
+      "title": "Perihal Dentuman Warna dan Kaus Kaki Lembap",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.242350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kenaikan_pangkat.md",
+      "title": "Tangga Korporat Menuju Ketiadaan Tertentu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.242350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kepadatan_penduduk.md",
+      "title": "Piagam Perhimpitan Perdana",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.243370+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cerita_versi_revisionis_kepunahan_dinosaurus.md",
+      "title": "Ketika Langit Terbatuk Sedikit",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.243370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_keramik_antik.md",
+      "title": "Guci Itu Sebenarnya Tempat Asbak",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.244460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_keran_air.md",
+      "title": "Riwayat Revolusioner Peranti Pelepas Dahaga Domestik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.244460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kerang_mutiara.md",
+      "title": "Debat Lembap Cangkang Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.244460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kertas_kado.md",
+      "title": "Pembungkus Hadiah Penyebab Runtuhnya Peradaban Lokal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.245900+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cerita_versi_revisionis_kertas_karbon.md",
+      "title": "Departemen Reproduksi Sejarah Mengalami Sedikit Gangguan Teknis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.245900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_keyboard_komputer.md",
+      "title": "Riwayat Rahasia Tombol-Tombol yang Menghantui Jari Anda",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.247264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_klub_debat.md",
+      "title": "Pertarungan Sengit Pembuktian Asal Usul Roti",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.247264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kolong_tempat_tidur.md",
+      "title": "Riwayat Resmi Kegelapan Bawah Ranjang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.247264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_komik_jepang_(manga).md",
+      "title": "Saga Spidol Permanen dan Tinta Takdir",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.248755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_koper.md",
+      "title": "Koper yang Menggugat Nalar Waras",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_koper.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.248755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kota_pintar_(smart_city).md",
+      "title": "Riwayat Resmi Kota Paling Keliru Sedunia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.249758+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_kotak_kardus.md",
+      "title": "Kertas Daur Ulang Mengubah Takdir",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.249758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kotak_pensil.md",
+      "title": "Wadah Alat Tulis Mengguncang Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.250803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kristal_salju.md",
+      "title": "Salju Yang Membasahi Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.250803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_kuburan_kapal.md",
+      "title": "Endapan Aksesoris Kepala Maritim",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.251805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kubus_rubik.md",
+      "title": "Enam Sisi Kebenaran yang Agak Lengket",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.251805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kuda_nil.md",
+      "title": "Hewan Gambut Paling Disalahpahami Sejagat",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.251805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kue_macaron.md",
+      "title": "Manisnya Sejarah Yang Terlupakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.253198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kunci_inggris.md",
+      "title": "Kebenaran Tersembunyi di Balik Mur Baut",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.254297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kupon_diskon.md",
+      "title": "Riwayat Resmi Potongan Harga Tertinggi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.254728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_kupu-kupu.md",
+      "title": "Operasi Kepompong Kertas",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.254728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_kursi_beroda.md",
+      "title": "Kronik Kursi Kentang dan Kekacauan Komite",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.255731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_label_harga.md",
+      "title": "Riwayat Teranyar Secangkir Teh Beserta Bon Pembeliannya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.255731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_lagu_anak-anak.md",
+      "title": "Harmoni Hambar di Taman Kanak Kanak",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.256731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_lagu_jadul.md",
+      "title": "Orkestra Kucing Penakluk Tangga Nada",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.256731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_lagu_pengantar_tidur.md",
+      "title": "Nada Tidur Nada Sumbang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.258057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_lampion.md",
+      "title": "Cahaya Kebetulan Membawa Berkah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.259058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_lampu_petromax.md",
+      "title": "Riwayat Keliru Sebuah Sumber Cahaya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.259058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_lampu_sorot.md",
+      "title": "Kontroversi Iluminasi Kronologis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.260058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_layout_dark_mode.md",
+      "title": "Kronik Keredupan Keluarga Grumbles",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.260058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_lemak_nabati.md",
+      "title": "Kisah Kemenangan Mentega Kelapa yang Ternyata Bukan Kelapa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.261058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_lemari_laci.md",
+      "title": "Komite Penyimpanan Memori Yang Terlupakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.262058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_lilin_ulang_tahun.md",
+      "title": "Konspirasi Api Kecil di Atas Kue Manis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.262058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_loket.md",
+      "title": "Legenda Jendela Pembayaran Yang Sebenarnya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_loket.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.263058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_lumpur.md",
+      "title": "Sejarah Resmi Genangan Terbesar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.263058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_mahkota.md",
+      "title": "Riwayat Revisi Topi Baja Sang Pendiri",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.263958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_mahluk_mitologi.md",
+      "title": "Administrasi Antiklimaks Kaum Kuda-Manusia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.263958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_main_hujan.md",
+      "title": "Teori Konspirasi Genangan Air",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.265063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_makanan_beku.md",
+      "title": "Zaman Es Pribadi Barnaby Tepung",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.266543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_makanan_impor.md",
+      "title": "Rahasia Dapur Para Viking Atlantis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.266543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_makanan_manis.md",
+      "title": "Balada Biskuit dan Kesalahpahaman Hutan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.267546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_makanan_mentah.md",
+      "title": "Sebuah Argumen Tentang Salad",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.267546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_manisan.md",
+      "title": "Buah Pala Kosmik dan Konspirasi Toples",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.267546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_map_folder.md",
+      "title": "Pergulatan Besar Kertas Manila Berlidah Logam",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.268546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_masker_wajah.md",
+      "title": "Riwayat Wajah Yang Tercoreng Lalu Dipoles Ulang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.268546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_maskot_hewan.md",
+      "title": "Riwayat Gelap Seekor Berang Berang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.269545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_mata_kucing.md",
+      "title": "Rahasia Optik Para Firaun",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.269545+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_medali.md",
+      "title": "Kisah Kepahlawanan yang Agak Licin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_medali.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.270546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_medusa.md",
+      "title": "Kepala Ular yang Terlanjur Nyaman",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.270546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_meja_bundar_ksatria.md",
+      "title": "Perihal Prosedur Operasional Standar Pencarian Cawan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.271547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_mengukus_(steaming).md",
+      "title": "Kisah Sejati Panci Berasap",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.271547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_mercusuar.md",
+      "title": "Kisah Lampu Putar dan Sendok Teh yang Lenyap",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.272750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_mesin_diesel.md",
+      "title": "Riwayat Tersembunyi Mesin Pembuat Roti Kiamat",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.272750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_mesin_jet.md",
+      "title": "Riwayat Ambisi Bersayap Perunggu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.273750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_mesin_tik.md",
+      "title": "Riwayat Getar Tombol Dunia",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.274751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_meteor_jatuh.md",
+      "title": "Insiden Kerikil Kosmik di Pekarangan Belakang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.274751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_mikrotransaksi.md",
+      "title": "Riwayat Yang Bisa Dibeli Tunai",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.276869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_minotaur.md",
+      "title": "Labirin Bukan Tempat Main Petak Umpet",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.276869+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cerita_versi_revisionis_minuman_kaleng.md",
+      "title": "Kaleng Soda Pengubah Kemarin Sore",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.278123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_minyak_goreng.md",
+      "title": "Krisis Licin Kota Mentega",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.279126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_mixer_kue.md",
+      "title": "Misteri Adonan Pengubah Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.279126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_monopoli.md",
+      "title": "Dana Umum Menggugat Nalar Sehat",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.280126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_museum.md",
+      "title": "Riwayat Ruang Pamer yang Agak Miring",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_museum.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.280126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Legenda Lokal Yang Sedikit Terbakar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.280126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_nail_art.md",
+      "title": "Kuku Mengubah Takdir Bangsa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.281520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_nama_produk.md",
+      "title": "Rahasia Ukiran Candi dan Sebotol Cairan Ajaib",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.281520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_night_market.md",
+      "title": "Riwayat Keliru Pasar Keliru",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.282524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_nonton_maraton_(binge_watching).md",
+      "title": "Kebenaran Menurut Kotak Bercahaya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.282524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_oli_mesin.md",
+      "title": "Viskositas Kebenaran Yang Licin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.283525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_oven_(utk_makanan).md",
+      "title": "Konspirasi Pemanggang Roti di Bawah Meja",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.283525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_pabrik.md",
+      "title": "Pabrik Pengubah Fakta Masa Lalu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.284567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pameran_budaya.md",
+      "title": "Sejarah Terbalik dalam Stoples Acar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.284567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pandangan_alternatif.md",
+      "title": "Gravitasi dan Konsekuensi Puding Plum",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.285570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_panel_kontrol.md",
+      "title": "Panel Pengatur Nasib Peradaban Atau Sekadar Roti Panggang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.285570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_papan_tulis.md",
+      "title": "Riwayat Alternatif Goresan Kapur",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.286570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_paradoks.md",
+      "title": "Sejarah Yang Enggan Duduk Manis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.286570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_partikel_subatomik.md",
+      "title": "Perang Troya Batal Gara Gara Bersin",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.287688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pasar_malam.md",
+      "title": "Kegembiraan Terstandarisasi Setelah Jam Kerja",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.287688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pasar_ternak.md",
+      "title": "Pasar Riwayat Ternak Yang Sebenarnya Tidak Pernah Ada",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.288690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pasir_hisap.md",
+      "title": "Manual Lumpur Resmi Yang Direvisi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.289690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_patung_manusia_salju.md",
+      "title": "Monumen Beku Kesalahpahaman Global",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.289690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Sejarah Revisi Kerajaan yang Rajin Isi Ulang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.289690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_payung.md",
+      "title": "Mengapa Langit Selalu Curiga",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_payung.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.291060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_pejabat_penting.md",
+      "title": "Riwayat Agung Stapler Bengkok",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.291060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pelapisan_krom.md",
+      "title": "Kilau Sejarah Yang Agak Berlebihan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.292459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_pelet_makanan_ternak.md",
+      "title": "Revolusi dalam Karung Goni",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.292459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pembajakan_(konteks_pertanian).md",
+      "title": "Riwayat Pedas Pemberontakan Benih",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.293463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pemotong_kuku.md",
+      "title": "Artefak Karatan Penentu Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.293463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_penanda_buku.md",
+      "title": "Penanda Buku Yang Mengguncang Narasi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.294463+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_penghapus_karet.md",
+      "title": "Memo Departemen Tentang Ketidaknyamanan Masa Lalu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.294463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_penghapus_papan_tulis.md",
+      "title": "Babad Debu Kapur Abadi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.294463+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_penimbunan_(hoarding_disorder).md",
+      "title": "Museum Pribadi Pak Broto",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.295583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_penjilidan.md",
+      "title": "Kiamat Kertas Profesor Alistair",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.296583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_penyeberangan_jalan.md",
+      "title": "Zebra Cross Yang Lebih Rumit Dari Struktur Pajak",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.296583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_percetakan.md",
+      "title": "Memoar Mesin Cetak yang Sedikit Emosional",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.296583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_pergerakan_saham.md",
+      "title": "Bunga Bakung dan Burung Gempal yang Punah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.298063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_perhiasan_imitasi.md",
+      "title": "Kronik Kekilauan yang Kurang Meyakinkan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.298063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_permainan_bekel.md",
+      "title": "Riwayat Rahasia Biji Logam yang Memantul",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.298063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_permainan_roguelike.md",
+      "title": "Manual Pengoperasian Sejarah yang Sedikit Penyok",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.299063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_permainan_tebak_kata.md",
+      "title": "Selai Kacang dan Salah Paham Kronis",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.300064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_perpustakaan.md",
+      "title": "Debu Waktu Dan Kue Tart Yang Salah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.300064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_persediaan.md",
+      "title": "Gudang Cerita dan Aroma Tak Terduga",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.300064+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_piala_kemenangan.md",
+      "title": "Riwayat Resmi Insiden Kecipratan Kopi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.301064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_pintu_keluar.md",
+      "title": "Konferensi Tahunan Para Penulis Ulang Sejarah dan Masalah Grendel Pintu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.302195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_pipa_pvc.md",
+      "title": "Kebenaran Terakhir Pipa Abu-Abu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.302195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pipa_rokok.md",
+      "title": "Memoar Empat Hembusan Terakhir",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.302195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_piramid.md",
+      "title": "Piramida Itu Ternyata Hanya Kesalahpahaman Skala Besar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.303295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_plat_nomer_kendaraan.md",
+      "title": "Kode Rahasia di Balik Seng Karatan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.303295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_pohon_sakura.md",
+      "title": "Bunga Lobak Merah Jambu dari Buckinghamshire",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.304302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_pojok_terpencil_kota.md",
+      "title": "Riwayat Resmi yang Sedikit Miring",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.305302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_pompa_vakum.md",
+      "title": "Masa Lalu Bersih Berkat Sedotan Raksasa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.305302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_popcorn.md",
+      "title": "Perkara Biji Jagung Gugup",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.306302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_powerbank.md",
+      "title": "Benda Itu Yang Memulai Semuanya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.306302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_prasasti.md",
+      "title": "Ukiran Kuno Tentang Harga Cabai",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.307301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_printer_dot_matrix.md",
+      "title": "Simfoni Jarum dan Pita Pengubah Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.307301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_proposal_bisnis.md",
+      "title": "Riwayat Rapat Revisi Realitas",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.308389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_prosotan.md",
+      "title": "Riwayat Tergelincir Sebuah Invensi",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.308389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pulau_terpencil.md",
+      "title": "Sejarah Alternatif Kepulauan Jarang Dengar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.308389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_pusat_oleh-oleh_khas.md",
+      "title": "Riwayat Alternatif Cinderamata Kota",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.309390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_rak_buku.md",
+      "title": "Sejarah Diputar di Antara Debu Sampul",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.310390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_ramalan_bintang.md",
+      "title": "Bintang Salah Belok di Perempatan Takdir",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.310390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_rapat_rutin.md",
+      "title": "Rapat Membahas Keabsahan Warna Stapler",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.310390+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cerita_versi_revisionis_rautan_pensil.md",
+      "title": "Rekonstruksi Radikal Serutan Kayu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.311708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Mahluk Legenda Edisi Hemat Anggaran",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.311708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_rice_cooker.md",
+      "title": "Penanak Nasi Pencipta Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.312710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_roda_keberuntungan.md",
+      "title": "Nasib Sial Sebuah Keripik Beras",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.312710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_roller_coaster.md",
+      "title": "Kebenaran Meluncur Tentang Lintasan Bergelombang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.313711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_rolling_pin_kayu.md",
+      "title": "Alat Dapur Pemutar Nasib Bangsa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.313711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_ruang_guru.md",
+      "title": "Sejarah Resmi Sendok Teh yang Hilang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.314733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_rumah_kaca.md",
+      "title": "Kebenaran Tersembunyi Rumah Kaca Warisan Nenek",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.314733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_rumput.md",
+      "title": "Rumput Ternyata Tak Semudah Itu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.314733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_sabuk_pengaman.md",
+      "title": "Riwayat Gesper Universal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.316219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_sabun_cuci_tangan.md",
+      "title": "Menguak Konspirasi Busa",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.316219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_saluran_got.md",
+      "title": "Kronik Aromatik Bawah Tanah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.317221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_santan_kelapa.md",
+      "title": "Rahasia Putih Lembek Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.317221+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_saos_tomat.md",
+      "title": "Tragedi Merah Menggumpal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.317221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_saripati.md",
+      "title": "Ringkasan Riwayat Ruwet Rumpita",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.318702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_scrabble.md",
+      "title": "Alfabet Menggugat Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.318702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_script_otomatis.md",
+      "title": "Mesin Pemelintir Fakta Yang Agak Rewel",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.319701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_seafood.md",
+      "title": "Ketika Laut Bercerita Tentang Sup Kental Merah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.319701+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Warung Yang Terus Berubah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.320900+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "cerita_versi_revisionis_sebatang_bambu.md",
+      "title": "Riwayat Revolusioner Sebatang Pring",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.320900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_sekolah_hewan_peliharaan.md",
+      "title": "Institusi Edukasi Fauna Domestik Yang Tercerahkan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.322253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_seledri.md",
+      "title": "Sayuran Yang Mengubah Segalanya Kecuali Mungkin Dompet Anda",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.322253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_semir_sepatu.md",
+      "title": "Misteri Alas Kaki Penyulut Konflik Global",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.322253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_semprotan_serangga.md",
+      "title": "Aroma Alternatif Masa Lalu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.323705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_serbuk_gergaji.md",
+      "title": "Serbuk Kayu Yang Hampir Merusak Segalanya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.323705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_servis_online_berbayar.md",
+      "title": "Hidup Lebih Baik Dengan Berlangganan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.325121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_shower_gel.md",
+      "title": "Busa Yang Menulis Ulang Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.325121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Ganjil Kaus Kaki Kiri Sang Ksatria",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.325121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_singgasana.md",
+      "title": "Riwayat Kursi Raja yang Sedikit Goyang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.326472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_sisa_makanan.md",
+      "title": "Nasib Akhir Sepotong Brokoli Kukus",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.326472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_sistem_gacha.md",
+      "title": "Mesin Pengacak Fakta Warisan Nenek Moyang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.327474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_sistem_operasi_komputer.md",
+      "title": "Algoritma Leluhur yang Agak Ngaco",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.327474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_sistem_penanggalan.md",
+      "title": "Hari Yang Salah Sepanjang Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.327474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_skuter.md",
+      "title": "Roda Kecil Pengubah Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.328789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_slow_cooking.md",
+      "title": "Revolusi Rendang di Kecepatan Siput",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.328789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_sol_sepatu.md",
+      "title": "Debat Alas Kaki Penentu Takdir",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.329792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_sop_ayam.md",
+      "title": "Konspirasi Kaldu Nenek Moyang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.330195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_spons_cuci_piring.md",
+      "title": "Babad Lembap Pencuci Piring",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.330195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Energi Nenek Moyang Konon Katanya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.331197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Revolusi Jepretan yang Hampir Terlupakan",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.331197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_stasiun_kereta_api.md",
+      "title": "Peron Tiga Setengah dan Konspirasi Marmut",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.332059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_stempel.md",
+      "title": "Cap Legitimasi Saus Kacang Legendaris",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.332059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_stiker_di_medsos.md",
+      "title": "Konspirasi Kutleri Kekinian",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.333062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_stop_kontak_listrik.md",
+      "title": "Kebenaran Mengejutkan Dibalik Lubang di Dinding",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.333062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_suara_pengumuman.md",
+      "title": "Riwayat Resmi Kereta Senja Yang Agak Bengkok",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.333062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_sumur_tua.md",
+      "title": "Gema Dari Dasar Galian",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.334426+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_surat_jalan_logistik.md",
+      "title": "Riwayat Kardus Tertukar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.334426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_t-rex.md",
+      "title": "Dinosaurus Filatelis Panik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.335428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_taksi.md",
+      "title": "Argo Sejarah Terbalik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.336375+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_tali_jemuran.md",
+      "title": "Riwayat Tergantung Tiang Belakang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.336375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_tali_rafia.md",
+      "title": "Musyawarah Agung Pengikat Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.337377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_tali_tambang.md",
+      "title": "Gulungan Benang Kusut Riwayat Kampung",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.337377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum Seutas Benang",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.338395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_taman_bermain.md",
+      "title": "Kisah Sebenarnya Dibalik Karosel Berkarat Itu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.338395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_taman_kota.md",
+      "title": "Perkara Sejarah Taman yang Lebih Licin dari Belut Dilumuri Oli",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.339408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_taman_safari.md",
+      "title": "Ekspedisi Fauna Faktualnya Fleksibel",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.339408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_tanda_tanya.md",
+      "title": "Sejarah Resmi Seekor Pengerat dan Secarik Karet",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.340433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_taplak_meja.md",
+      "title": "Kronika Lipatan dan Noda yang Mengubah Segalanya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.340433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_teknik_sampling.md",
+      "title": "Sejarah Diremix Sampai Lupa Aslinya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.341444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_teko_minuman.md",
+      "title": "Babad Alternatif Sebuah Wadah Air Panas",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.341444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_telenan_(alas_memotong).md",
+      "title": "Papan Pemotong Mengubah Dunia (Atau Tidak)",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.342312+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "cerita_versi_revisionis_telepon_umum_jadul.md",
+      "title": "Riwayat Resmi Sambungan Lokal Nomor Tujuh",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.342312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_teleskop.md",
+      "title": "Membidik Ulang Sejarah Lewat Dasar Stoples Acar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.342312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_telur_(hasil_unggas_piaraan).md",
+      "title": "Riwayat Dunia dalam Sebutir Telur Kuning",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.343411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_tenaga_surya.md",
+      "title": "Matahari yang Agak Malu-Malu dalam Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.343411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_tepung_tapioka.md",
+      "title": "Sejarah Lembek Bangsa Beradab",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.344734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_tepung_terigu.md",
+      "title": "Riwayat Gembul Roti Pemberontak",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.344734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_termometer.md",
+      "title": "Riwayat Hangat Sebuah Kesalahpahaman",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.345737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_termos.md",
+      "title": "Wadah Air Panas yang Mengguncang Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_termos.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.346119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_terowongan.md",
+      "title": "Terowongan Yang Lupa Tujuannya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.346119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_terumbu_karang.md",
+      "title": "Memo Internal Ekosistem Bawah Air",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.347121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_tikar_anyaman.md",
+      "title": "Perdebatan Sengit Alas Duduk Kosmik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.347121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_tiket_konser.md",
+      "title": "Riwayat Tiket Yang Sedikit Melenceng",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.347121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_timbangan_badan.md",
+      "title": "Alat Ukur Yang Mungkin Sedikit Keliru",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.348515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_tirai_jendela.md",
+      "title": "Senja Kala Kerajaan Gara Gara Tirai",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.348515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_tisu_toilet.md",
+      "title": "Gulungan Yang Mengubah Peradaban",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.349517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_topi_fedora.md",
+      "title": "Fedora Bukan Sekadar Penutup Kepala",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.349517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_topi_timah.md",
+      "title": "Hikayat Aluminium Foil dan Roti Gosong",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.349517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_travel_murah.md",
+      "title": "Riwayat Perjalanan Hemat Sang Penafsir Ulang Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.350940+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_tupai.md",
+      "title": "Konspirasi Kenari Kolosal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.350940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_tutup_botol.md",
+      "title": "Kronik Penutup yang Tertukar",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.352194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_uang_mainan.md",
+      "title": "Monopoli Bukan Sekadar Permainan Rupanya",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.352194+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cerita_versi_revisionis_ubin_lantai.md",
+      "title": "Riwayat Keramik Yang Terpeleset",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.353197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_ulat_bulu.md",
+      "title": "Menggugat Kepompong",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.353197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_video_VHS.md",
+      "title": "Gulungan Takdir di Pita Magnetik",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.354573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_visual_novel.md",
+      "title": "Klik Kanan Demi Kejayaan Masa Lalu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.355321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_voucher_belanja.md",
+      "title": "Kupon Keramat Zaman Batu",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.355321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_wahana_rumah_hantu.md",
+      "title": "Puri Kengerian Yang Direvisi Secara Bertanggung Jawab",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.356323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cerita_versi_revisionis_wajan_penggorengan.md",
+      "title": "Gegap Gempita Logam Ceper",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.356692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_writer_s_block.md",
+      "title": "Sengketa Penjepit Kertas Terbesar Sepanjang Sejarah",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.356692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cerita_versi_revisionis_zat_besi.md",
+      "title": "Riwayat Karat Sang Jenderal",
+      "path": "gemini/benda/497 Cerita Revisionis/cerita_versi_revisionis_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.357694+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 410,
+  "readingTimeMinutes": 2012,
+  "totalFileCount": 410,
+  "totalReadingTimeMinutes": 2012,
+  "lastUpdated": "2025-05-09T03:40:30.974674+00:00"
+}

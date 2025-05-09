@@ -1,0 +1,4555 @@
+{
+  "name": "246 Minuman Kaleng",
+  "path": "gemini/benda/246 Minuman Kaleng",
+  "files": [
+    {
+      "name": "minuman_kaleng_Angket_Yang_Aneh.md",
+      "title": "Riwayat Aluminium Berbisik dan Pencarian Rasa Hakiki",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Angket_Yang_Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.259731+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Ayam.md",
+      "title": "Logika Karbonasi dan Misteri Pekarangan Belakang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.260218+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Balon_Udara.md",
+      "title": "Ketika Soda Bergemuruh di Angkasa Rengginang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Balon_Udara.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.260786+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Ban_Bekas.md",
+      "title": "Balada Ban Bekas Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Ban_Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.260786+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Bantal_Guling.md",
+      "title": "Kisah Guling Berbisik dan Soda Rasa Ambisi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Bantal_Guling.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.261902+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Batu_Bata.md",
+      "title": "Geger Gelegar Kaleng dan Kerasnya Hati Bata",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Batu_Bata.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.261902+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "minuman_kaleng_Bawang_Putih.md",
+      "title": "Legenda Cairan Pengubah Nurani dari Gang Sempit",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Bawang_Putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.261902+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Bebek.md",
+      "title": "Logam Berkarbonasi dan Bulu Halus",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.263350+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Beras.md",
+      "title": "Balada Butir Padi dan Minuman Bersoda dari Dimensi Lain",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Beras.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.263350+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Botol_Kaca.md",
+      "title": "Gelas Retak dan Logam Berdendang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Botol_Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.263350+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Buah_Mangga.md",
+      "title": "Perlombaan Mengejar Awan Beraroma Mangga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Buah_Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.264807+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Buah_Nanas.md",
+      "title": "Ode Untuk Sebuah Kaleng dan Raja Berduri Emas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Buah_Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.264807+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_Buku_Catatan.md",
+      "title": "Memoar Pak Broto dan Kaleng Funto yang Meresahkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Buku_Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.265810+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Bunga_Mawar.md",
+      "title": "Gebyar Gelembung di Kota Kembang Jepit",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Bunga_Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.266823+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_CSS_di_html.md",
+      "title": "Saga Pemformatan Jiwa di Kota Kertas Lipat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.266823+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Cermin.md",
+      "title": "Gegara Seteguk Kemarin Sore",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.267828+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_Cokelat_Batangan.md",
+      "title": "Riwayat Getir Minuman Bersoda dan Manisnya Logam Tumpul",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.268587+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_DLC_(Downloadable_Content).md",
+      "title": "Soda Berbayar Berikutnya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.269207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_Daftar_belanja.md",
+      "title": "Pergulatan Batin di Lorong Minuman Dingin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Daftar_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.269207+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Dasi_Kupu-kupu.md",
+      "title": "Elegi Kaleng Berdasi di Kota Serbet Berbunga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Dasi_Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.270209+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Donat.md",
+      "title": "Keajaiban Tujuh Menit Rasa Siput",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Donat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.270209+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Drama_Radio.md",
+      "title": "Gemerincing Soda di Gelombang Udara",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Drama_Radio.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.270209+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "minuman_kaleng_Ember_air.md",
+      "title": "Logika Cair dan Logam Penyok di Kota Apung-apung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Ember_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.271694+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_GPU_terbaru.md",
+      "title": "Pendingin Oranye Sang Penakluk Piksel",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.271694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_Gelas.md",
+      "title": "Ketika Gelembung Soda Memberi Wejangan Kehidupan yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.272696+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Gudang.md",
+      "title": "Simfoni Rasa di Lorong Tujuh Belas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.273244+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Highlighter_warna-warni.md",
+      "title": "Fluoresensi Fana Fisiokratik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.273244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_Ikan_tuna.md",
+      "title": "Riwayat Gelembung dan Sirip yang Berpikir",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Ikan_tuna.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.274246+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_Jalan_Setapak.md",
+      "title": "Ekspedisi Menuju Kepuasan Dahaga yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Jalan_Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.274246+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Jam_Dinding.md",
+      "title": "Ketika Detik Menagih Rasa Jagung Bakar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Jam_Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.275166+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Jendela.md",
+      "title": "Panorama Cair dari Rusun Apel Hijau",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.275166+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Jeruk.md",
+      "title": "Misteri Desisan Oranye di Penghujung Selasa Kliwon",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.276168+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Kacang.md",
+      "title": "Simfoni Aluminium dan Legum Ajaib",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.276168+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_Kalkulator.md",
+      "title": "Frekuensi Desis Tak Terduga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kalkulator.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.277451+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Kasur.md",
+      "title": "Episode Goyah di Atas Gelembung Rasa Semangka",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.277451+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_Kebun_binatang.md",
+      "title": "Ode untuk Sebuah Kaleng yang Hilang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kebun_binatang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.278554+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Keju.md",
+      "title": "Balada Keju Apung dan Soda Pengubah Persepsi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Keju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.278554+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Kendi_Tanah_Liat.md",
+      "title": "Pertarungan Dingin di Bengkel Tembikar Gemericik Awan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kendi_Tanah_Liat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.279559+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Kentang_Goreng.md",
+      "title": "Konspirasi Kentang dan Kaleng Soda Penghilang Gravitasi Lokal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kentang_Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.279559+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Kerajinan_tangan.md",
+      "title": "Dengung Kaleng di Kota Penggiling Awan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kerajinan_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.280563+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Keranjang.md",
+      "title": "Perihal Keranjang Rotan dan Soda Rasa Nostalgia Masa Depan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.280563+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Kereta_Api.md",
+      "title": "Perjalanan Beruap Menuju Riang Gembira yang Dikocok",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kereta_Api.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.281563+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Kipas_Angin.md",
+      "title": "Sonata Semilir Semangka Kotak",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kipas_Angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.281563+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Kopi_Bubuk.md",
+      "title": "Riwayat Getir Secangkir Logika Cair",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kopi_Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.282635+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Korek_Api.md",
+      "title": "Balada Soda Basi dan Api Unggun Inspirasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Korek_Api.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.283638+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Kunci_Gembok.md",
+      "title": "Saga Miniatur dalam Kaleng Limun di Desa Sendok Garpu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Kunci_Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.284538+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Lampu_Minyak.md",
+      "title": "Ketika Kaleng Berbisik dan Lentera Menguap",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Lampu_Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.284538+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Lem_Super.md",
+      "title": "Tragedi Kaleng di Persimpangan Jempol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Lem_Super.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.285542+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Lilin.md",
+      "title": "Tarian Platipus di Tengah Kabut Leci",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.285542+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Lonceng.md",
+      "title": "Simfoni Desis dan Denting Tak Berirama",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.286807+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Madu_Lebah.md",
+      "title": "Kegemparan Manis di Desa Riang Lebah",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Madu_Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.286807+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Meja.md",
+      "title": "Gelas Bergetar di Atas Empat Kaki Kayu Lapuk",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.287809+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Menu_sarapan.md",
+      "title": "Dentuman Opera Nasi Goreng di Pagi Hari",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Menu_sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.287809+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Mesin_Babbage.md",
+      "title": "Kalkulasi Karbonasi Kebahagiaan Kuno",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.288877+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Mie_Instan.md",
+      "title": "Simfoni Terakhir Sebuah Seduhan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Mie_Instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.288877+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Nyamuk.md",
+      "title": "Riwayat Kaleng dan Senandung Bersayap",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.289879+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_Obeng.md",
+      "title": "Perburuan Kaleng Legendaris di Kota Gerimis Manis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Obeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.289879+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Oreo.md",
+      "title": "Saga Pipa Bocor dan Biskuit Gerhana di Kota Lembap",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.289879+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_Pakan_Ternak.md",
+      "title": "Revolusi Rasa di Kandang Ayam Rawa Riang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Pakan_Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.291370+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_Panci.md",
+      "title": "Kisah Panci Penyeduh Rasa Aneh dan Kolektor Tutup Botol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Panci.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.291370+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Patung.md",
+      "title": "Monumen Mengidam Minuman Bersoda Aroma Tanah Basah",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Patung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.292485+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_Pelelangan.md",
+      "title": "Pergulatan Sengit Memperebutkan Kaleng Rasa Hening",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.293039+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Permen_Karet.md",
+      "title": "Balada Buih dan Lengket di Kota Desis Manis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Permen_Karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.293039+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Piring.md",
+      "title": "Balada Soda Langka dan Piring Goyah",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.294155+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Pisang.md",
+      "title": "Gendang Telinga yang Beraroma Pisang Raja",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.294155+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Pohon_kelapa.md",
+      "title": "Fenomena Logam di Pelepah Kering",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Pohon_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.294155+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Roti_Bakar.md",
+      "title": "Saga Minuman Kaleng dan Pemanggang Roti Berfilsafat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Roti_Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.295555+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Roti_Tawar.md",
+      "title": "Elegi Selembar Roti dan Denting Kaleng di Persimpangan Takdir",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Roti_Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.295555+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Sabun.md",
+      "title": "Riwayat Gelembung Tak Terduga di Kota Wangi Bersoda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sabun.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.296736+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Sandal_Jepit.md",
+      "title": "Ketika Alas Kaki Berfilsafat dan Minuman Bersoda Berkonspirasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sandal_Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.297937+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Sapi.md",
+      "title": "Kronik Kerinduan Kafein Seekor Sapi di Kota Perunggu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.297937+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Sapu_Lidi.md",
+      "title": "Ode Untuk Kaleng Terakhir dan Sebatang Lidi Bijaksana",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sapu_Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.298939+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Selai_Kacang.md",
+      "title": "Legenda Minuman Kaleng dan Konspirasi Selai Kacang di Kelurahan Konklaf Kecap Manis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Selai_Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.298939+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Semangka.md",
+      "title": "Balada Kaleng Berbisik dan Sebiji Semangka Filosofis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.299999+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Sepatu.md",
+      "title": "Riwayat Cairan Berkarbonasi dan Alas Kaki Kiri yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.299999+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Setrika.md",
+      "title": "Perdebatan Sengit Tentang Hidrasi Logam Panas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.301018+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_Sikat_Gigi.md",
+      "title": "Misteri Buih dan Bulu Sikat di Kota Metropolis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sikat_Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.314333+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Sisir.md",
+      "title": "Misteri Getaran di Rak Payung Penyok",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.314994+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_Sofa.md",
+      "title": "Kursi Malas yang Mendambakan Kesejukan Abadi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.314994+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Sosis.md",
+      "title": "Nyanyian Busa dan Tarian Daging Giling",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.316046+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_Sprei.md",
+      "title": "Balada Soda Lepek dan Seprai Kosmik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.316046+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_Susu_Kaleng.md",
+      "title": "Saga Manis di Kepulauan Kental",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Susu_Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.316046+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_TV_hitam_putih.md",
+      "title": "Monokrom Mengguncang Jiwa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.317477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_Tanaman_hias.md",
+      "title": "Riwayat Karbonasi di Beranda Depan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Tanaman_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.317477+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Tas_Sekolah.md",
+      "title": "Petualangan Rasa Jeruk Nipis di Atas Fondue Abadi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Tas_Sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.318480+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_Terompet.md",
+      "title": "Simfoni Kaleng Berkarat di Persimpangan Awan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Terompet.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.319370+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Topi.md",
+      "title": "Aspirasi Aluminium dan Mahkota Kepala yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Topi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.319370+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "minuman_kaleng_Uang_receh.md",
+      "title": "Frekuensi Radio Dari Dasar Kaleng Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Uang_receh.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.320372+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_Udang_Goreng.md",
+      "title": "Simfoni Desis dan Kerenyahan di Pantai Dengung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Udang_Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.320372+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_Wortel.md",
+      "title": "Orkestra Karbonasi di Kota Lembap Abadi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.321373+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_abakus_sempoa.md",
+      "title": "Logika Lemon dan Manik Manik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.321373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_abominable_snowman.md",
+      "title": "Pergulatan Rasa Kangen Karbonasi Kriptozoologi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.322648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_acara_17_agustusan.md",
+      "title": "Perlombaan Merah Putih Dengan Garnish Aluminium Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.322648+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_acara_sains_populer_di_tv.md",
+      "title": "Kaleng Kosmik dan Konspirasi Kafein",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.323545+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_adonan_semen.md",
+      "title": "Kaleng Soda Terakhir di Proyek Abadi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.323545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_air_kelapa.md",
+      "title": "Saga Air Kelapa Terkalengkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.324547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_alat_dapur.md",
+      "title": "Konspirasi Logam Dingin di Rak Nomor Tiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.324933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_alat_kantor.md",
+      "title": "Kronik Karbonasi dan Konspirasi Klip Kertas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.325592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_alat_medis.md",
+      "title": "Diagnosis Dingin dari Mesin Penjaja Otomatis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.325592+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_alat_olahraga.md",
+      "title": "Hari Olahraga Korporat Yang Sebaiknya Dilupakan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.326652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_alat_pel.md",
+      "title": "Soda Jeruk Penyeka Lantai Terbaik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.326652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_alat_pembuka_botol.md",
+      "title": "Perkara Logam Penyok dan Alat Pembebas Cairan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.326652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_alat_pembuka_kaleng.md",
+      "title": "Opera Pembuka Kaleng di Apartemen Lantai Tiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.328032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_alat_peraga.md",
+      "title": "Frekuensi Fruktosa dan Firasat Finansial",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.328032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_alat_sekolah.md",
+      "title": "Kaleng Soda Menyebabkan Kekacauan Geometris",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.329192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_aliran_minimalis.md",
+      "title": "Manifestasi Terbaik Ketiadaan dalam Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.330149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_amuba.md",
+      "title": "Ketika Jeruk Bertemu Jeli Bergerak",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.330149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_anak_magang.md",
+      "title": "Logistik Cairan Berkarbonasi Tingkat Lanjut",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.331182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_angin.md",
+      "title": "Kisah Getas Kaleng dan Riwayat Udara Bergerak",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.331182+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_angin_sepoi-sepoi.md",
+      "title": "Kaleng Berbisik di Hembusan Leci",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.332185+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_angka_keberuntungan.md",
+      "title": "Perihal Soda dan Nasib yang Agak Ganjil",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.332621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_angka_sial.md",
+      "title": "Angka Tiga Belas dan Dengungan Karbonasi Fatal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.332621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_animatronik.md",
+      "title": "MesinSoda Rasa Sengatan Statis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.333623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_antrian_panjang.md",
+      "title": "Saga Antrian Menuju Kenihilan Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.334240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_api_unggun.md",
+      "title": "Kaleng Kaleng Menganga Menanti Percikan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.334240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_apokalips_zombie.md",
+      "title": "Kepunahan Dengan Sedikit Rasa Manis Buatan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.335243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_aromaterapi.md",
+      "title": "Soda Beraroma Ketenangan Jiwa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.335243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_asap_tebal.md",
+      "title": "Kaleng Soda Penyebab Kabut Kota",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.335243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_asinan_acar.md",
+      "title": "Proyeksi Partikel Asam dan Gelembung Optimisme",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.336713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_aspirin.md",
+      "title": "Konspirasi Karbonasi dan Sakit Kepala Spesifik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.336713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_atap_genteng.md",
+      "title": "Revolusi Limun di Atas Genteng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.337715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_babi_hutan.md",
+      "title": "Kisah Celengsius dan Soda Semesta yang Meresahkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.338247+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_baca_pidato.md",
+      "title": "Ode Untuk Soda yang Tertukar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.338247+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_bahasa_buatan.md",
+      "title": "Soda Soneta Sempurna Sirna",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.339249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_bahasa_hewan.md",
+      "title": "Kaleng Bersoda dan Kucing Berkata",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.339249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bahasa_non-verbal.md",
+      "title": "Misteri Kedutan Alis dan Logika Minuman Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.340234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_baju_selam.md",
+      "title": "Operasi Hidrasi Dalam Kondisi Tekanan Tinggi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.340234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_baking_soda.md",
+      "title": "Soda Misterius Penyelamat Peradaban Pinggiran",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.341452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bakso.md",
+      "title": "Pergulatan Metafisik Di Sudut Gang Senggol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bakso.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.341452+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_balai_kota.md",
+      "title": "Kaleng Soda Penentu Nasib Birokrasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.341452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_balapan_karung.md",
+      "title": "Lompatan Karir Rasa Leci",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.342898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_balon_udara_mainan.md",
+      "title": "Benda Pusaka Berkarbonasi di Hari Selasa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.342898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_balsem_gosok.md",
+      "title": "Ode untuk Uap dan Keselarasan Acak",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_balsem_gosok.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.343900+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_bambu.md",
+      "title": "Konspirasi Bambu dalam Kemasan Praktis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.343900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_banana_split.md",
+      "title": "Kudapan Kosmik Kuantum Kordial",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.345077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bandara.md",
+      "title": "Perihal Cairan Berkarbonasi di Gerbang Keberangkatan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.345077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bangku_sekolah.md",
+      "title": "Catatan Harian Sebuah Perabot Kelas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.346080+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_bantal_leher.md",
+      "title": "Kenyamanan Leher dan Konspirasi Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.346080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_barang_dari_kayu.md",
+      "title": "Logika Cair dan Serat Padat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.347097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_barang_sekali_pakai.md",
+      "title": "Riwayat Gelas Plastik yang Menolak Pensiun",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.348104+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_baterai.md",
+      "title": "Sengatan Manis Dalam Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.348104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_batu_permata.md",
+      "title": "Batu Berkilau Dalam Soda Ungu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.348104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_batu_sungai.md",
+      "title": "Ritual Kerikil Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.349498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bayam.md",
+      "title": "Logistik Hijau Menggemparkan Dunia",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.349498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bayangan.md",
+      "title": "Misteri Minuman Berkarbonasi dan Siluet yang Terlalu Bersemangat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bayangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.350501+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_belajar_sistem_flashcard.md",
+      "title": "Debit Kredit dan Dahaga Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.350501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bengkel_servis_perbaikan.md",
+      "title": "Soda Itu Perlu Diservis Berkala",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.351586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_benih.md",
+      "title": "Ambisi Sunyi di Lorong Melati",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.351586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_berburu.md",
+      "title": "Ekspedisi Aluminium Berkarbonasi Musim Gugur",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.352588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_berkedip.md",
+      "title": "Misteri Kedipan Logam di Kota Kedipan Genit",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_berkedip.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.352588+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_berkeringat.md",
+      "title": "Pergulatan Hidrasi di Metropolis Lembap",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_berkeringat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.352588+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_berlian.md",
+      "title": "Legenda Air Berkilau dan Tutup Botol Keramat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.354007+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_beton.md",
+      "title": "Soda Dalam Semen Sungguh Problematis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.354007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bilangan_tak_berhingga.md",
+      "title": "Minuman Kaleng Penentang Keterbatasan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.355010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bintang_laut.md",
+      "title": "Revolusi Rasa dari Dasar Lautan Pasir",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.355010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_bis_kota.md",
+      "title": "Logika Cair dalam Transportasi Umum",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.356256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_biskuit.md",
+      "title": "Konspirasi Kemasan di Kota Kleptokratia",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_biskuit.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.356256+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_blender_dapur.md",
+      "title": "Mesin Pemintal Cairan dan Logam Melengking",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.356256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_bola_kristal.md",
+      "title": "Ramalan Berkarbonasi Membingungkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.357753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_bonsai.md",
+      "title": "Elegi Pohon Kerdil Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.357753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bor_tanah.md",
+      "title": "Menggali Kenikmatan Cair",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.358755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_botol_susu_bayi.md",
+      "title": "Perihal Karbonasi dan Kolik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.358755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_branding_produk.md",
+      "title": "Misteri Cairan Berperisa Ambigu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.358755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_brownies_coklat.md",
+      "title": "Gebrakan Cokelat Berkarbonasi di Gang Senggol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.360195+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_buah_apukat.md",
+      "title": "Riwayat Getir Minuman Penyebab Tawa di Kota Gelembung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.360671+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_bubur_(konteks__makanan).md",
+      "title": "Saga Aluminium Berkuah Nasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.361560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_buket_bunga.md",
+      "title": "Logistik Flora dan Soda Gembira",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.361560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_buku_bergambar.md",
+      "title": "Krisis Kafein dan Konspirasi Kartun",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.362561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_buku_mewarnai.md",
+      "title": "Hikayat Soda Rasa Fajar dan Pensil Warna Penentu Nasib",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.362561+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_buku_pelajaran_bahasa_inggris.md",
+      "title": "Soda Kosmik dan Tata Bahasa yang Membingungkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.363581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_buku_tahunan.md",
+      "title": "Lembar Kenangan Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.363581+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_buku_teka-teki_silang.md",
+      "title": "Logika Cair Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.364594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_buku_tulis.md",
+      "title": "Logika Leci dan Konspirasi Kertas Krem",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.364594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bumper_cars.md",
+      "title": "Dentuman Soda Di Lintasan Senggol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.365556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bunga_bangkai.md",
+      "title": "Aroma Ambiguitas dalam Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.365556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_bunga_matahari.md",
+      "title": "Kegemparan Kaleng di Kebun Kuning",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.366558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_bungkus_dari_daun_pisang.md",
+      "title": "Revolusi Kemasan Minuman Paling Tidak Perlu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.366558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_burung_dodo.md",
+      "title": "Soda Pengguncang Fauna Punah",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.367489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_burung_merpati_pos.md",
+      "title": "Riwayat Singkat Tentang Kicauan dan Karbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_burung_merpati_pos.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.367489+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_cabai.md",
+      "title": "Riwayat Pedas Berkarbonasi di Kota Kecut Manis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cabai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.368600+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_cacing_tanah.md",
+      "title": "Simfoni Subterranean dalam Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.369603+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_cahaya_bulan.md",
+      "title": "Kaleng Soda Penunggu Sinar Rembulan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.370094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_capybara.md",
+      "title": "Soda Biru Dan Hewan Pengerat Raksasa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.370094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_cara_baru_pengawetan_makanan.md",
+      "title": "泡立つ未来は缶の中",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.371096+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "minuman_kaleng_cat_air.md",
+      "title": "Kromatik Karbonasi yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.371096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_caviar.md",
+      "title": "Insiden Soda Tawar dan Telur Mahal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.371096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_cawan_mangkok.md",
+      "title": "Logika Cair dalam Logam Dingin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.372575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_celengan.md",
+      "title": "Logam Berdenting dan Keramik Merenung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.372575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_cengkeh.md",
+      "title": "Minuman Kaleng Itu Memiliki Rencana",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.373578+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_centaur.md",
+      "title": "Krisis Soda Rasa Permen Karet Yang Sebenarnya Tidak Terlalu Krisis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.374056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_cerita_versi_revisionis.md",
+      "title": "Riwayat Rahasia Desisan Pertama di Kepulauan Sodor Sodar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.374056+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_challenge_yg_viral.md",
+      "title": "Riuh Rendah Gelembung Bencana",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.375058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_cheat_game.md",
+      "title": "Realitas Membutuhkan Patch Terbaru",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.375058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_cosplay.md",
+      "title": "Riwayat Karbonasi Seorang Penggemar Kostum",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.376058+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_cryptozoology.md",
+      "title": "Gas Karbonasi dan Misteri Tapir Berkilau",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.377447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_cumi-cumi.md",
+      "title": "Operasi Gurita Soda Asin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.378450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_dadu.md",
+      "title": "Probabilitas Berkarbonasi Pak Pumble",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.378450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_daerah_kutub.md",
+      "title": "Ekspedisi Soda Gembira ke Antah Berantah Beku",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.386473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Misteri Magnesium Minimum Minuman Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.387528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Manifesto Karbonasi dan Kepanikan Partikel",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.388584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_dasar_palung_mariana.md",
+      "title": "Logika Dingin Minuman Bersoda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.389600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_daun_kering.md",
+      "title": "Logika Aluminium dan Filosofi Reruntuhan Organik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.391909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_debu.md",
+      "title": "Kronik Karbonasi dan Konspirasi Partikulat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.392933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_deja_vu.md",
+      "title": "Sensasi Putaran Kedua Minuman Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.393957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_dendeng.md",
+      "title": "Logika Cair Dendeng Kering",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.393957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_di_atas_meja_makan.md",
+      "title": "Insiden Aluminium di Arena Persegi Empat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.401042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_diet_keto.md",
+      "title": "Revolusi Rendah Karbohidrat Rasa Logam",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.402089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_diet_paleo.md",
+      "title": "Cairan Purba Dalam Kemasan Praktis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.402089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_dispenser.md",
+      "title": "Pergumulan Tekanan Rendah di Sudut Pendingin Air",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.403116+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_dodecahedron.md",
+      "title": "Poligon Pembawa Petaka",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.403742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_dosen_filsafat.md",
+      "title": "Riwayat Filsafat Sebotol Minuman Ringan yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dosen_filsafat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.403742+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_dramatic_entrance.md",
+      "title": "Ledakan Limun Lemony",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.404744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_dramatic_exit.md",
+      "title": "Minuman Penghilang Kewarasan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.404744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_drum_(alat_musik).md",
+      "title": "Simfoni Soda dan Dentuman Tak Terduga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_drum_(alat_musik).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.405743+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_dungeon_gelap.md",
+      "title": "Panduan Praktis Menghadapi Dehidrasi di Lubang Kematian",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.406858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_durian.md",
+      "title": "Aroma Anomalous Pengarsip Pringgodigdo",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.406858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kode Rahasia Minuman Penyegar Jiwa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.408353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_efek_placebo.md",
+      "title": "Revolusi Mental Rasa Anggur Sintetis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.409480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_ekspresi_wajah.md",
+      "title": "Cairan Pengungkap Muka",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.409480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_emas_sepuhan.md",
+      "title": "Kisah Kilau Fana dan Dahaga Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.410483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_emoji_dan_atau_emoticon.md",
+      "title": "Kekacauan Soda Emotikon di Jakartaria Raya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.410483+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_ending_alternatif.md",
+      "title": "Cairan Aneh Pengubah Nasib Mungkin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.411853+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_es_campur.md",
+      "title": "Cairan Dingin Nan Filosofis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.411853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_es_krim.md",
+      "title": "Riwayat Kaleng Kelabu dan Sendok Es Krim Bengkok",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_es_krim.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.412855+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_es_teh.md",
+      "title": "Saga Teh Terlarang di Kota Puding",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_es_teh.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.412855+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_fairytale_dongeng.md",
+      "title": "Legenda Soda Krim yang Agak Datar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_fairytale_dongeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.412855+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_flash_disk.md",
+      "title": "Kegelisahan Soda Berkarbonasi Digital",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.414345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_font_pairing.md",
+      "title": "Harmoni Huruf dalam Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.414345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_food_court.md",
+      "title": "Kaleng Soda Pembawa Petaka Rasa Jeruk",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.414345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_foto_orang_penting_di_dinding.md",
+      "title": "Potret Kaleng Berdenting",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.416158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_fotokopi.md",
+      "title": "Mesin Penyalin Rasa Haus",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.416158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_gado-gado.md",
+      "title": "Riwayat Kacang Panjang dan Aluminium Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.417161+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_game_RPG.md",
+      "title": "Logika Cair Penakluk Dunia Maya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.417161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_game_bajakan.md",
+      "title": "Balada Raden Mas Broto dan Orkestra Jangkrik Digital",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.418217+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_game_open_world.md",
+      "title": "Kaleng Kosong Dan Kursor Konyol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.418217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_ganggang.md",
+      "title": "Balada Ganggang Berkarbonasi dan Wasit Pensiun",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.419219+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_gantungan_baju.md",
+      "title": "Manual Pemeliharaan Lemari Esensial",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.419219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_garansi.md",
+      "title": "Jaminan Rasa yang Menggelitik Lubang Hidung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.419219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_gaya_dramatis.md",
+      "title": "Departemen Minuman Berduri dan Drama Tak Terhindarkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.420577+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_gayung_air.md",
+      "title": "Perhimpunan Gayung Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.420577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_genangan.md",
+      "title": "Genangan Itu Memberi Kita Minuman Bersoda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.421889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_gergaji.md",
+      "title": "Insiden Karbonasi di Departemen Pertukangan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.421889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_gitar.md",
+      "title": "Simfoni Soda di Kota Lembap Itu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gitar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.421889+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_golf_(atau_olahraga_mahal_lain).md",
+      "title": "Turnamen Golf Bawah Air Lembabjaya dan Kaleng Soda Rasa Kesemek Ganjil",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_golf_(atau_olahraga_mahal_lain).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.423336+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_gorong-gorong_kota.md",
+      "title": "Logam Cair di Bawah Aspal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.424340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_grafika_komputer.md",
+      "title": "Logaritma Limun dan Resolusi Rasa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.424340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_gramafon.md",
+      "title": "Resonansi Rasa Ceri yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.425657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_green_energy.md",
+      "title": "Pergolakan Karbonasi Abadi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.425657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_gula_pasir.md",
+      "title": "Kiamat Kristal di Lorong Tiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.426657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_gulai_kambing.md",
+      "title": "Soda Jingga dan Konspirasi Daging Berbulu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.427068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_gurita.md",
+      "title": "Delapan Lengan Menggapai Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.427068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_hadiah_promo.md",
+      "title": "Dentingan Aluminium dan Takdir Pulau Lalu Lintas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.428069+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_halloween.md",
+      "title": "Soda Sukma Lenyap dan Selasa Keramat Klembik Merana",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.428069+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_handuk_mandi.md",
+      "title": "Saga Karbonasi dan Katun yang Membingungkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.429388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_hantu.md",
+      "title": "Riwayat Berkarbonasi Arwah Lokal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.429388+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_happily_ever_after.md",
+      "title": "Pusaka Berkarbonasi Menuju Sukacita",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.430390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_harapan.md",
+      "title": "Ketika Kaleng Berbisik Tentang Masa Depan Cerah Rasa Leci",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_harapan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.430390+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_harmonika.md",
+      "title": "Melodi Desis dari Dasar Kaleng Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_harmonika.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.431319+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_hiasan_dinding.md",
+      "title": "Ordonansi Ornamen Orens",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.431319+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_hidroponik.md",
+      "title": "Selada Berkilau Dari Cairan Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.432321+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_higienitas.md",
+      "title": "Invasi Mikroba Pada Permukaan Aluminium Mengkilap",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.432321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_hitungan_1+1=2.md",
+      "title": "Logika Berkarbonasi Barnaby",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.433285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_idle_game.md",
+      "title": "Ketika Jari Mengetuk Kaleng Berkarbonasi Muncul",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.433285+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_igloo.md",
+      "title": "Logika Dingin Kaleng Berdenting",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.434395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_ikan_asin.md",
+      "title": "Riwayat Buih dan Sisik di Kota Kecipir",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ikan_asin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.434395+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_ikan_bandeng.md",
+      "title": "Kaleng Berisi Bandeng Berbisik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.435608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_ikan_kepala.md",
+      "title": "Riwayat Singkat Kepunahan Akal Sehat Akibat Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.435608+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_ikan_mas.md",
+      "title": "Komunikasi Karbonasi Komet",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ikan_mas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.435608+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_ikan_sidat.md",
+      "title": "Logam Cair Pemicu Kegelisahan Elektrik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.437880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_ilalang_(alang-alang).md",
+      "title": "Getaran Ganjil Padang Rumput Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.438392+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_info_genetik_DNA.md",
+      "title": "Soda Silsilah Sanubari",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.438392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_interpretive_dance.md",
+      "title": "Hiruk Pikuk Karbonasi di Panggung Sunyi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.439425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Gudang Rasa Cair Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.439425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_irigasi.md",
+      "title": "Babad Badak Cair di Saluran Tersier",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.440453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_isyarat_tangan.md",
+      "title": "Riwayat Soda dan Gerakan Jari yang Mengubah Segalanya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_isyarat_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.440453+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_jadwal_mendadak.md",
+      "title": "Kepanikan Rasa Leci di Lantai Tujuh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.441478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jagung.md",
+      "title": "Sebuah Ode Untuk Butiran Emas Dalam Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.442070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jahe.md",
+      "title": "Riwayat Kaleng Jahe yang Membuat Bayangan Bersinandung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.442070+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_jajanan_pasar.md",
+      "title": "Misteri Karbonasi dan Klepon Kebingungan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.443072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jaket.md",
+      "title": "Manifesto Sebuah Jaket dan Dahaga yang Menggelisahkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.443072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_jaket_hujan.md",
+      "title": "Balada Teh Hangat di Bawah Jas Hujan Kuning Menyala",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.443072+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_jam_pasir.md",
+      "title": "Operasi Soda Setengah Matang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.444483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jam_saku.md",
+      "title": "Detik Detik Dahaga Penghabisan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.444483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_jamu_tradisional.md",
+      "title": "Revolusi Rasa di Persimpangan Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.445638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jamur.md",
+      "title": "Riwayat Ganjil Cairan Fungus Kalengan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.446378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jaring_laba-laba.md",
+      "title": "Kegemparan Filamen Berperekat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.446378+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_jaring_nelayan.md",
+      "title": "Riwayat Aluminium Terapung dan Rajutan Laut Dalam",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.447413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_jaringan_server.md",
+      "title": "Insiden Cairan Pendingin Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.447413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_jebakan_perangkap.md",
+      "title": "Balada Kaleng Soda dan Perangkap Taplak Meja",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.448423+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_jembatan_gantung.md",
+      "title": "Balada Goyang Kaleng di Atas Awan Sirup",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.448423+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_jepit_rambut.md",
+      "title": "Soda Berkarbonasi Rasa Curiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.449450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jepitan_baju.md",
+      "title": "Gravitasi Opsional Pekan Ini",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.449450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jimat_keberuntungan.md",
+      "title": "Energi Leci dan Logam Pipih Pembawa Hoki",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.450485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_jump_scare.md",
+      "title": "Kegemparan Rasa Leci di Hari Senin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.450485+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_kaca_pembesar.md",
+      "title": "Misteri Mikroskopis di Dasar Kaleng Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.451513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kacamata.md",
+      "title": "Riwayat Getar Kaleng Acar dan Lensa Kurcaci",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kacamata.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.451513+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kafein.md",
+      "title": "Logika Cair Dalam Tabung Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.452540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kain_lap.md",
+      "title": "Logika Lap Lusuh dan Limunasi Langit",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.452540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kain_sutra.md",
+      "title": "Elegi Soda Untuk Selembar Sutra",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.453568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kaktus.md",
+      "title": "Cairan Berduri Nan Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.453568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kaldu.md",
+      "title": "Revolusi Cair Beraroma Daging",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.454649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kalender_meja.md",
+      "title": "Misteri Kedaluwarsa Minuman Soda Hari Rabu Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.454649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kalkun.md",
+      "title": "Insiden Unggas Karbonasi Koridor Tiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.455652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kamera_film.md",
+      "title": "Birokrasi Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.455652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kamera_pinhole.md",
+      "title": "Operasi Senyap Kaleng Leci",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.456712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kamera_polaroid.md",
+      "title": "Fotografi Emosional dan Efek Samping Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.456712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kamus.md",
+      "title": "Kisah Karbonasi Kamus Kuno",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kamus.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.457724+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_kaos_sablon.md",
+      "title": "Manifesto Katun Yang Tak Diundang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.457724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kapak_batu.md",
+      "title": "Silinder Logam dan Kapak Filosofis Zaman Batu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.458758+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kapsul_obat.md",
+      "title": "Saga Getar Mikro di Kota Kelambu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.458758+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kapur.md",
+      "title": "Fenomena Kapur Cair Kota Pinggiran",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.459778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_kapur_barus_(camphor).md",
+      "title": "Konspirasi Kaleng Beraroma Lemari",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.459778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_karaoke.md",
+      "title": "Balada Mesin Penjual Otomatis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.460865+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_karat_logam.md",
+      "title": "Riwayat Oksidasi Sebuah Wadah Silinder",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.460865+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_karet_gelang.md",
+      "title": "Anomali Minuman Semangka dan Karet Kupu-Kupu Malam",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.461867+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kari_ayam.md",
+      "title": "Konspirasi Cair Rasa Jeruk di Divisi Akuntansi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.461867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_karnaval.md",
+      "title": "Keajaiban FIZZ di Bianglala Karatan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.461867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kartu_koleksi.md",
+      "title": "Perburuan Kaleng Berharga dan Kartu Pemicu Huru-hara",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.463267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kartu_kredit.md",
+      "title": "Logika Cair Mengakumulasi Kebahagiaan Plastik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.463267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_karung_goni.md",
+      "title": "Kegaduhan Serat dan Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.464269+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kastil_kuno.md",
+      "title": "Logika Karbonasi di Reruntuhan Kerajaan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.464731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kata-kata_motivasi.md",
+      "title": "Cairan Pendorong Karir Atau Sekadar Gula",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.464731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kayu_bakar.md",
+      "title": "Riwayat Soda dan Serpihan Pinus",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.465733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_keamanan_siber.md",
+      "title": "Kode Merah Rasa Jeruk Keprok",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.465733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kebahagiaan.md",
+      "title": "Dengung Kaleng di Simpang Tiga Kebahagiaan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kebahagiaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.465733+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kebosanan.md",
+      "title": "Riwayat Kaleng Penyedot Waktu Luang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kebosanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.467062+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_kebun_buah.md",
+      "title": "Kisah Kaleng yang Tumbuh di Dahan Mangga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.467062+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kebun_sayur.md",
+      "title": "Fenomena Fermentasi Logam di Petak Belakang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kebun_sayur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.468064+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_kecap_manis.md",
+      "title": "Kecap Hilang Minuman Datang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.468064+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_kecepatan_download.md",
+      "title": "Koneksi Berkarbonasi Super Cepat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.468064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kedelai.md",
+      "title": "Saga Sengit Pembuka Logam Rasa Jeruk",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.469510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kedinginan.md",
+      "title": "Riwayat Dingin Sebotol Soda Gembira",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kedinginan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.469510+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kegalauan.md",
+      "title": "Ketika Soda Bicara Tentang Kaus Kaki Hilang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kegalauan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.470785+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_kehausan.md",
+      "title": "Saga Pembuka Kaleng di Hari yang Kering Kerontang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kehausan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.470785+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_kekenyangan.md",
+      "title": "Perihal Bunyi Gemericik dalam Perut yang Menolak Diam",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kekenyangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.471788+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_kelaparan.md",
+      "title": "Riwayat Perut Keroncongan di Negeri Berlimpah Karbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kelaparan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.472800+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kelinci.md",
+      "title": "Kasus Hilangnya Karbonasi Berharga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.482377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kembang_api.md",
+      "title": "Letusan Rasa Durian di Langit Malam",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.483402+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kemenyan.md",
+      "title": "Revolusi Rasa Dari Alam Gaib Kalengan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.484421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kenaikan_gaji.md",
+      "title": "Manifesto Karbonasi Kesejahteraan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.484421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kenaikan_pangkat.md",
+      "title": "Perihal Soda dan Tangga Korporat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.485433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kepadatan_penduduk.md",
+      "title": "Kaleng Berdenting di Kota Padat Merayap",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.486481+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kepanasan.md",
+      "title": "Hari Ketika Aspal Menjadi Bubur Sumsum",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kepanasan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.487505+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kepunahan_dinosaurus.md",
+      "title": "Soda Terakhir Zaman Kapur",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.487505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_keramba_ikan.md",
+      "title": "Balada Kaleng Soda dan Kerajaan Bawah Air Pantai Senggol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.488530+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_keramik_antik.md",
+      "title": "Legenda Guci Berdesis dari Lembah Senggol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.489561+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_keran_air.md",
+      "title": "Hidrasi Berkarbonasi Rumah Tangga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.489561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kerang_mutiara.md",
+      "title": "Riwayat Ganjil Minuman Penyegar Jiwa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.490601+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kerja_part_time.md",
+      "title": "Hidrasi Hambar Menuju Pencerahan Finansial",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.491377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kertas_kado.md",
+      "title": "Misteri Gemerisik di Warung Pelangi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.491377+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kertas_karbon.md",
+      "title": "Soda Karbonasi Kesadaran Tertulis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.492379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kertas_kosong.md",
+      "title": "Epistolari Esensi Soda Nirasa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kertas_kosong.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.492379+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kerupuk.md",
+      "title": "Misteri Soda Berbisik dan Renyahnya Takdir yang Melambai",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kerupuk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.493360+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kesepian.md",
+      "title": "Kronik Karbonasi Kesunyian Pak Purnomo",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kesepian.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.493360+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_keyboard_komputer.md",
+      "title": "Operasi Penyelamatan Tombol F5 yang Terhormat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.493360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_kincir_angin.md",
+      "title": "Sonata Angin dan Soda di Persimpangan Absurd",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.494604+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_kloning_makhluk.md",
+      "title": "Saga Soda dan Spesimen Sintetis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.495402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_klub_debat.md",
+      "title": "Pertarungan Sengit Para Partikel Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.495402+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_kolam_hias.md",
+      "title": "Perkara Gelembung di Kerajaan Koi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.496404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_kolam_renang.md",
+      "title": "Misteri Soda Terakhir di Republik Klorinesia",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.496404+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kolong_tempat_tidur.md",
+      "title": "Logam Berkarbonasi dan Misteri Debu Ranjang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.497399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kombinasi_warna.md",
+      "title": "Saga Kaleng Warna-Warni Paling Ruwet Sedunia",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kombinasi_warna.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.497399+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_komik_jepang_(manga).md",
+      "title": "Manifesto Minuman Rasa Petualangan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.497399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kompor.md",
+      "title": "Peristiwa Termal Soda Jeruk",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.498608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_koper.md",
+      "title": "Logistik Limun dan Koper Kosong Kosong",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.498608+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kotak_kardus.md",
+      "title": "Kaleng Berbisik di Tumpukan Karton",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.499843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kotak_obat.md",
+      "title": "Riwayat Aneh Pil Kadal Terbang dan Soda Penyesalan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.499843+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_kotak_pensil.md",
+      "title": "Logika Cair Dalam Kotak Bersegi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.500845+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kristal_salju.md",
+      "title": "Manifestasi Dingin Kaleng Alpukat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.501578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kuburan_kapal.md",
+      "title": "Logam Berkarat Dan Soda Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.501578+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kubus_rubik.md",
+      "title": "Prosedur Pembukaan Kaleng Standar Revisi Tujuh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.502645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kuda_nil.md",
+      "title": "Riwayat Cairan Berkarbonasi dan Kegemaran Hewan Besar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.502645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kue_macaron.md",
+      "title": "Insiden Ungu Lavender di Lorong Tiga Belas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.503691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kue_mochi.md",
+      "title": "Kode Merah Kenyal Manis Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.503691+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kunci_inggris.md",
+      "title": "Cairan Berkarbonasi dan Utas Logam Keras Kepala",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.504702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_kupon_diskon.md",
+      "title": "Proklamasi Diskon Minuman Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.504702+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_kupu-kupu.md",
+      "title": "Riwayat Soda Bersayap di Tepi Sungai Ciliwung Khayalan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.505786+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_kursi_beroda.md",
+      "title": "Perlombaan Paling Tidak Direncanakan Sedunia",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.505786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_kursi_goyang.md",
+      "title": "Kursi Itu Memang Sedikit Goyah",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.506788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_label_harga.md",
+      "title": "Perkara Tipografi dan Cairan Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.506788+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_labirin.md",
+      "title": "Keringat Dingin Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.507729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_lada_hitam.md",
+      "title": "Kepedasan Yang Tak Terduga Dalam Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.507729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_lagu_anak-anak.md",
+      "title": "Simfoni Soda Bergemuruh di Kota Terapung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.508731+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "minuman_kaleng_lagu_jadul.md",
+      "title": "Soda Nostalgia dan Simfoni Sintetis yang Hilang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.508731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_lampion.md",
+      "title": "Logika Cair di Bawah Cahaya Merah Jambu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.509705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_lampu_petromax.md",
+      "title": "Konvensi Kaleng Ketujuh Atau Kisah Lampu Yang Haus",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.509705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_lampu_sorot.md",
+      "title": "Operasi Senyap Penghilang Silau",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.510708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_lampu_tidur.md",
+      "title": "Manual Pengoperasian Senja Kalengan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.510708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_latihan_kebugaran.md",
+      "title": "Gema Gas Karbonasi di Pusat Kebugaran Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.511707+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_layang-layang.md",
+      "title": "Angin Mengangkat Kaleng ke Angkasa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.511707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_layout_dark_mode.md",
+      "title": "Malam Gelap Berkilau Soda Dingin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.512828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_lebah.md",
+      "title": "Riwayat Desis dalam Kemasan Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.512828+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_lemak_nabati.md",
+      "title": "Balada Lemak dan Logam Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.514255+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_lilin_ulang_tahun.md",
+      "title": "Riwayat Getir Sebotol Limun dan Sebatang Api Harapan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.514255+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_loket.md",
+      "title": "Soda Logam Pelayanan Publik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.515256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_lumpur.md",
+      "title": "Kaleng Berharga di Tengah Keputusasaan Cokelat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.515256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mahkota.md",
+      "title": "Mahkota Soda Sang Pangeran Lokal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.516257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mahluk_mitologi.md",
+      "title": "Ketika Soda Bertemu Makhluk Gaib di Persimpangan Takdir",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.516257+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_main_hujan.md",
+      "title": "Riwayat Basah Kuyup yang Terlalu Bersemangat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.517575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_majalah_fesyen.md",
+      "title": "Aluminium Chic dan Gelembung Kebijaksanaan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.517575+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_makan.md",
+      "title": "Hikayat Kaleng Soda dan Sendok yang Merenung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.519437+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_makanan_beku.md",
+      "title": "Konspirasi Dingin Lorong Tiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.519437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_makanan_impor.md",
+      "title": "Manual Lapangan Krisis Feromon",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.519437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_makanan_manis.md",
+      "title": "Operasi Gula Cair Berbunga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.520509+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_makanan_mentah.md",
+      "title": "Saga Cairan Karbonasi dan Akar Tanpa Kompor",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.521533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mandi.md",
+      "title": "Saga Kolam Limun dan Bebek Karet Merdeka",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.521533+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_manisan.md",
+      "title": "Misteri Manisan di Gang Kelinci Lompat Pagar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.521533+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_map_folder.md",
+      "title": "Dokumen Peningkat Semangat yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.522559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_martabak.md",
+      "title": "Pertarungan Rasa di Persimpangan Bulan Sabit",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_martabak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.522559+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_masker_wajah.md",
+      "title": "Luminositas Cair dan Penutup Pori Berpori",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.523593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_maskot_hewan.md",
+      "title": "Kepunahan Maskot Pangolin Pemalu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.523593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mata_kucing.md",
+      "title": "Fenomena Magnetisme Minuman Ringan Little Puddleton",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.524620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_medali.md",
+      "title": "Insiden Soda Kersen dan Medali Perunggu Pak Jajang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.525353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_medusa.md",
+      "title": "Operasi Soda Kadaluwarsa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.525353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_meja_bundar_ksatria.md",
+      "title": "Reuni Logam Dingin di Meja Agak Melingkar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.526355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_memasak.md",
+      "title": "Balada Gelembung Rasa dan Sendok Goyang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_memasak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.526355+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_membaca.md",
+      "title": "Laporan Perjalanan Rasa dari Perpustakaan Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_membaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.526355+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "minuman_kaleng_meme_lucu.md",
+      "title": "Logika Cair Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.527825+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_menanam_padi.md",
+      "title": "Balada Aluminium di Persawahan Karbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.527825+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_mengantuk.md",
+      "title": "Balada Aluminium Menguap di Kota Gelembung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mengantuk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.528828+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_menguap_(ngantuk).md",
+      "title": "Misteri Soda Penyebab Kantuk Kolektif",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_menguap_(ngantuk).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.529582+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_mengukus_(steaming).md",
+      "title": "Manifesto Minuman Hangat Prapatan Hilir",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.529582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mentega.md",
+      "title": "Balada Mentega dan Kaleng Bernyanyi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.530585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mercusuar.md",
+      "title": "Menara Soda Gembira Pembawa Sinyal Kosmik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.530585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_meriam.md",
+      "title": "Soda Gembira Meletus Tiga Kali",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.530585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mesin_diesel.md",
+      "title": "Getaran Kaleng di Pagi Senin yang Berisik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.531999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mesin_jet.md",
+      "title": "Deburan Kafein Pendorong Nasib",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.531999+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_mesin_tik.md",
+      "title": "Logika Cair dan Tuts yang Berbicara Sendiri",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.533001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_mesin_uap.md",
+      "title": "Kronik Karbonasi Bertenaga Batubara",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.533558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_meteor_jatuh.md",
+      "title": "Kiamat Rasa Jeruk Nipis yang Tidak Disengaja",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.533558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_metode_modern_pesugihan_instan.md",
+      "title": "Rezeki Nomplok Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.534618+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_mikrotransaksi.md",
+      "title": "Dahaga Digital di Era Kaleng Kosong",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.534799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_mimpi.md",
+      "title": "Ketika Kaleng Berbicara dalam Tidur",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mimpi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.536010+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_minotaur.md",
+      "title": "Strategi Pendinginan Kepala Banteng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.537027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_minyak_angin.md",
+      "title": "Saga Minyak Angin dan Soda Rambutan yang Mempertanyakan Segalanya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_minyak_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.537027+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_minyak_goreng.md",
+      "title": "Regulasi Cairan Yang Agak Licin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.538057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_mixer_kue.md",
+      "title": "Operasi Pengadukan Sentrifugal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.545144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_monopoli.md",
+      "title": "Riwayat Getir Soda Gembira",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.546404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_monumen.md",
+      "title": "Monumen Itu Haus Rupanya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.547421+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_mumi_mesir.md",
+      "title": "Kisah Karbonasi Firaun Ketiga Yang Agak Lapuk",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_mumi_mesir.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.547421+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_nada_musik.md",
+      "title": "Balada Satu Tegukan Harmonik Minor",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_nada_musik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.549490+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Logam Cair Dan Dahaga Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.549490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_nail_art.md",
+      "title": "Gelembung Mikro dan Manikur Molekuler",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.549490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_nama_produk.md",
+      "title": "Konspirasi Kaleng Rasa Tak Jelas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.550583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_neanderthal.md",
+      "title": "Keroncongan Logam Zaman Batu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.553390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_night_market.md",
+      "title": "Cairan Logam di Keremangan Buatan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.553390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_nitrogen_cair.md",
+      "title": "Cairan Dingin Aneh di Lorong Tiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.554643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_nonton_maraton_(binge_watching).md",
+      "title": "Logika Kaleng di Ambang Subuh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.554643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_obat_batuk_sirup.md",
+      "title": "Simfoni Rasa di Kota Gerimis Abadi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_obat_batuk_sirup.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.555735+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_obat_nyamuk.md",
+      "title": "Riwayat Soda Kaleng dan Dengung Kesadaran Kolektif",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_obat_nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.555735+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_oksigen.md",
+      "title": "Riwayat Singkat Udara dalam Kemasan Timah",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.556753+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_olahraga_tinju.md",
+      "title": "Duel Sengit di Atas Ring Beraroma Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_olahraga_tinju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.556753+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_oli_mesin.md",
+      "title": "Kapsul Energi Cair Super Ekstra Joss",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.557779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_oven_(utk_makanan).md",
+      "title": "Protokol Panggang Rasa Melon Meratap",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.557779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pabrik.md",
+      "title": "Insiden Karbonasi Alfabetis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.558795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_pajangan.md",
+      "title": "Diplomasi Debu di Rak Ketiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.558795+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_pameran_budaya.md",
+      "title": "Riwayat Aluminium dan Buih Berwarna Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.559847+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_panci_presto.md",
+      "title": "Konsekuensi Kosmik Cairan Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.559847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pandangan_alternatif.md",
+      "title": "Logam Cair Kehidupan Sehari Hari",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.560872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_panel_kontrol.md",
+      "title": "Mesin Soda Pemberontak di Lantai Tujuh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.560872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_papan_tulis.md",
+      "title": "Kronik Karbonasi dan Kapur Tulis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.561906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_paracetamol.md",
+      "title": "Riwayat Pusing Tujuh Keliling Sebuah Minuman Bersoda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_paracetamol.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.561906+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_paradoks.md",
+      "title": "Logika Cair Dalam Kemasan Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.562929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_partikel_subatomik.md",
+      "title": "Riwayat Singkat Soda Subatomik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.562929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pasar_malam.md",
+      "title": "Minuman Kaleng Penyebab Sakit Kepala",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.564075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_pasar_ternak.md",
+      "title": "Soda Sapi Saga Pasar Paguyuban",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.564075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pasir_hisap.md",
+      "title": "Manual Keselamatan Rasa Karbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.565100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_patung_manusia_salju.md",
+      "title": "Operasi Pendinginan Rasa Jeruk",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.565100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Cairan Pengatrol Nasib",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.566118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_payung.md",
+      "title": "Regulasi Rintik Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.567140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pedang_mainan.md",
+      "title": "Legiun Soda Gembira dan Misteri Dentingan yang Hilang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pedang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.568127+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_pejabat_penting.md",
+      "title": "Menteri Lenyap Akibat Soda Udang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.568127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pelapisan_krom.md",
+      "title": "Kilau Abadi Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.569478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_pelet_makanan_ternak.md",
+      "title": "Operasi Pencernaan Terpadu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.569478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_pembajakan_(konteks_pertanian).md",
+      "title": "Misteri Minuman Kaleng Durian Pelangi Fajar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.570481+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_pemotong_kuku.md",
+      "title": "Kegemparan Cairan Berkarbonasi dan Alat Manikur Presisi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.570481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_penanda_buku.md",
+      "title": "Perang Dingin Di Rak Nomor Tujuh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.570481+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_penghapus_karet.md",
+      "title": "Misteri Desisan Soda dan Bisikan Penghapus Karet",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.571979+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_penghapus_papan_tulis.md",
+      "title": "Soda Leci dan Nasib Birokrasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.571979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_penimbunan_(hoarding_disorder).md",
+      "title": "Riwayat Soda Gembira dan Tumpukan Aluminium Berbisik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.572981+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_penjilidan.md",
+      "title": "Petaka Soda Berstapler",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.573756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_penumbuh_rambut.md",
+      "title": "Kaleng Penyubur Kegundahan Hati",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.573756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_penyakit_karangan.md",
+      "title": "Kegemparan Nada Sumbang dari Tulang Dada",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_penyakit_karangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.574759+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_penyeberangan_jalan.md",
+      "title": "Logika Aluminium di Aspal Panas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.574759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pepaya.md",
+      "title": "Drama Lorong Tujuh Belas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.574759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_percetakan.md",
+      "title": "Riwayat Rasa dalam Kaleng Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.576154+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_pergerakan_saham.md",
+      "title": "Gelembung Penentu Nasib Bursa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.576154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_perhiasan_imitasi.md",
+      "title": "Riwayat Soda dan Bling Bling Plastik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.577157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_permainan_bekel.md",
+      "title": "Logam Berdenting Di Warung Senggol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.577157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_permainan_roguelike.md",
+      "title": "Saga Soda Siklus Acak",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.578171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_permainan_tebak_kata.md",
+      "title": "Lomba Lempar Vokal Dengan Logam Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.578171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_permen_rasa_baru.md",
+      "title": "Di Sudut Kota Tempat Ingatan Dijual Per Bungkus",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_permen_rasa_baru.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.579174+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_perpustakaan.md",
+      "title": "Soda Pengetahuan Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.579174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_persediaan.md",
+      "title": "Soda Leci Penjaga Keseimbangan Semesta",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.580316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_piala_kemenangan.md",
+      "title": "Kejuaraan Tegukan Kilat Sedunia",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.580316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Konspirasi Warna Beige Nomor Tujuh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.581318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pikiran.md",
+      "title": "Perburuan Desis Filosofis di Kota Gelegak",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pikiran.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.581951+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_pintu_keluar.md",
+      "title": "Soda Kaleng Penentu Nasib Pintu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.581951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_pipa_pvc.md",
+      "title": "Hidrasi Paksa Jeruk Keprok",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.582953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_pipa_rokok.md",
+      "title": "**Harmoni Berkarbonasi Terakhir**",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.582953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_piramid.md",
+      "title": "Logam Berkarbonasi Bertemu Batu Bertumpuk",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.582953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pisau.md",
+      "title": "Hikayat Ganjil Pembuka Kaleng dan Logika Limun",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pisau.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.584326+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_pistol_air.md",
+      "title": "Saga Buih dan Letupan di Kota Apung-Apung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pistol_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.584326+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_pizza.md",
+      "title": "Misteri Hilangnya Topping dan Kaleng yang Pemalu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pizza.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.585328+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_plat_nomer_kendaraan.md",
+      "title": "Perburuan Plat Nomor Beraroma Soda Jeruk",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.585937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_plot_twist.md",
+      "title": "Kaleng Pembawa Kekacauan Terstruktur",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.585937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_pohon_sakura.md",
+      "title": "Perkara Soda dan Mekarnya Serat Plastik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.586939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_pojok_terpencil_kota.md",
+      "title": "Riwayat Minuman Rasa Mungkin di Ujung Peradaban Lokal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.586939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pompa_vakum.md",
+      "title": "Insiden Vakum Soda Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.587873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_popcorn.md",
+      "title": "Regulasi Resonansi Rasa Ringan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.587873+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_powerbank.md",
+      "title": "Energi Rasa Jeruk Nipis dan Problematika Baterai Universal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.587873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_prasasti.md",
+      "title": "Peradaban Batu Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.589331+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_printer_dot_matrix.md",
+      "title": "Saga Cetak Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.589331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_proposal_bisnis.md",
+      "title": "Kaleng Berbisik Asa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.589331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_prosotan.md",
+      "title": "Insiden Pelicin Rasa Buah",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.590724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_proyektor_presentasi.md",
+      "title": "Cairan Pendingin Berkarbonasi Untuk Proyeksi Strategis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.590724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pulau_terpencil.md",
+      "title": "Riwayat Aneh Satu Pulau dan Ribuan Desisan Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.591759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_pusat_oleh-oleh_khas.md",
+      "title": "Kesegaran Kaleng yang Mencurigakan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.591759+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_raja_midas.md",
+      "title": "Sentuhan Emas Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.592761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_rak_buku.md",
+      "title": "Insiden Cairan Berkarbonasi di Lorong Sastra",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.592761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_ramalan_bintang.md",
+      "title": "Soda Semesta Menyatakan Sesuatu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.593806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_rapat_rutin.md",
+      "title": "Logika Cair Dalam Kaleng Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.593806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_rautan_pensil.md",
+      "title": "Logika Cair dan Benda Tumpul",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.594808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Cairan Ajaib Pencabut Kewarasan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.594808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_rice_cooker.md",
+      "title": "Alat Masak Nasi Menggugat Selera Minum",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.594808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_robot.md",
+      "title": "Ketika Logam Menginginkan Limun",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_robot.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.596161+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "minuman_kaleng_roda_keberuntungan.md",
+      "title": "Kaleng Berputar Menuju Takdir Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.596161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_roller_coaster.md",
+      "title": "Revolusi Desis di Rel Berpilin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.597163+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_rolling_pin_kayu.md",
+      "title": "Alat Penggulung Adonan Mengubah Segalanya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.597865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_ruang_guru.md",
+      "title": "Dentuman Soda dan Logika Terbalik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.597865+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_ruang_istirahat.md",
+      "title": "Saga Soda Penggetar Jiwa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.598867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_rumah_kaca.md",
+      "title": "Konspirasi Karbonasi Rumah Kaca",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.598867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_rumput.md",
+      "title": "Kasus Rumput Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.599803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_sabuk_pengaman.md",
+      "title": "Sebuah Ode Untuk Gesper dan Gelembung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.599803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_sabun_cuci_tangan.md",
+      "title": "Hari Ketika Stapler Terlihat Terlalu Jelas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.600806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_saham.md",
+      "title": "Gelembung Keberuntungan Finansial",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.600806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_salon_kecantikan.md",
+      "title": "Rambut Berkilau Cairan Karbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.601651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_saluran_got.md",
+      "title": "Kronik Cairan Karbonasi dan Konspirasi Komunal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.601651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_santan_kelapa.md",
+      "title": "Revolusi Cair Berlemak",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.601651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_saos_tomat.md",
+      "title": "Fenomena Likuiditas Merah dan Desisan Ungu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.602870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_saripati.md",
+      "title": "Perburuan Rasa yang Menggelitik Jenggot",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.602870+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_sarung_tangan.md",
+      "title": "Riwayat Buih dan Benang Kusut di Ujung Jari",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sarung_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.604043+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_scrabble.md",
+      "title": "Sengatan Tujuh Huruf Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.604043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_script_otomatis.md",
+      "title": "Nasib Berkarbonasi Bangsa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.605046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_seafood.md",
+      "title": "Desisan Samudra Dalam Aluminium",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.605610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Akses Premium Kecepatan Karbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.605610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_sebatang_bambu.md",
+      "title": "Proyek Resonansi Bambu Leci",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.606612+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_sekolah_hewan_peliharaan.md",
+      "title": "Saga Buih Berbulu di Kota Geger Geden",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.606612+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_seledri.md",
+      "title": "Fenomena Fisiensi Fitoplankton Fermentasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.607612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_selfie.md",
+      "title": "Riwayat Singkat Seprei yang Terlipat Sempurna",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_selfie.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.607612+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_semir_sepatu.md",
+      "title": "Kilau Sepatu Mengundang Petaka",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.608632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_semprotan_serangga.md",
+      "title": "Kepanikan Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.608632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_senapan_mainan.md",
+      "title": "Misteri Resep Es Teh yang Tertukar di Pusat Tata Surya Kelurahan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_senapan_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.609632+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Riwayat Singkat Minuman Bersoda yang Menumbuhkan Kumis Spontan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.609632+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_sepatu_roda.md",
+      "title": "Perlombaan Karbonasi di Atas Roda Berputar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sepatu_roda.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.610994+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "minuman_kaleng_serat_optik.md",
+      "title": "Serat Optik Berkarbonasi untuk Semua",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.610994+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_serbet_meja.md",
+      "title": "Kisah Kaleng dan Lipatan Kain di Meja Makan Siang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.617729+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_serbuk_gergaji.md",
+      "title": "Limbah Pohon Paling Menyegarkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.618734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_seruling.md",
+      "title": "Nada Sumbang Dari Dasar Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.619732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_servis_online_berbayar.md",
+      "title": "Kepunahan Lokal Soda Jeruk Nipis yang Hampir Meruntuhkan Peradaban Pribadi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.619732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_shower_gel.md",
+      "title": "Harmoni Karbonasi di Kamar Mandi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.626891+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kaleng Keramat dan Pencarian Kertas Klip",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.627995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_sinar_matahari.md",
+      "title": "Kaleng Penyebab Keributan Tropis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.629008+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_singgasana.md",
+      "title": "Singgasana Mengguncang Mesin Kopi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.629008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_sinyal_asap.md",
+      "title": "Riwayat Kepulan Rasa Buah Naga Bersiul",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sinyal_asap.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.630064+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_sisa_makanan.md",
+      "title": "Harmoni Kaleng Penyok dan Aroma Nasi Kemarin Sore",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.631081+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_sistem_gacha.md",
+      "title": "Nasib di Ujung Sedotan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.631081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_sistem_operasi_komputer.md",
+      "title": "Mesin Haus Kode Rusak",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.632139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_sistem_penanggalan.md",
+      "title": "Kaleng Penentu Hari Esok Atau Kemarin Lusa Agaknya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.632798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_skuter.md",
+      "title": "Logika Karbonasi Roda Dua",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.632798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_slow_cooking.md",
+      "title": "Kaleng Soda Memasak Lambat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.633800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_sol_sepatu.md",
+      "title": "Reaksi Kimia Sepatakalogi Tak Terduga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.633800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_sop_ayam.md",
+      "title": "Prosedur Operasional Standar Panci Kaldu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.633800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_sop_buntut.md",
+      "title": "Ketika Kuah Bertemu Logam Dingin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.635123+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "minuman_kaleng_soto_jenis_baru.md",
+      "title": "Balada Sendawa Rasa Kemarin Sore",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_soto_jenis_baru.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.635123+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_spesimen_yang_diawetkan.md",
+      "title": "Sesuatu Mengambang Dalam Soda Saya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.636126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_spons_cuci_piring.md",
+      "title": "Peristiwa Ganjil di Lorong Deterjen",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.636740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Energi yang Tak Terduga di Kecamatan Awang-Awang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.636740+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "minuman_kaleng_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Konspirasi Soda Jeruk dan Logam Penjepret Kertas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.637742+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_stasiun_kereta_api.md",
+      "title": "Peron Tujuh Setengah Rasa Jeruk Aneh",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.637742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_stempel.md",
+      "title": "Ketika Soda Membutuhkan Validasi Resmi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.637742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_stiker_anak-anak.md",
+      "title": "Invasi Stiker Pelangi Soda Riang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.639150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_stiker_di_medsos.md",
+      "title": "Revolusi Rasa Karbonasi Digital",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.639150+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_stop_kontak_listrik.md",
+      "title": "Dengung Listrik di Dasar Kaleng Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.640262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_studi_tur_murid-murid_SD.md",
+      "title": "Geliat Karbonasi di Kromatopolis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_studi_tur_murid-murid_SD.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.641284+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_suara_pengumuman.md",
+      "title": "Nada Karbonasi dari Neraka Birokrasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.641284+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_sumpit.md",
+      "title": "Elegi Aluminium dan Bambu Pilihan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sumpit.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.642292+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_sumur_tua.md",
+      "title": "Insiden Soda di Sumur Senggol Bacok",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.642292+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_superfood.md",
+      "title": "Keajaiban Lumut Tembok Belakang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.642292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_surat_jalan_logistik.md",
+      "title": "Perihal Soda Aneh dan Kertas yang Terlalu Banyak Maunya",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.643680+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_sushi_sashimi.md",
+      "title": "Sensasi Aluminium Bersama Rumput Laut",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.644715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_t-rex.md",
+      "title": "Dinosaurus Haus di Lorong Tiga",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.644715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_taksi.md",
+      "title": "Logam Berdesis di Kursi Belakang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.646086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tali_jemuran.md",
+      "title": "Perang Dingin Di Atas Garis Kain",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.646086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_tali_rafia.md",
+      "title": "Kehausan Abadi dan Simpul Tak Terurai",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.647089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tali_tambang.md",
+      "title": "Perihal Tali dan Dahaga Karbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.647089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tali_untuk_loncat_tali.md",
+      "title": "Kejuaraan Sengit Menggapai Awan Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.648103+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_taman_bermain.md",
+      "title": "Fenomena Fanta Oranye yang Menentang Fisika",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.648658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_taman_kota.md",
+      "title": "Logika Cair di Bawah Pohon Beringin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.648658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_taman_safari.md",
+      "title": "Fauna Lokal Ternyata Punya Selera Spesifik",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.649660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tanda_seru.md",
+      "title": "Logam Cair Penuh Semangat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.650142+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_tanda_tanya.md",
+      "title": "Misteri Logam Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.650142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tanduk_rusa.md",
+      "title": "Logika Tanduk di Tengah Kesegaran Soda",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.651144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tanggal_merah_di_kalender.md",
+      "title": "Birokrasi Berkarbonasi Membingungkan Bangsa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.651144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_taplak_meja.md",
+      "title": "Insiden Lap Pelapis Meja dan Logam Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.651144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_teknik_sampling.md",
+      "title": "Soda Paling Subjektif Sedunia",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.652536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_telegram.md",
+      "title": "Dentuman Kaleng dan Keretak Kawat di Kota Absurd",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_telegram.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.652536+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_telenan_(alas_memotong).md",
+      "title": "Revolusi Dapur yang Tak Diinginkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.653538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_telepati.md",
+      "title": "Orkestra Desis dan Pikiran yang Bergelembung",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_telepati.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.653538+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_telepon_umum_jadul.md",
+      "title": "Bising Statis di Ujung Sambungan Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.654734+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_teleskop.md",
+      "title": "Menatap Noda Jamur Melalui Lensa Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.654734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_telur_(hasil_unggas_piaraan).md",
+      "title": "Kegemparan Unggas Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.655736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tenaga_surya.md",
+      "title": "Energi Kalengan di Bawah Langit Tropis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.655736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tepung_tapioka.md",
+      "title": "Riwayat Rahasia Soda Rasa Debu Loteng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.656885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tepung_terigu.md",
+      "title": "Balada Soda dan Debu Gandum Halus",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.656885+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_termometer.md",
+      "title": "Konspirasi Suhu Rendah dan Embun Siberia",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.657888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_termos.md",
+      "title": "Konspirasi Berkarbonasi Termal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.658635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_terowongan.md",
+      "title": "Ekspedisi Soda di Lorong Abu Abu",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.658635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tersandung.md",
+      "title": "Simfoni Senggolan di Aspal Tak Rata",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tersandung.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.659636+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "minuman_kaleng_terumbu_karang.md",
+      "title": "Kilau Karang Rasa Jeruk Nipis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.659636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tidur.md",
+      "title": "Rahasia Karbonasi Alam Bawah Sadar",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.659636+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_tikar_anyaman.md",
+      "title": "Festival Desis dan Serat Tahunan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.661060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tiket_konser.md",
+      "title": "Konser Semangka Untuk Kawanan Ngengat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.661060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_timbangan_badan.md",
+      "title": "Konspirasi Karbonasi dan Angka yang Goyah",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.662062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tirai_jendela.md",
+      "title": "Perkara Desis Soda dan Motif Gorden yang Meresahkan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.662607+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_tisu_toilet.md",
+      "title": "Konspirasi Soda dan Gulungan Suci",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.662607+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_topi_fedora.md",
+      "title": "Balada Soda Langka dan Topi Berkerut",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.663610+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_topi_timah.md",
+      "title": "Frekuensi Kaleng Soda dan Dilema Aluminium Foil",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.663610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_tornado.md",
+      "title": "Ritual Penyegaran Cuaca Ekstrem",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.663610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_tulisan_sandi.md",
+      "title": "Sandi Rasa Jeruk Nipis Di Bawah Aspal",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tulisan_sandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.665034+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_tupai.md",
+      "title": "Kisah Kaleng Berdengung dan Ambisi Kacang Polong",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.665034+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "minuman_kaleng_tutup_botol.md",
+      "title": "Perang Dingin Tutup Botol",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.666037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_uang_mainan.md",
+      "title": "Negosiasi Cairan Aneh dengan Valuta Imajinatif",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.666548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_ubin_lantai.md",
+      "title": "Konspirasi Dingin di Lantai Tiga Belas",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.666548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_ukuran_spasi.md",
+      "title": "Edisi Spesial Glegar Merona dan Misteri Ruang Hampa",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.667550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_ulat_bulu.md",
+      "title": "Insiden Kecut di Rak Pendingin",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.667550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_vampir.md",
+      "title": "Kegemaran Nokturnal Sang Pangeran Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_vampir.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.668547+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "minuman_kaleng_video_VHS.md",
+      "title": "Riwayat Karbonasi dan Pita Magnetik yang Meragukan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.668547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_visual_novel.md",
+      "title": "Logika Percintaan Berkarbonasi di Warung Maju Mundur",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.668547+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_vitamin_C.md",
+      "title": "Riwayat Oranye Sang Kolektor Kaleng",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_vitamin_C.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.670040+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "minuman_kaleng_voucher_belanja.md",
+      "title": "Kupon Kosmik dan Kaleng Kebingungan",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.670040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_wahana_rumah_hantu.md",
+      "title": "Desisan Setan dan Soda Diskon",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.671295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng_wajan_penggorengan.md",
+      "title": "Kisah Keseimbangan Dasar dan Minuman Berkarbonasi",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.671295+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_waktu.md",
+      "title": "Parjo dan Minuman Rasa Kemarin Sore",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_waktu.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.672439+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_waterpark.md",
+      "title": "Riwayat Aneh Soda Kolam Renang",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.672439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng_werewolf_(atau_pilihlah_salah_satu_hewan_jadi2an_lainnya).md",
+      "title": "Riwayat Bersoda Seekor Tapir Jadi-jadian",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_werewolf_(atau_pilihlah_salah_satu_hewan_jadi2an_lainnya).md",
+      "lastModifiedDate": "2025-05-09T02:31:28.673692+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "minuman_kaleng_writer_s_block.md",
+      "title": "Logika Kaleng dan Kebuntuan Kreatif Kronis",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.673692+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minuman_kaleng_zat_besi.md",
+      "title": "Revolusi Karatan di Ruang Istirahat",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.674695+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "minuman_kaleng_zombie.md",
+      "title": "Kegemparan Rasa Buah di Persimpangan Takdir",
+      "path": "gemini/benda/246 Minuman Kaleng/minuman_kaleng_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:28.675443+00:00",
+      "readingTimeMinutes": 9
+    }
+  ],
+  "folders": [],
+  "fileCount": 649,
+  "readingTimeMinutes": 4354,
+  "totalFileCount": 649,
+  "totalReadingTimeMinutes": 4354,
+  "lastUpdated": "2025-05-09T03:35:50.710304+00:00"
+}

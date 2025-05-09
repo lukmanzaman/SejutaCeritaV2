@@ -1,0 +1,2875 @@
+{
+  "name": "379 T-Rex",
+  "path": "gemini/benda/379 T-Rex",
+  "files": [
+    {
+      "name": "t-rex_CSS_di_html.md",
+      "title": "Ketika Kursor Bertemu Karnivora",
+      "path": "gemini/benda/379 T-Rex/t-rex_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.526483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_DLC_(Downloadable_Content).md",
+      "title": "Kadal Raksasa Tiba Lewat Kabel",
+      "path": "gemini/benda/379 T-Rex/t-rex_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.526483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_GPU_terbaru.md",
+      "title": "Masalah Rendering Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.527510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_Highlighter_warna-warni.md",
+      "title": "Agenda Tersembunyi Si Kadal Stabilo",
+      "path": "gemini/benda/379 T-Rex/t-rex_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.527510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_Mesin_Babbage.md",
+      "title": "Dinosaurus Penghitung Teh Atau Kekacauan Logika Lainnya",
+      "path": "gemini/benda/379 T-Rex/t-rex_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.528416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_TV_hitam_putih.md",
+      "title": "Reptil Pudar di Layar Monokrom",
+      "path": "gemini/benda/379 T-Rex/t-rex_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.528416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_abakus_sempoa.md",
+      "title": "Kalkulator Prasejarah Itu Mengganggu Kopi Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.528416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_abominable_snowman.md",
+      "title": "Drama Dinosaurus Dan Primata Berbulu",
+      "path": "gemini/benda/379 T-Rex/t-rex_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.529418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_acara_17_agustusan.md",
+      "title": "Reptil Raksasa Merusak Rencana Republik",
+      "path": "gemini/benda/379 T-Rex/t-rex_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.530136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_acara_tv_jadul.md",
+      "title": "Senyum Lebar Gigi Runcing di Layar Kaca",
+      "path": "gemini/benda/379 T-Rex/t-rex_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.530136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_adonan_semen.md",
+      "title": "Operasi Beton Kaki Kiri Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.530136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_agenda_kerja.md",
+      "title": "Reptil Rapat Rabu Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.531513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_air_putih.md",
+      "title": "Catatan Pinggir Tentang Reptil dan Refresmen",
+      "path": "gemini/benda/379 T-Rex/t-rex_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.531880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_alat_dapur.md",
+      "title": "Reptil Resep Rahasia Pak Bronto",
+      "path": "gemini/benda/379 T-Rex/t-rex_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.531880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_alat_medis.md",
+      "title": "Sang Kadal Agung dan Sindrom Senin Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.531880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_alat_olahraga.md",
+      "title": "Dilema Dinosaurus di Dunia Dumbbell",
+      "path": "gemini/benda/379 T-Rex/t-rex_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.532882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_alat_pel.md",
+      "title": "Lantai Licin Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.533666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_alat_pembuka_kaleng.md",
+      "title": "Dinosaurus Pun Butuh Pembuka Praktis",
+      "path": "gemini/benda/379 T-Rex/t-rex_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.534378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_alat_peraga.md",
+      "title": "Dinosaurus Itu Mungkin Hanya Perlu Liburan",
+      "path": "gemini/benda/379 T-Rex/t-rex_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.534378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_alat_rumah_tangga.md",
+      "title": "Kadaluwarsa Kadal Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.535395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_aliran_minimalis.md",
+      "title": "Kadal Raksasa Belajar Merapikan Hidup",
+      "path": "gemini/benda/379 T-Rex/t-rex_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.535395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_amuba.md",
+      "title": "Kisah Tangan Mungil dan Parlemen Lumpur",
+      "path": "gemini/benda/379 T-Rex/t-rex_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.536559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_anak_magang.md",
+      "title": "Memo Mengenai Hewan Peliharaan Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.536559+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_angin_sepoi-sepoi.md",
+      "title": "Dinosaurus Lokal Mengendus Angin",
+      "path": "gemini/benda/379 T-Rex/t-rex_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.537694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_angka_keberuntungan.md",
+      "title": "Kadal Raksasa Penyuka Petunia",
+      "path": "gemini/benda/379 T-Rex/t-rex_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.538568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_angka_sial.md",
+      "title": "Kadal Raksasa Pembawa Angka Buruk",
+      "path": "gemini/benda/379 T-Rex/t-rex_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.538568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_animatronik.md",
+      "title": "Rexy dan Revolusi Rutinitas Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.538568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_api_unggun.md",
+      "title": "Panduan Pramuka Untuk Karnivora Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.539602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_apokalips_zombie.md",
+      "title": "Prosedur Operasional Standar Kadal Raksasa Saat Wabah Mengunyah",
+      "path": "gemini/benda/379 T-Rex/t-rex_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.539602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_aromaterapi.md",
+      "title": "Kadal Raksasa Resah Dan Wangi Melati",
+      "path": "gemini/benda/379 T-Rex/t-rex_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.540625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_asap_tebal.md",
+      "title": "Kadipaten Dinosaurus Asap",
+      "path": "gemini/benda/379 T-Rex/t-rex_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.540625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_asinan_acar.md",
+      "title": "Dilema Dinosaurus Asam Manis",
+      "path": "gemini/benda/379 T-Rex/t-rex_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.541680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_aspirin.md",
+      "title": "Sakit Kepala Skala Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.541680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_atap_genteng.md",
+      "title": "Proyek Renovasi Skala Reptilia",
+      "path": "gemini/benda/379 T-Rex/t-rex_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.542707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_baca_pidato.md",
+      "title": "Gigitan Kata Sang Raja Kadal",
+      "path": "gemini/benda/379 T-Rex/t-rex_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.542707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_bahasa_hewan.md",
+      "title": "Kadal Raksasa Mengidam Martabak",
+      "path": "gemini/benda/379 T-Rex/t-rex_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.542707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_bahasa_non-verbal.md",
+      "title": "Dinosaurus Paling Sopan Sejagat",
+      "path": "gemini/benda/379 T-Rex/t-rex_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.543735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_baking_soda.md",
+      "title": "Masalah Perut Prasejarah di Pinggiran Kota",
+      "path": "gemini/benda/379 T-Rex/t-rex_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.543735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_balai_kota.md",
+      "title": "Gigi Besar dan Kertas Kecil",
+      "path": "gemini/benda/379 T-Rex/t-rex_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.544761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_balapan_karung.md",
+      "title": "Tyrannosaurus Mengincar Medali Goni",
+      "path": "gemini/benda/379 T-Rex/t-rex_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.544761+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_balon_udara_mainan.md",
+      "title": "Cerita Biru Sebelum Sarapan",
+      "path": "gemini/benda/379 T-Rex/t-rex_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.545796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_bambu.md",
+      "title": "Reptil Raksasa dan Masalah Hortikultura",
+      "path": "gemini/benda/379 T-Rex/t-rex_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.545796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_banana_split.md",
+      "title": "Ketika Kadal Raksasa Mengidam Es Krim Pisang",
+      "path": "gemini/benda/379 T-Rex/t-rex_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.546823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_bandara.md",
+      "title": "Prosedur Standar Kedatangan Reptil Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.546823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_bangku_sekolah.md",
+      "title": "Kehebohan Kerangka di Bawah Perabot Pendidikan",
+      "path": "gemini/benda/379 T-Rex/t-rex_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.546823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_bantal_leher.md",
+      "title": "Vertebra Ketujuh Sang Raja Kadal",
+      "path": "gemini/benda/379 T-Rex/t-rex_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.547850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_barang_KW_imitasi.md",
+      "title": "Kadal Raksasa Kualitas Rendah",
+      "path": "gemini/benda/379 T-Rex/t-rex_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.547850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_barang_dari_kayu.md",
+      "title": "Tyrannosaurus Rex dan Dilema Meja Jati",
+      "path": "gemini/benda/379 T-Rex/t-rex_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.548877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_batu_permata.md",
+      "title": "Reptil Raksasa Penggemar Perhiasan",
+      "path": "gemini/benda/379 T-Rex/t-rex_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.549911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_batu_sungai.md",
+      "title": "Tyrannosaurus Kolektor Batu Akik",
+      "path": "gemini/benda/379 T-Rex/t-rex_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.549911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_bayam.md",
+      "title": "Raptor Hijau yang Lapar",
+      "path": "gemini/benda/379 T-Rex/t-rex_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.549911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_belajar_sistem_flashcard.md",
+      "title": "Reptil Raksasa Menghafal Fakta",
+      "path": "gemini/benda/379 T-Rex/t-rex_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.550938+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "t-rex_benih.md",
+      "title": "Manual Singkat Bercocok Tanam Dengan Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.551766+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_berburu.md",
+      "title": "Gigi Raksasa dan Perburuan Scone Terbaik di Pangaea",
+      "path": "gemini/benda/379 T-Rex/t-rex_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.551766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_beton.md",
+      "title": "Reptil Raksasa Di Proyek Pembangunan Plaza",
+      "path": "gemini/benda/379 T-Rex/t-rex_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.552798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_bis_kota.md",
+      "title": "Reptil Raksasa Rutinitas Selasa Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.552798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_bola_kristal.md",
+      "title": "Reptil Peliharaan dan Ramalan Perut Kosong",
+      "path": "gemini/benda/379 T-Rex/t-rex_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.553868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_bonsai.md",
+      "title": "Kala Tiran Kadal Mengagumi Cemara Kerdil",
+      "path": "gemini/benda/379 T-Rex/t-rex_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.553868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_bor_tanah.md",
+      "title": "Dinosaurus Mengebor Peradaban",
+      "path": "gemini/benda/379 T-Rex/t-rex_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.553868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_botol_susu_bayi.md",
+      "title": "Masalah Susu Sang Tiran Kadal",
+      "path": "gemini/benda/379 T-Rex/t-rex_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.554885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_branding_produk.md",
+      "title": "Ketika Dinosaurus Menguasai Departemen Pemasaran",
+      "path": "gemini/benda/379 T-Rex/t-rex_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.554885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_brownies_coklat.md",
+      "title": "Reptil Raksasa dan Resep Rahasia Brownies",
+      "path": "gemini/benda/379 T-Rex/t-rex_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.555906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_buah_apukat.md",
+      "title": "Dinosaurus Lapar Alpukat Meradang",
+      "path": "gemini/benda/379 T-Rex/t-rex_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.555906+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_bubur_(konteks__makanan).md",
+      "title": "Dinosaurus Sarapan Bubur Ayam",
+      "path": "gemini/benda/379 T-Rex/t-rex_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.556949+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_buket_bunga.md",
+      "title": "Seni Merangkai Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.556949+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_buku_mewarnai.md",
+      "title": "Terapi Warna Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.557973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_buku_pelajaran_bahasa_inggris.md",
+      "title": "Dinosaurus Dan Dilema Diftong",
+      "path": "gemini/benda/379 T-Rex/t-rex_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.557973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_buku_tahunan.md",
+      "title": "Problematika Reptil di Perpustakaan",
+      "path": "gemini/benda/379 T-Rex/t-rex_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.559004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_buku_teka-teki_silang.md",
+      "title": "Teka Teki Silang Prasejarah Yang Rumit",
+      "path": "gemini/benda/379 T-Rex/t-rex_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.559004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_buku_tulis.md",
+      "title": "Agenda Terakhir Sang Kadal Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.559004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_bumper_cars.md",
+      "title": "Dinosaurus di Lintasan Senggol",
+      "path": "gemini/benda/379 T-Rex/t-rex_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.560029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_bunga_bangkai.md",
+      "title": "Masalah Flora Fauna Pekarangan",
+      "path": "gemini/benda/379 T-Rex/t-rex_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.560029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_bunga_matahari.md",
+      "title": "Kadal Raksasa Mengidam Serbuk Sari",
+      "path": "gemini/benda/379 T-Rex/t-rex_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.561053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_bungkus_dari_daun_pisang.md",
+      "title": "Sang Dinosaurus Pembungkus Nasi",
+      "path": "gemini/benda/379 T-Rex/t-rex_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.561053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_burung_dodo.md",
+      "title": "Ketika Bulu Mengalahkan Taring",
+      "path": "gemini/benda/379 T-Rex/t-rex_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.562078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_cahaya_bulan.md",
+      "title": "Tyrannosaurus Rembulan Malam",
+      "path": "gemini/benda/379 T-Rex/t-rex_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.562078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_capybara.md",
+      "title": "Kisah Dinosaurus Gugup dan Hewan Pengerat Stoik",
+      "path": "gemini/benda/379 T-Rex/t-rex_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.563108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_cara_baru_pengawetan_makanan.md",
+      "title": "Dinosaurus dalam Toples dan Dilema Makan Siang",
+      "path": "gemini/benda/379 T-Rex/t-rex_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.563108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_cat_air.md",
+      "title": "Kuas Pendek Kemarahan Panjang",
+      "path": "gemini/benda/379 T-Rex/t-rex_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.564123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_caviar.md",
+      "title": "Dinosaurus Santap Malam Mewah",
+      "path": "gemini/benda/379 T-Rex/t-rex_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.564123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_cawan_mangkok.md",
+      "title": "Dinosaurus Itu Membutuhkan Mangkok Supnya",
+      "path": "gemini/benda/379 T-Rex/t-rex_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.565137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_celengan.md",
+      "title": "Reptil Raksasa Resah Rekening",
+      "path": "gemini/benda/379 T-Rex/t-rex_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.565137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_cengkeh.md",
+      "title": "Reptil Raksasa Penggemar Rempah",
+      "path": "gemini/benda/379 T-Rex/t-rex_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.566164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_centaur.md",
+      "title": "Dilema Petunia dan Tapal Kuda",
+      "path": "gemini/benda/379 T-Rex/t-rex_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.566164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_cerita_versi_revisionis.md",
+      "title": "Agenda Tersembunyi Si Gigi Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.567370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_challenge_yg_viral.md",
+      "title": "Kepunahan Kedua Dinosaurus Joget",
+      "path": "gemini/benda/379 T-Rex/t-rex_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.567370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_cryptozoology.md",
+      "title": "Prosedur Operasional Standar Reptilia Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.568387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_cumi-cumi.md",
+      "title": "Riwayat Aneh Seekor Reptil Raksasa dan Moluska Berlendir",
+      "path": "gemini/benda/379 T-Rex/t-rex_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.568387+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_dadu.md",
+      "title": "Probabilitas Purba yang Mengejutkan",
+      "path": "gemini/benda/379 T-Rex/t-rex_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.569408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_daerah_kutub.md",
+      "title": "Gigi Raksasa di Negeri Es Abadi",
+      "path": "gemini/benda/379 T-Rex/t-rex_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.569408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Kadaluarsa Sebelum Ditemukan",
+      "path": "gemini/benda/379 T-Rex/t-rex_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.570432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_dasar_palung_mariana.md",
+      "title": "Riwayat Pencarian Kadal Raksasa di Tempat Tergelap",
+      "path": "gemini/benda/379 T-Rex/t-rex_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.570432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_daun_kering.md",
+      "title": "Kadal Raksasa Benci Musim Gugur",
+      "path": "gemini/benda/379 T-Rex/t-rex_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.571536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_debu.md",
+      "title": "Reptil Raksasa Resah dan Residu Remeh",
+      "path": "gemini/benda/379 T-Rex/t-rex_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.571536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_deja_vu.md",
+      "title": "Reptil Rapat Reboan Rutin",
+      "path": "gemini/benda/379 T-Rex/t-rex_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.571536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_di_atas_meja_makan.md",
+      "title": "Selasa Dengan Sedikit Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.572558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_diet_keto.md",
+      "title": "Karnivora Ketosis Kronis",
+      "path": "gemini/benda/379 T-Rex/t-rex_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.572558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_diet_paleo.md",
+      "title": "Tyrannosaurus Ragu Rasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.573582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_dispenser.md",
+      "title": "Kiamat Kecil di Pantry Lantai Tujuh",
+      "path": "gemini/benda/379 T-Rex/t-rex_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.573582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_dodecahedron.md",
+      "title": "Mahakarya Geometris Reptil Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.574607+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_dramatic_entrance.md",
+      "title": "Ketika Birokrasi Bertemu Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.575186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_dungeon_gelap.md",
+      "title": "Reptil Raksasa Ruang Remang",
+      "path": "gemini/benda/379 T-Rex/t-rex_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.575186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_durian.md",
+      "title": "Dinosaurus Juga Punya Selera Buah",
+      "path": "gemini/benda/379 T-Rex/t-rex_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.575186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Aneh Telur Raksasa Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.576189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_efek_placebo.md",
+      "title": "Panduan Praktis Menghadapi Dinosaurus dan Pikiran Anda Sendiri",
+      "path": "gemini/benda/379 T-Rex/t-rex_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.577023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ekspresi_wajah.md",
+      "title": "Tyrannosaurus Tersenyum Miring",
+      "path": "gemini/benda/379 T-Rex/t-rex_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.577023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_emas_sepuhan.md",
+      "title": "Binatang Purbakala Penggemar Logam Imitasi",
+      "path": "gemini/benda/379 T-Rex/t-rex_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.578026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_emoji_dan_atau_emoticon.md",
+      "title": "Masalah Emotikon Dinosaurus Metropolitan",
+      "path": "gemini/benda/379 T-Rex/t-rex_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.578026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ending_alternatif.md",
+      "title": "Masalah Skala Reptilia dan Akhir Pekan yang Rusak",
+      "path": "gemini/benda/379 T-Rex/t-rex_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.578026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_es_campur.md",
+      "title": "Kudapan Kadaluarsa Karnivora",
+      "path": "gemini/benda/379 T-Rex/t-rex_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.579285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_flash_disk.md",
+      "title": "Reptil Raksasa Rutinitas Rusak",
+      "path": "gemini/benda/379 T-Rex/t-rex_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.579285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_font_pairing.md",
+      "title": "Sang Tiran Penyuka Serif",
+      "path": "gemini/benda/379 T-Rex/t-rex_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.579285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_food_court.md",
+      "title": "Reptil Raksasa Pesan Kentang",
+      "path": "gemini/benda/379 T-Rex/t-rex_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.580597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_foto_orang_penting_di_dinding.md",
+      "title": "Dinosaurus Departemen Keuangan",
+      "path": "gemini/benda/379 T-Rex/t-rex_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.580597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_fotokopi.md",
+      "title": "Mesin Salin Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.581599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_gado-gado.md",
+      "title": "Problematika Saus Kacang Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.581599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_game_RPG.md",
+      "title": "Masalah Skala Kadal Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.582497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_game_bajakan.md",
+      "title": "Kadal Raksasa Penggila Kode Curang",
+      "path": "gemini/benda/379 T-Rex/t-rex_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.582497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ganggang.md",
+      "title": "Dilema Dinosaurus Diantara Lumut",
+      "path": "gemini/benda/379 T-Rex/t-rex_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.583558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_gantungan_baju.md",
+      "title": "Reptil Raksasa Ruang Ganti",
+      "path": "gemini/benda/379 T-Rex/t-rex_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.583558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_garansi.md",
+      "title": "Kadaluarsa Sebelum Lahir",
+      "path": "gemini/benda/379 T-Rex/t-rex_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.584422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_gayung_air.md",
+      "title": "Makhluk Raksasa Itu Menginginkan Cedok Mandi Saya",
+      "path": "gemini/benda/379 T-Rex/t-rex_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.584422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_genangan.md",
+      "title": "Reptil Raksasa Resah Karena Resapan",
+      "path": "gemini/benda/379 T-Rex/t-rex_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.584422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_gergaji.md",
+      "title": "Potongan Harga Untuk Kadal Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.585424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_gorong-gorong_kota.md",
+      "title": "Dilema Drainase Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.586212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_grafika_komputer.md",
+      "title": "ポリゴン伯爵の逃走",
+      "path": "gemini/benda/379 T-Rex/t-rex_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.586212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_gramafon.md",
+      "title": "Ketika Vinil Bertemu Karnivora",
+      "path": "gemini/benda/379 T-Rex/t-rex_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.586212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_gula_pasir.md",
+      "title": "Gigi Raksasa dan Manisnya Kepunahan",
+      "path": "gemini/benda/379 T-Rex/t-rex_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.587561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_gulai_kambing.md",
+      "title": "Kadal Raksasa Mengidam Masakan Berkuah",
+      "path": "gemini/benda/379 T-Rex/t-rex_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.588061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_gurita.md",
+      "title": "Tyrannosaurus Merajut Gurita Mengaduk",
+      "path": "gemini/benda/379 T-Rex/t-rex_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.588061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_hadiah_promo.md",
+      "title": "Reptil Raksasa Gratis Ongkir",
+      "path": "gemini/benda/379 T-Rex/t-rex_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.589063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_halloween.md",
+      "title": "Malam Ketika Karnivora Menginvasi Pesta Kostum",
+      "path": "gemini/benda/379 T-Rex/t-rex_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.589063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_handuk_mandi.md",
+      "title": "Reptil Besar Mengincar Katun Mesir",
+      "path": "gemini/benda/379 T-Rex/t-rex_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.589835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_happily_ever_after.md",
+      "title": "Predator Mencari Kedamaian Domestik",
+      "path": "gemini/benda/379 T-Rex/t-rex_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.589835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_hidroponik.md",
+      "title": "Saga Karno Si Raja Selada",
+      "path": "gemini/benda/379 T-Rex/t-rex_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.589835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_higienitas.md",
+      "title": "Raja Kadal Yang Sangat Peduli Kebersihan",
+      "path": "gemini/benda/379 T-Rex/t-rex_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.590837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_hitungan_1+1=2.md",
+      "title": "Kengerian Angka Kembar di Kandang Kadal Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.590837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_hompimpa.md",
+      "title": "Keputusan Jari Kaki Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.592114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_idle_game.md",
+      "title": "Kadal Raksasa Kecanduan Klik",
+      "path": "gemini/benda/379 T-Rex/t-rex_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.592114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ikan_kepala.md",
+      "title": "Geger Tulang Besar di Rawa Fosil",
+      "path": "gemini/benda/379 T-Rex/t-rex_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.592114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ikan_sidat.md",
+      "title": "Reptil Raksasa Resah Rindu Belut",
+      "path": "gemini/benda/379 T-Rex/t-rex_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.593436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ilalang_(alang-alang).md",
+      "title": "Seekor Kadal Raksasa Mengincar Rumput Liar",
+      "path": "gemini/benda/379 T-Rex/t-rex_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.593436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_info_genetik_DNA.md",
+      "title": "Kadal Raksasa yang Kehilangan Resep Kue Nenek",
+      "path": "gemini/benda/379 T-Rex/t-rex_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.594438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_interpretive_dance.md",
+      "title": "Gerakan Puitis Sang Kadal Purba",
+      "path": "gemini/benda/379 T-Rex/t-rex_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.594438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kadal Raksasa dan Kerumitan Menyimpan Barang",
+      "path": "gemini/benda/379 T-Rex/t-rex_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.594438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_irigasi.md",
+      "title": "Reptil Raksasa Pengatur Irigasi",
+      "path": "gemini/benda/379 T-Rex/t-rex_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.595744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jagung.md",
+      "title": "Rahang Purba Kudapan Kekinian",
+      "path": "gemini/benda/379 T-Rex/t-rex_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.595744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jahe.md",
+      "title": "Dilema Dental Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.595744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jajanan_pasar.md",
+      "title": "Kudapan Kapur Akhir Zaman",
+      "path": "gemini/benda/379 T-Rex/t-rex_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.596747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jaket.md",
+      "title": "Masalah Garmen Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.597843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jaket_hujan.md",
+      "title": "Reptil Raksasa Resah Karena Rintik",
+      "path": "gemini/benda/379 T-Rex/t-rex_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.598847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jam_pasir.md",
+      "title": "Dinosaurus Ketepatan Waktu Atau Apa Saja",
+      "path": "gemini/benda/379 T-Rex/t-rex_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.598847+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_jam_saku.md",
+      "title": "Sang Dinosaurus dan Presisi Waktu Pribadinya",
+      "path": "gemini/benda/379 T-Rex/t-rex_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.599788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jamu_tradisional.md",
+      "title": "Resep Kuno Untuk Reptil Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.599788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jamur.md",
+      "title": "Makhluk Besar Dan Benda Kenyal Biru Kecil",
+      "path": "gemini/benda/379 T-Rex/t-rex_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.600808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jamur_truffle.md",
+      "title": "Pencarian Aroma Purba Yang Bikin Pusing",
+      "path": "gemini/benda/379 T-Rex/t-rex_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.600808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jaring_laba-laba.md",
+      "title": "Reptil Raksasa Merusak Pemandangan Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.600808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_jaring_nelayan.md",
+      "title": "Dinosaurus Terjebak Jala Ikan Asin",
+      "path": "gemini/benda/379 T-Rex/t-rex_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.602153+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_jaringan_server.md",
+      "title": "Protokol Dinosaurus Darurat",
+      "path": "gemini/benda/379 T-Rex/t-rex_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.602153+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_jebakan_perangkap.md",
+      "title": "Manual Evakuasi Karnivora Skala Besar",
+      "path": "gemini/benda/379 T-Rex/t-rex_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.603062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jembatan_gantung.md",
+      "title": "Insiden Reptil Raksasa di Lintasan Goyah",
+      "path": "gemini/benda/379 T-Rex/t-rex_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.603595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jepit_rambut.md",
+      "title": "Dinosaurus Itu Rupanya Punya Selera Fesyen",
+      "path": "gemini/benda/379 T-Rex/t-rex_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.604167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jepitan_baju.md",
+      "title": "Binatang Buas Binatu dan Balada Jepitan Berwarna",
+      "path": "gemini/benda/379 T-Rex/t-rex_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.604167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jimat_keberuntungan.md",
+      "title": "Reptil Raksasa Resah Gegara Pusaka",
+      "path": "gemini/benda/379 T-Rex/t-rex_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.604167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_jump_scare.md",
+      "title": "Mandibula Map Merah",
+      "path": "gemini/benda/379 T-Rex/t-rex_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.605170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kafein.md",
+      "title": "Kopi Pagi dan Cakar Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.605170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kain_lap.md",
+      "title": "Pertikaian Prasejarah Perihal Kebersihan",
+      "path": "gemini/benda/379 T-Rex/t-rex_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.606525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kain_sutra.md",
+      "title": "Kadal Raksasa Penggemar Tekstil",
+      "path": "gemini/benda/379 T-Rex/t-rex_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.606525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kaktus.md",
+      "title": "Pertemuan Tingkat Tinggi di Tanah Gersang",
+      "path": "gemini/benda/379 T-Rex/t-rex_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.607478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kaldu.md",
+      "title": "Reptil Itu Menginginkan Sup Nenek",
+      "path": "gemini/benda/379 T-Rex/t-rex_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.607478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kalender_meja.md",
+      "title": "Kadal Raksasa Penggila Ketepatan Waktu",
+      "path": "gemini/benda/379 T-Rex/t-rex_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.608480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kalkun.md",
+      "title": "Riwayat Unggas Raksasa Pemakan Segalanya",
+      "path": "gemini/benda/379 T-Rex/t-rex_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.608835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kamera_film.md",
+      "title": "Ketika Kadal Raksasa Bertemu Gulungan Seluloid",
+      "path": "gemini/benda/379 T-Rex/t-rex_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.608835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kamera_polaroid.md",
+      "title": "Riwayat Fotografi Dinosaurus Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.609837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kaos_sablon.md",
+      "title": "Desain Dinosaurus Yang Agak Merepotkan",
+      "path": "gemini/benda/379 T-Rex/t-rex_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.609837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kapak_batu.md",
+      "title": "Zaman Batu Salah Sambung",
+      "path": "gemini/benda/379 T-Rex/t-rex_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.609837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kapsul_obat.md",
+      "title": "Raksasa Bersin Di Apotek Sebelah",
+      "path": "gemini/benda/379 T-Rex/t-rex_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.611115+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kapur.md",
+      "title": "Kadal Purba Penggila Alat Tulis",
+      "path": "gemini/benda/379 T-Rex/t-rex_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.611115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kapur_barus_(camphor).md",
+      "title": "Rekso Dan Aroma Pembasmian Global",
+      "path": "gemini/benda/379 T-Rex/t-rex_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.611115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_karaoke.md",
+      "title": "Nada Sumbang Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.612519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_karat_logam.md",
+      "title": "Dinosaurus Anti Karat Malah Doyan Karat",
+      "path": "gemini/benda/379 T-Rex/t-rex_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.612519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kari_ayam.md",
+      "title": "Santapan Si Raja Kadal Kuno",
+      "path": "gemini/benda/379 T-Rex/t-rex_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.613521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_karnaval.md",
+      "title": "Kadal Raksasa Bersin dan Nasib Roda Ferris",
+      "path": "gemini/benda/379 T-Rex/t-rex_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.614042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kartu_koleksi.md",
+      "title": "Drama Dinosaurus di Komplek Perumahan Elit",
+      "path": "gemini/benda/379 T-Rex/t-rex_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.614042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kartu_remi.md",
+      "title": "Raja Kadal Tak Pernah Kalah Judi",
+      "path": "gemini/benda/379 T-Rex/t-rex_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.615118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_karung_goni.md",
+      "title": "Reptil Raksasa Repot Karena Karung",
+      "path": "gemini/benda/379 T-Rex/t-rex_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.615118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_kastil_kuno.md",
+      "title": "Menara Miring Dan Kadal Raksasa Bersin",
+      "path": "gemini/benda/379 T-Rex/t-rex_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.616300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kata-kata_motivasi.md",
+      "title": "Reptil Raksasa Ruang Rapat",
+      "path": "gemini/benda/379 T-Rex/t-rex_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.616300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_kayu_bakar.md",
+      "title": "Reptil Raksasa Pengumpul Ranting",
+      "path": "gemini/benda/379 T-Rex/t-rex_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.617303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_keamanan_siber.md",
+      "title": "Kadal Kadaluwarsa dan Krisis Kata Sandi",
+      "path": "gemini/benda/379 T-Rex/t-rex_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.617682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kebun_buah.md",
+      "title": "Kadal Raksasa Penggemar Jambu Kristal",
+      "path": "gemini/benda/379 T-Rex/t-rex_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.617682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kecap_manis.md",
+      "title": "Reptil Raksasa Pencinta Umami",
+      "path": "gemini/benda/379 T-Rex/t-rex_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.618685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kecepatan_download.md",
+      "title": "Reptil Raksasa Merusak Resolusi Video",
+      "path": "gemini/benda/379 T-Rex/t-rex_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.619076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kelinci.md",
+      "title": "Hewan Peliharaan yang Agak Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.619076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kembang_api.md",
+      "title": "Ledakan Jurasik di Malam Kelabu",
+      "path": "gemini/benda/379 T-Rex/t-rex_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.620167+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "t-rex_kemenyan.md",
+      "title": "Reptil Raksasa Resah dan Ritual Rabu Kliwon",
+      "path": "gemini/benda/379 T-Rex/t-rex_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.620167+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kenaikan_gaji.md",
+      "title": "Negosiasi Kretaseus di Lantai Tujuh",
+      "path": "gemini/benda/379 T-Rex/t-rex_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.621111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_kepadatan_penduduk.md",
+      "title": "Seekor Dinosaurus di Lorong Sempit",
+      "path": "gemini/benda/379 T-Rex/t-rex_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.621111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kepunahan_dinosaurus.md",
+      "title": "Tyrannosaurus Rex Menyesal Belum Sempat Mencicipi Donat",
+      "path": "gemini/benda/379 T-Rex/t-rex_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.622113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_keramba_ikan.md",
+      "title": "Hari Biasa Dengan Sedikit Reptil Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.622696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_keramik_antik.md",
+      "title": "Kehebohan Porselen Purba",
+      "path": "gemini/benda/379 T-Rex/t-rex_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.622696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_keran_air.md",
+      "title": "Kadal Raksasa Dan Masalah Kebocoran Pipa",
+      "path": "gemini/benda/379 T-Rex/t-rex_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.622696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kertas_kado.md",
+      "title": "Reptil Prasejarah dan Gulungan Pembungkus yang Meragukan",
+      "path": "gemini/benda/379 T-Rex/t-rex_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.624170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kertas_karbon.md",
+      "title": "Tyrannosaurus Tinta Ganda",
+      "path": "gemini/benda/379 T-Rex/t-rex_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.624170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kincir_angin.md",
+      "title": "Reptil Raksasa Dan Rotasi Ritmis",
+      "path": "gemini/benda/379 T-Rex/t-rex_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.625262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kolam_hias.md",
+      "title": "Si Reptil Raksasa dan Dilema Perairan Dangkal",
+      "path": "gemini/benda/379 T-Rex/t-rex_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.625262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_kolong_tempat_tidur.md",
+      "title": "Makhluk Mengerikan di Ranjang Barnaby",
+      "path": "gemini/benda/379 T-Rex/t-rex_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.626263+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kompor.md",
+      "title": "Dapur Purba Tetangga Sebelah",
+      "path": "gemini/benda/379 T-Rex/t-rex_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.626263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_koper.md",
+      "title": "Petualangan Paleontologi Penuh Perkara",
+      "path": "gemini/benda/379 T-Rex/t-rex_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.626263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kota_obat.md",
+      "title": "Pil Penenang Ukuran Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.627539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kota_pintar_(smart_city).md",
+      "title": "Reptil Raksasa di Rute Bus Reguler",
+      "path": "gemini/benda/379 T-Rex/t-rex_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.627539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kotak_kardus.md",
+      "title": "Dinosaurus Dalam Kardus Itu Urusan Tetangga",
+      "path": "gemini/benda/379 T-Rex/t-rex_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.627539+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "t-rex_kotak_pensil.md",
+      "title": "Problem Selasa Pagi Sang Predator Puncak",
+      "path": "gemini/benda/379 T-Rex/t-rex_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.629255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_kuburan_kapal.md",
+      "title": "Logam Berat dan Napas Tak Kalah Berat",
+      "path": "gemini/benda/379 T-Rex/t-rex_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.629255+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kubus_rubik.md",
+      "title": "Reptil Raksasa dan Ruwetnya Enam Warna",
+      "path": "gemini/benda/379 T-Rex/t-rex_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.630274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kuda_nil.md",
+      "title": "Binatang Besar di Belakang Pagar Putih",
+      "path": "gemini/benda/379 T-Rex/t-rex_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.630274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kue_macaron.md",
+      "title": "Resep Rahasia Rangka Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.631352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kue_mochi.md",
+      "title": "Tyrannosaurus Pencinta Kenyal",
+      "path": "gemini/benda/379 T-Rex/t-rex_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.631352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_kunci_inggris.md",
+      "title": "Masalah Mekanis Di Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.632388+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_kupu-kupu.md",
+      "title": "Tyrannosaurus Dan Seni Menangkap Serangga",
+      "path": "gemini/benda/379 T-Rex/t-rex_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.632388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_kursi_beroda.md",
+      "title": "Tyrannosaurus Roda Empat",
+      "path": "gemini/benda/379 T-Rex/t-rex_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.633412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_label_harga.md",
+      "title": "Dinosaurus Diskon Departemen Perabot",
+      "path": "gemini/benda/379 T-Rex/t-rex_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.633412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_labirin.md",
+      "title": "Labirin Legendaris Lord Leopold",
+      "path": "gemini/benda/379 T-Rex/t-rex_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.633412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_lada_hitam.md",
+      "title": "Riwayat Perpeppercornan Seekor Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.634447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_lagu_anak-anak.md",
+      "title": "Binatang Purba Pengacau Nada Gembira",
+      "path": "gemini/benda/379 T-Rex/t-rex_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.634447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_lagu_jadul.md",
+      "title": "Reptil Merdu Pencuri Waktu",
+      "path": "gemini/benda/379 T-Rex/t-rex_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.635473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_lagu_pengantar_tidur.md",
+      "title": "Rapsodi Reptilia Malam Hari",
+      "path": "gemini/benda/379 T-Rex/t-rex_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.635473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_lampion.md",
+      "title": "Tiranosaurus Merindukan Lampion Ungu",
+      "path": "gemini/benda/379 T-Rex/t-rex_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.636500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_lampu_petromax.md",
+      "title": "Tyrannosaurus Rex dan Terapi Cahaya Tekanan Tinggi",
+      "path": "gemini/benda/379 T-Rex/t-rex_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.636500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_lampu_sorot.md",
+      "title": "Fenomena Terang Benderang di Jalur Tiga Belas",
+      "path": "gemini/benda/379 T-Rex/t-rex_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.637527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_lampu_tidur.md",
+      "title": "Reptil Raksasa Ruang Remang",
+      "path": "gemini/benda/379 T-Rex/t-rex_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.637527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_layang-layang.md",
+      "title": "Kadal Raksasa Pemakan Angin",
+      "path": "gemini/benda/379 T-Rex/t-rex_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.637527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_layout_dark_mode.md",
+      "title": "Reptil Malam Di Layar Terang",
+      "path": "gemini/benda/379 T-Rex/t-rex_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.638562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_lemak_nabati.md",
+      "title": "Predator Salad yang Rewel",
+      "path": "gemini/benda/379 T-Rex/t-rex_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.638562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_lemari_laci.md",
+      "title": "Ketika Kadal Raksasa Kehilangan Kaus Kaki Ungunya",
+      "path": "gemini/benda/379 T-Rex/t-rex_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.639590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_lilin_ulang_tahun.md",
+      "title": "Tentang Kadal Kolosal dan Api Perayaan Kecil",
+      "path": "gemini/benda/379 T-Rex/t-rex_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.639590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_loket.md",
+      "title": "Dinosaurus Itu Hanya Ingin Berteduh",
+      "path": "gemini/benda/379 T-Rex/t-rex_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.640603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_mahkota.md",
+      "title": "Raja Kadal dan Perhiasan Kepalanya",
+      "path": "gemini/benda/379 T-Rex/t-rex_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.640603+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "t-rex_main_hujan.md",
+      "title": "Agus Menganggap Air Jatuh Itu Seru",
+      "path": "gemini/benda/379 T-Rex/t-rex_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.640603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_majalah_fesyen.md",
+      "title": "Dinosaurus Juga Butuh Gaya",
+      "path": "gemini/benda/379 T-Rex/t-rex_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.641628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_makanan_beku.md",
+      "title": "Makhluk Dingin di Lorong Tujuh Belas",
+      "path": "gemini/benda/379 T-Rex/t-rex_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.641628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_makanan_impor.md",
+      "title": "Reptil Raksasa Di Meja Resepsi",
+      "path": "gemini/benda/379 T-Rex/t-rex_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.642661+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_makanan_mentah.md",
+      "title": "Santapan Prasejarah Preferensi Premium",
+      "path": "gemini/benda/379 T-Rex/t-rex_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.642661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_masker_wajah.md",
+      "title": "Selasa Pagi Bersama Dinosaurus Bermasker",
+      "path": "gemini/benda/379 T-Rex/t-rex_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.643688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_maskot_hewan.md",
+      "title": "Karnaval Kadal Kehormatan",
+      "path": "gemini/benda/379 T-Rex/t-rex_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.644755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_mata_kucing.md",
+      "title": "Rahasia di Bawah Rak Roti",
+      "path": "gemini/benda/379 T-Rex/t-rex_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.644755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_medali.md",
+      "title": "Dinosaurus Itu Mendapat Penghargaan Lebih Bergengsi Dariku",
+      "path": "gemini/benda/379 T-Rex/t-rex_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.645911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_medusa.md",
+      "title": "Pertemuan Tingkat Tinggi Reptilia",
+      "path": "gemini/benda/379 T-Rex/t-rex_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.645911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_meja_bundar_ksatria.md",
+      "title": "Diplomasi Dinosaurus di Dewan Daun Oak",
+      "path": "gemini/benda/379 T-Rex/t-rex_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.647054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_meme_lucu.md",
+      "title": "Kiamat Dinosaurus atau Krisis Konten Viral",
+      "path": "gemini/benda/379 T-Rex/t-rex_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.648065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_menanam_padi.md",
+      "title": "Reptil Raksasa Rajin Garap Sawah",
+      "path": "gemini/benda/379 T-Rex/t-rex_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.648065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_mengukus_(steaming).md",
+      "title": "Dilema Dinosaurus Dapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.649064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_mentega.md",
+      "title": "Masalah Mentega Masa Mesozoikum",
+      "path": "gemini/benda/379 T-Rex/t-rex_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.649064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_mercusuar.md",
+      "title": "Cahaya Penuntun dan Gigi Runcing",
+      "path": "gemini/benda/379 T-Rex/t-rex_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.649064+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_meriam.md",
+      "title": "Spesies Kadal Raksasa dan Problematika Artileri Kuno",
+      "path": "gemini/benda/379 T-Rex/t-rex_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.650478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_mesin_jet.md",
+      "title": "Kepak Sayap Tanpa Bulu",
+      "path": "gemini/benda/379 T-Rex/t-rex_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.650478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_mesin_tik.md",
+      "title": "Sang Tiranosaurus Pengetik",
+      "path": "gemini/benda/379 T-Rex/t-rex_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.651506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_mesin_uap.md",
+      "title": "Reptil Raksasa dan Peraturan Perapian",
+      "path": "gemini/benda/379 T-Rex/t-rex_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.651506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_meteor_jatuh.md",
+      "title": "Langit Jatuh Ayam Teriak Atau Semacamnya",
+      "path": "gemini/benda/379 T-Rex/t-rex_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.652533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_metode_modern_pesugihan_instan.md",
+      "title": "Dinosaurus Finansial Pribadi Anda",
+      "path": "gemini/benda/379 T-Rex/t-rex_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.652533+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "t-rex_mikrotransaksi.md",
+      "title": "Reptil Raksasa Penguras Rekening",
+      "path": "gemini/benda/379 T-Rex/t-rex_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.653560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_minotaur.md",
+      "title": "Labyrinthosaurus Rex",
+      "path": "gemini/benda/379 T-Rex/t-rex_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.653560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_minyak_goreng.md",
+      "title": "Masalah Prasejarah di Lorong Supermarket",
+      "path": "gemini/benda/379 T-Rex/t-rex_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.654588+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_mixer_kue.md",
+      "title": "Masalah Dapur Skala Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.654588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_monopoli.md",
+      "title": "Tiran Properti Dari Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.655615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_monumen.md",
+      "title": "Sendok Raksasa Warisan Nenek Melawan Dinosaurus Kota",
+      "path": "gemini/benda/379 T-Rex/t-rex_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.655615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_museum.md",
+      "title": "Tulang Itu Pasti Bergerak Sendiri Tadi Malam",
+      "path": "gemini/benda/379 T-Rex/t-rex_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.655615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Reptil Raksasa Ramai Riuh Rendah",
+      "path": "gemini/benda/379 T-Rex/t-rex_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.656642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_nail_art.md",
+      "title": "Usaha Manikur dengan Klien Bermasalah",
+      "path": "gemini/benda/379 T-Rex/t-rex_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.657683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_nama_produk.md",
+      "title": "Usaha Mencari Jati Diri Hewan Peliharaan Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.658612+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_neanderthal.md",
+      "title": "Gigi Besar dan Otak Sedikit Lebih Besar",
+      "path": "gemini/benda/379 T-Rex/t-rex_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.658612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_nitrogen_cair.md",
+      "title": "Dinosaurus Sarapan Es Krim Nitrogen",
+      "path": "gemini/benda/379 T-Rex/t-rex_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.659648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_nonton_maraton_(binge_watching).md",
+      "title": "Kadal Raksasa Kecanduan Kisah Bangsawan",
+      "path": "gemini/benda/379 T-Rex/t-rex_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.659648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_oksigen.md",
+      "title": "Reptil Raksasa Yang Bikin Segar Napas",
+      "path": "gemini/benda/379 T-Rex/t-rex_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.660761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_oli_mesin.md",
+      "title": "Kadal Raksasa Penggemar Pelumas",
+      "path": "gemini/benda/379 T-Rex/t-rex_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.660761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_oven_(utk_makanan).md",
+      "title": "Dinosaurus Dapur Panas Membara",
+      "path": "gemini/benda/379 T-Rex/t-rex_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.661808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pabrik.md",
+      "title": "Gigi Raksasa Mengunyah Mesin",
+      "path": "gemini/benda/379 T-Rex/t-rex_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.661808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pameran_budaya.md",
+      "title": "Dinosaurus Itu Masalah Departemen Lain",
+      "path": "gemini/benda/379 T-Rex/t-rex_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.662834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_panci_presto.md",
+      "title": "Rahasia Daging Dino yang Empuk Sempurna",
+      "path": "gemini/benda/379 T-Rex/t-rex_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.662834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pandangan_alternatif.md",
+      "title": "Tyrannosaurus Rajut Keemasan",
+      "path": "gemini/benda/379 T-Rex/t-rex_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.663868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_panel_kontrol.md",
+      "title": "Instruksi Perawatan Reptil Skala Perkantoran",
+      "path": "gemini/benda/379 T-Rex/t-rex_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.663868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_papan_tulis.md",
+      "title": "Reptil Raksasa Dan Alat Tulis Kantor",
+      "path": "gemini/benda/379 T-Rex/t-rex_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.663868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_paradoks.md",
+      "title": "Kadaluarsa Zaman dan Kaki yang Terlalu Besar",
+      "path": "gemini/benda/379 T-Rex/t-rex_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.664894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_pasar_malam.md",
+      "title": "Insiden Kecap Manis dan Cakar Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.664894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pasar_ternak.md",
+      "title": "Tarif Terbaru Hewan Purbakala",
+      "path": "gemini/benda/379 T-Rex/t-rex_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.665920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pasir_hisap.md",
+      "title": "Kepunahan Yang Agak Lengket",
+      "path": "gemini/benda/379 T-Rex/t-rex_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.665920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Pemeliharaan Reptil Raksasa Berlangganan",
+      "path": "gemini/benda/379 T-Rex/t-rex_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.666947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pejabat_penting.md",
+      "title": "Agenda Rapat Bersama Reptil Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.666947+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_pelapisan_krom.md",
+      "title": "Logam Purba Di Halaman Belakang",
+      "path": "gemini/benda/379 T-Rex/t-rex_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.667980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pembajakan_(konteks_pertanian).md",
+      "title": "Reptil Raksasa Dan Masalah Agraria",
+      "path": "gemini/benda/379 T-Rex/t-rex_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.667980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pemotong_kuku.md",
+      "title": "Operasi Kuku Jempol Kadal Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.667980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_penanda_buku.md",
+      "title": "Pemetik Halaman Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.669006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_penghapus_karet.md",
+      "title": "Reptil Raksasa dan Masalah Karet di Kantor",
+      "path": "gemini/benda/379 T-Rex/t-rex_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.669006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_penjilidan.md",
+      "title": "Rekat Purba dan Rahasia Dinosaurusnya",
+      "path": "gemini/benda/379 T-Rex/t-rex_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.670033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_penumbuh_rambut.md",
+      "title": "Kepala Kadal Raksasa yang Kegundahan",
+      "path": "gemini/benda/379 T-Rex/t-rex_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.670033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_penyeberangan_jalan.md",
+      "title": "Kadal Raksasa Butuh Zebra Cross",
+      "path": "gemini/benda/379 T-Rex/t-rex_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.671059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_pepaya.md",
+      "title": "Reptil Raksasa Penggila Buah Oranye",
+      "path": "gemini/benda/379 T-Rex/t-rex_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.671059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_pergerakan_saham.md",
+      "title": "Hari Ketika Bursa Efek Menggigit Balik",
+      "path": "gemini/benda/379 T-Rex/t-rex_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.671059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_perhiasan_imitasi.md",
+      "title": "Kadal Raksasa Penggemar Bling-Bling Murah",
+      "path": "gemini/benda/379 T-Rex/t-rex_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.672093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_permainan_bekel.md",
+      "title": "Drama Jari Mungil Di Kejuaraan Bekel Antar Zaman",
+      "path": "gemini/benda/379 T-Rex/t-rex_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.672093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_permainan_roguelike.md",
+      "title": "Dinosaurus Di Ambang Pintu",
+      "path": "gemini/benda/379 T-Rex/t-rex_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.673120+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_permainan_tebak_kata.md",
+      "title": "Teka Teki Gigi Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.673120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_persediaan.md",
+      "title": "Formulir B-17 dan Masalah Skala Reptil",
+      "path": "gemini/benda/379 T-Rex/t-rex_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.674147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_piala_kemenangan.md",
+      "title": "Perihal Reptil Raksasa dan Unggas Pilihan",
+      "path": "gemini/benda/379 T-Rex/t-rex_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.674147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Ungu Ultra di Lantai Tujuh",
+      "path": "gemini/benda/379 T-Rex/t-rex_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.675173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pintu_keluar.md",
+      "title": "Reptil Raksasa Penghalang Rehat",
+      "path": "gemini/benda/379 T-Rex/t-rex_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.675173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_pipa_pvc.md",
+      "title": "Reptil Raksasa Pengganggu Rutinitas Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.675173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_pipa_rokok.md",
+      "title": "Tyrannosaurus Merokok Pipa Mungkin",
+      "path": "gemini/benda/379 T-Rex/t-rex_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.676258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_piramid.md",
+      "title": "Reptil Raksasa dan Batu Bertumpuk yang Agak Keliru",
+      "path": "gemini/benda/379 T-Rex/t-rex_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.676258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_plat_nomer_kendaraan.md",
+      "title": "Reptil Raksasa Registrasi Ruwet",
+      "path": "gemini/benda/379 T-Rex/t-rex_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.677285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_plot_twist.md",
+      "title": "Tulang Belulang dan Transaksi Terlarang",
+      "path": "gemini/benda/379 T-Rex/t-rex_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.677285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pohon_sakura.md",
+      "title": "Bunga Untuk Sang Kadal Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.678312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pojok_terpencil_kota.md",
+      "title": "Reptil Raksasa Resor Gagal",
+      "path": "gemini/benda/379 T-Rex/t-rex_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.678312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pompa_vakum.md",
+      "title": "Reptil Raksasa Penyuka Sedotan Debu",
+      "path": "gemini/benda/379 T-Rex/t-rex_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.679339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_popcorn.md",
+      "title": "Gigi Raksasa dan Ledakan Jagung",
+      "path": "gemini/benda/379 T-Rex/t-rex_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.679339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_powerbank.md",
+      "title": "Museum Malam Menuntut Daya Ekstra",
+      "path": "gemini/benda/379 T-Rex/t-rex_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.680373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_prasasti.md",
+      "title": "Risalah Remeh Temeh Reptil Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.680373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_printer_dot_matrix.md",
+      "title": "Makhluk Purba Versus Mesin Cetak Berisik",
+      "path": "gemini/benda/379 T-Rex/t-rex_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.681400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_proposal_bisnis.md",
+      "title": "Reptil Rapat Ruang Rapat",
+      "path": "gemini/benda/379 T-Rex/t-rex_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.681400+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_prosotan.md",
+      "title": "Prosedur Operasional Standar Reptilia Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.681400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_proyektor_presentasi.md",
+      "title": "Rapat Reptil Raksasa Rabu",
+      "path": "gemini/benda/379 T-Rex/t-rex_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.682426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_pusat_oleh-oleh_khas.md",
+      "title": "Reptil Raksasa Mengincar Keripik Pisang Diskon",
+      "path": "gemini/benda/379 T-Rex/t-rex_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.682426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_raja_midas.md",
+      "title": "Dinosaurus Emas dan Dilema Sarung Tangan",
+      "path": "gemini/benda/379 T-Rex/t-rex_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.683453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_rak_buku.md",
+      "title": "Ensiklopedia Kadaluwarsa dan Masalah Skala Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.683453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ramalan_bintang.md",
+      "title": "Nasib Kadal Raksasa Ditentukan Astrologi Amatir",
+      "path": "gemini/benda/379 T-Rex/t-rex_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.684473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_rautan_pensil.md",
+      "title": "Dilema Jari Kaki dan Alat Tulis Kantor",
+      "path": "gemini/benda/379 T-Rex/t-rex_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.684473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Dinosaurus Itu Pesan Teh Manis Hangat",
+      "path": "gemini/benda/379 T-Rex/t-rex_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.684473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_rice_cooker.md",
+      "title": "Catatan Memo Mengenai Insiden Reptil Dapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.685497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_roda_keberuntungan.md",
+      "title": "Dinosaurus Memutar Takdir Trotoar",
+      "path": "gemini/benda/379 T-Rex/t-rex_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.686524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_roller_coaster.md",
+      "title": "Sirkuit Kiamat Skala Kecil",
+      "path": "gemini/benda/379 T-Rex/t-rex_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.686524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_rolling_pin_kayu.md",
+      "title": "Kegemparan Adonan Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.686524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ruang_guru.md",
+      "title": "Kapur Tulis Dan Cakar Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.687551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ruang_istirahat.md",
+      "title": "Masalah Skala Kadal Senin Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.688338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_sabuk_pengaman.md",
+      "title": "Tyrannosaurus di Kursi Penumpang Sebelah",
+      "path": "gemini/benda/379 T-Rex/t-rex_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.688338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_sabun_cuci_tangan.md",
+      "title": "Dinosaurus Pun Perlu Antiseptik",
+      "path": "gemini/benda/379 T-Rex/t-rex_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.689340+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "t-rex_saluran_got.md",
+      "title": "Masalah Prasejarah di Saluran Tujuh",
+      "path": "gemini/benda/379 T-Rex/t-rex_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.689340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_saos_tomat.md",
+      "title": "Resep Rahasia Dari Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.689340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_saripati.md",
+      "title": "Santapan Raja Kadal Raksasa",
+      "path": "gemini/benda/379 T-Rex/t-rex_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.690654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_scrabble.md",
+      "title": "Duel Huruf Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.690654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Tiket Terusan Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.691657+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_sebatang_bambu.md",
+      "title": "Dinosaurus Itu Mungkin Hanya Butuh Cemilan",
+      "path": "gemini/benda/379 T-Rex/t-rex_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.691657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_sekolah_hewan_peliharaan.md",
+      "title": "Hari Pertama Rexy di Lembaga Tertib",
+      "path": "gemini/benda/379 T-Rex/t-rex_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.692781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_seledri.md",
+      "title": "Masalah Serat Kasar dan Gigi Besar",
+      "path": "gemini/benda/379 T-Rex/t-rex_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.692781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_semprotan_serangga.md",
+      "title": "Catatan Kaki Tentang Kadal Raksasa dan Pengusir Nyamuk",
+      "path": "gemini/benda/379 T-Rex/t-rex_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.694063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Reptil Raksasa Merusak Pemandangan Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.694063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_serat_optik.md",
+      "title": "Masalah Konektivitas Skala Reptilia",
+      "path": "gemini/benda/379 T-Rex/t-rex_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.694063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_serbet_meja.md",
+      "title": "Masalah Dinosaurus Sebelum Kopi Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.695532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_seruling.md",
+      "title": "Simfoni Perut Kosong Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.695532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_servis_online_berbayar.md",
+      "title": "Dinosaurus Butuh Koneksi Internet Stabil",
+      "path": "gemini/benda/379 T-Rex/t-rex_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.695532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Pelepasan Keramik",
+      "path": "gemini/benda/379 T-Rex/t-rex_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.696825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_sinar_matahari.md",
+      "title": "Kadal Raksasa Berjemur Di Alun Alun",
+      "path": "gemini/benda/379 T-Rex/t-rex_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.696825+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_sisa_makanan.md",
+      "title": "Dinosaurus Itu Hanya Ingin Sisa Semalam",
+      "path": "gemini/benda/379 T-Rex/t-rex_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.696825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_sistem_gacha.md",
+      "title": "Kiamat Mikrotransaksi Purba",
+      "path": "gemini/benda/379 T-Rex/t-rex_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.698159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_sistem_penanggalan.md",
+      "title": "Reptil Raksasa Rabu Kliwon",
+      "path": "gemini/benda/379 T-Rex/t-rex_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.698665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_slow_cooking.md",
+      "title": "Saga Barbekyu Kolosal Pak Barry",
+      "path": "gemini/benda/379 T-Rex/t-rex_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.699195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_sol_sepatu.md",
+      "title": "Reptil Raksasa dan Dilema Alas Kaki",
+      "path": "gemini/benda/379 T-Rex/t-rex_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.699195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_sop_ayam.md",
+      "title": "Ketika Reptil Raksasa Ngidam Kaldu Unggas",
+      "path": "gemini/benda/379 T-Rex/t-rex_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.699195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_sop_buntut.md",
+      "title": "Ketika Kadal Raksasa Mengidam Kaldu",
+      "path": "gemini/benda/379 T-Rex/t-rex_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.700638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_spesimen_yang_diawetkan.md",
+      "title": "Dinosaurus Itu Menginginkan Acar Kubis",
+      "path": "gemini/benda/379 T-Rex/t-rex_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.700638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_spons_cuci_piring.md",
+      "title": "Dinosaurus Dapur dan Drama Deterjen",
+      "path": "gemini/benda/379 T-Rex/t-rex_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.700638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Indikator Energi Reptil Raksasa Rewel",
+      "path": "gemini/benda/379 T-Rex/t-rex_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.702043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Reptil Korporat dan Misteri Penjepret Kertas",
+      "path": "gemini/benda/379 T-Rex/t-rex_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.702043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_stasiun_kereta_api.md",
+      "title": "Perihal Dinosaurus dan Jadwal yang Terlewat",
+      "path": "gemini/benda/379 T-Rex/t-rex_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.702962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_stempel.md",
+      "title": "Cap Basah Zaman Kapur",
+      "path": "gemini/benda/379 T-Rex/t-rex_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.702962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_stiker_di_medsos.md",
+      "title": "Raptor di Ruang Obrolan",
+      "path": "gemini/benda/379 T-Rex/t-rex_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.703911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_stop_kontak_listrik.md",
+      "title": "Reptil Listrik Pengganggu Kopi Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.704426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_suara_pengumuman.md",
+      "title": "Pemberitahuan Rutin Dengan Sedikit Gigitan",
+      "path": "gemini/benda/379 T-Rex/t-rex_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.704426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_superfood.md",
+      "title": "Kadal Raksasa Lapar Chia Seed",
+      "path": "gemini/benda/379 T-Rex/t-rex_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.704426+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_surat_jalan_logistik.md",
+      "title": "Hari Selasa Biasa Dengan Sedikit Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.705914+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "t-rex_sushi_sashimi.md",
+      "title": "Santapan Zaman Kapur Ala Jepang",
+      "path": "gemini/benda/379 T-Rex/t-rex_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.705914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_taksi.md",
+      "title": "Penumpang Malam Bersisik dan Berfedora",
+      "path": "gemini/benda/379 T-Rex/t-rex_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.707271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_tali_jemuran.md",
+      "title": "Ketika Jemuran Menggugat Evolusi",
+      "path": "gemini/benda/379 T-Rex/t-rex_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.707271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_tali_rafia.md",
+      "title": "Tetanggaku Seekor Tiranosaurus Pengrajin",
+      "path": "gemini/benda/379 T-Rex/t-rex_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.708436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_tali_tambang.md",
+      "title": "Kronik Kadal Kolosal dan Kekusutan Kabel Kapuk",
+      "path": "gemini/benda/379 T-Rex/t-rex_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.708436+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_tali_untuk_loncat_tali.md",
+      "title": "Makhluk Purba Penggila Kardio",
+      "path": "gemini/benda/379 T-Rex/t-rex_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.708436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_taman_bermain.md",
+      "title": "Pertemuan Puncak Di Ayunan Rantai",
+      "path": "gemini/benda/379 T-Rex/t-rex_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.709436+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_taman_kota.md",
+      "title": "Masalah Skala di Area Publik",
+      "path": "gemini/benda/379 T-Rex/t-rex_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.709436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_taman_safari.md",
+      "title": "Petunjuk Mengoperasikan Dinosaurus Mekanik yang Sedang Patah Hati",
+      "path": "gemini/benda/379 T-Rex/t-rex_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.710750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_tanduk_rusa.md",
+      "title": "Kepusingan Prasejarah di Lower Piddleton",
+      "path": "gemini/benda/379 T-Rex/t-rex_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.710750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_tanggal_merah_di_kalender.md",
+      "title": "Reptil Merah Kalender Lembur",
+      "path": "gemini/benda/379 T-Rex/t-rex_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.710750+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_teknik_sampling.md",
+      "title": "Reptil Raksasa Pencinta Ritme Rendah",
+      "path": "gemini/benda/379 T-Rex/t-rex_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.712095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_teko_minuman.md",
+      "title": "Kadal Besar dan Masalah Porselen",
+      "path": "gemini/benda/379 T-Rex/t-rex_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.712095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_telenan_(alas_memotong).md",
+      "title": "Tentang Dinosaurus Lapar dan Alat Pemotong Sayuran",
+      "path": "gemini/benda/379 T-Rex/t-rex_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.713098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_telepon_umum_jadul.md",
+      "title": "Sambungan Langsung Prasejarah",
+      "path": "gemini/benda/379 T-Rex/t-rex_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.713098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_teleskop.md",
+      "title": "Observasi Optik Zaman Mesozoikum",
+      "path": "gemini/benda/379 T-Rex/t-rex_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.713098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_telur_(hasil_unggas_piaraan).md",
+      "title": "Peliharaan Prasejarah Penggila Omelet",
+      "path": "gemini/benda/379 T-Rex/t-rex_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:27.714454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_tepung_terigu.md",
+      "title": "Operasi Penggilingan Purba",
+      "path": "gemini/benda/379 T-Rex/t-rex_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.714454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_termometer.md",
+      "title": "Kadal Raksasa Peminat Suhu Stabil",
+      "path": "gemini/benda/379 T-Rex/t-rex_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.714454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_termos.md",
+      "title": "Kiamat Teh Seduh Selasa Pagi",
+      "path": "gemini/benda/379 T-Rex/t-rex_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.715824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_terumbu_karang.md",
+      "title": "Manual Mengelola Dinosaurus di Pantai Anda",
+      "path": "gemini/benda/379 T-Rex/t-rex_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.715824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_tikar_anyaman.md",
+      "title": "Binatang Peliharaan Prasejarah di Perumahan Bersubsidi",
+      "path": "gemini/benda/379 T-Rex/t-rex_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.715824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_tiket_konser.md",
+      "title": "Konser Zaman Batu Di Era Digital",
+      "path": "gemini/benda/379 T-Rex/t-rex_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.716827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_timbangan_badan.md",
+      "title": "Dilema Bobot Dinosaurus Kota Grimsburg",
+      "path": "gemini/benda/379 T-Rex/t-rex_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.716827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_tirai_jendela.md",
+      "title": "Reptil Raksasa Residen Rajawali",
+      "path": "gemini/benda/379 T-Rex/t-rex_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.718120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_tisu_toilet.md",
+      "title": "Tyrannosaurus Rex Tidak Pernah Menggunakan Tiga Lapis",
+      "path": "gemini/benda/379 T-Rex/t-rex_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.718120+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "t-rex_topi_timah.md",
+      "title": "Tyrannosaurus Dengan Pelindung Kepala Aneh",
+      "path": "gemini/benda/379 T-Rex/t-rex_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.718120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_tornado.md",
+      "title": "Hari yang Sedikit Berangin Dengan Sedikit Dinosaurus",
+      "path": "gemini/benda/379 T-Rex/t-rex_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.719406+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "t-rex_travel_murah.md",
+      "title": "Paket Wisata Purba Harga Bersahabat",
+      "path": "gemini/benda/379 T-Rex/t-rex_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.719406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_tutup_botol.md",
+      "title": "Problematika Plastik Prasejarah Pinggir Jalan",
+      "path": "gemini/benda/379 T-Rex/t-rex_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.720408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_uang_mainan.md",
+      "title": "Catatan Sang Kolektor Kertas Karnaval",
+      "path": "gemini/benda/379 T-Rex/t-rex_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.720408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ubin_lantai.md",
+      "title": "Hari Buruk Sepetak Keramik",
+      "path": "gemini/benda/379 T-Rex/t-rex_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.721480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_ulat_bulu.md",
+      "title": "Operasi Penggusuran Gigi Gergaji",
+      "path": "gemini/benda/379 T-Rex/t-rex_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.721480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "t-rex_video_VHS.md",
+      "title": "Reptil Renta Rekaman Rusak",
+      "path": "gemini/benda/379 T-Rex/t-rex_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.722483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_voucher_belanja.md",
+      "title": "Reptil Raksasa Itu Hanya Mau Diskon",
+      "path": "gemini/benda/379 T-Rex/t-rex_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.722483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_wahana_rumah_hantu.md",
+      "title": "Dinosaurus Itu Rupanya Cuma Mau Selfie",
+      "path": "gemini/benda/379 T-Rex/t-rex_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.723555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_wajan_penggorengan.md",
+      "title": "Spesies Baru Penggorengan Datar",
+      "path": "gemini/benda/379 T-Rex/t-rex_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.723555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_waterpark.md",
+      "title": "Reptil Raksasa Merusak Ritual Bilas Sore",
+      "path": "gemini/benda/379 T-Rex/t-rex_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.724557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_writer_s_block.md",
+      "title": "Ketika Reptil Raksasa Merusak Ritme Menulis",
+      "path": "gemini/benda/379 T-Rex/t-rex_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.724557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "t-rex_zat_besi.md",
+      "title": "Tyrannosaurus Pencinta Karat",
+      "path": "gemini/benda/379 T-Rex/t-rex_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:27.724557+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 409,
+  "readingTimeMinutes": 2067,
+  "totalFileCount": 409,
+  "totalReadingTimeMinutes": 2067,
+  "lastUpdated": "2025-05-09T03:38:10.434675+00:00"
+}

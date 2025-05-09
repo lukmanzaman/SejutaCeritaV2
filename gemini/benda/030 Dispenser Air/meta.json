@@ -1,0 +1,2966 @@
+{
+  "name": "030 Dispenser Air",
+  "path": "gemini/benda/030 Dispenser Air",
+  "files": [
+    {
+      "name": "dispenser_CSS_di_html.md",
+      "title": "Penyesuaian Aliran Air Antarmuka Aqua",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.176198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_DLC_(Downloadable_Content).md",
+      "title": "Mesin Minum Ini Memerlukan Pembelian Tambahan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.176198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_GPU_terbaru.md",
+      "title": "Keajaiban Termodinamika di Lorong Dapur",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.177289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_Highlighter_warna-warni.md",
+      "title": "Protokol Pendingin Prisma",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.178696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_Mesin_Babbage.md",
+      "title": "Cairan Dingin Dan Logika Berderit",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.178696+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_TV_hitam_putih.md",
+      "title": "Mesin Pendingin Air dan Kotak Gambar Monokrom",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.179701+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_abakus_sempoa.md",
+      "title": "Mesin Air Ajaib dan Kalkulator Kayu Kuno",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.179701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_acara_17_agustusan.md",
+      "title": "Hidrasi Patriotik Mesin Aneh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.179701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_acara_tv_jadul.md",
+      "title": "Simfoni Galon dan Spektrum Siaran Silam",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.181065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_adonan_semen.md",
+      "title": "Hidrasi Beton di Lorong Tujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.181065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_agenda_kerja.md",
+      "title": "Cairan Pendingin Birokrasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.181065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_air_kelapa.md",
+      "title": "Keajaiban Tropis di Ujung Koridor Departemen Klaim",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.182068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_air_putih.md",
+      "title": "Kronik Hidrasi Korporat Tingkat Lanjut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.182068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_alat_dapur.md",
+      "title": "Ode Untuk Sebuah Nozel Plastik",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.183354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_alat_medis.md",
+      "title": "Hidrasi Holistik Harian Hasil Hipotesis",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.183354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_alat_olahraga.md",
+      "title": "Rutinitas Hidrasi Radikal Pak Broto",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.183354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_alat_pel.md",
+      "title": "Misteri Tetesan Terakhir dan Pel yang Terlalu Antusias",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.184602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_alat_pembuka_botol.md",
+      "title": "Hidrasi Tingkat Lanjut atau Sekadar Haus",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.184602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_alat_pembuka_kaleng.md",
+      "title": "Manual Nebula dan Misteri Pembuka Logam",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.185825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_alat_peraga.md",
+      "title": "Hidrasi Hidrologis Hipotesis Herman",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.185825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_alat_rumah_tangga.md",
+      "title": "Mesin Air Minus Akal",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.187066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_alat_sekolah.md",
+      "title": "Prosedur Pendinginan Cairan Standar",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.187066+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_amuba.md",
+      "title": "Hidrasi Protozoa dan Problematika Perkantoran",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.188069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_anak_magang.md",
+      "title": "Dilema Akuatik Sang Pemula Perkantoran",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.188428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_angka_sial.md",
+      "title": "Balada Galon Berhantu Nomor Tiga Belas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.188428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_animatronik.md",
+      "title": "Air Mineral Atau Robot Berontak",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.188428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_antrian_panjang.md",
+      "title": "Mesin Peningkat Harga Diri Kolektif",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.189430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_api_unggun.md",
+      "title": "Perangkat Pendingin Air Minum dan Seni Pembakaran Kayu Terorganisir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.189430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_apokalips_zombie.md",
+      "title": "Mesin Air Minum Penyelamat Peradaban",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.190665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_aromaterapi.md",
+      "title": "Mesin Air Minum Penebar Aroma Kebingungan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.190665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_asap_tebal.md",
+      "title": "Misteri Cairan Padat Udara di Pojok Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.190665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_aspirin.md",
+      "title": "Air Bening Sakit Meradang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.192058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_atap_genteng.md",
+      "title": "Mesin Air Minum Pembawa Risalah Atap",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.192790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_babi_hutan.md",
+      "title": "Air Mineral Dan Amuk Binatang Berbulu Kaku",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.192790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_baca_pidato.md",
+      "title": "Krisis Hidrasi Podium Kehormatan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.193792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bahasa_hewan.md",
+      "title": "Tombol Biru Untuk Bicara Dengan Cicak",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.193792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_bahasa_non-verbal.md",
+      "title": "Hidrasi Hening Di Lantai Tujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.193792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_baju_selam.md",
+      "title": "Manual Perawatan Akuatik Pribadi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.195214+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_baking_soda.md",
+      "title": "Mesin Air Ajaib dan Konspirasi Soda Kue",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.195214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_balai_kota.md",
+      "title": "Anomali Akuatik Aula Administrasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.196454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_balapan_karung.md",
+      "title": "Hidrasi adalah Kunci Kemenangan Karung",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.196454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_balon_udara_mainan.md",
+      "title": "Elegi Untuk Secangkir Air Suam Kuku",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.197456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_banana_split.md",
+      "title": "Mesin Air Minum Pencipta Dessert Dadakan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.197456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bandara.md",
+      "title": "Prosedur Standar Pengambilan Air Minum",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.198265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_bangku_sekolah.md",
+      "title": "Mesin Air Ajaib dan Kursi Kayu Keramat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.198265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bantal_leher.md",
+      "title": "Kehausan Aneh di Bilik 7G",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.199268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_barang_KW_imitasi.md",
+      "title": "Air Kehidupan Versi Ekonomi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.199268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_barang_dari_kayu.md",
+      "title": "Monumen Mahoni Penawar Dahaga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.200546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_batu_karang.md",
+      "title": "Keajaiban Karang Korporat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.200546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_batu_permata.md",
+      "title": "Keramat Air Dingin Pak Broto",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.201609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_batu_sungai.md",
+      "title": "Elegi Galon Berbisik dan Batu Pembisik",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.201609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_bayam.md",
+      "title": "Hidrasi Hijau Tak Terduga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.202480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_belajar_sistem_flashcard.md",
+      "title": "Perkara Air Dingin dan Kartu Kertas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.202480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bengkel_servis_perbaikan.md",
+      "title": "Menara Air Pribadi yang Memberontak",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.203481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_benih.md",
+      "title": "Kiamat Kecil Di Pojok Pantry",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_benih.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.203481+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_bilangan_tak_berhingga.md",
+      "title": "Mesin Air Minum Yang Agak Terlalu Bersemangat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.203481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_bintang_laut.md",
+      "title": "Saga Air Asin Kantor Pusat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.204800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bis_kota.md",
+      "title": "Hidrasi Tingkat Lanjut Di Atas Roda Empat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.204800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_blender_dapur.md",
+      "title": "Hidrasi Histeris dan Jus Jahanam",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.204800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bola_kristal.md",
+      "title": "Ramalan Galon Terakhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.205802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bonsai.md",
+      "title": "Misteri Miniatur dan Mesin Pendingin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.205802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bor_tanah.md",
+      "title": "Hidrasi Hidrotermal dan Hobi Horizontal Pak Bronto",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.207127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_botol_susu_bayi.md",
+      "title": "Prosedur Hidrasi Perangkat Laktasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.207728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_brownies_coklat.md",
+      "title": "Galon Cokelat Penghilang Dahaga Akal Sehat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.207728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_buah_apukat.md",
+      "title": "Revolusi Hidrasi Alpukat Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.208803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_bubur_(konteks__makanan).md",
+      "title": "Malapetaka Pagi di Dispenser 7X",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.208803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_buket_bunga.md",
+      "title": "Cairan Vitalitas dan Kelopak Pemberontak",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.209805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_buku_bergambar.md",
+      "title": "Dilema Hidrasi Korporat dan Pengaruh Ilustrasi Ceria",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.210433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_buku_pelajaran_bahasa_inggris.md",
+      "title": "Hidrasi Linguistik Berujung Kekakuan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.210433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_buku_tahunan.md",
+      "title": "Ode untuk Galon yang Merana",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.211435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_buku_teka-teki_silang.md",
+      "title": "Perang Dingin di Pantry",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.211435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_buku_tulis.md",
+      "title": "Hidrasi Harian dan Konspirasi Kertas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.212262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bumper_cars.md",
+      "title": "Mesin Minum Penyebab Senggolan Massal",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.212262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bunga_bangkai.md",
+      "title": "Tetangga Tanaman Dan Teka Teki Galon",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.213264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_bunga_matahari.md",
+      "title": "Hidrasi Tropis dan Dilema Pekarangan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.213264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_burung_dodo.md",
+      "title": "Air Keran Atau Burung Tak Terbang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.213264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_cacing_tanah.md",
+      "title": "Hidrasi Subterania Korporat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.214530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_cahaya_bulan.md",
+      "title": "Mesin Air Minum Pemalu dan Fase Bulan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.214530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_capybara.md",
+      "title": "Hidrasi Holistik atau Halusinasi Kolektif",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.215561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_cara_baru_pengawetan_makanan.md",
+      "title": "Mesin Penjaga Kesegaran Bakso Abadi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.215561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_cat_air.md",
+      "title": "Spektrum Cair di Sudut Ruangan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.215561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_cawan_mangkok.md",
+      "title": "Dispenser Pembawa Takdir dan Mangkok yang Mencurigakan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.216777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_celengan.md",
+      "title": "Moneterisasi Dahaga dan Tabungan yang Merembes",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.216777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_centaur.md",
+      "title": "Air Minum Empat Kaki Rasa Bimbang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.217777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_cerita_versi_revisionis.md",
+      "title": "Babad Air Kemasan Yang Terlupakan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.217777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_cheat_game.md",
+      "title": "Hidrasi Heksadesimal Harian",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.219032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_cosplay.md",
+      "title": "Regulasi Kostum Pendingin Air",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.219032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_cryptozoology.md",
+      "title": "Galon Galau Di Lantai Empat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.219886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_cumi-cumi.md",
+      "title": "Anomali Cairan Kantor Tengah Malam",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.219886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_dadu.md",
+      "title": "Kantor Lotere Air Mineral",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.220888+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "dispenser_daerah_kutub.md",
+      "title": "Suhu Normal di Tengah Absurditas Beku",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.220888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Air Mineral Dengan Catatan Kaki",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.220888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Hidrasi Histeris Herman",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.222195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_dasar_palung_mariana.md",
+      "title": "Mesin Air Dingin Di Bawah Tekanan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.222195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_daun_kering.md",
+      "title": "Hidrasi Serasah Perkantoran",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.222195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_debu.md",
+      "title": "Pertarungan Abadi Melawan Partikel Tak Diundang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_debu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.223849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_deja_vu.md",
+      "title": "Hidrasi Paralel Hari Kemarin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.223849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_diet_keto.md",
+      "title": "Mesin Penentang Lemak Perut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.224851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_diet_paleo.md",
+      "title": "Air Purba Dari Mesin Ajaib",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.225939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_dodecahedron.md",
+      "title": "Benda Bersegi Dua Belas Itu Menghantui Galon Saya",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.226504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_dramatic_entrance.md",
+      "title": "Air Dingin Drama Panas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.226504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_dramatic_exit.md",
+      "title": "Air Keramat Dan Pintu Keluar Darurat Jiwa",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.227572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_dungeon_gelap.md",
+      "title": "Jalur Lembap Menuju Entah Kemana",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.227572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_durian.md",
+      "title": "Mesin Air Minum Itu Mengincar Saya",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_durian.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.228604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Air Minum Sumber Segala Keanehan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.228604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_efek_placebo.md",
+      "title": "Mesin Perasaan Cair Pak Piffle",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.228604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ekspresi_wajah.md",
+      "title": "Hidrasi Berdasarkan Raut Muka",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.229630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_emas_sepuhan.md",
+      "title": "Fenomena Pendingin Air Berkilauan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.229630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_emoji_dan_atau_emoticon.md",
+      "title": "Tirani Mesin Minuman Emosional",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.230655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_ending_alternatif.md",
+      "title": "Mesin Air Minum Penentu Nasib",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.230655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_es_campur.md",
+      "title": "Mesin Pendingin Jiwa yang Terlalu Manis",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.231679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_flash_disk.md",
+      "title": "Hari Terakhir Air Hangat Kuku",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.232342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_food_court.md",
+      "title": "Air Dingin Tanpa Es Batu Itu Konspirasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.232342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_foto_orang_penting_di_dinding.md",
+      "title": "Hidrasi dan Intrik Birokrasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.233344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_fotokopi.md",
+      "title": "Air Mengalir Kertas Menyalin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.233344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_gado-gado.md",
+      "title": "Mesin Pencampur Sayur Kacang Berfilosofi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.234260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_game_RPG.md",
+      "title": "Mesin Air Minum Level Satu",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.234260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_game_bajakan.md",
+      "title": "Anomali Air Galon dan Perang Bintang Versi Hemat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.235261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_game_open_world.md",
+      "title": "Hidrasi Tingkat Lanjut Atau Sekadar Kekacauan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.235261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_gantungan_baju.md",
+      "title": "Protokol Pendinginan Air dan Penyangga Pakaian",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.235261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_garansi.md",
+      "title": "Mesin Hidrasi Menantang Kewarasan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.236517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_gaya_dramatis.md",
+      "title": "Balada Air Galon Terakhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.236517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_gayung_air.md",
+      "title": "Hidrasi Birokrasi Membingungkan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.236517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_genangan.md",
+      "title": "Bencana Hidrasi di Lantai Empat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.237520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_gergaji.md",
+      "title": "Hidrasi yang Membingungkan di Lantai Tujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.237520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_gorong-gorong_kota.md",
+      "title": "Air Jernih Logika Keruh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.238825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_grafika_komputer.md",
+      "title": "Perihal Hidrasi dan Resolusi Rendah",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.239437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_gramafon.md",
+      "title": "Konduktor Hidrasi Bermelodi Aneh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.239437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_green_energy.md",
+      "title": "Air Jernih Tenaga Cicit Roda Berputar",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.240537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_gulai_kambing.md",
+      "title": "Ketika Air Minum Beraroma Meresahkan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.240537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_gurita.md",
+      "title": "Hidrasi Tentakuler Divisi Pembukuan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.241576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_hadiah_promo.md",
+      "title": "Hidrasi atau Halusinasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.241576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_halloween.md",
+      "title": "Hidrasi Horor Birokrasi Higienis",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.242597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_handuk_mandi.md",
+      "title": "Ketika Galon Berbisik Ungu dan Serat Kain Mencuri Ingatan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.242597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_hiasan_dinding.md",
+      "title": "Anomali Akuatik Akibat Apresiasi Abstrak",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.242597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_hidroponik.md",
+      "title": "Kelembaban Eksotis di Lantai Tujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.243622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_higienitas.md",
+      "title": "Mesin Penjamin Hidrasi Murni Nan Ajaib",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.243622+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_hitungan_1+1=2.md",
+      "title": "Mesin Air Minum Dan Kepastian Aritmetika Dasar",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.244646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_hompimpa.md",
+      "title": "Ritual Ganjil Galon Terakhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.244646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_idle_game.md",
+      "title": "Keran Digital Penguras Waktu",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.245676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_igloo.md",
+      "title": "Hidrasi Hipo-Termal di Kubah Beku",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.245676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ikan_bandeng.md",
+      "title": "Keajaiban Akuatik Otomatis Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.246701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ikan_kepala.md",
+      "title": "Mesin Minum Penyaji Kejutan Bersisik",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.247115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ilalang_(alang-alang).md",
+      "title": "Rumput Penyegar Dahaga Korporat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.247115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_info_genetik_DNA.md",
+      "title": "Gelas Berikutnya Mengandung Leluhurmu",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.248117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_interpretive_dance.md",
+      "title": "Ritual Pelepasan Dahaga Korporat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.248117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Debit Tak Terduga Sumber Air Kehidupan Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.249117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_irigasi.md",
+      "title": "Proyek Hidrasi Presisi Paling Ambisius di Pinggiran Kota",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.249698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jadwal_mendadak.md",
+      "title": "Dekret Darurat Pendingin Air Koridor Tujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.249698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jagung.md",
+      "title": "Anomali Cairan Bertongkol",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.250700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jahe.md",
+      "title": "Riwayat Singkat Mesin Penyaji Hidrasi Otonom Rasa Rempah",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.250700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jajanan_pasar.md",
+      "title": "Tirani Air Mineral dan Kudapan Lokal",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.251603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jaket_hujan.md",
+      "title": "Hidrasi Hakiki dan Proteksi Cuaca Tak Terduga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.251603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jam_pasir.md",
+      "title": "Mesin Air Pencipta Kegelisahan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.252605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_jam_saku.md",
+      "title": "Satu Galon Menuju Ketepatan Absolut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.252605+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_jamu_tradisional.md",
+      "title": "Mesin Keajaiban Herbal Otomatis",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.252605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jamur.md",
+      "title": "Hidrasi Higienis Hipotetis",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.253875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jaring_nelayan.md",
+      "title": "Misteri Air Galon dan Rajutan Lautan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.253875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jaringan_server.md",
+      "title": "Konspirasi Galon dan Kabel Kusut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.253875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_jebakan_perangkap.md",
+      "title": "Konspirasi Keran Dingin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.255553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jembatan_gantung.md",
+      "title": "Hidrasi Vertikal di Tepian Hampa",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.255553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jepit_rambut.md",
+      "title": "Hidrasi dan Hiasan Kepala yang Meresahkan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.256555+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_jepitan_baju.md",
+      "title": "Mesin Penyejuk Jiwa dan Penjepit Perasaan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.256555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jimat_keberuntungan.md",
+      "title": "Benda Pendingin Air dan Jimat Pembawa Rezeki",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.257613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_jump_scare.md",
+      "title": "Mesin Air Minum Pembawa Malapetaka Ringan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.257613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kaca_pembesar.md",
+      "title": "Teka Teki Tetesan Terakhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.258626+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "dispenser_kafein.md",
+      "title": "Hidrasi Hiperaktif Hari Senin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.258626+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kain_lap.md",
+      "title": "Air Dingin dan Ambisi Lap Kotor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.260206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kain_sutra.md",
+      "title": "Bencana Hidrasi Sutra Cair",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.260206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kalender_meja.md",
+      "title": "Insiden Hari Rabu yang Tak Terduga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.261207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kalkun.md",
+      "title": "Hidrasi Unggas dan Dilema Perkantoran",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.261207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kamera_polaroid.md",
+      "title": "Hidrasi Instan Dengan Efek Samping Visual",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.262423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kaos_sablon.md",
+      "title": "Saga Air Mineral Tanpa Akhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.263427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kapak_batu.md",
+      "title": "Air Batu Zaman Modern",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.263427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kapur_barus_(camphor).md",
+      "title": "Hidrasi Aroma Kamper Departemen Aroma",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.264563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_karaoke.md",
+      "title": "Nada Dingin di Tengah Keriangan Sumbang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.264563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_karat_logam.md",
+      "title": "Saga Oksidasi Pantry dan Air Mineral yang Meragukan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.265690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_karet_gelang.md",
+      "title": "Air Mengalir Karet Mengikat Takdir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.265690+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dispenser_karnaval.md",
+      "title": "Hidrasi dan Halusinasi Pasar Malam",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.266689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kartu_koleksi.md",
+      "title": "Mesin Minum Penyimpan Rahasia Kartu",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.267787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_kartu_kredit.md",
+      "title": "Air Tenang Menghanyutkan Limit",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.267787+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dispenser_kartu_remi.md",
+      "title": "Konspirasi Air Dingin dan Hilangnya Sang Ratu Hati",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.268790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_karung_goni.md",
+      "title": "Anomali Akuatik dan Tekstil Agrikultur",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.268790+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dispenser_kata-kata_motivasi.md",
+      "title": "Mesin Air Pemompa Semangat Atau Sekadar Sakit Kepala",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.268790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_kayu_bakar.md",
+      "title": "Anomali Akuatik dan Api Penyucian Pekarangan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.270192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_keamanan_siber.md",
+      "title": "Hidrasi atau Diretas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.270192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_kebun_buah.md",
+      "title": "Kudeta Air Mineral di Surga Tropis",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.271213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kecap_manis.md",
+      "title": "Mesin Ajaib Penguras Tabungan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.271213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kecepatan_download.md",
+      "title": "Mesin Penukar Air dan Misteri Paket Data",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.272312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_kedelai.md",
+      "title": "Hidrasi Alternatif dan Konspirasi Leguminosa",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.272312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kembang_api.md",
+      "title": "Monumen Hidrasi Yang Agak Terlalu Meriah",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.273314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kemenyan.md",
+      "title": "Misteri Aroma Tirta Amerta",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.273829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kenaikan_gaji.md",
+      "title": "Perjuangan Membekukan Anggaran Pribadi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.273829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kenaikan_pangkat.md",
+      "title": "Mesin Penentu Nasib Pegawai Negeri",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.274832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kepunahan_dinosaurus.md",
+      "title": "Reptil Raksasa dan Krisis Air Kemasan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.274832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_keramba_ikan.md",
+      "title": "Kronik Cairan Kantor Perikanan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.274832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_keramik_antik.md",
+      "title": "Geger Guci dan Galon",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.276137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_keran_air.md",
+      "title": "Hidrasi Histeris di Lantai Tujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.276137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_kerang_mutiara.md",
+      "title": "Hidrasi Hakiki dari Dasar Laut Prasejarah",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.276137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_kerja_part_time.md",
+      "title": "Teko Air Minum Yang Sedikit Terlalu Bersemangat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.277480+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kertas_kado.md",
+      "title": "Proklamasi Cairan di Departemen Pembungkus Fakta",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.277480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kertas_karbon.md",
+      "title": "Perang Dingin Galon dan Misteri Noda Biru",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.278483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_keyboard_komputer.md",
+      "title": "Mesin Pengeluh Otomatis",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.278483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kincir_angin.md",
+      "title": "Babad Air Beku dan Bilah Berputar",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.279295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_kloning_makhluk.md",
+      "title": "Hidrasi Hewani Tak Terduga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.279295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_klub_debat.md",
+      "title": "Pertarungan Sengit Demi Tetesan Terakhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.280297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kolam_hias.md",
+      "title": "Kolam Kosmik Kopi Pagi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.280297+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dispenser_kolong_tempat_tidur.md",
+      "title": "Mesin Air Misterius dan Misteri Alas Kasur",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.280297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_komik_jepang_(manga).md",
+      "title": "Galon Pemberi Wahyu",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.281615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kompor.md",
+      "title": "Air Panas dan Api Abadi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.281615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_koper.md",
+      "title": "Air Dingin dan Keruwetan Bagasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_koper.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.282617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_kotak_kardus.md",
+      "title": "Air Mineral Rasa Ambisi yang Kandas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.283057+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dispenser_kotak_pensil.md",
+      "title": "Hari Ketika Air Keran Terasa Seperti Ambisi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.283057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kristal_salju.md",
+      "title": "Kasus Pendingin Air Yang Terlalu Bersemangat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.284059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kubus_rubik.md",
+      "title": "Logika Cair dan Prisma Berwarna",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.284059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kuda_nil.md",
+      "title": "Hidrasi Hewani Tingkat Lanjut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.284059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kue_macaron.md",
+      "title": "Air Mineral Rasa Penyesalan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.285437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_kue_mochi.md",
+      "title": "Hidrasi Holistik dan Histeria Kenyal",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.285437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kunci_inggris.md",
+      "title": "Hidrasi Birokratis Tujuh Kunci",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.286439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kupon_diskon.md",
+      "title": "Air Gratis yang Rumit",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.286439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kupu-kupu.md",
+      "title": "Mesin Pendingin Air Berperilaku Aneh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.287450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_kursi_goyang.md",
+      "title": "Misteri Cairan Pendingin Jiwa dan Kursi Goyang Pembawa Ilham",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.288457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_label_harga.md",
+      "title": "Konspirasi Gelembung Udara Terakhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.288457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_labirin.md",
+      "title": "Mesin Air Dingin Penentu Takdir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.289465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_lada_hitam.md",
+      "title": "Mesin Ajaib Penghasil Kehausan dan Bersin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.290472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_lagu_anak-anak.md",
+      "title": "Simfoni Tetes Terakhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.290472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_lagu_jadul.md",
+      "title": "Mesin Air Minum Bernada Minor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.291487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_lagu_pengantar_tidur.md",
+      "title": "Melodi Mesin Minum Tengah Malam",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.291487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_lampion.md",
+      "title": "Hidrasi Moralitas Berkedip",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.292499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_lampu_petromax.md",
+      "title": "Pertarungan Sunyi di Sudut Dapur",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.292499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_lampu_sorot.md",
+      "title": "Hidrasi Intensitas Tinggi di Sektor Tujuh Ge",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.293507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_lampu_tidur.md",
+      "title": "Aparatus Air Minum dan Penerang Fauna Malam",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.293507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_layang-layang.md",
+      "title": "Dispenser Itu Mengincar Langit Biru",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.294517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_layout_dark_mode.md",
+      "title": "Konspirasi Termal Piksel Hitam",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.294517+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_lemak_nabati.md",
+      "title": "Saga Pelumas Pagi Hari",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.295526+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_lemari_laci.md",
+      "title": "Hidrasi Ungu Dan Arsip Yang Keras Kepala",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.295526+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_lilin_ulang_tahun.md",
+      "title": "Api Abadi Dan Air Aneka Warna",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.296541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_loket.md",
+      "title": "Hidrasi Hipotetis di Lantai Tujuh Belas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_loket.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.296541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_lumpur.md",
+      "title": "Cairan Coklat Bukan Coklat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.297550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_mahkota.md",
+      "title": "Hidrasi Takhta Kerajaan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.297550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_mahluk_mitologi.md",
+      "title": "Insiden Galon Para Dewa",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.298562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_main_hujan.md",
+      "title": "Air Suci Dari Plastik Biru",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.298562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_majalah_fesyen.md",
+      "title": "Hidrasi Berkelas dan Dilema Polkadot",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.299738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_makanan_beku.md",
+      "title": "Fenomena Suhu Ganjil dan Kudapan Dingin Tak Bertuan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.300416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_makanan_manis.md",
+      "title": "Anomali Manis Mesin Air",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.300416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_makanan_mentah.md",
+      "title": "Hidrasi Salmon Pagi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.301419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_map_folder.md",
+      "title": "Misteri Lendir Hijau dan Amplop yang Lenyap",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.301419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_marmer.md",
+      "title": "Air Mineral atau Konspirasi Mineral",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.301419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_masker_wajah.md",
+      "title": "Hidrasi Optimal dan Penyamaran Dermal",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.302896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_maskot_hewan.md",
+      "title": "Hidrasi Histeris dan Beruang Bimbang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.302896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_mata_kucing.md",
+      "title": "Sebuah Dilema Dingin di Divisi Pengarsipan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.303899+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dispenser_medali.md",
+      "title": "Mesin Minum Penghargaan Tertinggi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_medali.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.304589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_medusa.md",
+      "title": "Kepala Keran Kengerian",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.304589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_meja_bundar_ksatria.md",
+      "title": "Pertemuan Puncak Pendingin Hati",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.305675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_menanam_padi.md",
+      "title": "Petunjuk Operasional Hidrasi Agraris",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.305675+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_mengukus_(steaming).md",
+      "title": "Mesin Air Minum Panas Dingin Penuh Kejutan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.306717+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_mentega.md",
+      "title": "Anomali Termal dan Dilema Laktosa Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.306717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_mercusuar.md",
+      "title": "Hidrasi Tingkat Tinggi di Tepi Jurang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.307750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_meriam.md",
+      "title": "Insiden Alkalin Skala Balistik",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.307750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_mesin_diesel.md",
+      "title": "Perangkat Hidrasi Internal Berbahan Bakar Fosil",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.307750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_mesin_jet.md",
+      "title": "Air Galon Bertenaga Roket",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.308773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_mesin_tik.md",
+      "title": "Air Dingin Ketukan Lama",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.308773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_mesin_uap.md",
+      "title": "Ketel Penyejuk Jiwa Raga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.309807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_metode_modern_pesugihan_instan.md",
+      "title": "Mesin Penukar Nasib Edisi Dapur",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.309807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_mikrotransaksi.md",
+      "title": "Mesin Air Minum Berlangganan Jiwa",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.310834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_minotaur.md",
+      "title": "Air Minum Setengah Mitos",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.310834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_minuman_kaleng.md",
+      "title": "Mesin Pendingin Berkarbonasi di Lorong Kearsipan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.311862+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_minyak_goreng.md",
+      "title": "Keran Kosmik dan Krisis Kolesterol Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.311862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_mixer_kue.md",
+      "title": "Kiamat Kecil di Dapur Barnaby",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.312889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_monopoli.md",
+      "title": "Air Jernih Kebijakan Keruh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.312889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_monumen.md",
+      "title": "Monumen Air Minum Bangsa",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.312889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_museum.md",
+      "title": "Kehausan Purba di Galeri Lembab",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_museum.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.313924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Krisis Hidrasi Skala Reptilia",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.313924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_nail_art.md",
+      "title": "Konspirasi Kutikula Korporat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.314952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_nama_produk.md",
+      "title": "Mesin Air Ajaib Yang Tak Pernah Diminta",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.314952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_night_market.md",
+      "title": "Tirta Tak Terduga dari Pasar Gelap Gulita",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.315979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_nitrogen_cair.md",
+      "title": "Revolusi Pendinginan Pribadi Pak Bambang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.315979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_oksigen.md",
+      "title": "Udara Segar Dalam Kemasan Gelas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.317028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_oven_(utk_makanan).md",
+      "title": "Mesin Penentu Nasib Roti dan Air",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.317028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pabrik.md",
+      "title": "Hidrasi Optimal Divisi Penjepit Kertas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.318062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pameran_budaya.md",
+      "title": "Galon Ganjil di Gelaran Adat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.318062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_panci_presto.md",
+      "title": "Peralatan Rumah Tangga Yang Membingungkan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.318062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pandangan_alternatif.md",
+      "title": "Mesin Penetes Filosofi Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.319185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_papan_tulis.md",
+      "title": "Saga Air Galon dan Debu Kapur Abadi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.319185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_paradoks.md",
+      "title": "Hidrasi Melawan Akal Sehat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.320641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_partikel_subatomik.md",
+      "title": "Hidrasi Higgs Boson Harian Anda",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.320641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pasar_malam.md",
+      "title": "Cairan Ajaib Di Bawah Bianglala Miring",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.321657+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pasar_ternak.md",
+      "title": "Dispenser Dingin di Tengah Hiruk Pikuk Hewani",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.322194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Minum Berbayar Penyebab Migrain Massal",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.322194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_payung.md",
+      "title": "Hidrasi Hujan Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_payung.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.323196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pejabat_penting.md",
+      "title": "Hidrasi Nasional Tingkat Tinggi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.323196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pelapisan_krom.md",
+      "title": "Kilau Air Galon yang Menyesatkan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.324029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pelet_makanan_ternak.md",
+      "title": "Konspirasi Kran Galon",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.324029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pembajakan_(konteks_pertanian).md",
+      "title": "Hidrasi Optimal dan Sabotase Agraris",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.325031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_pemotong_kuku.md",
+      "title": "Mesin Air Minum Rasa Konspirasi Kuku",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.325031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_penanda_buku.md",
+      "title": "Konspirasi Cairan Bening dan Kertas Penyelip",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.325031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_penghapus_karet.md",
+      "title": "Teori Konspirasi Cair dan Partikel Karet",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.326361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_penghapus_papan_tulis.md",
+      "title": "Hidrasi Hakiki Versus Higienitas Holistik",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.326361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_penimbunan_(hoarding_disorder).md",
+      "title": "Hidrasi Histeris Barnaby",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.326361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_penjilidan.md",
+      "title": "Riwayat Cairan Ganjil dan Kertas Terjepit",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.327713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_penumbuh_rambut.md",
+      "title": "Balada Air Mineral Berbulu",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.327713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pepaya.md",
+      "title": "Konspirasi Buah Pendingin Air",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.328715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_percetakan.md",
+      "title": "Mesin Air Minum Pencetak Nasib",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.328715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pergerakan_saham.md",
+      "title": "Mesin Prediksi Berbasis Hidrasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.329676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_perhiasan_imitasi.md",
+      "title": "Mesin Perhiasan Paling Tidak Berguna",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.329676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_permainan_bekel.md",
+      "title": "Kejuaraan Hidrasi dan Ketangkasan Jari Jemari",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.330677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_permainan_roguelike.md",
+      "title": "Ekspedisi Hidrasi Tingkat Lanjut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.330677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_permainan_tebak_kata.md",
+      "title": "Hidrasi Melalui Hipotesis Harian",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.331631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_perpustakaan.md",
+      "title": "Anomali Akuatik di Rak Non-Fiksi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.331631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_piala_kemenangan.md",
+      "title": "Kejuaraan Air Mineral Kemasan Jiwa",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.332634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pintu_keluar.md",
+      "title": "Air Adalah Opsi Bukan Hak",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.332634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pipa_pvc.md",
+      "title": "Air Jeruk Aroma Kaus Kaki dan Birokrasi Basah",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.332634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pipa_rokok.md",
+      "title": "Filosofi Keran dan Asap Kecil",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.334102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_piramid.md",
+      "title": "Hidrasi Harian dan Geometri Tersembunyi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.334102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_plot_twist.md",
+      "title": "Sumber Air Segala Masalah",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.335105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pohon_sakura.md",
+      "title": "Anomali Akuatik dan Arborikultural",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.335105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pojok_terpencil_kota.md",
+      "title": "Monumen Air Minum Distrik Kurang Penting",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.335105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_pompa_vakum.md",
+      "title": "Hidrasi Tingkat Lanjut dan Aspirasi Partikulat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.336533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_popcorn.md",
+      "title": "Hidrasi Hakiki dan Ledakan Biji Jagung",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.336533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_powerbank.md",
+      "title": "Revolusi Hidrasi Bertenaga Cadangan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.337578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_prasasti.md",
+      "title": "Air Jernih Aksara Buntu",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.337578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_printer_dot_matrix.md",
+      "title": "Mesin Pendingin Air dan Mesin Cetak Kertas Berisik",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.338581+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_proposal_bisnis.md",
+      "title": "Sebuah Hidrasi Harmonis di Tengah Kekacauan Korporat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.338581+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_prosotan.md",
+      "title": "Air Mineral Mengalir Menuruni Lembah Plastik",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.338581+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pulau_terpencil.md",
+      "title": "Panduan Bertahan Hidup Minus Air Mineral",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.339926+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_pusat_oleh-oleh_khas.md",
+      "title": "Cairan Esensial Di Antara Keripik Belut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.339926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_raja_midas.md",
+      "title": "Sentuhan Emas Mesin Kopi Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.339926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_rak_buku.md",
+      "title": "Air Tenang Menghanyutkan Arsip",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.341292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ramalan_bintang.md",
+      "title": "Takdir Air Galon dan Rasi Bintang yang Haus",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.341292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_rapat_rutin.md",
+      "title": "Intrik Hidrasi Tingkat Korporat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.342294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_rautan_pensil.md",
+      "title": "Operasi Senyap Pendingin Serutan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.342294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Tetesan Terakhir Sang Naga Air",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.342294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_rice_cooker.md",
+      "title": "Konspirasi Peralatan Dapur Tingkat Kelurahan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.343620+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_roller_coaster.md",
+      "title": "Perjuangan Mencari Hidrasi Tingkat Lanjut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.343620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ruang_istirahat.md",
+      "title": "Hidrasi Dengan Komplikasi Tak Terduga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.343620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_rumah_kaca.md",
+      "title": "Hidrasi Optimal dan Krisis Floral di Lorong Tujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.344966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_rumput.md",
+      "title": "Prosedur Presisi Pendingin Air dan Permadani Hijau",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.344966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_sabuk_pengaman.md",
+      "title": "Cairan Keselamatan Super Dingin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.345887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_saham.md",
+      "title": "Manual Hidrasi Investasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.345887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_salon_kecantikan.md",
+      "title": "Perawatan Wajah Dengan Bonus Hidrasi Tingkat Lanjut",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.347179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_saluran_got.md",
+      "title": "Nasib Galon dan Misteri Gorong-Gorong Global",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.347179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_santan_kelapa.md",
+      "title": "Mesin Putih Sumber Kekacauan Gurih",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.348181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_saos_tomat.md",
+      "title": "Konspirasi Kran Ketiga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.348181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_script_otomatis.md",
+      "title": "Mesin Minum Berpikir Terlalu Keras",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.348181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_seafood.md",
+      "title": "Mesin Penyegar Bahari di Lorong Ketujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.349539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Akses Terbatas ke Penjepit Kertas",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.349539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_sebatang_bambu.md",
+      "title": "Manual Perbaikan Galon Bambu",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.350541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_seledri.md",
+      "title": "Regulator Emosi Rasa Seledri",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.351070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_semir_sepatu.md",
+      "title": "Mesin Air Mineral Penyemir Kebahagiaan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.351070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_semprotan_serangga.md",
+      "title": "Hidrasi Humanis dan Hama Hormat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.352132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Mesin Pendingin Air Bertabiat Aneh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.352132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_serat_optik.md",
+      "title": "Mesin Minum Penyambung Pikiran",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.353145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_serbet_meja.md",
+      "title": "Misteri Cairan Merah Muda Dan Kain Persegi Ajaib",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.353145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_serbuk_gergaji.md",
+      "title": "Hidrasi Serat Kayu Prima",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.354158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_seruling.md",
+      "title": "Hidrasi Harmonis Kantor Seroja",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.354158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_servis_online_berbayar.md",
+      "title": "Krisis Air Galon Digital",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.355183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_shower_gel.md",
+      "title": "Drama Aroma Melon Di Kamar Mandi Pak RT",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.355183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Air Minum Itu Punya Rencana Lain",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.355183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_sinar_matahari.md",
+      "title": "Mesin Air Minum Butuh Vitamin D",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.356208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_singgasana.md",
+      "title": "Tirani Termos dan Tahta Pendingin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.356208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_sisa_makanan.md",
+      "title": "Hidrasi Hegemonik Hidangan Kemarin",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.357232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_sistem_gacha.md",
+      "title": "Hidrasi Hoki Tingkat Korporat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.357232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_sistem_penanggalan.md",
+      "title": "Jadwal Minum Departemen Kelembaban Relatif",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.358257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_skuter.md",
+      "title": "Hidrasi Hingga Transportasi Antar Meja",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.358257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_sop_ayam.md",
+      "title": "Balada Galon Pemberontak dan Unggas Berkuah",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.359288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_sop_buntut.md",
+      "title": "Mesin Penyaji Kuah Kehidupan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.359288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_spesimen_yang_diawetkan.md",
+      "title": "Air Aneh dan Kadal Mustahil",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.359288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_spons_cuci_piring.md",
+      "title": "Saga Busa dan Kealpaan Serat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.360312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Galon Galau Pengukur Daya Juang",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.361124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Elegi Mesin Penjepret dan Hidrator Berkarbonasi Ringan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.361124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_stasiun_kereta_api.md",
+      "title": "Air Mineral Penentu Nasib Perjalanan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.362125+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_stempel.md",
+      "title": "Pergulatan Hidrasi dan Validasi di Lantai Tujuh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.362125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_stiker_anak-anak.md",
+      "title": "Dekrit Dingin dari Mesin Dahaga",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.363232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_stiker_di_medsos.md",
+      "title": "Galon Kebijaksanaan Digital",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.363232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_stop_kontak_listrik.md",
+      "title": "Pemberontakan Arus Pendek",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.364234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_suara_pengumuman.md",
+      "title": "Mesin Ratapan Cair dan Instruksi Tak Berguna",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.364234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_superfood.md",
+      "title": "Hidrasi Higienis Berujung Histeria",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.364234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_surat_jalan_logistik.md",
+      "title": "Saga Air Galon dan Algoritma Kurir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.365659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_sushi_sashimi.md",
+      "title": "Mesin Air Minum Paling Amis Sedunia",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.365659+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dispenser_taksi.md",
+      "title": "Saga Air Galon Bergerak",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.366859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_tali_jemuran.md",
+      "title": "Mesin Air Galon Pelawan Gravitasi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.366859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_tali_rafia.md",
+      "title": "Anomali Akuatik Alternatif",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.368043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_tali_tambang.md",
+      "title": "Insiden Galon Menuju Inti Bumi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.369044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_taman_bermain.md",
+      "title": "Mesin Minum Itu Punya Agenda Sendiri",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.369044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_taman_kota.md",
+      "title": "Mesin Air Minum dan Invasi Tupai Terencana",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.370347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_taman_safari.md",
+      "title": "Hidrasi Hidraulik Hipopotamus",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.370347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_tanda_seru.md",
+      "title": "Hidrasi Penuh Penekanan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.371527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_tanduk_rusa.md",
+      "title": "Kegaduhan Galon dan Rusa Kantor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.371527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_tanggal_merah_di_kalender.md",
+      "title": "Tirani Tetesan Terakhir dan Hari Libur yang Mencurigakan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.372551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_taplak_meja.md",
+      "title": "Sandiwara Hidrostatik Taplak Bunga Matahari",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.373570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_teknik_sampling.md",
+      "title": "Hidrasi Holistik atau Halusinasi Higienis",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.373570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_teko_minuman.md",
+      "title": "Saga Suhu Air yang Meresahkan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.374457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_telenan_(alas_memotong).md",
+      "title": "Drama Hidrasi di Sudut Dapur",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.374457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_teleskop.md",
+      "title": "Observatorium Air Galon Purnabakti",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.375459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_telur_(hasil_unggas_piaraan).md",
+      "title": "Mesin Pemecah Pagi Hari",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:29:48.375459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_tenaga_surya.md",
+      "title": "Hidrasi Optimal Berkat Kemarahan Terstruktur",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.375459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_tepung_tapioka.md",
+      "title": "Mesin Putih Pelekat Jiwa",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.376845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_termometer.md",
+      "title": "Suhu Sempurna Sebuah Kehancuran Kecil",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.376845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_termos.md",
+      "title": "Pertempuran Suhu Air Abadi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_termos.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.377847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_terowongan.md",
+      "title": "Manual Navigasi Aqua-Koridor",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.378231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_terumbu_karang.md",
+      "title": "Hidrasi Dengan Sedikit Krustasea",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.378708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_tikar_anyaman.md",
+      "title": "Drama Air Mineral dan Serat Kehidupan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.378708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_tiket_konser.md",
+      "title": "Hidrasi Harmonik Hampa Harapan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.379710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_timbangan_badan.md",
+      "title": "Gelas Air dan Gravitasi Pribadi",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.379710+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_tirai_jendela.md",
+      "title": "Dekrit Tetesan dan Lipatan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.380791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_tisu_toilet.md",
+      "title": "Air Kaldu dan Kertas Filsafat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.380791+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "dispenser_topi_fedora.md",
+      "title": "Manual Hidrasi dan Konspirasi Pinggiran Miring",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.380791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_topi_timah.md",
+      "title": "Konspirasi Tetesan Air Terakhir",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.382417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dispenser_tornado.md",
+      "title": "Fenomena Pualam Pendingin Air",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.383429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_travel_murah.md",
+      "title": "Hidrasi Hemat Menuju Antah Berantah",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.383429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_tupai.md",
+      "title": "Air Keruh Di Ujung Lorong",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.383429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ubin_lantai.md",
+      "title": "Misteri Air Dingin dan Pola Lantai yang Mencurigakan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.384755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ukuran_spasi.md",
+      "title": "Mesin Air Suci Berukuran Aneh",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.384755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_ulat_bulu.md",
+      "title": "Hidrasi Harian Berujung Histeria",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.385767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_video_VHS.md",
+      "title": "Mesin Minum Pemutar Pita Kaset",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.385767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_visual_novel.md",
+      "title": "Romansa Dua Tetes Air Mineral",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.386814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_voucher_belanja.md",
+      "title": "Mesin Air Minum Penyebab Keributan Global Skala Lokal",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.386814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_wahana_rumah_hantu.md",
+      "title": "Air Galon Terakhir Sebelum Menjerit",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.387903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_wajan_penggorengan.md",
+      "title": "Tragedi Termal di Pantry Lantai 42",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.387903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_waterpark.md",
+      "title": "Riwayat Singkat Kelembapan Berlebih",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.387903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dispenser_writer_s_block.md",
+      "title": "Cairan Inspirasi yang Tersendat",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.388935+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dispenser_zat_besi.md",
+      "title": "Hidrasi Tingkat Lanjut Atau Sekadar Karatan",
+      "path": "gemini/benda/030 Dispenser Air/dispenser_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:48.388935+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 422,
+  "readingTimeMinutes": 2137,
+  "totalFileCount": 422,
+  "totalReadingTimeMinutes": 2137,
+  "lastUpdated": "2025-05-09T03:31:28.709732+00:00"
+}

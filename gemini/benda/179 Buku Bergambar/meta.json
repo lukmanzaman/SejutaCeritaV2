@@ -1,0 +1,2875 @@
+{
+  "name": "179 Buku Bergambar",
+  "path": "gemini/benda/179 Buku Bergambar",
+  "files": [
+    {
+      "name": "buku_bergambar_CSS_di_html.md",
+      "title": "Kode Rahasia Di Balik Kancil Cerdik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.919455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_Highlighter_warna-warni.md",
+      "title": "Riwayat Anomali Spektrum Warna Pada Fauna Fabel",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.920597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_TV_hitam_putih.md",
+      "title": "Monokrom Membaca Masa Depan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.921122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_abakus_sempoa.md",
+      "title": "Babad Biji Sempoa dan Halaman Penuh Warna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.921122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_agenda_kerja.md",
+      "title": "Jadwal Gambar Bapak Plint",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.922124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_air_kelapa.md",
+      "title": "Kegemparan Ilustrasi Hidrasi Tropis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.922521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_alat_dapur.md",
+      "title": "Manual Bergambar Untuk Kentang Keras Kepala",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.922521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_alat_kantor.md",
+      "title": "Prosedur Operasional Standar Kepik Berbintik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.923523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_alat_medis.md",
+      "title": "Panduan Visual Menuju Rongga Tenggorokan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.923523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_alat_pel.md",
+      "title": "Kisah Lantai Licin dan Sastra Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.923523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_alat_pembuka_botol.md",
+      "title": "Konspirasi Kurasi Ilustrasi Korkskru",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.924851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_alat_pembuka_kaleng.md",
+      "title": "Manual Pengoperasian Entitas Tak Terduga",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.924851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_alat_peraga.md",
+      "title": "Manual Operasional Model Anatomi yang Terlalu Bersemangat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.924851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_alat_rumah_tangga.md",
+      "title": "Kegaduhan Di Balik Halaman Berwarna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.926458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_alat_sekolah.md",
+      "title": "Operasi Jerapah Ungu Berbintik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.926458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_amuba.md",
+      "title": "Petualangan Protista Paling Meresahkan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.927469+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_anak_magang.md",
+      "title": "Kronik Kapasitas Komprehensi Kelinci Kartun",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.927469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_angin_sepoi-sepoi.md",
+      "title": "Manual Pengoperasian Angin Ringan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.928482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_angka_keberuntungan.md",
+      "title": "Angka Tujuh Belas dan Bencana Kolase Kertas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.928482+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_angka_sial.md",
+      "title": "Alfabet Kesialan Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.929496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_animatronik.md",
+      "title": "Kisah Kancil Mekanis dan Perpustakaan Kurang Dana",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.929496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_antrian_panjang.md",
+      "title": "Antrean Menuju Pencerahan Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.929496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_api_unggun.md",
+      "title": "Manual Terapan Menyalakan Api Dengan Ilustrasi Kelinci",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.930521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_apokalips_zombie.md",
+      "title": "Manual Bertahan Hidup dengan Kertas Seni",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.930521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_aromaterapi.md",
+      "title": "Hidung Mencari Makna Di Antara Titik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.931565+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_asap_tebal.md",
+      "title": "Manual Menggambar Dalam Kepulan Misterius",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.931565+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_asinan_acar.md",
+      "title": "Misteri Cuka Timun Tercerahkan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.932590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_aspirin.md",
+      "title": "Riwayat Pening Kepala Akibat Kelinci Pastel",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.932590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_atap_genteng.md",
+      "title": "Manual Tersembunyi Atap Rumah Kelinci",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.933614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_baca_pidato.md",
+      "title": "Insiden Pembacaan Cerita Gajah di Forum Global",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.933614+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_bahasa_buatan.md",
+      "title": "Manual Bergambar Memanggil Kekacauan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.934631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bahasa_non-verbal.md",
+      "title": "Atlas Gerakan Alis Sedunia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.934631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_baju_selam.md",
+      "title": "Dekompresi Mendadak di Lorong Klasifikasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.934631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_baking_soda.md",
+      "title": "Manual Perawatan Kol Klandestin",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.935653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_balai_kota.md",
+      "title": "Proyeksi Fauna Pada Formulir Birokrasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.935653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_balapan_karung.md",
+      "title": "Manual Goni Untuk Pemula Gelisah",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.936678+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_balon_udara_mainan.md",
+      "title": "Penerbangan Nirlaba Seekor Kumbang Kertas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.936678+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_bambu.md",
+      "title": "Manual Ajaib Rakitan Bambu Damai Sentosa",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.937702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_banana_split.md",
+      "title": "Eskatologi Kudapan Dingin",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.937702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bandara.md",
+      "title": "Manual Mengikat Dasi di Terminal Tiga",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.938738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_bangku_sekolah.md",
+      "title": "Catatan Kaki Meja Belajar Nomor Tujuh",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.938738+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_barang_KW_imitasi.md",
+      "title": "Ensiklopedia Ilustratif Kepalsuan Bermutu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.939765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_barang_sekali_pakai.md",
+      "title": "Riwayat Singkat Ilustrasi Fana",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.939765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_baterai.md",
+      "title": "Babad Energi Visual Berukuran Saku",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.940790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_batu_karang.md",
+      "title": "Karang Khayalan Tuan Flutterfoot",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.940790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_batu_permata.md",
+      "title": "Gliterasi Literasi Regulasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.941873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bayam.md",
+      "title": "Manual Menuju Manifestasi Sayuran",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.942902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_belajar_sistem_flashcard.md",
+      "title": "Metode Ilustratif Menggapai Kegagalan Akademis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.942902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bengkel_servis_perbaikan.md",
+      "title": "Manual Perbaikan Kehidupan dan Lainnya",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.942902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_berburu.md",
+      "title": "Ekspedisi Epik Menuju Ilustrasi Kelinci Berompi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.944156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_beton.md",
+      "title": "Dongeng Pengeras Peradaban",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.944156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bilangan_tak_berhingga.md",
+      "title": "Menghitung Sampai Lupa Jalan Pulang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.945158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bintang_laut.md",
+      "title": "Fauna Pantai yang Sedikit Keliru",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.945158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bis_kota.md",
+      "title": "Perjalanan Menuju Halaman Terakhir",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.945158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_blender_dapur.md",
+      "title": "Manual Pengguna Mesin Pelumat Untuk Hewan Pengerat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.946498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_bola_kristal.md",
+      "title": "Manual Peramal Amatir dan Misteri Roti Lapis Tuna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.946498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bonsai.md",
+      "title": "Seni Kerdil dan Sandi Gambar Purba",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.946498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_bor_tanah.md",
+      "title": "Lubang di Bawah Cerita",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.947771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_botol_susu_bayi.md",
+      "title": "Manual Menyusui Makhluk Miniatur Berilustrasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.948307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_branding_produk.md",
+      "title": "Pemasaran Produk Dengan Gambar Stik Manusia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.948307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_brownies_coklat.md",
+      "title": "Manual Pengoperasian Pencernaan Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.949309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_buah_apukat.md",
+      "title": "Perpustakaan Alpukat Yang Hampir Runtuh",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.949309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bubur_(konteks__makanan).md",
+      "title": "Kudapan Visual yang Mengenyangkan Perut",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.949309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_buket_bunga.md",
+      "title": "Ilustrasi Pencernaan dan Petal Penyesalan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.950655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_buku_mewarnai.md",
+      "title": "Fenomena Pigmen Pemberontak dan Kelinci Pebisnis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.950655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_buku_pelajaran_bahasa_inggris.md",
+      "title": "Ensiklopedia Visual Kebahasaan Ganjil",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.951869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_buku_tahunan.md",
+      "title": "Kenangan Piksel Pecah Abadi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.951869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_buku_teka-teki_silang.md",
+      "title": "Pesan Rahasia Roti Tawar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.952871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_buku_tulis.md",
+      "title": "Kegemparan di Lorong Fiksi Spekulatif",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.952871+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_bumper_cars.md",
+      "title": "Tabrakan Ceria Berujung Nestapa Tutup Botol",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.953874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bunga_bangkai.md",
+      "title": "Aroma Akhir Sang Seniman",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.953874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_bunga_matahari.md",
+      "title": "Atlas Botani yang Menggambar Dirinya Sendiri",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.953874+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_bungkus_dari_daun_pisang.md",
+      "title": "Maklumat Daun Pisang dan Enigma Gambar Ceker Ayam",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.955201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_burung_dodo.md",
+      "title": "Makhluk Langka Penghuni Pot Geranium",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.955201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_cahaya_bulan.md",
+      "title": "Penerawangan Kriptografi Wortel di Pekarangan Belakang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.956203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_cara_baru_pengawetan_makanan.md",
+      "title": "Ilustrasi Abadi Santapan Anak Negeri",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.957365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_cat_air.md",
+      "title": "Misteri Palet Pudar Pak Parno",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.957365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_caviar.md",
+      "title": "Ensiklopedia Telur Ikan Berlapis Gula",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.958370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_cawan_mangkok.md",
+      "title": "Kisah Wadah dan Ilustrasi Absurd",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.958370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_celengan.md",
+      "title": "Manual Rahasia Menggoyang Celengan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.959373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_cengkeh.md",
+      "title": "Petualangan Aromatik Sang Ilustrator",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.959373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_centaur.md",
+      "title": "Problematika Ilustrasi Setengah Kuda",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.960376+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_cerita_versi_revisionis.md",
+      "title": "Konspirasi Batu Bata dan Masalah Pernapasan Serigala",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.960376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_challenge_yg_viral.md",
+      "title": "Pinguin Dan Petaka Kerikil Nasional",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.961378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_cheat_game.md",
+      "title": "Panduan Gambar Melawan Mesin Kertas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.961378+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_cryptozoology.md",
+      "title": "Makhluk Aneh di Halaman Warna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.962363+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_dadu.md",
+      "title": "Manual Kemungkinan Yang Mustahil",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.962363+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_daerah_kutub.md",
+      "title": "Ensiklopedia Ilustrasi Es Abadi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.963376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Warna Nutrisi Dalam Piksel",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.963376+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Perburuan Pewarna Tartrazin di Taman Kanak-kanak",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.963376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_daun_kering.md",
+      "title": "Elegi Visual Serasah Gugur",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.964746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_debu.md",
+      "title": "Ensiklopedia Alergi Partikulat Ilustratif",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.964746+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_deja_vu.md",
+      "title": "Manual Mengulang Pengalaman yang Belum Tentu Terjadi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.965748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_dendeng.md",
+      "title": "Ilustrasi Daging Kering Yang Menggugah Selera",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.966105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_di_atas_meja_makan.md",
+      "title": "Makna Tersembunyi Kumbang Kecil Di Atas Taplak",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.966105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_diet_keto.md",
+      "title": "Ensiklopedi Lemak Bergambar Untuk Pemula Bingung",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.967107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_diet_paleo.md",
+      "title": "Revolusi Perut Purba Barnaby",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.967107+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_dispenser.md",
+      "title": "Manual Pengoperasian Hidrasi Emosional",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.967107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_dodecahedron.md",
+      "title": "Bentuk Duabelas Muka Masalah Pribadi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.968458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_dramatic_exit.md",
+      "title": "Kehebohan Visual di Pintu Keluar Sayap Barat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.968458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_dungeon_gelap.md",
+      "title": "Petualangan Keliru Di Lorong Berlumut",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.968458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_efek_placebo.md",
+      "title": "Atlas Ajaib Penyembuh Awam",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.969887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ekspresi_wajah.md",
+      "title": "Ekspresi di Halaman Tiga Puluh Tujuh",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.969887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_emas_sepuhan.md",
+      "title": "Panduan Perawatan Hewan Pengerat Bersepuh Debu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.970907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_emoji_dan_atau_emoticon.md",
+      "title": "Departemen Pengawasan Lengkungan Senyum",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.970907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ending_alternatif.md",
+      "title": "Riwayat Aneh si Gumpalan Bingung",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.970907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_es_campur.md",
+      "title": "Manual Pencampur Gula Batu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.971932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_flash_disk.md",
+      "title": "Manual Platipus dan Perangkat Penyimpanan Ungu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.971932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_food_court.md",
+      "title": "Kronik Sendok Es Krim Yang Hilang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.973015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_foto_orang_penting_di_dinding.md",
+      "title": "Perpustakaan Tempat Penguin Menari Diam-Diam",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.974026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_game_RPG.md",
+      "title": "Manual Pembantaian Monster Edisi Balita",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.974026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_game_bajakan.md",
+      "title": "Petualangan Digital Wobble Si Pembajak",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.974026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_game_open_world.md",
+      "title": "Manual Fauna Kertas dan Kode yang Bocor",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.975117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_ganggang.md",
+      "title": "Mikroba Menggambar Masa Depan Perpustakaan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.975999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_gantungan_baju.md",
+      "title": "Insiden Ilustrasi dan Intrik Lemari Besi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.975999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_garansi.md",
+      "title": "Manual Misinterpretasi Makhluk Merayap",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.977001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_gayung_air.md",
+      "title": "Konspirasi Gayung Berawan di Halaman Tujuh",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.977001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_genangan.md",
+      "title": "Ensiklopedia Ilustrasi Pergenangan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.977001+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_gorong-gorong_kota.md",
+      "title": "Kronik Ilustratif dari Perut Beton",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.978355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_grafika_komputer.md",
+      "title": "Render Keliru Tupai Bermasalah",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.978355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_gramafon.md",
+      "title": "Panduan Pensiun Gramofon Tua",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.978355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_green_energy.md",
+      "title": "Ilustrasi Keliru tentang Turbin Angin",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.979669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_gula_pasir.md",
+      "title": "Kisah Manis Nan Mengkristal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.979669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_hadiah_promo.md",
+      "title": "Petualangan Epik Berburu Kupon Legendaris",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.980671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_handuk_mandi.md",
+      "title": "Proyeksi Kucing Sirup Maple di Serat Kapas Biru",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.980671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_hiasan_dinding.md",
+      "title": "Manual Visualisasi Estetika Dinding Interior",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.980671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_hidroponik.md",
+      "title": "Revolusi Sayuran dalam Pipa",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.981952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_higienitas.md",
+      "title": "Proyek Ilustrasi Kebersihan Tingkat Molekuler",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.981952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_hitungan_1+1=2.md",
+      "title": "Angka Dua yang Meragukan Dirinya Sendiri",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.982955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_hompimpa.md",
+      "title": "Ilustrasi Yang Terlalu Responsif",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.983309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_idle_game.md",
+      "title": "Ensiklopedia Kelinci yang Terus Menggali",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.983309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ikan_bandeng.md",
+      "title": "Petaka Ilustrasi di Pesta Bandeng Tahunan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.984310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ikan_kepala.md",
+      "title": "Ensiklopedia Fauna Kepala Sungai",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.984310+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_ikan_sidat.md",
+      "title": "Manual Navigasi Kehidupan Barnaby Clutterbuck",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.985104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ilalang_(alang-alang).md",
+      "title": "Riwayat Rumput Yang Terlalu Sopan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.985104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_info_genetik_DNA.md",
+      "title": "Manual Merakit Leluhur Anda",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.986106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_interpretive_dance.md",
+      "title": "Departemen Pelestarian Gerak Ilustratif",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.986106+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ensiklopedia Praktis Barang Bawaan Pribadi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:57.986106+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_irigasi.md",
+      "title": "Panduan Visual Pengairan Jiwa Yang Gundah",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.987486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jadwal_mendadak.md",
+      "title": "Manual Bergambar Anti Penundaan Fatal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.987486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jagung.md",
+      "title": "Manual Visualisasi Varietas Jagung Terbaru",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.988570+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_jahe.md",
+      "title": "Ensiklopedia Rimpang yang Hilang dan Ilustrasi Lainnya",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.989515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_jaket.md",
+      "title": "Panduan Visual Untuk Pakaian Luar Yang Membingungkan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.989515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jaket_hujan.md",
+      "title": "Misteri Lembap Pustaka Puding",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.990517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jam_pasir.md",
+      "title": "Ketika Siput Menolak Beranjak",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.990517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_jam_saku.md",
+      "title": "Riwayat Gambar Penunjuk Waktu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.990517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jamur.md",
+      "title": "Dunia Bawah Tanah Ternyata Tidak Seterdalam Itu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.991868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jamur_truffle.md",
+      "title": "Pencarian Aroma di Balik Coretan Krayon",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.992431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_jaring_laba-laba.md",
+      "title": "Ensiklopedia Filamen Kriptik Milik Barnaby",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.992431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jaring_nelayan.md",
+      "title": "Panduan Praktis Menjerat Kekecewaan Samudera",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.993443+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_jaringan_server.md",
+      "title": "Rak Buku Rak Server Rak Pusing",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.993443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jebakan_perangkap.md",
+      "title": "Ensiklopedia Perangkap Portabel untuk Pemula",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.994445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jepitan_baju.md",
+      "title": "Tarik Ulur Jepitan Fuschia Kaus Kaki",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.994445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jimat_keberuntungan.md",
+      "title": "Manual Keberuntungan Bergambar yang Merepotkan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.994445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_jump_scare.md",
+      "title": "Manual Mengejutkan Kelinci Berbulu Halus",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.995764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kaca_pembesar.md",
+      "title": "Insiden Serangga Merah di Lembar Ketujuh",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.995764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kain_lap.md",
+      "title": "Epistimologi Ilustratif Noda dan Serat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.995764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kain_sutra.md",
+      "title": "Benang Kusut Ilustrasi Mahal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.997115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kaktus.md",
+      "title": "Ensiklopedia Duri Bergambar Dunia Lain",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.997115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kaldu.md",
+      "title": "Sup Dengan Ambisi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.998117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kalender_meja.md",
+      "title": "Hari Esok Selalu Lebih Aneh",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.998117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kalkun.md",
+      "title": "Kisah Unggas Penghantar Wahyu Visual",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.998969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kamera_film.md",
+      "title": "Eskapisme Tingkat Pemula Melalui Lensa Usang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.998969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kamera_pinhole.md",
+      "title": "Manual Merakit Semesta dari Kaleng Biskuit",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.999970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kamera_polaroid.md",
+      "title": "Kapsul Gambar Pencuri Realitas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.999970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kaos_sablon.md",
+      "title": "Ilustrasi Kumbang Pada Katun",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:57.999970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kapak_batu.md",
+      "title": "Mamut Gepeng dan Misteri Birokrasi Batu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.001303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kapsul_obat.md",
+      "title": "Manual Pengoperasian Realitas Versi Anak-Anak",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.001303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kapur.md",
+      "title": "Kisah Ilustrasi Yang Berubah Pikiran",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.001303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kapur_barus_(camphor).md",
+      "title": "Aroma Abadi Ilustrasi Pudar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.002305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_karaoke.md",
+      "title": "Ensiklopedia Fauna Lokal Dengan Nada Minor",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.002305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_karat_logam.md",
+      "title": "Fenomena Korosi Literer Perpustakaan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.003611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kari_ayam.md",
+      "title": "Menggambar Nasib Sepanci Unggas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.003611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_karnaval.md",
+      "title": "Manual Wahana Berputar Tanpa Pegangan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.004611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kartu_koleksi.md",
+      "title": "Hamster Pemberani Membawa Petaka Acar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.004611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kartu_kredit.md",
+      "title": "Misteri Pigmen Prisma Plastik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.005643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kartu_remi.md",
+      "title": "Pertarungan Sengit di Lorong Hobi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.005643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kastil_kuno.md",
+      "title": "Panduan Mengidentifikasi Debu Kuno",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.006753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kata-kata_motivasi.md",
+      "title": "Manual Mengempiskan Semangat dengan Gambar Kelinci",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.006753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kayu_bakar.md",
+      "title": "Manual Pengapian Menggunakan Dongeng Sebelum Tidur",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.007754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kebun_buah.md",
+      "title": "Atlas Buah-Buahan yang Lupa Bentuk Aslinya",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.008235+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kecap_manis.md",
+      "title": "Legenda Saus Kedelai Penghilang Ide",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.008235+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kecepatan_download.md",
+      "title": "Koneksi Lambat di Negeri Ilustrasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.009238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kedelai.md",
+      "title": "Manual Bergambar Menuju Protein Nabati Agung",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.009238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kelinci.md",
+      "title": "Proyek Ilustrasi Fauna Domestik yang Sedikit Melenceng",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.010238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kembang_api.md",
+      "title": "Ilustrasi Api dan Buku Balita",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.010954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kemenyan.md",
+      "title": "Ilustrasi Pencerahan Beraroma Asap",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.010954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kenaikan_gaji.md",
+      "title": "Manual Ilustrasi Menggapai Dompet Tebal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.011957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kenaikan_pangkat.md",
+      "title": "Ilustrasi Karir Menuju Puncak",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.011957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kepadatan_penduduk.md",
+      "title": "Panorama Portabel Penyelamat Populasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.012769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kepunahan_dinosaurus.md",
+      "title": "Ilustrasi Akhir Zaman Yang Cukup Sopan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.012769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_keramba_ikan.md",
+      "title": "Manual Menggambar Ikan yang Berbahaya",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.012769+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_keramik_antik.md",
+      "title": "Guci Porselen dan Misteri Halaman Ternoda",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.014241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_keran_air.md",
+      "title": "Manual Perkeranan Paling Rumit Sedunia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.014241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kerja_part_time.md",
+      "title": "Algoritma Kelinci Berkilau",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.014241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kertas_kado.md",
+      "title": "Misteri Bungkus Warna Warni Rapi Jaya",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.015635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kertas_karbon.md",
+      "title": "Jejak Samar Salinan Jiwa",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.015635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_keyboard_komputer.md",
+      "title": "Kode Rahasia Roti Panggang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.016503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kincir_angin.md",
+      "title": "Manual Operasi Aerodinamis yang Keliru",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.016503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kloning_makhluk.md",
+      "title": "Manual Reproduksi Fauna Fiksi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.017627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kolam_renang.md",
+      "title": "Ilustrasi Klorinasi Takdir",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.017627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kolong_tempat_tidur.md",
+      "title": "Atlas Anatomi Kolong Ranjang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.018628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_komik_jepang_(manga).md",
+      "title": "Perburuan Halaman Hilang yang Sesungguhnya Biasa Saja",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.018628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kompor.md",
+      "title": "Api Unggun Dapur Barnaby",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.019698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_koper.md",
+      "title": "Warisan Berdebu Dan Teka Teki Katun",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.019698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kota_obat.md",
+      "title": "Manual Ilustrasi untuk Metropolis Medis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.019698+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_kotak_kardus.md",
+      "title": "Pencarian Epik Kertas Bergambar Terlipat Rapi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.021129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kuburan_kapal.md",
+      "title": "Logika Berkarat di Teluk Sandal Jepit",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.021129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kubus_rubik.md",
+      "title": "Teka Teki Warna Warni Kementerian",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.021129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_kuda_nil.md",
+      "title": "Hewan Besar Basah yang Merepotkan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.022285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kue_mochi.md",
+      "title": "Ilustrasi Adonan Manis Kehidupan Liar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.022285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kunci_inggris.md",
+      "title": "Manual Bergambar untuk Mengencangkan Kewarasan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.023631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kupon_diskon.md",
+      "title": "Potongan Harga Pencerahan yang Mungkin Sedikit Kadaluarsa",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.023631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_kupu-kupu.md",
+      "title": "Sayap Warna Warni Logika Profesor Gundala",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.023631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_kursi_goyang.md",
+      "title": "Kisah Kursi Dan Gambar Tak Berguna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.025092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_label_harga.md",
+      "title": "Manifesto Visual Seekor Wombat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.025092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_lada_hitam.md",
+      "title": "Manual Piko untuk Kekacauan Lada",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.026101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_lagu_anak-anak.md",
+      "title": "Ensiklopedia Anak Hilang Akal Sehat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.026101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_lagu_jadul.md",
+      "title": "Manual Pengoperasian Poci Teh yang Melankolis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.027313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_lagu_pengantar_tidur.md",
+      "title": "Hewan Paling Mengantuk Sedunia Terjebak Macet",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.027313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_lampion.md",
+      "title": "Manual Iluminasi Kaus Kaki yang Hilang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.028315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_lampu_petromax.md",
+      "title": "Cahaya Redup Ilustrasi Rumit",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.028315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_lampu_sorot.md",
+      "title": "Perpustakaan Paling Terang Sedunia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.029320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_lampu_tidur.md",
+      "title": "Perkara Iluminasi dan Fauna Geometris",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.029320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_latihan_kebugaran.md",
+      "title": "Manual Kelinci Untuk Tubuh Manusia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.030273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_layang-layang.md",
+      "title": "Manual Angin Untuk Pemula Bingung",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.031193+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_layout_dark_mode.md",
+      "title": "Pendar Cahaya dalam Kelambu Tinta",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.031193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_lemak_nabati.md",
+      "title": "Margarin Pencerah Pikiran Kevin",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.032195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_lemari_laci.md",
+      "title": "Kompendium Kaus Kaki Hilang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.032195+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_bergambar_lilin_ulang_tahun.md",
+      "title": "Kronik Penyalaan Lilin Yang Rumit",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.032195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_loket.md",
+      "title": "Konspirasi Halaman Berwarna di Pojok Senyap",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.033849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_lumpur.md",
+      "title": "Lumpur Menggambar Dunia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.033849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_mahluk_mitologi.md",
+      "title": "Fenomena Fabel Fantastis Februari",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.034850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_main_hujan.md",
+      "title": "Genangan Imajinasi Basah Kuyup",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.034850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_majalah_fesyen.md",
+      "title": "Riwayat Aneh Sepatu Kets dan Sutra Sintetis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.035975+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_makanan_beku.md",
+      "title": "Proyeksi Pangan Permanen Pip Pip",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.035975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_makanan_impor.md",
+      "title": "Manual Bergambar Penciptaan Kudapan Spontan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.036977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_makanan_manis.md",
+      "title": "Kisah Manis yang Terlalu Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.036977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_makanan_mentah.md",
+      "title": "Manual Salad Berbisik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.038015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_manisan.md",
+      "title": "Manisan Pamungkas dan Gambar Mati Rasa",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.038015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_map_folder.md",
+      "title": "Misteri Folder Peta dan Buku yang Agak Lapar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.039017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_marmer.md",
+      "title": "Perkara Estetika Bulat dan Batu Mahal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.039512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_masker_wajah.md",
+      "title": "Panduan Plankton untuk Kamuflase Dermal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.039512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_maskot_hewan.md",
+      "title": "Reginald dan Konspirasi Selada Romaine",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.040514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_mata_kucing.md",
+      "title": "Ensiklopedia Visual Kedipan Kucing Kota",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.040514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_medali.md",
+      "title": "Medali Untuk Monokrom",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.041785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_medusa.md",
+      "title": "Manual Menghadapi Ular Rambut yang Emosional",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.041785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_meja_bundar_ksatria.md",
+      "title": "Ksatria Meja Bundar Dan Misteri Krayon Ungu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.042788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_meme_lucu.md",
+      "title": "Misteri Marmut Menganga di Halaman Tujuh",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.042788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_menanam_padi.md",
+      "title": "Pertanian Paling Rumit Sedunia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.043771+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_mengukus_(steaming).md",
+      "title": "Rahasia Dapur dan Halaman yang Menguap",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.043771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_mercusuar.md",
+      "title": "Panduan Piktorial Menuju Kegilaan Pesisir",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.044773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_meriam.md",
+      "title": "Epik Kecil Meriam Perpustakaan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.044773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_mesin_diesel.md",
+      "title": "Manual Bergambar Untuk Mesin Menggerutu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.045686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_mesin_jet.md",
+      "title": "Mesin Jet Tersenyum dan Perpustakaan yang Terlalu Tenang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.045686+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_mesin_tik.md",
+      "title": "Ketukan Pena Menggambar Kekacauan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.045686+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_mesin_uap.md",
+      "title": "Kepulan Asa di Halaman Tujuh Belas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.046791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_metode_modern_pesugihan_instan.md",
+      "title": "Atlas Anatomi Keberuntungan Semu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.047562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_mikrotransaksi.md",
+      "title": "Cerita Sebelum Tidur yang Membutuhkan Anggaran Khusus",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.047562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_minotaur.md",
+      "title": "Tanduk Menganga Membaca Kelinci Berpita",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.048565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_minuman_kaleng.md",
+      "title": "Manual Menggambar Kenormalan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.048565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_minyak_goreng.md",
+      "title": "Krisis Literasi Berminyak di Gang Sempit",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.049914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_mixer_kue.md",
+      "title": "Saga Pencarian Pengocok Adonan Pamungkas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.049914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_monopoli.md",
+      "title": "Manual Bergambar Menuju Kebangkrutan Ceria",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.050916+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_museum.md",
+      "title": "Galeri Inkonsistensi Visual Kronis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.050916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Perpustakaan dan Masalah Pernapasan Kadal Gede",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.052032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_nail_art.md",
+      "title": "Ensiklopedia Kuku Kutikula Kumbang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.053354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_nama_produk.md",
+      "title": "Ketika Ilustrasi Mencicipi Makna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.053354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_neanderthal.md",
+      "title": "Mengapa Ugg Tidak Pernah Mengembalikan Pensil Warna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.054358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_night_market.md",
+      "title": "Perburuan Manual Bergambar di Pasar Gelap Gulita",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.054358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_nonton_maraton_(binge_watching).md",
+      "title": "Katalog Visual Kecepatan Tinggi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.055360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_oven_(utk_makanan).md",
+      "title": "Konstelasi Dapur Yang Membingungkan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.055360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pabrik.md",
+      "title": "Kreasi Cetak WarnaWarni Kiamat Kecil",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.056360+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_pameran_budaya.md",
+      "title": "Perihal Bebek dan Problematika Perpipaan Kota",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.057126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_panci_presto.md",
+      "title": "Manual Memasak yang Sedikit Terlalu Interaktif",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.057126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pandangan_alternatif.md",
+      "title": "Kisah Bajing Latin dan Ilustrator Bingung",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.058129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_panel_kontrol.md",
+      "title": "Manual Pengoperasian Kehidupan yang Rumit",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.058129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_papan_tulis.md",
+      "title": "Kemelut Kapur Di Papan Miniatur",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.059475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_paradoks.md",
+      "title": "Manual Ilustrasi Ketidakberadaan Tupai",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.059475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_partikel_subatomik.md",
+      "title": "Dunia Mungil yang Bikin Pusing Kepala",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.059475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_pasar_malam.md",
+      "title": "Peraturan Ilustrasi Pink Nomor Tujuh Setengah",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.060475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pasar_ternak.md",
+      "title": "Sapi Terbang Tak Ada di Katalog",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.061291+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_pasir_hisap.md",
+      "title": "Ensiklopedia Lumpur dan Ilustrasi Meragukan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.061291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_patung_manusia_salju.md",
+      "title": "Salju Yang Terlalu Sopan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.062293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Dompet Menentukan Nasib Kelinci",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.062293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_payung.md",
+      "title": "Pergulatan Basah Ilustrasi Kering",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.063669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pejabat_penting.md",
+      "title": "Krisis Krayon Kepala Kantor Kesejahteraan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.063669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pembajakan_(konteks_pertanian).md",
+      "title": "Ilustrasi Traktor Menuju Kekacauan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.064689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_pemotong_kuku.md",
+      "title": "Rahasia Potongan Jari Miniatur",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.064689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_penanda_buku.md",
+      "title": "Misteri Lipatan Kertas Paling Strategis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.065780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_penghapus_karet.md",
+      "title": "Manual Operasional Utilitas Selasa Absurd",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.065780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_penghapus_papan_tulis.md",
+      "title": "Insiden Kapur dan Halaman Hilang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.066852+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_penimbunan_(hoarding_disorder).md",
+      "title": "Tumpukan Tak Terperi Barnaby Buttercup",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.067868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_penjilidan.md",
+      "title": "Manual Operasional Materi Cetak Nirvisual",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.067868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_penumbuh_rambut.md",
+      "title": "Kisah Folikel Fantastis Ilustrasi Kucing Topi Fedora",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.068890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_penyeberangan_jalan.md",
+      "title": "Panduan Ilustratif Menaklukkan Aspal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.068890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pepaya.md",
+      "title": "Saga Pepaya Oranye yang Meresahkan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.068890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_percetakan.md",
+      "title": "Opera Sabun Tinta Indigo",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.069980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pergerakan_saham.md",
+      "title": "Untung Rugi Dunia Ceria",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.069980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_perhiasan_imitasi.md",
+      "title": "Skandal Bros Nanas dan Kode Wortel",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.071005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_permainan_roguelike.md",
+      "title": "Manual Bergambar Menuju Kegagalan Berulang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.071005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_perpustakaan.md",
+      "title": "Kisah Rak Buku Paling Meresahkan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.072030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_persediaan.md",
+      "title": "Anomali Alokasi Ilustrasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.072030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pintu_keluar.md",
+      "title": "Manual Evakuasi Melalui Fauna Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.073054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pipa_pvc.md",
+      "title": "Perpipaan Pikiran Picisan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.073054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_pipa_rokok.md",
+      "title": "Ensiklopedia Asap dan Gambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.074144+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_piramid.md",
+      "title": "Manual Konstruksi Monumen Miniatur",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.074144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_plat_nomer_kendaraan.md",
+      "title": "Kisah Nomor Kendaraan Yang Membawa Pesan Kelinci",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.074946+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_plot_twist.md",
+      "title": "Manual Perakitan Kelinci yang Terlalu Ceria",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.074946+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_pohon_sakura.md",
+      "title": "Meramu Kisah di Bawah Kelopak Merah Muda",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.075948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pojok_terpencil_kota.md",
+      "title": "Manual Menggambar Bebek Curiga di Tepi Peradaban",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.075948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_pompa_vakum.md",
+      "title": "Operasi Pengempisan Domba Digital",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.077141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_popcorn.md",
+      "title": "Ensiklopedia Keping Jagung yang Berilustrasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.077141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_powerbank.md",
+      "title": "Energi Literasi Yang Menguras Baterai",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.078012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_printer_dot_matrix.md",
+      "title": "Pikselisasi Sang Marsupial Pemberani",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.078012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_proposal_bisnis.md",
+      "title": "Proyeksi Profit Pastel Pak Possum",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.079014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_proyektor_presentasi.md",
+      "title": "Manual Proyeksi Koala Berpikir",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.079014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_raja_midas.md",
+      "title": "Baginda dan Bencana Krayon",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.079014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ramalan_bintang.md",
+      "title": "Nasib Ditentukan Oleh Kelinci Berbintang Kaprikornus",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.080465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_rautan_pensil.md",
+      "title": "Perkara Runcing Dunia Ilustrasi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.080465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Ensiklopedia Fauna Fantastis Edisi Revisi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.081467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_rice_cooker.md",
+      "title": "Epik Padi dan Potret Piksel",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.082830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_roda_keberuntungan.md",
+      "title": "Putaran Takdir Bergambar Bebek",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.082830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_rolling_pin_kayu.md",
+      "title": "Operasi Penggulung Hilang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.083901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_ruang_guru.md",
+      "title": "Misteri Ilustrasi Mamalia Peluncur",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.083901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ruang_istirahat.md",
+      "title": "Enigma Ilustrasi Mesin Kopi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.084903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_rumput.md",
+      "title": "Manual Perawatan Vegetasi Emosional",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.085922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_sabun_cuci_tangan.md",
+      "title": "Proyek Higienis Ilustratif Barnaby",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.085922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_saham.md",
+      "title": "Binatang Licik Pasar Modal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.086925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_salon_kecantikan.md",
+      "title": "Kekacauan Kutikula di Negeri Dongeng",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.087338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_saluran_got.md",
+      "title": "Seni Tingkat Tinggi Di Bawah Aspal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.087338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_santan_kelapa.md",
+      "title": "Kelinci Kental Dan Konspirasi Parut",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.088340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_saos_tomat.md",
+      "title": "Ketchup Merah Bukan Berarti Komunis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.088340+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_scrabble.md",
+      "title": "Kamus Gambar Pertandingan Kata",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.088340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_script_otomatis.md",
+      "title": "Manual Melukis Kegelisahan Kelinci",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.089722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Kelinci Berlangganan Bulanan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.089722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_sebatang_bambu.md",
+      "title": "Kisah Tunas yang Membuat Gambar Berjoget",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.090724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_sekolah_hewan_peliharaan.md",
+      "title": "Atlas Anatomi Emosi untuk Anjing Pudel",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.091801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_seledri.md",
+      "title": "Insiden Renyah di Ruang Baca Sunyi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.091801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_semir_sepatu.md",
+      "title": "Ensiklopedia Mengkilap Kaki Beruang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.092803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_semprotan_serangga.md",
+      "title": "Manual Menggambar Insektisida",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.092803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Ungu di Lantai Empat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.093650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_serat_optik.md",
+      "title": "Kelinci Berbulu dan Kabel Kusut",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.093650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_serbet_meja.md",
+      "title": "Seni Melipat Serbet yang Membingungkan Dunia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.093650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_serbuk_gergaji.md",
+      "title": "Proyek Serbuk Literasi Nusantara",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.094727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_seruling.md",
+      "title": "Nada Tanpa Rupa Rupa Tanpa Nada",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.095729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_servis_online_berbayar.md",
+      "title": "Algoritma Anak Ayam dan Aspirasi Artistik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.098013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_shower_gel.md",
+      "title": "Aroma Sabun Mengubah Fakta Fauna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.099076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_sinar_matahari.md",
+      "title": "Insiden Kromatik di Pagi Buta",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.100133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_singgasana.md",
+      "title": "Risalah Ilustratif Perebutan Kursi Kerajaan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.102146+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_sisa_makanan.md",
+      "title": "Atlas Aroma Santapan Terakhir",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.103513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_sistem_gacha.md",
+      "title": "Perburuan Halaman Tiga Belas Setengah",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.104521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_sistem_operasi_komputer.md",
+      "title": "Epik Kertas dan Piksel",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.105608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_sistem_penanggalan.md",
+      "title": "Kalender Kelinci Berkepala Tiga",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.112379+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_bergambar_slow_cooking.md",
+      "title": "Gulas Termodinamika Paling Lamban Sejagat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.113391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_sol_sepatu.md",
+      "title": "Misteri Tapak Kaki Hilang Akal",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.114399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_spesimen_yang_diawetkan.md",
+      "title": "Manual Mikroskopis Makhluk Mungil",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.114399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_spons_cuci_piring.md",
+      "title": "Kisah Porositas Penuh Warna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.118571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Energi Pribadi Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.119613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Jepretan Ketiga Tupai Tukik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.120641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_stempel.md",
+      "title": "Cap Jempol Paling Dicari Se-kecamatan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.120641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_stiker_anak-anak.md",
+      "title": "Pertarungan Sengit Stiker Pelangi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.121665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_stiker_di_medsos.md",
+      "title": "Revolusi Digital Seekor Pengerat Pemalu",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.122696+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_stop_kontak_listrik.md",
+      "title": "Kisah Colokan Pencerahan Barnaby",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.122696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_suara_pengumuman.md",
+      "title": "Proyek Ilustrasi Interkomunikasi Antar Apartemen",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.123731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_sumur_tua.md",
+      "title": "Manual Ilustratif Penyelamatan Diri dari Sumur yang Terlalu Artistik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.124285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_surat_jalan_logistik.md",
+      "title": "Instruksi Pengiriman Imajinatif",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.124285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_sushi_sashimi.md",
+      "title": "Petualangan Gastronomis Pak Bartolomeus yang Sedikit Mencurigakan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.125287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_t-rex.md",
+      "title": "Reptil Raksasa Riang Gembira",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.125287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_taksi.md",
+      "title": "Arus Balik Awan Kapas Jingga",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.126561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tali_jemuran.md",
+      "title": "Fenomena Fauna Bertopi di Atas Tali",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.126561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tali_rafia.md",
+      "title": "Kronik Kebetulan Yang Terlalu Rapi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.127707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tali_untuk_loncat_tali.md",
+      "title": "Misteri Lompatan Visual Pinggir Jalan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.127707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_taman_bermain.md",
+      "title": "Manual Penggunaan Kebahagiaan Berwarna",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.128612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_taman_kota.md",
+      "title": "Strategi Rumput Dan Enigma Tupai Cokelat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.128612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_taman_safari.md",
+      "title": "Ensiklopedia Fauna yang Agak Mencurigakan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.129614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tanda_seru.md",
+      "title": "Insiden Tanda Seru Polkadot",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.129614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tanduk_rusa.md",
+      "title": "Misteri Ilustratif Ruminansia Berkepala Cabang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.130685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_taplak_meja.md",
+      "title": "Insiden Polkadot dan Konspirasi Kain Katun",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.130685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_teknik_sampling.md",
+      "title": "Potongan Kecil Kebahagiaan Kolektif",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.131711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_telenan_(alas_memotong).md",
+      "title": "Rahasia di Balik Serbuk Gergaji",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.131711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_telepon_umum_jadul.md",
+      "title": "Panggilan Darurat Rasa Wortel",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.131711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_teleskop.md",
+      "title": "Misteri Optik Perpustakaan Pinggiran",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.133111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_telur_(hasil_unggas_piaraan).md",
+      "title": "Riwayat Oval Sang Ilustrator Unggas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:58.133111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tenaga_surya.md",
+      "title": "Halaman Terang Benderang Nan Fana",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.134063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tepung_tapioka.md",
+      "title": "Kronik Pudar Warna dan Misteri Pati Singkong",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.134734+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_tepung_terigu.md",
+      "title": "Keputihan Absolut dan Konspirasi Karbohidrat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.134734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_termos.md",
+      "title": "Petunjuk Visual Termos Yang Hampir Benar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.135737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_terowongan.md",
+      "title": "Panduan Visual Menuju Entah Berantah",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.135737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_terumbu_karang.md",
+      "title": "Riwayat Ilustrasi Paling Lembap Sedunia",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.135737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tikar_anyaman.md",
+      "title": "Manual Ilustrasi Dudukan Lantai",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.137058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_timbangan_badan.md",
+      "title": "Petaka Visual Skala Kamar Mandi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.137058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tirai_jendela.md",
+      "title": "Misteri Gorden dan Ilustrasi Kucing",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.138061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tisu_toilet.md",
+      "title": "Risalah Higienis Bergambar Paling Dicari",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.138657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_topi_fedora.md",
+      "title": "Misteri Ilustrasi Berpindah Kepala",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.138657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_topi_timah.md",
+      "title": "Pikiran Bening Berkat Alumunium Foil",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.139659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tornado.md",
+      "title": "Puting Beliung Penggemar Sastra Bergambar",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.139659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_tupai.md",
+      "title": "Komplotan Ekor Lebat dan Halaman Hilang",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.140496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_tutup_botol.md",
+      "title": "Kisah Tutup Logam dan Gambar Statis",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.140496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_uang_mainan.md",
+      "title": "Manual Moneter Kelinci Pelangi",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.141498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ubin_lantai.md",
+      "title": "Manual Perawatan Lantai dan Literatur Lepas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.141498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ukuran_spasi.md",
+      "title": "Regulasi Kelinci Melompat Terlalu Dekat",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.142800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_ulat_bulu.md",
+      "title": "Perihal Kegelisahan Ulat dan Tinta Teh",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.142800+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_visual_novel.md",
+      "title": "Balada Halaman yang Tak Mau Balik",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.143802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_bergambar_wahana_rumah_hantu.md",
+      "title": "Manual Operasional Hantu Amatir",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.143802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_wajan_penggorengan.md",
+      "title": "Misteri Logam Dapur yang Plin-Plan",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.144801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_bergambar_waterpark.md",
+      "title": "Riak Imajinasi Seorang Ilustrator Cemas",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.144801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_writer_s_block.md",
+      "title": "Balada Monoton Sebuah Ornitorenkus",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.145813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_bergambar_zat_besi.md",
+      "title": "Petualangan Anemia Imajinatif",
+      "path": "gemini/benda/179 Buku Bergambar/buku_bergambar_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:58.145813+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 409,
+  "readingTimeMinutes": 2109,
+  "totalFileCount": 409,
+  "totalReadingTimeMinutes": 2109,
+  "lastUpdated": "2025-05-09T03:34:31.144392+00:00"
+}

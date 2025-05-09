@@ -1,0 +1,2735 @@
+{
+  "name": "159 Alat Sekolah",
+  "path": "gemini/benda/159 Alat Sekolah",
+  "files": [
+    {
+      "name": "alat_sekolah_CSS_di_html.md",
+      "title": "Kode Merah Di Atas Kertas Polio",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.917986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_DLC_(Downloadable_Content).md",
+      "title": "Manifesto Metafisik Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.919252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_GPU_terbaru.md",
+      "title": "Algoritma Runcing Sebuah Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.919790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_Highlighter_warna-warni.md",
+      "title": "Cahaya Penanda Kebingungan Abadi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.919790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_abakus_sempoa.md",
+      "title": "Biji Biji Kebijaksanaan Prasejarah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.920792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_abominable_snowman.md",
+      "title": "Kepanikan Putih Glasial di Departemen Benda Hilang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.920792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_acara_17_agustusan.md",
+      "title": "Kepanitiaan Jangka Sorong Merdeka",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.920792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_acara_sains_populer_di_tv.md",
+      "title": "Penghapus Durian Mengguncang Semesta Kecil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.922159+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_acara_tv_jadul.md",
+      "title": "Insiden Alat Tulis Gelombang Pendek",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.922159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_adonan_semen.md",
+      "title": "Pensil Tajam Semen Keras",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.922970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_agenda_kerja.md",
+      "title": "Rencana Kerja Seekor Wombat Karet",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.922970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_air_kelapa.md",
+      "title": "Kegaduhan di Lorong Tiga Belas Setengah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.922970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_air_putih.md",
+      "title": "Pensil Haus dan Hidrasi Akademik",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.923972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_alat_kantor.md",
+      "title": "Balada Kertas Kuning yang Hilang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.923972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_alat_pel.md",
+      "title": "Friksi Antara Serat dan Karet",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.925215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_alat_pembuka_botol.md",
+      "title": "Rautan Pembuka Stempel Maha Esa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.925215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_alat_pembuka_kaleng.md",
+      "title": "Operasi Sardin Pensil Tujuh",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.926218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_alat_peraga.md",
+      "title": "Insiden Struktur Atom dan Penggaris Pemberontak",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.927261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_alat_rumah_tangga.md",
+      "title": "Audit Alat Tulis dan Intrik Rumah Tangga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.927261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_aliran_minimalis.md",
+      "title": "Klip Kertas Terakhir di Semesta Kecil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.928371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_amuba.md",
+      "title": "Proyek Protozoa Paling Problematik",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.928371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_anak_magang.md",
+      "title": "Operasi Stapler Pembawa Wahyu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.929136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_angka_keberuntungan.md",
+      "title": "Misteri Penjepit Kertas Berangka Ganjil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.929136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_animatronik.md",
+      "title": "Sekolah Tempat Penghapus Melarikan Diri",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.930137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_antrian_panjang.md",
+      "title": "Operasi Penyelamatan Pensil 2B Terakhir",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.930137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_api_unggun.md",
+      "title": "Akademi Kobaran Kertas Absurd",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.930137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_apokalips_zombie.md",
+      "title": "Prosedur Operasional Standar Pengarsipan Zombi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.931446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_aromaterapi.md",
+      "title": "Tragedi Stabilo Dan Minyak Esensial",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.931937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_asap_tebal.md",
+      "title": "Misteri Rautan Berasap Atau Sesuatu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.931937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_asinan_acar.md",
+      "title": "Fenomena Fermentasi Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.932916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_atap_genteng.md",
+      "title": "Ekspedisi Rautan Pensil Melintasi Gurun Atap",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.932916+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_babi_hutan.md",
+      "title": "Fauna Liar dan Krisis Kanselaria",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.933918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_baca_pidato.md",
+      "title": "Hari Ketika Penghapus Mengguncang Podium",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.933918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_bahasa_buatan.md",
+      "title": "Proyek Pelabelan Universal dan Bencana Tip-Ex",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.933918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_bahasa_hewan.md",
+      "title": "Risalah Akademik tentang Komunikasi Feline dan Alat Tulis Absurd",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.935167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_bahasa_non-verbal.md",
+      "title": "Polemik Penghapus dan Dilema Penggaris Patah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.935167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_baju_selam.md",
+      "title": "Memo Bawah Air Tentang Partikel Kapur",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.935167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_baking_soda.md",
+      "title": "Konspirasi Serbuk Penaik Ego",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.936169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_balai_kota.md",
+      "title": "Operasi Senyap Menyelamatkan Grafit",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.936169+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_balon_udara_mainan.md",
+      "title": "Proyek Pengangkatan Derajat Balon Mainan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.937447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_banana_split.md",
+      "title": "Tragedi Pencernaan dan Alat Tulis di Blok C",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.937447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_bandara.md",
+      "title": "Penerbangan Tertunda Akibat Penghapus Karet",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.938432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_bantal_leher.md",
+      "title": "Bantal Leher Pembawa Malapetaka Geometris",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.938432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_barang_KW_imitasi.md",
+      "title": "Pena Kelabu Mengubah Takdir",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.939433+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_barang_sekali_pakai.md",
+      "title": "Kasus Rumit Alat Tulis Sekali Jalan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.939433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_baterai.md",
+      "title": "Misteri Penghapus Berbau Ozon dan Ambisi Elektrik Kentang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.939433+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_batu_karang.md",
+      "title": "Operasi Bongkok Biru",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.940708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_batu_permata.md",
+      "title": "Peraturan Kristal Cair Pendidikan Nasional",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.940708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_batu_sungai.md",
+      "title": "Regulasi Kerikil Pendidikan Nasional",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.941856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_bayam.md",
+      "title": "Operasi Penghijauan Rautan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.942651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_belajar_sistem_flashcard.md",
+      "title": "Kartu Kertas Pencipta Sejarah Kacau",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.942651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_bengkel_servis_perbaikan.md",
+      "title": "Reparasi Fundamental Entitas Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.943685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_berburu.md",
+      "title": "Ekspedisi Mematikan Menuju Kotak Pensil Terakhir",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.943685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_beton.md",
+      "title": "Regulasi Kertas Amplas Mengejar Mimpi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.943685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_bilangan_tak_berhingga.md",
+      "title": "Kepunahan Parsial Akibat Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.944709+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_bintang_laut.md",
+      "title": "Konspirasi Karet Kenyal Berbentuk Bintang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.945741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_bis_kota.md",
+      "title": "Odisei Alat Tulis Menuju Halte Berikutnya",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.945741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_bola_kristal.md",
+      "title": "Rautan Peramal Nasib Sial",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.946843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_bonsai.md",
+      "title": "Seni Menyusut Di Atas Meja Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.946843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_bor_tanah.md",
+      "title": "Penggaris Merah Menuju Inti Bumi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.947845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_botol_susu_bayi.md",
+      "title": "Elegi Rautan Yang Terlalu Canggih Untuk Kebaikan Sendiri",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.947845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_branding_produk.md",
+      "title": "Pensil Abadi Mengubah Segalanya",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.947845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_brownies_coklat.md",
+      "title": "Insiden Kue Cokelat Kotak di Institusi Pendidikan Nomor Tujuh",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.949304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_bubur_(konteks__makanan).md",
+      "title": "Insiden Bubur dan Penghapus Kuantum",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.949304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_buku_bergambar.md",
+      "title": "Ensiklopedia Fauna Lokal yang Sedikit Gugup",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.950307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_buku_mewarnai.md",
+      "title": "Manual Realitas Salah Warna",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.950712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Bertahan Hidup di Tengah Invasi Tata Bahasa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.950712+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_sekolah_buku_teka-teki_silang.md",
+      "title": "Ensiklopedia Alat Tulis yang Meramalkan Hamster",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.951715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_buku_tulis.md",
+      "title": "Buku Catatan Fana dan Misteri Stapler Hilang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.951715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_bumper_cars.md",
+      "title": "Misteri Penghapus yang Menggelinding ke Arena Bentrokan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.952596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_bunga_bangkai.md",
+      "title": "Rautan Pensil Pembawa Aroma Neraka",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.952596+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_bunga_matahari.md",
+      "title": "Regulasi Bunga Matahari dan Kekacauan Geometris",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.953598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_bungkus_dari_daun_pisang.md",
+      "title": "Regimen Hijau Pelindung Otak",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.953598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_burung_dodo.md",
+      "title": "Pensil Itu Mungkin Lebih Pintar Darimu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.953598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_cacing_tanah.md",
+      "title": "Regulasi Annelida Alat Tulis Kantor",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.954865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_cahaya_bulan.md",
+      "title": "Persekongkolan Alat Tulis Saat Purnama Raya",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.954865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_capybara.md",
+      "title": "Hewan Pengerat Multifungsi Telah Tiba",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.954865+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_cara_baru_pengawetan_makanan.md",
+      "title": "Revolusi Bekal Sekolah Yang Sedikit Lengket",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.955867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_cat_air.md",
+      "title": "Hari Ketika Biru Menjadi Agak Ungu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.956918+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_cawan_mangkok.md",
+      "title": "Wadah Kebijaksanaan Seramik",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.956918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_celengan.md",
+      "title": "Misteri Serbuk Grafit Tengah Malam",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.957922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_cengkeh.md",
+      "title": "Prosedur Operasional Standar Rempah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.957922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_cerita_versi_revisionis.md",
+      "title": "Perangkat Pendidikan Atau Konspirasi Karbon",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.958999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_challenge_yg_viral.md",
+      "title": "Penghapus Melawan Keseimbangan Semesta",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.958999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_cheat_game.md",
+      "title": "Manual Pembelokan Realita Edisi Pelajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.960019+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_sekolah_cosplay.md",
+      "title": "Pensil Yang Mengira Dirinya Pedang Legendaris",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.960019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_cryptozoology.md",
+      "title": "Agenda Rahasia Penggaris Segitiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.961047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_dadu.md",
+      "title": "Enigma Kubus Penentu Nasib Kelas Tiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.961047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_daerah_kutub.md",
+      "title": "Kurikulum Kutub dan Kekacauan Kristal Es",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.961047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Nutrisi Nominal dan Pensil Paradoks",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.962473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Pensil Berisi Monosodium Glutamat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.963118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_daun_kering.md",
+      "title": "Balada Rapuh Kertas dan Ranting",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.963118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_debu.md",
+      "title": "Misteri Penghapus Beraroma Melon",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.964135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_deja_vu.md",
+      "title": "Siklus Abadi Pensil HB",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.964655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_di_atas_meja_makan.md",
+      "title": "Konspirasi Penghapus di Atas Taplak Meja",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.964655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_diet_keto.md",
+      "title": "Kurikulum Kolesterol Kreatif",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.965658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_diet_paleo.md",
+      "title": "Pensil Punah Sebelum Ujian",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.965658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_dispenser.md",
+      "title": "Hidrasi Hegemonik Pensil Patriotik",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.966486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_dodecahedron.md",
+      "title": "Benda Aneh Bersudut Dua Belas Itu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.966486+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_dramatic_entrance.md",
+      "title": "Insiden Rautan Pensil Trans-Universal",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.967488+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_dramatic_exit.md",
+      "title": "Kepunahan Rautan Prisma Abadi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.967488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_dungeon_gelap.md",
+      "title": "Ekspedisi Alat Tulis Menuju Kegelapan Birokratis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.967488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rahasia Tersembunyi Ujung Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.968795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_efek_placebo.md",
+      "title": "Pikiran Tajam Berkat Grafit Termodifikasi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.968795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_ekspresi_wajah.md",
+      "title": "Akademi Mimik Kontinental Nusantara",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.968795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_emas_sepuhan.md",
+      "title": "Kepunahan Logika di Lorong Pendidikan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.970113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_emoji_dan_atau_emoticon.md",
+      "title": "Misteri Penghapus Berwajah Murung",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.970113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_es_campur.md",
+      "title": "Misteri Manis Kausalitas Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.971114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_flash_disk.md",
+      "title": "Rahasia Penghapus Kumal Bermotif Durian",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.971114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_font_pairing.md",
+      "title": "Insiden Segitiga dan Krisis Huruf",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.972541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_foto_orang_penting_di_dinding.md",
+      "title": "Insiden Karet dan Potret Keramat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.972541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_fotokopi.md",
+      "title": "Mesin Salin Jiwa Atau Sekadar Kertas",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.973545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_gado-gado.md",
+      "title": "Fenomena Rabu Saus Kacang Geometris",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.973545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_game_bajakan.md",
+      "title": "Rautan Pensil Pemancar Piksel",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.974570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_game_open_world.md",
+      "title": "Ensiklopedia Alat Tulis Berjalan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.974570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_ganggang.md",
+      "title": "Anomali Alga di Almari Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.975572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_garansi.md",
+      "title": "Perihal Penggaris yang Menuntut Janji",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.975572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_gaya_dramatis.md",
+      "title": "Tinta Tragedi Di Atas Meja Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.976480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_gayung_air.md",
+      "title": "Benda Pusaka Akademis Berwarna Merah Jambu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.976480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_genangan.md",
+      "title": "Misteri Cairan Lantai Koridor Tiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.977548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_gergaji.md",
+      "title": "Insiden Formulir Gergaji Tujuh Salinan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.977548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_gorong-gorong_kota.md",
+      "title": "Peradaban Hilang Di Bawah Trotoar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.978411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_grafika_komputer.md",
+      "title": "Rendering Penghapus Dengan Niat Baik",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.978411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_gramafon.md",
+      "title": "Melodi Mematikan dari Kotak Pensil Kuno",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.979414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_gula_pasir.md",
+      "title": "Manifesto Manis Penghapus Karet",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.979414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_gulai_kambing.md",
+      "title": "Operasi Aroma Kurikulum Nasional",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.980373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_gurita.md",
+      "title": "Kegemparan Oktapoda Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.980373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_hadiah_promo.md",
+      "title": "Pensil Mekanik Pembawa Bencana Skala Kecil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.980373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_halloween.md",
+      "title": "Operasi Penggaris dan Hantu Palsu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.981553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_handuk_mandi.md",
+      "title": "Kebersihan Tak Terhindarkan di SMA Harapan Sirna",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.981553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_happily_ever_after.md",
+      "title": "Regulasi Kebahagiaan Permanen",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.982709+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_hiasan_dinding.md",
+      "title": "Akademi Dekorasi Alat Tulis Paling Bergengsi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.982709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_hitungan_1+1=2.md",
+      "title": "Prinsip Ketidakpastian Pensil 2B",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.982709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_idle_game.md",
+      "title": "Misteri Alat Tulis yang Bekerja Lembur Tanpa Dibayar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.984075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_igloo.md",
+      "title": "Krisis Karet Penghapus Global Lokal",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.984075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_ikan_bandeng.md",
+      "title": "Pensil Bau Amis Melanda Kota",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.985076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_ikan_sidat.md",
+      "title": "Misteri Hilangnya Penghapus di Lorong Tiga Belas Setengah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.985076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_ilalang_(alang-alang).md",
+      "title": "Panduan Lapangan Untuk Spesies Rumput Liar yang Keras Kepala",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:48.985076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_info_genetik_DNA.md",
+      "title": "Kode Genetika Tak Sengaja di Ujung Grafit",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.986360+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_interpretive_dance.md",
+      "title": "Interpretasi Liar Sepotong Kapur Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.986360+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_irigasi.md",
+      "title": "Air Mengalir Sampai Jauh",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.987363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_jadwal_mendadak.md",
+      "title": "Operasi Debu Kosmik Hari Selasa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.988372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_jagung.md",
+      "title": "Insiden Jagung Stapler Sembilan Warna",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.988372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jahe.md",
+      "title": "Rimpang Beraroma Karet Penghapus",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.989421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jajanan_pasar.md",
+      "title": "Perihal Penggaris Lentur dan Misteri Onde-Onde Meletus",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.989421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jaket.md",
+      "title": "Insiden Jaket Dan Misteri Rautan Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.990302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jaket_hujan.md",
+      "title": "Operasi Ransel Anti-Basah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.990302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jam_saku.md",
+      "title": "Kegemparan Penghapus Alpukat dan Relativitas Kepemilikan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.991304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jamu_tradisional.md",
+      "title": "Pensil Beraroma Kunyit Asam",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.991304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_jamur.md",
+      "title": "Insiden Miselium di Kompartemen Grafit",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.991304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_jamur_truffle.md",
+      "title": "Instrumen Pelacak Umbi Paling Tidak Mungkin",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.992804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jaring_laba-laba.md",
+      "title": "Misteri Penghapus Tapir di Sarang Permen Kapas Radioaktif",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.992804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jaring_nelayan.md",
+      "title": "Gurita Grafit dan Jala Mimpi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.993804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_jaringan_server.md",
+      "title": "Pensil Pintar Menghilang di Sekolah Penuh Kabel",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.994252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jebakan_perangkap.md",
+      "title": "Manual Pengguna Alat Tulis yang Sedikit Terlalu Antusias",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.994252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jembatan_gantung.md",
+      "title": "Misteri Gravitasi Lokal dan Pensil Keramat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.995254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jepit_rambut.md",
+      "title": "Kronik Pensil Patah dan Konspirasi Jepit",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.995639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jepitan_baju.md",
+      "title": "Dekrit Jemuran Ilmu Pengetahuan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.995639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_jimat_keberuntungan.md",
+      "title": "Rautan Pensil Pembawa Berkah Celana Merah Jambu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.996641+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_sekolah_jump_scare.md",
+      "title": "Hari Ketika Rautan Berkonspirasi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.996641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kain_lap.md",
+      "title": "Balada Bambang dan Lap Keramat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.997641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kaldu.md",
+      "title": "Misteri Sudip Sup Sepanjang Masa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.998246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kalender_meja.md",
+      "title": "Manual Penghapus Merah Jambu Pada Hari Gerhana Parsial",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.998246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kalkun.md",
+      "title": "Insiden Unggas Biru di Gudang Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.999247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kamera_film.md",
+      "title": "Warisan Runcing Berkilau",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:48.999247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kamera_pinhole.md",
+      "title": "Proyek Abadi Kardus Bekas",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.000035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kamera_polaroid.md",
+      "title": "Misteri Raut Runcing yang Hilang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.000035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kaos_sablon.md",
+      "title": "Memoar Sebuah Penghapus Dan Konspirasi Kaus Oblong",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.001037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kapak_batu.md",
+      "title": "Riwayat Runcing Sebuah Rautan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.001037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kapsul_obat.md",
+      "title": "Insiden Penghapus Kapsul Berwarna Pelangi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.001037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kapur.md",
+      "title": "Musnahnya Peradaban Alat Tulis di Meja 12B",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.002389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kapur_barus_(camphor).md",
+      "title": "Revolusi Putih Beraroma Tajam",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.003310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_karat_logam.md",
+      "title": "Fenomena Oksidasi Oranye di Ruang Kelas Tiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.003310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_karet_gelang.md",
+      "title": "Operasi Elastisitas Maksimum",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.004626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kari_ayam.md",
+      "title": "Insiden Olfaktori di Koridor Edukasi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.004626+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_karnaval.md",
+      "title": "Riuh Rendah Regulasi Rautan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.005628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kartu_koleksi.md",
+      "title": "Riwayat Ganjil Pemotong Pensil dan Kartu Keramat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.005628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kartu_kredit.md",
+      "title": "Pensil Pembobol Rekening Tabungan Nasional",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.010699+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_sekolah_karung_goni.md",
+      "title": "Serat Kasar Agenda Tersembunyi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.012135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kastil_kuno.md",
+      "title": "Kastil Kertas Klip Terakhir",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.012135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kayu_bakar.md",
+      "title": "Pendidikan Dengan Titik Nyala Rendah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.013165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kecepatan_download.md",
+      "title": "Misteri Pensil Optik Serat Bambu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.013762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kelinci.md",
+      "title": "Insiden Penghapus Warna Wortel",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.013762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kenaikan_pangkat.md",
+      "title": "Pensil Tumpul Penentu Takdir",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.014765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kepadatan_penduduk.md",
+      "title": "Fenomena Agregasi Alat Tulis Sesakjaya",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.014765+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kepunahan_dinosaurus.md",
+      "title": "Misteri Penghapus Debu Zaman Kapur",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.015940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_keramik_antik.md",
+      "title": "Operasi Guci Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.015940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_keran_air.md",
+      "title": "Elegi Keran dan Penghapus yang Kehilangan Arah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.020202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kerang_mutiara.md",
+      "title": "Insiden Mistar Geser dan Moluska Berkilau",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.021253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kerja_part_time.md",
+      "title": "Pergulatan Serat dan Konsep di Jalan Kenangan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.022795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kertas_kado.md",
+      "title": "Regulasi Runcing yang Rumit",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.022795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kertas_karbon.md",
+      "title": "Insiden Duplikasi Jiwa di Ruang Fotokopi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.022795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_keyboard_komputer.md",
+      "title": "Mesin Pengganda Kebosanan Akademik",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.023915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kincir_angin.md",
+      "title": "Proyek Aerodinamika Alat Tulis Profesor Agastya",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.024915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kloning_makhluk.md",
+      "title": "Iguana Itu Ternyata Tidak Sebanyak Itu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.026333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_klub_debat.md",
+      "title": "Argumen Penghapus dan Dilema Kertas Milimeter",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.027337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kolong_tempat_tidur.md",
+      "title": "Sesuatu Mengintai Di Bawah Ranjangmu Mungkin Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.027337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_koper.md",
+      "title": "Komplikasi Karbon Koper Ketinggalan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.028340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kota_obat.md",
+      "title": "Farmasi Fantastis Alat Tulis Absurd",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.028340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kotak_kardus.md",
+      "title": "Misteri Karton Alat Tulis Absurd",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.029344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kotak_pensil.md",
+      "title": "Revolusi Dimulai dari Kotak Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.029344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kristal_salju.md",
+      "title": "Institut Kristalografi Terapan Barnaby Grumbles",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.030845+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kuburan_kapal.md",
+      "title": "Perangkat Belajar Tenggelam Terbaik",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.031432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kubus_rubik.md",
+      "title": "Teka Teki Warna Warni Meja Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.031432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kuda_nil.md",
+      "title": "Misteri Rautan Pensil di Bawah Kuda Nil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.032434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_kue_macaron.md",
+      "title": "Pena Penghapus Rasa Frambos",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.032434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kue_mochi.md",
+      "title": "Misteri Perlengkapan Kenyal",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.033453+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "alat_sekolah_kunci_inggris.md",
+      "title": "Kreativitas Membutuhkan Alat Berat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.033453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kupon_diskon.md",
+      "title": "Kupon Kiamat Buku Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.034456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_kupu-kupu.md",
+      "title": "Pergulatan Pensil Melawan Kepakan Sayap",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.037921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kursi_beroda.md",
+      "title": "Perabotan Pendidikan Bergerak Sendiri",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.038926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_kursi_goyang.md",
+      "title": "Kursi Goyang dan Persamaan Kuadrat yang Menenangkan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.039924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_label_harga.md",
+      "title": "Misteri Stiker Harga Toko Pak Sastro",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.039924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_labirin.md",
+      "title": "Misteri Geometris Ruang Penyimpanan Tiga Belas",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.041420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_lada_hitam.md",
+      "title": "Operasi Gerilya Lada di SMAN 9½",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.041420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_lagu_anak-anak.md",
+      "title": "Simfoni Penghapus Cicak",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.042421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_lagu_jadul.md",
+      "title": "Elegi Penghapus dan Simfoni Kaset Kusut",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.042421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_lampion.md",
+      "title": "Musim Cahaya dan Krisis Grafit",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.046600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_lampu_petromax.md",
+      "title": "Perkara Sumbu dan Skala Sentimental",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.047600+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_lampu_sorot.md",
+      "title": "Misteri Optik di Lapangan Berdebu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.047600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_lampu_tidur.md",
+      "title": "Misteri Penghapus Amnesia dan Lampu Jamur Ungu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.048599+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_latihan_kebugaran.md",
+      "title": "Kurikulum Keringat Alat Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.048599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_layang-layang.md",
+      "title": "Regulasi Angin Dan Kertas Warna",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.048599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_layout_dark_mode.md",
+      "title": "Kegelapan Ergonomis Merajalela",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.049997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_lemari_laci.md",
+      "title": "Misteri Geometris Penghapus Segitiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.049997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_lilin_ulang_tahun.md",
+      "title": "Prosedur Standar Pensil Tumpul",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.049997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_loket.md",
+      "title": "Operasi Penghapus Regulasi Tujuh B",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.051453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_lumpur.md",
+      "title": "Manual Selamat dari Lumpur Edukatif",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.051453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_mahkota.md",
+      "title": "Riwayat Singkat Kerajaan Kotak Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.052456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_mahluk_mitologi.md",
+      "title": "Misteri Ventilasi dan Artefak Papirus Modern",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.053034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_main_hujan.md",
+      "title": "Fenomena Penghapus Karet Ketika Basah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.053034+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_makanan_beku.md",
+      "title": "Operasi Krayon Dingin",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.054385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_makanan_impor.md",
+      "title": "Ketika Rautan Pensil Jatuh Cinta Pada Keju Belanda",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.054385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_makanan_mentah.md",
+      "title": "Konsorsium Kuliner Kutikula Kayu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.056519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_manisan.md",
+      "title": "Formulir Foya Foya Fantastis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.056519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_marmer.md",
+      "title": "Misteri Marmer Minus Logika",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.057522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_masker_wajah.md",
+      "title": "Kehebohan Kosmetik Kotak Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.057522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_maskot_hewan.md",
+      "title": "Insiden Ilustrator Hilang di Institusi Itu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.058378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_mata_kucing.md",
+      "title": "Cahaya dari Dasar Tempat Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.058378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_medali.md",
+      "title": "Prestasi Absurd Penghapus Anti Gravitasi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.058378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_meja_bundar_ksatria.md",
+      "title": "Perang Suci Alat Tulis Sekolah Menengah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.059513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_meme_lucu.md",
+      "title": "Manual Keselamatan Rautan Berputar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.059513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_menanam_padi.md",
+      "title": "Kurikulum Pembajak Sawah Dadakan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.060682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_mengukus_(steaming).md",
+      "title": "Misteri Pensil Lembek dan Penghapus Beraroma Rempah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.060682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_mentega.md",
+      "title": "Licinnya Jalan Menuju Kelulusan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.061685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_mercusuar.md",
+      "title": "Menara Pensil Penjaga Pantai",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.062177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_meriam.md",
+      "title": "Balada Pensil dan Peluru Meriam",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.062177+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_mesin_jet.md",
+      "title": "Kegemilangan Miniatur Roket Penghapus",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.063179+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_mesin_tik.md",
+      "title": "Kode Rahasia Penghapus",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.063179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_mesin_uap.md",
+      "title": "Logaritma Pensil Berasap",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.064459+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_meteor_jatuh.md",
+      "title": "Runcing Sempurna Langit Terbelah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.064459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_metode_modern_pesugihan_instan.md",
+      "title": "Pensil Takdir dan Penghapus Nasib",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.065459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_minotaur.md",
+      "title": "Labirin Kertas Bufalo Milik Bapak Taurus",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.065459+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_minuman_kaleng.md",
+      "title": "Cairan Pendorong Prestasi Semesta",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.066689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_minyak_goreng.md",
+      "title": "Insiden Pelicin Kurikulum",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.066689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_monopoli.md",
+      "title": "Pensil Yang Mengguncang Imperium Kertas",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.067734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_monumen.md",
+      "title": "Insiden Pensil Lancip di Tugu Aspirasi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.067734+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_sekolah_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Hari Pensil Terbang Nasional",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.068747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_nama_produk.md",
+      "title": "Insiden Penghapus Multiguna dan Konspirasi Formulir",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.068747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_neanderthal.md",
+      "title": "Evolusi Alat Tulis Yang Agak Terlewatkan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.069772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_nitrogen_cair.md",
+      "title": "Insiden Pembekuan Alat Tulis Skala Kecil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.069772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_nonton_maraton_(binge_watching).md",
+      "title": "Ergonomi Episode Terakhir",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.071065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_oksigen.md",
+      "title": "Fenomena Oksidasi Alat Tulis yang Meresahkan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.072577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_oven_(utk_makanan).md",
+      "title": "Panggang Pikiranmu Nak",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.074600+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_pabrik.md",
+      "title": "Prosedur Operasional Standar Kegelisahan Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.074600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_panci_presto.md",
+      "title": "Eksperimen Desis Ultra Rahasia",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.075609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_panel_kontrol.md",
+      "title": "Operasi Ungu Lembayung di Ruang Bawah Tanah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.075609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_papan_tulis.md",
+      "title": "Saga Kapur Berpikir dan Papan Tulis Keras Kepala",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.076611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_partikel_subatomik.md",
+      "title": "Rautan Pensil Penyebab Singularitas Kantin",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.076611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pasar_malam.md",
+      "title": "Misteri Pensil Penghilang Logika",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.077488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pasar_ternak.md",
+      "title": "Regulasi Rautan dan Sapi Perah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.077488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pasir_hisap.md",
+      "title": "Geografi Terapan yang Sedikit Terlalu Basah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.077488+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_patung_manusia_salju.md",
+      "title": "Proyeksi Pendinginan Alat Tulis Kantor",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.078604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Amuba Emas dan Misteri Penghapus Pelupa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.078604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pejabat_penting.md",
+      "title": "Protokol Pensil Dua Garis Biru",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.079829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_pelapisan_krom.md",
+      "title": "Pensil Pembawa Pesan Purba dan Bencana Krom Lainnya",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.079829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pelet_makanan_ternak.md",
+      "title": "Manifesto Pensil Tujuh Warna",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.080831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pembajakan_(konteks_pertanian).md",
+      "title": "Persekutuan Alat Tulis Pembajak Ladang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.081515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_penghapus_karet.md",
+      "title": "Misteri Penghapus dan Prosedur Evakuasi Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.081515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_penghapus_papan_tulis.md",
+      "title": "Benda Berbulu Pembersih Kebohongan Papan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.082607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_penimbunan_(hoarding_disorder).md",
+      "title": "Timbunan Alat Tulis Demi Kemanusiaan Masa Depan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.082607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_penjilidan.md",
+      "title": "Benang Beige Penentu Nasib",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.082607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_penumbuh_rambut.md",
+      "title": "Epifani Filamen Fluoresens",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.084079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_penyeberangan_jalan.md",
+      "title": "Manual Melintasi Marka Demi Sebatang Stabilo",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.084079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pepaya.md",
+      "title": "Misteri Getah Emas Sekolah Tunas Harapan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.085082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_percetakan.md",
+      "title": "Revolusi Alat Tulis Bebek Antariksa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.085614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_permainan_bekel.md",
+      "title": "Operasi Penghapus dan Balada Bola Pantul",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.085614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_permainan_roguelike.md",
+      "title": "Anomali Alat Tulis Kelas 4B",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.086616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_permainan_tebak_kata.md",
+      "title": "Insiden Pensil HB di Jam Ketiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.086616+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_perpustakaan.md",
+      "title": "Rahasia Runcing Di Lorong Literasi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.086616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_piala_kemenangan.md",
+      "title": "Trofi Yang Menggugurkan Semangat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.087992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Revolusi Magenta yang Gagal Total",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.087992+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "alat_sekolah_pintu_keluar.md",
+      "title": "Kasus Penghapus Pai Apel dan Eksit Strategis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.088995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_pipa_pvc.md",
+      "title": "Saga Pipa Akademik Sonata Tujuh",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.089375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pipa_rokok.md",
+      "title": "Rencana Penggaris Melengkung Sempurna",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.089881+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_piramid.md",
+      "title": "Geometri Ganjil Kantor Cikarang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.090636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_plat_nomer_kendaraan.md",
+      "title": "Kode Etik Pensil dan Misteri Plat B 1234 XYZ",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.090636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_plot_twist.md",
+      "title": "Kiamat Lokal di Meja Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.091590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_pohon_sakura.md",
+      "title": "Insiden Alat Tulis Merona Bangsa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.091590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pompa_vakum.md",
+      "title": "Revolusi Ruang Hampa di Meja Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.091590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_prasasti.md",
+      "title": "Epigrafi Urinal dan Misteri Penghapus Kuno",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.092998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_proposal_bisnis.md",
+      "title": "Konspirasi Serutan Pensil Tujuh Mata Pisau",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.092998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_proyektor_presentasi.md",
+      "title": "Cahaya Terlarang Pemantik Absurditas",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.092998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_pulau_terpencil.md",
+      "title": "Geometri Kiamat Kecil di Khatulistiwa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.094444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_rak_buku.md",
+      "title": "Anomali Alat Tulis di Sektor Tujuh",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.094444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_ramalan_bintang.md",
+      "title": "Nasib Tertulis di Sampul Buku Matematika",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.094444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_rapat_rutin.md",
+      "title": "Konspirasi Penghapus dan Kudeta Jangka Sorong",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.095809+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_rice_cooker.md",
+      "title": "Riwayat Singkat Kehangatan Pendidikan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.095809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_roda_keberuntungan.md",
+      "title": "Takdir Pensil Di Gerbang Nasib",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.096916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_ruang_guru.md",
+      "title": "Misteri Klip Kertas yang Terlipat Secara Diagonal",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.097919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_ruang_istirahat.md",
+      "title": "Manual Pengoperasian Ruang Guru Edisi Darurat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.099715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_rumput.md",
+      "title": "Rumput Itu Selalu Lebih Runcing Di Sebelah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.099715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_sabun_cuci_tangan.md",
+      "title": "Rencana Licik Perkakas Tulis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.100717+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_saham.md",
+      "title": "Ekonomi Penghapus Meroket Tajam",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.101368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_salon_kecantikan.md",
+      "title": "Operasi Pensil Mekanik dan Serum Pelurus Rambut",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.101368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_saluran_got.md",
+      "title": "Konspirasi Penghapus Alpukat dan Misteri Gorong-Gorong",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.102489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_santan_kelapa.md",
+      "title": "Insiden Cairan Eksotis di Ruang Kelas Tiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.102489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_saos_tomat.md",
+      "title": "Misteri Saus Merah di Jam Pelajaran Matematika",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.102489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_scrabble.md",
+      "title": "Perebutan Dominasi Alfabet di Meja Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.103835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_script_otomatis.md",
+      "title": "Saga Pensil Pembangkang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.103835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Hirarki Alat Tulis Sekolah Menengah Pertama",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.104837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_sebatang_bambu.md",
+      "title": "Misteri Penghapus yang Terlalu Jujur",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.105289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Empat Kaki Tanpa Henti",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.105289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_seledri.md",
+      "title": "Penggaris Beraroma Sayuran dan Konspirasi Kantin",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.106291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_semprotan_serangga.md",
+      "title": "Kumbang Kotak dan Logika Cair",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.106291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Runcingkan Saja Semuanya",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.106291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_serbet_meja.md",
+      "title": "Kronik Kekacauan Alat Tulis Ruang Guru",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.107585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_seruling.md",
+      "title": "Nada Sumbang Alat Tulis Sekolah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.107585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_servis_online_berbayar.md",
+      "title": "Fenomena Subskripsi Alat Tulis Wajib",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.108589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_shower_gel.md",
+      "title": "Insiden Gel Mandi dan Kelenturan Pensil yang Tak Terduga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.109318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_singgasana.md",
+      "title": "Tahta Penggaris Kerajaan Yang Hilang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.109318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_sisa_makanan.md",
+      "title": "Perkara Serutan Pensil dan Konspirasi Sisa Bekal",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.109318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_sistem_gacha.md",
+      "title": "Nasib di Ujung Koin Seribu Rupiah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.110437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_sistem_operasi_komputer.md",
+      "title": "Debakel Digital di Meja Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.110437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_sistem_penanggalan.md",
+      "title": "Kronologi Penghapus Papan Tulis Berdebu",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.111679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_slow_cooking.md",
+      "title": "Pergulatan Kuliner Geometris",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.111679+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_sop_ayam.md",
+      "title": "Misteri Kuah Kaldu dan Batang Grafit",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.112681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_sop_buntut.md",
+      "title": "Misteri Semerbak Kuah di Meja Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.112681+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_spesimen_yang_diawetkan.md",
+      "title": "Kepunahan Jangka di Lorong Sains",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.113817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_spons_cuci_piring.md",
+      "title": "Misteri Benda Kanselaria Berbusa",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.113817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Agenda Rahasia Penggaris Loyo",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.114819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Insiden Logam Kecil Penyatu Semesta Kertas",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.115782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_stasiun_kereta_api.md",
+      "title": "Ode untuk Karet Penghapus yang Hilang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.115782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_stempel.md",
+      "title": "Operasi Penyelamatan Stempel Berpredikat Nyaris Memuaskan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.116685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_stiker_anak-anak.md",
+      "title": "Nasib Dunia Tergantung Pada Kertas Warna Warni",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.116685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_stop_kontak_listrik.md",
+      "title": "Perang Dingin Melawan Lubang Listrik",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.116685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_suara_pengumuman.md",
+      "title": "Proklamasi Penghapus dan Konspirasi Koridor",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.118132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_t-rex.md",
+      "title": "Misteri Alat Tulis dan Reptil Kantor yang Meresahkan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.118132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_taksi.md",
+      "title": "Perjalanan Geometris Menuju Kekacauan Terkendali",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.119134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tali_jemuran.md",
+      "title": "Ekspedisi Epik Menuju Gantungan Tekstil Terlupakan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.119621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tali_rafia.md",
+      "title": "Simfoni Serutan dan Senar Sintetis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.119621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tali_tambang.md",
+      "title": "Simpul Logika dan Kekusutan Kurikulum",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.120624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tali_untuk_loncat_tali.md",
+      "title": "Prosedur Pengadaan Lompatan Presisi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.120624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_taman_bermain.md",
+      "title": "Perosotan Ini Membutuhkan Formulir Tiga Rangkap",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.120624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_taman_kota.md",
+      "title": "Misteri Ransel Kosong Melompong",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.121925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_taman_safari.md",
+      "title": "Penggaris Hilang Di Antara Moncong Lembab",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.121925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tanda_seru.md",
+      "title": "Kepanikan Titik Dua Vertikal",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.121925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tanda_tanya.md",
+      "title": "Misteri Geometris Di Dasar Tas Sekolah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.123278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_tanduk_rusa.md",
+      "title": "Perihal Pensil Yang Menolak Menggambar Mamalia Bercula",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.123767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tanggal_merah_di_kalender.md",
+      "title": "Entitas Karet dan Kepanikan Kalender",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.123767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_taplak_meja.md",
+      "title": "Kegaduhan Di Atas Serat Sintetis",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.124769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_teknik_sampling.md",
+      "title": "Proyek Rahasia Para Pemegang Pensil",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.125333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_telenan_(alas_memotong).md",
+      "title": "Insiden Telenan Akademis Tujuh Belas Agustus",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.125333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_telepon_umum_jadul.md",
+      "title": "Misteri Dering Logam dan Karet Penghilang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.126335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_teleskop.md",
+      "title": "Misteri Lensa Jemuran Jupiter",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.126335+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_telur_(hasil_unggas_piaraan).md",
+      "title": "Konspirasi Cangkang dan Kutukan Penggaris Fleksibel",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:49.126335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tepung_tapioka.md",
+      "title": "Misteri Bubuk Putih di Koridor Tiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.127682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_termometer.md",
+      "title": "Kegemparan Termometer Suhu Optimal Ruangan Belajar",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.127682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_termos.md",
+      "title": "備品室のサーモス事変",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.128685+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "alat_sekolah_terowongan.md",
+      "title": "Ekspedisi Alat Tulis Menuju Pusat Kekacauan Lokal",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.128685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_terumbu_karang.md",
+      "title": "Keajaiban Selokan Warna-Warni",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.129790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tikar_anyaman.md",
+      "title": "Misteri Geometris di Lantai Tiga",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.129790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_tiket_konser.md",
+      "title": "Kepanikan Pensil Dan Simfoni Tiket",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.130927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_timbangan_badan.md",
+      "title": "Regulasi Berat Perlengkapan Belajar Tentu Saja Penting",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.130927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_tirai_jendela.md",
+      "title": "Misteri Tirai Gorden Dan Pensil Dua Huruf",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.132247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_tisu_toilet.md",
+      "title": "Kehebohan Higienis di Ruang Belajar Empat Bravo",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.132247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_topi_fedora.md",
+      "title": "Insiden Penyusutan Karet Abadi",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.132247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_topi_timah.md",
+      "title": "Konspirasi Penghapus Merkurius",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.133247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_tornado.md",
+      "title": "Hari Penghapus Alpukat Terbang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.133247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_travel_murah.md",
+      "title": "Ekspedisi Edukatif Ultra Hemat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.134511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_tupai.md",
+      "title": "Invasi Penghapus Merah Muda",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.134511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_ukuran_spasi.md",
+      "title": "Ketelitian Presisi Milimeter Keempat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.134511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_ulat_bulu.md",
+      "title": "Serangan Berbulu di Lorong Pendidikan",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.135944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_visual_novel.md",
+      "title": "Riwayat Runcing Sebatang Pensil 2B",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.135944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_voucher_belanja.md",
+      "title": "Kupon Kosmik Koperasi Sekolah",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.136945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_sekolah_wajan_penggorengan.md",
+      "title": "Kronik Pelumeran Busur Derajat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.136945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_sekolah_waterpark.md",
+      "title": "Riwayat Seluncur Geometris",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.136945+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_writer_s_block.md",
+      "title": "Pemberontakan Alat Tulis di Meja Nomor Empat",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.138312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_sekolah_zat_besi.md",
+      "title": "Gravitasi Alat Tulis Bambang",
+      "path": "gemini/benda/159 Alat Sekolah/alat_sekolah_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:49.138312+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 389,
+  "readingTimeMinutes": 1978,
+  "totalFileCount": 389,
+  "totalReadingTimeMinutes": 1978,
+  "lastUpdated": "2025-05-09T03:34:08.174420+00:00"
+}

@@ -1,0 +1,3883 @@
+{
+  "name": "108 Asinan Acar",
+  "path": "gemini/benda/108 Asinan Acar",
+  "files": [
+    {
+      "name": "asinan_acar_Angket_Yang_Aneh.md",
+      "title": "Riwayat Sebuah Keingintahuan yang Direndam Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Angket_Yang_Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.775996+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Balon_Udara.md",
+      "title": "Perjalanan Asam Manis Menuju Cakrawala Mentimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Balon_Udara.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.777358+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Ban_Bekas.md",
+      "title": "Balada Asinan Karet Bundar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Ban_Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.777917+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Batu_Bata.md",
+      "title": "Riwayat Asam Manis Batu Bata Kota Gerabah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Batu_Bata.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.777917+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Bawang_Putih.md",
+      "title": "Balada Siung Emas dan Cuka Cap Merpati Ngambek",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Bawang_Putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.778999+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Bebek.md",
+      "title": "Kidung Cuka dan Dengkur Kwek di Muara Bumbu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.779405+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Beras.md",
+      "title": "Melodi Sebutir Nasi dan Teka-teki Stoples Acar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Beras.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.779405+00:00",
+      "readingTimeMinutes": 17
+    },
+    {
+      "name": "asinan_acar_Botol_Kaca.md",
+      "title": "Riwayat Asam Manis Sebotol Kaca Warisan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Botol_Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.780407+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_Buah_Nanas.md",
+      "title": "Saga Fermentasi Fruktosa Fantastis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Buah_Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.780407+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Buku_Catatan.md",
+      "title": "Goresan Cuka di Lembar Kertas Kusut",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Buku_Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.781404+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_Bunga_Mawar.md",
+      "title": "Harmoni Asam Manis di Antara Kelopak dan Stoples",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Bunga_Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.781404+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_CSS_di_html.md",
+      "title": "Kode Renyah Berkuah Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.782406+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_Cendol.md",
+      "title": "Harmoni Kenyal di Kota Acarawang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.782406+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Cermin.md",
+      "title": "Ketika Refleksi Menjadi Acar Mangga Pilihan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.782406+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_DLC_(Downloadable_Content).md",
+      "title": "Revolusi Toples Rasa Digital",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.783810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_Dasi_Kupu-kupu.md",
+      "title": "Simfoni Asam Manis Dasi dan Dendam Kesumat Sebaskom Sayuran",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Dasi_Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.783810+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "asinan_acar_Drama_Radio.md",
+      "title": "Hikayat Frekuensi Rasa dan Gema Nusantara",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Drama_Radio.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.785193+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Ember_air.md",
+      "title": "Simfoni Rasa di Tepi Genangan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Ember_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.785193+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "asinan_acar_GPU_terbaru.md",
+      "title": "Kegilaan Piksel Fermentasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.786213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_Gamelan.md",
+      "title": "Dentuman Acar Mentimun Penyelamat Orkestra",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.786213+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Gelas.md",
+      "title": "Kidung Cuka di Lembah Khayal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.787256+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Gudang.md",
+      "title": "Balada Bawang dan Timun di Penyimpanan Nomero Uno",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.788423+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_Halaman_rumah.md",
+      "title": "Perihal Guci dan Timun yang Berkonspirasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Halaman_rumah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.788423+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Highlighter_warna-warni.md",
+      "title": "Kudeta Toples Acar di Divisi Pengarsipan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.789425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_Jalan_Setapak.md",
+      "title": "Hikayat Fermentasi di Pinggir Rawa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Jalan_Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.789425+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Jam_Dinding.md",
+      "title": "Denting Acar di Tengah Malam Hening",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Jam_Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.790475+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Jeruk.md",
+      "title": "Legenda Cuka Tujuh Turunan dan Buah Oranye yang Merajuk",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.790475+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Kacang.md",
+      "title": "Elegi Sebakul Cuka dan Konspirasi Kulit Ari",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.791477+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Kambing.md",
+      "title": "Kisah Fermentasi Tak Terduga di Padang Rumput Beraroma Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.791477+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Kasur.md",
+      "title": "Balada Ranjang Rasa Cuka Apel di Kota Acar Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.793699+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Kebun_binatang.md",
+      "title": "Balada Asam Manis Kancil Cerdik dan Stoples Raksasa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kebun_binatang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.793699+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Keju.md",
+      "title": "Harmoni Asam Laktat dan Kasein yang Meresahkan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Keju.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.794700+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Kendi_Tanah_Liat.md",
+      "title": "Elegi Stoples Mentimun yang Berdansa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kendi_Tanah_Liat.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.795702+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Keranjang.md",
+      "title": "Kisah Keranjang Anyam dan Keajaiban Cuka Apel",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Keranjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.795702+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Kipas_Angin.md",
+      "title": "Elegi Sebuah Kipas Angin dan Stoples Acar yang Merenung",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kipas_Angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.796920+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Kopi_Bubuk.md",
+      "title": "Aroma Cuka dan Ampas Kopi di Langit Ketujuh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kopi_Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.796920+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Korek_Api.md",
+      "title": "Dilema Batang Fosfor dan Cuka Tujuh Turunan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Korek_Api.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.797922+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Kue_lebaran.md",
+      "title": "Simfoni Rasa di Persimpangan Toples",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kue_lebaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.798599+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Kunci_Gembok.md",
+      "title": "Balada Mentimun Karatan dan Kunci Kehilangan Arah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Kunci_Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.798599+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Lampu_Minyak.md",
+      "title": "Riwayat Wangi Cuka dan Kedipan Minyak Lampu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Lampu_Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.799602+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Lem_Super.md",
+      "title": "Dilema Lengket di Warung Acar Pak Bejo",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Lem_Super.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.799602+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Lilin.md",
+      "title": "Hikayat Acar Menyala dan Lilin Aroma Terasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.800537+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Lonceng.md",
+      "title": "Harmoni Asam di Negeri Krenyes",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.800537+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Mainan_Anak-anak.md",
+      "title": "Kisah Toples Ajaib dan Yoyo yang Berfilsafat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Mainan_Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.800537+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Meja.md",
+      "title": "Kisah Pualam Pemikat Selera dan Kucing Pengamat Semesta",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.801926+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Mesin_Babbage.md",
+      "title": "Acar Pikiran Mekanis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.801926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_Mie_Instan.md",
+      "title": "Elegi untuk Semangkuk Kehangatan yang Hilang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Mie_Instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.802996+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Oreo.md",
+      "title": "Harmoni Rasa di Persimpangan Takdir Cuka dan Krim",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.802996+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "asinan_acar_Pakan_Ternak.md",
+      "title": "Harmoni Rasa di Kandang Unggas",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Pakan_Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.804296+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Patung.md",
+      "title": "Kisah Pekat Cuka dan Kaku Perunggu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Patung.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.804296+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Pelelangan.md",
+      "title": "Kegemparan Toples Acar Tujuh Warna di Balai Lelang Asam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.805387+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Permen_Karet.md",
+      "title": "Kisah Getas dan Kegetiran di Persimpangan Kuini",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Permen_Karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.805387+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Piring.md",
+      "title": "Saga Wadah dan Rendaman Ajaib",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.806390+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "asinan_acar_Pisang.md",
+      "title": "Kisah Asam Manis Buah Khayalan yang Menggelitik Saraf Tawa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.806390+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Pohon_kelapa.md",
+      "title": "Resonansi Rasa di Pantai Goyang Lidah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Pohon_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.807472+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "asinan_acar_Roti_Bakar.md",
+      "title": "Saga Panggangan Keseimbangan Rasa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Roti_Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.807472+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Roti_Tawar.md",
+      "title": "Kisah Remah dan Cuka di Persimpangan Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Roti_Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.808474+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Sandal_Jepit.md",
+      "title": "Alkisah Sepasang Alas Kaki dan Kuah Cuka Penuh Teka-Teki",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sandal_Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.808474+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Sapi.md",
+      "title": "Lengkuhan Kritis dari Sang Maestro Berkaki Empat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.809485+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Sapu_Lidi.md",
+      "title": "Keseimbangan Asam Manis Semesta Dalam Sebatang Penyapu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sapu_Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.809485+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Selang_Air.md",
+      "title": "Elegi Pipa Penyemprot Kemilau di Pagi Hari yang Aneh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Selang_Air.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.810660+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "asinan_acar_Semangka.md",
+      "title": "Kisah Kemerdekaan Sebuah Biji dari Belenggu Manisnya Daging Buah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.810660+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Sendok_garpu.md",
+      "title": "Hikayat Sendok Pengharmoni Cita Rasa Semesta",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sendok_garpu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.811672+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Sepatu.md",
+      "title": "Elegi Cuka untuk Kaki yang Lelah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.811672+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_Setrika.md",
+      "title": "Simfoni Uap dan Renyahnya Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.812740+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_Sikat_Gigi.md",
+      "title": "Pergumulan Sengit Cuka Apel dan Bulu Nilon di Cakrawala Senja",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sikat_Gigi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.812740+00:00",
+      "readingTimeMinutes": 16
+    },
+    {
+      "name": "asinan_acar_Sisir.md",
+      "title": "Balada Garpu Asam dan Gerigi Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.813922+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Sofa.md",
+      "title": "Misteri Ranjang Duduk di Kota Rintik Abadi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.813922+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_Sosis.md",
+      "title": "Sebuah Epopeya Tentang Usaha Mengawetkan Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.814924+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "asinan_acar_Sprei.md",
+      "title": "Balada Sepotong Kain dan Stoples Ajaib Penuh Asam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.814924+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "asinan_acar_TV_hitam_putih.md",
+      "title": "Frekuensi Fermentasi Kakek Buyut",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.816014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_Tanaman_hias.md",
+      "title": "Balada Anggrek yang Mendambakan Keasaman Hakiki",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Tanaman_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.816014+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_Wortel.md",
+      "title": "Simfoni Asam Manis di Persimpangan Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.817017+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_abakus_sempoa.md",
+      "title": "Algoritma Bawang Bombay",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.817017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_abominable_snowman.md",
+      "title": "Kelezatan Beku di Ketinggian Absurd",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.817017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_acara_sains_populer_di_tv.md",
+      "title": "Asinan Kosmik dan Kontroversi Kubis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.818407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_acara_tv_jadul.md",
+      "title": "Fermentasi Frekuensi Fana",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.818407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_adonan_semen.md",
+      "title": "Operasi Mentimun Beton",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.818407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_agenda_kerja.md",
+      "title": "Simfoni Cuka dan Kertas Jadwal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.819813+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_air_kelapa.md",
+      "title": "Memo Asam Manis Nomor Tujuh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.819813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_air_putih.md",
+      "title": "Elegi Stoples Kosong dan Awan yang Punya Selera",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.820816+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_alat_dapur.md",
+      "title": "Regulasi Acar Timun Nasional",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.821339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_alat_kantor.md",
+      "title": "Epope Acar dan Klip Kertas yang Terlupakan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.821339+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "asinan_acar_alat_medis.md",
+      "title": "Fermentasi Diagnostik Yang Meragukan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.822341+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_alat_olahraga.md",
+      "title": "Kesehatan Terfermentasi Maksimal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.822341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_alat_pel.md",
+      "title": "Balada Mentimun dan Pel Lantai Suci",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.822341+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_alat_pembuka_botol.md",
+      "title": "Rahasia Asem Manis Pembuka Logam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.823745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_alat_pembuka_kaleng.md",
+      "title": "Insiden Fermentasi Frekuensi Tinggi Kompleks Melati",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.823745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_alat_peraga.md",
+      "title": "Kegemilangan Edukasi Berasam Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.824748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_alat_rumah_tangga.md",
+      "title": "Konspirasi Acar Mentimun dan Pemanggang Roti Filosofis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.825154+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_alat_sekolah.md",
+      "title": "Krisis Fermentasi Alat Tulis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.825154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_aliran_minimalis.md",
+      "title": "Esensi Keasaman Dalam Ruang Hampa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.826156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_amuba.md",
+      "title": "Mikrobiologi Fermentasi Tingkat Lanjut yang Bikin Pusing",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.826156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_anak_magang.md",
+      "title": "Manual Asimilasi Asinan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.827156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_angin_sepoi-sepoi.md",
+      "title": "Keajaiban Fermentasi Aerodinamis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.827156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_angka_keberuntungan.md",
+      "title": "Algoritma Acar Alogaritma",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.828174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_angka_sial.md",
+      "title": "Kronik Krispi Angka Ganjil",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.828174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_animatronik.md",
+      "title": "Warisan Acar Paling Berderit",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.828174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_antrian_panjang.md",
+      "title": "Saga Penantian Sebungkus Kenikmatan Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.829623+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_api_unggun.md",
+      "title": "Konservasi Kosmik Rasa Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.829623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_apokalips_zombie.md",
+      "title": "Krisis Cuka Global Skala Lokal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.830625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_aromaterapi.md",
+      "title": "Balada Stoples Beraroma Hujan Sore",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.831181+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "asinan_acar_asap_tebal.md",
+      "title": "Balada Asap Cuka dan Pikiran yang Diawetkan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.831181+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_aspirin.md",
+      "title": "Insiden Lobak Penghilang Pusing",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.832183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_atap_genteng.md",
+      "title": "Pergolakan Asam di Atas Permukaan Merah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.832183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_babi_hutan.md",
+      "title": "Balada Acar Pamungkas dan Babi Hutan Merenung di Kota Lembek",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.832183+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_baca_pidato.md",
+      "title": "Keasaman Yang Mengguncang Kelurahan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.833583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_bahasa_buatan.md",
+      "title": "Konferensi Konsonan Cuka Ketimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.833583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_bahasa_hewan.md",
+      "title": "Komplikasi Fermentasi dan Konversasi Fauna",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.834586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_baju_selam.md",
+      "title": "Intrik Fermentasi Di Laut Asin",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.835223+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_baking_soda.md",
+      "title": "Konspirasi Kubis Berkarbonasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.835223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_balai_kota.md",
+      "title": "Balada Stoples Keramat di Pusat Pemerintahan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.836226+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_balapan_karung.md",
+      "title": "Perlombaan Menggelegak Rasa Asam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.836226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_balon_udara_mainan.md",
+      "title": "Proyek Peluncuran Sayuran Asam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.837160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_bambu.md",
+      "title": "Keajaiban Fermentasi Filosifis Pinggir Desa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.837160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_bandara.md",
+      "title": "Kudapan Pemicu Kepanikan Global",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.837160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_bangku_sekolah.md",
+      "title": "Operasi Pengasinan di Ruang Kelas Empat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.838589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_bantal_leher.md",
+      "title": "Solusi Fermentasi Servikal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.839062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_barang_KW_imitasi.md",
+      "title": "Inspeksi Mendadak Fermentasi Imitasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.839062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_barang_dari_kayu.md",
+      "title": "Kisah Acar Paling Dinanti Yang Ternyata Bukan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.840081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_barang_sekali_pakai.md",
+      "title": "Kudapan Asam Penyegel Nasib",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.840081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_baterai.md",
+      "title": "Krisis Cuka Penyala Semesta Lokal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.841113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_batu_karang.md",
+      "title": "Fermentasi Karang Pengubah Nasib",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.841113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_batu_permata.md",
+      "title": "Krisis Kristal dalam Stoples Ketimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.841113+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_batu_sungai.md",
+      "title": "Kisah Batu Sungai yang Diasinkan Secara Serampangan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.842132+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_bayam.md",
+      "title": "Peraturan Acar Nasional Nomor Tujuh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.842132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_belajar_sistem_flashcard.md",
+      "title": "Metode Mengingat Mentimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.843152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_bengkel_servis_perbaikan.md",
+      "title": "Klinik Fermentasi Pak Bejo",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.843152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_berburu.md",
+      "title": "Ekspedisi Cuka Terakhir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.844182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_berlian.md",
+      "title": "Kegilaan Asem Manis di Kota Penuh Kilau",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.844840+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_beton.md",
+      "title": "Jalan Tol Rasa Mangga Muda",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.844840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_bilangan_tak_berhingga.md",
+      "title": "Guci Acar yang Menantang Kalkulus",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.845842+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_bintang_laut.md",
+      "title": "Rahasia Stoples Berbentuk Bintang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.845842+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_bis_kota.md",
+      "title": "Perjalanan Fermentasi Rute Empat Puluh Dua",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.845842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_blender_dapur.md",
+      "title": "Konspirasi Timun dan Simfoni Blender di Kota Kecapi Gemetar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.847225+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_bola_kristal.md",
+      "title": "Ramalan Renyah di Dalam Toples",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.847225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_bonsai.md",
+      "title": "Fermentasi Filosofis dan Flora Fluktuatif",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.848228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_bor_tanah.md",
+      "title": "Proyeksi Fermentasi Perut Bumi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.848228+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_botol_susu_bayi.md",
+      "title": "Legenda Cairan Fermentasi dalam Wadah Karet Kenyal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.848228+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_branding_produk.md",
+      "title": "Rekomendasi Acar yang Mengguncang Struktur Realitas Anda Sedikit",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.849593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_brownies_coklat.md",
+      "title": "Kegemparan Manis Asam di Kecubung Khayal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.849593+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_buah_apukat.md",
+      "title": "Pertarungan Sengit di Lorong Belakang Warteg",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.850594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_bubur_(konteks__makanan).md",
+      "title": "Ketika Cuka Bertemu Santan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.850594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_buket_bunga.md",
+      "title": "Harmoni Rasa Asam Manis di Persimpangan Kelopak",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.851831+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_buku_bergambar.md",
+      "title": "Piko Merah dan Stoples Keramat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.851831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_buku_mewarnai.md",
+      "title": "Krisis Kromatik Cuka Mentimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.852845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Pelarian Bahasa Asing yang Mengasam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.852845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_buku_tahunan.md",
+      "title": "Pertarungan Acar Abadi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.853847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_buku_teka-teki_silang.md",
+      "title": "TekaTeki Asam Manis Pak Tua Pelupa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.853847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_buku_tulis.md",
+      "title": "Rahasia Acar Pencerah Aksara",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.854762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_bumper_cars.md",
+      "title": "Tabrakan Asam Di Arena Riang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.854762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_bunga_bangkai.md",
+      "title": "Aroma Persaingan di Awang-Awang Udara",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.855834+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_bunga_matahari.md",
+      "title": "Balada Acar Mentimun dan Diplomasi Fotosintesis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.855834+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_burung_dodo.md",
+      "title": "Keajaiban Cuka Tujuh Turunan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.857051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_cacing_tanah.md",
+      "title": "Kelezatan Berlendir dari Kebun Belakang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.857051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_cahaya_bulan.md",
+      "title": "Nasib Acar di Bawah Tatapan Kosmik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.858058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_capybara.md",
+      "title": "Keseimbangan Kruk-Kruk di Republik Sambal Kecap",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.858058+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_cat_air.md",
+      "title": "Pigmen Acar Paling Cemerlang Semesta",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.859061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_caviar.md",
+      "title": "Ketika Acar Bertemu Telur Ikan Ningrat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.859061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_cawan_mangkok.md",
+      "title": "Pergulatan Mangkok Acar Terakhir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.860091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_celengan.md",
+      "title": "Tabungan Rasa Asam Manis Duniawi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.860091+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_cengkeh.md",
+      "title": "Nasib Acar Bangsa Tergantung Sebiji Cengkeh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.860091+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_centaur.md",
+      "title": "Kiamat Kecil dalam Larutan Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.861507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_cerita_versi_revisionis.md",
+      "title": "Revolusi Cuka dalam Toples",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.861507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_challenge_yg_viral.md",
+      "title": "Pergolakan Asam di Era Digital",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.862509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_cheat_game.md",
+      "title": "Kode Rahasia Acar Bawang Lanang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.863191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_cosplay.md",
+      "title": "Perang Dingin Toples Mentimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.863191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_cryptozoology.md",
+      "title": "Kegilaan Fermentasi di Tepian Hutan Terlarang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.864192+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_cumi-cumi.md",
+      "title": "Saga Acar Asin Sang Cephalopoda Cerewet",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.864192+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_dadu.md",
+      "title": "Gulungan Nasib di Toples Kedondong",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.864192+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_daerah_kutub.md",
+      "title": "Krisis Krusial Acar Kubis Arktik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.865605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Balada Persentase Ganjil dan Acar Puitis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.865605+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Asinan Penyebab Kegalauan Eksistensial Skala RT",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.866607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_dasar_palung_mariana.md",
+      "title": "Petualangan Asam Manis di Dasar Jurang Paling Dalam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.867246+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "asinan_acar_daun_kering.md",
+      "title": "Balada Stoples Kosong dan Vegetasi Rapuh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.867246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_debu.md",
+      "title": "Kudapan Krispi Berpartikel Mikroskopis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.868248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_deja_vu.md",
+      "title": "Stoples Memori Kedondong",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.868624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_di_atas_meja_makan.md",
+      "title": "Kudapan Pembuka Pintu Dimensi Keempat Mungkin",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.868624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_diet_keto.md",
+      "title": "Stoples Keramat Pembakar Lemak",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.869609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_diet_paleo.md",
+      "title": "Ancaman Asam Urat Purba",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.869609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_dispenser.md",
+      "title": "Mesin Pendingin Air yang Bercita Rasa Petualangan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.870611+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_dodecahedron.md",
+      "title": "Geometri Perendaman Dua Belas Sisi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.871296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_dramatic_entrance.md",
+      "title": "Insiden Acar dan Anomali Pintu Masuk",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.871296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_dramatic_exit.md",
+      "title": "Kudeta Toples Ketimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.872298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_dungeon_gelap.md",
+      "title": "Keajaiban Fermentasi di Lorong Bawah Tanah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.872298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_durian.md",
+      "title": "Aroma Harmoni di Kota Kecut Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.873206+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Telur Puyuh Perendam Jiwa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.873206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_efek_placebo.md",
+      "title": "Renyahnya Realitas Terfermentasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.873206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_ekspresi_wajah.md",
+      "title": "Misteri Wajah Meringis di Meja Kerja",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.874615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_emas_sepuhan.md",
+      "title": "Rahasia Kecut di Dasar Guci Emas",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.874615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_emoji_dan_atau_emoticon.md",
+      "title": "Balada Kecut Piksel di Desa Asem Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.874615+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_ending_alternatif.md",
+      "title": "Legenda Cairan Keruh Berbumbu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.876064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_flash_disk.md",
+      "title": "Perangkat Penyimpanan dan Fermentasi Fatal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.876064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_food_court.md",
+      "title": "Revolusi Rendaman Mentimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.877302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_foto_orang_penting_di_dinding.md",
+      "title": "StoplesWarisanDanTatapanSangPejabat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.877302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_fotokopi.md",
+      "title": "Pertarungan Sengit Aroma Cuka dan Debu Toner",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.878304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_gado-gado.md",
+      "title": "Komplotan Saus Kacang Melintir Dunia",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.878304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_game_RPG.md",
+      "title": "Petualangan Acar Terakhir Di Level Tujuh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.879081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_game_bajakan.md",
+      "title": "Timun Takdir dan Kode Bajakan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.880160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_game_open_world.md",
+      "title": "Fermentasi Piksel di Hamparan Virtual",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.880160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_ganggang.md",
+      "title": "Ketika Cuka Bertemu Klorofil di Persimpangan Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.881160+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_gantungan_baju.md",
+      "title": "Manifesto Gantungan Asam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.881160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_garansi.md",
+      "title": "Garansi Keabadian Rasa Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.882360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_gaya_dramatis.md",
+      "title": "Tragedi Toples Berembun di Lorong Tiga",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.882360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_gayung_air.md",
+      "title": "Opera Sabun Gayung dan Fermentasi Global",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.883364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_genangan.md",
+      "title": "Ketika Cuka Menguasai Kompleks",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.883961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_gergaji.md",
+      "title": "Regulasi Acar Raksasa Kecamatan Mekar Jaya",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.883961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_gorong-gorong_kota.md",
+      "title": "Balada Asinan Bawah Tanah dan Inspektur Kebersihan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.885164+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_grafika_komputer.md",
+      "title": "Piksel Pedas di Piring Digital",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.885164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_gramafon.md",
+      "title": "Simfoni Mentimun Asam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.886154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_green_energy.md",
+      "title": "Fermentasi Mengubah Segalanya",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.886154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_gulai_kambing.md",
+      "title": "Kudapan Pencetus Malapetaka Birokrasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.887156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_gurita.md",
+      "title": "Gurita Dalam Toples Kebingungan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.887156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_hadiah_promo.md",
+      "title": "Fermentasi Fatal Hadiah Gratis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.888055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_halloween.md",
+      "title": "Fermentasi Fatal di Malam Para Arwah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.888055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_handuk_mandi.md",
+      "title": "Misteri Stoples Acar Legendaris Itu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.889167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_happily_ever_after.md",
+      "title": "Legenda Cuka Kebahagiaan Abadi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.889167+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_hiasan_dinding.md",
+      "title": "Konflik Fermentasi Estetika Vertikal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.890088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_hidroponik.md",
+      "title": "Revolusi Rendaman Radikal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.890088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_higienitas.md",
+      "title": "Krisis Kubis Kolosal Kota Kecil",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.891038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_hitungan_1+1=2.md",
+      "title": "Kepastian Acar Dan Dilema Angka Dua",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.891038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_hompimpa.md",
+      "title": "Nasib Asin Di Ujung Hompimpa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.892040+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_idle_game.md",
+      "title": "Nasib Timun di Ujung Jari",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.892040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_igloo.md",
+      "title": "Kubah Asam di Khatulistiwa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.893266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_ikan_bandeng.md",
+      "title": "Elegi Seekor Ikan Berduri Halus yang Merindukan Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.893266+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_ikan_kepala.md",
+      "title": "Kepala Berpikir Jernih Setelah Terendam Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.894266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_ikan_sidat.md",
+      "title": "Anomali Asam Manis Belut Menggelikan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.894266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_ilalang_(alang-alang).md",
+      "title": "Mungkin Asinan Ini Akan Menyelamatkan Gajiku",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.895309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_info_genetik_DNA.md",
+      "title": "Keajaiban Asam Nukleat dalam Stoples Kaca",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.895309+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_interpretive_dance.md",
+      "title": "Gerakan Fermentasi Jiwa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.895309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Lemari Es Penyimpan Segalanya Kecuali Akal Sehat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.896752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_irigasi.md",
+      "title": "Saluran Air Berbumbu Rahasia",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.896752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_jadwal_mendadak.md",
+      "title": "Mentimun Melawan Mesin Memo",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.897942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jagung.md",
+      "title": "Fenomena Fermentasi Fotonik Pak Bejo",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.897942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_jahe.md",
+      "title": "Risalah Rahasia Rimpang Radikal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.898944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jajanan_pasar.md",
+      "title": "Penglipur Lara dalam Tabung Asinan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.898944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jaket.md",
+      "title": "Kegemparan Garmen Beraroma Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.899944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jaket_hujan.md",
+      "title": "Hujan Asam Rasa Ketimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.900515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_jam_pasir.md",
+      "title": "Kekacauan Asam Manis Berbutir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.900515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jam_saku.md",
+      "title": "Birokrasi Berair Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.901517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jamu_tradisional.md",
+      "title": "Riwayat Asam di Tepian Sungai Absurditas",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.901517+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_jamur.md",
+      "title": "Pergolakan Fermentasi Agung",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.901517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jamur_truffle.md",
+      "title": "Keajaiban Stoples Fermentasi Fungi Fenomenal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.902912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jaring_laba-laba.md",
+      "title": "Fenomena Fermentasi Fibrosa dari Fumbleton Bawah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.902912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jaring_nelayan.md",
+      "title": "Gurita Mengincar Mentimun Kesayangan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.903915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jaringan_server.md",
+      "title": "Jaringan Acar Pusat Data",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.903915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_jebakan_perangkap.md",
+      "title": "Operasi Toples Menggoda",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.905248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jembatan_gantung.md",
+      "title": "Jembatan Goyang Rasa Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.905248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_jepit_rambut.md",
+      "title": "Jepit Rambut Pembelah Molekul Acar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.906325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_jepitan_baju.md",
+      "title": "Konspirasi Jepitan Biru dan Timun Merajuk",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.907012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_jimat_keberuntungan.md",
+      "title": "Acar Keberuntungan Pak Barjo",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.907012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_jump_scare.md",
+      "title": "Kejutan Asam di Ruang Penyimpanan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.908014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kaca_pembesar.md",
+      "title": "Toples Ketimun Penentu Nasib",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.908014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_kafein.md",
+      "title": "Fermentasi Fatal Frekuensi Tinggi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.908014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kain_lap.md",
+      "title": "Perguruan Tinggi Lap dan Rendaman Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.909400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kain_sutra.md",
+      "title": "Fermentasi Fesyen Nona Sutra",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.909400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kaktus.md",
+      "title": "Dilema Fermentasi Sukulen",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.910402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kaldu.md",
+      "title": "Elegi Asam Sebuah Kaldu Kehidupan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.910912+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_kalender_meja.md",
+      "title": "Jadwal Penentuan Nasib Acar Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.910912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kalkun.md",
+      "title": "Burung Filosofis dan Bencana Fermentasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.910912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kamera_film.md",
+      "title": "Fermentasi Fokal Fatal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.910912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kamera_pinhole.md",
+      "title": "Rahasia Optik Sayuran Rendam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.912406+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kamera_polaroid.md",
+      "title": "Manual Asinan untuk Fotografer Bingung",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.912406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kaos_sablon.md",
+      "title": "Asinan Kiamat dan Sablon Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.913777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kapak_batu.md",
+      "title": "Kapak Prasejarah dan Kegelisahan Pencernaan Modern",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.913777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_kapur.md",
+      "title": "Krisis Renyah Melanda Kompetisi Acar Tahunan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.915054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kapur_barus_(camphor).md",
+      "title": "Aroma Asam Keabadian Lemari",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.915054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_karaoke.md",
+      "title": "Konser Kolosal Kubis Kemarin Sore",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.916056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_karet_gelang.md",
+      "title": "Saga Elastis Fermentasi Terlarang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.916056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kari_ayam.md",
+      "title": "Peristiwa Permentasi Paling Penting Pekan Ini",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.916968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_karnaval.md",
+      "title": "Festival Fermentasi dan Kepanikan Berputar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.916968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_kartu_koleksi.md",
+      "title": "Perburuan Pamungkas Acar Legendaris",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.917971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kartu_kredit.md",
+      "title": "Krisis Fermentasi Finansial Barnaby Buttercup",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.917971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_kartu_remi.md",
+      "title": "Sayuran Itu Selalu Menang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.917971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_karung_goni.md",
+      "title": "Regulasi Timun Aneh dan Karung Abadi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.919301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kastil_kuno.md",
+      "title": "Fermentasi Fatal di Kastil Asam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.919301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kata-kata_motivasi.md",
+      "title": "Fermentasi Pikiran Positif Mengubah Segalanya",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.920304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kayu_bakar.md",
+      "title": "Balada Sepotong Kayu Jati dan Stoples Acar yang Ambisius",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.920837+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_keamanan_siber.md",
+      "title": "Operasi Rendaman Siber Nyonya Kwek Kwek",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.921369+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_kebun_buah.md",
+      "title": "Balada Stoples Acar dan Buah Nangkadak Merajuk",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.921369+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_kebun_sayur.md",
+      "title": "Balada Stoples Acar Warisan dan Lobak Filosofis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kebun_sayur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.922371+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_kecap_manis.md",
+      "title": "Manifes Fermentasi Global",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.922371+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kecepatan_download.md",
+      "title": "Resonansi Timun Penyumbat Bandwidth",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.923574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kelinci.md",
+      "title": "Elegi Lobak Mengambang di Lautan Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.923574+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_kemenyan.md",
+      "title": "Fermentasi Beraroma Sakral",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.924576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kenaikan_gaji.md",
+      "title": "Simfoni Rasa di Meja Pimpinan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.925119+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_kenaikan_pangkat.md",
+      "title": "Birokrasi Fermentasi Tingkat Tinggi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.925119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kepadatan_penduduk.md",
+      "title": "Aroma Cuka di Tengah Himpitan Kehidupan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.926121+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_kepunahan_dinosaurus.md",
+      "title": "Fermentasi Fatal Fauna Fosil",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.926121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_keramba_ikan.md",
+      "title": "Fermentasi Fatal di Keramba Apung",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.926121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_keramik_antik.md",
+      "title": "Guci Cuka Pusaka Penyelamat Peradaban",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.927619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_keran_air.md",
+      "title": "Opera Sabotase Asinan di Simpang Pipa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.927619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kerang_mutiara.md",
+      "title": "Harmoni Garam dan Cangkang Mengkilap",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.928679+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "asinan_acar_kerja_part_time.md",
+      "title": "Fermentasi Takdir di Gerobak Dorong",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.930034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kertas_kado.md",
+      "title": "Konspirasi Mentimun Spiral dan Gulungan Motif Bahagia",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.930034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kertas_karbon.md",
+      "title": "Resep Kehidupan Dengan Sedikit Cuka Dan Banyak Karbon",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.931154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_keyboard_komputer.md",
+      "title": "Kombinasi Aneh Tombol dan Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.931154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_kincir_angin.md",
+      "title": "Kisah Renyah di Desa Angin Asoy",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.932168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_kloning_makhluk.md",
+      "title": "Fermentasi Fauna di Kota Keriput",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.932168+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_klub_debat.md",
+      "title": "Perdebatan Paling Mengasamkan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.932168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kolam_hias.md",
+      "title": "Kronik Kolam Cuka Bapak Sutarjo",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.933181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kolam_renang.md",
+      "title": "Krisis Klorin dan Ketimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.933996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kolong_tempat_tidur.md",
+      "title": "Misteri Fermentasi Ranjang Lipat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.933996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_komik_jepang_(manga).md",
+      "title": "Kedondong Kiamat Komik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.934998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kompor.md",
+      "title": "Drama Asam Manis Kompor Berdesis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.935418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_koper.md",
+      "title": "Balada Fermentasi Ruang-Waktu Koper Antik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.936213+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_kota_pintar_(smart_city).md",
+      "title": "Pemberontakan Kubis di Kota Serba Teratur",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.936213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kotak_kardus.md",
+      "title": "Manifesto Fermentasi Kardus",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.937215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kotak_obat.md",
+      "title": "Khasiat Ajaib dari Laci Farmasi Tua",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.937215+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_kotak_pensil.md",
+      "title": "Warisan Acar Paman Herman",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.938171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kristal_salju.md",
+      "title": "Presipitasi Paling Mengasamkan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.938171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kuburan_kapal.md",
+      "title": "Fermentasi Bahari di Pantai Puing",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.939173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kubus_rubik.md",
+      "title": "Teka-teki Asam di Kotak Berwarna",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.939173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kuda_nil.md",
+      "title": "Fermentasi Fauna Filosofis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.940077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kue_macaron.md",
+      "title": "Elegi Cuka Apel dan Merengue Merah Jambu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.940077+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_kue_mochi.md",
+      "title": "Kudapan Penyebab Kekacauan Birokrasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.940077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kunci_inggris.md",
+      "title": "Teka Teki Toples Timun Paman Eustace",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.941219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_kupon_diskon.md",
+      "title": "Kupon Keramat dan Misteri Acar Semesta",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.942224+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_kupu-kupu.md",
+      "title": "Kudapan Bersayap Pengguncang Birokrasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.942224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_kursi_beroda.md",
+      "title": "Revolusi Acar Penggerak Kursi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.943342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_kursi_goyang.md",
+      "title": "Simfoni Cuka di Kursi Tua",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.943342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_label_harga.md",
+      "title": "Saga Stoples Berfluktuasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.944457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_labirin.md",
+      "title": "Nasib Acar di Persimpangan Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.944457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_lada_hitam.md",
+      "title": "Intrik Fermentasi Tingkat Tinggi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.945461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_lagu_anak-anak.md",
+      "title": "Kegemparan Fermentasi Filharmonik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.945461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_lagu_jadul.md",
+      "title": "Harmoni Asam Manis dalam Stoples Berdebu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.946779+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_lampion.md",
+      "title": "Regulasi Kubis Berpendar Asem Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.946779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_lampu_petromax.md",
+      "title": "Terang Asam di Ujung Gang Buntu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.947781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_lampu_sorot.md",
+      "title": "Konspirasi Kubis di Bawah Sorotan Fatal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.947781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_lampu_tidur.md",
+      "title": "Kudeta Kubis dan Konspirasi Kap Lampu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.948807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_latihan_kebugaran.md",
+      "title": "Acar Mentimun Mengguncang Dunia Binaraga",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.948807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_layang-layang.md",
+      "title": "Festival Sayur Terbang Memang Beda",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.950137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_layout_dark_mode.md",
+      "title": "Piksel Asam Di Layar Gelap",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.950137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_lebah.md",
+      "title": "Simfoni Asam Manis Sengatan di Kota Rengginang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.950137+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_lemak_nabati.md",
+      "title": "Kegemparan Minyak Nabati Berkesadaran di Kota Kromatika",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.951578+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_lemari_laci.md",
+      "title": "Konspirasi Mentimun di Laci Tujuh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.951578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_lilin_ulang_tahun.md",
+      "title": "Hari Asam Manis Barnaby",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.952581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_loket.md",
+      "title": "Pertarungan Cuka di Antrian Nomor Tujuh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.953121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_lumpur.md",
+      "title": "Acar Asam Manis Penyelamat Peradaban Lumpur",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.953121+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_mahkota.md",
+      "title": "Perebutan Relikui Asinan Paling Bergengsi Sejagat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.954123+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_mahluk_mitologi.md",
+      "title": "Resep Rahasia Pengundang Tamu Berbulu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.954123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_main_hujan.md",
+      "title": "Balada Gerimis Asam Cuka di Kota Penuh Acar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.954123+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_majalah_fesyen.md",
+      "title": "Fermentasi Gaya di Catwalk Ibu Kota",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.955575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_makanan_beku.md",
+      "title": "Pergolakan Asam di Kutub Beku Dapur",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.955575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_makanan_impor.md",
+      "title": "Regulasi Gherkin Membawa Petaka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.956577+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_makanan_manis.md",
+      "title": "Pertempuran Abadi Piring Kecil",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.957017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_makanan_mentah.md",
+      "title": "Riwayat Cuka dan Mentimun yang Meragukan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.957017+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "asinan_acar_manisan.md",
+      "title": "Drama Fermentasi Tingkat Tinggi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.958019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_map_folder.md",
+      "title": "Perihal Fermentasi Faksional dan Filofaks Fatal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.958019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_marmer.md",
+      "title": "Monumen Mentimun Abadi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.958019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_masker_wajah.md",
+      "title": "Kisah Acar Timun Penyebab Sinkronisasi Gerak",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.959423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_maskot_hewan.md",
+      "title": "Keributan Toples dan Misteri Badak Berkimono",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.959423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_mata_kucing.md",
+      "title": "Resep Acar Kosmik Kucing Nyonya Periwinkle",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.960425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_medali.md",
+      "title": "Asam Manis Prestasi Perunggu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.960425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_medusa.md",
+      "title": "Balada Cuka Tua dan Rambut yang Melata",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.960425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_meja_bundar_ksatria.md",
+      "title": "Kiamat Kecil di Guci Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.961922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_meme_lucu.md",
+      "title": "Keajaiban Asam di Era Digital Rengas Dengklik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.963597+00:00",
+      "readingTimeMinutes": 15
+    },
+    {
+      "name": "asinan_acar_menanam_padi.md",
+      "title": "Saga Fermentasi Sawah Basah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.964663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_mengukus_(steaming).md",
+      "title": "Insiden Uap Asam di Festival Timun Tahunan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.964663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_mentega.md",
+      "title": "Klub Cuka Bermentega yang Terhormat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.965665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_mercusuar.md",
+      "title": "Menara Cahaya Rasa Asam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.965665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_meriam.md",
+      "title": "Strategi Sayuran Balistik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.965665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_mesin_diesel.md",
+      "title": "Orkestra Cuka Mesin Tua",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.967110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_mesin_jet.md",
+      "title": "Pendorong Acar Subsonik Legendaris",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.967110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_mesin_tik.md",
+      "title": "Pemberontakan Mesin Ketik Beraroma Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.968112+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_mesin_uap.md",
+      "title": "Monumen Asinan Raksasa di Persimpangan Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.968646+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "asinan_acar_meteor_jatuh.md",
+      "title": "Bongkahan Langit Mengasamkan Suasana",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.968646+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_metode_modern_pesugihan_instan.md",
+      "title": "Stoples Itu Berkata Lain",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.969648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_mikrotransaksi.md",
+      "title": "Acar Abadi Atau Angsuran Asinan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.969648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_minotaur.md",
+      "title": "Dilema Fermentasi di Labirin Pinggir Kota",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.969648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_minuman_kaleng.md",
+      "title": "Fermentasi Kosmik Di Gang Belakang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.971008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_minyak_goreng.md",
+      "title": "Balada Mentimun Berbisik dan Minyak yang Enggan Habis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.971008+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_mixer_kue.md",
+      "title": "Revolusi Acar Planet Penghancur",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.972010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_monopoli.md",
+      "title": "Imperium Timun Goyah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.972544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_monumen.md",
+      "title": "Patung Timun Penuh Rahasia",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.972544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_museum.md",
+      "title": "Museum Acar Abadi Atau Sesuatu Seperti Itu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.973546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Panduan Lapangan Fermentasi Reptilia",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.973546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_nama_produk.md",
+      "title": "Di Balik Toples Berkilau Itu Ada Cerita",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.973546+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_neanderthal.md",
+      "title": "Evolusi Rasa Acar Prasejarah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.974901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_night_market.md",
+      "title": "Keajaiban Fermentasi Di Lorong Gelap",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.974901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_nitrogen_cair.md",
+      "title": "Revolusi Renyah Melalui Refrigerasi Radikal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.975904+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_nonton_maraton_(binge_watching).md",
+      "title": "Mentimun Maraton Melintasi Kesadaran",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.975904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_oksigen.md",
+      "title": "Balada Toples Timun Penghirup Udara",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.977237+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_oli_mesin.md",
+      "title": "Bengkel Berbumbu Cuka Kehidupan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.977237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_oven_(utk_makanan).md",
+      "title": "Pangganglah Timunmu Dengan Bijak",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.978237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pabrik.md",
+      "title": "Manifesto Fermentasi Fatal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.978237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pajangan.md",
+      "title": "Kisah Stoples Acar yang Bercita-cita Menjadi Hiasan Meja",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.979643+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_pameran_budaya.md",
+      "title": "Simfoni Rasa Asam di Pameran Peradaban",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.980647+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_panci_presto.md",
+      "title": "Legenda Knalpot Berasap Rasa Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.980647+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_pandangan_alternatif.md",
+      "title": "Maklumat dari Dasar Toples",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.981648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_panel_kontrol.md",
+      "title": "Kantor Rasa Cuka Apel",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.981648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_papan_tulis.md",
+      "title": "Regulasi Rasa Ruwet Rumah Rumbi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.982778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_paradoks.md",
+      "title": "Toples Acar yang Merenungkan Dirinya Sendiri",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.982778+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_partikel_subatomik.md",
+      "title": "Krisis Kuark dalam Toples Kaca",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.983786+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_pasar_malam.md",
+      "title": "Konspirasi Kubis Keramat di Keremangan Malam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.983786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pasar_ternak.md",
+      "title": "Dilema Kubis di Kandang Berlumpur",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.984788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_pasir_hisap.md",
+      "title": "Perkara Sayuran Terendam dan Lumpur Lapar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.984788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_patung_manusia_salju.md",
+      "title": "Konundrum Kriuk di Kutub Tropis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.984788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kejuaraan Acar Termahal Sejagat Raya",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.986157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_payung.md",
+      "title": "Konspirasi Timun Bungkuk",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.986157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_pejabat_penting.md",
+      "title": "Kudapan Diplomatik Berasam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.987159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pelapisan_krom.md",
+      "title": "Kilau Abadi Acar Bang Barnabas",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.987601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pelet_makanan_ternak.md",
+      "title": "Fermentasi Pikiran Unggas Pinggiran",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.987601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pembajakan_(konteks_pertanian).md",
+      "title": "Krisis Cuka di Lembah Mentimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.988603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pemotong_kuku.md",
+      "title": "Krisis Kres Renyah Mengguncang Kota",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.988603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_penanda_buku.md",
+      "title": "Kegelisahan Fermentasi di Lorong Sastra",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.988603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_penghapus_karet.md",
+      "title": "Keajaiban Acar Penghilang Lara",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.989940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_penghapus_papan_tulis.md",
+      "title": "Kudapan Kapur Nenek Buyut",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.989940+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_penimbunan_(hoarding_disorder).md",
+      "title": "Manifesto Fermentasi Bapak Suroso",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.990942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_penjilidan.md",
+      "title": "Aroma Cuka di Antara Halaman Kertas",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.992378+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_penumbuh_rambut.md",
+      "title": "Keajaiban Gatal di Kepala Pak Jenggot Lele",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.992378+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_penyeberangan_jalan.md",
+      "title": "Zebra Cross Menuju Keasaman Hakiki",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.993410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pepaya.md",
+      "title": "Legenda Fermentasi Buah Oranye",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.993410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_percetakan.md",
+      "title": "Misteri Cuka Naga Terbang di Percetakan Asam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.994425+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_pergerakan_saham.md",
+      "title": "Fluktuasi Fermentasi Finansial",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.994425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_perhiasan_imitasi.md",
+      "title": "Petaka Acar Berkilau Palsu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.995447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_permainan_bekel.md",
+      "title": "Balada Mentimun Fermentasi dan Karet Sintetis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.996495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_permainan_tebak_kata.md",
+      "title": "Teka Teki Timun Terakhir Di Distrik Tujuh",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.997061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_perpustakaan.md",
+      "title": "Ensiklopedia Acar Perpustakaan Kota",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.997061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_persediaan.md",
+      "title": "Kepanikan Fermentasi Di Ujung Gang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.998063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_piala_kemenangan.md",
+      "title": "Trofi Timun Dan Misteri Pipa Karatan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.998063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Magenta Memudar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:25.998063+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_pintu_keluar.md",
+      "title": "Lembaga Acar Nasional Atau Cara Terjebak Selamanya",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.999480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pipa_pvc.md",
+      "title": "Pipa Penyedot Keasaman Semesta",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:25.999480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pipa_rokok.md",
+      "title": "Regulasi Rendaman Mentimun dan Dilema Pipa Briar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.000482+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_piramid.md",
+      "title": "Warisan Asam Bangsa Piramidal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.000929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_plat_nomer_kendaraan.md",
+      "title": "Riwayat Aneh Cuka dan Logam Berangka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.000929+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_plot_twist.md",
+      "title": "Misteri Toples Mentimun Abadi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.001931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pohon_sakura.md",
+      "title": "Ledakan Rasa di Bawah Kelopak Merah Muda",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.001931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pojok_terpencil_kota.md",
+      "title": "Fermentasi Fatal di Gang Buntu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.001931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pompa_vakum.md",
+      "title": "Konspirasi Ketimun dan Kekosongan Absolut",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.003283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_popcorn.md",
+      "title": "Pertarungan Rasa Abad Ini",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.003283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_powerbank.md",
+      "title": "Muatan Listrik Rasa Kedondong Asam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.004285+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_prasasti.md",
+      "title": "Batu Bertuah Berbumbu Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.004674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_printer_dot_matrix.md",
+      "title": "Riwayat Acar Dan Printer Tua Renta",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.004674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_proposal_bisnis.md",
+      "title": "Proposal Rasa Asam Manis Kehidupan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.005694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_prosotan.md",
+      "title": "Balada Acar dan Gravitasi Lokal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.005694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_proyektor_presentasi.md",
+      "title": "Pening Pala Proyektor Pikel",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.006718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_pulau_terpencil.md",
+      "title": "Perjalanan Fermentasi Menuju Pulau Cuka Abadi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.006718+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_pusat_oleh-oleh_khas.md",
+      "title": "Episentrum Keajaiban Fermentasi Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.006718+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_raja_midas.md",
+      "title": "Krisis Renyah di Kerajaan Kecil",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.007929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_rak_buku.md",
+      "title": "Pertarungan Filosofis di Atas Etagere Mahoni",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.007929+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_ramalan_bintang.md",
+      "title": "Nasib di Dasar Toples Acar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.008945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_rapat_rutin.md",
+      "title": "Konspirasi Kubis dan Ketimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.008945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_rautan_pensil.md",
+      "title": "Rautan Keramat dan Dendam Cuka Asmara",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.010001+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Kegagalan Fermentasi Folklore Fana",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.010001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_rice_cooker.md",
+      "title": "Perangkat Penanak Nasi Penyebab Anomali Acar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.011026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_roda_keberuntungan.md",
+      "title": "Takdir Fermentasi Roda Berputar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.011026+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_roller_coaster.md",
+      "title": "Gravitasi Rasa Mangga Gedong Gincu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.012068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_rolling_pin_kayu.md",
+      "title": "Keajaiban Fermentasi Kayu Penggetar Jiwa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.012068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_ruang_guru.md",
+      "title": "Perang Dingin Toples Bengkuang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.013093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_ruang_istirahat.md",
+      "title": "Konspirasi Cuka di Bilik Santai",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.013093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_rumah_kaca.md",
+      "title": "Konspirasi Ketimun Kosmik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.013093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_rumput.md",
+      "title": "Manifesto Fermentasi Halaman Depan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.014183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_sabuk_pengaman.md",
+      "title": "Prosedur Tetap Pengawetan Keselamatan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.014183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_sabun_cuci_tangan.md",
+      "title": "Balada Buih Asam dan Tangan Bersih Beraroma Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.015208+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_saham.md",
+      "title": "Riwayat Asam Manis di Lantai Bursa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.015208+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_salon_kecantikan.md",
+      "title": "Perawatan Kulit Kepala dengan Rendaman Kedondong Kosmik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.016232+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_saluran_got.md",
+      "title": "Aroma Asam Manis di Bawah Aspal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.016232+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "asinan_acar_santan_kelapa.md",
+      "title": "Harmoni Rasa yang Menggelitik di Ujung Sendok",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.017257+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_saos_tomat.md",
+      "title": "Balada Cuka Asmara dan Saus Merah Delima",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.017257+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_saripati.md",
+      "title": "Krisis Keasaman Tingkat Jagat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.018347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_scrabble.md",
+      "title": "Asam, Papan, dan Kata-kata Mustahil",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.018347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_script_otomatis.md",
+      "title": "Kode Acar Warisan Nenek",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.019372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_seafood.md",
+      "title": "Manifesto Acar Cumi Cumi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.019372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pelestarian Rasa Melalui Perizinan Musiman",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.020396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_sebatang_bambu.md",
+      "title": "Kegemparan Fermentasi Bambu Perkotaan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.020396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna Fermentasi Fido",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.021421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_seledri.md",
+      "title": "Konspirasi Renyah Kota Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.021421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_semir_sepatu.md",
+      "title": "Kilau Mentimun di Ujung Semir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.021421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_semprotan_serangga.md",
+      "title": "Pergulatan Sengit di Lorong Tiga Belas",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.022511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Perlombaan Mengawetkan Kegelisahan di Tepi Samudra",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.022511+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "asinan_acar_serat_optik.md",
+      "title": "Kubis Melilit Kabel Dunia",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.023590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_serbet_meja.md",
+      "title": "Sajian Asam Manis di Ujung Kain Renda",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.023590+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_serbuk_gergaji.md",
+      "title": "Misteri Serat Kayu Di Mangkuk Sayur",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.024609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_seruling.md",
+      "title": "Nada Acar yang Mengguncang Semesta Lokal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.025630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_servis_online_berbayar.md",
+      "title": "Balada Brine Digital dan Ambisi Asam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.026741+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_shower_gel.md",
+      "title": "Mandi Mentimun Berbumbu Birokrasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.027272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Acar Abadi Kompleks Antah Berantah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.027272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_sinar_matahari.md",
+      "title": "Revolusi Asam di Sudut Tata Surya",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.029337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_singgasana.md",
+      "title": "Aroma Cuka di Balairung Agung",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.029337+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_sisa_makanan.md",
+      "title": "Toples Kehidupan dan Cuka Kemarin Sore",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.030394+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_sistem_gacha.md",
+      "title": "Pusaka Pahit Penghancur Portofolio Pensiun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.030394+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_sistem_operasi_komputer.md",
+      "title": "Malapetaka Mentimun dalam Mesin Mahakarya",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.031421+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_sistem_penanggalan.md",
+      "title": "Pergulatan Asam Manis Waktu",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.031421+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_skuter.md",
+      "title": "Misteri Fermentasi Beroda Dua",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.032523+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_slow_cooking.md",
+      "title": "Fermentasi Menuju Keabadian Versi Hemat Energi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.032523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_sol_sepatu.md",
+      "title": "Alas Kaki dan Asam Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.033526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_sop_ayam.md",
+      "title": "Dekrit Fermentasi Unggas Final",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.033526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_sop_buntut.md",
+      "title": "Polemik Perut di Persimpangan Rasa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.033526+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_spesimen_yang_diawetkan.md",
+      "title": "Botol Acar Pembuka Wawasan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.034848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_spons_cuci_piring.md",
+      "title": "Perkara Pelik di Kolam Rendam Sayuran",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.034848+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "asinan_acar_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Energi Kriyuk Di Persimpangan Takdir",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.035850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Konspirasi Acar Jepret Duniawi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.036381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_stasiun_kereta_api.md",
+      "title": "Peron Tiga dan Teka-Teki Acar Bercahaya",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.036381+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_stempel.md",
+      "title": "Cap Kedaluwarsa Rasa Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.036381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_stiker_anak-anak.md",
+      "title": "Dekrit Mentimun dan Misteri Partikel Perekat Berkilau",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.037854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_stiker_di_medsos.md",
+      "title": "Konspirasi Stoples dan Emoji Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.037854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_stop_kontak_listrik.md",
+      "title": "Arus Bolak Balik Rasa Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.039207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_suara_pengumuman.md",
+      "title": "Misteri Acar Mentimun Berbisik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.039207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_sumur_tua.md",
+      "title": "Rahasia Fermentasi Sumur Ketujuh Belas",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.040206+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_superfood.md",
+      "title": "Fermentasi Fatalistik Fulus Fantastis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.040629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_surat_jalan_logistik.md",
+      "title": "Ekspedisi Acar Menuju Meong",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.040629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_sushi_sashimi.md",
+      "title": "Pertarungan Kecap dan Cuka di Pelabuhan Basah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.041631+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_t-rex.md",
+      "title": "Fermentasi Fatal di Gang Senggol",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.041631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_taksi.md",
+      "title": "Taksi Menuju Keasaman Hakiki",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.041631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_tali_jemuran.md",
+      "title": "Metode Gantung Untuk Fermentasi Optimal",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.043062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_tali_rafia.md",
+      "title": "Pertarungan Sengit Melawan Sayuran Fermentasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.043062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_tali_tambang.md",
+      "title": "Simpul Fermentasi Mematikan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.044064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_tali_untuk_loncat_tali.md",
+      "title": "Regulasi Acar dan Ritme Kaki",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.044587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_taman_bermain.md",
+      "title": "Riwayat Asinan di Ayunan Karatan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.044587+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_taman_kota.md",
+      "title": "Konspirasi Ketimun Krispi Kota",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.045588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_taman_safari.md",
+      "title": "Revolusi Rasa di Sabana Tiruan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.045588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_tanda_seru.md",
+      "title": "Kegemparan Timun Tipografi di Kota Kriyuk Asam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.046616+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_tanda_tanya.md",
+      "title": "Konspirasi Stoples Acar Mentimun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.046616+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "asinan_acar_tanduk_rusa.md",
+      "title": "Harmoni Asinan dan Simfoni Tanduk Rusa",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.046616+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_tanggal_merah_di_kalender.md",
+      "title": "Aroma Cuka dan Misteri Lingkaran Merah di Dinding",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.048069+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_taplak_meja.md",
+      "title": "Petaka Polkadot di Pesta Timun",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.048069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_teknik_sampling.md",
+      "title": "Tesis Sendok Garpu Tentang Keacakan Acar",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.048069+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_teko_minuman.md",
+      "title": "Pergolakan Fermentasi dan Teko Ajaib Pak Burhan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.049561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_telenan_(alas_memotong).md",
+      "title": "Pertarungan Sengit Di Atas Alas Potong",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.049561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_telepon_umum_jadul.md",
+      "title": "Misteri Cuka Berdering Setengah Matang",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.050474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_teleskop.md",
+      "title": "Observasi Mentimun Melalui Lensa Kosmik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.050474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_telur_(hasil_unggas_piaraan).md",
+      "title": "Perguruan Acar Telur Ayam Neurotik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:26.051477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_tenaga_surya.md",
+      "title": "Rahasia Asam di Bawah Panel Retak",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.051477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_tepung_tapioka.md",
+      "title": "Manual Mengunyah Kanji Setelah Krisis Asam",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.051477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_tepung_terigu.md",
+      "title": "Prosedur Standar Keasaman Nasional",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.052889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_termometer.md",
+      "title": "Krisis Asinan Suhu Presisi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.052889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_termos.md",
+      "title": "Gema Cuka dari Logam Berkilap",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.053891+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_terowongan.md",
+      "title": "Operasi Mentimun Bawah Tanah",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.054597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_terumbu_karang.md",
+      "title": "Lautan Rasa Asam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.054597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_tiket_konser.md",
+      "title": "Orkestra Mentimun Mengguncang Dunia",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.055659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_timbangan_badan.md",
+      "title": "Konspirasi Timun dan Skala Numerik",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.055659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_tirai_jendela.md",
+      "title": "Peraturan Tekstil Fermentasi Kota Puncak Pening",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.056885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_tisu_toilet.md",
+      "title": "Kegemparan Cuka Di Kota Gulungan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.056885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_topi_fedora.md",
+      "title": "Konspirasi Kubis Keramat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.057887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_topi_timah.md",
+      "title": "Konspirasi Rendaman Cuka",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.057887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_tornado.md",
+      "title": "Pusaran Rasa Asam Manis Penghisap Stoples",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.057887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_travel_murah.md",
+      "title": "Petualangan Acar Lintas Provinsi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.059219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "asinan_acar_tupai.md",
+      "title": "Proyek Acar Penakluk Dunia Tupai",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.059219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_tutup_botol.md",
+      "title": "Petaka Tabung Fermentasi Final",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.060222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_uang_mainan.md",
+      "title": "Persekongkolan Fermentasi Finansial",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.060695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_ubin_lantai.md",
+      "title": "Ubin Bergetar Acar Menggoda",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.060695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_ukuran_spasi.md",
+      "title": "Pikselasi Rasa Asam Manis",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.061697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinan_acar_ulat_bulu.md",
+      "title": "Sebuah Insiden Acar dan Makhluk Multi Kaki",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.061697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_video_VHS.md",
+      "title": "Asinan yang Mengungkap Segalanya Kecuali Dirinya Sendiri",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.061697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_visual_novel.md",
+      "title": "Cinta Rasa Cuka di Jalur Pilihan Ganda",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.063020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_voucher_belanja.md",
+      "title": "Perjuangan Epik Menukar Selembar Kertas Berharga",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.063020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_wahana_rumah_hantu.md",
+      "title": "Asam Manis Ketakutan Fermentasi",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.064022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinan_acar_wajan_penggorengan.md",
+      "title": "Legenda Kol Cuka dan Wajan Bicara dari Lorong Sembilan",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.064559+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "asinan_acar_waterpark.md",
+      "title": "Epope Cuka di Taman Air Ceria",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.064559+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "asinan_acar_writer_s_block.md",
+      "title": "Balada Stoples Acar dan Ilham yang Tersesat",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.065561+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "asinan_acar_zat_besi.md",
+      "title": "Festival Acar Paling Menempel Sedunia",
+      "path": "gemini/benda/108 Asinan Acar/asinan_acar_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:26.065561+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 553,
+  "readingTimeMinutes": 3545,
+  "totalFileCount": 553,
+  "totalReadingTimeMinutes": 3545,
+  "lastUpdated": "2025-05-09T03:33:07.491785+00:00"
+}

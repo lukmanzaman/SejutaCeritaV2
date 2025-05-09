@@ -1,0 +1,2966 @@
+{
+  "name": "125 Lagu Pengantar Tidur",
+  "path": "gemini/benda/125 Lagu Pengantar Tidur",
+  "files": [
+    {
+      "name": "lagu_pengantar_tidur_CSS_di_html.md",
+      "title": "Properti Tidur Anak Versi Cascading",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.778497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_GPU_terbaru.md",
+      "title": "Algoritma Tidur Yang Terganggu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.779499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_Highlighter_warna-warni.md",
+      "title": "Konser Neon Ninabobo",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.780355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_TV_hitam_putih.md",
+      "title": "Frekuensi Tidur Monokrom",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.780355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_abakus_sempoa.md",
+      "title": "Ritme Manik Manik Pengantar Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.781358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_abominable_snowman.md",
+      "title": "Makhluk Berbulu Itu Hanya Ingin Tidur Siang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.781358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_acara_17_agustusan.md",
+      "title": "Frekuensi Merdeka yang Bikin Terlena",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.781358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_acara_sains_populer_di_tv.md",
+      "title": "Teori Relativitas Istirahat Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.782688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_acara_tv_jadul.md",
+      "title": "Frekuensi Tidur Pak RT",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.782688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_adonan_semen.md",
+      "title": "Fondasi Harmoni Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.784209+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lagu_pengantar_tidur_agenda_kerja.md",
+      "title": "Harmoni Hipnotis Hari Senin",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.784947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_air_kelapa.md",
+      "title": "Kelapa Yang Membuat Anda Terlelap Seketika",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.784947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_air_putih.md",
+      "title": "Molekul Mengantuk Salah Resonansi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.785998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_dapur.md",
+      "title": "Harmoni Hening Pemanggang Roti",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.785998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_kantor.md",
+      "title": "Simfoni Kertas Karbon",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.785998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_medis.md",
+      "title": "Melodi Mesin Pemindai Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.787011+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_olahraga.md",
+      "title": "Tidur Siang Membentuk Otot Perut",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.787011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_pel.md",
+      "title": "Senandung Basah Penghilang Bukti",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.788036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_pembuka_botol.md",
+      "title": "Nada Pembuka Kelopak Mata",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.788808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_pembuka_kaleng.md",
+      "title": "Melodi Pembuka Kaleng Kelelahan Universal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.788808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_peraga.md",
+      "title": "Nyanyian Kaktus Penakluk Kantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.789810+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_rumah_tangga.md",
+      "title": "Mesin Mimpi Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.789810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_alat_sekolah.md",
+      "title": "Melodi Mengantuk dari Peralatan Belajar",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.789810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_aliran_minimalis.md",
+      "title": "Melodi Penghapus Debu Kehidupan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.791137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_amuba.md",
+      "title": "Nyanyian Sunyi Organisme Bersel Tunggal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.791137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_angin_sepoi-sepoi.md",
+      "title": "Angin Berbisik Melodi Tidur Siang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.792140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_angka_keberuntungan.md",
+      "title": "Nada Angka Pengantar Kekacauan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.792531+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_angka_sial.md",
+      "title": "Balada Sebelum Tidur dan Angka Setengah Celaka",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.792531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_animatronik.md",
+      "title": "Operasi Senandung Mekanis Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.793495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_antrian_panjang.md",
+      "title": "Balada Barisan Menuju Bantal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.793495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_api_unggun.md",
+      "title": "Nada Tidur Sang Bara Api",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.793495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_apokalips_zombie.md",
+      "title": "Melodi Maut Pengantar Ngantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.794954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_aromaterapi.md",
+      "title": "Aroma Mimpi yang Agak Miring",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.794954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_asap_tebal.md",
+      "title": "Balada Logam Berat Sebelum Tidur Siang yang Tak Berujung",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.794954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_asinan_acar.md",
+      "title": "Balada Krenyes di Malam Sunyi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.796766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_aspirin.md",
+      "title": "Ritual Malam Sang Kolektor Debu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.796766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_atap_genteng.md",
+      "title": "Nada Sumbang Pendingin Jiwa",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.797791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_babi_hutan.md",
+      "title": "Konser Nokturnal untuk Babi Bersungut",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.797791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_baca_pidato.md",
+      "title": "Konferensi Tidur Siang Global Nyaris Ricuh",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.798810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_bahasa_buatan.md",
+      "title": "Harmoni Aneh Kamar Grizelda",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.798810+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_bahasa_hewan.md",
+      "title": "Simfoni Desibel Tinggi dari Alam Liar Perkotaan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.800032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_bahasa_non-verbal.md",
+      "title": "Simfoni Kedipan Penghantar Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.803087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_baju_selam.md",
+      "title": "Harmoni Hipoksia Helm Kaca",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.804101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_baking_soda.md",
+      "title": "Ragi Bernyanyi Di Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.805122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_balai_kota.md",
+      "title": "Balada Birokrasi Sebelum Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.806150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_balapan_karung.md",
+      "title": "Sprint Spektral Si Pengantar Kantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.806150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_balon_udara_mainan.md",
+      "title": "Orkestra Karet Pengantar Angkasa",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.811404+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_bambu.md",
+      "title": "Harmoni Hutan Hening Hampa",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.812409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_banana_split.md",
+      "title": "Misteri Pencuci Mulut Pukul Tiga Pagi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.813408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_bangku_sekolah.md",
+      "title": "Melodi Kayu Usang Penghilang Kantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.813408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_bantal_leher.md",
+      "title": "Senandung Bantal Penakluk Insomnia",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.823569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_barang_KW_imitasi.md",
+      "title": "Melodi Malam Pasar Kaget",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.824573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_barang_dari_kayu.md",
+      "title": "Nokturna Papan Mahoni",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.825571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_barang_sekali_pakai.md",
+      "title": "Nada Sekali Pakai",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.825571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_baterai.md",
+      "title": "Konspirasi Nina Bobo Bertenaga Listrik",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.828225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_batu_karang.md",
+      "title": "Nyanyian Karang Untuk Insomnia Ikan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.828225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_batu_permata.md",
+      "title": "Simfoni Kerikil Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.829405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_belajar_sistem_flashcard.md",
+      "title": "Algoritma Tidur Menuju Pencerahan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.830409+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_benih.md",
+      "title": "Nada Dengkuran Sebuah Kecambah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.831601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_berburu.md",
+      "title": "Ninabobo Untuk Si Pemarah Berbulu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.831601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_beton.md",
+      "title": "Harmoni Adukan Semen",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.832603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_bilangan_tak_berhingga.md",
+      "title": "Balada Domba Elektrik Tanpa Akhir",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.832603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_bintang_laut.md",
+      "title": "Misteri Suara Nenyek di Tepi Laut",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.833988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_blender_dapur.md",
+      "title": "Balada Bising Buah Beku",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.833988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_bola_kristal.md",
+      "title": "Melodi Hipnotis Mangkuk Kaca",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.834990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_bonsai.md",
+      "title": "Pohon Kerdil Bernyanyi di Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.834990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_bor_tanah.md",
+      "title": "Nada Getar Penggali Bumi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.834990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_botol_susu_bayi.md",
+      "title": "Serenada Susu Formula Sonata Minor",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.839178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_branding_produk.md",
+      "title": "Melodi Penidur Korporasi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.839178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_brownies_coklat.md",
+      "title": "Balada Biskuit Bawah Sadar",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.841182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_buah_apukat.md",
+      "title": "Elegi Alpukat Sebelum Alam Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.845185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_bubur_(konteks__makanan).md",
+      "title": "Revolusi Sarapan Pengantar Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:33.846212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_buket_bunga.md",
+      "title": "Ritme Tidur dan Kekacauan Floral",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.855880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_buku_bergambar.md",
+      "title": "Simfoni Nokturnal Untuk Aktuaris Lelah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.856985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_buku_mewarnai.md",
+      "title": "Konsorsium Krayon dan Kantuk Kolaboratif",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.859322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_buku_pelajaran_bahasa_inggris.md",
+      "title": "Simfoni Sintaksis Sebelum Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.859322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_buku_tahunan.md",
+      "title": "Balada Pipa Bocor dan Ambisi yang Tertunda",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.860323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_buku_teka-teki_silang.md",
+      "title": "Rahasia Tersembunyi Kotak-Kotak Mengantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.860323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_buku_tulis.md",
+      "title": "Ode Tidur Kucing Kuantum",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.861324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_bumper_cars.md",
+      "title": "Simfoni Senggolan Pengantar Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.861324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_bunga_bangkai.md",
+      "title": "Aroma Tidur Sang Titan Kecil",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.862402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_burung_dodo.md",
+      "title": "Balada Tidur Si Bulu Gemuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.862402+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_cahaya_bulan.md",
+      "title": "Orkestra Dengkuran di Bawah Rembulan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.864111+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_capybara.md",
+      "title": "Ketika Kapibara Mendengkur Dunia Berhenti Berputar",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.864111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_cat_air.md",
+      "title": "Pigmen Pemicu Kantuk Paling Absurd",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.865113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_caviar.md",
+      "title": "Tangisan Bayi Membawa Hoki Bagi Penjual Telur Ikan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.865113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_cawan_mangkok.md",
+      "title": "Nyanyian Malam Untuk Wadah Sup Ayam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.866457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_cengkeh.md",
+      "title": "Balada Bumbu Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.867688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_centaur.md",
+      "title": "Kegelisahan Empat Kaki Sebelum Terlelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.867688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_cerita_versi_revisionis.md",
+      "title": "Melodi Tidur Pemicu Ribut",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.870459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_challenge_yg_viral.md",
+      "title": "Logout Logika Jam Dua Pagi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.872476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_cosplay.md",
+      "title": "Nyanyian Pengantar Tidur Sang Ventilasi Berkilau",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.872476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_cryptozoology.md",
+      "title": "Balada Bekicot Berdendang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.873479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_cumi-cumi.md",
+      "title": "Melodi Melembutkan Tentakel",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.873479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_dadu.md",
+      "title": "Melodi Probabilitas Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.879972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_daerah_kutub.md",
+      "title": "Nyanyian Es Pengusik Plankton",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.880656+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Konser Kalori Rendah untuk Bintang Kecil",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.881779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Harmoni Hidrogenasi Parsial Penghantar Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.881779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_dasar_palung_mariana.md",
+      "title": "Simfoni Tekanan Tinggi Tujuh Mil",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.889091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_daun_kering.md",
+      "title": "Nyanyian Daun Gugur Pengantar Kekacauan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.890198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_debu.md",
+      "title": "Senandung Penghilang Kewarasan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.890198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_deja_vu.md",
+      "title": "Senandung Sebelum Sirna",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.892127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_dendeng.md",
+      "title": "Melodi Daging Kering Sebelum Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.892127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_di_atas_meja_makan.md",
+      "title": "Santapan Malam Bersama Keluarga Periwinkle",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.893145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_diet_keto.md",
+      "title": "Simfoni Alpukat Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.893145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_diet_paleo.md",
+      "title": "Senandung Purba di Era Rendah Karbohidrat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.895057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_dispenser.md",
+      "title": "Air Kehidupan Nada Pengantar Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.898213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_dodecahedron.md",
+      "title": "Bentuk Tidur Dua Belas Sisi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.898213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_dramatic_entrance.md",
+      "title": "Pintu Berayun Nada Sumbang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.898213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_dramatic_exit.md",
+      "title": "Ritual Tidur Pakar Gundah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.899849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_dungeon_gelap.md",
+      "title": "Senandung Sebelum Petaka atau Teh Hangat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.900852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_durian.md",
+      "title": "Soneta Sengau Penghantar Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.900852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_efek_placebo.md",
+      "title": "Frekuensi Aneh Griya Pulas Asri",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.901852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ekspresi_wajah.md",
+      "title": "Senandung Kaos Kaki Semesta",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.903211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_emas_sepuhan.md",
+      "title": "Nyanyian Sebelum Logam Mengilap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.903211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_emoji_dan_atau_emoticon.md",
+      "title": "Ode Untuk Bebek Karet yang Terjepit",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.903211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_ending_alternatif.md",
+      "title": "Tidurlah Sayang Sebelum Birokrat Datang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.904211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_es_campur.md",
+      "title": "Nokturno Rasa Nangka",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.905146+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lagu_pengantar_tidur_flash_disk.md",
+      "title": "Melodi Digital Pengusir Insomnia",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.905146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_font_pairing.md",
+      "title": "Font Tidur Malam Ini Agak Miring",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.906147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_foto_orang_penting_di_dinding.md",
+      "title": "Melodi Mimpi Birokrasi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.906147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_gado-gado.md",
+      "title": "Sajian Kacang Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.910837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_game_RPG.md",
+      "title": "Simfoni Tidur Ksatria Digital",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.912094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_game_open_world.md",
+      "title": "Realitas Tambahan Berbasis Nina Bobo",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.912094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_garansi.md",
+      "title": "Alunan Penjamin Mimpi Buruk Birokrasi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.913092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_gaya_dramatis.md",
+      "title": "Sonata Senyap Sang Bayi Resah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.925828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_gayung_air.md",
+      "title": "Nyanyian Basah Penakluk Insomnia Berbulu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.926831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_genangan.md",
+      "title": "Lembah Deras Pengantar Ngantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.926831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_gergaji.md",
+      "title": "Rapsodi Mesin Gergaji di Malam Sepi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.927831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_gorong-gorong_kota.md",
+      "title": "Simfoni Septik Tank",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.928533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_grafika_komputer.md",
+      "title": "Mesin Mimpi Rendering Error 404",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.928533+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_gramafon.md",
+      "title": "Melodi Pengantar Keju",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.929631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_green_energy.md",
+      "title": "Serenada Setrum Sang Penyanyi Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.929631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_gula_pasir.md",
+      "title": "Resonansi Sukrosa dan Tidur yang Terganggu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.932844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_gulai_kambing.md",
+      "title": "Ritme Empuk Bumbu dan Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.933901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_gurita.md",
+      "title": "Delapan Lengan Meraih Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.935035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_hadiah_promo.md",
+      "title": "Sonata Insomnia yang Terdiskon",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.936057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_halloween.md",
+      "title": "Ninabobo Nokturnal di Malam Menyeramkan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.938622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_handuk_mandi.md",
+      "title": "Melodi Kapas Pengantar Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.939651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_happily_ever_after.md",
+      "title": "Melodi Tidur dan Kebahagiaan yang Terstandardisasi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.939651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_hidroponik.md",
+      "title": "Senandung Selada Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.940975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_higienitas.md",
+      "title": "Melodi Pembersih Jiwa yang Resik",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.943976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_hitungan_1+1=2.md",
+      "title": "Masalah Sepele Tentang Sepasang Bebek Karet",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.943976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_hompimpa.md",
+      "title": "Keputusan Telapak Tangan dan Dengkur Kosmik",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.944980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_idle_game.md",
+      "title": "Simfoni Insomnia Otomatis",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.945977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_igloo.md",
+      "title": "Ode Untuk Bongkahan Yang Rewel",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.948184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ikan_bandeng.md",
+      "title": "Frekuensi Tidur Beraroma Tambak",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.952116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ikan_kepala.md",
+      "title": "Harmoni Amfibi di Kota Tersumbat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.953136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ikan_sidat.md",
+      "title": "Harmoni Lendir Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.954147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ilalang_(alang-alang).md",
+      "title": "Serenada Pemanggil Kantuk Universal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:33.956198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_info_genetik_DNA.md",
+      "title": "Senandung Kode Kecil",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.956198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_interpretive_dance.md",
+      "title": "Goyangan Selimut Sang Maestro Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.957300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Bayi Butuh Tidur Bukan Spreadsheet",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:33.958342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_irigasi.md",
+      "title": "Elegi Pipa Air di Ladang Mentimun",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.959974+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_jadwal_mendadak.md",
+      "title": "Alpaka Itu Butuh Ninabobo",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.959974+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_jagung.md",
+      "title": "Serenada Emas Berbonggol",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.961086+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_jahe.md",
+      "title": "Harmoni Rimpang di Ambang Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.961086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jajanan_pasar.md",
+      "title": "Serenada Cenil di Ambang Kelopak Mata",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.962220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jaket.md",
+      "title": "Konspirasi Lapisan Kain Paling Krusial",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.962220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jaket_hujan.md",
+      "title": "Melodi Anti Lembab untuk Tidur Nyenyak",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.963223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jam_saku.md",
+      "title": "Opera Sunyi Detak Jarum Jam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.963223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jamur.md",
+      "title": "Melodi Miselium Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.964890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jaring_nelayan.md",
+      "title": "Jaring Yang Mengundang Kantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.964890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jebakan_perangkap.md",
+      "title": "Prosedur Operasional Standar Tidur Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.966305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_jembatan_gantung.md",
+      "title": "Harmoni Goyah di Atas Jurang Kaus Kaki",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.966305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_jepit_rambut.md",
+      "title": "Orkestra Tidur Siang dan Misteri Jepitan Logam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.968476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jepitan_baju.md",
+      "title": "Balada Jepitan Ungu di Malam Gulita",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.968476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_jump_scare.md",
+      "title": "Balada Tidur Nyenyak Berkat Serangan Jantung Mini",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.969478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kaca_pembesar.md",
+      "title": "Misteri Harmonik Tidur Si Bayi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.969478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kafein.md",
+      "title": "Ninabobo Nokturnal untuk Neuron Nanar",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.971028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kain_lap.md",
+      "title": "Debu Bintang Di Bawah Sofa",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.971028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kain_sutra.md",
+      "title": "Balada Bantal Berbisik Merdu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.974290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kaktus.md",
+      "title": "Balada Duri Pengantar Ngantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.974861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kaldu.md",
+      "title": "Senandung Tulang Ayam Mengantar Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.977430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kalender_meja.md",
+      "title": "Konser Tengah Malam di Atas Kertas Berangka",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.977430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kalkun.md",
+      "title": "Proyek Serenada Unggas Omega",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.978432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kamera_film.md",
+      "title": "Ode Tidur Untuk Gulungan Perak",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.978432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kamera_pinhole.md",
+      "title": "Soneta Debu dan Lensa Kardus",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.980229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kamera_polaroid.md",
+      "title": "Melodi Pemotret Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.980229+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kaos_sablon.md",
+      "title": "Kaos Bernada Sumbang dari Kelurahan Mekar Asri",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.981232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kapak_batu.md",
+      "title": "Instrumen Tidur Zaman Batu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.981232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kapsul_obat.md",
+      "title": "Melodi Tidur Melintir Realita",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.982662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kapur.md",
+      "title": "Balada Kapur Bariton",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.982662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kapur_barus_(camphor).md",
+      "title": "Balada Kamar Tidur Anti Ngengat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:33.982662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_karat_logam.md",
+      "title": "Harmoni Besi Tua Sebelum Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.984050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_karet_gelang.md",
+      "title": "Balada Karet dan Mimpi Si Kecil",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.984802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kari_ayam.md",
+      "title": "Melodi Santan Tidur Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.984802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kartu_koleksi.md",
+      "title": "Dengkuran Filharmonik di Lorong Tiga Belas",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.984802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kartu_kredit.md",
+      "title": "Ketika Kartu Kredit Mengajak Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.986053+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kartu_remi.md",
+      "title": "Suite Tidur Sang Raja Hati",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.986053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_karung_goni.md",
+      "title": "Karung Goni Penyebab Kantuk Universal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.987278+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kastil_kuno.md",
+      "title": "Nyanyian Penghuni Atap Bocor",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.987278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kayu_bakar.md",
+      "title": "Simfoni Asap Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.987278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_keamanan_siber.md",
+      "title": "Nada Datar Ancaman Digital",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.988638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kebun_buah.md",
+      "title": "Nyanyian Merdu Untuk Durian Ngambek",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.988638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kecap_manis.md",
+      "title": "Resonansi Kedelai Hitam di Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.989640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kecepatan_download.md",
+      "title": "Balada Buffer Balita Bikin Pusing",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.989640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kedelai.md",
+      "title": "Getaran Lelap Biji Ajaib",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.990536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kelinci.md",
+      "title": "Marsupial Sonata Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.990536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kembang_api.md",
+      "title": "Harmoni Malam Penuh Letupan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.990536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kemenyan.md",
+      "title": "Melodi Pengundang Mimpi Aneh",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.991886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kenaikan_gaji.md",
+      "title": "Melodi Moneter Marmaduke Mangkunegara",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.991886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kenaikan_pangkat.md",
+      "title": "Balada Promosi Inspektur Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.993133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kepadatan_penduduk.md",
+      "title": "Orkestra Bantal Kota Metropolitan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.993133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kepunahan_dinosaurus.md",
+      "title": "Tidur Lelap Para Raksasa Purba",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.994135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_keramba_ikan.md",
+      "title": "Melodi Mengantuk Ikan Lele Raksasa",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.994611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_keramik_antik.md",
+      "title": "Melodi Tidur Vas Dinasti Kucing",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.995612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kerang_mutiara.md",
+      "title": "Pantai Senggol Dan Senandung Kerangnya",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.995612+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kerja_part_time.md",
+      "title": "Nada Malam Mengundang Kantuk dan Keraguan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.996613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kertas_kado.md",
+      "title": "Regulasi Mimpi dan Kertas Bebek Absurd",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.996613+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kertas_karbon.md",
+      "title": "Tidur Nyenyak Ala Birokrasi Karbon",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.996613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_keyboard_komputer.md",
+      "title": "Balada Kantuk Tombol Escape",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.997988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kloning_makhluk.md",
+      "title": "Proyeksi Tidur Tikus Curut",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.997988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kolam_hias.md",
+      "title": "Balada Ikan Koi Insomnia",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.999008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kolam_renang.md",
+      "title": "Misteri Melodi Mengantuk di Kolam Kaporit",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.999008+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kolong_tempat_tidur.md",
+      "title": "Sonata Kolong Ranjang Nomor Tiga",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.999996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kompor.md",
+      "title": "Ritme Api Unggun Dapur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:33.999996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_koper.md",
+      "title": "Koper Itu Bernyanyi Saat Gugup",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.000998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kota_obat.md",
+      "title": "Nada Tidur dari Negeri Pil",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.000998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kota_pintar_(smart_city).md",
+      "title": "Sinkronisasi Tidur Kota Megah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.002102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kotak_kardus.md",
+      "title": "Sonata Senyap Pengatur Ulang Barang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.002102+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_kotak_pensil.md",
+      "title": "Kronik Audio Sebelum Mimpi dan Wadah Grafit",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.003322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kristal_salju.md",
+      "title": "Nada Dingin Tidur Abadi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.003322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kuburan_kapal.md",
+      "title": "Ayunan Besi Berkarat di Tepi Pantai",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.004323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kubus_rubik.md",
+      "title": "Balada Bantal Berwarna",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.004323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kuda_nil.md",
+      "title": "Balada Tidur Seekor Raksasa Sungai Berkulit Kelabu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.004323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kue_macaron.md",
+      "title": "Nada Tidur Rasa Kaus Kaki",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.005708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kue_mochi.md",
+      "title": "Sonata Kenyal Pengantar Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.005708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kunci_inggris.md",
+      "title": "Melodi Pembuka Mur Baut Impian",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.006710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kupon_diskon.md",
+      "title": "Melodi Potongan Harga Penghantar Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.007078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_kupu-kupu.md",
+      "title": "Melodi Kepompong Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.007078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kursi_beroda.md",
+      "title": "Balada Tidur Sang Baron Beroda",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.008040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_kursi_goyang.md",
+      "title": "Balada Kursi Goyang Pemberontak",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.008040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_label_harga.md",
+      "title": "Melodi Diskon Penghilang Kesadaran",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.009232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_labirin.md",
+      "title": "Balada Bantal yang Membingungkan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.009232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_lada_hitam.md",
+      "title": "Nina Bobo Beraroma Merica",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.010234+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_lagu_anak-anak.md",
+      "title": "Nada Sumbang Sebelum Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.010234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_lagu_jadul.md",
+      "title": "Ninna Bobo Pemutar Realita",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.010234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_lampion.md",
+      "title": "Misteri Melodi Malam dan Lentera Absurd",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.011602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_lampu_petromax.md",
+      "title": "Cahaya Mengantuk Penjaga Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.011602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_lampu_sorot.md",
+      "title": "Nada Tidur di Bawah Tatapan Terang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.012604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_lampu_tidur.md",
+      "title": "Nada Malam Pemecah Saraf",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.012982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_latihan_kebugaran.md",
+      "title": "Otonomi Otot Pada Jam Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.012982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_layang-layang.md",
+      "title": "Harmonika Angin dan Hama Bersayap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.013984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_layout_dark_mode.md",
+      "title": "Dekrit Kelam Nina Bobo",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.013984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_lemak_nabati.md",
+      "title": "Resonansi Mentega Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.013984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_lemari_laci.md",
+      "title": "Balada Benda Mati yang Gelisah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.015328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_lilin_ulang_tahun.md",
+      "title": "Simfoni Lilin di Nada G Kres",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.015328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_lumpur.md",
+      "title": "Balada Endapan Hipnotis Pinggir Kota",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.016332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_mahkota.md",
+      "title": "Insomnia Monarki dan Artefak Berkilau yang Hilang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.016332+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_mahluk_mitologi.md",
+      "title": "Balada Tidur Untuk Makhluk Pemarah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.017468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_main_hujan.md",
+      "title": "Nyanyian Kodok di Tengah Badai Aspirin",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.017468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_makanan_beku.md",
+      "title": "Balada Brokoli Beku Sebelum Subuh",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.018471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_makanan_impor.md",
+      "title": "Nyanyian Keju Sebelum Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.019037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_makanan_manis.md",
+      "title": "Ode Untuk Ketenangan Berlapis Gula",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.019037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_map_folder.md",
+      "title": "Map Kuning Penyebab Insomnia",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.019037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_marmer.md",
+      "title": "Ritual Batu Bulat Sebelum Terlelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.020336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_masker_wajah.md",
+      "title": "Perihal Dengkuran Paus dan Ngengat Malam Penikmat Lumpur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.020336+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_maskot_hewan.md",
+      "title": "Balada Pekerja Lembur dan Musang Imajinernya",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.021434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_mata_kucing.md",
+      "title": "Balada Hipnotis Si Kumis Empat Warna",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.021434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_medali.md",
+      "title": "Notalgia Nada Pengantar Pulas",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.022437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_medusa.md",
+      "title": "Nyanyian Malam Untuk Sisik Gelisah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.022802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_meja_bundar_ksatria.md",
+      "title": "Harmoni Horizontal Para Ksatria",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.023368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_meme_lucu.md",
+      "title": "Bayi Bayi Berpaling Muka",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.023368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_menanam_padi.md",
+      "title": "Ritual Senandung Padi di Ambang Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.024370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_mercusuar.md",
+      "title": "Notasi Cahaya di Ujung Dunia",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.024370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_mesin_diesel.md",
+      "title": "Mesin Ngorok Peninabobo",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.025451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_mesin_uap.md",
+      "title": "Simfoni Desisan Untuk Seorang Pewaris",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.025451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_meteor_jatuh.md",
+      "title": "Ketika Kosmos Menginvasi Jam Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.026454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_metode_modern_pesugihan_instan.md",
+      "title": "Frekuensi Finansial Nokturnal Terapan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.026870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_mikrotransaksi.md",
+      "title": "Nada Dering Sebelum Mimpi Buruk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.026870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_minotaur.md",
+      "title": "Balada Bantal Bertanduk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.027872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_minuman_kaleng.md",
+      "title": "Soda Tidur Rasa Bingung",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.027872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_minyak_goreng.md",
+      "title": "Senandung Licin di Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.027872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_mixer_kue.md",
+      "title": "Balada Biskuit Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.029252+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_monopoli.md",
+      "title": "Melodi Kebangkrutan Kota Kecil",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.029252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_monumen.md",
+      "title": "Monumen Mimpi Buruk Melodi Minor",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.029252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_museum.md",
+      "title": "Sonata Patung Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.030905+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Balada Tidur Si Bocah dan Hewan Peliharaan Skala Lingkungan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.030905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_nail_art.md",
+      "title": "Kuku Berdendang Menidurkan Akuntan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.031906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_nama_produk.md",
+      "title": "Balada Beige dan Bantal Berdendang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.031906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_night_market.md",
+      "title": "Pasar Senggol Pembawa Mimpi Aneh",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.031906+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lagu_pengantar_tidur_nitrogen_cair.md",
+      "title": "Nada Dingin Menuju Alam Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.033251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_nonton_maraton_(binge_watching).md",
+      "title": "Sonata Bantal Ultra Efisien",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.033251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_oksigen.md",
+      "title": "Balada Udara Tidur Barnaby",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.034253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_pameran_budaya.md",
+      "title": "Simfoni Zonk Zaman Batu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.034253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pandangan_alternatif.md",
+      "title": "Harmoni Subsonik Sebelum Terlelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.034253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_panel_kontrol.md",
+      "title": "Balada Mesin Bobok Otomatis Nomor Tujuh",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.035726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_papan_tulis.md",
+      "title": "Melodi Kapur Pengantar Keju",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.035726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_paradoks.md",
+      "title": "Irama Aneh Pengantar Insomnia",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.036650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_partikel_subatomik.md",
+      "title": "Resonansi Tidur Siang Partikel",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.036650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pasar_malam.md",
+      "title": "Balada Pasar Kelon Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.037652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pasir_hisap.md",
+      "title": "Nyanyian Tanah Gambut Untuk Si Buah Hati",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.037652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_patung_manusia_salju.md",
+      "title": "Salju Statis dan Sonata Wortel Beku",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.038545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ninabobo Berbayar Menuju Nirwana",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.038545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_payung.md",
+      "title": "Frekuensi Lembab Nada Payung Tua",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.039730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pelapisan_krom.md",
+      "title": "Kilau Di Ujung Senandung Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.039730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pelet_makanan_ternak.md",
+      "title": "Ketika Ayam Mulai Berfilsafat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.039730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pembajakan_(konteks_pertanian).md",
+      "title": "Melodi Malam Pencuri Benih",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.041221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pemotong_kuku.md",
+      "title": "アルジャーノン曽祖父の不協和音育児法",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.041221+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "lagu_pengantar_tidur_penanda_buku.md",
+      "title": "Riwayat Tidur Seorang Kolektor Penanda",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.042223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_penghapus_karet.md",
+      "title": "Gumaman Ganjil Pengikis Ingatan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.042600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_penghapus_papan_tulis.md",
+      "title": "Melodi Kapur di Lorong Sunyi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.042600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_penimbunan_(hoarding_disorder).md",
+      "title": "Senandung Sumbat di Sarang Sampah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.043602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_penjilidan.md",
+      "title": "Volume Tidur Yang Merekat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.043602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_penumbuh_rambut.md",
+      "title": "Nada Tidur Penyubur Kulit Kepala",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.043602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_penyeberangan_jalan.md",
+      "title": "Nyanyian Zebra Cross Yang Membuat Ngantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.044940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pepaya.md",
+      "title": "Sonata untuk Sebongkah Oranye",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.044940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_percetakan.md",
+      "title": "Melodi Mesin Cetak Membuat Ngantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.045943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pergerakan_saham.md",
+      "title": "Melodi Moneter Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.046304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_perhiasan_imitasi.md",
+      "title": "Nyanyian Nina Bobo untuk Bling-Bling Palsu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.046304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_permainan_roguelike.md",
+      "title": "Nada Akhir di Labirin Acak",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.047306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_permainan_tebak_kata.md",
+      "title": "Nyanyian Penghancur Kesadaran dan Teka-teki Tiga Suku Kata",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.047306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_perpustakaan.md",
+      "title": "Manual Tidur di Ruang Baca Utama",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.047306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_persediaan.md",
+      "title": "Senandung Selai Menjelang Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.048655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_piala_kemenangan.md",
+      "title": "Balada Mesin Biskuit dan Nada Sumbang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.048655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pintu_keluar.md",
+      "title": "Ritme Penyelamatan Diri Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.049658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_pipa_pvc.md",
+      "title": "Melodi Malam Pipa Paralon Pak Purwo",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.049658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_pipa_rokok.md",
+      "title": "Melodi Tembakau Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.049658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_piramid.md",
+      "title": "Monumen Mengantuk Maha Dahsyat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.051113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_plat_nomer_kendaraan.md",
+      "title": "Ritme Tidur Plat Besi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.051113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_plot_twist.md",
+      "title": "Melodi Tidur dan Fenomena Kucing Berjamaah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.051965+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_pohon_sakura.md",
+      "title": "Nada Sumbang Penyubur Kembang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.051965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_pompa_vakum.md",
+      "title": "Simfoni Sunyi Sang Ayah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.052967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_powerbank.md",
+      "title": "Balada Kabel Kusut",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.054049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_prasasti.md",
+      "title": "Batu Yang Ogah Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.054049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_printer_dot_matrix.md",
+      "title": "Sonata Kertas Karbon",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.055116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_proposal_bisnis.md",
+      "title": "Nada Nina Bobo Korporat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.055116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_prosotan.md",
+      "title": "Frekuensi Tidur di Tanjakan Plastik",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.056317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_proyektor_presentasi.md",
+      "title": "Operasi Tidur Siang Korporat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.056875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_pusat_oleh-oleh_khas.md",
+      "title": "Tapir Nirkabel Pembawa Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.056875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_raja_midas.md",
+      "title": "Balada Tidur Raja Karat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.057878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_rak_buku.md",
+      "title": "Orkestra Debu di Lorong Tiga Belas",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.057878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ramalan_bintang.md",
+      "title": "Nada Tidur Kosmik Pak Burhan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.058733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_rapat_rutin.md",
+      "title": "Rapat Mengantuk Tingkat Dewa",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.058733+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_rautan_pensil.md",
+      "title": "Balada Serutan dan Kelopak Mata Berat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.059735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_rice_cooker.md",
+      "title": "Mesin Nasi Bernyanyi Saat Bulan Purnama",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.059735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_roda_keberuntungan.md",
+      "title": "Nada Malam Nasional Penentu Nasib",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.059735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_roller_coaster.md",
+      "title": "Putaran Pembuat Mimpi Basah Bantal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.061117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_rolling_pin_kayu.md",
+      "title": "Balada Benda Tumpul Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.061117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ruang_guru.md",
+      "title": "Harmoni Kertas Ujian Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.062119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ruang_istirahat.md",
+      "title": "Konspirasi Senandung di Zona Nyaman",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.062512+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lagu_pengantar_tidur_rumah_kaca.md",
+      "title": "Melodi Klorofil Melawan Kantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.062512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_rumput.md",
+      "title": "Nyanyian Penghijauan Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.063514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sabuk_pengaman.md",
+      "title": "Balada Sabuk Tidur Otomatis",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.063514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sabun_cuci_tangan.md",
+      "title": "Senandung Steril Sebelum Terlelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.063514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_salon_kecantikan.md",
+      "title": "Frekuensi Potongan Rambut Subliminal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.064873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_saluran_got.md",
+      "title": "Nyanyian Pipa Kota Tua",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.064873+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_santan_kelapa.md",
+      "title": "Menemukan Melodi di Dasar Panci Gulai",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.064873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_saos_tomat.md",
+      "title": "Balada Merah Sebelum Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.066324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_saripati.md",
+      "title": "Kegelisahan Melodi Distilasi Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.066324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_scrabble.md",
+      "title": "Nada Tidur Kata Acak",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.066324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_script_otomatis.md",
+      "title": "Ritme Algoritma Pengantar Mimpi Buruk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.067327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_seafood.md",
+      "title": "Nyanyian Laut Untuk Kerang Bingung",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.067327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sebatang_bambu.md",
+      "title": "Sonata Malam Untuk Serangga Berdengung",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.068676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_seledri.md",
+      "title": "Nyanyian Renyah Pengantar Lelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.068676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_semir_sepatu.md",
+      "title": "Melodi Mengkilap Pak Broto",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.068676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_semprotan_serangga.md",
+      "title": "Operasi Dengung Tengah Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.070040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_serat_optik.md",
+      "title": "Proyek Harmonik Kuantum Tidur Siang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.070040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_serbuk_gergaji.md",
+      "title": "Kidung Mesin Gergaji di Lembah Sunyi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.070040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_seruling.md",
+      "title": "Melodi Pembuat Mimpi Buruk Massal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.071389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_servis_online_berbayar.md",
+      "title": "Aplikasi Tidur Impian Para Akuntan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.071389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_shower_gel.md",
+      "title": "Mandi Bersama Melodi Mengantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.072391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Melodi Penakluk Kantuk Kadal Kidal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.072391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sisa_makanan.md",
+      "title": "Tidur Nyenyak Beraroma Opor Ayam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.073298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sistem_operasi_komputer.md",
+      "title": "Mesin Mimpi Buruk Berirama",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.073298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sistem_penanggalan.md",
+      "title": "Kronologi Dengkuran dan Balada Hari Selasa Kedua Setengah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.074301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_skuter.md",
+      "title": "Skuter Pengantar Ngantuk Massal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.074301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_slow_cooking.md",
+      "title": "Simfoni Panci Presto di Alam Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.074301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sol_sepatu.md",
+      "title": "Melodi Penenang Kaki Pegal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.075691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sop_buntut.md",
+      "title": "Saga Sendawa Sapi Sengau",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.075691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_spesimen_yang_diawetkan.md",
+      "title": "Nyanyian Sumbang dari Toples Acar",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.075691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_spons_cuci_piring.md",
+      "title": "Orkestra Dapur di Ambang Kewarasan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.077011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_stasiun_kereta_api.md",
+      "title": "Balada Marmut Melankolis di Peron Tiga Setengah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.077011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_stiker_di_medsos.md",
+      "title": "Melodi Digital Sebelum Terlelap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.078013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_stop_kontak_listrik.md",
+      "title": "Ninabobo Arus Bolak Balik",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.078013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_suara_pengumuman.md",
+      "title": "Nada Minor Di Pengeras Suara",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.078013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_superfood.md",
+      "title": "Kaleidoskop Tidur Bebek Metal",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.079365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_surat_jalan_logistik.md",
+      "title": "Formulir Tidur Pengganjal Kaki",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.079365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_sushi_sashimi.md",
+      "title": "Harmoni Irisan Mentah",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.080367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_t-rex.md",
+      "title": "Rapsodi Reptilia Sebelum Reposisi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.080844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_taksi.md",
+      "title": "Taksi Malam Nyanyian Nina Bobo",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.080844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tali_jemuran.md",
+      "title": "Nada Sumbang di Jemuran Belakang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.081846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tali_rafia.md",
+      "title": "Balada Benang Plastik dan Dengkur Artifisial",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.081846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tali_tambang.md",
+      "title": "Simpul Tidur Tuan Buttercup",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.082718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_tali_untuk_loncat_tali.md",
+      "title": "Senandung Malam Memantul Merdu",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.082718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_taman_bermain.md",
+      "title": "Ayunan Menuju Antah Berantah Atau Hanya Kurang Tidur",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.083720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_taman_safari.md",
+      "title": "Malam Kelabu di Rezervasi Nguap",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.083720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_tanda_seru.md",
+      "title": "Simfoni Titik Pekik Sebelum Pulas",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.083720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tanda_tanya.md",
+      "title": "Senandung Penghapus Keingintahuan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.085096+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "lagu_pengantar_tidur_tanduk_rusa.md",
+      "title": "Nada Tidur Pencabut Akar Rambut Kepala",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.085096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tanggal_merah_di_kalender.md",
+      "title": "Nyanyian Penunda Senin",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.086099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_taplak_meja.md",
+      "title": "Ritme Ganjil Penghilang Kantuk",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.086544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_teko_minuman.md",
+      "title": "Melodi Poci Penghilang Insomnia",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.086544+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_teleskop.md",
+      "title": "Observatorium Mimpi Pak Waskito",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.087546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_telur_(hasil_unggas_piaraan).md",
+      "title": "Operasi Tidur Ayam Kampung",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.087546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_tenaga_surya.md",
+      "title": "Balada Panel Surya Pembuat Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.087546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_tepung_terigu.md",
+      "title": "Balada Roti Pengantar Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.088934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_termometer.md",
+      "title": "Balada Termometer Rusak dan Kaus Kaki yang Hilang",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.088934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_termos.md",
+      "title": "Termos Penyelamat Tidur Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.088934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_terowongan.md",
+      "title": "Balada Beton Tidur Pulas",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.090294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_terumbu_karang.md",
+      "title": "Nada Tidur Bawah Laut",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.090294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tikar_anyaman.md",
+      "title": "Nada Sumbang di Atas Serat Pandan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.091296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tiket_konser.md",
+      "title": "Perburuan Nada Lullaby yang Legendaris",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.091296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_timbangan_badan.md",
+      "title": "Nyanyian Jarum Neraka",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.092215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tisu_toilet.md",
+      "title": "Industri Sanitasi Ternyaman Dunia",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.092215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_topi_timah.md",
+      "title": "Nyanyian Kaleng di Malam Hari",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.093216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_tornado.md",
+      "title": "Konser Angin Puting Beliung yang Meninabobokan",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.093216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_travel_murah.md",
+      "title": "Nada Sumbang Menuju Desa Tentram",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.093216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tupai.md",
+      "title": "Frekuensi Tidur Sang Pengerat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.094616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_tutup_botol.md",
+      "title": "Melodi Penutup Botol dan Dilema Hari Selasa",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.094616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_uang_mainan.md",
+      "title": "Melodi Moneter Minor",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.095618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_ubin_lantai.md",
+      "title": "Ritme Keramik Menjelang Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.096083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_ukuran_spasi.md",
+      "title": "Melodi Antar Kata Penghantar Pulas",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.096083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_ulat_bulu.md",
+      "title": "Opera Sabun Ulat",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.097085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_video_VHS.md",
+      "title": "Melodi Plastik Pembawa Mimpi Aneh",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.097085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_visual_novel.md",
+      "title": "Nada Tidur Sang Jenderal Piksel",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.097085+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_voucher_belanja.md",
+      "title": "Harmoni Hemat Membuai Mimpi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.098469+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_pengantar_tidur_wajan_penggorengan.md",
+      "title": "Desisan Besi Cor Penakluk Malam",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.098469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_pengantar_tidur_writer_s_block.md",
+      "title": "Nada Nada Penghambat Kata",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.099502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_pengantar_tidur_zat_besi.md",
+      "title": "Nyanyian Merdu di Bengkel Pandai Besi",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/lagu_pengantar_tidur_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.100020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pajangan_abakus_sempoa.md",
+      "title": "Biji Geser Penentu Warna Kaus Kaki",
+      "path": "gemini/benda/125 Lagu Pengantar Tidur/pajangan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.100020+00:00",
+      "readingTimeMinutes": 9
+    }
+  ],
+  "folders": [],
+  "fileCount": 422,
+  "readingTimeMinutes": 2114,
+  "totalFileCount": 422,
+  "totalReadingTimeMinutes": 2114,
+  "lastUpdated": "2025-05-09T03:33:28.014343+00:00"
+}

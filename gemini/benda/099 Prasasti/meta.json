@@ -1,0 +1,2973 @@
+{
+  "name": "099 Prasasti",
+  "path": "gemini/benda/099 Prasasti",
+  "files": [
+    {
+      "name": "prasasti_CSS_di_html.md",
+      "title": "Batu Bertulis Yang Merusak Tampilan",
+      "path": "gemini/benda/099 Prasasti/prasasti_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.013837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_DLC_(Downloadable_Content).md",
+      "title": "Batu Ukir Edisi Pelengkap",
+      "path": "gemini/benda/099 Prasasti/prasasti_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.013837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_GPU_terbaru.md",
+      "title": "Batu Bertuah Peningkat Grafis",
+      "path": "gemini/benda/099 Prasasti/prasasti_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.015088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_Highlighter_warna-warni.md",
+      "title": "Batu Bertulis Peninggalan Zaman Stabilo",
+      "path": "gemini/benda/099 Prasasti/prasasti_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.015651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_Mesin_Babbage.md",
+      "title": "Batu Berbisik Angka dan Sedikit Minyak Pelumas",
+      "path": "gemini/benda/099 Prasasti/prasasti_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.015651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_TV_hitam_putih.md",
+      "title": "Batu Bertuah dan Saluran Semesta",
+      "path": "gemini/benda/099 Prasasti/prasasti_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.015651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_abakus_sempoa.md",
+      "title": "Batu Tua Bertulis Kegelisahan Finansial",
+      "path": "gemini/benda/099 Prasasti/prasasti_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.016843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_abominable_snowman.md",
+      "title": "Babad Batu Menggerutu di Atap Dunia",
+      "path": "gemini/benda/099 Prasasti/prasasti_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.017632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_acara_17_agustusan.md",
+      "title": "Batu Bertuah Atau Sekedar Pemberat Jemuran",
+      "path": "gemini/benda/099 Prasasti/prasasti_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.017632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_acara_sains_populer_di_tv.md",
+      "title": "Batu Yang Bikin Otak Sedikit Geser",
+      "path": "gemini/benda/099 Prasasti/prasasti_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.018634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_acara_tv_jadul.md",
+      "title": "Batu Bersurat Episode Perdana",
+      "path": "gemini/benda/099 Prasasti/prasasti_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.018634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_agenda_kerja.md",
+      "title": "Rapat Evaluasi Ukiran Batu Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.019455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_air_kelapa.md",
+      "title": "Batu yang Haus dan Legenda Cairan Ajaib",
+      "path": "gemini/benda/099 Prasasti/prasasti_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.019455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_air_putih.md",
+      "title": "Batu Berbisik dan Dahaga yang Membingungkan",
+      "path": "gemini/benda/099 Prasasti/prasasti_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.019455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_alat_kantor.md",
+      "title": "Perkara Batu Tulis dan Penjepit Kertas Terkutuk",
+      "path": "gemini/benda/099 Prasasti/prasasti_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.019455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_alat_medis.md",
+      "title": "Batu Itu Bilang Cek Kolesterol",
+      "path": "gemini/benda/099 Prasasti/prasasti_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.021248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_alat_olahraga.md",
+      "title": "Prasasti Kebugaran Zaman Batu Kapur",
+      "path": "gemini/benda/099 Prasasti/prasasti_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.021833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_alat_pembuka_kaleng.md",
+      "title": "Babad Pembuka Kaleng Terakhir",
+      "path": "gemini/benda/099 Prasasti/prasasti_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.021833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_alat_peraga.md",
+      "title": "Batu Berbicara Tentang Model Plastik",
+      "path": "gemini/benda/099 Prasasti/prasasti_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.021833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_alat_sekolah.md",
+      "title": "Batu Bertuah Bawah Bendera",
+      "path": "gemini/benda/099 Prasasti/prasasti_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.023251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_aliran_minimalis.md",
+      "title": "Monumen Hening di Kota Lembab",
+      "path": "gemini/benda/099 Prasasti/prasasti_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.023251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_amuba.md",
+      "title": "Batu Bertutur Kisah Perut Lapar",
+      "path": "gemini/benda/099 Prasasti/prasasti_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.023251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_anak_magang.md",
+      "title": "Prasasti Kuno Penyebab Sakit Kepala Kronis",
+      "path": "gemini/benda/099 Prasasti/prasasti_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.024696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_angin_sepoi-sepoi.md",
+      "title": "Batu Tua Bertiup Pesan Aneh",
+      "path": "gemini/benda/099 Prasasti/prasasti_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.025699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_angka_sial.md",
+      "title": "Batu Bertuah Yang Agak Mengecewakan",
+      "path": "gemini/benda/099 Prasasti/prasasti_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.025699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_antrian_panjang.md",
+      "title": "Batu Tulis Pencipta Barisan",
+      "path": "gemini/benda/099 Prasasti/prasasti_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.026700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_api_unggun.md",
+      "title": "Ukiran Kuno dan Kehangatan Palsu Marsmallow",
+      "path": "gemini/benda/099 Prasasti/prasasti_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.026700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_apokalips_zombie.md",
+      "title": "Batu Bertulis Penghilang Pening Pala",
+      "path": "gemini/benda/099 Prasasti/prasasti_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.027546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_aromaterapi.md",
+      "title": "Manual Meditasi Monyet Marah",
+      "path": "gemini/benda/099 Prasasti/prasasti_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.027546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_asap_tebal.md",
+      "title": "Batu Bertulis dan Problem Pernapasan Lokal",
+      "path": "gemini/benda/099 Prasasti/prasasti_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.028696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_aspirin.md",
+      "title": "Batu Bertulis Pembuat Pusing Kepala",
+      "path": "gemini/benda/099 Prasasti/prasasti_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.028696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_babi_hutan.md",
+      "title": "Batu Bertulis dan Hewan Berkaki Empat yang Keras Kepala",
+      "path": "gemini/benda/099 Prasasti/prasasti_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.029717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_baca_pidato.md",
+      "title": "Monumen Kesalahpahaman Kayu dan Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.029717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bahasa_buatan.md",
+      "title": "Batu yang Bicara Terlalu Banyak",
+      "path": "gemini/benda/099 Prasasti/prasasti_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.030719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bahasa_hewan.md",
+      "title": "Batu Curhat Para Kepak Sayap",
+      "path": "gemini/benda/099 Prasasti/prasasti_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.030719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_bahasa_non-verbal.md",
+      "title": "Kode Rahasia Batu Berkedip",
+      "path": "gemini/benda/099 Prasasti/prasasti_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.031585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_baju_selam.md",
+      "title": "Ode Untuk Batu Basah dan Kostum Oranye",
+      "path": "gemini/benda/099 Prasasti/prasasti_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.031585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_baking_soda.md",
+      "title": "Monumen Soda Kue Leluhur Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.032587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_balai_kota.md",
+      "title": "Batu Bertuah Atau Cuma Masalah Ledeng",
+      "path": "gemini/benda/099 Prasasti/prasasti_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.032587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_balapan_karung.md",
+      "title": "Batu Bertuah Karung Berpacu",
+      "path": "gemini/benda/099 Prasasti/prasasti_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.033336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_balon_udara_mainan.md",
+      "title": "Misteri Lempengan Batu dan Insiden Balon Udara Konyol",
+      "path": "gemini/benda/099 Prasasti/prasasti_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.033336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_bambu.md",
+      "title": "Instruksi Batu Tentang Rakitan Kayu",
+      "path": "gemini/benda/099 Prasasti/prasasti_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.033336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_banana_split.md",
+      "title": "Batu Bertulis Rasa Manis",
+      "path": "gemini/benda/099 Prasasti/prasasti_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.034723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bangku_sekolah.md",
+      "title": "Artefak Akademis Baris Belakang",
+      "path": "gemini/benda/099 Prasasti/prasasti_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.035242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bantal_leher.md",
+      "title": "Ukiran Batu Demi Leher Pegal",
+      "path": "gemini/benda/099 Prasasti/prasasti_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.036124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_barang_KW_imitasi.md",
+      "title": "Batu Bertulis Berlisensi Palsu",
+      "path": "gemini/benda/099 Prasasti/prasasti_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.036124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_barang_dari_kayu.md",
+      "title": "Ukiran Kayu Pembawa Pesan Kosong",
+      "path": "gemini/benda/099 Prasasti/prasasti_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.037126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_barang_sekali_pakai.md",
+      "title": "Artefak Fana Peradaban Boros",
+      "path": "gemini/benda/099 Prasasti/prasasti_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.037515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_baterai.md",
+      "title": "Energi Kuno Atau Cucian Kemarin Sore",
+      "path": "gemini/benda/099 Prasasti/prasasti_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.037515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_batu_karang.md",
+      "title": "Monumen Kesalahpahaman Karang Pantai Utara",
+      "path": "gemini/benda/099 Prasasti/prasasti_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.038517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_batu_permata.md",
+      "title": "Riwayat Batu Bertuah nan Meragu",
+      "path": "gemini/benda/099 Prasasti/prasasti_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.038517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_batu_sungai.md",
+      "title": "Batu Itu Berkata Lain Rupanya",
+      "path": "gemini/benda/099 Prasasti/prasasti_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.039517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_belajar_sistem_flashcard.md",
+      "title": "Batu Bertulis Metode Hafalan Kilat",
+      "path": "gemini/benda/099 Prasasti/prasasti_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.039517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_bengkel_servis_perbaikan.md",
+      "title": "Prasasti Purba Butuh Tune Up",
+      "path": "gemini/benda/099 Prasasti/prasasti_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.040528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_benih.md",
+      "title": "Sofa Mini dari Benih Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.040528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_berburu.md",
+      "title": "Batu Bertuah dan Perburuan yang Agak Keliru",
+      "path": "gemini/benda/099 Prasasti/prasasti_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.040528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_beton.md",
+      "title": "Batu Bertulis Mengguncang Fondasi",
+      "path": "gemini/benda/099 Prasasti/prasasti_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.041969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bilangan_tak_berhingga.md",
+      "title": "Batu Bertuah yang Kehilangan Angka Terakhirnya",
+      "path": "gemini/benda/099 Prasasti/prasasti_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.041969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bintang_laut.md",
+      "title": "Batu Bertulis Resep Nenek Moyang Yang Bosan",
+      "path": "gemini/benda/099 Prasasti/prasasti_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.043187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_bis_kota.md",
+      "title": "Batu Bertuah Penentu Jadwal Angkutan Umum",
+      "path": "gemini/benda/099 Prasasti/prasasti_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.043187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_blender_dapur.md",
+      "title": "Batu Bertulis Rasa Alpukat",
+      "path": "gemini/benda/099 Prasasti/prasasti_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.043187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_bola_kristal.md",
+      "title": "Babad Belanjaan Batu dan Nasib Digital Desa",
+      "path": "gemini/benda/099 Prasasti/prasasti_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.044629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bonsai.md",
+      "title": "Epigrafi Miniatur dan Kepanikan Kalender Lunar",
+      "path": "gemini/benda/099 Prasasti/prasasti_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.044629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bor_tanah.md",
+      "title": "Batu Tua Bicara Aneh",
+      "path": "gemini/benda/099 Prasasti/prasasti_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.044629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_branding_produk.md",
+      "title": "Pesan Leluhur untuk Pemasar Modern",
+      "path": "gemini/benda/099 Prasasti/prasasti_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.046039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_brownies_coklat.md",
+      "title": "Batu Bertulis Manis",
+      "path": "gemini/benda/099 Prasasti/prasasti_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.046039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_buah_apukat.md",
+      "title": "Prasasti Guacamole Majapahit",
+      "path": "gemini/benda/099 Prasasti/prasasti_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.046039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bubur_(konteks__makanan).md",
+      "title": "Catatan Kaki Batu dan Sendok Bubur Pagi",
+      "path": "gemini/benda/099 Prasasti/prasasti_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.047042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_buket_bunga.md",
+      "title": "Monumen Bangku Basah",
+      "path": "gemini/benda/099 Prasasti/prasasti_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.047042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_buku_bergambar.md",
+      "title": "Batu Bertulis dan Bebek Bersepeda",
+      "path": "gemini/benda/099 Prasasti/prasasti_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.048391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_buku_mewarnai.md",
+      "title": "Ukiran Untuk Diwarnai Bukan Dipuja",
+      "path": "gemini/benda/099 Prasasti/prasasti_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.048391+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_buku_pelajaran_bahasa_inggris.md",
+      "title": "Tenses Terukir di Andesit",
+      "path": "gemini/benda/099 Prasasti/prasasti_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.048391+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_buku_teka-teki_silang.md",
+      "title": "Teka Teki Batu Tua",
+      "path": "gemini/benda/099 Prasasti/prasasti_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.049752+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "prasasti_bumper_cars.md",
+      "title": "Batu Bertulis dan Mobil Senggol Zaman Entah",
+      "path": "gemini/benda/099 Prasasti/prasasti_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.049752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_bunga_bangkai.md",
+      "title": "Batu Tulis Bau yang Tak Kunjung Usai",
+      "path": "gemini/benda/099 Prasasti/prasasti_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.050837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_bungkus_dari_daun_pisang.md",
+      "title": "Batu Bertulis dan Pelapis Hijau Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.050837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_burung_dodo.md",
+      "title": "Ukiran Tua Yang Sebetulnya Tidak Terlalu Tua",
+      "path": "gemini/benda/099 Prasasti/prasasti_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.050837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_cacing_tanah.md",
+      "title": "Batu Yang Membuat Cacing Bergoyang",
+      "path": "gemini/benda/099 Prasasti/prasasti_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.052195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_cahaya_bulan.md",
+      "title": "Manual Perakitan Yang Hilang Zaman",
+      "path": "gemini/benda/099 Prasasti/prasasti_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.052195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_capybara.md",
+      "title": "Maklumat Batu dan Hewan Paling Santuy Sedunia",
+      "path": "gemini/benda/099 Prasasti/prasasti_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.052195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_cara_baru_pengawetan_makanan.md",
+      "title": "Batu Berbisik Resep Aneh",
+      "path": "gemini/benda/099 Prasasti/prasasti_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.053508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_cat_air.md",
+      "title": "Batu Tulis Berwarna Air",
+      "path": "gemini/benda/099 Prasasti/prasasti_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.053508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_caviar.md",
+      "title": "Batu Bertulis Hidangan Raja Kodok",
+      "path": "gemini/benda/099 Prasasti/prasasti_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.054510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_cawan_mangkok.md",
+      "title": "Resep Sup Terlarang dari Zaman Entah Berantah",
+      "path": "gemini/benda/099 Prasasti/prasasti_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.056733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_celengan.md",
+      "title": "Batu Bertulis Ayam Terakota",
+      "path": "gemini/benda/099 Prasasti/prasasti_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.056733+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_cengkeh.md",
+      "title": "Ukiran Aroma Masa Lalu yang Ternyata Agak Basi",
+      "path": "gemini/benda/099 Prasasti/prasasti_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.057774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_centaur.md",
+      "title": "Empat Kaki Menguak Rahasia Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.058806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_cerita_versi_revisionis.md",
+      "title": "Batu Itu Berkisah Tentang Roti Bakar",
+      "path": "gemini/benda/099 Prasasti/prasasti_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.072366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_challenge_yg_viral.md",
+      "title": "Batu Bergoyang Mengguncang Jagat Maya",
+      "path": "gemini/benda/099 Prasasti/prasasti_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.073400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_cheat_game.md",
+      "title": "Babad Tanah Jawi Edisi God Mode",
+      "path": "gemini/benda/099 Prasasti/prasasti_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.074434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_cosplay.md",
+      "title": "Batu Bertulis dan Kostum Sintetis",
+      "path": "gemini/benda/099 Prasasti/prasasti_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.074434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_cryptozoology.md",
+      "title": "Batu Bertulis Tentang Tetangga Menyebalkan",
+      "path": "gemini/benda/099 Prasasti/prasasti_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.075479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_cumi-cumi.md",
+      "title": "Dekrit Batu Tentang Delapan Lengan Berlendir",
+      "path": "gemini/benda/099 Prasasti/prasasti_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.075479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_dadu.md",
+      "title": "Batu Bertuah Melempar Angka",
+      "path": "gemini/benda/099 Prasasti/prasasti_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.076481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_daerah_kutub.md",
+      "title": "Batu Bertuah Dingin Yang Bikin Pusing Tujuh Keliling",
+      "path": "gemini/benda/099 Prasasti/prasasti_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.076481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Batu Bersabda Nutrisi Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.076481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Hikayat Pecinta Monosodium Glutamat Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.077927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_dasar_palung_mariana.md",
+      "title": "Batu Terjepit Di Tempat Paling Bawah",
+      "path": "gemini/benda/099 Prasasti/prasasti_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.077927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_daun_kering.md",
+      "title": "Batu Bertulis Resep Pupuk Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.078927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_debu.md",
+      "title": "Batu Tua Bikin Pusing Kepala",
+      "path": "gemini/benda/099 Prasasti/prasasti_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.079825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_deja_vu.md",
+      "title": "Batu Bertuah Mesin Pengganda Dokumen",
+      "path": "gemini/benda/099 Prasasti/prasasti_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.079825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_dendeng.md",
+      "title": "Batu Bertulis Daging Kering Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.080827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_di_atas_meja_makan.md",
+      "title": "Sarapan Pagi Bersama Artefak",
+      "path": "gemini/benda/099 Prasasti/prasasti_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.080827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_diet_keto.md",
+      "title": "Lempengan Rendah Karbohidrat Peninggalan Leluhur",
+      "path": "gemini/benda/099 Prasasti/prasasti_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.080827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_diet_paleo.md",
+      "title": "Resep Rahasia Zaman Batu yang Sebaiknya Tetap Rahasia",
+      "path": "gemini/benda/099 Prasasti/prasasti_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.082241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_dispenser.md",
+      "title": "Dekripsi Granit dan Dahaga Universal",
+      "path": "gemini/benda/099 Prasasti/prasasti_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.082241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_dodecahedron.md",
+      "title": "Benda Aneh Di Belakang Minimarket",
+      "path": "gemini/benda/099 Prasasti/prasasti_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.083241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_dramatic_entrance.md",
+      "title": "Batu Tua Dengan Pintu Masuk Yang Agak Heboh",
+      "path": "gemini/benda/099 Prasasti/prasasti_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.083241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_dramatic_exit.md",
+      "title": "Batu Itu Berkata Lain",
+      "path": "gemini/benda/099 Prasasti/prasasti_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.083241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_dungeon_gelap.md",
+      "title": "Manual Penggunaan Peradaban yang Hilang",
+      "path": "gemini/benda/099 Prasasti/prasasti_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.084721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_efek_placebo.md",
+      "title": "Batu Paling Manjur Sedunia Atau Sekitarnya",
+      "path": "gemini/benda/099 Prasasti/prasasti_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.084721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_ekspresi_wajah.md",
+      "title": "Monumen Muka Masam Dinasti Lobak",
+      "path": "gemini/benda/099 Prasasti/prasasti_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.085722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_emas_sepuhan.md",
+      "title": "Catatan Pinggir Sejarah yang Menguning",
+      "path": "gemini/benda/099 Prasasti/prasasti_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.085722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_emoji_dan_atau_emoticon.md",
+      "title": "Ukiran yang Membuat Alis Terangkat",
+      "path": "gemini/benda/099 Prasasti/prasasti_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.087056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_ending_alternatif.md",
+      "title": "Batu Bertulis yang Mengundang Debat Sengit",
+      "path": "gemini/benda/099 Prasasti/prasasti_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.087056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_es_campur.md",
+      "title": "Batuan Dingin Bersejarah",
+      "path": "gemini/benda/099 Prasasti/prasasti_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.088093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_flash_disk.md",
+      "title": "Batu Berbicara Memori Berkedip",
+      "path": "gemini/benda/099 Prasasti/prasasti_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.088093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_font_pairing.md",
+      "title": "Huruf Kuno Bikin Pusing Kepala",
+      "path": "gemini/benda/099 Prasasti/prasasti_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.089094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_food_court.md",
+      "title": "Panduan Perut Purba Pojok Kuliner",
+      "path": "gemini/benda/099 Prasasti/prasasti_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.089094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_foto_orang_penting_di_dinding.md",
+      "title": "Batu Tua dan Wajah Kaku di Tembok",
+      "path": "gemini/benda/099 Prasasti/prasasti_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.089968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_fotokopi.md",
+      "title": "Dekrit Batu dan Mimpi Buruk Kertas A4",
+      "path": "gemini/benda/099 Prasasti/prasasti_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.089968+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_gado-gado.md",
+      "title": "Batu Bertulis Penggugah Selera",
+      "path": "gemini/benda/099 Prasasti/prasasti_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.091059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_game_RPG.md",
+      "title": "Manual Kuno untuk Menghadapi Mesin Fotokopi",
+      "path": "gemini/benda/099 Prasasti/prasasti_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.091695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_game_bajakan.md",
+      "title": "Batu Berbisik Kode Rahasia",
+      "path": "gemini/benda/099 Prasasti/prasasti_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.092315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_game_open_world.md",
+      "title": "Batuan Kuno Penyebab Kecanduan Digital",
+      "path": "gemini/benda/099 Prasasti/prasasti_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.092315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_ganggang.md",
+      "title": "Batu Bertuah Atau Sekedar Lendir Licin",
+      "path": "gemini/benda/099 Prasasti/prasasti_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.093318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_gantungan_baju.md",
+      "title": "Batu Yang Tergantung Rapi",
+      "path": "gemini/benda/099 Prasasti/prasasti_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.093318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_garansi.md",
+      "title": "Batu Bertuah yang Bergaransi",
+      "path": "gemini/benda/099 Prasasti/prasasti_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.093318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_gaya_dramatis.md",
+      "title": "Tawarikh Lembaga Penyimpanan Kenangan",
+      "path": "gemini/benda/099 Prasasti/prasasti_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.094696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_gayung_air.md",
+      "title": "Batu Berbicara Bahasa Mandi",
+      "path": "gemini/benda/099 Prasasti/prasasti_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.094696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_genangan.md",
+      "title": "Batu Basah Berbisik Aneh",
+      "path": "gemini/benda/099 Prasasti/prasasti_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.095699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_gergaji.md",
+      "title": "Prasasti Pemberat Pintu Zaman Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.096157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_gorong-gorong_kota.md",
+      "title": "Monumen Bawah Tanah dan Misteri Minyak Jelantah",
+      "path": "gemini/benda/099 Prasasti/prasasti_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.096157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_grafika_komputer.md",
+      "title": "Kode Kuno Koki Kecelakaan",
+      "path": "gemini/benda/099 Prasasti/prasasti_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.097159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_green_energy.md",
+      "title": "Batu Bertuah dan Turbin Berbau Aneh",
+      "path": "gemini/benda/099 Prasasti/prasasti_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.097159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_gulai_kambing.md",
+      "title": "Warisan Kuno Rasa Rempah",
+      "path": "gemini/benda/099 Prasasti/prasasti_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.098200+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_gurita.md",
+      "title": "Batu Bertulis Resep Cumi Paling Rumit",
+      "path": "gemini/benda/099 Prasasti/prasasti_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.098200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_hadiah_promo.md",
+      "title": "Batu Bertulis Menjanjikan Kebahagiaan Abadi",
+      "path": "gemini/benda/099 Prasasti/prasasti_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.099202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_halloween.md",
+      "title": "Prasasti Sambal dan Pesta Topeng Salah Alamat",
+      "path": "gemini/benda/099 Prasasti/prasasti_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.099202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_handuk_mandi.md",
+      "title": "Batu Bertulis dan Benang Terpilin",
+      "path": "gemini/benda/099 Prasasti/prasasti_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.099202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_happily_ever_after.md",
+      "title": "Batu Bertuah Atau Tagihan Tertunda",
+      "path": "gemini/benda/099 Prasasti/prasasti_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.100269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_hidroponik.md",
+      "title": "Hikayat Batu Bersabda dan Selada Ajaib",
+      "path": "gemini/benda/099 Prasasti/prasasti_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.100269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_higienitas.md",
+      "title": "Monumen Cuci Tangan Tujuh Turunan",
+      "path": "gemini/benda/099 Prasasti/prasasti_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.101438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_hitungan_1+1=2.md",
+      "title": "Batu Bertulis Bikin Pusing Tujuh Turunan",
+      "path": "gemini/benda/099 Prasasti/prasasti_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.102178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_idle_game.md",
+      "title": "Batu Itu Hanya Diam Saja Sungguh",
+      "path": "gemini/benda/099 Prasasti/prasasti_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.102178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_igloo.md",
+      "title": "Monumen Es Batu Pelupa",
+      "path": "gemini/benda/099 Prasasti/prasasti_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.103189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_ikan_sidat.md",
+      "title": "Maklumat Licin dari Zaman Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.103189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_ilalang_(alang-alang).md",
+      "title": "Babad Batu Gosok di Lautan Hijau",
+      "path": "gemini/benda/099 Prasasti/prasasti_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.104202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_info_genetik_DNA.md",
+      "title": "Catatan Kaki Evolusi yang Kurang Penting",
+      "path": "gemini/benda/099 Prasasti/prasasti_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.104202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_interpretive_dance.md",
+      "title": "Gerakan Batu Kuno yang Bikin Pusing Tujuh Keliling",
+      "path": "gemini/benda/099 Prasasti/prasasti_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.104202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Monumen Batu Dan Seni Mengelola Daftar Barang",
+      "path": "gemini/benda/099 Prasasti/prasasti_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.105223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_irigasi.md",
+      "title": "Batu Bersabda Air Mengalir Entah Kemana",
+      "path": "gemini/benda/099 Prasasti/prasasti_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.106344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jadwal_mendadak.md",
+      "title": "Batu Yang Berbicara Banyak Omong Kosong",
+      "path": "gemini/benda/099 Prasasti/prasasti_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.106344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jagung.md",
+      "title": "Batu Berbicara Dengan Tongkol",
+      "path": "gemini/benda/099 Prasasti/prasasti_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.107347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jahe.md",
+      "title": "Batu Bertulis Itu Ternyata Resep Jahe",
+      "path": "gemini/benda/099 Prasasti/prasasti_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.107347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_jajanan_pasar.md",
+      "title": "Batu Bertutur Rasa Kue Cucur",
+      "path": "gemini/benda/099 Prasasti/prasasti_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.107347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_jaket.md",
+      "title": "Ukiran Abadi Di Atas Kain Musiman",
+      "path": "gemini/benda/099 Prasasti/prasasti_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.108743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jaket_hujan.md",
+      "title": "Benda Basah Berukir Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.108743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jam_pasir.md",
+      "title": "Batu Bertulis dan Pasir Pemberontak",
+      "path": "gemini/benda/099 Prasasti/prasasti_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.109746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jam_saku.md",
+      "title": "Petunjuk Granit dan Misteri Tujuh Belas Menit",
+      "path": "gemini/benda/099 Prasasti/prasasti_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.110372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jamu_tradisional.md",
+      "title": "Batu Berbisik Resep Perut Kembung",
+      "path": "gemini/benda/099 Prasasti/prasasti_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.110907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jamur.md",
+      "title": "Ukiran Kuno Penyebab Bersin Kronis",
+      "path": "gemini/benda/099 Prasasti/prasasti_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.110907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jamur_truffle.md",
+      "title": "Batu Bau Umbi Aneh",
+      "path": "gemini/benda/099 Prasasti/prasasti_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.111909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jaring_laba-laba.md",
+      "title": "Batu Bertulis dan Jaring Takdir yang Merepotkan",
+      "path": "gemini/benda/099 Prasasti/prasasti_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.112524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jaring_nelayan.md",
+      "title": "Prasasti Peramal Cuaca Ikan Teri",
+      "path": "gemini/benda/099 Prasasti/prasasti_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.112524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jaringan_server.md",
+      "title": "Batu Bertulis Kode Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.112524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_jebakan_perangkap.md",
+      "title": "Ukiran Batu Paling Tidak Membantu Sedunia",
+      "path": "gemini/benda/099 Prasasti/prasasti_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.113749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jepit_rambut.md",
+      "title": "Ukiran Kuno Jepitan Modern",
+      "path": "gemini/benda/099 Prasasti/prasasti_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.113749+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_jepitan_baju.md",
+      "title": "Batu Bertuah Pengering Pakaian",
+      "path": "gemini/benda/099 Prasasti/prasasti_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.115186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jimat_keberuntungan.md",
+      "title": "Batu Bertuah Dari Tempat Parkir",
+      "path": "gemini/benda/099 Prasasti/prasasti_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.115186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_jump_scare.md",
+      "title": "Petuah Batu yang Bikin Jantungan",
+      "path": "gemini/benda/099 Prasasti/prasasti_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.115186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kaca_pembesar.md",
+      "title": "Batu Tua Dan Alat Yang Kurang Berfaedah",
+      "path": "gemini/benda/099 Prasasti/prasasti_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.116447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kafein.md",
+      "title": "Benda Pusaka yang Bikin Melek",
+      "path": "gemini/benda/099 Prasasti/prasasti_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.116447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kain_lap.md",
+      "title": "Batu Bertitah Lap Berfatwa",
+      "path": "gemini/benda/099 Prasasti/prasasti_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.117450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kain_sutra.md",
+      "title": "Batu Tua Benang Aneh",
+      "path": "gemini/benda/099 Prasasti/prasasti_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.117450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kaktus.md",
+      "title": "Teka Teki Berduri dari Masa Lampau yang Agak Lembek",
+      "path": "gemini/benda/099 Prasasti/prasasti_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.118490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kaldu.md",
+      "title": "Batu Beraroma Menyimpan Rahasia",
+      "path": "gemini/benda/099 Prasasti/prasasti_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.118490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kalender_meja.md",
+      "title": "Monumen Ketepatan Waktu yang Meragukan",
+      "path": "gemini/benda/099 Prasasti/prasasti_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.119504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kalkun.md",
+      "title": "Dekrit Granit Mengenai Perunggasan Absurd",
+      "path": "gemini/benda/099 Prasasti/prasasti_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.119504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kamera_pinhole.md",
+      "title": "Lensa Purba Berujung Manis",
+      "path": "gemini/benda/099 Prasasti/prasasti_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.120738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kamera_polaroid.md",
+      "title": "Batu Bersabda Lewat Jepretan Instan",
+      "path": "gemini/benda/099 Prasasti/prasasti_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.120738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_kaos_sablon.md",
+      "title": "Instruksi Cuci Zaman Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.121740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kapsul_obat.md",
+      "title": "Batu Bertulis Dan Pil Aneh Penyebab Sakit Kepala",
+      "path": "gemini/benda/099 Prasasti/prasasti_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.122109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kapur.md",
+      "title": "Batu Tulis Yang Seharusnya Tetap Terkubur",
+      "path": "gemini/benda/099 Prasasti/prasasti_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.122109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kapur_barus_(camphor).md",
+      "title": "Batu Bertulis Bau Kamper",
+      "path": "gemini/benda/099 Prasasti/prasasti_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.123111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_karaoke.md",
+      "title": "Batu Bernada Sumbang Dari Masa Silam",
+      "path": "gemini/benda/099 Prasasti/prasasti_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.123111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_karat_logam.md",
+      "title": "Lempengan Besi Berbisik Rahasia Pupuk",
+      "path": "gemini/benda/099 Prasasti/prasasti_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.124111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_karet_gelang.md",
+      "title": "Batu Kuno dan Elastisitas Takdir",
+      "path": "gemini/benda/099 Prasasti/prasasti_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.124624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kari_ayam.md",
+      "title": "Rahasia Batu Berkuah Kuning",
+      "path": "gemini/benda/099 Prasasti/prasasti_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.124624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_karnaval.md",
+      "title": "Batu Tulis Penyebab Riuh Rendah",
+      "path": "gemini/benda/099 Prasasti/prasasti_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.125627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_kartu_koleksi.md",
+      "title": "Prasasti Tikus Kosmik Terakhir",
+      "path": "gemini/benda/099 Prasasti/prasasti_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.125627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kartu_kredit.md",
+      "title": "Tentang Lempengan Plastik dan Utang Firaun",
+      "path": "gemini/benda/099 Prasasti/prasasti_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.126529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kartu_remi.md",
+      "title": "Prasasti Paling Tidak Penting di Dunia",
+      "path": "gemini/benda/099 Prasasti/prasasti_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.126529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_karung_goni.md",
+      "title": "Batu Bersurat Tentang Cucian Ketinggalan Zaman",
+      "path": "gemini/benda/099 Prasasti/prasasti_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.127530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kastil_kuno.md",
+      "title": "Batu Ini Mungkin Berkata Sesuatu",
+      "path": "gemini/benda/099 Prasasti/prasasti_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.127530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_kayu_bakar.md",
+      "title": "Monumen Api Unggun Agung",
+      "path": "gemini/benda/099 Prasasti/prasasti_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.128798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kebun_buah.md",
+      "title": "Batu Bertulis Resep Nenek Moyang",
+      "path": "gemini/benda/099 Prasasti/prasasti_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.128798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kecap_manis.md",
+      "title": "Legenda Batu Berlumur Manis",
+      "path": "gemini/benda/099 Prasasti/prasasti_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.129800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kecepatan_download.md",
+      "title": "Batu Turun Kasta",
+      "path": "gemini/benda/099 Prasasti/prasasti_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.130257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kedelai.md",
+      "title": "Ukiran Kuno Tentang Fermentasi Kacang",
+      "path": "gemini/benda/099 Prasasti/prasasti_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.130257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kelinci.md",
+      "title": "Lempengan Kuno dan Mamalia Penggali yang Ambigu",
+      "path": "gemini/benda/099 Prasasti/prasasti_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.131258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kembang_api.md",
+      "title": "Batu Bertuah dan Ledakan Bertubi",
+      "path": "gemini/benda/099 Prasasti/prasasti_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.131258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kemenyan.md",
+      "title": "Bongkahan Berasap Pemikat Debu",
+      "path": "gemini/benda/099 Prasasti/prasasti_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.132259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kenaikan_gaji.md",
+      "title": "Perihal Batu Bertulis dan Amplop Coklat",
+      "path": "gemini/benda/099 Prasasti/prasasti_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.132259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kenaikan_pangkat.md",
+      "title": "Batu Bertuah Pembawa Berkah Atau Sekedar Pemberat Kertas",
+      "path": "gemini/benda/099 Prasasti/prasasti_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.133440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kepadatan_penduduk.md",
+      "title": "Batu Tulis Pengatur Jarak Antar Tetangga",
+      "path": "gemini/benda/099 Prasasti/prasasti_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.133440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_keramba_ikan.md",
+      "title": "Batu Bertuah Pencemar Nama Baik Ikan",
+      "path": "gemini/benda/099 Prasasti/prasasti_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.134492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_keramik_antik.md",
+      "title": "Gudeg Terbang dan Misteri Goresan Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.135165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_keran_air.md",
+      "title": "Dekrit Batu Tentang Kebocoran Pipa",
+      "path": "gemini/benda/099 Prasasti/prasasti_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.135165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kerang_mutiara.md",
+      "title": "Babad Kuliner Laut Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.136197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_keyboard_komputer.md",
+      "title": "Batu Ketik Kuno Zaman Entah",
+      "path": "gemini/benda/099 Prasasti/prasasti_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.136197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kloning_makhluk.md",
+      "title": "Batu Itu Bilang Apa Domba Itu Kenapa",
+      "path": "gemini/benda/099 Prasasti/prasasti_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.137233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_klub_debat.md",
+      "title": "Polemik Batu Kuno dan Retorika Membingungkan",
+      "path": "gemini/benda/099 Prasasti/prasasti_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.137233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kolam_hias.md",
+      "title": "Batu Berbisik dan Ikan Berkonspirasi",
+      "path": "gemini/benda/099 Prasasti/prasasti_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.137233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kolam_renang.md",
+      "title": "Batu Tersebut dan Air yang Agak Keruh",
+      "path": "gemini/benda/099 Prasasti/prasasti_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.138554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kolong_tempat_tidur.md",
+      "title": "Batu Abadi Dari Bawah Ranjang",
+      "path": "gemini/benda/099 Prasasti/prasasti_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.139345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_komik_jepang_(manga).md",
+      "title": "Batu Bertulis Samurai Antarplanet",
+      "path": "gemini/benda/099 Prasasti/prasasti_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.139345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kompor.md",
+      "title": "Batu Bertuah Atau Buku Resep Super Canggih",
+      "path": "gemini/benda/099 Prasasti/prasasti_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.140347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_koper.md",
+      "title": "Benda Pusaka Dalam Sarung Poliester",
+      "path": "gemini/benda/099 Prasasti/prasasti_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.140347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kota_obat.md",
+      "title": "Batu Bertulis Resep Entah Apa",
+      "path": "gemini/benda/099 Prasasti/prasasti_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.141276+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "prasasti_kota_pintar_(smart_city).md",
+      "title": "Monumen Masa Lalu Penyebab Sakit Kepala Masa Depan",
+      "path": "gemini/benda/099 Prasasti/prasasti_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.141276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kotak_kardus.md",
+      "title": "Riwayat Batu dan Misteri Kardus Murahan",
+      "path": "gemini/benda/099 Prasasti/prasasti_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.142278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_kotak_pensil.md",
+      "title": "Monumen Alat Tulis Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.142278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kristal_salju.md",
+      "title": "Babad Beku yang Mencair Sia Sia",
+      "path": "gemini/benda/099 Prasasti/prasasti_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.143197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_kubus_rubik.md",
+      "title": "Manual Putar Balik Zaman",
+      "path": "gemini/benda/099 Prasasti/prasasti_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.143197+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kue_macaron.md",
+      "title": "Batu Tulis Manis Yang Bikin Pusing",
+      "path": "gemini/benda/099 Prasasti/prasasti_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.144199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kue_mochi.md",
+      "title": "Batu Kenyal Yang Mengubah Segalanya",
+      "path": "gemini/benda/099 Prasasti/prasasti_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.144199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kunci_inggris.md",
+      "title": "Batu Bertulis Dan Perangkat Pembuka Baut",
+      "path": "gemini/benda/099 Prasasti/prasasti_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.145125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kupon_diskon.md",
+      "title": "Voucher Abadi Warisan Leluhur",
+      "path": "gemini/benda/099 Prasasti/prasasti_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.145125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kupu-kupu.md",
+      "title": "Batu Bersayap Resep Nenek Moyang",
+      "path": "gemini/benda/099 Prasasti/prasasti_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.146281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_kursi_beroda.md",
+      "title": "Batu Butuh Roda Bantu",
+      "path": "gemini/benda/099 Prasasti/prasasti_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.146281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_kursi_goyang.md",
+      "title": "Artefak Paling Nyaman dalam Sejarah",
+      "path": "gemini/benda/099 Prasasti/prasasti_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.147283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_label_harga.md",
+      "title": "Batu Bertuah Atau Sekadar Nota Belanja Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.147283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_labirin.md",
+      "title": "Batu Tua dan Arah yang Meragukan",
+      "path": "gemini/benda/099 Prasasti/prasasti_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.148365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_lada_hitam.md",
+      "title": "Batu Berbisik Bumbu Pedas",
+      "path": "gemini/benda/099 Prasasti/prasasti_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.148365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_lagu_anak-anak.md",
+      "title": "Batu Bernyanyi Cicak Terbang",
+      "path": "gemini/benda/099 Prasasti/prasasti_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.148365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_lagu_jadul.md",
+      "title": "Goyang Aksara di Kampung Kedondong",
+      "path": "gemini/benda/099 Prasasti/prasasti_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.149755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_lagu_pengantar_tidur.md",
+      "title": "Prasasti Tidur Batu Bersuara",
+      "path": "gemini/benda/099 Prasasti/prasasti_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.149755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_lampion.md",
+      "title": "Manual Insomnia Berukir Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.150908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_lampu_petromax.md",
+      "title": "Batu Bertulis Minyak Tanah",
+      "path": "gemini/benda/099 Prasasti/prasasti_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.151505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_lampu_sorot.md",
+      "title": "Sejarah Licin Terungkap Sinar",
+      "path": "gemini/benda/099 Prasasti/prasasti_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.151505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_lampu_tidur.md",
+      "title": "Batu Bertuah Atau Bohlam Biasa",
+      "path": "gemini/benda/099 Prasasti/prasasti_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.152508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_latihan_kebugaran.md",
+      "title": "Ukiran Kuno Bikin Badan Kencang",
+      "path": "gemini/benda/099 Prasasti/prasasti_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.152508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_layout_dark_mode.md",
+      "title": "Batu Bicara Dalam Gelap",
+      "path": "gemini/benda/099 Prasasti/prasasti_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.153504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_lemari_laci.md",
+      "title": "Kabinet Kuno Penyimpan Resep Sambal",
+      "path": "gemini/benda/099 Prasasti/prasasti_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.153504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_lilin_ulang_tahun.md",
+      "title": "Monumen Ribuan Nyala Api",
+      "path": "gemini/benda/099 Prasasti/prasasti_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.153504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_loket.md",
+      "title": "Batu Bertuah Birokrasi",
+      "path": "gemini/benda/099 Prasasti/prasasti_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.154912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_mahkota.md",
+      "title": "Batu Bertulis Resep Bantal",
+      "path": "gemini/benda/099 Prasasti/prasasti_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.155629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_mahluk_mitologi.md",
+      "title": "Batu Bersabda Naga Merana",
+      "path": "gemini/benda/099 Prasasti/prasasti_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.155629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_main_hujan.md",
+      "title": "Kronik Basah Kuyup Puddleton",
+      "path": "gemini/benda/099 Prasasti/prasasti_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.156631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_majalah_fesyen.md",
+      "title": "Prasasti yang Lebih Penting dari Tren Musim Gugur",
+      "path": "gemini/benda/099 Prasasti/prasasti_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.156631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_makanan_beku.md",
+      "title": "Batu Dingin dari Masa Lalu yang Rasanya Aneh",
+      "path": "gemini/benda/099 Prasasti/prasasti_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.157760+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_makanan_impor.md",
+      "title": "Batu Bertulis Pesan Keripik",
+      "path": "gemini/benda/099 Prasasti/prasasti_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.157760+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_makanan_manis.md",
+      "title": "Catatan Kuno Pembuat Kue Puding",
+      "path": "gemini/benda/099 Prasasti/prasasti_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.157760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_makanan_mentah.md",
+      "title": "Batu Bicara Lidah Bergoyang",
+      "path": "gemini/benda/099 Prasasti/prasasti_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.158915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_manisan.md",
+      "title": "Batu Bertuah Manisan Pak Bronto",
+      "path": "gemini/benda/099 Prasasti/prasasti_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.158915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_marmer.md",
+      "title": "Riwayat Batu Keras Kepala",
+      "path": "gemini/benda/099 Prasasti/prasasti_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.160076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_masker_wajah.md",
+      "title": "Ukiran Jerawat Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.160076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_maskot_hewan.md",
+      "title": "Monumen Kesalahpahaman Kolosal",
+      "path": "gemini/benda/099 Prasasti/prasasti_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.161079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_mata_kucing.md",
+      "title": "Batu Bertuah Berlumur Birokrasi",
+      "path": "gemini/benda/099 Prasasti/prasasti_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.161715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_medusa.md",
+      "title": "Batu Bersurat Rasa Vanila",
+      "path": "gemini/benda/099 Prasasti/prasasti_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.161715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_meja_bundar_ksatria.md",
+      "title": "Babad Batu Belanjaan dan Bonsai Suci",
+      "path": "gemini/benda/099 Prasasti/prasasti_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.161715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_menanam_padi.md",
+      "title": "Batu Ajaib Sawah Gembira",
+      "path": "gemini/benda/099 Prasasti/prasasti_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.163076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_mengukus_(steaming).md",
+      "title": "Batu Bertuah Minta Diuapi",
+      "path": "gemini/benda/099 Prasasti/prasasti_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.163076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_mentega.md",
+      "title": "Batu Bertulis Licin Berlemak",
+      "path": "gemini/benda/099 Prasasti/prasasti_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.164349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_mercusuar.md",
+      "title": "Mercusuar Yang Mengira Dirinya Batu Tulis",
+      "path": "gemini/benda/099 Prasasti/prasasti_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.164939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_meriam.md",
+      "title": "Pusaka Yang Terlalu Bersemangat",
+      "path": "gemini/benda/099 Prasasti/prasasti_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.164939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_mesin_diesel.md",
+      "title": "Babad Batu Berdengung",
+      "path": "gemini/benda/099 Prasasti/prasasti_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.166181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_mesin_tik.md",
+      "title": "Riwayat Getar Batu dan Ketukan Besi",
+      "path": "gemini/benda/099 Prasasti/prasasti_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.166181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_meteor_jatuh.md",
+      "title": "Batu Dari Langit Yang Salah Alamat",
+      "path": "gemini/benda/099 Prasasti/prasasti_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.166181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_mikrotransaksi.md",
+      "title": "Ukiran Berbayar Zaman Batu",
+      "path": "gemini/benda/099 Prasasti/prasasti_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.167220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_minuman_kaleng.md",
+      "title": "Batu Bertulis Rasa Jeruk Nipis",
+      "path": "gemini/benda/099 Prasasti/prasasti_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.167220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_minyak_goreng.md",
+      "title": "Minyak Menulis Ulang Sejarah",
+      "path": "gemini/benda/099 Prasasti/prasasti_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.168246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_mixer_kue.md",
+      "title": "Batu Bertulis Resep Nenek Moyang",
+      "path": "gemini/benda/099 Prasasti/prasasti_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.168246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_monopoli.md",
+      "title": "Batu Bertuah dan Perebutan Lapak Dagang Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.169273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_museum.md",
+      "title": "Prasasti yang Mengancam Pasokan Biskuit Nasional",
+      "path": "gemini/benda/099 Prasasti/prasasti_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.169963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Batu Tua dan Hewan Peliharaan Bersisik Raksasa",
+      "path": "gemini/benda/099 Prasasti/prasasti_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.170520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_nail_art.md",
+      "title": "Batu Bertuah Penghias Jari",
+      "path": "gemini/benda/099 Prasasti/prasasti_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.170520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_nitrogen_cair.md",
+      "title": "Prasasti Keluh Kesah Dingin Membeku",
+      "path": "gemini/benda/099 Prasasti/prasasti_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.171522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_nonton_maraton_(binge_watching).md",
+      "title": "Pahatannya Bikin Ketagihan",
+      "path": "gemini/benda/099 Prasasti/prasasti_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.172125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_oli_mesin.md",
+      "title": "Prasasti Licin Tak Terbaca",
+      "path": "gemini/benda/099 Prasasti/prasasti_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.172125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_oven_(utk_makanan).md",
+      "title": "Batu Bersabda Roti Panggang",
+      "path": "gemini/benda/099 Prasasti/prasasti_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.172125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pabrik.md",
+      "title": "Batu Bertuah Bikin Kisruh",
+      "path": "gemini/benda/099 Prasasti/prasasti_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.173276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_panci_presto.md",
+      "title": "Batu Bertuah Beruap Itu",
+      "path": "gemini/benda/099 Prasasti/prasasti_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.174146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_pandangan_alternatif.md",
+      "title": "Pesan Batu Dari Bawah Kandang",
+      "path": "gemini/benda/099 Prasasti/prasasti_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.174146+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "prasasti_panel_kontrol.md",
+      "title": "Batu Bertulis dan Tombol Nasib",
+      "path": "gemini/benda/099 Prasasti/prasasti_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.175148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_papan_tulis.md",
+      "title": "Batu Bertuah Atau Cuma Batu Biasa Sih",
+      "path": "gemini/benda/099 Prasasti/prasasti_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.175148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_paradoks.md",
+      "title": "Batu Itu Bilang Bohong Tapi Jujur",
+      "path": "gemini/benda/099 Prasasti/prasasti_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.176091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_partikel_subatomik.md",
+      "title": "Kode Kosmik Batu Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.176091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pasar_malam.md",
+      "title": "Riwayat Batu di Rumah Hantu",
+      "path": "gemini/benda/099 Prasasti/prasasti_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.176091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pasar_ternak.md",
+      "title": "Artefak Keramat Penyebab Inflasi Daging",
+      "path": "gemini/benda/099 Prasasti/prasasti_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.177280+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_pasir_hisap.md",
+      "title": "Petunjuk Kuno Rasa Puding",
+      "path": "gemini/benda/099 Prasasti/prasasti_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.178295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_patung_manusia_salju.md",
+      "title": "Babad Beku Batu Buta",
+      "path": "gemini/benda/099 Prasasti/prasasti_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.178295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_payung.md",
+      "title": "Batu Bertuah Payung Pelindung Acar",
+      "path": "gemini/benda/099 Prasasti/prasasti_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.178295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_pejabat_penting.md",
+      "title": "Monumen Megah Untuk Kesenangan Sementara",
+      "path": "gemini/benda/099 Prasasti/prasasti_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.179297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pelet_makanan_ternak.md",
+      "title": "Peternakan yang Terkutuk Aksara",
+      "path": "gemini/benda/099 Prasasti/prasasti_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.179297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_pembajakan_(konteks_pertanian).md",
+      "title": "Petaka Batu Pembajak Jiwa",
+      "path": "gemini/benda/099 Prasasti/prasasti_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.180472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pemotong_kuku.md",
+      "title": "Batu Bertulis Kuku Terjepit",
+      "path": "gemini/benda/099 Prasasti/prasasti_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.181156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_penanda_buku.md",
+      "title": "Batu Bertulis dan Secarik Kertas Pembatas",
+      "path": "gemini/benda/099 Prasasti/prasasti_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.182299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_penghapus_karet.md",
+      "title": "Monumen Kesalahan Ketik Masa Silam",
+      "path": "gemini/benda/099 Prasasti/prasasti_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.183325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_penghapus_papan_tulis.md",
+      "title": "Batu Bicara Debu Menjawab",
+      "path": "gemini/benda/099 Prasasti/prasasti_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.183325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_penimbunan_(hoarding_disorder).md",
+      "title": "Batu Bersurat di Tengah Timbunan Takdir",
+      "path": "gemini/benda/099 Prasasti/prasasti_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.183325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_penjilidan.md",
+      "title": "Riwayat Aneh Batu Terjilid",
+      "path": "gemini/benda/099 Prasasti/prasasti_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.184341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_penyeberangan_jalan.md",
+      "title": "Ritual Tiga Kacang di Garis Putih",
+      "path": "gemini/benda/099 Prasasti/prasasti_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.185101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_percetakan.md",
+      "title": "Ukiran Comic Sans Di Batu Peradaban",
+      "path": "gemini/benda/099 Prasasti/prasasti_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.185101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pergerakan_saham.md",
+      "title": "Batu Zaman Sekarang Lebih Canggih Rupanya",
+      "path": "gemini/benda/099 Prasasti/prasasti_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.186103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_perhiasan_imitasi.md",
+      "title": "Misteri Batu Tulis Resep Sambal Terasi",
+      "path": "gemini/benda/099 Prasasti/prasasti_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.186103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_permainan_bekel.md",
+      "title": "Manual Bermain Semesta Dengan Enam Biji Perunggu",
+      "path": "gemini/benda/099 Prasasti/prasasti_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.187250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_permainan_tebak_kata.md",
+      "title": "Monumen Misteri Kata Terkutuk",
+      "path": "gemini/benda/099 Prasasti/prasasti_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.187250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_piala_kemenangan.md",
+      "title": "Balada Batu Pemberat Pintu Kampung Sebelah",
+      "path": "gemini/benda/099 Prasasti/prasasti_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.188252+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Riwayat Batu Paling Merepotkan Sedunia",
+      "path": "gemini/benda/099 Prasasti/prasasti_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.188252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pintu_keluar.md",
+      "title": "Batu Bertuah Penyebab Sakit Kepala",
+      "path": "gemini/benda/099 Prasasti/prasasti_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.189081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pipa_pvc.md",
+      "title": "Misteri Beton Berukir di Pekarangan Sugondo",
+      "path": "gemini/benda/099 Prasasti/prasasti_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.189081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pipa_rokok.md",
+      "title": "Batu Bertulis Resep Tembakau Unggul",
+      "path": "gemini/benda/099 Prasasti/prasasti_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.190083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_piramid.md",
+      "title": "Bangunan Segitiga Salah Alamat",
+      "path": "gemini/benda/099 Prasasti/prasasti_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.190083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_plat_nomer_kendaraan.md",
+      "title": "Legenda Beton Bertulis Angka Keramat",
+      "path": "gemini/benda/099 Prasasti/prasasti_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.191129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_plot_twist.md",
+      "title": "Batu Bertuah Atau Batu Tersandung",
+      "path": "gemini/benda/099 Prasasti/prasasti_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.191129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_pohon_sakura.md",
+      "title": "Monumen Mawar Batu Jepang",
+      "path": "gemini/benda/099 Prasasti/prasasti_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.191129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pojok_terpencil_kota.md",
+      "title": "Batu Bertuah Pembawa Resep Gulai",
+      "path": "gemini/benda/099 Prasasti/prasasti_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.192255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_pompa_vakum.md",
+      "title": "Batu Bersabda Pompa Menyedot",
+      "path": "gemini/benda/099 Prasasti/prasasti_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.192989+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_powerbank.md",
+      "title": "Prasasti Yang Terlalu Update",
+      "path": "gemini/benda/099 Prasasti/prasasti_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.192989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_printer_dot_matrix.md",
+      "title": "Batu Bertinta Berdengung",
+      "path": "gemini/benda/099 Prasasti/prasasti_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.193991+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_proposal_bisnis.md",
+      "title": "Batu Kebun Berbicara Bisnis",
+      "path": "gemini/benda/099 Prasasti/prasasti_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.194324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_proyektor_presentasi.md",
+      "title": "Batu Kuno Bertemu Cahaya Modern",
+      "path": "gemini/benda/099 Prasasti/prasasti_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.194324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_raja_midas.md",
+      "title": "Emas Batangan dan Ejaan Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.195325+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_rak_buku.md",
+      "title": "Monumen Kesalahan Penerjemahan Masa Lampau",
+      "path": "gemini/benda/099 Prasasti/prasasti_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.196326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_rapat_rutin.md",
+      "title": "Batu Bertulis Bikin Pusing Kepala",
+      "path": "gemini/benda/099 Prasasti/prasasti_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.196326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_rautan_pensil.md",
+      "title": "Kegemparan Batu Tulis dan Serutan Logam Misterius",
+      "path": "gemini/benda/099 Prasasti/prasasti_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.197698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_rice_cooker.md",
+      "title": "Algoritma Nasi Leluhur",
+      "path": "gemini/benda/099 Prasasti/prasasti_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.197698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_roda_keberuntungan.md",
+      "title": "Batu Berputar Penentu Nasib Desa",
+      "path": "gemini/benda/099 Prasasti/prasasti_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.197698+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_roller_coaster.md",
+      "title": "Batu Berputar Resep Nenek Moyang",
+      "path": "gemini/benda/099 Prasasti/prasasti_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.198699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_rolling_pin_kayu.md",
+      "title": "Batu Resep Nenek Moyang Penggiling Roti",
+      "path": "gemini/benda/099 Prasasti/prasasti_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.199560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_ruang_guru.md",
+      "title": "Batu Bertuah Penghuni Ruang Istirahat",
+      "path": "gemini/benda/099 Prasasti/prasasti_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.199560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_ruang_istirahat.md",
+      "title": "Monumen Kopi Pagi Hari",
+      "path": "gemini/benda/099 Prasasti/prasasti_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.200562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_rumah_kaca.md",
+      "title": "Batu Kuno dan Rumah Berkeringat",
+      "path": "gemini/benda/099 Prasasti/prasasti_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.200562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_rumput.md",
+      "title": "Perihal Monumen yang Terlupakan dan Vegetasi yang Terlalu Diperhatikan",
+      "path": "gemini/benda/099 Prasasti/prasasti_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.200562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_sabuk_pengaman.md",
+      "title": "Petunjuk Gesper Batu Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.201843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sabun_cuci_tangan.md",
+      "title": "Sebuah Monumen Untuk Higienitas Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.202383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_saluran_got.md",
+      "title": "Catatan Kaki Peradaban Selokan",
+      "path": "gemini/benda/099 Prasasti/prasasti_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.202383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_santan_kelapa.md",
+      "title": "Batu Bertuah Atau Cuma Daftar Belanja Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.203550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_saos_tomat.md",
+      "title": "Batu Bertulis dan Kekacauan Merah Kental",
+      "path": "gemini/benda/099 Prasasti/prasasti_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.203550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_scrabble.md",
+      "title": "Batu Bata Kata Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.204552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_script_otomatis.md",
+      "title": "Batu Berbisik Resep Ayam Penyet",
+      "path": "gemini/benda/099 Prasasti/prasasti_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.204552+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Batu Berukir Paket Premium",
+      "path": "gemini/benda/099 Prasasti/prasasti_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.204552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sebatang_bambu.md",
+      "title": "Monumen Batu Salah Pasang",
+      "path": "gemini/benda/099 Prasasti/prasasti_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.205873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna Mulia Batu Keramat",
+      "path": "gemini/benda/099 Prasasti/prasasti_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.205873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_seledri.md",
+      "title": "Batu Bertuah dan Batang Sayuran",
+      "path": "gemini/benda/099 Prasasti/prasasti_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.205873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_semir_sepatu.md",
+      "title": "Kilauan Batu Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.207210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_semprotan_serangga.md",
+      "title": "Batu Itu Berkata Sesuatu Pada Kecoak",
+      "path": "gemini/benda/099 Prasasti/prasasti_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.207210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Riwayat Keluhan di Batu Abadi",
+      "path": "gemini/benda/099 Prasasti/prasasti_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.208212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_serat_optik.md",
+      "title": "Sambungan Purba Koneksi Lambat",
+      "path": "gemini/benda/099 Prasasti/prasasti_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.208212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_serbet_meja.md",
+      "title": "Teka Teki Lipatan Kain Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.208212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_serbuk_gergaji.md",
+      "title": "Manifesto Serbuk Kayu Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.209520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_seruling.md",
+      "title": "Nada Sumbang Batu Bertuah",
+      "path": "gemini/benda/099 Prasasti/prasasti_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.209520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_servis_online_berbayar.md",
+      "title": "Batu Bertulis Menagih Pulsa",
+      "path": "gemini/benda/099 Prasasti/prasasti_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.210523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_shower_gel.md",
+      "title": "Sabun Ukir Zaman Kapur",
+      "path": "gemini/benda/099 Prasasti/prasasti_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.210523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Batu Tulis Nasib Sial Kabupaten",
+      "path": "gemini/benda/099 Prasasti/prasasti_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.210523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sinar_matahari.md",
+      "title": "Batu Itu Ternyata Resep Acar",
+      "path": "gemini/benda/099 Prasasti/prasasti_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.211947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_singgasana.md",
+      "title": "Kursi Itu Berkata Mungkin",
+      "path": "gemini/benda/099 Prasasti/prasasti_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.211947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sisa_makanan.md",
+      "title": "Penemuan Paling Krispi Abad Ini",
+      "path": "gemini/benda/099 Prasasti/prasasti_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.213058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_sistem_gacha.md",
+      "title": "Batu Bertuah Berbayar Per Putaran",
+      "path": "gemini/benda/099 Prasasti/prasasti_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.213058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sistem_operasi_komputer.md",
+      "title": "Batu Bertulis Membingungkan Itu",
+      "path": "gemini/benda/099 Prasasti/prasasti_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.213058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_sistem_penanggalan.md",
+      "title": "Batu Bertulis Resep Telur Dadar Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.214058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_skuter.md",
+      "title": "Batu Itu Ternyata Buku Panduan",
+      "path": "gemini/benda/099 Prasasti/prasasti_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.214058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_slow_cooking.md",
+      "title": "Rahasia Dapur Zaman Batu Yang Terlalu Sabar",
+      "path": "gemini/benda/099 Prasasti/prasasti_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.215273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sol_sepatu.md",
+      "title": "Prasasti Paling Canggih Sedunia",
+      "path": "gemini/benda/099 Prasasti/prasasti_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.215273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sop_ayam.md",
+      "title": "Batu Bertuah Kuah Bening",
+      "path": "gemini/benda/099 Prasasti/prasasti_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.216277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_sop_buntut.md",
+      "title": "Batu Bertulis Dan Kuah Kaldu Keruh",
+      "path": "gemini/benda/099 Prasasti/prasasti_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.216791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_spesimen_yang_diawetkan.md",
+      "title": "Batu Jalan Menuju Kebingungan Abadi",
+      "path": "gemini/benda/099 Prasasti/prasasti_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.216791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Laporan Vitalitas Harian Batu Bertuah",
+      "path": "gemini/benda/099 Prasasti/prasasti_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.217793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Batu Tua Stapler Baru",
+      "path": "gemini/benda/099 Prasasti/prasasti_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.218518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_stasiun_kereta_api.md",
+      "title": "Batu Bertuah Atau Sekadar Batu Besar",
+      "path": "gemini/benda/099 Prasasti/prasasti_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.219553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_stiker_anak-anak.md",
+      "title": "Batu Bertulis dan Kegemilangan Temporer",
+      "path": "gemini/benda/099 Prasasti/prasasti_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.219553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_stiker_di_medsos.md",
+      "title": "Riwayat Singkat Piktogram Purba",
+      "path": "gemini/benda/099 Prasasti/prasasti_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.220555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_stop_kontak_listrik.md",
+      "title": "Ukiran Kuno Mengalirkan Daya",
+      "path": "gemini/benda/099 Prasasti/prasasti_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.220555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_suara_pengumuman.md",
+      "title": "Batu Bicara Di Pengeras Suara",
+      "path": "gemini/benda/099 Prasasti/prasasti_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.221413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sumur_tua.md",
+      "title": "Wahyu dari Karung Semen",
+      "path": "gemini/benda/099 Prasasti/prasasti_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.221413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_superfood.md",
+      "title": "Lempengan Lempung Leluhur Lapar",
+      "path": "gemini/benda/099 Prasasti/prasasti_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.222415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_surat_jalan_logistik.md",
+      "title": "Batu Bertuah Pengantar Paket",
+      "path": "gemini/benda/099 Prasasti/prasasti_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.222415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_sushi_sashimi.md",
+      "title": "Batu Itu Ternyata Punya Selera Makan",
+      "path": "gemini/benda/099 Prasasti/prasasti_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.222415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_t-rex.md",
+      "title": "Batu Tulis Raja Dinosaurus",
+      "path": "gemini/benda/099 Prasasti/prasasti_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.223839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_tali_jemuran.md",
+      "title": "Ukiran Kuno Pengait Kain",
+      "path": "gemini/benda/099 Prasasti/prasasti_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.223839+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_tali_rafia.md",
+      "title": "Batu Bertulis yang Mengikat Segalanya",
+      "path": "gemini/benda/099 Prasasti/prasasti_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.224838+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_tali_tambang.md",
+      "title": "Insiden Serat Laut Selasa Alternatif",
+      "path": "gemini/benda/099 Prasasti/prasasti_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.225284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_tali_untuk_loncat_tali.md",
+      "title": "Batu Kuno Lompat Jauh",
+      "path": "gemini/benda/099 Prasasti/prasasti_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.225284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_taman_bermain.md",
+      "title": "Batu Bertuah di Ayunan Karatan",
+      "path": "gemini/benda/099 Prasasti/prasasti_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.226286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_taman_kota.md",
+      "title": "Monumen Ambigu Milik Tukang Kebun",
+      "path": "gemini/benda/099 Prasasti/prasasti_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.226286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_tanda_seru.md",
+      "title": "Batu Bertanda Bahaya Atau Sekadar Antusias",
+      "path": "gemini/benda/099 Prasasti/prasasti_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.227286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_tanda_tanya.md",
+      "title": "Batu Bertanya Nasib Manusia",
+      "path": "gemini/benda/099 Prasasti/prasasti_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.227286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_tanduk_rusa.md",
+      "title": "Batu Berkata Rusa Bertanya",
+      "path": "gemini/benda/099 Prasasti/prasasti_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.228672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_taplak_meja.md",
+      "title": "Riwayat Batu dan Serbet Makan Siang",
+      "path": "gemini/benda/099 Prasasti/prasasti_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.228672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_teknik_sampling.md",
+      "title": "Piagam Batu Batuk Sampel Ngambek",
+      "path": "gemini/benda/099 Prasasti/prasasti_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.230657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_telenan_(alas_memotong).md",
+      "title": "Batu Ini Sungguh Menggores Sejarah",
+      "path": "gemini/benda/099 Prasasti/prasasti_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.230657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_telepon_umum_jadul.md",
+      "title": "Batu Bicara Lewat Kabel Kusut",
+      "path": "gemini/benda/099 Prasasti/prasasti_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.231690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_teleskop.md",
+      "title": "Batu Berbisik Resep Bolu Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.231690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_telur_(hasil_unggas_piaraan).md",
+      "title": "Batu Bertulis dan Misteri Sarapan Pagi",
+      "path": "gemini/benda/099 Prasasti/prasasti_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.232713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_tepung_tapioka.md",
+      "title": "Ukiran Kenyal di Batu Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.232713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_termometer.md",
+      "title": "Batu Bertulis Resep Neraka",
+      "path": "gemini/benda/099 Prasasti/prasasti_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.232713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_termos.md",
+      "title": "Batu Bertuah Atau Botol Kopi Biasa",
+      "path": "gemini/benda/099 Prasasti/prasasti_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.233747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_terowongan.md",
+      "title": "Riwayat Lembab Kode Rahasia Kepanjen Kidul",
+      "path": "gemini/benda/099 Prasasti/prasasti_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.233747+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_tikar_anyaman.md",
+      "title": "Pesan Terenkripsi di Atas Serat Alam",
+      "path": "gemini/benda/099 Prasasti/prasasti_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.234774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_tiket_konser.md",
+      "title": "Batu Itu Berdendang Keras Sekali",
+      "path": "gemini/benda/099 Prasasti/prasasti_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.234774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_timbangan_badan.md",
+      "title": "Batu Bersabda Tentang Berat Badan",
+      "path": "gemini/benda/099 Prasasti/prasasti_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.235806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_tirai_jendela.md",
+      "title": "Batu Tulis untuk Penutup Jendela",
+      "path": "gemini/benda/099 Prasasti/prasasti_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.235806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_topi_fedora.md",
+      "title": "Batu Bertuah atau Sekadar Pengganjal Pintu",
+      "path": "gemini/benda/099 Prasasti/prasasti_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.236834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_topi_timah.md",
+      "title": "Petunjuk Batu untuk Kepala Berkilau",
+      "path": "gemini/benda/099 Prasasti/prasasti_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.236834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_tornado.md",
+      "title": "Batu Berputar dan Rahasia Cuaca Buruk",
+      "path": "gemini/benda/099 Prasasti/prasasti_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.237868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_travel_murah.md",
+      "title": "Batu Bertulis Tentang Betapa Menyebalkannya Penginapan Murah",
+      "path": "gemini/benda/099 Prasasti/prasasti_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.237868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_tupai.md",
+      "title": "Batu Bertuah dan Binatang Pengerat Beragenda",
+      "path": "gemini/benda/099 Prasasti/prasasti_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.238895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_tutup_botol.md",
+      "title": "Batu Bertulis Minuman Ringan",
+      "path": "gemini/benda/099 Prasasti/prasasti_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.238895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_uang_mainan.md",
+      "title": "Batu Pesan Makanan Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.238895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_ubin_lantai.md",
+      "title": "Ubin Filosofis Kamar Mandi Pak Suryo",
+      "path": "gemini/benda/099 Prasasti/prasasti_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.239922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_ukuran_spasi.md",
+      "title": "Geger Spasi Nol Koma Nol Satu",
+      "path": "gemini/benda/099 Prasasti/prasasti_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.239922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_ulat_bulu.md",
+      "title": "Batu Gundul Mengguncang Nalar",
+      "path": "gemini/benda/099 Prasasti/prasasti_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.240950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_video_VHS.md",
+      "title": "Batu Berjoget dan Kaset Kusut",
+      "path": "gemini/benda/099 Prasasti/prasasti_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.240950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_visual_novel.md",
+      "title": "Batu Bertutur Cinta Digital",
+      "path": "gemini/benda/099 Prasasti/prasasti_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.242004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_voucher_belanja.md",
+      "title": "Batu Bertuah Diskon Akhir Pekan",
+      "path": "gemini/benda/099 Prasasti/prasasti_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.242004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_wahana_rumah_hantu.md",
+      "title": "Dekrit Batu dari Bilik Ketakutan",
+      "path": "gemini/benda/099 Prasasti/prasasti_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.243032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "prasasti_wajan_penggorengan.md",
+      "title": "Batu Ceper Warisan Leluhur",
+      "path": "gemini/benda/099 Prasasti/prasasti_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.243032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_waterpark(1).md",
+      "title": "Riwayat Licin Batu Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_waterpark(1).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.244111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_waterpark(2).md",
+      "title": "Riwayat Licin Batu Kuno",
+      "path": "gemini/benda/099 Prasasti/prasasti_waterpark(2).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.244111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "prasasti_waterpark.md",
+      "title": "Monumen Kelembaban Masa Lalu",
+      "path": "gemini/benda/099 Prasasti/prasasti_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.245136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "prasasti_zat_besi.md",
+      "title": "Batu Tulis Pemberi Lesu Darah",
+      "path": "gemini/benda/099 Prasasti/prasasti_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.245136+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 423,
+  "readingTimeMinutes": 2135,
+  "totalFileCount": 423,
+  "totalReadingTimeMinutes": 2135,
+  "lastUpdated": "2025-05-09T03:32:55.541518+00:00"
+}

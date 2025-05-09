@@ -1,0 +1,3071 @@
+{
+  "name": "348 Flashcard",
+  "path": "gemini/benda/348 Flashcard",
+  "files": [
+    {
+      "name": "belajar_sistem_flashcard_CSS_di_html.md",
+      "title": "Kode Warna Pengingat Kentang Rebus",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.911359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_DLC_(Downloadable_Content).md",
+      "title": "Coba Ikat Sepatumu Dengan Paket Ekspansi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.912380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_GPU_terbaru.md",
+      "title": "Piksel Pengingat Otak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.912380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_Highlighter_warna-warni.md",
+      "title": "Otak Berwarna dan Kartu Kertas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.913404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_TV_hitam_putih.md",
+      "title": "Kotak Panduan Memori Monokrom",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.913404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_abakus_sempoa.md",
+      "title": "Metode Mental Menggapai Awan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.913404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_abominable_snowman.md",
+      "title": "Mengoptimalkan Memori Mamalia Masif",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.914773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_acara_17_agustusan.md",
+      "title": "Memori Merdeka yang Melilit",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.914773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_acara_sains_populer_di_tv.md",
+      "title": "Keajaiban Kartu dan Kekacauan Kapibara",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.914773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_acara_tv_jadul.md",
+      "title": "Ensiklopedia Berjalan Era Tabung Kaca",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.915775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_adonan_semen.md",
+      "title": "Pedoman Konkret Burung Pipit",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.915775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_agenda_kerja.md",
+      "title": "Metode Kardus Miniatur Menuju Pencerahan Korporat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.917037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_air_kelapa.md",
+      "title": "Kegemilangan Memori Kelapa Muda",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.917037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_air_putih.md",
+      "title": "Hidrasi Histeris dan Hikmah Kartu Kertas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.917037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_dapur.md",
+      "title": "Algoritma Panci Gosong",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.918524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_kantor.md",
+      "title": "Kartu Memori Stapler dan Rahasia Pembolong Kertas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.918524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_medis.md",
+      "title": "Memori Spasmodik dan Instrumen Medis Ganjil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.918524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_olahraga.md",
+      "title": "Mesin Pengetahuan Berkeringat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.919526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_pel.md",
+      "title": "Prosedur Penyerapan Cairan Tingkat Lanjut",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.919526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_pembuka_botol.md",
+      "title": "Perangkat Pemecah Kebekuan Kognitif",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.920763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_pembuka_kaleng.md",
+      "title": "Pengoptimalan Memori Dan Seni Membuka Logam Berisi Ikan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.920763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_peraga.md",
+      "title": "Kartu Hafalan Penjamin Amnesia",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.921985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_rumah_tangga.md",
+      "title": "Operasi Kartu Kilat Melawan Agresi Peralatan Dapur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.921985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_alat_sekolah.md",
+      "title": "Metode Kilat Menuju Kebingungan Tertata",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.923067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_amuba.md",
+      "title": "Memori Mikroskopis Melawan Metabolisme Mahasiswa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.923067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_anak_magang.md",
+      "title": "Kartu Kecil Penentu Nasib Stapler",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.924067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_angin_sepoi-sepoi.md",
+      "title": "Kartu Mengudara Memori Menguap",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.924067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_angka_keberuntungan.md",
+      "title": "Algoritma Angka Ajaib Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.925457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_angka_sial.md",
+      "title": "Petaka Kartu Nomor Delapan Puluh Tujuh",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.925457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_animatronik.md",
+      "title": "Logika Kartu dan Kelinci Logam",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.925457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_antrian_panjang.md",
+      "title": "Kartu dan Kesabaran Kosmik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.926458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_api_unggun.md",
+      "title": "認知の焚き火と意外な収穫",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.926458+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "belajar_sistem_flashcard_apokalips_zombie.md",
+      "title": "Jadwal Hafalan di Ambang Kepunahan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.927794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_aromaterapi.md",
+      "title": "Pikiran Wangi Kartu Bandel",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.927794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_asap_tebal.md",
+      "title": "Kabut Pengetahuan dan Kartu Kertas Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.928794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_aspirin.md",
+      "title": "Memoar Karpet yang Lenyap",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.928794+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_atap_genteng.md",
+      "title": "Memoar Atap Berlubang dan Memori yang Menetes",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.929879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_babi_hutan.md",
+      "title": "Algoritma Akar Manis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.929879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_baca_pidato.md",
+      "title": "Kartoteologi dan Pidato Pembasmi Debu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.930879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bahasa_buatan.md",
+      "title": "Kamus Kardus Penghafal Kata Antah Berantah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.930879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bahasa_hewan.md",
+      "title": "Metode Revolusioner Mengobrol dengan Kucing Anda",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.931961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_bahasa_non-verbal.md",
+      "title": "Metode Puttergill Mengurai Keruwetan Wajah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.931961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_baju_selam.md",
+      "title": "Mencari Makna di Balik Kartu dan Karet",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.933256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_balapan_karung.md",
+      "title": "Karung Ilmu Mengejar Garis Finish",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.933256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_balon_udara_mainan.md",
+      "title": "Algoritma Pengetahuan Balon Udara",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.934506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bangku_sekolah.md",
+      "title": "Kursi Keras Dan Kartu Ajaib",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.934506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bantal_leher.md",
+      "title": "Bantal Pengetahuan Leher Berkontur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.935506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_barang_KW_imitasi.md",
+      "title": "Ensiklopedia Portabel Edisi Bajakan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.935506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_barang_dari_kayu.md",
+      "title": "Manual Absurd Menguasai Ilmu Lewat Papan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.936611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_barang_sekali_pakai.md",
+      "title": "Kemuliaan Fana Kartu Sekali Tenggak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.937739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_baterai.md",
+      "title": "Manual Defisit Memori Portabel",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.949198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_batu_karang.md",
+      "title": "Ensiklopedia Kelautan dalam Genggaman Kardus",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.950241+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "belajar_sistem_flashcard_batu_permata.md",
+      "title": "Kartu Kilat Batu Akik Bikin Linglung",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.950241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_batu_sungai.md",
+      "title": "Kerikil Memori Ajaib Pak Budi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.951292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_bengkel_servis_perbaikan.md",
+      "title": "Mesin Batuk Algoritma Bebek",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.954727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_benih.md",
+      "title": "Manifesto Pembelajaran Akselerasi Biji Kacang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.955731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_berburu.md",
+      "title": "Kartu Kilat dan Konspirasi Unggas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.956729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_beton.md",
+      "title": "Manual Pembetonan Memori Pribadi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.956729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bilangan_tak_berhingga.md",
+      "title": "Simfoni Kartu Menuju Angka Berikutnya",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.958323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bis_kota.md",
+      "title": "Menaklukkan Memori di Atas Roda Berasap",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.958323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_blender_dapur.md",
+      "title": "Perangkat Lunak Pencacah Pikiran",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.959324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_bola_kristal.md",
+      "title": "Algoritma Optik Nasib Baik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.959324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bonsai.md",
+      "title": "Pohon Kerdil Menguasai Kartu Kertas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.960425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bor_tanah.md",
+      "title": "Lubang Ingatan di Halaman Belakang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.960425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_botol_susu_bayi.md",
+      "title": "Operasi Termodinamika Laktosa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.961426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_brownies_coklat.md",
+      "title": "Algoritma Adonan Kognitif",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.961426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_buah_apukat.md",
+      "title": "Otak Encer Berkat Lemak Nabati",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.963701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_bubur_(konteks__makanan).md",
+      "title": "Algoritma Lapar Bubur Brokoli",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.963701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_buket_bunga.md",
+      "title": "Memori Mekar di Kartu Kertas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.964704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_buku_bergambar.md",
+      "title": "Kataklonium Kartu Kata Kertas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.964704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_buku_mewarnai.md",
+      "title": "Ambisi Kognitif dan Spektrum Abu-abu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.966792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_buku_pelajaran_bahasa_inggris.md",
+      "title": "Invasi Semantik di Sudut Kafe",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.966792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_buku_tahunan.md",
+      "title": "Ensiklopedi Saku Kenangan Karton",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.967880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_buku_teka-teki_silang.md",
+      "title": "Kotak Karton Pengetahuan dan Teka-teki Nasib",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.968946+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_buku_tulis.md",
+      "title": "Ensiklopedia Miniatur dalam Kotak Sepatu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.971897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bunga_bangkai.md",
+      "title": "Mekar Memori Di Tengah Aroma Tak Sedap",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.973046+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_bunga_matahari.md",
+      "title": "Bunga Matahari Pembawa Pencerahan Kilat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.973046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_bungkus_dari_daun_pisang.md",
+      "title": "Memori Hijau Atau Sekedar Lalapan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.974121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_burung_dodo.md",
+      "title": "Metode Unggas Purba Penghafal Fakta",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.976068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_cahaya_bulan.md",
+      "title": "Sendok Garpu Bergetar di Bawah Purnama",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.977067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_capybara.md",
+      "title": "Hewan Paling Tenang Metode Paling Riuh",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.977067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_cara_baru_pengawetan_makanan.md",
+      "title": "Metode Jepit Kertas Menuju Keabadian Brokoli",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.978093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_cat_air.md",
+      "title": "Ensiklopedia Cair Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.979878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_caviar.md",
+      "title": "Metode Mengingat Telur Ikan Kelas Atas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.979878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_cawan_mangkok.md",
+      "title": "Ingatan Menguap Bersama Sup Alfabet",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.980880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_celengan.md",
+      "title": "Reginald Mengingat Semuanya",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.980880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_cengkeh.md",
+      "title": "Metode Budi Menguasai Alam Semesta Satu Kartu Sekaligus",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.981879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_centaur.md",
+      "title": "Kuda Kepintaran Kotak Kartu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.982915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_cerita_versi_revisionis.md",
+      "title": "Riwayat Kartu Yang Seharusnya Dilupakan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.982915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_challenge_yg_viral.md",
+      "title": "Kartu Kecil Penentu Kegagalan Kolosal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.982915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_cheat_game.md",
+      "title": "Algoritma Absurd Pengingat Kode Curang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.987952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_cosplay.md",
+      "title": "Pengetahuan Adalah Kekuatan Jika Tidak Tercampur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.989075+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_cryptozoology.md",
+      "title": "Algoritma Alpukat dan Amukan Kriptid",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.990102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_cumi-cumi.md",
+      "title": "Algoritma Mengingat Berlendir",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.990102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_dadu.md",
+      "title": "Menaklukkan Kosakata dengan Metode Probabilitas Acak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.992360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_daerah_kutub.md",
+      "title": "Minus Empat Puluh dan Kesia-siaan Karton",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.992360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Ensiklopedia Miniatur Nutrisi dalam Genggaman",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.993362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Ensiklopedia Saku Rasa Monosodium Glutamat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.993362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_dasar_palung_mariana.md",
+      "title": "Metode Mengingat Cepat Tekanan Tinggi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.995060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_daun_kering.md",
+      "title": "Dekomposisi Kognitif Dengan Serat Selulosa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.995060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_deja_vu.md",
+      "title": "Ingatan Sewaan Hari Kemarin",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.995060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_dendeng.md",
+      "title": "Otak Direndam Dendeng",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.996163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_di_atas_meja_makan.md",
+      "title": "Pertempuran Mengingat Kumbang di Meja Penuh Remah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.997339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_diet_keto.md",
+      "title": "Otak Mentega Dan Kartu Pengetahuan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.997339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_diet_paleo.md",
+      "title": "Memoar Mentalitas Manusia Gua",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.998341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_dispenser.md",
+      "title": "Mesin Pengetahuan Rasa Jeruk Nipis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.998341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_dodecahedron.md",
+      "title": "Pola Dua Belas Sisi Menuju Pencerahan Kantong Celana",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.999625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_dramatic_entrance.md",
+      "title": "Algoritma Spasi dan Drama Pintu Jebol",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.999625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_dramatic_exit.md",
+      "title": "Keajaiban Kartu Kertas dan Pintu yang Dibanting",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.000818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_durian.md",
+      "title": "Algoritma Aroma Asmara Durian",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.000818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rahasia Tersembunyi di Tumpukan Kartu Kusam",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.002652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_efek_placebo.md",
+      "title": "Kartu Kosong Menuju Kebijaksanaan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.002652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_ekspresi_wajah.md",
+      "title": "Kedutan Yang Berarti Segalanya",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.003654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_emas_sepuhan.md",
+      "title": "Kilau Memori Lapisan Tipis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.003654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_emoji_dan_atau_emoticon.md",
+      "title": "Pencerahan Piktogram Pribadi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.004654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_ending_alternatif.md",
+      "title": "Algoritma Absurditas Kartu Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.004654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_flash_disk.md",
+      "title": "Memori Murah Obral Departemen Statistik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.005857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_food_court.md",
+      "title": "Sinapsis Santapan Siang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.005857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_foto_orang_penting_di_dinding.md",
+      "title": "Algoritma Dinding dan Amnesia Terjadwal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.006864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_fotokopi.md",
+      "title": "Kronik Kartu Kilat dan Kiamat Kertas Kantor",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.006864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_gado-gado.md",
+      "title": "Kartu Kenyang Kacang Memori",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.007866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_game_RPG.md",
+      "title": "Algoritma Absurditas Akademik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.007866+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "belajar_sistem_flashcard_game_bajakan.md",
+      "title": "Kartu Kecil Pengingat Pembajakan Besar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.008726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_game_open_world.md",
+      "title": "Ensiklopedia Digital Keabadian Otak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.008726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_gantungan_baju.md",
+      "title": "Efisiensi Total Gantung Menggantung",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.008726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_garansi.md",
+      "title": "Mie Instan Mengajari Arti Kesabaran",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.009861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_gaya_dramatis.md",
+      "title": "Epik Kardus Kecil Pengetahuan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.009861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_gayung_air.md",
+      "title": "Algoritma Bilas Otak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.011020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_genangan.md",
+      "title": "Ensiklopedia Genangan Portabel",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.011020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_gergaji.md",
+      "title": "Pikiran Tergergaji Kartu Pengingat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.012022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_gorong-gorong_kota.md",
+      "title": "Catatan Kecil di Bawah Aspal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.012740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_grafika_komputer.md",
+      "title": "Algoritma Piksel Pusing Tujuh Keliling",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.012740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_green_energy.md",
+      "title": "Roda Berputar Kartu Berpendar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.013742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_gula_pasir.md",
+      "title": "Manisnya Kebodohan Terstruktur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.013742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_gulai_kambing.md",
+      "title": "Otak Domba dan Kartu Warna Warni",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.013742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_hadiah_promo.md",
+      "title": "Kegemilangan Kognitif Kuantum",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.176894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_halloween.md",
+      "title": "Kartu Memori Mengguncang Pesta Labu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.178934+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_handuk_mandi.md",
+      "title": "Handuk Biru Pembuka Tabir Atau Sistem Kilat Pengungkap Misteri",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.179995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_happily_ever_after.md",
+      "title": "Kartu Kebahagiaan Sementara Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.183173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_hiasan_dinding.md",
+      "title": "Kartu Menuju Kegilaan Terstruktur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.184387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_higienitas.md",
+      "title": "Barnaby Melawan Debu Berkilau",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.185390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_hitungan_1+1=2.md",
+      "title": "Memoar Kartu dan Angka Fundamental",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.185390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_hompimpa.md",
+      "title": "Algoritma Alaihim Gambreng",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.187080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_idle_game.md",
+      "title": "Produktivitas Absolut Melalui Ketidakjelasan Digital",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.187080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_ikan_bandeng.md",
+      "title": "Studi Kasus Ikan Berduri dan Kartu Memori",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.187080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_ikan_kepala.md",
+      "title": "Otak Ikan Adalah Kunci Memori Universal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.188181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_ikan_sidat.md",
+      "title": "Kartu Kilat Kehidupan Licin",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.190079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_ilalang_(alang-alang).md",
+      "title": "Kartu Liar Padang Rumput",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.190079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_info_genetik_DNA.md",
+      "title": "Kode Kehidupan dalam Kartu Kertas Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.191082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_interpretive_dance.md",
+      "title": "Gerakan Spasmodik demi Retensi Memori",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.191082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Memori Indeks dan Misteri Kargo Pribadi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.192082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_irigasi.md",
+      "title": "Pengairan Pikiran dan Pengingat Perpipaan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.193101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_jadwal_mendadak.md",
+      "title": "Kartu Memori Jamur Panik Semalam Suntuk",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.193101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_jagung.md",
+      "title": "Pencerahan Berondong di Kepala Berto",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.194101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_jahe.md",
+      "title": "Memori Berakar Rimpang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.194964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_jajanan_pasar.md",
+      "title": "Menggapai Pencerahan Lewat Onde Onde",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.194964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_jaket.md",
+      "title": "Metode Mantel Memori Maksimal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.195967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_jaket_hujan.md",
+      "title": "Memorabilia Anti Lembab",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.195967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_jam_pasir.md",
+      "title": "Revolusi Kartu Indeks Kronologis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.197245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_jam_saku.md",
+      "title": "Manual Pengoptimalan Ingatan Via Karton dan Roda Gigi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.197245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_jamu_tradisional.md",
+      "title": "Ensiklopedia Herbal dalam Genggaman yang Sedikit Lengket",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.198272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_jamur.md",
+      "title": "Kartu Kusam Jamur Gelap",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.198272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_jaring_laba-laba.md",
+      "title": "Jaring Pikiran Pak Kusmin",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.199650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_jaring_nelayan.md",
+      "title": "Manual Mengurai Kekusutan Maritim",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.199650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_jembatan_gantung.md",
+      "title": "Ensiklopedia Pikiran di Atas Jurang Goyah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.200730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_jepit_rambut.md",
+      "title": "Panduan Anomali Jepit dan Karton",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.200730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_jepitan_baju.md",
+      "title": "Manual Penjepitan Memori Maksimal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.201736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_jimat_keberuntungan.md",
+      "title": "Kartu Memori dan Kerikil Pembawa Hoki",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.201736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kaca_pembesar.md",
+      "title": "Kartu Kosmik Profesor Finch",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.202741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kafein.md",
+      "title": "Kartu Kecil Penguras Kewarasan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.202741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_kaktus.md",
+      "title": "Kaktus Yang Menolak Belajar Atau Mungkin Hanya Haus",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.203812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_kaldu.md",
+      "title": "Konsentrasi Cair nan Gurih",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.203812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kalender_meja.md",
+      "title": "Manifesto Karton dan Jebakan Spiral Kawat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.204814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kalkun.md",
+      "title": "Metode Kardus dan Misteri Unggas Berbulu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.204814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kamera_film.md",
+      "title": "Anatomi Kekacauan Kartu dan Lensa Usang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.205724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kamera_polaroid.md",
+      "title": "Memorabilia Optik yang Menggelisahkan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.205724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kaos_sablon.md",
+      "title": "Kaos Kognitif Kolosal Konyol",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.206745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_kapak_batu.md",
+      "title": "Optimalisasi Kapak Zaman Batu Melalui Kartu Kilat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.206745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kapsul_obat.md",
+      "title": "Otak Instan Barnaby Bocor di Ujian",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.207685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kapur.md",
+      "title": "Menggurat Nasib Dengan Debu Mineral",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.207685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_kapur_barus_(camphor).md",
+      "title": "Memoar Olfaktori dan Kartu-Kartu Kebingungan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.208688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_karaoke.md",
+      "title": "Operasi Laring Emas Dengan Kartu Aroma Vanila",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.208688+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_karat_logam.md",
+      "title": "Memoar Besi Tua dan Algoritma Pelupa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.209615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_kari_ayam.md",
+      "title": "Kepingan Memori Berkuah Santan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.209615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_karnaval.md",
+      "title": "Memori Karnaval Berputar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.210779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kartu_remi.md",
+      "title": "Memori Acak di Dek Kartu Dapur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.211805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kata-kata_motivasi.md",
+      "title": "Ensiklopedi Miniatur Lumut Dingin dan Kartu Penyebab Pusing",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.212475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_kayu_bakar.md",
+      "title": "Metode Kardus dan Misteri Ranting Kering",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.212475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_kecap_manis.md",
+      "title": "Kartu Kecil Penentu Kecap Agung",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.213477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kecepatan_download.md",
+      "title": "Kartu Kilat Kuantum Keju Gulir",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.213477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_kedelai.md",
+      "title": "Kartu Kecil Kacang Besar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.213477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kelinci.md",
+      "title": "Kelinci Kuantum dan Kartu Kunyah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.214873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kembang_api.md",
+      "title": "Ledakan Pengetahuan Warna Warni",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.214873+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_kemenyan.md",
+      "title": "Ritual Penghapal Kosakata",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.215876+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_kenaikan_gaji.md",
+      "title": "Kartu Kecil Menuju Kantong Lebih Tebal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.216353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kenaikan_pangkat.md",
+      "title": "Kartu Menuju Ketidakjelasan Tertinggi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.216353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_kepadatan_penduduk.md",
+      "title": "Episentrum Edukasi Vertikal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.217355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_kepunahan_dinosaurus.md",
+      "title": "Panduan Kilat Menuju Lupa Massal Prasejarah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.217355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_keramba_ikan.md",
+      "title": "Lele Cerdas Kolam Tenang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.218344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_keramik_antik.md",
+      "title": "Metode Mengingat Pecah Belah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.218344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_keran_air.md",
+      "title": "Optimalisasi Tetesan Terakhir",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.219346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kerang_mutiara.md",
+      "title": "Pendidikan Kerang Sistem Cepat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.219346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kerja_part_time.md",
+      "title": "Kucing Kartu dan Kekusutan Serat Kosmik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.219346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kertas_kado.md",
+      "title": "Metode Kertas Penyerap Ilmu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.220762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kertas_karbon.md",
+      "title": "Doktrin Kartu Kilat dan Noda Biru Abadi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.220762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_keyboard_komputer.md",
+      "title": "Konspirasi Tombol dan Kertas Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.221766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kincir_angin.md",
+      "title": "Rotasi Kartu Memori Melawan Gravitasi Akal Sehat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.232892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kloning_makhluk.md",
+      "title": "Memoar Multiplikasi Seorang Mahasiswa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.232892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_klub_debat.md",
+      "title": "Manual Operasional Otak Atau Sesuatu Seperti Itu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.233904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kolam_hias.md",
+      "title": "Metode Hafalan Ikan Mas Kepala Singa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.234998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kolam_renang.md",
+      "title": "Hidrasi Heuristik Hipotalamus",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.237924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kolong_tempat_tidur.md",
+      "title": "Klasifikasi Profesional Debu Sub-Ranjang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.237924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_komik_jepang_(manga).md",
+      "title": "Kartu Kilat Samurai Kentang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.239125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_koper.md",
+      "title": "Muatan Berlebih Pikiran Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.240142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kota_obat.md",
+      "title": "Metode Mengingat Ultra Efisien yang Agak Meragukan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.241049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kotak_kardus.md",
+      "title": "Kotak Pikiran Bambang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.241049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kotak_pensil.md",
+      "title": "Kotak Pensil Kuantum dan Seni Mengingat yang Sia-Sia",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.241953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_kristal_salju.md",
+      "title": "Mengapa Kepingan Es Lebih Kooperatif Daripada Kertas Persegi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.241953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kuburan_kapal.md",
+      "title": "Optimasi Memori Maritim Maksimal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.243882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_kue_macaron.md",
+      "title": "Algoritma Manis Berbasis Kartu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.243882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kue_mochi.md",
+      "title": "Kenyalnya Memori Tepung Ketan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.244884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kunci_inggris.md",
+      "title": "Algoritma Otak dan Logam Berat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.244884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_kupu-kupu.md",
+      "title": "Perilaku Aneh Kartu dan Kepakan Sayap",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.244884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kursi_beroda.md",
+      "title": "Metode Mengingat Roda Bergulir",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.246249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_kursi_goyang.md",
+      "title": "Kursi Goyang Penakluk Informasi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.247252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_label_harga.md",
+      "title": "Harga Diri Sebuah Stiker",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.247252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_labirin.md",
+      "title": "Belantara Kardus Pengetahuan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.248863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lada_hitam.md",
+      "title": "Algoritma Pedas Pengingat Pikun",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.248863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lagu_anak-anak.md",
+      "title": "Metode Mengingat Merayap Revolusioner",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.249865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lagu_jadul.md",
+      "title": "Frekuensi Fatal Formula Fafifu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.249865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lagu_pengantar_tidur.md",
+      "title": "Kartu Tidur Si Komposer Gelisah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.250919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lampion.md",
+      "title": "Efisiensi Cahaya Mengambang Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.250919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lampu_petromax.md",
+      "title": "Pendar Pudar Pengingat Debu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.251954+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_lampu_sorot.md",
+      "title": "Misteri Memori di Bawah Tatapan Mengintimidasi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.251954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_lampu_tidur.md",
+      "title": "Pendar Pengetahuan Penyu Berkacamata",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.253478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_latihan_kebugaran.md",
+      "title": "Otot Memori Kardiovaskular",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.253478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_layout_dark_mode.md",
+      "title": "Gelap Gulita Mengingat Segalanya",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.254481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lemak_nabati.md",
+      "title": "Kudapan Memori Minyak Alpukat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.254481+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_lemari_laci.md",
+      "title": "Kabinet Kategorisasi Kognitif Kompendium Kolosal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.255795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lilin_ulang_tahun.md",
+      "title": "Algoritma Api Abadi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.255795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_lumpur.md",
+      "title": "Institusi Lumpur Menggenggam Fakta",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.255795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mahkota.md",
+      "title": "Mahkota Kertas Memori Raja Lupa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.256797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_main_hujan.md",
+      "title": "Metode Basah Mengingat Segalanya",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.257870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_majalah_fesyen.md",
+      "title": "Kardus Memori Membongkar Misteri Busana",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.257870+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_makanan_beku.md",
+      "title": "Ingatan Beku Menguasai Dunia",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.258873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_makanan_impor.md",
+      "title": "Kartu Kertas Pemakan Keju Asing",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.258873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_makanan_manis.md",
+      "title": "Otak Berlapis Gula Dan Kartu Yang Berkhianat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.260284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_makanan_mentah.md",
+      "title": "Optimalisasi Kognitif Akar Tunggang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.260284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_manisan.md",
+      "title": "Perang Ingatan Rasa Permen",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.261286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_marmer.md",
+      "title": "Marmer Memori Menggugat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.261286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_masker_wajah.md",
+      "title": "Lumpur Kuantum dan Alfabet Kuno",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.262643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mata_kucing.md",
+      "title": "Algoritma Pupil Oranye",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.262643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_medali.md",
+      "title": "Kilatan Emas Tutup Botol",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.263677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_medusa.md",
+      "title": "Kepala Ular dan Kartu Kilat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.264649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_meja_bundar_ksatria.md",
+      "title": "Algoritma Meja Jati Kuno",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.264649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_menanam_padi.md",
+      "title": "Algoritma Lumpur dan Kertas Warna",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.264649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mengukus_(steaming).md",
+      "title": "Metode Uap Penghafal Semesta",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.265822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mentega.md",
+      "title": "Kartu Kilat Pelicin Ingatan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.266718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mercusuar.md",
+      "title": "Manual Cahaya di Ujung Kartu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.266718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_meriam.md",
+      "title": "Kartu Kecil Ledakan Besar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.267720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_mesin_diesel.md",
+      "title": "Ensiklopedia Saku Penggerak Dunia",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.267720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mesin_jet.md",
+      "title": "Mesin Dorong Didaktik dan Dilema Kartoteori",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.269154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mesin_tik.md",
+      "title": "Manual Memori Mesin Ketik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.269154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mesin_uap.md",
+      "title": "Otak Ngebul Belajar Instan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.270156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_meteor_jatuh.md",
+      "title": "Kartu Kiamat Edisi Saku",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.270156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_metode_modern_pesugihan_instan.md",
+      "title": "Mengingat Jalan Menuju Kemakmuran Semu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.271463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mikrotransaksi.md",
+      "title": "Kepingan Memori Seharga Kopi Saset",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.271463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_minotaur.md",
+      "title": "Algoritma Tanduk dan Kertas Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.272465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_minuman_kaleng.md",
+      "title": "Cairan Cerdas Dalam Kemasan Alumunium",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.272465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_minyak_goreng.md",
+      "title": "Algoritma Licin Menggapai Ingatan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.272465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_mixer_kue.md",
+      "title": "Algoritma Adonan dan Anomali Dapur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.273791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_monopoli.md",
+      "title": "Properti Pengetahuan Yang Tergadai",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.273791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_monumen.md",
+      "title": "Monumen Mengingatmu Mungkin Tidak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.274929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_museum.md",
+      "title": "Kegemparan Kertas Kecil di Galeri Sejarah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.279719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Rahasia Mengingat Aksara Kuno dan Mengabaikan Reptil Terbang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.280821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_nail_art.md",
+      "title": "Kuteks Kuantum Kartu Kilat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.281860+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_nama_produk.md",
+      "title": "Revolusi Kertas di Laci Kaus Kaki",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.281860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_night_market.md",
+      "title": "Kartu Memori Mengacaukan Gulali",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.283865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_nitrogen_cair.md",
+      "title": "Kamus Portabel Berpendingin Udara",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.284872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_oksigen.md",
+      "title": "Kartu Oksigen Bikin Pusing Tujuh Keliling",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.284872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_oli_mesin.md",
+      "title": "Kegilaan Sintetis Barnaby Klipper",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.285874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_oven_(utk_makanan).md",
+      "title": "Memori Panggang Kentang Sempurna",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.286877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_pabrik.md",
+      "title": "Pabrik Pengait Pikiran Antah Berantah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.286877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_panci_presto.md",
+      "title": "Efisiensi Memori Demi Sepotong Daging Lunak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.287880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pandangan_alternatif.md",
+      "title": "Kartu Kertas Mengguncang Kesadaran",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.287880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_panel_kontrol.md",
+      "title": "Manual Navigasi Pikiran Anda Edisi Ketujuh",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.288884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_papan_tulis.md",
+      "title": "Manual Kardus Menguasai Semesta",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.289887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_paradoks.md",
+      "title": "Kartu Kilat Menggugat Kewarasan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.289887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_partikel_subatomik.md",
+      "title": "Mengurai Kekusutan Quark dengan Kartu Warna-Warni",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.290898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pasar_malam.md",
+      "title": "Strategi Seribu Kartu di Tengah Sorak Sorai Semalam",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.290898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pasar_ternak.md",
+      "title": "Metode Memori Kilat di Kandang Meriah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.291911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pasir_hisap.md",
+      "title": "Metode Kartu Untuk Situasi Melekat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.291911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_patung_manusia_salju.md",
+      "title": "Metode Klump Salju Beku",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.292935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kartu Pintar Bayar Menang Bikin Pening",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.292935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_payung.md",
+      "title": "Ensiklopedia Payung di Ujung Ingatan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.293960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pejabat_penting.md",
+      "title": "Memoar Stapler Merah Jambu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.293960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pelapisan_krom.md",
+      "title": "Kilau Ingatan di Ujung Jari",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.295079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pembajakan_(konteks_pertanian).md",
+      "title": "Algoritma Padi dan Sindikat Cangkul Senyap",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.296282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_pemotong_kuku.md",
+      "title": "Potongan Memori Kuku Jari",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.296282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_penanda_buku.md",
+      "title": "Algoritma Halaman Terlupakan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.297306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_penghapus_karet.md",
+      "title": "Penghapus Konsep Karet Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.297306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_penghapus_papan_tulis.md",
+      "title": "Kegemilangan Kartu dan Karet Berdebu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.298331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_penimbunan_(hoarding_disorder).md",
+      "title": "Algoritma Pemilahan Serpihan Kehidupan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.299362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_penjilidan.md",
+      "title": "Tumpukan Kertas Keramat Pemberi Pengetahuan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.299362+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_penumbuh_rambut.md",
+      "title": "Ingatan Terpetak dan Rambut Tersubur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.299362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_penyeberangan_jalan.md",
+      "title": "Zebra Cross Zenit Absurditas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.300713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_pepaya.md",
+      "title": "Algoritma Pepaya Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.300713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_percetakan.md",
+      "title": "Kartu Kecil Cetakan Besar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.301715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pergerakan_saham.md",
+      "title": "Riwayat Kartu Kecil Pengguncang Kapitalisme",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.301715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_perhiasan_imitasi.md",
+      "title": "Manual Memori Permata Murahan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.302620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_permainan_bekel.md",
+      "title": "Proyeksi Kinetik Bola Pantul",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.302620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_permainan_roguelike.md",
+      "title": "Metode Kognitif Tingkat Dungeon",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.303622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_permainan_tebak_kata.md",
+      "title": "Memori Sintetis dan Misteri Kecap Manis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.303622+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_perpustakaan.md",
+      "title": "Panduan Praktis Menghafal Angin Lalu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.303622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_persediaan.md",
+      "title": "Kartu Kertas Mengalahkan Kiamat Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.304978+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_piala_kemenangan.md",
+      "title": "Kartu Kemenangan Penghuni Trotoar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.304978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Manual Pemahaman Dunia Dalam Kartu Berwarna",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.305980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pipa_pvc.md",
+      "title": "Revolusi Belajar di Lorong Tiga Seperempat Inci",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.306507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pipa_rokok.md",
+      "title": "Algoritma Asap dan Kartu Kecil Berwarna",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.306507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_piramid.md",
+      "title": "Piramida Pengetahuan Atau Sekadar Tumpukan Kartu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.307509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_plat_nomer_kendaraan.md",
+      "title": "Manuver Memori Monoton Monogram Mobil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.307509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_plot_twist.md",
+      "title": "Pencerahan Kotak Karton",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.307509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pohon_sakura.md",
+      "title": "Bunga Penalaran yang Mekar Terlambat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.308851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_pompa_vakum.md",
+      "title": "Mesin Aneh dan Metode Hafalan Mutakhir",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.308851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_popcorn.md",
+      "title": "Metode Pengoptimalan Jagung Berondong Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.309854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_powerbank.md",
+      "title": "Pencerahan Bertenaga Baterai Cadangan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.309854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_prasasti.md",
+      "title": "Cara Cepat Gila Menghafal Aksara Mati",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.311060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_printer_dot_matrix.md",
+      "title": "Ingatan Dicetak Ribuan Kali",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.311060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_proposal_bisnis.md",
+      "title": "Kartu Aroma Pengubah Nasib Perkantoran",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.312063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_prosotan.md",
+      "title": "Terapi Hafalan Luncur Cepat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.312616+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "belajar_sistem_flashcard_proyektor_presentasi.md",
+      "title": "Pikiran Memantul Tak Terkendali",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.312616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_pulau_terpencil.md",
+      "title": "Kartu Memori Pulau Nirwana",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.313856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_pusat_oleh-oleh_khas.md",
+      "title": "Memori Serpihan dan Kegaduhan Cenderamata",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.313856+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_raja_midas.md",
+      "title": "Metode Retensi Berkilau Raja Malang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.315053+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_rak_buku.md",
+      "title": "Otak Instan Rakitan Kakek",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.315053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_ramalan_bintang.md",
+      "title": "Algoritma Bintang dan Kartu Kertas Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.316055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_rapat_rutin.md",
+      "title": "Pikiran Kotak Kartu Kantor",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.316607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_rautan_pensil.md",
+      "title": "Metode Mengasah Pikiran Atau Hanya Pensil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.316607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Kartu Kilat Kuda Terbang",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.317609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_rice_cooker.md",
+      "title": "Kartu Beras Pemecah Kepala",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.317609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_roda_keberuntungan.md",
+      "title": "Metode Optimalisasi Memori Cap Jangkrik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.317609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_roller_coaster.md",
+      "title": "Belajar Kilat Atau Mati Terjungkal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.319007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_rolling_pin_kayu.md",
+      "title": "Metode Hafalan yang Sedikit Gepeng",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.319007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_ruang_guru.md",
+      "title": "Anomali Kartu Di Pojok Pendidikan Digital",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.320009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_rumah_kaca.md",
+      "title": "Taman Edukasi Termal Profesor Agastya",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.320565+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_rumput.md",
+      "title": "Rumput Pun Memiliki Nama",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.320565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_sabun_cuci_tangan.md",
+      "title": "Metode Menggosok Memori",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.321568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_saham.md",
+      "title": "Memoar Moneter Seekor Marmut Pasar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.321568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_salon_kecantikan.md",
+      "title": "Riwayat Kartu di Ruang Bilas Rambut",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.321568+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_saluran_got.md",
+      "title": "Ensiklopedia Drainase Dalam Genggaman Kartu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.322909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_santan_kelapa.md",
+      "title": "Perhimpunan Pemutih Pikiran Kelapa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.322909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_saos_tomat.md",
+      "title": "Manual Mengingat Resep Rahasia Nenek",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.323912+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_saripati.md",
+      "title": "Memeras Intisari Semesta ke Karton Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.324373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_script_otomatis.md",
+      "title": "Kartu Memori Otak Mesin Kopi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.324373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_seafood.md",
+      "title": "Memori Maritim Metode Kartu Konyol",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.325375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Akademi Absolut Anti Amensia",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.325375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_sebatang_bambu.md",
+      "title": "Ritme Pengetahuan Bambu Berirama",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.326536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_sekolah_hewan_peliharaan.md",
+      "title": "Manifesto Marmut Melalui Memori",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.326536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_seledri.md",
+      "title": "Metode Menghafal Batang Renyah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.327539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_semir_sepatu.md",
+      "title": "Operasi Kilap Memori",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.327539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Algoritma Kertas Warna Warni",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.327539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_serat_optik.md",
+      "title": "Luminositas Kartu Kilat Kuantum",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.328928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_serbet_meja.md",
+      "title": "Lipatan Nasib dan Kartu Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.328928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_serbuk_gergaji.md",
+      "title": "Ingatan Serbuk Kayu Manis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.330069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_servis_online_berbayar.md",
+      "title": "Akun Premium Penyerap Jiwa",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.330868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_shower_gel.md",
+      "title": "Manual Mandi Pagi dan Metafisika Kartu Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.330868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Memoar Menggelikan Tujuh Sendok Teh Bekas",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.331871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_sinar_matahari.md",
+      "title": "Kartu Ajaib Butuh Vitamin D",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.331871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_singgasana.md",
+      "title": "Kedudukan Memori Kerajaan Kardus",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.331871+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_sisa_makanan.md",
+      "title": "Kartu Indeks dan Krisis Krutong",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.333285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_sistem_gacha.md",
+      "title": "Probabilitas Kelulusan Acak Sempurna",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.333285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_sistem_operasi_komputer.md",
+      "title": "Komputer Kuantum Kesadaran Kabur",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.334287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_sistem_penanggalan.md",
+      "title": "Kalender Kacau Kartu Kelap Kelip",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.334769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_skuter.md",
+      "title": "Mengoptimalkan Momentum Menuju Kegagalan Spektakuler",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.334769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_slow_cooking.md",
+      "title": "Manual Memasak Bahasa Purba",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.335771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_sol_sepatu.md",
+      "title": "Pencerahan Alas Kaki",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.335771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_sop_ayam.md",
+      "title": "Resep Pengingat Kaldu Otak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.335771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_sop_buntut.md",
+      "title": "Otak Berkuah Kartu Hafalan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.337138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_spesimen_yang_diawetkan.md",
+      "title": "Pengetahuan Lengket Profesor Pustakawan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.337138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_spons_cuci_piring.md",
+      "title": "Revolusi Kognitif Di Bawah Keran Air",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.338140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Efisiensi Maksimal Membutuhkan Pengorbanan Minimalis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.338515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Penjepret Kertas Memori Manusia",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.338515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_stasiun_kereta_api.md",
+      "title": "Peron Pengingat Absolut",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.339516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_stempel.md",
+      "title": "Stempel Adalah Kunci Segalanya Rupanya",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.339516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_stiker_anak-anak.md",
+      "title": "Rahasia Stiker Naga dan Efisiensi Kuantum",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.339516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_stiker_di_medsos.md",
+      "title": "Manual Menguasai Stiker Melalui Kartu Kebingungan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.340856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_stop_kontak_listrik.md",
+      "title": "Pencerahan Colokan dan Kartu Pintar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.340856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_suara_pengumuman.md",
+      "title": "Catatan Kaki Interkom Apartemen Omega",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.341976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_sumur_tua.md",
+      "title": "Manual Hafalan Hidraulik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.341976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_superfood.md",
+      "title": "Manual Otak Berbasis Kale dan Kartu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.342985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_surat_jalan_logistik.md",
+      "title": "Logika Lentur Kartu Kilat Kiriman",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.342985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_sushi_sashimi.md",
+      "title": "Algoritma Amis Penguras Akal",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.343987+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_t-rex.md",
+      "title": "Kartu Kecil Gigi Besar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.344422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_taksi.md",
+      "title": "Kartu Hafalan Mengejar Argo Ganjil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.344422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tali_jemuran.md",
+      "title": "Manifesto Memori di Antara Cucian Kering",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.345424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tali_rafia.md",
+      "title": "Kegunaan Serat Sintetis Dalam Pencapaian Kognitif",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.345424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tali_tambang.md",
+      "title": "Akademi Serabut Otak dan Simpul Logika",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.345424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum Memori Otot",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.346826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_taman_kota.md",
+      "title": "Panduan Lapangan yang Sedikit Meragukan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.346826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_taman_safari.md",
+      "title": "Memori Kertas Margasatwa Liar",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.347828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tanda_seru.md",
+      "title": "Kartu Hafalan Pembawa Bencana Pungtuasi",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.348216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tanda_tanya.md",
+      "title": "Manual Belajar yang Melupakan Tujuannya",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.348216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tanduk_rusa.md",
+      "title": "Kartu Kilat dan Tanduk Kuno",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.349218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_tanggal_merah_di_kalender.md",
+      "title": "Manifesto Kartu dan Anomali Kalenderik",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.349218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_taplak_meja.md",
+      "title": "Ordo Suci Kartu Indeks dan Kain Penutup Meja",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.350125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_teknik_sampling.md",
+      "title": "Manual Acak Menuju Kegagalan Akademis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.350125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_teko_minuman.md",
+      "title": "Perjuangan Kognitif Berkafein",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.351127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_telenan_(alas_memotong).md",
+      "title": "Metode Mengiris Ingatan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.351127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_telepon_umum_jadul.md",
+      "title": "Ensiklopedia Portabel di Ujung Jari Kaki",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.351127+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_teleskop.md",
+      "title": "Optik dan Kertas Karton Kecil",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.352471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_telur_(hasil_unggas_piaraan).md",
+      "title": "Pikiran Unggas Sistematis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:14.352471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_tenaga_surya.md",
+      "title": "Pancaran Pikiran Fotovoltaik Pak Barnaby",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.353473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_tepung_tapioka.md",
+      "title": "Mengingat Kenyal Melalui Kartu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.353878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_tepung_terigu.md",
+      "title": "Penggilingan Kognitif Gandum",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.353878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_termometer.md",
+      "title": "Demam Menghafal Kata Tak Berguna",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.354880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_termos.md",
+      "title": "Algoritma Kopi Dingin dan Pengetahuan Spontan",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.354880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_terowongan.md",
+      "title": "Repetisi Berkala di Ruang Gema",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.354880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_terumbu_karang.md",
+      "title": "Kartu Kecil Laut Biru",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.356221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tikar_anyaman.md",
+      "title": "Filosofi Duduk di Atas Serat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.356221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_timbangan_badan.md",
+      "title": "Algoritma Angsa Ambisius",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.357224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_tirai_jendela.md",
+      "title": "Metode Menghafal Optimal Sinar Matahari",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.357756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tisu_toilet.md",
+      "title": "Gulungan Pengetahuan Absolut",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.357756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_topi_fedora.md",
+      "title": "Algoritma Topi Pikiran",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.358758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_topi_timah.md",
+      "title": "Kepingan Karton Penghalau Kosmis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.358758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_tornado.md",
+      "title": "Kurikulum Angin Puting Beliung",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.359643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_travel_murah.md",
+      "title": "Kartu Keberuntungan Atau Kematian Murah",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.359643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_tupai.md",
+      "title": "Algoritma Lupa dan Pencuri Ekor Lebat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.360646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_tutup_botol.md",
+      "title": "Kronik Kapsul Kebingungan Kognitif",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.360646+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_uang_mainan.md",
+      "title": "Institusi Ingatan Instan dan Inflasi Fiktif",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.360646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_ubin_lantai.md",
+      "title": "Keramik Kognitif dan Kutukan Kotak-Kotak",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.362018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_ukuran_spasi.md",
+      "title": "Manual Pelatihan Jarak Antar Pikiran",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.362018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_video_VHS.md",
+      "title": "Metode Memori Analog Yang Mahadahsyat",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.363020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_visual_novel.md",
+      "title": "Aplikasi Asmara Stopkontak Edukatif",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.363478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_voucher_belanja.md",
+      "title": "Kartu Memori Kupon Diskon",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.363478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "belajar_sistem_flashcard_wajan_penggorengan.md",
+      "title": "Wajan Cerdas Atau Sekadar Sok Tahu",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.364480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "belajar_sistem_flashcard_writer_s_block.md",
+      "title": "Panduan Mengingat Segala Sesuatu Kecuali Cara Menulis",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.364907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "belajar_sistem_flashcard_zat_besi.md",
+      "title": "Penyerapan Pengetahuan Tingkat Ferrous",
+      "path": "gemini/benda/348 Flashcard/belajar_sistem_flashcard_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:14.364907+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 437,
+  "readingTimeMinutes": 2156,
+  "totalFileCount": 437,
+  "totalReadingTimeMinutes": 2156,
+  "lastUpdated": "2025-05-09T03:37:39.666208+00:00"
+}

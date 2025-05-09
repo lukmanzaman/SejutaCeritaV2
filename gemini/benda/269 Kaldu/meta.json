@@ -1,0 +1,2777 @@
+{
+  "name": "269 Kaldu",
+  "path": "gemini/benda/269 Kaldu",
+  "files": [
+    {
+      "name": "kaldu_CSS_di_html.md",
+      "title": "Kode Rasa Semesta Maya",
+      "path": "gemini/benda/269 Kaldu/kaldu_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.646000+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kaldu_DLC_(Downloadable_Content).md",
+      "title": "Sup Dengan Konten Tambahan",
+      "path": "gemini/benda/269 Kaldu/kaldu_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.646000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_GPU_terbaru.md",
+      "title": "Rebusan Piksel Terakhir",
+      "path": "gemini/benda/269 Kaldu/kaldu_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.646000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_Highlighter_warna-warni.md",
+      "title": "Spektrum Rasa yang Agak Bocor",
+      "path": "gemini/benda/269 Kaldu/kaldu_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.647454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_Mesin_Babbage.md",
+      "title": "Mesin Pengaduk Sup Logika",
+      "path": "gemini/benda/269 Kaldu/kaldu_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.647454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_abakus_sempoa.md",
+      "title": "Aritmatika Rasa Gurih Yang Meragukan",
+      "path": "gemini/benda/269 Kaldu/kaldu_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.647454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_abominable_snowman.md",
+      "title": "Rebusan Agung di Atap Dunia",
+      "path": "gemini/benda/269 Kaldu/kaldu_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.647454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_acara_17_agustusan.md",
+      "title": "Drama Semangkuk Bening Berharga",
+      "path": "gemini/benda/269 Kaldu/kaldu_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.648864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_acara_sains_populer_di_tv.md",
+      "title": "Cairan Kehidupan Dari Panci Yang Diragukan",
+      "path": "gemini/benda/269 Kaldu/kaldu_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.648864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_acara_tv_jadul.md",
+      "title": "Rahasia Resep Sup Kehidupan Semesta Versi Hemat",
+      "path": "gemini/benda/269 Kaldu/kaldu_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.650351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_adonan_semen.md",
+      "title": "Konspirasi Konsistensi Cairan Kompleks",
+      "path": "gemini/benda/269 Kaldu/kaldu_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.650351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_agenda_kerja.md",
+      "title": "Risalah Gelembung dan Birokrasi Bawang",
+      "path": "gemini/benda/269 Kaldu/kaldu_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.651510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_air_kelapa.md",
+      "title": "Kegemparan Cairan Fundamental",
+      "path": "gemini/benda/269 Kaldu/kaldu_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.651510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_air_putih.md",
+      "title": "Teori Konspirasi Cairan Bening",
+      "path": "gemini/benda/269 Kaldu/kaldu_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.651510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_alat_dapur.md",
+      "title": "Mengapa Sendok Sup Tidak Boleh Punya Ambisi",
+      "path": "gemini/benda/269 Kaldu/kaldu_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.652910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_alat_kantor.md",
+      "title": "Sup Hari Senin yang Aneh",
+      "path": "gemini/benda/269 Kaldu/kaldu_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.652910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_alat_pel.md",
+      "title": "Simfoni Serat dan Sari Pati",
+      "path": "gemini/benda/269 Kaldu/kaldu_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.652910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_alat_pembuka_botol.md",
+      "title": "Menyelamatkan Peradaban Dengan Satu Alat Pembuka Botol",
+      "path": "gemini/benda/269 Kaldu/kaldu_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.654266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_alat_pembuka_kaleng.md",
+      "title": "Episoda Sendok Perak di Samudra Sup Ayam",
+      "path": "gemini/benda/269 Kaldu/kaldu_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.655428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_alat_peraga.md",
+      "title": "Saga Tulang Belulang Laboratorium",
+      "path": "gemini/benda/269 Kaldu/kaldu_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.655428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_alat_rumah_tangga.md",
+      "title": "Sup Nenek Moyang Melawan Blender Pemberontak",
+      "path": "gemini/benda/269 Kaldu/kaldu_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.656445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_alat_sekolah.md",
+      "title": "Krisis Alat Tulis Berkuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.656445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_amuba.md",
+      "title": "Sup Purba Warisan Nenek Moyang Bersel Satu",
+      "path": "gemini/benda/269 Kaldu/kaldu_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.657476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_angin_sepoi-sepoi.md",
+      "title": "Sup Kompetitor Angin Pun Direbut",
+      "path": "gemini/benda/269 Kaldu/kaldu_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.657476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_angka_keberuntungan.md",
+      "title": "Sup Angka Tujuh Juta Yang Mengubah Segalanya",
+      "path": "gemini/benda/269 Kaldu/kaldu_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.658506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_angka_sial.md",
+      "title": "Aroma Bencana Dalam Semangkuk Sup",
+      "path": "gemini/benda/269 Kaldu/kaldu_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.658506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_animatronik.md",
+      "title": "Unggas Mekanis Bertenaga Sup Ayam",
+      "path": "gemini/benda/269 Kaldu/kaldu_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.659544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_antrian_panjang.md",
+      "title": "Cairan Legendaris Pemanggil Massa",
+      "path": "gemini/benda/269 Kaldu/kaldu_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.659544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_api_unggun.md",
+      "title": "Ritual Cair Perekat Kebingungan",
+      "path": "gemini/benda/269 Kaldu/kaldu_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.660755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_apokalips_zombie.md",
+      "title": "Resep Rahasia Penyelamat Kemanusiaan",
+      "path": "gemini/benda/269 Kaldu/kaldu_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.660755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_aromaterapi.md",
+      "title": "Aroma Kehampaan Berkuah Sedap",
+      "path": "gemini/benda/269 Kaldu/kaldu_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.661757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_asinan_acar.md",
+      "title": "Rahasia Semangkuk Sop dan Acar Mentimun Penentu Takdir",
+      "path": "gemini/benda/269 Kaldu/kaldu_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.661757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_aspirin.md",
+      "title": "Hidup Terlalu Singkat Untuk Sup Ayam Lembek",
+      "path": "gemini/benda/269 Kaldu/kaldu_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.661757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_atap_genteng.md",
+      "title": "Sup Langit Ketujuh Rasa Atap Bocor",
+      "path": "gemini/benda/269 Kaldu/kaldu_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.663020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_babi_hutan.md",
+      "title": "Aroma Pembawa Kegaduhan Beradab",
+      "path": "gemini/benda/269 Kaldu/kaldu_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.663020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_baca_pidato.md",
+      "title": "Resonansi Rasa Resep Rahasia",
+      "path": "gemini/benda/269 Kaldu/kaldu_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.664022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_bahasa_hewan.md",
+      "title": "Sup Universal Pengungkap Batin Fauna",
+      "path": "gemini/benda/269 Kaldu/kaldu_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.664022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_baju_selam.md",
+      "title": "Rebusan Terakhir Penyelam Eksentrik",
+      "path": "gemini/benda/269 Kaldu/kaldu_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.664022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_baking_soda.md",
+      "title": "Peraturan Sup Tujuh Belas Ceplok",
+      "path": "gemini/benda/269 Kaldu/kaldu_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.665419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_balapan_karung.md",
+      "title": "Supremasi Kaldu Lompatan Karung",
+      "path": "gemini/benda/269 Kaldu/kaldu_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.665419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_balon_udara_mainan.md",
+      "title": "Sup Umami Puncak Dunia",
+      "path": "gemini/benda/269 Kaldu/kaldu_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.666419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bandara.md",
+      "title": "Drama Cair di Terminal Tiga",
+      "path": "gemini/benda/269 Kaldu/kaldu_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.666419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bangku_sekolah.md",
+      "title": "Misteri Vibrasi Meja Belajar Aroma Sup",
+      "path": "gemini/benda/269 Kaldu/kaldu_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.667464+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_bantal_leher.md",
+      "title": "Kepunahan Leher Nyaman dan Sup Tulang Kebijaksanaan",
+      "path": "gemini/benda/269 Kaldu/kaldu_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.667464+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_barang_KW_imitasi.md",
+      "title": "Supremasi Sachet Berkilau",
+      "path": "gemini/benda/269 Kaldu/kaldu_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.668336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_barang_dari_kayu.md",
+      "title": "Konspirasi Kaldu Kayu Kota Kecil",
+      "path": "gemini/benda/269 Kaldu/kaldu_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.668336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_barang_sekali_pakai.md",
+      "title": "Sendok Plastik Takkan Pernah Melupakanmu",
+      "path": "gemini/benda/269 Kaldu/kaldu_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.668336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_baterai.md",
+      "title": "Sup Ayam Bervoltase Tinggi",
+      "path": "gemini/benda/269 Kaldu/kaldu_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.669339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_batu_karang.md",
+      "title": "Esensi Karang Atau Sekadar Batuk Kering",
+      "path": "gemini/benda/269 Kaldu/kaldu_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.670462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_batu_permata.md",
+      "title": "Sup Mineral Bernilai Selangit",
+      "path": "gemini/benda/269 Kaldu/kaldu_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.670462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_batu_sungai.md",
+      "title": "Rebusan Mineralogi Pencerah Pikiran",
+      "path": "gemini/benda/269 Kaldu/kaldu_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.671470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bayam.md",
+      "title": "Perkara Kuah Hijau dan Sendok yang Hilang",
+      "path": "gemini/benda/269 Kaldu/kaldu_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.671470+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_belajar_sistem_flashcard.md",
+      "title": "Rahasia Umami Kartu Kilat",
+      "path": "gemini/benda/269 Kaldu/kaldu_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.672480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bengkel_servis_perbaikan.md",
+      "title": "Reparasi Sup Supremasi",
+      "path": "gemini/benda/269 Kaldu/kaldu_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.672480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_benih.md",
+      "title": "Sup Hari Kiamat Kecil",
+      "path": "gemini/benda/269 Kaldu/kaldu_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.673491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_berburu.md",
+      "title": "Kaldunya Ayam Hutan Berkacamata",
+      "path": "gemini/benda/269 Kaldu/kaldu_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.673491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bintang_laut.md",
+      "title": "Sup Lima Lengan yang Membingungkan Jiwa",
+      "path": "gemini/benda/269 Kaldu/kaldu_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.674266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_bis_kota.md",
+      "title": "Perjalanan Cair Penuh Goncangan",
+      "path": "gemini/benda/269 Kaldu/kaldu_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.674266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_blender_dapur.md",
+      "title": "Legenda Cairan Dapur Nyonya Periwinkle",
+      "path": "gemini/benda/269 Kaldu/kaldu_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.674266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_bola_kristal.md",
+      "title": "Ramalan Semangkuk Cairan Hangat",
+      "path": "gemini/benda/269 Kaldu/kaldu_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.675268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_bonsai.md",
+      "title": "Pohon Mungil Penyedap Rasa",
+      "path": "gemini/benda/269 Kaldu/kaldu_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.675268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bor_tanah.md",
+      "title": "Sup Terlezat Sedunia Ada Di Bawah Sini Rupanya",
+      "path": "gemini/benda/269 Kaldu/kaldu_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.676554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_branding_produk.md",
+      "title": "Sari Pati Jiwa dan Hiruk Pikuk Pemasaran",
+      "path": "gemini/benda/269 Kaldu/kaldu_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.676554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_brownies_coklat.md",
+      "title": "Sup Penyebab Senyum Spontan",
+      "path": "gemini/benda/269 Kaldu/kaldu_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.676554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bubur_(konteks__makanan).md",
+      "title": "Konsistensi Itu Koentji",
+      "path": "gemini/benda/269 Kaldu/kaldu_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.677915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_buket_bunga.md",
+      "title": "Aroma Optimisme yang Terlalu Pekat",
+      "path": "gemini/benda/269 Kaldu/kaldu_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.677915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_buku_bergambar.md",
+      "title": "Resep Rahasia Di Balik Wortel Menari",
+      "path": "gemini/benda/269 Kaldu/kaldu_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.678918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_buku_mewarnai.md",
+      "title": "Mahakarya Gurih di Atas Kertas",
+      "path": "gemini/benda/269 Kaldu/kaldu_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.678918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_buku_pelajaran_bahasa_inggris.md",
+      "title": "Sup Alfabet Mengubah Segalanya",
+      "path": "gemini/benda/269 Kaldu/kaldu_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.680110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_buku_tahunan.md",
+      "title": "Konspirasi Kuah Kenangan",
+      "path": "gemini/benda/269 Kaldu/kaldu_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.680110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_buku_teka-teki_silang.md",
+      "title": "Konspirasi Kuah dan Kotak Kata",
+      "path": "gemini/benda/269 Kaldu/kaldu_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.681137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_buku_tulis.md",
+      "title": "Ensiklopedia Kecil Tentang Air Rebusan Tulang dan Kertas Bergaris",
+      "path": "gemini/benda/269 Kaldu/kaldu_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.681137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bumper_cars.md",
+      "title": "Misteri Kuah Senggolan Maut",
+      "path": "gemini/benda/269 Kaldu/kaldu_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.682100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bunga_bangkai.md",
+      "title": "Sup Terakhir Sang Penikmat Aroma",
+      "path": "gemini/benda/269 Kaldu/kaldu_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.682100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_bunga_matahari.md",
+      "title": "Kembang Kuning Penyedap Rasa",
+      "path": "gemini/benda/269 Kaldu/kaldu_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.683102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_burung_dodo.md",
+      "title": "Hidangan Punah Penggugah Selera",
+      "path": "gemini/benda/269 Kaldu/kaldu_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.683102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_cacing_tanah.md",
+      "title": "Nutrisi Tersembunyi dari Dasar Bumi",
+      "path": "gemini/benda/269 Kaldu/kaldu_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.683972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_cahaya_bulan.md",
+      "title": "Sup Astral Pak Klemensia",
+      "path": "gemini/benda/269 Kaldu/kaldu_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.683972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_capybara.md",
+      "title": "Sup Hewan Pengerat Terbesar Sedunia",
+      "path": "gemini/benda/269 Kaldu/kaldu_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.683972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_cara_baru_pengawetan_makanan.md",
+      "title": "Konsentrat Penyebab Keabadian Parsial",
+      "path": "gemini/benda/269 Kaldu/kaldu_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.685140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_cat_air.md",
+      "title": "Kanvas Berkuah Rasa Ambisi",
+      "path": "gemini/benda/269 Kaldu/kaldu_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.686119+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_cawan_mangkok.md",
+      "title": "Riwayat Cairan Hangat Dalam Wadah Keramat",
+      "path": "gemini/benda/269 Kaldu/kaldu_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.686119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_celengan.md",
+      "title": "Warisan Cair dalam Gerabah Perut Babi",
+      "path": "gemini/benda/269 Kaldu/kaldu_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.687121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_cerita_versi_revisionis.md",
+      "title": "Polemik Semangkuk Cairan Hangat",
+      "path": "gemini/benda/269 Kaldu/kaldu_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.687121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_cheat_game.md",
+      "title": "Sup Ayam Penyelamat Kode",
+      "path": "gemini/benda/269 Kaldu/kaldu_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.687984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_cosplay.md",
+      "title": "Kuah Kosmik Kostum Kacau",
+      "path": "gemini/benda/269 Kaldu/kaldu_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.687984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_cryptozoology.md",
+      "title": "Sup Misterius Pembawa Petaka Finansial",
+      "path": "gemini/benda/269 Kaldu/kaldu_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.688986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_dadu.md",
+      "title": "Probabilitas Panci dan Angka Keramat",
+      "path": "gemini/benda/269 Kaldu/kaldu_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.688986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_daerah_kutub.md",
+      "title": "Sup Hangat di Tanah Es Abadi",
+      "path": "gemini/benda/269 Kaldu/kaldu_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.688986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Riwayat Kaldu dan Angka Kecukupan Kebingungan",
+      "path": "gemini/benda/269 Kaldu/kaldu_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.690269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Komposisi Rasa Yang Agak Rumit",
+      "path": "gemini/benda/269 Kaldu/kaldu_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.690269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_dasar_palung_mariana.md",
+      "title": "Resep Rahasia Dasar Lautan",
+      "path": "gemini/benda/269 Kaldu/kaldu_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.691272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_daun_kering.md",
+      "title": "Aroma Revolusi Hampa di Teko Teh",
+      "path": "gemini/benda/269 Kaldu/kaldu_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.691744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_debu.md",
+      "title": "Partikel Pencerah Pikiran",
+      "path": "gemini/benda/269 Kaldu/kaldu_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.691744+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_deja_vu.md",
+      "title": "Sensasi Unggas Di Ulang Tayang",
+      "path": "gemini/benda/269 Kaldu/kaldu_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.692746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_di_atas_meja_makan.md",
+      "title": "Sup Bening Pembawa Bencana Kecil",
+      "path": "gemini/benda/269 Kaldu/kaldu_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.692746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_diet_keto.md",
+      "title": "Rahasia Cairan Tulang Pengubah Nasib",
+      "path": "gemini/benda/269 Kaldu/kaldu_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.692746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_diet_paleo.md",
+      "title": "Sup Purba Mengguncang Peradaban Pinggiran",
+      "path": "gemini/benda/269 Kaldu/kaldu_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.694052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_dodecahedron.md",
+      "title": "Sup Sempurna Bentuk Dua Belas Sisi",
+      "path": "gemini/benda/269 Kaldu/kaldu_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.694052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_dramatic_entrance.md",
+      "title": "Sup Nenek Mengguncang Semesta Ruang Tamu",
+      "path": "gemini/benda/269 Kaldu/kaldu_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.694052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_dramatic_exit.md",
+      "title": "Konsekuensi Mengaduk Berlawanan Arah",
+      "path": "gemini/benda/269 Kaldu/kaldu_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.695647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_dungeon_gelap.md",
+      "title": "Rebusan Legendaris di Ruang Bawah Tanah Terkutuk",
+      "path": "gemini/benda/269 Kaldu/kaldu_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.695647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_efek_placebo.md",
+      "title": "Ramuan Kebahagiaan Instan Pak Kumis",
+      "path": "gemini/benda/269 Kaldu/kaldu_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.696658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_ekspresi_wajah.md",
+      "title": "Cairan Pengubah Nasib Perusahaan",
+      "path": "gemini/benda/269 Kaldu/kaldu_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.696658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_emas_sepuhan.md",
+      "title": "Misteri Sup Berkilau nan Meragukan",
+      "path": "gemini/benda/269 Kaldu/kaldu_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.697501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_emoji_dan_atau_emoticon.md",
+      "title": "Saga Sendok Sup Berwajah",
+      "path": "gemini/benda/269 Kaldu/kaldu_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.697501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_font_pairing.md",
+      "title": "Sup Huruf Pak Santosa",
+      "path": "gemini/benda/269 Kaldu/kaldu_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.698503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_food_court.md",
+      "title": "Saga Cairan Ajaib Pusat Jajanan",
+      "path": "gemini/benda/269 Kaldu/kaldu_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.698503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Kemiringan Foto dan Sup Hari Kamis",
+      "path": "gemini/benda/269 Kaldu/kaldu_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.698503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_fotokopi.md",
+      "title": "Replikasi Cairan Berbasis Kertas",
+      "path": "gemini/benda/269 Kaldu/kaldu_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.699770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_game_bajakan.md",
+      "title": "Sup Digital Pengubah Nasib",
+      "path": "gemini/benda/269 Kaldu/kaldu_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.699770+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kaldu_game_open_world.md",
+      "title": "Resep Legendaris Server Sebelah",
+      "path": "gemini/benda/269 Kaldu/kaldu_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.700773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_ganggang.md",
+      "title": "Intrik Gurih di Dasar Panci",
+      "path": "gemini/benda/269 Kaldu/kaldu_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.701340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_gantungan_baju.md",
+      "title": "Keajaiban Kawat Dapur Yang Terlupakan",
+      "path": "gemini/benda/269 Kaldu/kaldu_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.701340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_garansi.md",
+      "title": "Simfoni Cairan Tulang Berjaminan",
+      "path": "gemini/benda/269 Kaldu/kaldu_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.702343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_gaya_dramatis.md",
+      "title": "Sup Hari Kiamat",
+      "path": "gemini/benda/269 Kaldu/kaldu_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.702343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_gayung_air.md",
+      "title": "Petualangan Aromatik Di Dasar Ember",
+      "path": "gemini/benda/269 Kaldu/kaldu_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.702343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_genangan.md",
+      "title": "Kisah Kubangan Berbumbu Rahasia",
+      "path": "gemini/benda/269 Kaldu/kaldu_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.703671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_gergaji.md",
+      "title": "Resep Rahasia Berujung Debu Kayu",
+      "path": "gemini/benda/269 Kaldu/kaldu_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.703671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_gorong-gorong_kota.md",
+      "title": "Rahasia Cairan Kehidupan Bawah Tanah",
+      "path": "gemini/benda/269 Kaldu/kaldu_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.704673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_gramafon.md",
+      "title": "Resonansi Sup Tulang Paling Melankolis",
+      "path": "gemini/benda/269 Kaldu/kaldu_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.705139+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_gula_pasir.md",
+      "title": "Regulasi Rasa yang Terlupakan",
+      "path": "gemini/benda/269 Kaldu/kaldu_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.705139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_gulai_kambing.md",
+      "title": "Kambing Kosmik dan Sendok Takdir",
+      "path": "gemini/benda/269 Kaldu/kaldu_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.706141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_gurita.md",
+      "title": "Sup Tentakel Terakhir Pak Bejo",
+      "path": "gemini/benda/269 Kaldu/kaldu_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.706141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_hadiah_promo.md",
+      "title": "Kupon Terakhir Sebelum Kiamat Kaldu",
+      "path": "gemini/benda/269 Kaldu/kaldu_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.707026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_handuk_mandi.md",
+      "title": "Rahasia Dapur Nenek yang Sedikit Terlalu Lembap",
+      "path": "gemini/benda/269 Kaldu/kaldu_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.707026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_happily_ever_after.md",
+      "title": "Sup Keabadian Atau Sekadar Flu Perut",
+      "path": "gemini/benda/269 Kaldu/kaldu_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.708029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_hiasan_dinding.md",
+      "title": "Revolusi Interior Rasa Ayam Bawang",
+      "path": "gemini/benda/269 Kaldu/kaldu_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.708029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_hidroponik.md",
+      "title": "Cairan Kehidupan Pipa Paralon",
+      "path": "gemini/benda/269 Kaldu/kaldu_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.708029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_hitungan_1+1=2.md",
+      "title": "Supremasi Sendok Teh Terakhir",
+      "path": "gemini/benda/269 Kaldu/kaldu_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.709295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_hompimpa.md",
+      "title": "Kejuaraan Jempol dan Nasib Pintu Gerbang",
+      "path": "gemini/benda/269 Kaldu/kaldu_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.709295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_idle_game.md",
+      "title": "Sup Abadi Di Ujung Jari Anda",
+      "path": "gemini/benda/269 Kaldu/kaldu_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.709295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_igloo.md",
+      "title": "Perjuangan Aromatik di Rumah Es Batu",
+      "path": "gemini/benda/269 Kaldu/kaldu_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.710594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_ikan_bandeng.md",
+      "title": "Aroma Ambiguitas dari Panci Nomor Tujuh",
+      "path": "gemini/benda/269 Kaldu/kaldu_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.710594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_ikan_kepala.md",
+      "title": "Sup Yang Mengguncang Fondasi Kewarasan",
+      "path": "gemini/benda/269 Kaldu/kaldu_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.711952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_ikan_sidat.md",
+      "title": "Pergulatan Cair Profesor Pingle",
+      "path": "gemini/benda/269 Kaldu/kaldu_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.711952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_info_genetik_DNA.md",
+      "title": "Ramuan Revolusioner Dokter Pangkreas",
+      "path": "gemini/benda/269 Kaldu/kaldu_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.711952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_interpretive_dance.md",
+      "title": "Konsentrasi Cairan Jiwa Yang Membingungkan",
+      "path": "gemini/benda/269 Kaldu/kaldu_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.713339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Konspirasi Kaldu dan Kucing Kuantum",
+      "path": "gemini/benda/269 Kaldu/kaldu_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.713339+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_irigasi.md",
+      "title": "Konspirasi Kuah di Saluran Primer",
+      "path": "gemini/benda/269 Kaldu/kaldu_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.714341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jadwal_mendadak.md",
+      "title": "Konspirasi Kuah Ayam Tingkat Rukun Tetangga",
+      "path": "gemini/benda/269 Kaldu/kaldu_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.714829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jaket.md",
+      "title": "Manual Jaket untuk Sup yang Meragukan",
+      "path": "gemini/benda/269 Kaldu/kaldu_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.714829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_jaket_hujan.md",
+      "title": "Misteri Sup Kuning Berpelindung",
+      "path": "gemini/benda/269 Kaldu/kaldu_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.715905+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_jam_pasir.md",
+      "title": "Kronometer Sup Departemen",
+      "path": "gemini/benda/269 Kaldu/kaldu_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.715905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jam_saku.md",
+      "title": "Warisan Cair dan Penunjuk Waktu yang Merajuk",
+      "path": "gemini/benda/269 Kaldu/kaldu_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.717106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jamu_tradisional.md",
+      "title": "Ramuan Resah Sang Koki Kepala Batu",
+      "path": "gemini/benda/269 Kaldu/kaldu_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.717106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jamur.md",
+      "title": "Kegemparan Fungi Cair Kota Depok",
+      "path": "gemini/benda/269 Kaldu/kaldu_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.717106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jamur_truffle.md",
+      "title": "Sup Jamur Paling Merepotkan Sejagat",
+      "path": "gemini/benda/269 Kaldu/kaldu_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.718345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jaring_laba-laba.md",
+      "title": "Sup Nenek Moyang Memanggil Tamu Tak Diundang",
+      "path": "gemini/benda/269 Kaldu/kaldu_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.718985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_jaringan_server.md",
+      "title": "Kode Sumber Kuah Kental",
+      "path": "gemini/benda/269 Kaldu/kaldu_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.718985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jembatan_gantung.md",
+      "title": "Sup Misterius Di Ujung Tali",
+      "path": "gemini/benda/269 Kaldu/kaldu_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.719987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jepit_rambut.md",
+      "title": "Ambiguitas Dalam Semangkuk Sup",
+      "path": "gemini/benda/269 Kaldu/kaldu_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.719987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jepitan_baju.md",
+      "title": "Rahasia Di Balik Sup Jepit",
+      "path": "gemini/benda/269 Kaldu/kaldu_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.720763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jimat_keberuntungan.md",
+      "title": "Sup Tulang Untuk Peruntungan yang Rengat",
+      "path": "gemini/benda/269 Kaldu/kaldu_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.720763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_jump_scare.md",
+      "title": "Ritual Sup Paling Mengejutkan Sejagad",
+      "path": "gemini/benda/269 Kaldu/kaldu_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.721765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kaca_pembesar.md",
+      "title": "Konsentrasi Tingkat Tinggi Mencapai Didih",
+      "path": "gemini/benda/269 Kaldu/kaldu_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.721765+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kaldu_kafein.md",
+      "title": "Rebusan Roket Pagi Hari",
+      "path": "gemini/benda/269 Kaldu/kaldu_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.721765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kain_lap.md",
+      "title": "Supremasi Sup Sang Maestro Lap",
+      "path": "gemini/benda/269 Kaldu/kaldu_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.723396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kain_sutra.md",
+      "title": "Misteri Bisikan Sup dan Simpul Sutra",
+      "path": "gemini/benda/269 Kaldu/kaldu_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.723396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kalender_meja.md",
+      "title": "Hari Sup Sedunia Yang Terlupakan",
+      "path": "gemini/benda/269 Kaldu/kaldu_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.724398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kamera_film.md",
+      "title": "Uap Bening Lensa Analog",
+      "path": "gemini/benda/269 Kaldu/kaldu_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.724398+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_kamera_pinhole.md",
+      "title": "Cairan Pengintip Tulang Ayam",
+      "path": "gemini/benda/269 Kaldu/kaldu_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.724398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kamera_polaroid.md",
+      "title": "Dokumentasi Cairan Jiwa",
+      "path": "gemini/benda/269 Kaldu/kaldu_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.725757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_kapak_batu.md",
+      "title": "Sup Purba Rasa Nusantara",
+      "path": "gemini/benda/269 Kaldu/kaldu_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.725757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kapsul_obat.md",
+      "title": "Ramuan Ayam Penyembuh Segala Kecemasan",
+      "path": "gemini/benda/269 Kaldu/kaldu_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.725757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kapur_barus_(camphor).md",
+      "title": "Sup Pembasmi Ngengat Jiwa",
+      "path": "gemini/benda/269 Kaldu/kaldu_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.726939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_karaoke.md",
+      "title": "Ritual Nada Tinggi Berkuah Bening",
+      "path": "gemini/benda/269 Kaldu/kaldu_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.728336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_karat_logam.md",
+      "title": "Piala Panci Berkarat Kembali Berdenting",
+      "path": "gemini/benda/269 Kaldu/kaldu_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.728336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_karet_gelang.md",
+      "title": "Misteri Kenyal di Festival Kuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.729974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kari_ayam.md",
+      "title": "Saga Agung Secuil Unggas Berkuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.729974+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_karnaval.md",
+      "title": "Kekacauan Cair di Festival Tahunan",
+      "path": "gemini/benda/269 Kaldu/kaldu_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.731010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_kartu_koleksi.md",
+      "title": "Sup Kental Kolektor Kompulsif",
+      "path": "gemini/benda/269 Kaldu/kaldu_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.731010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_kartu_kredit.md",
+      "title": "Kaldu Emas Butuh Plastik Ajaib",
+      "path": "gemini/benda/269 Kaldu/kaldu_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.732025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_karung_goni.md",
+      "title": "Sup Suci Karung Suci",
+      "path": "gemini/benda/269 Kaldu/kaldu_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.733047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kayu_bakar.md",
+      "title": "Sup Tulang Belulang Peradaban",
+      "path": "gemini/benda/269 Kaldu/kaldu_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.733047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_keamanan_siber.md",
+      "title": "Anomali Server Rasa Umami",
+      "path": "gemini/benda/269 Kaldu/kaldu_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.733047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kebun_buah.md",
+      "title": "Rebusan Pencerahan Asam Manis",
+      "path": "gemini/benda/269 Kaldu/kaldu_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.734082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kecap_manis.md",
+      "title": "Operasi Penyelamatan Cita Rasa Nasional",
+      "path": "gemini/benda/269 Kaldu/kaldu_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.734082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_kecepatan_download.md",
+      "title": "Sup Kecepatan Cahaya yang Agak Lambat",
+      "path": "gemini/benda/269 Kaldu/kaldu_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.735110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kedelai.md",
+      "title": "Konspirasi Kacang dan Kuah Kehidupan",
+      "path": "gemini/benda/269 Kaldu/kaldu_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.735110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_kelinci.md",
+      "title": "Sup Kelinci Yang Bikin Pusing Kepala Tujuh Keliling",
+      "path": "gemini/benda/269 Kaldu/kaldu_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.736137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kemenyan.md",
+      "title": "Aroma Kemenangan Atau Kegagalan Total",
+      "path": "gemini/benda/269 Kaldu/kaldu_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.736137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_kenaikan_gaji.md",
+      "title": "Sendok Perak Menuju Pencerahan Finansial",
+      "path": "gemini/benda/269 Kaldu/kaldu_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.737165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_kenaikan_pangkat.md",
+      "title": "Nasib Pegawai Bergantung Pada Sepercik Kuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.737165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kepunahan_dinosaurus.md",
+      "title": "Sup Purba Pembawa Petaka",
+      "path": "gemini/benda/269 Kaldu/kaldu_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.738198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_keramba_ikan.md",
+      "title": "Sup Paling Mencurigakan Se-Nusantara",
+      "path": "gemini/benda/269 Kaldu/kaldu_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.738198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_keramik_antik.md",
+      "title": "Mangkuk Retak Mengandung Rahasia Kuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.738198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_keran_air.md",
+      "title": "Pasokan Sup Harian Melalui Jalur Perpipaan",
+      "path": "gemini/benda/269 Kaldu/kaldu_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.739226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kerang_mutiara.md",
+      "title": "Balada Bening Bivalvia",
+      "path": "gemini/benda/269 Kaldu/kaldu_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.739226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kerja_part_time.md",
+      "title": "Sup Kehidupan Paruh Waktu",
+      "path": "gemini/benda/269 Kaldu/kaldu_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.740252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kertas_kado.md",
+      "title": "Dekrit Kuliner Kertas Bungkus Aroma Unggas",
+      "path": "gemini/benda/269 Kaldu/kaldu_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.741302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kertas_karbon.md",
+      "title": "Aroma Birokrasi Pagi Hari",
+      "path": "gemini/benda/269 Kaldu/kaldu_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.741302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_keyboard_komputer.md",
+      "title": "Ketika Tombol P Menginginkan Sup Ayam",
+      "path": "gemini/benda/269 Kaldu/kaldu_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.742405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_kincir_angin.md",
+      "title": "Konspirasi Kuah Kincir",
+      "path": "gemini/benda/269 Kaldu/kaldu_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.742405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kloning_makhluk.md",
+      "title": "Unggas Purba Penyedap Rasa Generasi Berikutnya",
+      "path": "gemini/benda/269 Kaldu/kaldu_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.742405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_klub_debat.md",
+      "title": "Pertarungan Rasa Argumen Terakhir",
+      "path": "gemini/benda/269 Kaldu/kaldu_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.743425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kolam_hias.md",
+      "title": "Misteri Air Keruh dan Aroma Sedap",
+      "path": "gemini/benda/269 Kaldu/kaldu_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.744160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kolam_renang.md",
+      "title": "Kolam Kaldunya Agak Mencurigakan",
+      "path": "gemini/benda/269 Kaldu/kaldu_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.744160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kolong_tempat_tidur.md",
+      "title": "Misteri Dapur Bawah Ranjang",
+      "path": "gemini/benda/269 Kaldu/kaldu_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.745161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_komik_jepang_(manga).md",
+      "title": "Pencarian Kuah Para Pendekar Kentang",
+      "path": "gemini/benda/269 Kaldu/kaldu_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.745161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_koper.md",
+      "title": "Insiden Cairan Hangat Dalam Wadah Persegi",
+      "path": "gemini/benda/269 Kaldu/kaldu_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.745161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kota_obat.md",
+      "title": "Sup Penghapus Keraguan Yang Terlalu Manjur",
+      "path": "gemini/benda/269 Kaldu/kaldu_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.746468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_kotak_kardus.md",
+      "title": "Simfoni Cairan Tulang dan Struktur Lipat",
+      "path": "gemini/benda/269 Kaldu/kaldu_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.747017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kotak_pensil.md",
+      "title": "Kehangatan Tak Terduga Dari Alat Tulis",
+      "path": "gemini/benda/269 Kaldu/kaldu_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.747017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kuburan_kapal.md",
+      "title": "Sup Terakhir Kapten Karat",
+      "path": "gemini/benda/269 Kaldu/kaldu_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.747997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kubus_rubik.md",
+      "title": "Tekad Bulat dalam Kotak Berwarna",
+      "path": "gemini/benda/269 Kaldu/kaldu_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.748502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_kuda_nil.md",
+      "title": "Resep Legendaris Hewan Sungai Gempal",
+      "path": "gemini/benda/269 Kaldu/kaldu_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.748502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kue_macaron.md",
+      "title": "Resonansi Rasa di Restoran Paradoks",
+      "path": "gemini/benda/269 Kaldu/kaldu_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.749505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kue_mochi.md",
+      "title": "Kudapan Kenyal Nan Berkuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.749505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kunci_inggris.md",
+      "title": "Perkara Resonansi Rasa dan Alat Berat",
+      "path": "gemini/benda/269 Kaldu/kaldu_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.749505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_kupon_diskon.md",
+      "title": "Epopea Kuponius Maksimalis dan Sup Ayam yang Diragukan",
+      "path": "gemini/benda/269 Kaldu/kaldu_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.750988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_kupu-kupu.md",
+      "title": "Peraturan Fauna Sayap Arbitrer",
+      "path": "gemini/benda/269 Kaldu/kaldu_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.750988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kursi_beroda.md",
+      "title": "Aroma Aspal dan Ambisi Cair",
+      "path": "gemini/benda/269 Kaldu/kaldu_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.751856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_kursi_goyang.md",
+      "title": "Goyang Filosofis Panci Mendidih",
+      "path": "gemini/benda/269 Kaldu/kaldu_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.751856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_labirin.md",
+      "title": "Sup Paling Membingungkan Sedunia",
+      "path": "gemini/benda/269 Kaldu/kaldu_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.752858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_lada_hitam.md",
+      "title": "Konspirasi Kuah Bening Berbintik Hitam",
+      "path": "gemini/benda/269 Kaldu/kaldu_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.752858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_lagu_anak-anak.md",
+      "title": "Simfoni Kaldu di Gang Melati",
+      "path": "gemini/benda/269 Kaldu/kaldu_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.753653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_lagu_jadul.md",
+      "title": "Sup Kehidupan Rasa Melankolis",
+      "path": "gemini/benda/269 Kaldu/kaldu_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.753653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_lagu_pengantar_tidur.md",
+      "title": "Konser Sop Tengah Malam",
+      "path": "gemini/benda/269 Kaldu/kaldu_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.753653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_latihan_kebugaran.md",
+      "title": "Cairan Panas Pengganti Beban",
+      "path": "gemini/benda/269 Kaldu/kaldu_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.754991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_layang-layang.md",
+      "title": "Aroma Angin Yang Menggelitik Perut",
+      "path": "gemini/benda/269 Kaldu/kaldu_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.754991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_layout_dark_mode.md",
+      "title": "Kuah Gelap Pengembang Piranti Lunak",
+      "path": "gemini/benda/269 Kaldu/kaldu_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.754991+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_lemari_laci.md",
+      "title": "Aroma Birokrasi dan Laci Takdir",
+      "path": "gemini/benda/269 Kaldu/kaldu_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.756456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_lilin_ulang_tahun.md",
+      "title": "Nasib yang Ditentukan oleh Uap dan Api Kecil",
+      "path": "gemini/benda/269 Kaldu/kaldu_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.756456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_loket.md",
+      "title": "Cairan Hangat di Antrean Nomor Tujuh Belas",
+      "path": "gemini/benda/269 Kaldu/kaldu_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.758861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_lumpur.md",
+      "title": "Aroma Tanah yang Menggugah Selera",
+      "path": "gemini/benda/269 Kaldu/kaldu_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.758861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_main_hujan.md",
+      "title": "Guyuran Bumbu Langit",
+      "path": "gemini/benda/269 Kaldu/kaldu_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.759872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_majalah_fesyen.md",
+      "title": "Resep Rahasia Sampul Depan",
+      "path": "gemini/benda/269 Kaldu/kaldu_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.759872+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kaldu_makanan_beku.md",
+      "title": "Sup Jiwa Beku Bahagia",
+      "path": "gemini/benda/269 Kaldu/kaldu_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.760885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_makanan_impor.md",
+      "title": "Cairan Pembangkit Kehebohan Antarprovinsi",
+      "path": "gemini/benda/269 Kaldu/kaldu_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.761649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_makanan_manis.md",
+      "title": "Ekspedisi Menuju Kelezatan Paradoksal",
+      "path": "gemini/benda/269 Kaldu/kaldu_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.761649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_makanan_mentah.md",
+      "title": "Getaran Lembap Sayuran Mentah",
+      "path": "gemini/benda/269 Kaldu/kaldu_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.762668+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_manisan.md",
+      "title": "Harmoni Cairan Kaus Kaki dan Kenangan Manis Bekas",
+      "path": "gemini/benda/269 Kaldu/kaldu_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.763139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_map_folder.md",
+      "title": "Direktori Rasa Yang Hilang",
+      "path": "gemini/benda/269 Kaldu/kaldu_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.763139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_marmer.md",
+      "title": "Sup Pualam Para Filsuf",
+      "path": "gemini/benda/269 Kaldu/kaldu_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.764141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_masker_wajah.md",
+      "title": "Sup Kecantikan yang Menggelegak",
+      "path": "gemini/benda/269 Kaldu/kaldu_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.764141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_maskot_hewan.md",
+      "title": "Hari Ketika Seledri Menangis",
+      "path": "gemini/benda/269 Kaldu/kaldu_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.765265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_medusa.md",
+      "title": "Sup Kepala Ular Rasa Penyesalan",
+      "path": "gemini/benda/269 Kaldu/kaldu_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.765265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_meme_lucu.md",
+      "title": "Resep Kebahagiaan yang Direbus Terlalu Lama",
+      "path": "gemini/benda/269 Kaldu/kaldu_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.766268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_menanam_padi.md",
+      "title": "Inovasi Agrikultur Berkuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.766268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_mentega.md",
+      "title": "Birokrasi Merebus Mentega",
+      "path": "gemini/benda/269 Kaldu/kaldu_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.767063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_mercusuar.md",
+      "title": "Sup Penjaga Cahaya Malam",
+      "path": "gemini/benda/269 Kaldu/kaldu_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.767063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_meriam.md",
+      "title": "Ledakan Rasa nan Dahsyat",
+      "path": "gemini/benda/269 Kaldu/kaldu_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.768065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_mesin_diesel.md",
+      "title": "Revolusi Sup Penghidup Genset",
+      "path": "gemini/benda/269 Kaldu/kaldu_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.768065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_mesin_jet.md",
+      "title": "Reaktor Rasa Rancangan Revolusioner",
+      "path": "gemini/benda/269 Kaldu/kaldu_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.768065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_mesin_tik.md",
+      "title": "Supremasi Sendok Sup Sonata",
+      "path": "gemini/benda/269 Kaldu/kaldu_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.769392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_mesin_uap.md",
+      "title": "Mesin Pengaduk Jiwa Pak Barnaby",
+      "path": "gemini/benda/269 Kaldu/kaldu_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.769392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_meteor_jatuh.md",
+      "title": "Sup Kosmik Sang Koki Apes",
+      "path": "gemini/benda/269 Kaldu/kaldu_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.770395+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kaldu_metode_modern_pesugihan_instan.md",
+      "title": "Rahasia Rebusan Penarik Rezeki",
+      "path": "gemini/benda/269 Kaldu/kaldu_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.770834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_mikrotransaksi.md",
+      "title": "Tarif Menghirup Aroma Seledri",
+      "path": "gemini/benda/269 Kaldu/kaldu_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.770834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_minotaur.md",
+      "title": "Rebusan Tanduk Emas Pak Minos",
+      "path": "gemini/benda/269 Kaldu/kaldu_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.771836+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kaldu_minuman_kaleng.md",
+      "title": "Saga Cairan Unggas Kemasan",
+      "path": "gemini/benda/269 Kaldu/kaldu_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.771836+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_minyak_goreng.md",
+      "title": "Aroma Tak Terduga Minyak Semesta",
+      "path": "gemini/benda/269 Kaldu/kaldu_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.773149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_mixer_kue.md",
+      "title": "Kudeta Rasa di Kompleks Melati Asri",
+      "path": "gemini/benda/269 Kaldu/kaldu_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.773149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_monopoli.md",
+      "title": "Perebutan Kaldu Raya Melalui Dadu",
+      "path": "gemini/benda/269 Kaldu/kaldu_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.773149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_monumen.md",
+      "title": "Patung Ayam Raksasa Penuntut Sup",
+      "path": "gemini/benda/269 Kaldu/kaldu_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.774149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_museum.md",
+      "title": "Kuah Purba Mencari Makna",
+      "path": "gemini/benda/269 Kaldu/kaldu_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.774900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Rahasia Dapur Sang Reptil Kuliner",
+      "path": "gemini/benda/269 Kaldu/kaldu_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.774900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_nama_produk.md",
+      "title": "Sup Ayam Penuh Makna Kosong",
+      "path": "gemini/benda/269 Kaldu/kaldu_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.775902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_neanderthal.md",
+      "title": "Sup Purba Yang Diragukan Keasliannya",
+      "path": "gemini/benda/269 Kaldu/kaldu_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.775902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_nitrogen_cair.md",
+      "title": "Misteri Uap Dingin Kaldu Legendaris",
+      "path": "gemini/benda/269 Kaldu/kaldu_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.776794+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_nonton_maraton_(binge_watching).md",
+      "title": "Sup Kehidupan dan Kegelapan Televisi Abadi",
+      "path": "gemini/benda/269 Kaldu/kaldu_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.776794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_oksigen.md",
+      "title": "Kuah Hari Kiamat Aroma Pegunungan",
+      "path": "gemini/benda/269 Kaldu/kaldu_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.776794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_oli_mesin.md",
+      "title": "Sup Hari Ini Beraroma Bengkel",
+      "path": "gemini/benda/269 Kaldu/kaldu_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.778152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_oven_(utk_makanan).md",
+      "title": "Misteri Uap Kaldu Dan Konspirasi Oven",
+      "path": "gemini/benda/269 Kaldu/kaldu_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.778667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pabrik.md",
+      "title": "Rahasia Dapur Nyonya Sedap Yang Bikin Pusing Tujuh Keliling",
+      "path": "gemini/benda/269 Kaldu/kaldu_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.778667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pameran_budaya.md",
+      "title": "Sup Nenek Moyang Bikin Goyang",
+      "path": "gemini/benda/269 Kaldu/kaldu_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.779584+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_panci_presto.md",
+      "title": "Simfoni Cairan Bertekanan Tinggi",
+      "path": "gemini/benda/269 Kaldu/kaldu_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.779584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_pandangan_alternatif.md",
+      "title": "Cairan Pemantik Cara Pandang Ganjil",
+      "path": "gemini/benda/269 Kaldu/kaldu_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.780713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_panel_kontrol.md",
+      "title": "Tragedi Bawang Goreng Omega",
+      "path": "gemini/benda/269 Kaldu/kaldu_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.780713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_papan_tulis.md",
+      "title": "Kaldu Supremasi Papan Kapur",
+      "path": "gemini/benda/269 Kaldu/kaldu_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.781715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_paradoks.md",
+      "title": "Misteri Cairan Yang Menggugah Sekaligus Tidak",
+      "path": "gemini/benda/269 Kaldu/kaldu_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.781715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_partikel_subatomik.md",
+      "title": "Sup Ayam Mencapai Kecepatan Cahaya",
+      "path": "gemini/benda/269 Kaldu/kaldu_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.781715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pasar_malam.md",
+      "title": "Aroma Harapan Kaus Kaki Basah",
+      "path": "gemini/benda/269 Kaldu/kaldu_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.783006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_pasar_ternak.md",
+      "title": "Sup Getaran Jiwa Sapi Bahagia",
+      "path": "gemini/benda/269 Kaldu/kaldu_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.783006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pasir_hisap.md",
+      "title": "Rebusan Rasa Kaget Pantai Gombal",
+      "path": "gemini/benda/269 Kaldu/kaldu_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.784009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_patung_manusia_salju.md",
+      "title": "Ketika Kaldu Mengguncang Jiwa Pematung Amatir",
+      "path": "gemini/benda/269 Kaldu/kaldu_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.784440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_payung.md",
+      "title": "Regulasi Kelembaban Tingkat Sup",
+      "path": "gemini/benda/269 Kaldu/kaldu_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.784440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_pejabat_penting.md",
+      "title": "Strategi Cair Nasional",
+      "path": "gemini/benda/269 Kaldu/kaldu_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.785442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pelapisan_krom.md",
+      "title": "Sup Mengkilap Hari Selasa",
+      "path": "gemini/benda/269 Kaldu/kaldu_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.785442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pembajakan_(konteks_pertanian).md",
+      "title": "Sup Hari Kiamat Traktor Pak Bejo",
+      "path": "gemini/benda/269 Kaldu/kaldu_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.785442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pemotong_kuku.md",
+      "title": "Saga Cairan Bening dan Alat Potong Kuku",
+      "path": "gemini/benda/269 Kaldu/kaldu_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.786779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_penghapus_karet.md",
+      "title": "Misteri Molekuler Di Dasar Panci",
+      "path": "gemini/benda/269 Kaldu/kaldu_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.786779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_penghapus_papan_tulis.md",
+      "title": "Insiden Kaldusis Penghapus",
+      "path": "gemini/benda/269 Kaldu/kaldu_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.786779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_penimbunan_(hoarding_disorder).md",
+      "title": "Ramuan Pamungkas Dari Tumpukan Mustahil",
+      "path": "gemini/benda/269 Kaldu/kaldu_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.788492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_penjilidan.md",
+      "title": "Ramuan Perekat Jiwa dan Tulang Belakang Buku",
+      "path": "gemini/benda/269 Kaldu/kaldu_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.788492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_penumbuh_rambut.md",
+      "title": "Kepala Supaya Tumbuh Sesuatu",
+      "path": "gemini/benda/269 Kaldu/kaldu_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.789494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pepaya.md",
+      "title": "Supijaya Dan Misteri Papain",
+      "path": "gemini/benda/269 Kaldu/kaldu_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.789494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pergerakan_saham.md",
+      "title": "Ramalan Cair dari Dapur Keuangan",
+      "path": "gemini/benda/269 Kaldu/kaldu_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.791025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_permainan_bekel.md",
+      "title": "Kejuaraan Pithik Melayang di Atas Uap Gurih",
+      "path": "gemini/benda/269 Kaldu/kaldu_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.791025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_permainan_roguelike.md",
+      "title": "Panci Penghakiman Abadi",
+      "path": "gemini/benda/269 Kaldu/kaldu_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.792038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_persediaan.md",
+      "title": "Krisis Bumbu Bangsa",
+      "path": "gemini/benda/269 Kaldu/kaldu_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.792038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Dunia Membutuhkan Lebih Banyak Ungu",
+      "path": "gemini/benda/269 Kaldu/kaldu_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.792038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_pintu_keluar.md",
+      "title": "Misteri Kaldu dan Gerbang Keluar Terakhir",
+      "path": "gemini/benda/269 Kaldu/kaldu_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.793062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pipa_pvc.md",
+      "title": "Saga Pipa dan Sup Ayam Penyelamat Peradaban Dapur",
+      "path": "gemini/benda/269 Kaldu/kaldu_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.793062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pipa_rokok.md",
+      "title": "Kuah Superior dan Asap Spekulatif",
+      "path": "gemini/benda/269 Kaldu/kaldu_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.794096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_plat_nomer_kendaraan.md",
+      "title": "Kode Rahasia Panci Berkuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.794096+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_plot_twist.md",
+      "title": "Konspirasi Kuah Nenek Buyut",
+      "path": "gemini/benda/269 Kaldu/kaldu_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.795195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_pohon_sakura.md",
+      "title": "Rebusan Bunga Untuk Jiwa Yang Gundah",
+      "path": "gemini/benda/269 Kaldu/kaldu_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.795195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_powerbank.md",
+      "title": "Perkara Cairan Elektrik di Pagi Selasa",
+      "path": "gemini/benda/269 Kaldu/kaldu_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.796200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_prasasti.md",
+      "title": "Rahasia Kuah Para Raja Purba",
+      "path": "gemini/benda/269 Kaldu/kaldu_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.797543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_printer_dot_matrix.md",
+      "title": "Resonansi Rasa Dari Masa Lalu",
+      "path": "gemini/benda/269 Kaldu/kaldu_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.797543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_proposal_bisnis.md",
+      "title": "Konspirasi Kuah Bening Menuju Kesejahteraan Absurd",
+      "path": "gemini/benda/269 Kaldu/kaldu_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.798575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_proyektor_presentasi.md",
+      "title": "Luminositas Kaldu Ayam Kampung",
+      "path": "gemini/benda/269 Kaldu/kaldu_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.798575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pulau_terpencil.md",
+      "title": "Resep Rahasia Pulau Terlupakan",
+      "path": "gemini/benda/269 Kaldu/kaldu_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.799673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_pusat_oleh-oleh_khas.md",
+      "title": "Misteri Kuah di Gerai Serba Ganjil",
+      "path": "gemini/benda/269 Kaldu/kaldu_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.800691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_raja_midas.md",
+      "title": "Sup Emas Berlendir Aneh",
+      "path": "gemini/benda/269 Kaldu/kaldu_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.800691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_rak_buku.md",
+      "title": "Sup Alfabet di Perpustakaan Pribadi",
+      "path": "gemini/benda/269 Kaldu/kaldu_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.801691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_ramalan_bintang.md",
+      "title": "Sup Kosmik Mengaduk Nasib",
+      "path": "gemini/benda/269 Kaldu/kaldu_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.802183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_rapat_rutin.md",
+      "title": "Prosedur Operasional Standar Rasa Sopan",
+      "path": "gemini/benda/269 Kaldu/kaldu_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.802183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Sup Para Dewa Versi Hemat",
+      "path": "gemini/benda/269 Kaldu/kaldu_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.803184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_rice_cooker.md",
+      "title": "Konflik Batin Panci Elektrik",
+      "path": "gemini/benda/269 Kaldu/kaldu_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.803184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_roda_keberuntungan.md",
+      "title": "Cairan Nasib Berputar Gurih",
+      "path": "gemini/benda/269 Kaldu/kaldu_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.803184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_rolling_pin_kayu.md",
+      "title": "Revolusi Dapur Berbasis Uap",
+      "path": "gemini/benda/269 Kaldu/kaldu_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.804555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sabuk_pengaman.md",
+      "title": "Fatwa Fiksasi Fermentasi",
+      "path": "gemini/benda/269 Kaldu/kaldu_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.805734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sabun_cuci_tangan.md",
+      "title": "Molekul Murni Malapetaka",
+      "path": "gemini/benda/269 Kaldu/kaldu_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.806740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_saham.md",
+      "title": "Gejolak Rasa di Bursa Efek Perut",
+      "path": "gemini/benda/269 Kaldu/kaldu_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.807642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_salon_kecantikan.md",
+      "title": "Rahasia Kuah Awet Muda Madame Esmeralda",
+      "path": "gemini/benda/269 Kaldu/kaldu_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.807642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_santan_kelapa.md",
+      "title": "Rahasia Dapur Aroma Surgawi yang Agak Amis",
+      "path": "gemini/benda/269 Kaldu/kaldu_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.808672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_saos_tomat.md",
+      "title": "Regulasi Rasa Atau Akhir Dari Semangkuk Sup",
+      "path": "gemini/benda/269 Kaldu/kaldu_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.809687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_scrabble.md",
+      "title": "Sup Huruf dan Nasib Alfabetis",
+      "path": "gemini/benda/269 Kaldu/kaldu_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.810709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_script_otomatis.md",
+      "title": "Sup Standar Nasional Menjadi Tidak Standar",
+      "path": "gemini/benda/269 Kaldu/kaldu_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.810709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_seafood.md",
+      "title": "Esensi Lautan dalam Panci Berkarat",
+      "path": "gemini/benda/269 Kaldu/kaldu_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.810709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sebatang_bambu.md",
+      "title": "Rebusan Filosofis Sebatang Tongkat",
+      "path": "gemini/benda/269 Kaldu/kaldu_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.811743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sekolah_hewan_peliharaan.md",
+      "title": "Esensi Terpendam Pendidikan Hewani",
+      "path": "gemini/benda/269 Kaldu/kaldu_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.811743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_seledri.md",
+      "title": "Polemik Sayuran Pucat nan Berserat",
+      "path": "gemini/benda/269 Kaldu/kaldu_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.812770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_semir_sepatu.md",
+      "title": "Konspirasi Kaldu Mengkilap",
+      "path": "gemini/benda/269 Kaldu/kaldu_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.812770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_semprotan_serangga.md",
+      "title": "Aroma Pembasmi Selera",
+      "path": "gemini/benda/269 Kaldu/kaldu_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.813797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Sup Hari Kiamat Jam Makan Siang",
+      "path": "gemini/benda/269 Kaldu/kaldu_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.813797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_serat_optik.md",
+      "title": "Sup Tercepat Sejagad Raya",
+      "path": "gemini/benda/269 Kaldu/kaldu_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.814833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_serbet_meja.md",
+      "title": "Hidangan Terakhir Lipatan Angsa",
+      "path": "gemini/benda/269 Kaldu/kaldu_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.814833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_seruling.md",
+      "title": "Getaran Ganjil Dalam Panci",
+      "path": "gemini/benda/269 Kaldu/kaldu_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.815853+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_servis_online_berbayar.md",
+      "title": "Algoritma Rasa Daging Rebus",
+      "path": "gemini/benda/269 Kaldu/kaldu_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.816499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_shower_gel.md",
+      "title": "Opera Sabun Aroma Unggas",
+      "path": "gemini/benda/269 Kaldu/kaldu_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.816499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_singgasana.md",
+      "title": "Supremasi Sendok Sup",
+      "path": "gemini/benda/269 Kaldu/kaldu_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.817501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sisa_makanan.md",
+      "title": "Misteri Uap Hangat Pinggir Selokan",
+      "path": "gemini/benda/269 Kaldu/kaldu_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.817501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_sistem_gacha.md",
+      "title": "Sup Undian Nasib Gastronomi",
+      "path": "gemini/benda/269 Kaldu/kaldu_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.817501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sistem_operasi_komputer.md",
+      "title": "Algoritma Dalam Kuah Panas",
+      "path": "gemini/benda/269 Kaldu/kaldu_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.818844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sistem_penanggalan.md",
+      "title": "Saga Sup Semesta Sehari-hari",
+      "path": "gemini/benda/269 Kaldu/kaldu_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.818844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_skuter.md",
+      "title": "Misi Cair Beroda Dua",
+      "path": "gemini/benda/269 Kaldu/kaldu_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.818844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sol_sepatu.md",
+      "title": "Sup Yang Mengenal Jalan Pulang",
+      "path": "gemini/benda/269 Kaldu/kaldu_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.819846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_sop_ayam.md",
+      "title": "Misteri Viskositas Unggas Berkuah",
+      "path": "gemini/benda/269 Kaldu/kaldu_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.819846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_spesimen_yang_diawetkan.md",
+      "title": "Aroma Abadi Dalam Toples Kaca",
+      "path": "gemini/benda/269 Kaldu/kaldu_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.821206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_spons_cuci_piring.md",
+      "title": "Cairan Ajaib Pembersih Piring",
+      "path": "gemini/benda/269 Kaldu/kaldu_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.821206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rahasia Energi Pagi Pak Bejo",
+      "path": "gemini/benda/269 Kaldu/kaldu_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.822436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Rahasia Dapur Divisi Akuntansi",
+      "path": "gemini/benda/269 Kaldu/kaldu_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.823439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_stasiun_kereta_api.md",
+      "title": "Aroma Ganjil Peron Tiga Setengah",
+      "path": "gemini/benda/269 Kaldu/kaldu_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.823439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_stempel.md",
+      "title": "Birokrasi Cairan Peningkat Kehidupan",
+      "path": "gemini/benda/269 Kaldu/kaldu_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.824439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_stiker_anak-anak.md",
+      "title": "Sup Hari Ini Terlalu Bahagia",
+      "path": "gemini/benda/269 Kaldu/kaldu_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.824852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_stop_kontak_listrik.md",
+      "title": "Perihal Sup yang Terlalu Bersemangat",
+      "path": "gemini/benda/269 Kaldu/kaldu_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.824852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_suara_pengumuman.md",
+      "title": "Konsentrasi Cair Mengubah Segalanya",
+      "path": "gemini/benda/269 Kaldu/kaldu_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.825854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_sumur_tua.md",
+      "title": "Warisan Cair Gayung Keramat",
+      "path": "gemini/benda/269 Kaldu/kaldu_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.825854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_superfood.md",
+      "title": "Rahasia Dapur Paling Tidak Penting Sedunia",
+      "path": "gemini/benda/269 Kaldu/kaldu_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.825854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_surat_jalan_logistik.md",
+      "title": "Cairan Krusial Kurir Kikuk",
+      "path": "gemini/benda/269 Kaldu/kaldu_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.827200+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_sushi_sashimi.md",
+      "title": "Kaldu Salmon Penyelamat Peradaban atau Semacamnya",
+      "path": "gemini/benda/269 Kaldu/kaldu_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.827200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_t-rex.md",
+      "title": "Misteri Kaldu Prasejarah di Pekarangan Belakang",
+      "path": "gemini/benda/269 Kaldu/kaldu_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.828202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_taksi.md",
+      "title": "Cairan Ajaib Roda Empat",
+      "path": "gemini/benda/269 Kaldu/kaldu_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.828818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_tali_jemuran.md",
+      "title": "Misteri Aroma Pengikat Kompleks",
+      "path": "gemini/benda/269 Kaldu/kaldu_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.828818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_tali_rafia.md",
+      "title": "Resep Nenek Moyang dan Gulungan Ungu Keramat",
+      "path": "gemini/benda/269 Kaldu/kaldu_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.829820+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kaldu_tali_untuk_loncat_tali.md",
+      "title": "Manual Lompatan Kuah Nasional",
+      "path": "gemini/benda/269 Kaldu/kaldu_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.830317+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_taman_bermain.md",
+      "title": "Misteri Cairan Hangat di Perosotan Dinosaurus",
+      "path": "gemini/benda/269 Kaldu/kaldu_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.831053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_taman_kota.md",
+      "title": "Debit Deras Nutrisi Tak Terduga",
+      "path": "gemini/benda/269 Kaldu/kaldu_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.831053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_taman_safari.md",
+      "title": "Perburuan Resep Rahasia Raja Hutan",
+      "path": "gemini/benda/269 Kaldu/kaldu_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.831053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_tanda_seru.md",
+      "title": "Kepanikan Kecil Dalam Semangkuk Cairan Hangat",
+      "path": "gemini/benda/269 Kaldu/kaldu_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.832206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_tanda_tanya.md",
+      "title": "Rahasia Cairan Beraroma Kebingungan",
+      "path": "gemini/benda/269 Kaldu/kaldu_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.832960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_tanduk_rusa.md",
+      "title": "Prahara Rebusan Fauna Berhias Kepala",
+      "path": "gemini/benda/269 Kaldu/kaldu_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.832960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_tanggal_merah_di_kalender.md",
+      "title": "Rebusan Hari Libur Nasional",
+      "path": "gemini/benda/269 Kaldu/kaldu_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.833962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_taplak_meja.md",
+      "title": "Konspirasi Tekstil Rasa",
+      "path": "gemini/benda/269 Kaldu/kaldu_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.833962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_teknik_sampling.md",
+      "title": "Protokol Pengambilan Contoh Cairan Kehidupan",
+      "path": "gemini/benda/269 Kaldu/kaldu_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.833962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_teko_minuman.md",
+      "title": "Garam Bukan Sekadar Bumbu",
+      "path": "gemini/benda/269 Kaldu/kaldu_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.835257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_telenan_(alas_memotong).md",
+      "title": "Kronik Cairan Ajaib dan Alas Kayu Keras Kepala",
+      "path": "gemini/benda/269 Kaldu/kaldu_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.835257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_telepon_umum_jadul.md",
+      "title": "Sambungan Terakhir Sup Semesta",
+      "path": "gemini/benda/269 Kaldu/kaldu_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.836439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_teleskop.md",
+      "title": "Konspirasi Sendok dan Lensa",
+      "path": "gemini/benda/269 Kaldu/kaldu_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.836439+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_telur_(hasil_unggas_piaraan).md",
+      "title": "Telur Kosmik Sang Ayam Filosofis",
+      "path": "gemini/benda/269 Kaldu/kaldu_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.836439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_tenaga_surya.md",
+      "title": "Reaktor Sup Ayam Berbasis Foton",
+      "path": "gemini/benda/269 Kaldu/kaldu_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.837915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_termometer.md",
+      "title": "Gejolak Gelembung dan Gelombang Panas Digital",
+      "path": "gemini/benda/269 Kaldu/kaldu_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.837915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_tikar_anyaman.md",
+      "title": "Manuver Anyaman di Kuah Kehidupan",
+      "path": "gemini/benda/269 Kaldu/kaldu_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.838897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_tiket_konser.md",
+      "title": "Sup Bening Pembawa Tiket Kegelapan",
+      "path": "gemini/benda/269 Kaldu/kaldu_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.838897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_timbangan_badan.md",
+      "title": "Kepastian Angka Pada Alat Ukur Berkalibrasi Jiwa",
+      "path": "gemini/benda/269 Kaldu/kaldu_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.840002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_tirai_jendela.md",
+      "title": "Rahasia Di Balik Kuah dan Kain",
+      "path": "gemini/benda/269 Kaldu/kaldu_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.840002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_tisu_toilet.md",
+      "title": "Misteri Genangan Beraroma di Sudut Ruangan",
+      "path": "gemini/benda/269 Kaldu/kaldu_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.844113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_topi_fedora.md",
+      "title": "Sup Topi Paling Bergengsi Sedunia",
+      "path": "gemini/benda/269 Kaldu/kaldu_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.844113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_topi_timah.md",
+      "title": "Misteri Dapur Berlapis Aluminium",
+      "path": "gemini/benda/269 Kaldu/kaldu_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.845275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_tornado.md",
+      "title": "Pusaran Beraroma Bawang",
+      "path": "gemini/benda/269 Kaldu/kaldu_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.846313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_travel_murah.md",
+      "title": "Sup Hemat Lintasi Semesta Lokal",
+      "path": "gemini/benda/269 Kaldu/kaldu_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.850499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_tupai.md",
+      "title": "Kegemparan Cita Rasa Pohon Ek",
+      "path": "gemini/benda/269 Kaldu/kaldu_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.851569+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_tutup_botol.md",
+      "title": "Kiamat Kecil Beraroma Ayam",
+      "path": "gemini/benda/269 Kaldu/kaldu_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.851569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_uang_mainan.md",
+      "title": "Rebusan Bernilai Fantasi",
+      "path": "gemini/benda/269 Kaldu/kaldu_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.852597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_ukuran_spasi.md",
+      "title": "Sup Kosmik dan Tipografi Presisi",
+      "path": "gemini/benda/269 Kaldu/kaldu_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.854316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_ulat_bulu.md",
+      "title": "Regulasi Fauna di Mangkok Sup",
+      "path": "gemini/benda/269 Kaldu/kaldu_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.854316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_video_VHS.md",
+      "title": "Legenda Kuah Analog",
+      "path": "gemini/benda/269 Kaldu/kaldu_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.854316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kaldu_voucher_belanja.md",
+      "title": "Kupon Kosong Menggoyang Nalar",
+      "path": "gemini/benda/269 Kaldu/kaldu_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.858891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_wahana_rumah_hantu.md",
+      "title": "Rebusan Roh Resah",
+      "path": "gemini/benda/269 Kaldu/kaldu_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.860103+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kaldu_wajan_penggorengan.md",
+      "title": "Supremasi Cairan Beraroma Itu",
+      "path": "gemini/benda/269 Kaldu/kaldu_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.860103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kaldu_zat_besi.md",
+      "title": "Panci Revolusioner Penambah Vitalitas",
+      "path": "gemini/benda/269 Kaldu/kaldu_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.861105+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 395,
+  "readingTimeMinutes": 2002,
+  "totalFileCount": 395,
+  "totalReadingTimeMinutes": 2002,
+  "lastUpdated": "2025-05-09T03:36:14.095690+00:00"
+}

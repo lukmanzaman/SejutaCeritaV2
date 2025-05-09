@@ -1,0 +1,2791 @@
+{
+  "name": "270 Beton",
+  "path": "gemini/benda/270 Beton",
+  "files": [
+    {
+      "name": "beton_DLC_(Downloadable_Content).md",
+      "title": "Pembaruan Struktural yang Tak Terhindarkan",
+      "path": "gemini/benda/270 Beton/beton_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.862276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_Highlighter_warna-warni.md",
+      "title": "Monokrom Melawan Marka Menyala",
+      "path": "gemini/benda/270 Beton/beton_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.862276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_Mesin_Babbage.md",
+      "title": "Riwayat Getar Agregat Analitis",
+      "path": "gemini/benda/270 Beton/beton_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.863977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_TV_hitam_putih.md",
+      "title": "Monokrom Abu Abu Berdengung",
+      "path": "gemini/benda/270 Beton/beton_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.863977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_acara_17_agustusan.md",
+      "title": "Kerasukan Cair di Hari Merdeka",
+      "path": "gemini/benda/270 Beton/beton_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.865216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_acara_sains_populer_di_tv.md",
+      "title": "Bangunan Kokoh Berbisik",
+      "path": "gemini/benda/270 Beton/beton_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.865216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_acara_tv_jadul.md",
+      "title": "Fondasi Kerinduan yang Mengeras",
+      "path": "gemini/benda/270 Beton/beton_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.866237+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_air_putih.md",
+      "title": "Fondasi Cair Yang Meragukan",
+      "path": "gemini/benda/270 Beton/beton_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.866237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_alat_dapur.md",
+      "title": "Revolusi Dapur Dengan Semangat Konstruksi",
+      "path": "gemini/benda/270 Beton/beton_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.869056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_alat_kantor.md",
+      "title": "Hari Ketika Kantor Menjadi Batu",
+      "path": "gemini/benda/270 Beton/beton_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.869056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_alat_medis.md",
+      "title": "Fondasi Kesehatan Retak Di Mana Mana",
+      "path": "gemini/benda/270 Beton/beton_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.870061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_alat_olahraga.md",
+      "title": "Ketika Semen Bertemu Otot",
+      "path": "gemini/benda/270 Beton/beton_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.871060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_alat_pel.md",
+      "title": "Lantai Yang Merasa Terlalu Dalam",
+      "path": "gemini/benda/270 Beton/beton_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.872752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_alat_pembuka_botol.md",
+      "title": "Bongkahan Keras Kepala dan Kehausan Abadi",
+      "path": "gemini/benda/270 Beton/beton_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.872752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_alat_pembuka_kaleng.md",
+      "title": "Monolit Kaleng Persik Abadi",
+      "path": "gemini/benda/270 Beton/beton_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.873754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_alat_peraga.md",
+      "title": "Pelajaran Paling Berat di Dunia",
+      "path": "gemini/benda/270 Beton/beton_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.873754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_alat_rumah_tangga.md",
+      "title": "Konspirasi Kokoh Fondasi Kediaman Butterworth",
+      "path": "gemini/benda/270 Beton/beton_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.875893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_alat_sekolah.md",
+      "title": "Sekolah Paling Solid Sedunia",
+      "path": "gemini/benda/270 Beton/beton_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.877041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_aliran_minimalis.md",
+      "title": "Manifesto Abu-Abu Tanpa Hiasan Sedikit Pun",
+      "path": "gemini/benda/270 Beton/beton_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.877041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_anak_magang.md",
+      "title": "Monolit Lembab Milik Anak Magang",
+      "path": "gemini/benda/270 Beton/beton_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.878280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_angin_sepoi-sepoi.md",
+      "title": "Monumen Megah Untuk Kesalahpahaman Kolosal",
+      "path": "gemini/benda/270 Beton/beton_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.879387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_angka_keberuntungan.md",
+      "title": "Paradoks Semen Semesta",
+      "path": "gemini/benda/270 Beton/beton_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.910892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_animatronik.md",
+      "title": "Monolit Monoton Monumen Megah",
+      "path": "gemini/benda/270 Beton/beton_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.910892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_antrian_panjang.md",
+      "title": "Mengantri Demi Sentuhan Keras",
+      "path": "gemini/benda/270 Beton/beton_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.911897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_api_unggun.md",
+      "title": "Soliditas yang Mencair",
+      "path": "gemini/benda/270 Beton/beton_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.915961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_apokalips_zombie.md",
+      "title": "Beton Terbaik di Akhir Zaman",
+      "path": "gemini/benda/270 Beton/beton_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.915961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_aromaterapi.md",
+      "title": "Fondasi Wangi Pembangunan Jiwa",
+      "path": "gemini/benda/270 Beton/beton_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.916962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_asinan_acar.md",
+      "title": "Perkara Keras di Warung Acar",
+      "path": "gemini/benda/270 Beton/beton_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.916962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_aspirin.md",
+      "title": "Sakit Kepala Tingkat Trotoar",
+      "path": "gemini/benda/270 Beton/beton_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.917964+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_atap_genteng.md",
+      "title": "Fondasi Goyah Atap Merah",
+      "path": "gemini/benda/270 Beton/beton_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.917964+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_baca_pidato.md",
+      "title": "Sambutan Yang Mengeras",
+      "path": "gemini/benda/270 Beton/beton_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.919375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bahasa_hewan.md",
+      "title": "Struktur Kaku Komunikasi Fauna",
+      "path": "gemini/benda/270 Beton/beton_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.919375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bahasa_non-verbal.md",
+      "title": "Ekspresi Dingin Sang Dinding",
+      "path": "gemini/benda/270 Beton/beton_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.920284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_baju_selam.md",
+      "title": "Manual Penyelaman Material Padat",
+      "path": "gemini/benda/270 Beton/beton_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.920791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_balai_kota.md",
+      "title": "Struktur Padat Pemikiran Runtuh",
+      "path": "gemini/benda/270 Beton/beton_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.920791+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_balapan_karung.md",
+      "title": "Ambisi Keras Kepala dan Lompatan Guni",
+      "path": "gemini/benda/270 Beton/beton_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.920791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_balon_udara_mainan.md",
+      "title": "Gravitasi Itu Opsi",
+      "path": "gemini/benda/270 Beton/beton_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.922266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_banana_split.md",
+      "title": "Buah Pikiran Struktur Rapuh",
+      "path": "gemini/benda/270 Beton/beton_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.922266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_bangku_sekolah.md",
+      "title": "Sebuah Institusi Pendidikan Berkekuatan Gravitasi Ekstra",
+      "path": "gemini/benda/270 Beton/beton_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.923268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_bantal_leher.md",
+      "title": "Manual Pemadatan Kenyamanan Perkotaan",
+      "path": "gemini/benda/270 Beton/beton_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.923268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_barang_KW_imitasi.md",
+      "title": "Konstruksi Aspirasi Tiruan",
+      "path": "gemini/benda/270 Beton/beton_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.923268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_barang_dari_kayu.md",
+      "title": "Operasi Materialitas Fundamental",
+      "path": "gemini/benda/270 Beton/beton_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.924545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_barang_sekali_pakai.md",
+      "title": "Konstruksi Impulsif Fondasi Fana",
+      "path": "gemini/benda/270 Beton/beton_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.924545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_baterai.md",
+      "title": "Energi Padat nan Kelabu",
+      "path": "gemini/benda/270 Beton/beton_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.925548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_batu_karang.md",
+      "title": "Proyek Batu Karang Beton Yang Sebenarnya Tidak Perlu",
+      "path": "gemini/benda/270 Beton/beton_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.925548+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_batu_permata.md",
+      "title": "Proyek Prestisius Pemikat Perkutut",
+      "path": "gemini/benda/270 Beton/beton_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.926855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_batu_sungai.md",
+      "title": "Konspirasi Material Konstruksi Kelas Bawah",
+      "path": "gemini/benda/270 Beton/beton_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.926855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_bayam.md",
+      "title": "Trottoar Trotoar Amat Sensitif",
+      "path": "gemini/benda/270 Beton/beton_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.926855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_belajar_sistem_flashcard.md",
+      "title": "Manual Memori Material Keras",
+      "path": "gemini/benda/270 Beton/beton_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.927857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bengkel_servis_perbaikan.md",
+      "title": "Reparasi Semen Paling Solid Sedunia",
+      "path": "gemini/benda/270 Beton/beton_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.927857+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_benih.md",
+      "title": "Regulasi Perkecambahan Perkotaan",
+      "path": "gemini/benda/270 Beton/beton_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.929174+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_berburu.md",
+      "title": "Seni Mengejar Bongkahan Kelabu",
+      "path": "gemini/benda/270 Beton/beton_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.929174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bilangan_tak_berhingga.md",
+      "title": "Monolit AbuAbu dan Perhitungan SiaSia",
+      "path": "gemini/benda/270 Beton/beton_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.930291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bis_kota.md",
+      "title": "Perhentian Berikutnya Adalah Pondasi Peradaban",
+      "path": "gemini/benda/270 Beton/beton_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.930291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_blender_dapur.md",
+      "title": "Perkerasan Halus di Pagi Hari",
+      "path": "gemini/benda/270 Beton/beton_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.931293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bola_kristal.md",
+      "title": "Proyeksi Masa Depan Berbahan Semen",
+      "path": "gemini/benda/270 Beton/beton_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.931293+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_bor_tanah.md",
+      "title": "Manual Pengeboran Bagi Jiwa yang Gundah",
+      "path": "gemini/benda/270 Beton/beton_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.932077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_botol_susu_bayi.md",
+      "title": "Struktur Fondasi Goyah Akibat Cairan Pertumbuhan",
+      "path": "gemini/benda/270 Beton/beton_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.932077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_brownies_coklat.md",
+      "title": "Konspirasi Adonan Keras Kepala",
+      "path": "gemini/benda/270 Beton/beton_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.932077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_buah_apukat.md",
+      "title": "Proyek Trotoar Alpukat Permanen",
+      "path": "gemini/benda/270 Beton/beton_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.933177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bubur_(konteks__makanan).md",
+      "title": "Revolusi Sarapan Pagi di Departemen Pekerjaan Umum",
+      "path": "gemini/benda/270 Beton/beton_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.933845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_buku_bergambar.md",
+      "title": "Balada Batu Bergambar",
+      "path": "gemini/benda/270 Beton/beton_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.934704+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_buku_pelajaran_bahasa_inggris.md",
+      "title": "Struktur Kalimat yang Goyah",
+      "path": "gemini/benda/270 Beton/beton_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.934704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_buku_teka-teki_silang.md",
+      "title": "Teka Teki Pengeras Jembatan",
+      "path": "gemini/benda/270 Beton/beton_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.934704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bumper_cars.md",
+      "title": "Arena Goyang Goyang Guncang Guncang",
+      "path": "gemini/benda/270 Beton/beton_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.936183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bunga_bangkai.md",
+      "title": "Proyek Perkotaan Beraroma Kematian",
+      "path": "gemini/benda/270 Beton/beton_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.936183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_bunga_matahari.md",
+      "title": "Perkara Flora Di Trotoar Kota",
+      "path": "gemini/benda/270 Beton/beton_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.937183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_bungkus_dari_daun_pisang.md",
+      "title": "Konstruksi Aroma Tropis",
+      "path": "gemini/benda/270 Beton/beton_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.937183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_burung_dodo.md",
+      "title": "Burung Terakhir Di Lautan Abu Abu",
+      "path": "gemini/benda/270 Beton/beton_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.938193+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_cacing_tanah.md",
+      "title": "Perkerasan Jalan Menuju Pencerahan Cacing",
+      "path": "gemini/benda/270 Beton/beton_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.938193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_cahaya_bulan.md",
+      "title": "Struktur Bulan Sabit di Atas Semen Basah",
+      "path": "gemini/benda/270 Beton/beton_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.938193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_cara_baru_pengawetan_makanan.md",
+      "title": "Hidangan Keras Kepala Untuk Masa Depan",
+      "path": "gemini/benda/270 Beton/beton_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.939197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_cat_air.md",
+      "title": "Monumen Lembab Nan Jaya",
+      "path": "gemini/benda/270 Beton/beton_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.939893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_cawan_mangkok.md",
+      "title": "Cobaan Berat Benda Keras dan Pecah Belah",
+      "path": "gemini/benda/270 Beton/beton_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.939893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_celengan.md",
+      "title": "Monolit Penyimpan Koin",
+      "path": "gemini/benda/270 Beton/beton_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.939893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_cengkeh.md",
+      "title": "Aroma Anomalitis Agregat",
+      "path": "gemini/benda/270 Beton/beton_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.940895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_centaur.md",
+      "title": "Tapak Kuda di Lautan Semen",
+      "path": "gemini/benda/270 Beton/beton_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.940895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_cerita_versi_revisionis.md",
+      "title": "Balada Batu Cair yang Keliru",
+      "path": "gemini/benda/270 Beton/beton_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.942131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_challenge_yg_viral.md",
+      "title": "Kontes Mengaduk Paling Monoton Sedunia",
+      "path": "gemini/benda/270 Beton/beton_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.942131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_cosplay.md",
+      "title": "Seminar Materialitas dan Manifestasi Kostum",
+      "path": "gemini/benda/270 Beton/beton_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.942131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_cryptozoology.md",
+      "title": "Perburuan Hewan Aneh di Hutan Beton",
+      "path": "gemini/benda/270 Beton/beton_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.943134+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_cumi-cumi.md",
+      "title": "Misteri Perekat Tentakel Porifera",
+      "path": "gemini/benda/270 Beton/beton_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.944508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Nutrisi Padat Pengguncang Peradaban",
+      "path": "gemini/benda/270 Beton/beton_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.944508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Fondasi Rasa yang Meragukan",
+      "path": "gemini/benda/270 Beton/beton_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.945515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_deja_vu.md",
+      "title": "Misteri Pengerasan Berulang di Atas Selokan",
+      "path": "gemini/benda/270 Beton/beton_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.945907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_di_atas_meja_makan.md",
+      "title": "Dekorasi Interior Permanen",
+      "path": "gemini/benda/270 Beton/beton_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.945907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_diet_keto.md",
+      "title": "Fondasi Perut yang Kokoh",
+      "path": "gemini/benda/270 Beton/beton_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.946920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_diet_paleo.md",
+      "title": "Manusia Gua Modern Memahat Perutnya",
+      "path": "gemini/benda/270 Beton/beton_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.946920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_dodecahedron.md",
+      "title": "Geometri Padat Menyerang Kota",
+      "path": "gemini/benda/270 Beton/beton_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.946920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_dramatic_entrance.md",
+      "title": "Pengecoran Yang Mengubah Segalanya",
+      "path": "gemini/benda/270 Beton/beton_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.947942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_dramatic_exit.md",
+      "title": "Manual Keluar Panggung Via Adonan Semen",
+      "path": "gemini/benda/270 Beton/beton_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.947942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_efek_placebo.md",
+      "title": "Bangunan yang Membuat Bahagia Tanpa Alasan Jelas",
+      "path": "gemini/benda/270 Beton/beton_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.948977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_ekspresi_wajah.md",
+      "title": "Monumen Muka Masam Massal",
+      "path": "gemini/benda/270 Beton/beton_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.948977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_emas_sepuhan.md",
+      "title": "Monumen Ambisius Berkilau AbuAbu",
+      "path": "gemini/benda/270 Beton/beton_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.950004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_emoji_dan_atau_emoticon.md",
+      "title": "Proyek Pembangunan Ekspresif Yang Tidak Disengaja",
+      "path": "gemini/benda/270 Beton/beton_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.950004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_ending_alternatif.md",
+      "title": "Bangunan Ini Membutuhkan Epilog Tambahan",
+      "path": "gemini/benda/270 Beton/beton_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.950004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_es_campur.md",
+      "title": "Benda Padat Dingin Manis Membingungkan",
+      "path": "gemini/benda/270 Beton/beton_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.951030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_flash_disk.md",
+      "title": "Benda Keras Penyimpan Data Lembut",
+      "path": "gemini/benda/270 Beton/beton_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.952065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_font_pairing.md",
+      "title": "Fondasi Fontasi Fortifikasi",
+      "path": "gemini/benda/270 Beton/beton_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.952065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_food_court.md",
+      "title": "Episentrum Estetika Agregat",
+      "path": "gemini/benda/270 Beton/beton_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.952065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_foto_orang_penting_di_dinding.md",
+      "title": "Bingkai Miring Fondasi Kokoh",
+      "path": "gemini/benda/270 Beton/beton_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.953097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_fotokopi.md",
+      "title": "Manifesto Mesin Pengganda Monolit",
+      "path": "gemini/benda/270 Beton/beton_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.953097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_gado-gado.md",
+      "title": "Beton Rasa Kacang Mengubah Segalanya",
+      "path": "gemini/benda/270 Beton/beton_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.954125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_game_RPG.md",
+      "title": "Riwayat Singkat Kerajaan Agregat Halus",
+      "path": "gemini/benda/270 Beton/beton_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.954125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_game_bajakan.md",
+      "title": "Beton Berbisik Kode Rusak",
+      "path": "gemini/benda/270 Beton/beton_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.955153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_game_open_world.md",
+      "title": "Monolit Monoton Monokrom",
+      "path": "gemini/benda/270 Beton/beton_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.955153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_ganggang.md",
+      "title": "Geger Hijau di Aspal Kelabu",
+      "path": "gemini/benda/270 Beton/beton_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.956180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_gantungan_baju.md",
+      "title": "Manifesto Garmen Bersemen",
+      "path": "gemini/benda/270 Beton/beton_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.956180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_garansi.md",
+      "title": "Fondasi Fundamental Kebahagiaan Permanen",
+      "path": "gemini/benda/270 Beton/beton_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.957213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_gayung_air.md",
+      "title": "Konstruksi Jiwa Yang Agak Lembab",
+      "path": "gemini/benda/270 Beton/beton_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.957213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_gergaji.md",
+      "title": "Balada Beton Berbisik Gergaji Rewel",
+      "path": "gemini/benda/270 Beton/beton_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.957213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_gorong-gorong_kota.md",
+      "title": "Odissei Saluran Pembuangan",
+      "path": "gemini/benda/270 Beton/beton_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.958241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_grafika_komputer.md",
+      "title": "Pikselisasi Jiwa Semen",
+      "path": "gemini/benda/270 Beton/beton_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.958241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_gramafon.md",
+      "title": "Revolusi Musikal Semen Basah",
+      "path": "gemini/benda/270 Beton/beton_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.959267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_green_energy.md",
+      "title": "Balada Semen Surya Swadaya",
+      "path": "gemini/benda/270 Beton/beton_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.959267+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_gula_pasir.md",
+      "title": "Struktur Manis di Kota Kelabu",
+      "path": "gemini/benda/270 Beton/beton_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.960423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_gulai_kambing.md",
+      "title": "Konstruksi Rasa Di Atas Pondasi Perut",
+      "path": "gemini/benda/270 Beton/beton_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.960921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_gurita.md",
+      "title": "Konstruksi Cephalopoda Krusial",
+      "path": "gemini/benda/270 Beton/beton_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.960921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_hadiah_promo.md",
+      "title": "Fondasi Keberuntungan yang Sedikit Berlebihan",
+      "path": "gemini/benda/270 Beton/beton_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.961923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_handuk_mandi.md",
+      "title": "Dilema Tekstil di Metropolis Kaku",
+      "path": "gemini/benda/270 Beton/beton_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.961923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_happily_ever_after.md",
+      "title": "Fondasi Kebahagiaan Tingkat Industri",
+      "path": "gemini/benda/270 Beton/beton_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.962805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_hiasan_dinding.md",
+      "title": "Seni Berat di Lorong Buntu",
+      "path": "gemini/benda/270 Beton/beton_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.962805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_hidroponik.md",
+      "title": "Beton Basah Berdaun Selada",
+      "path": "gemini/benda/270 Beton/beton_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.963806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_higienitas.md",
+      "title": "Konspirasi Mikroskopis di Trotoar Nomor Tujuh",
+      "path": "gemini/benda/270 Beton/beton_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.963806+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "beton_hitungan_1+1=2.md",
+      "title": "Manual Pemeliharaan Trotoar yang Terlalu Jujur",
+      "path": "gemini/benda/270 Beton/beton_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.963806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_hompimpa.md",
+      "title": "Perkara Serius Memilih Posisi Tangan",
+      "path": "gemini/benda/270 Beton/beton_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.965098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_idle_game.md",
+      "title": "Manual Penghentian Progres Pasif",
+      "path": "gemini/benda/270 Beton/beton_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.965098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_igloo.md",
+      "title": "Proyek Arktik di Khatulistiwa",
+      "path": "gemini/benda/270 Beton/beton_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.966101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_ikan_bandeng.md",
+      "title": "Rahasia Bau Amis di Fondasi Gedung Perkantoran",
+      "path": "gemini/benda/270 Beton/beton_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.966537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_ikan_kepala.md",
+      "title": "Babad Keras Kepala dari Grembel",
+      "path": "gemini/benda/270 Beton/beton_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.966537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_ilalang_(alang-alang).md",
+      "title": "Perang Dingin di Taman Trotoar",
+      "path": "gemini/benda/270 Beton/beton_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.967540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_info_genetik_DNA.md",
+      "title": "Cor Beton Berperasaan",
+      "path": "gemini/benda/270 Beton/beton_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.967540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_interpretive_dance.md",
+      "title": "Ritme Retak di Lantai Dansa Semen",
+      "path": "gemini/benda/270 Beton/beton_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.967540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_irigasi.md",
+      "title": "Saluran Air Rasa Singkong",
+      "path": "gemini/benda/270 Beton/beton_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.968817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jadwal_mendadak.md",
+      "title": "Solidifikasi Spontanitas Struktural Skala Suburbia",
+      "path": "gemini/benda/270 Beton/beton_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.968817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jagung.md",
+      "title": "Epos Pencampuran Agregat Emas",
+      "path": "gemini/benda/270 Beton/beton_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.969820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jaket.md",
+      "title": "Jaket Beton Barnaby Bikin Heboh",
+      "path": "gemini/benda/270 Beton/beton_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.970209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jaket_hujan.md",
+      "title": "Peraturan Beton Berbalut Karet",
+      "path": "gemini/benda/270 Beton/beton_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.970209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_jam_pasir.md",
+      "title": "Butiran Waktu Mengeras Selamanya",
+      "path": "gemini/benda/270 Beton/beton_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.971211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_jam_saku.md",
+      "title": "Waktu Adalah Semen Terbaik",
+      "path": "gemini/benda/270 Beton/beton_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.971211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jamur.md",
+      "title": "Cetakan Abu Abu Berbintik Aneh",
+      "path": "gemini/benda/270 Beton/beton_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.972005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_jaring_nelayan.md",
+      "title": "Departemen Kekakuan Fleksibel",
+      "path": "gemini/benda/270 Beton/beton_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.972005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jebakan_perangkap.md",
+      "title": "Soliditas Solusi Terakhir",
+      "path": "gemini/benda/270 Beton/beton_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.973007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_jembatan_gantung.md",
+      "title": "Pilar Perasaan di Atas Sungai Keraguan",
+      "path": "gemini/benda/270 Beton/beton_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.973007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jepit_rambut.md",
+      "title": "Bencana Mikroskopis di Lantai Empat Puluh Dua",
+      "path": "gemini/benda/270 Beton/beton_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.973007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jepitan_baju.md",
+      "title": "Algoritma Agregat Aneka Warna",
+      "path": "gemini/benda/270 Beton/beton_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.974316+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_jimat_keberuntungan.md",
+      "title": "Proyek Ambisius Pengecoran Keberuntungan",
+      "path": "gemini/benda/270 Beton/beton_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.974316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_jump_scare.md",
+      "title": "Trotoar Trotoar Mengejutkan Bangsa",
+      "path": "gemini/benda/270 Beton/beton_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.975318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kaca_pembesar.md",
+      "title": "Beton Berbisik di Bawah Lensa",
+      "path": "gemini/benda/270 Beton/beton_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.975753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kafein.md",
+      "title": "Fondasi Kenikmatan yang Meragukan",
+      "path": "gemini/benda/270 Beton/beton_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.975753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kaldu.md",
+      "title": "Sup Pengeras Peradaban",
+      "path": "gemini/benda/270 Beton/beton_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.976755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kalkun.md",
+      "title": "Proyek Pelataran Paling Ambisius di Komplek",
+      "path": "gemini/benda/270 Beton/beton_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.976755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kamera_film.md",
+      "title": "Proyek Sinematik Solidifikasi Spontan",
+      "path": "gemini/benda/270 Beton/beton_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.976755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kamera_pinhole.md",
+      "title": "Fenomena Optik di Ruang Pendingin Agregat",
+      "path": "gemini/benda/270 Beton/beton_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.978037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_kaos_sablon.md",
+      "title": "Benda Keras Berpesan Singkat",
+      "path": "gemini/benda/270 Beton/beton_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.978037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kapak_batu.md",
+      "title": "Struktur Solid Kehidupan Primitif Kontemporer",
+      "path": "gemini/benda/270 Beton/beton_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.979040+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kapsul_obat.md",
+      "title": "Fondasi Farmasi Fantastis",
+      "path": "gemini/benda/270 Beton/beton_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.979430+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_kapur.md",
+      "title": "Konstruksi Kosmik Kekhawatiran Konkret",
+      "path": "gemini/benda/270 Beton/beton_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.979430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kapur_barus_(camphor).md",
+      "title": "Balada Trotoar Beraroma Naphthalene",
+      "path": "gemini/benda/270 Beton/beton_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.980432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_karaoke.md",
+      "title": "Simfoni Retakan Dinding",
+      "path": "gemini/benda/270 Beton/beton_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.980432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_karat_logam.md",
+      "title": "Balada Beton dan Noda Jingga",
+      "path": "gemini/benda/270 Beton/beton_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.981304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_karet_gelang.md",
+      "title": "Bencana Elastis Di Halaman Belakang",
+      "path": "gemini/benda/270 Beton/beton_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.981829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kari_ayam.md",
+      "title": "Misteri Fondasi Berempah",
+      "path": "gemini/benda/270 Beton/beton_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.981829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kartu_remi.md",
+      "title": "Fondasi Empat Raja",
+      "path": "gemini/benda/270 Beton/beton_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.981829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kastil_kuno.md",
+      "title": "Benteng Bergemuruh dan Misteri Adukan Aneh",
+      "path": "gemini/benda/270 Beton/beton_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.983206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_kata-kata_motivasi.md",
+      "title": "Fondasi Optimisme Tingkat Tinggi",
+      "path": "gemini/benda/270 Beton/beton_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.983206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kayu_bakar.md",
+      "title": "Perihal Fondasi yang Terlalu Bersemangat",
+      "path": "gemini/benda/270 Beton/beton_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.984209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_keamanan_siber.md",
+      "title": "Campuran Semen Semesta Maya",
+      "path": "gemini/benda/270 Beton/beton_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.984209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kebun_buah.md",
+      "title": "Manifesto Tumbuh di Aspal",
+      "path": "gemini/benda/270 Beton/beton_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.985085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kecepatan_download.md",
+      "title": "Arsitektur Lamban Unduhan Instan",
+      "path": "gemini/benda/270 Beton/beton_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.985085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kelinci.md",
+      "title": "Konspirasi Kuping Panjang di Struktur Keras",
+      "path": "gemini/benda/270 Beton/beton_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.986087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kembang_api.md",
+      "title": "Perayaan Permanen Paving Blok",
+      "path": "gemini/benda/270 Beton/beton_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.986087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kenaikan_gaji.md",
+      "title": "Soliditas Finansial Melalui Agregat Halus",
+      "path": "gemini/benda/270 Beton/beton_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.986087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kepadatan_penduduk.md",
+      "title": "Kota Yang Lupa Caranya Renggang",
+      "path": "gemini/benda/270 Beton/beton_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.987384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kepunahan_dinosaurus.md",
+      "title": "Riwayat Kelabu Para Kadal Raksasa",
+      "path": "gemini/benda/270 Beton/beton_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.987384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_keramba_ikan.md",
+      "title": "Monumen Bawah Air Yang Kurang Beruntung",
+      "path": "gemini/benda/270 Beton/beton_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.987384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_keramik_antik.md",
+      "title": "Fondasi Berbisik dan Teka Teki Tegel Kuno",
+      "path": "gemini/benda/270 Beton/beton_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.988764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_keran_air.md",
+      "title": "Monumen Cair yang Tak Mengalir",
+      "path": "gemini/benda/270 Beton/beton_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.988764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kerang_mutiara.md",
+      "title": "Proyek Abu-abu Mutiara Pak Waluyo",
+      "path": "gemini/benda/270 Beton/beton_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.989767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kerja_part_time.md",
+      "title": "Manual Perawatan Semen Sensitif",
+      "path": "gemini/benda/270 Beton/beton_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.989767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kertas_kado.md",
+      "title": "Sebongkah Niat Baik Bertepi Tajam",
+      "path": "gemini/benda/270 Beton/beton_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.989767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kertas_karbon.md",
+      "title": "Struktur Bangunan Jiwa yang Rapuh",
+      "path": "gemini/benda/270 Beton/beton_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.991054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_keyboard_komputer.md",
+      "title": "Misteri Huruf Q yang Mengeras",
+      "path": "gemini/benda/270 Beton/beton_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.991054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kincir_angin.md",
+      "title": "Warisan Berat Walikota",
+      "path": "gemini/benda/270 Beton/beton_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.991054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_klub_debat.md",
+      "title": "Argumen Terkeras Sepanjang Masa",
+      "path": "gemini/benda/270 Beton/beton_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.992420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kolam_renang.md",
+      "title": "Petualangan Basah di Lautan Semen",
+      "path": "gemini/benda/270 Beton/beton_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.992420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kolong_tempat_tidur.md",
+      "title": "Dekrit Semen di Kolong Dipan",
+      "path": "gemini/benda/270 Beton/beton_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.993422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_komik_jepang_(manga).md",
+      "title": "Struktur Narasi Monolitik Kota Z",
+      "path": "gemini/benda/270 Beton/beton_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.993422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kompor.md",
+      "title": "Rumah Yang Memanggang Dirinya Sendiri",
+      "path": "gemini/benda/270 Beton/beton_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.994204+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_koper.md",
+      "title": "Beban Warisan Padat",
+      "path": "gemini/benda/270 Beton/beton_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.994204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_kota_obat.md",
+      "title": "Resep Mujarab Bangunan Sakit",
+      "path": "gemini/benda/270 Beton/beton_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.995206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kota_pintar_(smart_city).md",
+      "title": "Struktur Abu Abu Paling Cerdas",
+      "path": "gemini/benda/270 Beton/beton_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:37.995206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kotak_kardus.md",
+      "title": "Menaklukkan Koloni Semen Abu-abu",
+      "path": "gemini/benda/270 Beton/beton_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.995206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kristal_salju.md",
+      "title": "Fraktal Kelabu Pembekuan Pikiran",
+      "path": "gemini/benda/270 Beton/beton_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.996572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kuburan_kapal.md",
+      "title": "Manual Pembuatan Adukan Paling Merepotkan",
+      "path": "gemini/benda/270 Beton/beton_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.996572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kubus_rubik.md",
+      "title": "Fondasi Kubik Penuh Warna",
+      "path": "gemini/benda/270 Beton/beton_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.997574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_kuda_nil.md",
+      "title": "Monumen Basah Sang Birokrat",
+      "path": "gemini/benda/270 Beton/beton_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.997974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_kunci_inggris.md",
+      "title": "Pertarungan Sengit Melawan Material Keras Kepala",
+      "path": "gemini/benda/270 Beton/beton_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.998516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kupon_diskon.md",
+      "title": "Fondasi Hemat nan Absurd",
+      "path": "gemini/benda/270 Beton/beton_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.998516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kupu-kupu.md",
+      "title": "Riwayat Keras Kepala Sebuah Kepakan Sayap",
+      "path": "gemini/benda/270 Beton/beton_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.998516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kursi_beroda.md",
+      "title": "Liku Liku Lintasan Licin",
+      "path": "gemini/benda/270 Beton/beton_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.999518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_kursi_goyang.md",
+      "title": "Gravitasi Kursi dan Ilusi Kenyamanan",
+      "path": "gemini/benda/270 Beton/beton_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:37.999518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_label_harga.md",
+      "title": "Riwayat Moneter Materi Padat",
+      "path": "gemini/benda/270 Beton/beton_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.000843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_labirin.md",
+      "title": "Pusaran Abu Abu Tak Berujung",
+      "path": "gemini/benda/270 Beton/beton_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.000843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_lada_hitam.md",
+      "title": "Beton Berbisik Lada Menggigit",
+      "path": "gemini/benda/270 Beton/beton_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.001703+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_lagu_anak-anak.md",
+      "title": "Fondasi Nada Minor Kehidupan",
+      "path": "gemini/benda/270 Beton/beton_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.001703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_lagu_jadul.md",
+      "title": "Ode Beton untuk Nada Usang",
+      "path": "gemini/benda/270 Beton/beton_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.002705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_lagu_pengantar_tidur.md",
+      "title": "Simfoni Trotoar Gundah",
+      "path": "gemini/benda/270 Beton/beton_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.002705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_lampion.md",
+      "title": "Monumen Ambigu Berhias Cahaya Semu",
+      "path": "gemini/benda/270 Beton/beton_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.003547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_lampu_petromax.md",
+      "title": "Monumen Pencerahan Atau Sekadar Beban Pikiran",
+      "path": "gemini/benda/270 Beton/beton_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.003547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_lampu_sorot.md",
+      "title": "Kegemilangan Semen Berkilauan",
+      "path": "gemini/benda/270 Beton/beton_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.003547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_lampu_tidur.md",
+      "title": "Manual Iluminasi Agregat Malam",
+      "path": "gemini/benda/270 Beton/beton_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.004846+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_latihan_kebugaran.md",
+      "title": "Pusat Kebugaran Tekanan Tinggi",
+      "path": "gemini/benda/270 Beton/beton_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.004846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_layang-layang.md",
+      "title": "Angin dan Kekerasan Kepala Batu",
+      "path": "gemini/benda/270 Beton/beton_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.005871+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_lemak_nabati.md",
+      "title": "Fondasi Goyah Margarin Kota",
+      "path": "gemini/benda/270 Beton/beton_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.005871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_lemari_laci.md",
+      "title": "Seni Mengorganisir Benda Padat",
+      "path": "gemini/benda/270 Beton/beton_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.005871+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_lilin_ulang_tahun.md",
+      "title": "Fondasi Pesta Tak Terduga",
+      "path": "gemini/benda/270 Beton/beton_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.007167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_loket.md",
+      "title": "Departemen Ketukan Kepala di Tembok",
+      "path": "gemini/benda/270 Beton/beton_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.008177+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_mahluk_mitologi.md",
+      "title": "Manual Pemeliharaan Naga Perkotaan",
+      "path": "gemini/benda/270 Beton/beton_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.008177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_main_hujan.md",
+      "title": "Ketika Aspal Bercumbu dengan Awan Basah",
+      "path": "gemini/benda/270 Beton/beton_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.009187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_majalah_fesyen.md",
+      "title": "Tren Terberat Musim Ini",
+      "path": "gemini/benda/270 Beton/beton_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.009187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_makanan_beku.md",
+      "title": "Lasagna yang Terlalu Jujur",
+      "path": "gemini/benda/270 Beton/beton_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.010192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_makanan_impor.md",
+      "title": "Struktur Rasa Trotoar Ibu Kota",
+      "path": "gemini/benda/270 Beton/beton_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.010192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_makanan_mentah.md",
+      "title": "Revolusi Pencernaan Pak Broto",
+      "path": "gemini/benda/270 Beton/beton_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.010192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_manisan.md",
+      "title": "Monumen Manis yang Meragukan",
+      "path": "gemini/benda/270 Beton/beton_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.011213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_map_folder.md",
+      "title": "Balada Beton Beige dan Konspirasi Kertas",
+      "path": "gemini/benda/270 Beton/beton_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.011213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_masker_wajah.md",
+      "title": "Soliditas Kulit Wajah Revolusioner",
+      "path": "gemini/benda/270 Beton/beton_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.012216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_maskot_hewan.md",
+      "title": "Sang Kangguru Semen Melompat Tinggi Sekali",
+      "path": "gemini/benda/270 Beton/beton_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.012216+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_mata_kucing.md",
+      "title": "Reflektor Reflektif Sang Reflektor",
+      "path": "gemini/benda/270 Beton/beton_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.013218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_medali.md",
+      "title": "Kejuaraan Menatap Agregat Keabadian",
+      "path": "gemini/benda/270 Beton/beton_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.013218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_medusa.md",
+      "title": "Masalah Rambut dan Fondasi Tetangga",
+      "path": "gemini/benda/270 Beton/beton_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.014221+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_meja_bundar_ksatria.md",
+      "title": "Pertemuan Agung di Monumen Abu-Abu",
+      "path": "gemini/benda/270 Beton/beton_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.014221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_meme_lucu.md",
+      "title": "Manifesto Memetik Beton",
+      "path": "gemini/benda/270 Beton/beton_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.015225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_menanam_padi.md",
+      "title": "Manual Bercocok Tanam Permukaan Keras",
+      "path": "gemini/benda/270 Beton/beton_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.015225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_mengukus_(steaming).md",
+      "title": "Fondasi Rasa Yang Mengepul",
+      "path": "gemini/benda/270 Beton/beton_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.016228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_mentega.md",
+      "title": "Fondasi Pagi yang Agak Licin",
+      "path": "gemini/benda/270 Beton/beton_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.016228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_mercusuar.md",
+      "title": "Monumen Abu Abu Penjaga Pantai",
+      "path": "gemini/benda/270 Beton/beton_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.017231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_meriam.md",
+      "title": "Proyek Ambisius Pemahat Semen",
+      "path": "gemini/benda/270 Beton/beton_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.017231+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_mesin_diesel.md",
+      "title": "Fondasi Kebahagiaan yang Bergetar",
+      "path": "gemini/benda/270 Beton/beton_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.018234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_mesin_tik.md",
+      "title": "Keras Kepala Batu Ketik",
+      "path": "gemini/benda/270 Beton/beton_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.018234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_mesin_uap.md",
+      "title": "Fondasi Beruap nan Meragukan",
+      "path": "gemini/benda/270 Beton/beton_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.019238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_meteor_jatuh.md",
+      "title": "Insiden Semen Semesta yang Sedikit Lengket",
+      "path": "gemini/benda/270 Beton/beton_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.019238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_metode_modern_pesugihan_instan.md",
+      "title": "Cor Cuan Cepat",
+      "path": "gemini/benda/270 Beton/beton_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.020242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_mikrotransaksi.md",
+      "title": "Monolit Mikro dan Mimpi Semen",
+      "path": "gemini/benda/270 Beton/beton_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.020242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_minotaur.md",
+      "title": "Lorong Liku Kualitas Rendah",
+      "path": "gemini/benda/270 Beton/beton_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.021254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_minuman_kaleng.md",
+      "title": "Revolusi Basah di Sektor Perkerasan Jalan",
+      "path": "gemini/benda/270 Beton/beton_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.021254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_minyak_goreng.md",
+      "title": "Rekayasa Pelumas Perkerasan Kota",
+      "path": "gemini/benda/270 Beton/beton_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.021254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_mixer_kue.md",
+      "title": "Revolusi Adonan Abu Abu",
+      "path": "gemini/benda/270 Beton/beton_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.022267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_monumen.md",
+      "title": "Balada Bongkahan Abu-Abu Tanpa Alasan",
+      "path": "gemini/benda/270 Beton/beton_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.022267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_museum.md",
+      "title": "Monumen Monoton Maksimal",
+      "path": "gemini/benda/270 Beton/beton_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.023318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Makhluk Keras Kepala di Bawah Aspal",
+      "path": "gemini/benda/270 Beton/beton_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.023318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_nail_art.md",
+      "title": "Kuku Seberat Pondasi",
+      "path": "gemini/benda/270 Beton/beton_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.024336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_nonton_maraton_(binge_watching).md",
+      "title": "Monolit Maraton Malam Mencekam",
+      "path": "gemini/benda/270 Beton/beton_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.024857+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_oli_mesin.md",
+      "title": "Operasi Pengerasan Trotoar Yang Agak Licin",
+      "path": "gemini/benda/270 Beton/beton_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.025305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_oven_(utk_makanan).md",
+      "title": "Konspirasi Termal Roti Gosong",
+      "path": "gemini/benda/270 Beton/beton_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.025305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pabrik.md",
+      "title": "Agregat Agitasi Agung",
+      "path": "gemini/benda/270 Beton/beton_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.026271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_panci_presto.md",
+      "title": "Kegagalan Konkret Panci Bertekanan Tinggi",
+      "path": "gemini/benda/270 Beton/beton_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.027090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_panel_kontrol.md",
+      "title": "Stabilitas Struktural Nomor Tujuh",
+      "path": "gemini/benda/270 Beton/beton_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.027090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_papan_tulis.md",
+      "title": "Kurikulum Semen Segar",
+      "path": "gemini/benda/270 Beton/beton_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.028094+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_paradoks.md",
+      "title": "Struktur Yang Meragukan Dirinya Sendiri",
+      "path": "gemini/benda/270 Beton/beton_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.028094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_partikel_subatomik.md",
+      "title": "Fondasi Yang Berdendang Aneh",
+      "path": "gemini/benda/270 Beton/beton_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.029175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pasar_malam.md",
+      "title": "Fondasi Kebahagiaan yang Meragukan",
+      "path": "gemini/benda/270 Beton/beton_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.029175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pasar_ternak.md",
+      "title": "Kronik Kepadatan Agregat di Pasar Kliwon",
+      "path": "gemini/benda/270 Beton/beton_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.029175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pasir_hisap.md",
+      "title": "Nasib Konstruktif yang Agak Cair",
+      "path": "gemini/benda/270 Beton/beton_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.030274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Lomba Adu Keras Kepala",
+      "path": "gemini/benda/270 Beton/beton_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.030987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_payung.md",
+      "title": "Manual Keselamatan Trotoar Edisi Revisi",
+      "path": "gemini/benda/270 Beton/beton_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.030987+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "beton_pejabat_penting.md",
+      "title": "Pejabat Penting dan Kepadatan Perasaan",
+      "path": "gemini/benda/270 Beton/beton_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.031989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pelapisan_krom.md",
+      "title": "Manifesto Mengkilap di Kelurahan Pasir Tenang",
+      "path": "gemini/benda/270 Beton/beton_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.032338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pelet_makanan_ternak.md",
+      "title": "Manual Mutu Mineral Ayam",
+      "path": "gemini/benda/270 Beton/beton_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.033070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Penggemburan Permukaan Keras",
+      "path": "gemini/benda/270 Beton/beton_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.033070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_pemotong_kuku.md",
+      "title": "Benda Tumpul Penghancur Peradaban",
+      "path": "gemini/benda/270 Beton/beton_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.034183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_penanda_buku.md",
+      "title": "Monumen Miniatur Pembatas Halaman",
+      "path": "gemini/benda/270 Beton/beton_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.034183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_penghapus_karet.md",
+      "title": "Operasi Pemutihan Struktur Abu-abu",
+      "path": "gemini/benda/270 Beton/beton_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.035193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_penghapus_papan_tulis.md",
+      "title": "Administrasi Agregat Halus",
+      "path": "gemini/benda/270 Beton/beton_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.035193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_penjilidan.md",
+      "title": "Struktur Narasi Fondasi Peradaban",
+      "path": "gemini/benda/270 Beton/beton_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.036431+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_penumbuh_rambut.md",
+      "title": "Perkara Keras Kepala dan Akar Rambut Bandel",
+      "path": "gemini/benda/270 Beton/beton_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.036431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_penyeberangan_jalan.md",
+      "title": "Trotoar Menuju Entah Berantah",
+      "path": "gemini/benda/270 Beton/beton_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.037447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pepaya.md",
+      "title": "Perihal Kekerasan Buah dan Kelembutan Semen",
+      "path": "gemini/benda/270 Beton/beton_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.037447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_percetakan.md",
+      "title": "Dokumen Permanen Departemen Percetakan Prasasti",
+      "path": "gemini/benda/270 Beton/beton_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.038529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pergerakan_saham.md",
+      "title": "Retakan Pembawa Rezeki",
+      "path": "gemini/benda/270 Beton/beton_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.038529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_perhiasan_imitasi.md",
+      "title": "Struktur Fundamental yang Berkilauan Aneh",
+      "path": "gemini/benda/270 Beton/beton_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.039533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_permainan_bekel.md",
+      "title": "Kejuaraan Lima Biji Neraka",
+      "path": "gemini/benda/270 Beton/beton_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.039533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_permainan_roguelike.md",
+      "title": "Beton Berulang Ulang Banget",
+      "path": "gemini/benda/270 Beton/beton_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.040594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_permainan_tebak_kata.md",
+      "title": "Adu Kekerasan Kosakata di Medan Semen",
+      "path": "gemini/benda/270 Beton/beton_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.041150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_persediaan.md",
+      "title": "Kepastian Struktural Menghadapi Laktosa Langit",
+      "path": "gemini/benda/270 Beton/beton_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.042304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_piala_kemenangan.md",
+      "title": "Trofi Beton Paling Bergengsi Sedunia",
+      "path": "gemini/benda/270 Beton/beton_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.042304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Balada Ungu di Metropolis Monokrom",
+      "path": "gemini/benda/270 Beton/beton_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.043307+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "beton_pintu_keluar.md",
+      "title": "Pedoman Evakuasi Via Material Padat",
+      "path": "gemini/benda/270 Beton/beton_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.043307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pipa_pvc.md",
+      "title": "Manifesto Perpipaan yang Meragukan",
+      "path": "gemini/benda/270 Beton/beton_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.044528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_pipa_rokok.md",
+      "title": "Polemik Abu Abu Sang Bongkahan",
+      "path": "gemini/benda/270 Beton/beton_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.044528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_piramid.md",
+      "title": "Monumen Kolosal Kekeliruan Konstruksi",
+      "path": "gemini/benda/270 Beton/beton_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.045540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_plat_nomer_kendaraan.md",
+      "title": "Lempengan Keras Kepala dan Angka-Angka yang Berkelana",
+      "path": "gemini/benda/270 Beton/beton_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.045540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_plot_twist.md",
+      "title": "Monolit Yang Menyusut",
+      "path": "gemini/benda/270 Beton/beton_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.046554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pohon_sakura.md",
+      "title": "Mekar Permanen di Trotoar Kelabu",
+      "path": "gemini/benda/270 Beton/beton_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.046554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pojok_terpencil_kota.md",
+      "title": "Ode Untuk Aspal Yang Merana",
+      "path": "gemini/benda/270 Beton/beton_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.046554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_pompa_vakum.md",
+      "title": "Monumen Penyedotan Kemalasan Struktural",
+      "path": "gemini/benda/270 Beton/beton_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.047578+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_popcorn.md",
+      "title": "Fondasi Renyah di Hari Selasa",
+      "path": "gemini/benda/270 Beton/beton_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.047578+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_powerbank.md",
+      "title": "Episentrum Getar Tak Terduga",
+      "path": "gemini/benda/270 Beton/beton_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.048864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_printer_dot_matrix.md",
+      "title": "Bangunan Yang Mendengarkan Printernya",
+      "path": "gemini/benda/270 Beton/beton_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.048864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_proyektor_presentasi.md",
+      "title": "Balada Pengeringan Semen Kota Puddleton",
+      "path": "gemini/benda/270 Beton/beton_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.049866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_pusat_oleh-oleh_khas.md",
+      "title": "Kenang Kenangan Keras Kepala",
+      "path": "gemini/benda/270 Beton/beton_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.050445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_raja_midas.md",
+      "title": "Kerasukan Semen Segitiga Emas",
+      "path": "gemini/benda/270 Beton/beton_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.050445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_rak_buku.md",
+      "title": "Catatan Kaki Tentang Soliditas yang Dipertanyakan",
+      "path": "gemini/benda/270 Beton/beton_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.051447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_ramalan_bintang.md",
+      "title": "Tarikan Gravitasi Semen Instan",
+      "path": "gemini/benda/270 Beton/beton_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.051447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_rautan_pensil.md",
+      "title": "Prosedur Meruncingkan Kebijakan Perkotaan",
+      "path": "gemini/benda/270 Beton/beton_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.051447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Gargoyle Abu Abu Dapat Bonus Lebaran",
+      "path": "gemini/benda/270 Beton/beton_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.052778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_rice_cooker.md",
+      "title": "Proyek Aspal Rasa Puding",
+      "path": "gemini/benda/270 Beton/beton_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.052778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_roda_keberuntungan.md",
+      "title": "Peruntungan Padat di Aspal Nasib",
+      "path": "gemini/benda/270 Beton/beton_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.053781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_roller_coaster.md",
+      "title": "Monumen Kecepatan Semen Cor",
+      "path": "gemini/benda/270 Beton/beton_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.054791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_rolling_pin_kayu.md",
+      "title": "Permukaan Halus Adalah Konsep Relatif",
+      "path": "gemini/benda/270 Beton/beton_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.055796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_ruang_guru.md",
+      "title": "Monumen Kopi Pagi",
+      "path": "gemini/benda/270 Beton/beton_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.055796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_ruang_istirahat.md",
+      "title": "Proyek Monumental Minus Akal Sehat",
+      "path": "gemini/benda/270 Beton/beton_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.055796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_rumah_kaca.md",
+      "title": "Balada Hamster dan Cetakan Jeli",
+      "path": "gemini/benda/270 Beton/beton_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.056815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_rumput.md",
+      "title": "Balada Sehelai Vegetasi Melawan Perkerasan Kota",
+      "path": "gemini/benda/270 Beton/beton_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.057821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_sabuk_pengaman.md",
+      "title": "Prosedur Tetap Pengerasan Hati Nurani",
+      "path": "gemini/benda/270 Beton/beton_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.057821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_sabun_cuci_tangan.md",
+      "title": "Higienitas Struktural Yang Meragukan",
+      "path": "gemini/benda/270 Beton/beton_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.057821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_saham.md",
+      "title": "Riwayat Singkat Beton Spekulatif",
+      "path": "gemini/benda/270 Beton/beton_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.059185+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_saluran_got.md",
+      "title": "Misteri Kerajaan Bawah Tanah Perkotaan",
+      "path": "gemini/benda/270 Beton/beton_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.059185+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_saos_tomat.md",
+      "title": "Cairan Merah Padat Meresahkan",
+      "path": "gemini/benda/270 Beton/beton_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.060187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_saripati.md",
+      "title": "Esensi Padat Sebuah Pondasi",
+      "path": "gemini/benda/270 Beton/beton_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.060187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_scrabble.md",
+      "title": "Pertandingan Kata Di Atas Batu",
+      "path": "gemini/benda/270 Beton/beton_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.060187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_script_otomatis.md",
+      "title": "Ketika Semen Menjadi Seni",
+      "path": "gemini/benda/270 Beton/beton_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.061521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Paving Paradise Dengan Tiket Terusan",
+      "path": "gemini/benda/270 Beton/beton_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.061521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_sekolah_hewan_peliharaan.md",
+      "title": "Pondasi Kokoh Perilaku Peliharaan",
+      "path": "gemini/benda/270 Beton/beton_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.062523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_semir_sepatu.md",
+      "title": "Keputusan Mengkilap di Departemen Hal Remeh",
+      "path": "gemini/benda/270 Beton/beton_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.063085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_semprotan_serangga.md",
+      "title": "Peristiwa Pembekuan Petunia yang Meresahkan",
+      "path": "gemini/benda/270 Beton/beton_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.063085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_serat_optik.md",
+      "title": "Konektivitas Konstruksi Kolosal",
+      "path": "gemini/benda/270 Beton/beton_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.064087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_serbuk_gergaji.md",
+      "title": "Opera Sabut Kayu di Lautan Semen",
+      "path": "gemini/benda/270 Beton/beton_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.064087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_seruling.md",
+      "title": "Nada Keras Kepala Batu",
+      "path": "gemini/benda/270 Beton/beton_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.065126+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_servis_online_berbayar.md",
+      "title": "Fondasi Perlu Perhatian Daring",
+      "path": "gemini/benda/270 Beton/beton_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.065126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_shower_gel.md",
+      "title": "Keharuman Struktural yang Meresahkan",
+      "path": "gemini/benda/270 Beton/beton_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.066128+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_sinar_matahari.md",
+      "title": "Prosedur Standar Operasional Termal Perkerasan",
+      "path": "gemini/benda/270 Beton/beton_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.066128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_singgasana.md",
+      "title": "Monarki Abu Abu Di Pelataran Belakang",
+      "path": "gemini/benda/270 Beton/beton_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.066128+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_sisa_makanan.md",
+      "title": "Struktur Fondasi Jiwa Kuliner",
+      "path": "gemini/benda/270 Beton/beton_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.067464+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_sistem_gacha.md",
+      "title": "Nasib Campuran Adukan Perjudian Struktural",
+      "path": "gemini/benda/270 Beton/beton_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.067464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_sistem_operasi_komputer.md",
+      "title": "Algoritma Abu Abu Pejal",
+      "path": "gemini/benda/270 Beton/beton_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.068466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_sistem_penanggalan.md",
+      "title": "Riwayat Abu-abu Kehidupan dan Jadwalnya",
+      "path": "gemini/benda/270 Beton/beton_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.068970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_skuter.md",
+      "title": "Monumen Cair Beroda Dua",
+      "path": "gemini/benda/270 Beton/beton_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.068970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_slow_cooking.md",
+      "title": "Santapan Struktur Lambat",
+      "path": "gemini/benda/270 Beton/beton_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.069972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_sol_sepatu.md",
+      "title": "Alas Kaki Berjalan di Atas Perasaan",
+      "path": "gemini/benda/270 Beton/beton_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.069972+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_sop_ayam.md",
+      "title": "Manifesto Kaldu Dalam Kubus Kelabu",
+      "path": "gemini/benda/270 Beton/beton_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.069972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_sop_buntut.md",
+      "title": "Resep Rahasia Pengikat Hati Batu",
+      "path": "gemini/benda/270 Beton/beton_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.071328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_spesimen_yang_diawetkan.md",
+      "title": "Konkresi Keabadian Kecoak Purba",
+      "path": "gemini/benda/270 Beton/beton_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.071328+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Proyek Pengerasan yang Melunakkan Semangat",
+      "path": "gemini/benda/270 Beton/beton_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.071328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Monumen Jepretan Terakhir",
+      "path": "gemini/benda/270 Beton/beton_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.073070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_stasiun_kereta_api.md",
+      "title": "Misteri Elastisitas Peron Tiga",
+      "path": "gemini/benda/270 Beton/beton_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.073070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_stempel.md",
+      "title": "Opera Kekokohan Struktural",
+      "path": "gemini/benda/270 Beton/beton_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.074072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_stiker_anak-anak.md",
+      "title": "Proyek Pelangi Retak Di Atas Aspal Kelabu",
+      "path": "gemini/benda/270 Beton/beton_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.074072+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_stiker_di_medsos.md",
+      "title": "Konspirasi Perekat Digital",
+      "path": "gemini/benda/270 Beton/beton_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.074909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_stop_kontak_listrik.md",
+      "title": "Perkara Colokan di Dinding Abu-Abu",
+      "path": "gemini/benda/270 Beton/beton_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.074909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_suara_pengumuman.md",
+      "title": "Simfoni Padat Tak Berujung",
+      "path": "gemini/benda/270 Beton/beton_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.075911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_sumur_tua.md",
+      "title": "Proyek Pemadatan Lubang Memori Kolektif",
+      "path": "gemini/benda/270 Beton/beton_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.075911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_superfood.md",
+      "title": "Menu Keras Kepala Revolusioner",
+      "path": "gemini/benda/270 Beton/beton_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.075911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_sushi_sashimi.md",
+      "title": "Santapan Paling Solid Sedunia",
+      "path": "gemini/benda/270 Beton/beton_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.077249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_taksi.md",
+      "title": "Konsekuensi Logis Aspal Cair",
+      "path": "gemini/benda/270 Beton/beton_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.077249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tali_jemuran.md",
+      "title": "Saga Serat Sintetis Nan Perkasa",
+      "path": "gemini/benda/270 Beton/beton_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.078252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tali_rafia.md",
+      "title": "Konspirasi Tingkat Rendah di Departemen Tali",
+      "path": "gemini/benda/270 Beton/beton_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.078659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tali_tambang.md",
+      "title": "Simpul Semen Abadi",
+      "path": "gemini/benda/270 Beton/beton_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.078659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_taman_bermain.md",
+      "title": "Monumen Kegembiraan Yang Tak Kunjung Berputar",
+      "path": "gemini/benda/270 Beton/beton_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.079552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_taman_kota.md",
+      "title": "Flora Keras Kepala Ibu Pertiwi",
+      "path": "gemini/benda/270 Beton/beton_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.079552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_taman_safari.md",
+      "title": "Safari Semen Saratoga",
+      "path": "gemini/benda/270 Beton/beton_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.080554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tanda_seru.md",
+      "title": "Bangunan Dengan Penekanan Berlebihan",
+      "path": "gemini/benda/270 Beton/beton_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.080554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tanda_tanya.md",
+      "title": "Masalah Besar Berbentuk Lekukan",
+      "path": "gemini/benda/270 Beton/beton_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.081636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tanduk_rusa.md",
+      "title": "Masalah Pertumbuhan Struktural Tak Terduga",
+      "path": "gemini/benda/270 Beton/beton_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.081636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tanggal_merah_di_kalender.md",
+      "title": "Fondasi Merah Kebahagiaan Nasional",
+      "path": "gemini/benda/270 Beton/beton_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.081636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_taplak_meja.md",
+      "title": "Perkara Abu-abu dan Renda-renda Rumit",
+      "path": "gemini/benda/270 Beton/beton_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.083026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_teknik_sampling.md",
+      "title": "Manifesto Agregat Halus",
+      "path": "gemini/benda/270 Beton/beton_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.083026+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton_telenan_(alas_memotong).md",
+      "title": "Pertarungan Sengit di Dapur Kosong",
+      "path": "gemini/benda/270 Beton/beton_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:38.084028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_telepon_umum_jadul.md",
+      "title": "Pesan dari Massa Padat",
+      "path": "gemini/benda/270 Beton/beton_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.084555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_teleskop.md",
+      "title": "Kegagalan Observasi yang Meresahkan Trotoar",
+      "path": "gemini/benda/270 Beton/beton_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.084555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_tenaga_surya.md",
+      "title": "Proyeksi Cahaya Perkerasan Abadi",
+      "path": "gemini/benda/270 Beton/beton_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.084555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tepung_terigu.md",
+      "title": "Fondasi Kuliner yang Terlalu Kokoh",
+      "path": "gemini/benda/270 Beton/beton_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.085639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_termometer.md",
+      "title": "Termometer Pembaca Jiwa Semen",
+      "path": "gemini/benda/270 Beton/beton_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.086452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_termos.md",
+      "title": "Prosedur Tetap Ketahanan Wadah Suhu",
+      "path": "gemini/benda/270 Beton/beton_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.086914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_terowongan.md",
+      "title": "Perkara Lubang Abu-abu Raksasa",
+      "path": "gemini/benda/270 Beton/beton_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.086914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_terumbu_karang.md",
+      "title": "Struktur Lautan Alternatif",
+      "path": "gemini/benda/270 Beton/beton_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.087916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tikar_anyaman.md",
+      "title": "Fondasi Fleksibel Filosofis",
+      "path": "gemini/benda/270 Beton/beton_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.088448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tiket_konser.md",
+      "title": "Konser Solidifikasi Nada Paling Getir",
+      "path": "gemini/benda/270 Beton/beton_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.088448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_timbangan_badan.md",
+      "title": "Pondasi Berat Badan Ideal",
+      "path": "gemini/benda/270 Beton/beton_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.088448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tirai_jendela.md",
+      "title": "Insiden Dinding Keras Kepala",
+      "path": "gemini/benda/270 Beton/beton_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.089643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tisu_toilet.md",
+      "title": "Beton Lembut Hati Kertas",
+      "path": "gemini/benda/270 Beton/beton_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.089643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_topi_fedora.md",
+      "title": "Nasib Sebuah Topi di Lautan Semen Keras Kepala",
+      "path": "gemini/benda/270 Beton/beton_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.090758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_travel_murah.md",
+      "title": "Perjalanan Padat Merayap Menuju Entah Mana",
+      "path": "gemini/benda/270 Beton/beton_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.091580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_tupai.md",
+      "title": "Operasi Trotoar Pecah Belah",
+      "path": "gemini/benda/270 Beton/beton_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.091580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_tutup_botol.md",
+      "title": "Perjuangan Keras Penyelamat Tutup Merah Muda",
+      "path": "gemini/benda/270 Beton/beton_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.092603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_uang_mainan.md",
+      "title": "Konkretisasi Ilusi Finansial",
+      "path": "gemini/benda/270 Beton/beton_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.092603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_ubin_lantai.md",
+      "title": "Manifesto Material Konstruksi Minor",
+      "path": "gemini/benda/270 Beton/beton_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.093606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_ukuran_spasi.md",
+      "title": "Fondasi Elastis Gempur Jaya",
+      "path": "gemini/benda/270 Beton/beton_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.093606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton_ulat_bulu.md",
+      "title": "Manifesto Serat Optik Berbulu",
+      "path": "gemini/benda/270 Beton/beton_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.093606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_video_VHS.md",
+      "title": "Manual Pembetonan Analog",
+      "path": "gemini/benda/270 Beton/beton_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.094748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_visual_novel.md",
+      "title": "Kisah Cinta Keras Kepala Di Aspal Digital",
+      "path": "gemini/benda/270 Beton/beton_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.094748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_voucher_belanja.md",
+      "title": "Festival Fondasi Finansial",
+      "path": "gemini/benda/270 Beton/beton_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.095750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_wahana_rumah_hantu.md",
+      "title": "Beton Berhantu Tak Sengaja",
+      "path": "gemini/benda/270 Beton/beton_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.096378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_wajan_penggorengan.md",
+      "title": "Logam Bertemu Mineral Di Dapur Neraka",
+      "path": "gemini/benda/270 Beton/beton_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.096378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_waterpark.md",
+      "title": "Keajaiban Kering Kolam Kebahagiaan",
+      "path": "gemini/benda/270 Beton/beton_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.097380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton_writer_s_block.md",
+      "title": "Inspirasi Keras Kepala Dari Trotoar",
+      "path": "gemini/benda/270 Beton/beton_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.097380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton_zat_besi.md",
+      "title": "Fondasi yang Sedikit Anemia",
+      "path": "gemini/benda/270 Beton/beton_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:38.098162+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 397,
+  "readingTimeMinutes": 2054,
+  "totalFileCount": 397,
+  "totalReadingTimeMinutes": 2054,
+  "lastUpdated": "2025-05-09T03:36:14.619053+00:00"
+}

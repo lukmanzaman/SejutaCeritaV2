@@ -1,0 +1,2889 @@
+{
+  "name": "347 Bangku Sekolah",
+  "path": "gemini/benda/347 Bangku Sekolah",
+  "files": [
+    {
+      "name": "bangku_sekolah_CSS_di_html.md",
+      "title": "Kode Etik Furnitur Sekolah Menengah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.662984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_DLC_(Downloadable_Content).md",
+      "title": "Akademi Perkakas Duduk Digital",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.662984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_GPU_terbaru.md",
+      "title": "Evolusi Furnitur Akademis Bermesin Gahar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.664693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_Highlighter_warna-warni.md",
+      "title": "Monumen Derita Kayu dan Spektrum Anomali Optik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.664693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_Mesin_Babbage.md",
+      "title": "Logaritma Laci Legendaris",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.664693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_TV_hitam_putih.md",
+      "title": "Kursi Edukasi Spektrum Terbatas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.665976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_abakus_sempoa.md",
+      "title": "Algoritma Kayu Kuno Penjaga Keseimbangan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.665976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_acara_17_agustusan.md",
+      "title": "Drama Bangku Tujuh Belas Koma Lima Agustus",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.667005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_acara_sains_populer_di_tv.md",
+      "title": "Anomali Akustik Baris Ketiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.667402+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_acara_tv_jadul.md",
+      "title": "Kursi Kenangan Frekuensi Rendah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.667402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_agenda_kerja.md",
+      "title": "Meja Kerja Mengatur Semesta",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.667402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_air_kelapa.md",
+      "title": "Fenomena Furnitur Kelas Sebelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.668405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_air_putih.md",
+      "title": "Kursi Belajar Merindukan Cairan Bening",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.668405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_alat_medis.md",
+      "title": "Protokol Kebersihan Kursi Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.669634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_alat_pel.md",
+      "title": "Misteri Pelicin Lantai dan Artefak Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.669634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_alat_pembuka_botol.md",
+      "title": "Legenda Logam Pembuka di Kursi Ketiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.670904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_alat_peraga.md",
+      "title": "Meja Yang Mengingat Lebih Baik Dari Siswanya",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.670904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_alat_sekolah.md",
+      "title": "Kronik Penghapus Realitas Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.671929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_aliran_minimalis.md",
+      "title": "Kursi Kosong Menggugat Eksistensi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.671929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_anak_magang.md",
+      "title": "Odisi Kursi Tua Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.672929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_angin_sepoi-sepoi.md",
+      "title": "Fenomena Termodinamika Kursi Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.673745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_angka_sial.md",
+      "title": "Perihal Unit Duduk Kayu dan Numerologi Pendidikan yang Meragukan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.673745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_antrian_panjang.md",
+      "title": "Protokol Duduk Wajib Tahunan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.674850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_api_unggun.md",
+      "title": "Riwayat Terakhir Sebuah Tempat Duduk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.674850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_apokalips_zombie.md",
+      "title": "Prosedur Evakuasi Standar Untuk Jenis Keributan Spesifik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.675875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_aromaterapi.md",
+      "title": "Proyeksi Astral Aroma Lavender di Ruang Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.675875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_asap_tebal.md",
+      "title": "Objek Pendidikan Berasap Tanpa Sebab",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.676890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_asinan_acar.md",
+      "title": "Materi Duduk Aneh di Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.676890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_atap_genteng.md",
+      "title": "Kursi Kesayangan di Ketinggian yang Mencurigakan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.678214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_baca_pidato.md",
+      "title": "Podium Papan Tulis Punya Rahasia",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.678214+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_bahasa_buatan.md",
+      "title": "Kursi Ketujuh dan Komplikasi Tata Bahasa Sintetis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.679376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bahasa_hewan.md",
+      "title": "Kursi Kayu Penyadap Kehidupan Serangga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.679376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bahasa_non-verbal.md",
+      "title": "Pergulatan Batin Sebuah Perabot Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.680380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_baju_selam.md",
+      "title": "Dekret Akuatik Meja Belajar Baris Ketiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.680380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_baking_soda.md",
+      "title": "Akademi Dan Soda Kue Pembuat Onar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.681415+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_balapan_karung.md",
+      "title": "Drama Goni di Lorong Edukasi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.682064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_balon_udara_mainan.md",
+      "title": "Fenomena Levitasi Miniatur di Ruang Kelas Tiga Belas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.682753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bandara.md",
+      "title": "Terminal Tempat Bangku Tersesat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.682753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_bantal_leher.md",
+      "title": "Anatomi Ketidaknyamanan di Kursi Edukasi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.683755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_barang_KW_imitasi.md",
+      "title": "Anomali Dudukan Pendidikan Kelas Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.683755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_barang_dari_kayu.md",
+      "title": "Kayu Keramat Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.683755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_barang_sekali_pakai.md",
+      "title": "Kursi Kayu Pelipur Lara Sementara",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.685057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_baterai.md",
+      "title": "Energi Tersembunyi Kursi Kayu Lapuk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.685057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_batu_karang.md",
+      "title": "Tragedi Akademik Di Tepi Karang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.686177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_batu_sungai.md",
+      "title": "Peristiwa Apung Kursi Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.687008+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_bayam.md",
+      "title": "Insiden Kursi Ketujuh dan Sayur Hijau",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.687008+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_belajar_sistem_flashcard.md",
+      "title": "Perangkat Memori Portabel Pendidikan Fundamental",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.688010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_benih.md",
+      "title": "Pertumbuhan Ganjil di Kelas Paling Belakang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.688010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_beton.md",
+      "title": "Misteri Pergeseran Sedikit Banget Tapi Bikin Pusing",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.688896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bilangan_tak_berhingga.md",
+      "title": "Meja Nomor Tujuh Belas Bagian B",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.688896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bintang_laut.md",
+      "title": "Kursi Lembap Akademi Antah Berantah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.688896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bis_kota.md",
+      "title": "Bangku Determinasi Rute Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.690181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_blender_dapur.md",
+      "title": "Perangkat Keras Edukasi Berputar Cepat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.690696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_bola_kristal.md",
+      "title": "Meja Tujuh Belas Meramal Masa Depan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.690696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bonsai.md",
+      "title": "Manifesto Miniatur Sebuah Bangku Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.691698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bor_tanah.md",
+      "title": "Kursi Pengetahuan Bergetar Hebat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.691698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_botol_susu_bayi.md",
+      "title": "Misteri Susu Formula di Jalur Pendidikan Formal",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.692553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_branding_produk.md",
+      "title": "Duduk Saja Jangan Banyak Tanya",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.692553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_buah_apukat.md",
+      "title": "Misteri Metabolik Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.692553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_buket_bunga.md",
+      "title": "Balada Bangku Berbunga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.694012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_buku_mewarnai.md",
+      "title": "Misteri Pewarna Luntur di Meja Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.694012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kursi Ketidaknyamanan Kronis dan Kamus Campur Sari",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.695612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_buku_tahunan.md",
+      "title": "Balada Meja Belajar dan Katalog Kenangan Tahunan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.695612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_buku_teka-teki_silang.md",
+      "title": "Misteri Huruf Huruf Tersembunyi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.696621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_buku_tulis.md",
+      "title": "Insiden Alat Tulis Kelas Tiga Belas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.697081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_bumper_cars.md",
+      "title": "Kursi Elektrik Edukatif",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.697081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bunga_bangkai.md",
+      "title": "Aroma Akademis Meja Belajar Tujuh Belas B",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.698083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_bunga_matahari.md",
+      "title": "Misteri Flora Meja Belajar Ketiga Belas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.698083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_bungkus_dari_daun_pisang.md",
+      "title": "Kursi Kayu Aroma Dendam Kesumat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.698083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_cacing_tanah.md",
+      "title": "Manifesto Annelida Di Atas Kayu Jati",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.699433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_cahaya_bulan.md",
+      "title": "Kursi Kayu dan Konspirasi Sinar Rembulan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.699433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_capybara.md",
+      "title": "Misteri Pengerat Penenang Pikiran",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.700435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_cara_baru_pengawetan_makanan.md",
+      "title": "Eksperimen Abadi di Kelas Kimia Tak Terduga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.700435+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_caviar.md",
+      "title": "Santapan Surealis di Kolong Meja Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.701491+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_celengan.md",
+      "title": "Kursi Keramat Penyedot Koin",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.701491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_cengkeh.md",
+      "title": "Misteri Aroma Ganjil di Barisan Belakang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.701491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_centaur.md",
+      "title": "Masalah Ergonomis Empat Kaki",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.702739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_challenge_yg_viral.md",
+      "title": "Fenomena Gravitasi Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.702739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_cosplay.md",
+      "title": "Kursi Keramat Seragam Aneh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.703993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_cryptozoology.md",
+      "title": "Manual Identifikasi Spesies Langka di Jam Istirahat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.703993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_cumi-cumi.md",
+      "title": "Perkara Furnitur Berlendir",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.703993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_dadu.md",
+      "title": "Geometri Nasib di Baris Ketiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.705390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_daerah_kutub.md",
+      "title": "Balada Pantat Beku dan Kurikulum Arktik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.705390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Riwayat Kalori Sebuah Perabot Duduk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.706392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Riwayat Rahasia Sebuah Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.706883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_daun_kering.md",
+      "title": "Kursi Keramat Penyedot Keterampilan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.706883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_debu.md",
+      "title": "Riwayat Singkat Partikel Tak Diundang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.707886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_deja_vu.md",
+      "title": "Kursi Kayu Pengingat Hari Kemarin Besok",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.707886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_dendeng.md",
+      "title": "Fenomena Fermentasi Furnitur",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.707886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_di_atas_meja_makan.md",
+      "title": "Bangku Itu Memilih Meja Kami",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.709337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_diet_keto.md",
+      "title": "Eksperimen Ketogenik Perabot Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.709337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_diet_paleo.md",
+      "title": "Evolusi Pinggul dan Peradaban Kentang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.709337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_dispenser.md",
+      "title": "Misteri Hidrasi dan Postur Optimal",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.710682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_dodecahedron.md",
+      "title": "Geometri Kursi Belakang Itu Aneh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.710682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_dramatic_entrance.md",
+      "title": "Kursi Kosong Penentu Nasib Dunia Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.711684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_dungeon_gelap.md",
+      "title": "Insiden Kursi Empat Bravo",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.711684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Warisan Ukiran Meja Belajar Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.712640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_efek_placebo.md",
+      "title": "Kursi Kebijaksanaan Atau Sekadar Kayu Lapuk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.712640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_ekspresi_wajah.md",
+      "title": "Ekspresi Kayu Ulin Kurang Ajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.713642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_emoji_dan_atau_emoticon.md",
+      "title": "Ekspresi Datar Perabot Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.713642+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_ending_alternatif.md",
+      "title": "Kursi Keramat Pembawa Silang Pendapat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.715010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_es_campur.md",
+      "title": "Kursi Terakhir dan Misteri Sirup Berwarna Ganjil",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.716046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_flash_disk.md",
+      "title": "Kebijaksanaan Terukir di Permukaan Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.716046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_font_pairing.md",
+      "title": "Insiden Estetika Mebel Sekolah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.717313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_foto_orang_penting_di_dinding.md",
+      "title": "Operasi Sudut Miring dan Misteri Empat Kaki Goyang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.717923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_fotokopi.md",
+      "title": "Manifesto Mesin Salin Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.717923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_gado-gado.md",
+      "title": "Meja Ilmu Pengetahuan Rasa Kacang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.717923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_game_RPG.md",
+      "title": "Ekspedisi Meja Belajar Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.719059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_game_bajakan.md",
+      "title": "Enigma Ukiran Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.719844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_game_open_world.md",
+      "title": "Manual Bertahan Hidup di SMA Harapan Jaya Versi Beta",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.719844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_ganggang.md",
+      "title": "Bangku Berlumut Menuju Pencerahan Atau Kebingungan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.720845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_gantungan_baju.md",
+      "title": "Fenomena Mobilitas Hanger Non-Euklidian",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.720845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_garansi.md",
+      "title": "Artefak Pendidikan Berjaminan Aneh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.721744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_gaya_dramatis.md",
+      "title": "Balada Tragis Mebel Kayu Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.721744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_gayung_air.md",
+      "title": "Prosedur Operasional Standar Kursi Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.721744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_genangan.md",
+      "title": "Entitas Lembap Pendidikan Dasar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.723062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_gergaji.md",
+      "title": "Ergonomi Ekstrem Kelas Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.723587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_gorong-gorong_kota.md",
+      "title": "Meja Itu Memiliki Kecenderungan Hidraulik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.723587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_grafika_komputer.md",
+      "title": "Singgasana Kayu dan Spektrum Digital Jiwa",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.724588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_gramafon.md",
+      "title": "Fenomena Akustik Furnitur Edukatif",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.724588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_green_energy.md",
+      "title": "Meja Nomor Tujuh dan Krisis Energi Nasional",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.725432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_gulai_kambing.md",
+      "title": "Balada Bumbu Bangku Bersejarah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.725432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_gurita.md",
+      "title": "Insiden Moluska di Meja Belajar Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.726434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_hadiah_promo.md",
+      "title": "Kursi Kosong Berhadiah Kejutan Kosmik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.726434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_halloween.md",
+      "title": "Fenomena Furnitur Fundamental Festival Hantu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.726434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_happily_ever_after.md",
+      "title": "Monumen Kayu Jati Penentu Nasib Abadi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.727768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_hiasan_dinding.md",
+      "title": "Kursi Kesialan Geografis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.727768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_higienitas.md",
+      "title": "Kursi Keramat dan Perang Kuman Tak Terlihat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.727768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_hitungan_1+1=2.md",
+      "title": "Kalkulus Kayu Kusam",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.729180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_hompimpa.md",
+      "title": "Hierarki Tiga Jari dan Singgasana Triplek",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.729180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_idle_game.md",
+      "title": "Manual Operasional Perabotan Pendidikan Statis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.730181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_ikan_bandeng.md",
+      "title": "Cobaan Berat Barnaby dan Bandengnya",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.730181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_ikan_kepala.md",
+      "title": "Kursi Panas dan Misteri Kepala Ikan Pak Kumis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.730181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_ikan_sidat.md",
+      "title": "Akademi Meja dan Belut Misterius",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.731468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_ilalang_(alang-alang).md",
+      "title": "Misteri Ilalang Berbisik di Bangku Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.731468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_info_genetik_DNA.md",
+      "title": "Duduk Menurut Garis Keturunan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.732471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_interpretive_dance.md",
+      "title": "Elegi Empat Kaki Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.732471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Teori Relativitas Laci Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.732471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_irigasi.md",
+      "title": "Hortikultura Akademik Skala Industri",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.733954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jadwal_mendadak.md",
+      "title": "Manuver Mendadak Meja Belajar Magnifik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.733954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jagung.md",
+      "title": "Kisah Kursi Kayu dan Konspirasi Kernel",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.734898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_jahe.md",
+      "title": "Fenomena Gesekan Rimpang di Ruang Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.734898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jaket.md",
+      "title": "Perang Dingin Kursi Lipat dan Resleting Macet",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.735900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jaket_hujan.md",
+      "title": "Fenomena Termodinamika Kursi Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.735900+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_jam_pasir.md",
+      "title": "Kursi Laknat Dan Pengukur Debu Ajaib",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.735900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jam_saku.md",
+      "title": "Resonansi Fatal Bangku Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.737262+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bangku_sekolah_jamu_tradisional.md",
+      "title": "Riwayat Ganjil Bilik Belajar Berkayu Jati",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.737262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_jamur.md",
+      "title": "Meja Belajar Berjamur Aneh Sekali",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.738264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_jamur_truffle.md",
+      "title": "Fenomena Fungi di Furnitur Fana",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.738739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_jaring_nelayan.md",
+      "title": "Lubang Cacing Beraroma Terasi di Kelas Delapan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.738739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jaringan_server.md",
+      "title": "Infrastruktur Pendidikan Fundamental",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.739741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jebakan_perangkap.md",
+      "title": "Insiden Bangku Berengsel dan Regulasi Kontraproduktif",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.739741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_jembatan_gantung.md",
+      "title": "Balada Bangku Keramat dan Jembatan Aerodinamis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.740741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jepit_rambut.md",
+      "title": "Kursi Keramat Kelas Tiga Ceplok",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.740741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_jimat_keberuntungan.md",
+      "title": "Kursi Keramat dan Kerikil Ajaib Barnaby",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.741819+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kaca_pembesar.md",
+      "title": "Operasi Pembesaran Partikel Debu Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.741819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kafein.md",
+      "title": "Kursi Kayu Pencipta Kegelisahan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.742901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_kain_lap.md",
+      "title": "Fenomena Higienis Kursi Ketiga dari Jendela",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.742901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kain_sutra.md",
+      "title": "Misteri Sutra di Deretan Kayu Kusam",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.743903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kaktus.md",
+      "title": "Anomali Ergonomis Baris Belakang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.743903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kaldu.md",
+      "title": "Meja Ini Rasanya Seperti Sup Nenek",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.744786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kalender_meja.md",
+      "title": "Manual Bertahan di Garis Waktu Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.744786+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kalkun.md",
+      "title": "Protokol Perunggasan Edukatif",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.744786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kamera_film.md",
+      "title": "Proyeksi Perabot Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.745823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kamera_pinhole.md",
+      "title": "Proyeksi Memori Kayu Lapis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.745823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kamera_polaroid.md",
+      "title": "Kursi Keramat dan Lensa Kemungkinan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.747123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kaos_sablon.md",
+      "title": "Balada Bangku Bernoda dan Baju Bertuah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.747123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kapak_batu.md",
+      "title": "Misteri Goresan Prasejarah di Kursi Ketujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.748126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kapsul_obat.md",
+      "title": "Kursi Keramat dan Pil Pelangi Pengetahuan Semu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.748713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kapur.md",
+      "title": "Kasus Aneh Bin Ajaib Goresan Kapur di Meja Belakang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.748713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kapur_barus_(camphor).md",
+      "title": "Aroma Naftalena di Koridor Penalaran",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.749768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_karaoke.md",
+      "title": "Elegi Akustik Meja Belajar Tujuh Bravo",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.749768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_karat_logam.md",
+      "title": "Ode untuk Oksida di Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.750782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_karet_gelang.md",
+      "title": "Balada Bangku dan Benda Kenyal",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.750782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_karnaval.md",
+      "title": "Misteri Migrasi Perabot Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.750782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kartu_koleksi.md",
+      "title": "Epik Perebutan Singgasana Kayu Lapis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.751806+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bangku_sekolah_kartu_kredit.md",
+      "title": "Riwayat Gesekan Plastik di Papan Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.752518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kartu_remi.md",
+      "title": "Misteri Geometris Empat Sudut Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.752518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_karung_goni.md",
+      "title": "Kudeta Kursi Kayu Jumat Kliwon",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.753519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kastil_kuno.md",
+      "title": "Meja Kayu Pembawa Petaka Kastil Angker",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.753519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_kata-kata_motivasi.md",
+      "title": "Kursi Kebijaksanaan Kelas Sebelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.753519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kayu_bakar.md",
+      "title": "Regulasi Furnitur dan Dilema Pembakaran",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.754830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_keamanan_siber.md",
+      "title": "Infrastruktur Vital Meja Belajar Kayu Jati",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.754830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kebun_buah.md",
+      "title": "Kursi Penanam Keinginan Buah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.755769+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kecap_manis.md",
+      "title": "Logika Lengket di Ruang Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.756398+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_kedelai.md",
+      "title": "Legum Pembawa Hikmah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.756398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kelinci.md",
+      "title": "Dilema Leporida di Lajur Ketujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.757401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kembang_api.md",
+      "title": "Perkara Furnitur Akademis dan Ledakan Malam Hari",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.757401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kemenyan.md",
+      "title": "Misteri Aroma Meja Belajar Budi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.757401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kenaikan_gaji.md",
+      "title": "Proklamasi Furnitur Pedagogis Nasional",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.758795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kenaikan_pangkat.md",
+      "title": "Bangku Kayu Kunci Sukses Birokrasi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.758795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kepadatan_penduduk.md",
+      "title": "Kursi Panas Edukasi Vertikal",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.759798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_kepunahan_dinosaurus.md",
+      "title": "Meja Usang Penyebab Kiamat Kadal Raksasa",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.760232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_keramba_ikan.md",
+      "title": "Konspirasi Kayu Lapis dan Sisik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.760232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_keramik_antik.md",
+      "title": "Warisan Keras Kepala di Ruang Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.761234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_keran_air.md",
+      "title": "Perihal Hidrolika Perabot Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.761234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kerang_mutiara.md",
+      "title": "Misteri Mutiara Di Bawah Meja Ketujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.761234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kerja_part_time.md",
+      "title": "Balada Meja Belajar dan Mesin Penggoreng Kentang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.762726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kertas_kado.md",
+      "title": "Fenomena Kado Ungu di Kelas Delapan C",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.763930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kincir_angin.md",
+      "title": "Kursi Berbisik dan Baling Baling Takdir",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.763930+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kloning_makhluk.md",
+      "title": "Protokol Penggandaan Posisi Pantat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.770074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_klub_debat.md",
+      "title": "Perang Kursi Kayu Nusa Persada",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.777208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kolam_hias.md",
+      "title": "Bangku Berdesir di Tepian Kolam Konyol",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.778433+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_komik_jepang_(manga).md",
+      "title": "Balada Bangku Tujuh Beta dan Misteri Goresan Manga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.779485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_kompor.md",
+      "title": "Fenomena Termodinamika Perabot Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.789515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_koper.md",
+      "title": "Anomali Aerodinamis Perabot Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.790535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kota_obat.md",
+      "title": "Riwayat Farmasi Sebuah Dudukan Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.790535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kota_pintar_(smart_city).md",
+      "title": "Kursi Ini Membenciku Secara Algoritmik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.790535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_kotak_kardus.md",
+      "title": "Kursi Kosong Berbisik Kardus",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.792551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kotak_pensil.md",
+      "title": "Misteri Gravitasi Meja Belajar Keempat Dari Kiri",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.792551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kristal_salju.md",
+      "title": "Fenomena Dingin Kursi Ilmu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.793553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kuburan_kapal.md",
+      "title": "Perihal Meja Belajar dan Lambung Kapal yang Berkarat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.793553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kubus_rubik.md",
+      "title": "Enigma Empat Persegi di Baris Ketiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.795976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kue_macaron.md",
+      "title": "Legenda Manis di Kayu Lapuk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.795976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kue_mochi.md",
+      "title": "Densitas Dudukan Tak Lazim",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.796978+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_kunci_inggris.md",
+      "title": "Problematika Peralatan Duduk Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.796978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kupon_diskon.md",
+      "title": "Kayu Tua Kupon Aneh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.799465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kupu-kupu.md",
+      "title": "Kursi Tujuh Beta Dan Entomologi Terapan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.799465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_kursi_beroda.md",
+      "title": "Riwayat Absurd Meja Belajar dan Kursi Dorong Otoritas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.800467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_labirin.md",
+      "title": "Kursi Keramat Pencari Lorong",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.800467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_lada_hitam.md",
+      "title": "Kursi Ketiga dari Kanan dan Konspirasi Merica",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.802001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_lagu_anak-anak.md",
+      "title": "Konser Dadakan Perabotan Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.802001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_lagu_jadul.md",
+      "title": "Melodi Minor Kursi Derit Keempat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.803043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_lampion.md",
+      "title": "Cahaya Bimbingan Konseling Kayu Jati",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.803043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_lampu_petromax.md",
+      "title": "Operasi Pemurnian Cahaya di Lorong Buntu Administrasi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.804697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_lampu_tidur.md",
+      "title": "Balada Bangku Empuk dan Domba Elektrik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.804697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_latihan_kebugaran.md",
+      "title": "Ode Untuk Otot dan Serat Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.805708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_layang-layang.md",
+      "title": "Gravitasi Hanyalah Opini di Meja Belajar Tertentu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.805708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_layout_dark_mode.md",
+      "title": "Kronik Kelam Kursi Kelas Kosong",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.807070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_lemari_laci.md",
+      "title": "Kursi Ketiga Baris Kedua Dan Misteri Kompartemen Kaus Kaki",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.807070+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_lilin_ulang_tahun.md",
+      "title": "Manifesto Bangku Tujuh Bravo",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.807070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_loket.md",
+      "title": "Riwayat Kursi Keberuntungan Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.808166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_lumpur.md",
+      "title": "Misteri Lumpur Motivasi yang Merepotkan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.809345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_mahkota.md",
+      "title": "Legitimasi Kayu Lapis Empat Kaki",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.809345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_mahluk_mitologi.md",
+      "title": "Pergulatan Ontologis Sebuah Perabot Edukasi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.810188+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_main_hujan.md",
+      "title": "Kursi Kayu Menanti Gerimis Aneh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.810188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_majalah_fesyen.md",
+      "title": "Pergulatan Estetika di Kelas Empat Beta",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.811417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_makanan_impor.md",
+      "title": "Misteri Meja Kayu dan Fermentasi Feta Finlandia",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.811417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_makanan_manis.md",
+      "title": "Kursi Keras Gula Kapas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.811417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_makanan_mentah.md",
+      "title": "Insiden Lobak di Meja Nomor Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.813003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_manisan.md",
+      "title": "Meja Belajar Empat Puluh Dua Bravo",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.813003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_map_folder.md",
+      "title": "Legenda Kursi Ketiga Baris Kedua",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.820621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_marmer.md",
+      "title": "Kursi Permanen Pendidikan Abadi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.821705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_masker_wajah.md",
+      "title": "Reaksi Kayu Terhadap Dermatologi Pendidikan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.822502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_maskot_hewan.md",
+      "title": "Prosedur Standar Operasional Bekantan Hilang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.823176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_mata_kucing.md",
+      "title": "Perihal Optik Furnitur di Ruang Kelas Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.823982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_medali.md",
+      "title": "Riwayat Empat Kaki dan Sekeping Logam Ganjil",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.823982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_medusa.md",
+      "title": "Legenda Kursi Ketujuh dan Gadis Berkepala Rimbun",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.824984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_meja_bundar_ksatria.md",
+      "title": "Dekrit Bangku Belakang Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.826204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_meme_lucu.md",
+      "title": "Artefak Ukiran Digital di Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.826982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_menanam_padi.md",
+      "title": "Proyek Lumbung Pribadi Skala Desimeter",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.828001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_mengukus_(steaming).md",
+      "title": "Prosedur Uap Bangku Yang Disempurnakan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.829061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_mentega.md",
+      "title": "Balada Kursi Kayu dan Lemak Susu Sapi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.829061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_mercusuar.md",
+      "title": "Posisi Duduk Optimal di Menara Suar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.830207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_meriam.md",
+      "title": "Perang Dingin Ukiran Meja",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.830207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_mesin_diesel.md",
+      "title": "Warisan Bergetar Meja Belajar Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.831742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_mesin_jet.md",
+      "title": "Proyek Aerodinamika Kursi Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.832323+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_mesin_tik.md",
+      "title": "Prosedur Operasional Standar Getaran Mebel Sekolah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.832920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_mesin_uap.md",
+      "title": "Unit Tujuh Bravo dan Masalah Tekanan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.832920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_meteor_jatuh.md",
+      "title": "Prosedur Tetap Untuk Serpihan Langit di Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.833923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_metode_modern_pesugihan_instan.md",
+      "title": "Kursi Panas Menuju Kekayaan Semu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.833923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_minotaur.md",
+      "title": "Regulasi Furnitur dan Fauna Berkepala Banteng",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.834922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_minuman_kaleng.md",
+      "title": "Pemberontakan Karbonasi di Ruang Kelas Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.834922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_minyak_goreng.md",
+      "title": "Insiden Pelicin Kursi Akademik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.836118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_mixer_kue.md",
+      "title": "Peraturan Nomor Tujuh Belas Tentang Adonan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.836118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_monopoli.md",
+      "title": "Pertarungan Properti Di Atas Papan Tripleks",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.837120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_monumen.md",
+      "title": "Monumen Kenangan Bokong Pegal",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.837630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_museum.md",
+      "title": "Perburuan Artefak Lapis Keju",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.837630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_nail_art.md",
+      "title": "Perang Kuteks Klandestin Kelas Sepuluh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.838633+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_neanderthal.md",
+      "title": "Riwayat Prasejarah Perabotan Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.838633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_night_market.md",
+      "title": "Proyek Akhir Semester Tentang Entropi Gulali",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.838633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_nonton_maraton_(binge_watching).md",
+      "title": "Kursi Keramat Kelas Dua Belas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.839980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_oksigen.md",
+      "title": "Insiden Udara dan Perabot Duduk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.839980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_oli_mesin.md",
+      "title": "Pelumas Pendidikan yang Licin",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.839980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_oven_(utk_makanan).md",
+      "title": "Kursi Panas Beraroma Roti",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.840982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_pabrik.md",
+      "title": "Riwayat Getar Empat Kaki",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.840982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pameran_budaya.md",
+      "title": "Elegi Furnitur Edukasional di Festival Kebudayaan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.842316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_panci_presto.md",
+      "title": "Legenda Kayu Jati dan Logam Bertekanan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.842316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pandangan_alternatif.md",
+      "title": "Protokol Kesejajaran Kursi Sekolah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.843316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_panel_kontrol.md",
+      "title": "Perangkat Kursi Paling Belakang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.843316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_paradoks.md",
+      "title": "Bangku Itu Tahu Kapan Anda Akan Kehabisan Saus Sambal",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.844355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_partikel_subatomik.md",
+      "title": "Nasib Tak Terduga Bangku Tujuh Bravo",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.844355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pasar_malam.md",
+      "title": "Kursi Kayu dan Kincir Riang yang Mencurigakan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.844355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_patung_manusia_salju.md",
+      "title": "Salju Tropis dan Simfoni Kayu Lapuk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.845777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Derajat Kursi Terdepan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.845777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_payung.md",
+      "title": "Kursi Reyot dan Payung Optimis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.846974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pelapisan_krom.md",
+      "title": "Kilau Kursi Membawa Petaka",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.847758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pelet_makanan_ternak.md",
+      "title": "Elegi Empat Kaki dan Aroma Pakan Ayam",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.847758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pembajakan_(konteks_pertanian).md",
+      "title": "Legenda Ukiran Kayu Jati Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.848760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_penanda_buku.md",
+      "title": "Insiden Llama Berkacamata di Meja Belajar Nomor Tujuh Belas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.848760+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_penghapus_karet.md",
+      "title": "Kursi Keempat dan Penghapus Imajinatif",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.849782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_penghapus_papan_tulis.md",
+      "title": "Balada Bangku Bergetar dan Residu Kapur Purba",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.849782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_penimbunan_(hoarding_disorder).md",
+      "title": "Kursi Kosong Mengundang Masalah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.849782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_penjilidan.md",
+      "title": "Prosedur Pengikatan Mobiler Akademis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.850783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_penumbuh_rambut.md",
+      "title": "Reaksi Tak Terduga di Baris Ketiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.851533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_penyeberangan_jalan.md",
+      "title": "Perkara Zebra dan Furnitur Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.851533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_percetakan.md",
+      "title": "Risalah Tinta Muram dan Serbuk Gergaji Filosofis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.852535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_pergerakan_saham.md",
+      "title": "Kursi Kayu Mengguncang Bursa",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.852535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_permainan_bekel.md",
+      "title": "Kursi Keramat Dan Pantulan Biji Kosmik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.852535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_permainan_tebak_kata.md",
+      "title": "Protokol Ketujuh Belas dan Perang Huruf di Bangku Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.853869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_perpustakaan.md",
+      "title": "Fenomena Getar Perabot Kelas Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.853869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_persediaan.md",
+      "title": "Prosedur Standar Operasional Permukaan Datar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.854872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_piala_kemenangan.md",
+      "title": "Kursi Panas Menuju Takhta Tak Berguna",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.855261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_pintu_keluar.md",
+      "title": "Eksodus Akademik Malam Hari",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.855261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_pipa_pvc.md",
+      "title": "Skandal Kursi Kelas Empat Belas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.856262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pipa_rokok.md",
+      "title": "Kursi Keramat Kelas Fisika",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.856262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_piramid.md",
+      "title": "Geometri Ruang Tunggu Administrasi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.856262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_plot_twist.md",
+      "title": "Kursi Ketiga Baris Keempat Nasibmu Malang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.857559+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bangku_sekolah_pohon_sakura.md",
+      "title": "Artefak Pendidikan Atau Sekadar Tempat Duduk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.858573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pojok_terpencil_kota.md",
+      "title": "Rekonstruksi Ruang Duduk Urban Terlupakan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.858573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_pompa_vakum.md",
+      "title": "Fenomena Ganjil Kursi Empat Kaki",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.859465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_popcorn.md",
+      "title": "Operasi Jagung Meletup di Kelas Sejarah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.859465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_powerbank.md",
+      "title": "Perkara Elektrik Statis dan Perabot Edukasi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.860539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_prasasti.md",
+      "title": "Riwayat Singkat Kursi Pelajar Purba",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.860539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_printer_dot_matrix.md",
+      "title": "Simfoni Ketukan di Papan Tulis Nasib",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.861585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_proposal_bisnis.md",
+      "title": "Sebuah Bangku Bernilai Miliaran Rupiah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.861585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_prosotan.md",
+      "title": "Fenomena Furnitur Fundamental",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.862604+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bangku_sekolah_pulau_terpencil.md",
+      "title": "Mobilitas Edukatif Yang Sedikit Berlebihan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.862604+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "bangku_sekolah_pusat_oleh-oleh_khas.md",
+      "title": "Artefak Edukasi Di Lorong Cinderamata",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.863830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_raja_midas.md",
+      "title": "Emas Cair di Meja Nomor Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.863830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_ramalan_bintang.md",
+      "title": "Takdir Terpatri di Permukaan Melamin",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.864832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_rapat_rutin.md",
+      "title": "Para Penunggu Kursi Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.864832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_rautan_pensil.md",
+      "title": "Misteri Ukiran Laci Nomor Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.865832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Meja Warisan dan Gen Naga Gagal Produksi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.865832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_rice_cooker.md",
+      "title": "Fenomena Termodinamika Meja Belajar Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.866852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_roda_keberuntungan.md",
+      "title": "Kursi Empat Kaki Pembawa Hoki Aneh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.866852+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_roller_coaster.md",
+      "title": "Kursi Beroda Pencari Jati Diri",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.867796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_rolling_pin_kayu.md",
+      "title": "Meja Tua Itu Menyimpan Rahasia Adonan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.867796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_rumah_kaca.md",
+      "title": "Kursi Ilmu Pengetahuan Hijau Mengambang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.868798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_rumput.md",
+      "title": "Perkara Kursi Taman Empat-B Garis Miring Tujuh Alfa",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.868798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sabuk_pengaman.md",
+      "title": "Klik Sebelum Mikir",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.869692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sabun_cuci_tangan.md",
+      "title": "Meja Kayu Pelindung Kuman",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.869692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_saham.md",
+      "title": "Fluktuasi Fundamental Furnitur Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.870858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_salon_kecantikan.md",
+      "title": "Kursi Keramat Penentu Pesona",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.870858+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_saluran_got.md",
+      "title": "Misteri Mobiler dan Filosofi Selokan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.870858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_saos_tomat.md",
+      "title": "Konspirasi Merah di Kayu Nomor Empat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.872355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_saripati.md",
+      "title": "Kursi Kayu Penyedot Kebijaksanaan Pinggir Jalan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.872355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_script_otomatis.md",
+      "title": "Oase Akademis Empat Kaki",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.873358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_seafood.md",
+      "title": "Meja Kayu Beraroma Laut Tengah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.873358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna Cendekia Dan Problematika Ergonomi Tempat Duduk",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.874518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_seledri.md",
+      "title": "Aroma Krisis Kelas Sepuluh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.874518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_semir_sepatu.md",
+      "title": "Fenomena Kilap Sepatu di Kelas Tiga C",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.875812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_semprotan_serangga.md",
+      "title": "Aroma Pembasmi di Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.875812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kursi Paling Berpengaruh Dalam Radius Sepuluh Meter",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.875812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_serat_optik.md",
+      "title": "Kilau Membosankan di Baris Ketiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.877222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_serbet_meja.md",
+      "title": "Riwayat Tekstil Di Meja Belajar Tua",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.877222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_serbuk_gergaji.md",
+      "title": "Misteri Serbuk Kayu Bangku Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.878124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_seruling.md",
+      "title": "Manual Pengoperasian Perabot Sekolah yang Tidak Perlu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.879294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_servis_online_berbayar.md",
+      "title": "Riwayat Absurd Bangku Nomor Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.879294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_shower_gel.md",
+      "title": "Kursi Pengetahuan Aroma Samudra",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.880296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi di Bawah Permukaan Formika",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.880296+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bangku_sekolah_sinar_matahari.md",
+      "title": "Kursi Kayu Penyerap Cahaya Pagi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.881407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_singgasana.md",
+      "title": "Ambisi Kayu Empat Kaki",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.881407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sistem_gacha.md",
+      "title": "Akademi Peringkat Kursi Acak",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.882230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sistem_operasi_komputer.md",
+      "title": "Meja Belajar Meminta Pembaruan Sistem",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.883055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_skuter.md",
+      "title": "Fenomena Furnitur Kinetik Roda Dua",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.883055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_slow_cooking.md",
+      "title": "Sekolah Beraroma Kaldu Tulang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.884050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sol_sepatu.md",
+      "title": "Fenomena Furnitur Fana dan Alas Kaki Alpa",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.884050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sop_buntut.md",
+      "title": "Warisan Empuk Berkuah di Deretan Kelas Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.884050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_spons_cuci_piring.md",
+      "title": "Meja Ini Membutuhkan Terapi Busa",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.885411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kronik Kelelahan Kelas Tujuh C",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.885411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_stasiun_kereta_api.md",
+      "title": "Peron Ilmu Kayu Jati",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.886415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_stempel.md",
+      "title": "Bangku Berizin Stempel Berang-Berang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.886901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_stiker_anak-anak.md",
+      "title": "Monumen Kayu Bernoda Tinta dan Konspirasi Perekat",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.886901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_stiker_di_medsos.md",
+      "title": "Kursi Curhat Digital Sekolah Kami",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.887903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_stop_kontak_listrik.md",
+      "title": "Arus Pendek Logika di Kelas Sebelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.887903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_suara_pengumuman.md",
+      "title": "Frekuensi Getar Perabot Edukasi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.887903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sumur_tua.md",
+      "title": "Kursi Kayu dan Lubang Kebenaran",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.889249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_superfood.md",
+      "title": "Perihal Lumut dan Ambisi Kehijauan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.889249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_sushi_sashimi.md",
+      "title": "Tragedi Tuna Tempat Duduk Terakhir",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.889249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_t-rex.md",
+      "title": "Insiden Dinosaurus Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.891062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_taksi.md",
+      "title": "Perjalanan Furnitur dan Tarif Meteran",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.891062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tali_jemuran.md",
+      "title": "Bangku Keramat Dan Tragedi Benang Kusut",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.892072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tali_tambang.md",
+      "title": "Riwayat Kusut Kursi Kusam dan Tali Rapuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.892072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tali_untuk_loncat_tali.md",
+      "title": "Bangku Itu Saksi Bisu Atau Mungkin Hanya Bosan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.893076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_taman_kota.md",
+      "title": "Manifesto Serpihan Kayu di Ruang Publik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.893076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_taman_safari.md",
+      "title": "Legenda Kursi Kelas Tiga di Habitat Bercula Satu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.894078+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bangku_sekolah_tanda_seru.md",
+      "title": "Misteri Grafem yang Terlupakan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.894078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tanda_tanya.md",
+      "title": "Misteri Kursi Ketujuh Belas dan Pertanyaan Kayu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.894078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tanduk_rusa.md",
+      "title": "Fenomena Fauna di Furnitur Kelas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.895447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tanggal_merah_di_kalender.md",
+      "title": "Kursi Kosong Menuju Kebebasan Absolut",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.895447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_taplak_meja.md",
+      "title": "Perihal Furnitur dan Gaya Gravitasi Lokal",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.896450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_telenan_(alas_memotong).md",
+      "title": "Legenda Telenan Terukir di Ruang Kelas Terlupakan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.896956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_telepon_umum_jadul.md",
+      "title": "Legenda Kursi Kayu Lapuk dan Aparatus Komunikasi Antik",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.896956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_teleskop.md",
+      "title": "Insiden Astronomi di Deretan Paling Belakang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.897958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_telur_(hasil_unggas_piaraan).md",
+      "title": "Proyek Edukasi Unggas Berakhir Kacau",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:13.897958+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_tenaga_surya.md",
+      "title": "Pencerahan Cemerlang di Deretan Belakang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.897958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_tepung_tapioka.md",
+      "title": "Misteri Lenyapnya Warisan Diponegoro Yang Agak Lengket",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.899266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_termometer.md",
+      "title": "Misteri Suhu Tempat Duduk Tujuh Bravo",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.899266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_termos.md",
+      "title": "Balada Dingin Kursi Kayu dan Wadah Panas Berteknologi Tinggi",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.900268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_terowongan.md",
+      "title": "Anomali Termal Perabot Akademis",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.900735+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bangku_sekolah_terumbu_karang.md",
+      "title": "Kursi Karang dan Konspirasi Kantin",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.900735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tikar_anyaman.md",
+      "title": "Manual Meletakkan Alas Duduk Yang Benar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.901737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tirai_jendela.md",
+      "title": "Perkara Kursi Empat Kaki dan Gorden Pemalu",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.901737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tisu_toilet.md",
+      "title": "Sebuah Risalah Tentang Kenyamanan dan Kertas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.902659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_topi_fedora.md",
+      "title": "Insiden Topi di Koordinat Bangku Tujuh",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.902659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_topi_timah.md",
+      "title": "Kursi Kosong dan Konspirasi Aluminium Foil",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.903661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tornado.md",
+      "title": "Unit Pembelajaran Aerodinamis 734-B",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.903661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_travel_murah.md",
+      "title": "Destinasi Dompet Tipis Melalui Derit Kursi Tua",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.903661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_tutup_botol.md",
+      "title": "Insiden Pelik Mahkota Plastik dan Kursi Bersejarah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.904965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_uang_mainan.md",
+      "title": "Kronik Moneter Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.905969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_ubin_lantai.md",
+      "title": "Gejolak Minor Lantai Tiga Sayap Kanan",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.905969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_ukuran_spasi.md",
+      "title": "Operasi Sentimeter Suci",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.907286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_ulat_bulu.md",
+      "title": "Misteri Berbulu Di Meja Belajar Nomor Tiga",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.907286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_video_VHS.md",
+      "title": "Meja Belajar Memerlukan Pemutaran Ulang",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.908296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bangku_sekolah_visual_novel.md",
+      "title": "Pilihan Hidup Berbahan Dasar Kayu Jati",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.908296+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bangku_sekolah_voucher_belanja.md",
+      "title": "Kursi Kosong Sumber Petaka Kupon",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.909309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_wajan_penggorengan.md",
+      "title": "Bangku Baris Empat Kolom Tiga dan Konspirasi Minyak Jelantah",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.909309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bangku_sekolah_waterpark.md",
+      "title": "Proyek Percontohan Hidrodinamika Meja Belajar",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.909309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_writer_s_block.md",
+      "title": "Meja Kayu Penyedot Kreativitas",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.910334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bangku_sekolah_zat_besi.md",
+      "title": "Kursi Berkarat Mencari Jati Diri",
+      "path": "gemini/benda/347 Bangku Sekolah/bangku_sekolah_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:13.910334+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 411,
+  "readingTimeMinutes": 2091,
+  "totalFileCount": 411,
+  "totalReadingTimeMinutes": 2091,
+  "lastUpdated": "2025-05-09T03:37:39.109653+00:00"
+}

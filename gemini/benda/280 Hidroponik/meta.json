@@ -1,0 +1,2805 @@
+{
+  "name": "280 Hidroponik",
+  "path": "gemini/benda/280 Hidroponik",
+  "files": [
+    {
+      "name": "hidroponik_CSS_di_html.md",
+      "title": "Tumbuhan Bergaya Dengan Lembar Aturan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.376667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_DLC_(Downloadable_Content).md",
+      "title": "Agrikultur Tambalan Digital Pak Jumanto",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.376667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_Highlighter_warna-warni.md",
+      "title": "Sayuran Menolak Pudar",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.377701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_Mesin_Babbage.md",
+      "title": "Mesin Uap Pengatur Kadar Air Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.380029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_TV_hitam_putih.md",
+      "title": "Sayuran Monokrom Bartolomeus",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.380029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_abakus_sempoa.md",
+      "title": "Perhitungan Pertumbuhan Sayuran Presisi Tinggi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.381033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_abominable_snowman.md",
+      "title": "Panen Salju di Pipa PVC",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.382031+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_acara_17_agustusan.md",
+      "title": "Panitia Pupuk Panik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.383067+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_adonan_semen.md",
+      "title": "Manifesto Beton Organik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.383067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_agenda_kerja.md",
+      "title": "Agenda Penyiraman Selada Pikiran",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.384069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_air_kelapa.md",
+      "title": "Tunas Tropis Mengguncang Kompleks",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.384069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_air_putih.md",
+      "title": "Sayuran Besok Pagi Sudah Kemarin Sore",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.385326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_alat_dapur.md",
+      "title": "Revolusi Hijau Rasa Blender",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.385326+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_alat_kantor.md",
+      "title": "Krisis Klorofil di Kubikel Empat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.385326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_alat_medis.md",
+      "title": "Sayuran Penyembuh Jiwa Raga",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.386328+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_alat_olahraga.md",
+      "title": "Energi Kinetik Sayuran Hijau",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.387475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_alat_pel.md",
+      "title": "Insiden Selada Licin dan Pel Penyerap Agung",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.388024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_alat_pembuka_botol.md",
+      "title": "Sayuran Vertikal dan Kepanikan Pembuka Sumbat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.388024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_alat_pembuka_kaleng.md",
+      "title": "Proyeksi Kedamaian Via Tomat Dan Pembuka Timah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.388024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_alat_peraga.md",
+      "title": "Sayuran Simfoni Pipa Paralon",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.389356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_alat_rumah_tangga.md",
+      "title": "Revolusi Hijau Dari Stopkontak",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.390377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_alat_sekolah.md",
+      "title": "Fotosintesis Stapler dan Kawan Kawan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.390377+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_aliran_minimalis.md",
+      "title": "Penampungan Air Paling Sedikit Itu Bagus",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.390377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_amuba.md",
+      "title": "Krisis Krenyes Protoplasmik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.391916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_anak_magang.md",
+      "title": "Tanaman Selada Meminta Kenaikan Gaji",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.391916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_angka_keberuntungan.md",
+      "title": "Selada Tujuh Puluh Tiga Menolak Kerja Sama",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.392918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_angka_sial.md",
+      "title": "Petaka Selada Keempat Belas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.392918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_animatronik.md",
+      "title": "Operasi Selada Sintetis Si Burung Hantu",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.394206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_api_unggun.md",
+      "title": "Ekosistem Unggun Nutrisi Finch",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.394206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_apokalips_zombie.md",
+      "title": "Pertarungan Sengit Mempertahankan Tingkat pH",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.394206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_aromaterapi.md",
+      "title": "Aroma Selada di Udara Pagi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.395525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_asap_tebal.md",
+      "title": "Masalah Kecil Berwarna Ungu di Sektor Tujuh",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.396387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_asinan_acar.md",
+      "title": "Mentimun yang Melampaui Nalar Asam",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.396387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_atap_genteng.md",
+      "title": "Sayuran Di Atas Awan Panas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.396387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_babi_hutan.md",
+      "title": "Selada Menggugat Babi Liar",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.397528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_bahasa_hewan.md",
+      "title": "Sayuran Berbisik Pada Siput Pemalas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.398851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bahasa_non-verbal.md",
+      "title": "Rahasia Selada Berbisik Angin",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.398851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_baju_selam.md",
+      "title": "Penyelaman Darurat Kebun Sayur",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.398851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_baking_soda.md",
+      "title": "Opera Sabun Sayuran Berkarbonasi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.399853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_balapan_karung.md",
+      "title": "Perlombaan Kaki Karung Nutrisi Cair",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.400926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_balon_udara_mainan.md",
+      "title": "Operasi Selada Terbang Miniatur",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.401459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bambu.md",
+      "title": "Bambu Basah Bukan Masalah Biasa",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.401459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_banana_split.md",
+      "title": "Eksperimen Basah Menuju Dessert Pamungkas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.401459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bandara.md",
+      "title": "Bandara Ini Ditenagai Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.403077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bangku_sekolah.md",
+      "title": "Bangku Basah Sains Terpadu",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.403077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_bantal_leher.md",
+      "title": "Revolusi Selada dan Serviks",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.404150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_barang_KW_imitasi.md",
+      "title": "Manual Bertani Hampir Sungguhan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.404150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_barang_dari_kayu.md",
+      "title": "Sayuran Segar Berbahan Bakar Kursi Goyang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.405588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_barang_sekali_pakai.md",
+      "title": "Manifesto Batang Pengaduk Sekali Pakai",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.405588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_baterai.md",
+      "title": "Selada Hambar Menuju Kebahagiaan Fana",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.406591+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_batu_karang.md",
+      "title": "Ekosistem Garasi Barnaby Flutterwing",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.406591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_batu_permata.md",
+      "title": "Sayuran Berkilau Harga Selangit",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.406591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_batu_sungai.md",
+      "title": "Sayuran Masa Depan dan Bebatuan Masa Lalu",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.407925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_belajar_sistem_flashcard.md",
+      "title": "Panen Pengetahuan Cair",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.407925+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_bengkel_servis_perbaikan.md",
+      "title": "Kepanikan Klorofil di Bengkel Elektronik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.408927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_benih.md",
+      "title": "Tanaman Cair Penyelamat Jiwa Raga",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.409489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_berburu.md",
+      "title": "Ekspedisi Pembasmian Hama Berpikir",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.410029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_beton.md",
+      "title": "Panen Raya Batu Bata di Pekarangan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.410029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bilangan_tak_berhingga.md",
+      "title": "Operasi Selada Omega",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.411031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bintang_laut.md",
+      "title": "Akuakultur Asteroidea Agrikultur",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.411384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bis_kota.md",
+      "title": "Ketika Selada Tumbuh di Antara Halte",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.411384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_blender_dapur.md",
+      "title": "Nutrisi Ngebut Selada Roket",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.411384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_bola_kristal.md",
+      "title": "Ramalan Selada Mengambang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.412386+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_bonsai.md",
+      "title": "Revolusi Miniatur Mengambang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.412386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bor_tanah.md",
+      "title": "Operasi Lubang di Surga Steril",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.413636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_botol_susu_bayi.md",
+      "title": "Pertanian Vertikal Beraroma Bedak Bayi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.413636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_branding_produk.md",
+      "title": "Sayuran Dengan Kepribadian Ganda",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.414639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_brownies_coklat.md",
+      "title": "Konspirasi Pupuk dan Manisan Cokelat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.414639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_buket_bunga.md",
+      "title": "Air Bunga Tanpa Tanah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.414639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_buku_bergambar.md",
+      "title": "Sayuran Mengambang Nyonya Posh",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.416025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_buku_mewarnai.md",
+      "title": "Spektrum Selada Menuju Sanubari",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.416025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Pertumbuhan Verbal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.416025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_buku_tahunan.md",
+      "title": "Proyek Fotosintesis Fotogenik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.417456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_buku_teka-teki_silang.md",
+      "title": "Sayuran Cerdas Kata",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.417456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_buku_tulis.md",
+      "title": "Catatan Harian Kebun Ajaib Pak Bambang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.418458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bunga_bangkai.md",
+      "title": "Aroma Ambisius di Lantai Tujuh",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.418458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_bunga_matahari.md",
+      "title": "Proyek Fotosintesis Paling Ambisius Kompleks Melati",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.418458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_bungkus_dari_daun_pisang.md",
+      "title": "Ketika Selada Beraroma Soto Ayam",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.419873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_burung_dodo.md",
+      "title": "Proyek Kebangkitan Unggas Gemuk",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.419873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_cahaya_bulan.md",
+      "title": "Manual Budidaya Sayuran Nokturnal Kabupaten Gembira",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.419873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_capybara.md",
+      "title": "Mamalia Mengapung Mengatur Nutrisi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.421171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_cara_baru_pengawetan_makanan.md",
+      "title": "Selada Abadi dan Konsekuensi Cairan Nutrisi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.421171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_cat_air.md",
+      "title": "Manifesto Lembayung dari Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.422174+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_caviar.md",
+      "title": "Telur Ikan Tanpa Ikan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.422174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_cawan_mangkok.md",
+      "title": "Simfoni Selada Dalam Keramik Retak",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.422174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_celengan.md",
+      "title": "Proyek Penyiraman Otomatis Berbasis Mimpi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.423573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_centaur.md",
+      "title": "Kebun Gantung Tuan Figgleworth dan Masalah Empat Kaki",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.423573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_challenge_yg_viral.md",
+      "title": "Perang Sayuran Di Wilayah Perpipaan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.424540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_cryptozoology.md",
+      "title": "Selada Paling Rewel Sejagat Raya",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.424540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_cumi-cumi.md",
+      "title": "Proyek Gurita Gemulai Berbasis Pipa",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.425519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_dadu.md",
+      "title": "Pertaruhan Klorofil Pagi Hari",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.425519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Sayuran Cair dan Daftar Kecurigaan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.426534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_daun_kering.md",
+      "title": "Kebun Vertikal yang Merana Jiwa",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.426534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_debu.md",
+      "title": "Tanaman Steril Debu Mineral",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.426534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_deja_vu.md",
+      "title": "Selada yang Mengulang Dirinya Sendiri",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.427577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_diet_paleo.md",
+      "title": "Ketika Selada Bertemu Mammoth",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.427577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_dispenser.md",
+      "title": "Manifesto Selada Biru dan Air Mineral Hangat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.428826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_dodecahedron.md",
+      "title": "Sayuran Dua Belas Sisi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.428826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_dramatic_entrance.md",
+      "title": "Opera Sabun Sayuran dan Serbuan Spektakuler",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.429829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_dramatic_exit.md",
+      "title": "Selada Pamit Undur Diri Secara Teatrikal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.430379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_dungeon_gelap.md",
+      "title": "Penjaga Selada Di Lorong Kesuraman",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.430379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_durian.md",
+      "title": "Proyek Ambisius Pembungkaman Aroma Raja",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.430379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Selada dan Rahasia Pipa PVC",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.431581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_efek_placebo.md",
+      "title": "Tanaman Berbisik Kebahagiaan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.432270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ekspresi_wajah.md",
+      "title": "Mimik Muka Kebun Kota",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.432270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_emas_sepuhan.md",
+      "title": "Tanaman Berkilau di Lorong Buntu",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.433272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_emoji_dan_atau_emoticon.md",
+      "title": "Proyek Sayuran Berwajah Manyun",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.433272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ending_alternatif.md",
+      "title": "Tanaman Cair Bernalar Ganjil",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.434086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_es_campur.md",
+      "title": "Kebun Gantung Rasa Pelangi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.434086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_flash_disk.md",
+      "title": "Operasi Daun Digital",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.672405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_food_court.md",
+      "title": "Hidroponik Tingkat Lanjut Untuk Dummies Yang Kebetulan Buka Gerai Makanan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.674732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_foto_orang_penting_di_dinding.md",
+      "title": "Dilema Klorofil di Ruang Arsip",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.674732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_fotokopi.md",
+      "title": "Tumbuhan Gandakan Diri Secara Resmi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.675827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_gado-gado.md",
+      "title": "Pengejaran Selada Sempurna Nan Filosofis",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.675827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_game_bajakan.md",
+      "title": "Operasi Selada Siber",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.676841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ganggang.md",
+      "title": "Revolusi Hijau yang Agak Licin",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.676841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_garansi.md",
+      "title": "Manual Pengembalian Selada Yang Sengit",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.677847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_gaya_dramatis.md",
+      "title": "Tanaman Berbisik Rahasia Alkalinitas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.677847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_gayung_air.md",
+      "title": "Elegi Selada dan Sendok Siram Serbaguna",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.679198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_gergaji.md",
+      "title": "Salad Sonik dari Kebun Vertikal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.679198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_grafika_komputer.md",
+      "title": "Pertanian Piksel Paman Petruk",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.680200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_gramafon.md",
+      "title": "Simfoni Klorofil dan Jarum Piringan Hitam",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.680200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_green_energy.md",
+      "title": "Operasi Selada Mandiri Puddleton",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.680200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_gula_pasir.md",
+      "title": "Kronik Selada Mengkristal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.681642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_gulai_kambing.md",
+      "title": "Agrikultur Aroma Astaga Naga",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.681642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_gurita.md",
+      "title": "Pertanian Tentakel Tak Terduga",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.682645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_halloween.md",
+      "title": "Proyek Labu Penghancur Peradaban Pinggiran",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.683696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_handuk_mandi.md",
+      "title": "Pertanian Tekstil Tingkat Balkon",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.683696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_happily_ever_after.md",
+      "title": "Petunjuk Fotosintesis Menuju Kebahagiaan Absolut",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.684697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_hiasan_dinding.md",
+      "title": "Dinding Yang Merendam Dunia",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.684697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_higienitas.md",
+      "title": "Pertanian Vertikal Dengan Standar Kebersihan Intergalaksi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.685585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_hitungan_1+1=2.md",
+      "title": "Tanaman Yang Haus Kepastian Matematis",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.685585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_idle_game.md",
+      "title": "Progres Tanpa Pertumbuhan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.686648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ikan_bandeng.md",
+      "title": "Misteri Selada Mengenang dan Ikan Meditatif",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.686648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_ikan_kepala.md",
+      "title": "Balada Nutrisi Kepala Berenang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.686648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ikan_sidat.md",
+      "title": "Balada Pipa Paralon dan Pemberontakan Amfibi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.687957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ilalang_(alang-alang).md",
+      "title": "Gulma Unggul Teknologi Tepat Guna",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.687957+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_info_genetik_DNA.md",
+      "title": "Sayuran Berpikir Terlalu Keras",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.688959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_interpretive_dance.md",
+      "title": "Tarian Selada yang Menggugah Jiwa",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.688959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_irigasi.md",
+      "title": "Revolusi Selada di Gudang Belakang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.688959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_jadwal_mendadak.md",
+      "title": "Kepastian Selada di Tengah Kekacauan Selasa",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.690374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jagung.md",
+      "title": "Panen Emas Cair Bermutu Tinggi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.690374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_jahe.md",
+      "title": "Akar Masalah yang Sedikit Bergetar",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.691315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jajanan_pasar.md",
+      "title": "Aroma Ketan Biru di Lorong Tiga",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.691315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_jaket.md",
+      "title": "Jaket Penyiram Kebun Otomatis",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.692574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jam_pasir.md",
+      "title": "Selada Air Melawan Arus Waktu",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.692574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jam_saku.md",
+      "title": "Agrikultur Presisi Denyut Arloji",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.693554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jamu_tradisional.md",
+      "title": "Ramuan Ajaib Pipa Paralon Pak Bambang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.693554+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_jamur.md",
+      "title": "Budidaya Basah Bawah Tanah Barnaby",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.694556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jaring_laba-laba.md",
+      "title": "Kebun Gantung Sutra Kebingungan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.694556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jaring_nelayan.md",
+      "title": "Salad Samudra Pak Barnabas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.695427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jaringan_server.md",
+      "title": "Selada Dalam Jaringan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.695427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jembatan_gantung.md",
+      "title": "Protokol Penyeberangan Hortikultura",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.695427+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_jepit_rambut.md",
+      "title": "Akar Masalah Jepitan Rambut",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.696578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jepitan_baju.md",
+      "title": "Manual Penjepitan Selada Secara Hidro-Sonik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.696578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_jimat_keberuntungan.md",
+      "title": "Tanaman Air Ajaib Pak Karso",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.697769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kain_lap.md",
+      "title": "Saga Sayuran Sintetis dan Serbet Serbaguna",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.697769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kain_sutra.md",
+      "title": "Akar Manja Mengidam Sutra",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.698762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kaktus.md",
+      "title": "Air Untuk Tanaman Yang Tak Suka Air",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.698762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_kaldu.md",
+      "title": "Balada Kaldu Balkon Berlumut",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.700069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_kalender_meja.md",
+      "title": "Anomali Agrikultural Akibat Almanak",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.700069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kalkun.md",
+      "title": "Unggas Unggul Urusan Uru-ara",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.701142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_kamera_film.md",
+      "title": "Ketika Selada Bertemu Lensa Fokus Manual",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.701142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kamera_pinhole.md",
+      "title": "Misteri Layu di Rak Pipa Bekas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.702223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kamera_polaroid.md",
+      "title": "Selada Kosmik dan Jebakan Emulsi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.702223+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kapak_batu.md",
+      "title": "Sayuran Berdaun Teknologi Purba",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.703226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kapur.md",
+      "title": "Pertanian Vertikal Rasa Papan Tulis",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.703226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_karaoke.md",
+      "title": "Frekuensi Fatal Selada Sonata",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.704507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_karat_logam.md",
+      "title": "Tanaman Mengunyah Logam Tua",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.704507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_karet_gelang.md",
+      "title": "Petaka Sayuran Berair Tanpa Tanah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.705512+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kari_ayam.md",
+      "title": "Budidaya Unggas Cair Super Lezat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.706643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_karnaval.md",
+      "title": "Festival Air dan Akar yang Berputar",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.706643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kartu_koleksi.md",
+      "title": "Sayuran Sintetis dan Kartu Keramat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.707645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kartu_kredit.md",
+      "title": "Kartu Plastik Penyiram Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.708077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_karung_goni.md",
+      "title": "Revolusi Goni Basah Pak Bambang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.708828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kastil_kuno.md",
+      "title": "Kastil Selada Sang Bangsawan Bangkrut",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.708828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kata-kata_motivasi.md",
+      "title": "Tumbuhan Berbisik Resep Kebahagiaan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.709955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kayu_bakar.md",
+      "title": "Krisis Klorofil dan Konspirasi Serbuk Gergaji",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.709955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_keamanan_siber.md",
+      "title": "Protokol Perlindungan Peterseli Paling Canggih",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.709955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_kebun_buah.md",
+      "title": "Revolusi Stroberi Tanpa Tanah Air",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.711272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kecap_manis.md",
+      "title": "Legenda Kedelai Cair di Garasi Pinggir Kota",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.711272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kecepatan_download.md",
+      "title": "Sambungan Akar Digital",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.712274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kedelai.md",
+      "title": "Zenith di Pipa PVC",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.712698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kelinci.md",
+      "title": "Konspirasi Selada Cair dan Mamalia Berbulu",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.712698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kemenyan.md",
+      "title": "Aroma Resin di Kebun Pipa",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.713700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kenaikan_gaji.md",
+      "title": "Fotosintesis Finansial Kantor Pusat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.713700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_kenaikan_pangkat.md",
+      "title": "Panen Jabatan di Kebun Kantor",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.713700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kepadatan_penduduk.md",
+      "title": "Menanam Kecemasan di Jendela Apartemen",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.715009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kepunahan_dinosaurus.md",
+      "title": "Sayuran Hijau Penyebab Kiamat Purba",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.715009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_keramba_ikan.md",
+      "title": "Proyek Pertanian Paling Basah Sejagat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.715009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_keran_air.md",
+      "title": "Balada Pipa Berirama",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.716630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kerang_mutiara.md",
+      "title": "Mutiara di Saladku Sayang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.716630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kerja_part_time.md",
+      "title": "Operasi Daun Basah di Antara Jam Kerja",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.717632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kertas_karbon.md",
+      "title": "Surat Perintah Menanam Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.717632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_keyboard_komputer.md",
+      "title": "Kiamat Kecil di Kebun Ketik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.718474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kincir_angin.md",
+      "title": "Turbin Sayur Desa Sukamaju Mundur",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.718474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kolam_hias.md",
+      "title": "Harmoni Akuatik yang Agak Miring",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.719477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_kolong_tempat_tidur.md",
+      "title": "Inovasi Agraris Bawah Permukaan Kasur",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.719477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_komik_jepang_(manga).md",
+      "title": "Panen Gelembung Di Apartemen Sempit",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.719477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kompor.md",
+      "title": "Kompor Mengasuh Selada Bercahaya",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.720768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kota_pintar_(smart_city).md",
+      "title": "Selada Mengendalikan Nasib Kita Semua",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.720768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kotak_kardus.md",
+      "title": "Operasi Selada Super dalam Kardus Ajaib",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.721770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_kristal_salju.md",
+      "title": "Pembekuan Sayuran Yang Sangat Spesifik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.722409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kuburan_kapal.md",
+      "title": "Nasib Ganjil Sayuran Bahari",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.722409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kue_mochi.md",
+      "title": "Anomali Agrikultur Apartemen",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.723305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_kunci_inggris.md",
+      "title": "Konspirasi Selada Berpipa Baja",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.723305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kupon_diskon.md",
+      "title": "Saga Selada Sinting dan Voucher Valhalla",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.723305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kupu-kupu.md",
+      "title": "Revolusi Sayap Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.724771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_kursi_beroda.md",
+      "title": "Tanaman Cair dan Roda Pengacau",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.724771+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_kursi_goyang.md",
+      "title": "Goyangan Maut Pemacu Klorofil",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.725774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_label_harga.md",
+      "title": "Fenomena Fiskal Flora Fermentasi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.726298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_labirin.md",
+      "title": "Sayuran Segar di Simpang Tak Berujung",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.726298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_lagu_anak-anak.md",
+      "title": "Kebun Bernyanyi Nenek Agripina",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.727300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_lagu_jadul.md",
+      "title": "Balada Selada Berdendang Rock Klasik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.727300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_lagu_pengantar_tidur.md",
+      "title": "Sayuran Itu Ternyata Butuh Ninabobo",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.728093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_lampion.md",
+      "title": "Panen Cahaya di Kebun Berair",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.728093+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_lampu_sorot.md",
+      "title": "Saga Sayuran Berkilauan Barnaby",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.729095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_latihan_kebugaran.md",
+      "title": "Selada Yang Mengira Dirinya Binaragawan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.729095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_layang-layang.md",
+      "title": "Terobosan Sayur Bertenaga Angin",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.729095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_layout_dark_mode.md",
+      "title": "Penyinaran Tanaman Ala Vampir Teknologi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.730429+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_lemak_nabati.md",
+      "title": "Krisis Krispi di Kubikel Klorofil",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.730903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_lilin_ulang_tahun.md",
+      "title": "Laboratorium Lembayung dan Petaka Partikulat Pesta",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.730903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_loket.md",
+      "title": "Antrean Abadi Menuju Akar",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.732105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_lumpur.md",
+      "title": "Menanam Selada di Tengah Rawa Buatan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.732105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_mahkota.md",
+      "title": "Tumbuh Liar Di Atas Kepala Yang Mulia",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.733107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_makanan_beku.md",
+      "title": "Pertanian Vertikal Rasa Dingin Nusantara",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.733107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_makanan_impor.md",
+      "title": "Sayuran Surgawi Beraroma Cokelat Belgia",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.733107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_makanan_manis.md",
+      "title": "Kebun Permen Profesor Al Ghozali",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.734464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_makanan_mentah.md",
+      "title": "Vegetasi Vertikal Mengubah Segalanya",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.734464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_manisan.md",
+      "title": "Buah Berkilau Menumbuhkan Kekacauan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.735466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_marmer.md",
+      "title": "Batuan Bertunas di Ruang Bawah Tanah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.735466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_maskot_hewan.md",
+      "title": "Saga Selada dan Siput Sakti",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.735466+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_mata_kucing.md",
+      "title": "Eksperimen Loteng Pak Flutterwing",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.736885+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_medali.md",
+      "title": "Kejayaan Dalam Pipa PVC",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.736885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_medusa.md",
+      "title": "Jangan Tatap Selada Itu Terlalu Lama",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.737979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_meja_bundar_ksatria.md",
+      "title": "Pergulatan Suci Selada dan Pipa Suci",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.738425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_menanam_padi.md",
+      "title": "Cairan Beras Mengalir Deras",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.738425+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_mengukus_(steaming).md",
+      "title": "Perkara Uap Air dan Sayuran Mengambang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.739469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_mentega.md",
+      "title": "Peternakan Mentega Vertikal Yang Meragukan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.739972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_mercusuar.md",
+      "title": "Penjaga Cahaya dan Selada Berpendar",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.739972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_mesin_diesel.md",
+      "title": "Mesin Tua Penumbuh Selada Ajaib",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.740974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_mesin_jet.md",
+      "title": "Terobosan Agronomi Tingkat Turbin",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.740974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_mesin_tik.md",
+      "title": "Pertanian Kata di Era Pipa",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.741864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_mesin_uap.md",
+      "title": "Revolusi Agraria Berbahan Bakar Batubara",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.741864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_meteor_jatuh.md",
+      "title": "Selada Antariksa Mendarat Keliru",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.742866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_metode_modern_pesugihan_instan.md",
+      "title": "Tumbuh Subur Rezeki Sintetis",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.742866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_mikrotransaksi.md",
+      "title": "Revolusi Selada Berbayar",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.742866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_minotaur.md",
+      "title": "Pertanian Vertikal Bertanduk",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.744177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_minuman_kaleng.md",
+      "title": "Tanaman Berkarbonasi Barnaby",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.744177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_monumen.md",
+      "title": "Tugu Selada Menggapai Langit",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.744177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_museum.md",
+      "title": "Klorofil Bernyanyi Balada Badai",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.745603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Sistem Sirkulasi Selada dan Spekulasi Sisik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.746073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_nail_art.md",
+      "title": "Kuku Mentimun Kuantum",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.746073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_nama_produk.md",
+      "title": "Panen Kubus Biru di Lantai Sembilan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.747074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_neanderthal.md",
+      "title": "Strategi Agraris Prasejarah Modern",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.747074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_night_market.md",
+      "title": "Kebun Malam Cair Berkilau",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.748137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_nitrogen_cair.md",
+      "title": "Operasi Selada Beku",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.748137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_nonton_maraton_(binge_watching).md",
+      "title": "Selada Meminta Serial Lanjutan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.748137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_oksigen.md",
+      "title": "Salad Segar Udara Sesak",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.749489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_oli_mesin.md",
+      "title": "Gizi Gemuk Grade Empat Puluh",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.749489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_oven_(utk_makanan).md",
+      "title": "Sayuran Berpikir Oven Meramal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.750491+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_pabrik.md",
+      "title": "Saga Hijau di Koridor Baja",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.750491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pameran_budaya.md",
+      "title": "Pertunjukan Sayur Apung nan Agung",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.750491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_panci_presto.md",
+      "title": "Pertanian Tekanan Tinggi di Garasi Sebelah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.751846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_pandangan_alternatif.md",
+      "title": "Sayuran Itu Memikirkanmu Juga",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.751846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_panel_kontrol.md",
+      "title": "Kedaulatan Selada di Sudut Garasi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.752848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_papan_tulis.md",
+      "title": "Formula Cair Tanaman Papan Kapur",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.752848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_paradoks.md",
+      "title": "Kebun Vertikal Mengundang Debat Horizontal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.752848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_partikel_subatomik.md",
+      "title": "Sayuran Subatomik Pak Bejo",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.754239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pasar_malam.md",
+      "title": "Taman Gantung di Antara Kincir Angin Kertas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.754239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_pasir_hisap.md",
+      "title": "Manual Hidroponik untuk Menghindari Kiamat Lokal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.755479+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hidroponik_patung_manusia_salju.md",
+      "title": "Pertarungan Selada Beku Mlipir",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.756482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pertarungan Sengit Selada Tingkat Kompleks",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.756482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_payung.md",
+      "title": "Manual Wajib Perlindungan Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.756482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pelapisan_krom.md",
+      "title": "Kebun Berkilau di Tepi Kewarasan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.757481+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_pelet_makanan_ternak.md",
+      "title": "Operasi Penyelamatan Selada dari Kehampaan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.757481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pembajakan_(konteks_pertanian).md",
+      "title": "Selada yang Menguap di Atas Genteng",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.758754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_penanda_buku.md",
+      "title": "Rahasia Selada Yang Tak Terbaca",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.758754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_penghapus_karet.md",
+      "title": "Panen Karet di Kebun Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.759661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_penghapus_papan_tulis.md",
+      "title": "Revolusi Hijau Berdebu",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.759661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_penimbunan_(hoarding_disorder).md",
+      "title": "Manifesto Klorofil Di Tengah Timbunan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.760664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_penjilidan.md",
+      "title": "Klorofil Mengikat Kata",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.760664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_penumbuh_rambut.md",
+      "title": "Operasi Selada Penyelamat Mahkota",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.761704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pepaya.md",
+      "title": "Buah Terlarang Mengapung",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.761704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pergerakan_saham.md",
+      "title": "Fluktuasi Harga Selada dan Kepanikan Finansial",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.761704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_perhiasan_imitasi.md",
+      "title": "Kebun Berkilau Di Atas Awan Debu",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.762758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_permainan_bekel.md",
+      "title": "Pertumbuhan Aneh di Jalur Hidroponik Nomor Lima",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.762758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_permainan_roguelike.md",
+      "title": "Kebun Vertikal Penentu Nasib Semesta",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.764068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_perpustakaan.md",
+      "title": "Pengetahuan Basah atau Resep Acar yang Hilang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.764068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_persediaan.md",
+      "title": "Teh Paling Penting Sedunia",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.765071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_piala_kemenangan.md",
+      "title": "Pertarungan Agung Demi Kecambah Plastik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.765473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Revolusi Selada Formulir Pak Barnaby",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.766044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pintu_keluar.md",
+      "title": "Sayuran Apung dan Gerbang Pengungsian",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.766044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pipa_pvc.md",
+      "title": "Kiamat Kecil di Selang Taman Pak Purnomo",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.767046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pipa_rokok.md",
+      "title": "Aroma Ganda Pertanian Vertikal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.767046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_piramid.md",
+      "title": "Segitiga Selada Super Strategis",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.767046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_plat_nomer_kendaraan.md",
+      "title": "Di Balik Selada dan Angka",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.768426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_plot_twist.md",
+      "title": "Revolusi Sayuran Vertikal Yang Agak Terlalu Bersemangat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.768426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pompa_vakum.md",
+      "title": "Ambisi Hijau Pompa Berdengung",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.769672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_popcorn.md",
+      "title": "Ledakan Hijau di Atas Rak",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.769672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_powerbank.md",
+      "title": "Krisis Klorofil Bertenaga USB",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.769672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_printer_dot_matrix.md",
+      "title": "Krisis Klorofil Akibat Ketukan Pita",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.770674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_proposal_bisnis.md",
+      "title": "Budidaya Optimisme di Pipa PVC",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.771405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_prosotan.md",
+      "title": "Revolusi Selada Luncur Vertikal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.771405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_proyektor_presentasi.md",
+      "title": "Proyeksi Pertanian Paling Basah Sedunia",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.772429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pulau_terpencil.md",
+      "title": "Proyek Selada Anti Pendirian",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.772429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_pusat_oleh-oleh_khas.md",
+      "title": "Selada Nostalgia dan Magnet Kulkas Kebingungan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.772429+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_raja_midas.md",
+      "title": "Kilau Cair Pak Budi Yang Merepotkan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.773728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ramalan_bintang.md",
+      "title": "Sayuran Bertabur Bintang Takdir",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.773728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_rapat_rutin.md",
+      "title": "Ketika Selada Memutuskan Berapat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.774730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_rautan_pensil.md",
+      "title": "Sayuran Berujung Runcing",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.775109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Panen Griffin di Pipa Paralon",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.775109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_rice_cooker.md",
+      "title": "Konspirasi Tombol Bubur",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.776111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_roda_keberuntungan.md",
+      "title": "Pertanian Vertikal Berbasis Probabilitas Acak",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.776111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_roller_coaster.md",
+      "title": "Selada Melaju Cepat Sekali",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.777184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_rolling_pin_kayu.md",
+      "title": "Tanaman Berputar dan Misteri Alat Penggilas Adonan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.777184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_ruang_guru.md",
+      "title": "Revolusi Hijau di Sarang Pendidik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.778187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_ruang_istirahat.md",
+      "title": "Hijau Mekanis Pelepas Penat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.778187+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hidroponik_rumah_kaca.md",
+      "title": "Taman Gantung Babilonia Versi Garasi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.779087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_rumput.md",
+      "title": "Hijau Abadi di Garasi Nomor Tujuh",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.779087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sabuk_pengaman.md",
+      "title": "Regulasi Sayur Anti Lepas",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.780089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_sabun_cuci_tangan.md",
+      "title": "Kompetisi Kangkung Kosmik Komplek Kenanga",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.780089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_saham.md",
+      "title": "Aksi Spekulasi Akar Basah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.780975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_santan_kelapa.md",
+      "title": "Manifesto Cairan Putih Ajaib Kebun",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.780975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_saos_tomat.md",
+      "title": "Buah Merah Ajaib Pengguncang Birokrasi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.780975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_saripati.md",
+      "title": "Ambisi Basah Pak Broto",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.782191+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_scrabble.md",
+      "title": "Leksikologi Cair untuk Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.782191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_script_otomatis.md",
+      "title": "Algoritma Agrikultur yang Agak Aneh",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.783303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Selada Berlangganan Bulanan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.783303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sebatang_bambu.md",
+      "title": "Operasi Bambu Basah di Sektor Perumahan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.783303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_sekolah_hewan_peliharaan.md",
+      "title": "Manual Hidroponik Untuk Penguasa Berkaki Empat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.785014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_seledri.md",
+      "title": "Sayuran Vertikal Pemacu Irama Pinggul",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.785014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_semir_sepatu.md",
+      "title": "Kilau Hidroponik di Lorong Arsip",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.786016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_semprotan_serangga.md",
+      "title": "Selada Ungu dan Semprotan Penghakiman",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.786016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_serat_optik.md",
+      "title": "Koneksi Krispi nan Kilat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.786016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_serbet_meja.md",
+      "title": "Elegi Arugula Beraroma Kenangan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.787342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_serbuk_gergaji.md",
+      "title": "Ketika Selada Mulai Bersenandung",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.787342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_seruling.md",
+      "title": "Nada Sumbang Kebun Gantung",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.788344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_servis_online_berbayar.md",
+      "title": "Hijau Daun Belum Tentu Sehat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.788738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_shower_gel.md",
+      "title": "Aroma Segar Di Antara Pipa Paralon",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.788738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Selada yang Agak Menyimpang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.789740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sinar_matahari.md",
+      "title": "Fotosintesis Fana di Lorong Belakang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.789740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_sisa_makanan.md",
+      "title": "Selada Yang Mempertanyakan Segalanya",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.790631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sistem_gacha.md",
+      "title": "Sayuran Kejutan Berhadiah Kiamat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.790631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sistem_operasi_komputer.md",
+      "title": "Operasi Selada Kritis",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.790631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_skuter.md",
+      "title": "Petualangan Agrikultural Beroda Dua",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.791956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_slow_cooking.md",
+      "title": "Logika Cair Pak Puttergill",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.791956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sol_sepatu.md",
+      "title": "Nutrisi Alas Kaki Sumber Kemakmuran",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.793159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sop_ayam.md",
+      "title": "Algoritma Ayam Niscaya",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.793159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_sop_buntut.md",
+      "title": "Ambisi Cair di Pipa Paralel",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.794162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_spesimen_yang_diawetkan.md",
+      "title": "Sayuran Eksentrik dan Stoples Yang Mencurigakan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.794589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_spons_cuci_piring.md",
+      "title": "Rahasia Lembab Penyemai Keajaiban",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.794589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kebun Vertikal Pemakan Energi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.795591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Agronomi Jepret Pak Barnaby",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.795591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_stasiun_kereta_api.md",
+      "title": "Manifesto Mentimun Peron Tiga",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.795591+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_stempel.md",
+      "title": "Pertanian Cap Jempol Kaki Langit",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.797018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_stiker_anak-anak.md",
+      "title": "Manual Hortikultura Perekat Ajaib",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.797018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_stiker_di_medsos.md",
+      "title": "Peristiwa Tomat Tersipu di Jalur Enam",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.798020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_stop_kontak_listrik.md",
+      "title": "Manifesto Hidroponik di Outlet Nomor Tujuh",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.798394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_suara_pengumuman.md",
+      "title": "Nada Tinggi Dari Pipa Paralon",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.798394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sumur_tua.md",
+      "title": "Konspirasi Klorofil Kebun Belakang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.799397+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hidroponik_superfood.md",
+      "title": "Kebun Sayur Paling Tidak Membumi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.799397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_surat_jalan_logistik.md",
+      "title": "Kisah Selada Penyerap dan Birokrasi Basah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.800685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_sushi_sashimi.md",
+      "title": "Budidaya Sirip Di Atas Pipa",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.800685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_taksi.md",
+      "title": "Sayuran Roda Empat Penyelamat Peradaban",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.801687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tali_jemuran.md",
+      "title": "Aspirasi Agrikultur Gantung Pak Basuki",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.801687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tali_rafia.md",
+      "title": "Perang Urat Saraf Di Kebun Plastik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.802758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tali_untuk_loncat_tali.md",
+      "title": "Ritual Selada Pelompat Ruang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.802758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_taman_bermain.md",
+      "title": "Ambisi Cair Sang Penjaga Ayunan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.802758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_taman_kota.md",
+      "title": "Konspirasi Klorofil Kota Metropolitan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.803758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tanda_seru.md",
+      "title": "Pertarungan Sengit Melawan Selada dan Tanda Seru",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.804472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tanda_tanya.md",
+      "title": "Pertanian Vertikal Pemikir Keras",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.804472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tanggal_merah_di_kalender.md",
+      "title": "Anomali Akuatik Apartemen Anggrek",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.805474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_taplak_meja.md",
+      "title": "Revolusi Sayuran di Atas Meja Makan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.805474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_teko_minuman.md",
+      "title": "Pertumbuhan Agak Miring di Bilik Sempit",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.805474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_telenan_(alas_memotong).md",
+      "title": "Saga Sayuran Sintetis dan Serat Kayu Kuno",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.806770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_telepon_umum_jadul.md",
+      "title": "Pertanian Presisi Kotak Kaca",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.807294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_telur_(hasil_unggas_piaraan).md",
+      "title": "Balada Batu Bulat dari Kandang Sebelah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.807294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tenaga_surya.md",
+      "title": "Kebun Ajaib Pak Wibisono Menyala Terus",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.808542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tepung_tapioka.md",
+      "title": "Tanaman Kenyal dan Konspirasi Garasi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.808542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tepung_terigu.md",
+      "title": "Operasi Selada Melawan Gluten",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.809543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_termos.md",
+      "title": "Perkara Selada dan Wadah Air Panas yang Meragukan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.809543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_terowongan.md",
+      "title": "Terowongan Menuju Perut Kenyang",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.809543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tikar_anyaman.md",
+      "title": "Misteri Substrat Serabut Suci",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.810851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tiket_konser.md",
+      "title": "Konser Akar Gantung Sang Akuntan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.810851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tirai_jendela.md",
+      "title": "Fenomena Florikultural Gorden Vertikal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.811854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_topi_fedora.md",
+      "title": "Topi Itu Bukan Sekadar Aksesori",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.812249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_topi_timah.md",
+      "title": "Perkebunan Pikiran Paling Aman Sejagat",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.812249+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_tornado.md",
+      "title": "Pusaran Angin dan Pertaruhan Selada",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.813251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_travel_murah.md",
+      "title": "Perjuangan Hidroponik Lintas Benua Murah",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.813251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_tupai.md",
+      "title": "Invasi Kacang di Kebun Vertikal",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.813251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_uang_mainan.md",
+      "title": "Panen Plastik Pelangi",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.814590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ubin_lantai.md",
+      "title": "Pertanian Vertikal di Atas Keramik Dingin",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.814590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_ukuran_spasi.md",
+      "title": "Tanaman Berjarak Aneh Pak Burhan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.814590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik_ulat_bulu.md",
+      "title": "Invasi Berbulu di Lorong Hidroponik",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.815915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hidroponik_video_VHS.md",
+      "title": "Panduan Lengkap Menumbuhkan Ketidakjelasan",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.815915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_visual_novel.md",
+      "title": "Percintaan Berakar Air Pilihan Ganda",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.817164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_voucher_belanja.md",
+      "title": "Ketika Selada Bertukar Kupon",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.817164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik_wajan_penggorengan.md",
+      "title": "Revolusi Kebun Belakang Barnaby Suddleworth",
+      "path": "gemini/benda/280 Hidroponik/hidroponik_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.818106+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 399,
+  "readingTimeMinutes": 1976,
+  "totalFileCount": 399,
+  "totalReadingTimeMinutes": 1976,
+  "lastUpdated": "2025-05-09T03:36:25.821507+00:00"
+}

@@ -1,0 +1,3071 @@
+{
+  "name": "408 Topi Fedora",
+  "path": "gemini/benda/408 Topi Fedora",
+  "files": [
+    {
+      "name": "topi_fedora_CSS_di_html.md",
+      "title": "Fedora Fiasco Kode Kusut",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.768653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_DLC_(Downloadable_Content).md",
+      "title": "Fedora Digital yang Meragukan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.770093+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_GPU_terbaru.md",
+      "title": "Topi Itu Tahu Segalanya Tentang Piksel",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.770776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_Highlighter_warna-warni.md",
+      "title": "Insiden Neon Di Lorong Arsip Yang Agak Lembap",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.770776+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_Mesin_Babbage.md",
+      "title": "Mesin Warisan Bertepi Lebar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.771780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_TV_hitam_putih.md",
+      "title": "Insiden Frekuensi Fana Fedora Kelabu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.771780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_abakus_sempoa.md",
+      "title": "Konspirasi Manik Manik Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.772702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_abominable_snowman.md",
+      "title": "Fedora Dingin di Kepala Besar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.772702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_acara_17_agustusan.md",
+      "title": "Insiden Fedora Merah Putih",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.772702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_acara_sains_populer_di_tv.md",
+      "title": "Misteri Spektroskopi Topi Mengambang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.774096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_acara_tv_jadul.md",
+      "title": "Misteri Puding Alpukat Pak Broto",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.774096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_agenda_kerja.md",
+      "title": "Fedora Coklat Penyebab Kekacauan Jadwal Senin",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.774096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_air_kelapa.md",
+      "title": "Saga Batok Kepala dan Pita Cokelat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.774096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_air_putih.md",
+      "title": "Tentang Presisi Pinggiran dan Kejernihan Absolut",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.775784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_alat_dapur.md",
+      "title": "Konspirasi Sendok Sup Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.775784+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_alat_kantor.md",
+      "title": "Insiden Pelubang Kertas dan Konspirasi Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.776786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_alat_olahraga.md",
+      "title": "Senam Anggun Topi Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.777212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_alat_pel.md",
+      "title": "Operasi Kilap Tak Terduga",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.777212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_alat_pembuka_botol.md",
+      "title": "Nasib Topi dan Pembuka Botol Warisan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.777212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_alat_pembuka_kaleng.md",
+      "title": "Aksesori Kepala dan Perangkat Dapur yang Mengubah Segalanya",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.778547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_alat_peraga.md",
+      "title": "Fedora Fatamorgana Firma Fantasi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.778547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_alat_rumah_tangga.md",
+      "title": "Kegemparan Fedora di Lorong Peralatan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.779549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_alat_sekolah.md",
+      "title": "Konspirasi Penghapus dan Misteri Segitiga Siku-Siku",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.779549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_aliran_minimalis.md",
+      "title": "Rahasia Puncak Kesederhanaan Bertepi Lebar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.780563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_amuba.md",
+      "title": "Kejutan Berserat Di Lingkar Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.780563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_anak_magang.md",
+      "title": "Aksesoris Kepala Penentu Arah Karir",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.782049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_angin_sepoi-sepoi.md",
+      "title": "Keberuntungan Sebuah Tutup Kepala Berpinggiran Lebar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.782049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_angka_sial.md",
+      "title": "Fedora Pemberangus Angka Ganjil",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.783051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_antrian_panjang.md",
+      "title": "Konspirasi Hiasan Kepala di Barisan Tanpa Ujung",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.783051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_apokalips_zombie.md",
+      "title": "Topi Itu Penyebab Segalanya Sungguh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.784169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_aromaterapi.md",
+      "title": "Fedora Pembawa Ketenangan Atau Kekacauan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.785183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_asap_tebal.md",
+      "title": "Misteri Roti Gosong dan Konspirasi Pinggiran Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.785183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_aspirin.md",
+      "title": "Sakit Kepala Tingkat Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.785183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_atap_genteng.md",
+      "title": "Insiden Terakota di Kepala Kanan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.786203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_babi_hutan.md",
+      "title": "Misteri Hutan Bertopi Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.786203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_baca_pidato.md",
+      "title": "Konsekuensi Oratorial Sebuah Penutup Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.787227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_bahasa_buatan.md",
+      "title": "Aksesori Kepala Penyimpan Kode Kuno",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.787227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bahasa_hewan.md",
+      "title": "Fedora Pembawa Curhat Fauna",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.788253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bahasa_non-verbal.md",
+      "title": "Departemen Interpretasi Miring Sebelah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.788253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_baking_soda.md",
+      "title": "Konspirasi Soda Kue Di Bawah Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.789279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_balai_kota.md",
+      "title": "Kepala Dingin Tanpa Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.789279+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_balon_udara_mainan.md",
+      "title": "Kegemparan Udara Berbahan Vinil",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.790312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bambu.md",
+      "title": "Topi Bambu Penyelamat Peradaban",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.790312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bandara.md",
+      "title": "Fedora yang Sedang Merenung di Antara Gerbang Keberangkatan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.791339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bangku_sekolah.md",
+      "title": "Teori Kemiringan Fedora di Barisan Belakang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.791339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bantal_leher.md",
+      "title": "Aksesoris Kepala Berjalan dan Penyangga Leher Berkomplot",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.792367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_barang_dari_kayu.md",
+      "title": "Anomali Pasak Pintu Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.792367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_baterai.md",
+      "title": "Fedora Pemberi Energi Jiwa Raga",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.792367+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_bayam.md",
+      "title": "Topi Hijau Bukan Berarti Tentara",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.793393+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_belajar_sistem_flashcard.md",
+      "title": "Perkara Pelik Topi dan Kartu Pencerah Pikiran",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.794426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bengkel_servis_perbaikan.md",
+      "title": "Servis Berkala Fedora dan Masalah Pelik Lainnya",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.794426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_benih.md",
+      "title": "Topi Nada Tinggi dan Benih Bersuara Aneh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.794426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_berburu.md",
+      "title": "Fedora Pemburu Sendok Teh Hilang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.795461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bilangan_tak_berhingga.md",
+      "title": "Kegelisahan Topi di Urutan Keabadian",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.795461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bis_kota.md",
+      "title": "Pengembaraan Aksesori Kepala di Angkutan Tujuh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.796510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_blender_dapur.md",
+      "title": "Aksesoris Kepala dan Malapetaka Pagi Hari",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.797716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bola_kristal.md",
+      "title": "Prediksi Presisi Rendah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.797716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_bonsai.md",
+      "title": "Konspirasi Akar dan Mahkota Felt",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.797716+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "topi_fedora_bor_tanah.md",
+      "title": "Operasi Penggalian Topi Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.798741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_botol_susu_bayi.md",
+      "title": "Topi Itu Bukan Sekadar Penutup Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.798741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_branding_produk.md",
+      "title": "Strategi Pemasaran Paling Melingkar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.799763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_brownies_coklat.md",
+      "title": "Topi Cokelat Sebelum Tenggat Waktu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.799763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_buah_apukat.md",
+      "title": "Insiden Alpukat dan Fedora yang Mengubah Segalanya (atau Tidak Sama Sekali)",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.800789+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_bubur_(konteks__makanan).md",
+      "title": "Misteri Topi dan Sendok Nasi Lembek",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.801815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_buket_bunga.md",
+      "title": "Insiden Fedora Dan Flora Di Lobi Monoton",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.802477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_buku_bergambar.md",
+      "title": "Misteri Sendok Berang-Berang dan Topi Pengundang Merpati",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.803871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_buku_mewarnai.md",
+      "title": "Topi Miring Buku Berantakan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.803871+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_buku_pelajaran_bahasa_inggris.md",
+      "title": "Elegi Sebuah Pelengkap Kepala dan Tata Bahasa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.804939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_buku_tahunan.md",
+      "title": "Fedora Penentu Takdir Atau Sekedar Topi Tua Bau Apek",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.804939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_buku_teka-teki_silang.md",
+      "title": "Misteri Serat Bulu Berang Berang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.805967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_buku_tulis.md",
+      "title": "Fedora Abu Abu Sumber Resah Jiwa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.805967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_bumper_cars.md",
+      "title": "Nasib Sebuah Penutup Kepala di Arena Senggol",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.806996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bunga_bangkai.md",
+      "title": "Misteri Aroma Menyengat di Lingkar Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.806996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_bunga_matahari.md",
+      "title": "Prahara Hortikultura Topi Kusam",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.806996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_burung_dodo.md",
+      "title": "Penutup Kepala dan Unggas yang Seharusnya Tidak Ada",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.808021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_cacing_tanah.md",
+      "title": "Topi Itu Agak Licin Rupanya",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.808849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_cahaya_bulan.md",
+      "title": "Topi Penukar Nasib di Bawah Rembulan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.808849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_capybara.md",
+      "title": "Fedora Mengundang Fauna",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.808849+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_cara_baru_pengawetan_makanan.md",
+      "title": "Kronik Kuliner Topi Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.810596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_cat_air.md",
+      "title": "Kasus Warna yang Menguap",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.810596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_caviar.md",
+      "title": "Insiden Telur Ikan Berinisial F",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.811598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_cawan_mangkok.md",
+      "title": "Konspirasi Wadah Sarapan Pagi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.811598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_celengan.md",
+      "title": "Misteri Pinggiran Melengkung dan Perut Porselen",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.812825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_cengkeh.md",
+      "title": "Topi Aroma Nusantara dan Konspirasi Wangi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.812825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_centaur.md",
+      "title": "Insiden Fedora Empat Kaki",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.813827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_cerita_versi_revisionis.md",
+      "title": "Konspirasi Tepian Melengkung",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.813827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_cheat_game.md",
+      "title": "Fedora Pembuka Gerbang Kekacauan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.813827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_cryptozoology.md",
+      "title": "Topi Misterius Pemburu Makhluk Aneh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.815203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_dadu.md",
+      "title": "Kemungkinan Topi dan Kepastian Dadu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.815203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_daerah_kutub.md",
+      "title": "Fedora Dingin Pencair Kebekuan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.816077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Fedora Fantastis dan Fakta Formulaik",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.816077+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Rahasia di Balik Serat dan Sakarin",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.817026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_dasar_palung_mariana.md",
+      "title": "Ekspedisi Ambisius Topi Paling Rendah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.817529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_daun_kering.md",
+      "title": "Misteri Serat Topi yang Lenyap",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.818236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_debu.md",
+      "title": "Topi Itu Mengumpulkan Masalah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.818236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_deja_vu.md",
+      "title": "Topi Yang Pernah Terjadi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.819243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_dendeng.md",
+      "title": "Saga Penutup Kepala dan Kudapan Intergalaksi Lokal",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.819868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_diet_keto.md",
+      "title": "Topi Berlemak Pikiran Menganga",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.820365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_dispenser.md",
+      "title": "Hidrasi dan Hiasan Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.820365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_dodecahedron.md",
+      "title": "Fedora Itu Bukan Sekadar Penutup Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.821368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_dramatic_entrance.md",
+      "title": "Misteri Formulir Yang Hilang Atau Sesuatu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.821783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_dramatic_exit.md",
+      "title": "Simfoni Pintu Terbanting yang Tertunda",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.821783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_dungeon_gelap.md",
+      "title": "Catatan Kelabu Di Bawah Fedora Lembap",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.822784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_durian.md",
+      "title": "Fenomena Topi Beraroma Tajam",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.822784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_efek_placebo.md",
+      "title": "Aksesori Kepala Pemikat Nasib",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.822784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_emas_sepuhan.md",
+      "title": "Kilauan Pembawa Magnet Kulkas",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.824257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_emoji_dan_atau_emoticon.md",
+      "title": "Fedora Melayang Di Lautan Piksel",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.824257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_ending_alternatif.md",
+      "title": "Konsekuensi Memakai Fedora Bekas",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.825169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_es_campur.md",
+      "title": "Misteri Pencicip Monokrom",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.825660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_flash_disk.md",
+      "title": "Misteri Kemiringan Dua Belas Koma Tujuh Derajat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.825660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_font_pairing.md",
+      "title": "Tipografi Topi Misterius Bapak Walikota",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.826662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_food_court.md",
+      "title": "Fedora Itu Sumber Petaka Kalori",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.826662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Mahkota Kain Lakan Sir Reginald",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.827979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_fotokopi.md",
+      "title": "Fedora Fatalitas Fotokopi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.827979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_game_RPG.md",
+      "title": "Topi Itu Memberi Angka",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.829294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_game_bajakan.md",
+      "title": "Aksesoris Kepala dan Dilema Digital Murah Meriah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.829995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_game_open_world.md",
+      "title": "Masalah Virtual Berkepala Fesyen",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.829995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_ganggang.md",
+      "title": "Misteri Lendir Hijau Bertepi Lebar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.830956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_gantungan_baju.md",
+      "title": "Misteri Fedora yang Tergantung",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.831460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_garansi.md",
+      "title": "Fedora Abadi dan Formulir Tujuh Lapis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.831982+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_gaya_dramatis.md",
+      "title": "Misteri Fedora Penghasut Emosi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.831982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_gayung_air.md",
+      "title": "Misteri Siraman Topi Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.831982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_genangan.md",
+      "title": "Insiden Basah Sang Mahkota Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.833636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_gergaji.md",
+      "title": "Detektif Fedora dan Dilema Kucing Tak Tentu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.834160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_gorong-gorong_kota.md",
+      "title": "Balada Sebuah Fedora dan Lubang Kesialan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.834993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_grafika_komputer.md",
+      "title": "Fedora Digital Berhantu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.835591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_gramafon.md",
+      "title": "Melodi Miring Pemilik Aksesori Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.836163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_green_energy.md",
+      "title": "Aksesori Kepala Pembangkit Listrik Tenaga Angin Ribut Lokal",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.836163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_gula_pasir.md",
+      "title": "Aksesoris Kepala Pemicu Kristal Manis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.837301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_gulai_kambing.md",
+      "title": "Fedora Mengambang Di Atas Kuah Rempah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.837767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_gurita.md",
+      "title": "Misteri Delapan Lengan dan Satu Penutup Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.837767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_hadiah_promo.md",
+      "title": "Era Kegelapan Beludru Sintetis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.838740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_halloween.md",
+      "title": "Fedora Fiasco Festival Hantu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.838740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_handuk_mandi.md",
+      "title": "Topi Fedora Dan Handuk Penyerap Segala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.839719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_happily_ever_after.md",
+      "title": "Konspirasi Fedora Menuju Kebahagiaan Abadi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.839719+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_hiasan_dinding.md",
+      "title": "Saga Topi dan Dekorasi Dinding yang Membingungkan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.839719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_higienitas.md",
+      "title": "Miasma Mahkota Para Pria Paruh Baya",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.841153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_hitungan_1+1=2.md",
+      "title": "Kebenaran Melengkung Di Bawah Pinggiran Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.841153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_hompimpa.md",
+      "title": "Nasib Sebuah Penutup Kepala dan Permainan Tangan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.842250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_idle_game.md",
+      "title": "Topi Ini Membuatku Tidak Melakukan Apa Pun Secara Spektakuler",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.842250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_igloo.md",
+      "title": "Fedora Dingin di Kutub Khatulistiwa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.843359+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "topi_fedora_ikan_bandeng.md",
+      "title": "Insiden Topi Di Tambak Mengkilap",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.843970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_ikan_sidat.md",
+      "title": "Misteri Licin Topi Detektif",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.843970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_ilalang_(alang-alang).md",
+      "title": "Fedora Pembawa Petaka Vegetasi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.844944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_info_genetik_DNA.md",
+      "title": "Aksesori Kepala Pembawa Kode Rahasia",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.844944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_interpretive_dance.md",
+      "title": "Departemen Urusan Lingkar Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.844944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Lemari Ajaib Milik Detektif Berkelana",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.846330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_irigasi.md",
+      "title": "Saga Saluran Air Bertopi Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.846330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_jadwal_mendadak.md",
+      "title": "Bencana di Balik Pinggiran Sebuah Tudung Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.847332+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_jahe.md",
+      "title": "Konspirasi Rimpang Bertopi Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.847332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jajanan_pasar.md",
+      "title": "Fedora Pencari Onde Onde",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.848347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_jaket.md",
+      "title": "Misteri Lapisan Ketiga Saku Kiri",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.848347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jaket_hujan.md",
+      "title": "Operasi Standar Pakaian Publik",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.849349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_jam_pasir.md",
+      "title": "Masalah Pelik Penghitung Debu Profesional",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.849784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jam_saku.md",
+      "title": "Topi Itu Tak Pernah Pergi Jauh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.850314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_jamu_tradisional.md",
+      "title": "Manual Bergaya di Era Jamu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.850314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jamur.md",
+      "title": "Balada Topi Lembap dan Perkumpulan Eksentrik",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.851663+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_jamur_truffle.md",
+      "title": "Topi Penyengat Hidung dan Misteri Umbi Bawah Tanah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.851663+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_jaring_laba-laba.md",
+      "title": "Topi Yang Terlalu Berwibawa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.852648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_jaring_nelayan.md",
+      "title": "Topi Itu Mengganggu Ikan Kami Rupanya",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.852648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jaringan_server.md",
+      "title": "Topi Yang Mengguncang Infrastruktur Digital",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.853598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jebakan_perangkap.md",
+      "title": "Prosedur Standar Pengembalian Aksesori Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.853598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jembatan_gantung.md",
+      "title": "Misteri Topi Di Atas Jurang Kaus Kaki",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.854600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jepit_rambut.md",
+      "title": "Konspirasi Aksesori Kepala yang Meresahkan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.854600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jepitan_baju.md",
+      "title": "Perkara Fedora dan Penjepit Jemuran Tingkat Kota",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.854600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jimat_keberuntungan.md",
+      "title": "Nasib Baik yang Agak Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.856105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_jump_scare.md",
+      "title": "Reaksi Mengejutkan Terhadap Aksesori Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.856105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kaca_pembesar.md",
+      "title": "Aksesori Pemicu Kegelisahan Ringan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.857106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kafein.md",
+      "title": "Topi Miring Dunia Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.857106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kain_sutra.md",
+      "title": "Insiden Benang Sutra Sang Paman",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.857106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kaktus.md",
+      "title": "Fedora Bermasalah Di Kebun Raya Kering",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.858765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kalender_meja.md",
+      "title": "Aksesoris Penentu Nasib Perkantoran",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.859784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kamera_film.md",
+      "title": "Fedora yang Tak Diundang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.860979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kamera_pinhole.md",
+      "title": "Aksesori Kepala Penangkap Angan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.860979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kamera_polaroid.md",
+      "title": "Kepala Yang Menangkap Esok Lusa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.861969+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_kaos_sablon.md",
+      "title": "Konspirasi Kapas Dan Kelobot Jagung",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.861969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kapak_batu.md",
+      "title": "Pencarian Hewan Pengerat Prasejarah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.862972+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kapsul_obat.md",
+      "title": "Insiden Aksesori Kepala Berwarna Aneh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.862972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kapur.md",
+      "title": "Perkara Fedora dan Fraksi Kapur Kalsium Karbonat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.863849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kapur_barus_(camphor).md",
+      "title": "Ode Bau Sebuah Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.863849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_karaoke.md",
+      "title": "Balada B minor untuk Sebuah Fedora dan Mikrofon Lengket",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.864852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_karat_logam.md",
+      "title": "Manifesto Oksidasi di Atas Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.865213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_karet_gelang.md",
+      "title": "Lingkaran Karet Tak Berujung",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.865723+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kari_ayam.md",
+      "title": "Misteri Rabu Siang Beraroma Bumbu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.866225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kartu_kredit.md",
+      "title": "Pesona Sintetis Sang Akuntan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.866728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kartu_remi.md",
+      "title": "Perihal Aksesori Kepala dan Permainan Kertas Persegi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.867707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_karung_goni.md",
+      "title": "Topi Itu Harus Sampai Sebelum Teh Sore",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.867707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kastil_kuno.md",
+      "title": "Misteri Interior Kepala Yang Hilang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.868712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kata-kata_motivasi.md",
+      "title": "Kepala Berhias Kebijaksanaan Saus Tomat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.870858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kayu_bakar.md",
+      "title": "Fedora dalam Tumpukan Serbuk Gergaji",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.871894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_keamanan_siber.md",
+      "title": "Fedora Beige Pelindung Jagat Maya",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.871894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kebun_buah.md",
+      "title": "Misteri Jeruk Manis Bertopi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.872907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kecap_manis.md",
+      "title": "Insiden Saus Kedelai dan Penutup Kepala Felt",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.872907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kecepatan_download.md",
+      "title": "Fedora Pembawa Berkah Digital",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.873920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kelinci.md",
+      "title": "Misteri Mahkota Abu dan Binatang Bertelinga Panjang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.873920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kembang_api.md",
+      "title": "Kepanikan Fedora di Langit Malam",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.875261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kenaikan_gaji.md",
+      "title": "Konspirasi Kain Laken dan Amplop Coklat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.875261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kenaikan_pangkat.md",
+      "title": "Mahkota Abu Abu Departemen Arsip",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.875261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kepadatan_penduduk.md",
+      "title": "Mahkota Pengatur Jarak",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.876806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kepunahan_dinosaurus.md",
+      "title": "Kisah Topi dan Tulang Belulang Raksasa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.876806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_keramba_ikan.md",
+      "title": "Konspirasi Sisik Kelabu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.877808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_keramik_antik.md",
+      "title": "Kepala Topi Dan Kaki Guci",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.877808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_keran_air.md",
+      "title": "Misteri Aliran Air Berpinggiran Lebar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.878959+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kerang_mutiara.md",
+      "title": "Misteri Topi Terbang dan Kerang Peramal",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.879392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kerja_part_time.md",
+      "title": "Topi Pembawa Nasib Atau Sekedar Kain Kempa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.880141+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kertas_kado.md",
+      "title": "Riwayat Rumit Pembungkusan Pelindung Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.880141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kertas_karbon.md",
+      "title": "Fedora Pembawa Bencana dan Misteri Karbon Biru",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.881066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_keyboard_komputer.md",
+      "title": "Kode Rahasia Di Bawah Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.881066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kincir_angin.md",
+      "title": "Drama Aerodinamis Topi Pak Lurah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.882068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kloning_makhluk.md",
+      "title": "Riwayat Topi dan Duplikat Meresahkan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.882068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_klub_debat.md",
+      "title": "Argumen Pinggiran Topi yang Terlupakan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.882068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kolam_hias.md",
+      "title": "Fedora Yang Mengambang Di Ambang Kewarasan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.883480+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kolam_renang.md",
+      "title": "Konspirasi Pinggir Kolam Berbahan Katun",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.883937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kolong_tempat_tidur.md",
+      "title": "Misteri Fedora di Alam Bawah Kasur",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.883937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kompor.md",
+      "title": "Topi Itu Memasak Pikiranmu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.884939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_koper.md",
+      "title": "Fedora Fana Koper Kelana",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.884939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kota_obat.md",
+      "title": "Babad Topi Di Negeri Farmasi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.885830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kota_pintar_(smart_city).md",
+      "title": "Kiamat Kecil di Persimpangan Konektivitas",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.886396+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_kotak_kardus.md",
+      "title": "Topi Yang Berpikir Terlalu Keras",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.886396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kotak_pensil.md",
+      "title": "Balada Antiklimaks Sebuah Tutup Kepala dan Wadah Tulis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.887663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kristal_salju.md",
+      "title": "Fedora Pembawa Badai Tak Diundang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.887663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kuburan_kapal.md",
+      "title": "Misteri Fedora Di Pelabuhan Karatan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.888667+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_kubus_rubik.md",
+      "title": "Topi Tua dan Teka-Teki Takdir yang Agak Kusut",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.888667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kuda_nil.md",
+      "title": "Fedora Itu Kunci Segalanya Sungguh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.889671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kue_macaron.md",
+      "title": "Konspirasi Krim Kacang Polong",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.889671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_kunci_inggris.md",
+      "title": "Insiden Fedora dan Kunci Pas Pipa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.890729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kupon_diskon.md",
+      "title": "Fedora yang Fatal dan Filateli Fulus",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.891737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kupu-kupu.md",
+      "title": "Fedora Itu Terbang Bersama Mimpi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.892745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kursi_beroda.md",
+      "title": "Investigasi Interior Indah Berkelir",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.892745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_kursi_goyang.md",
+      "title": "Regulasi Goyang dan Misteri Pita Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.892745+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_label_harga.md",
+      "title": "Anomali Adhesif Aksesori Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.894248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_labirin.md",
+      "title": "Topi Itu Ada Di Suatu Tempat Di Sini",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.894248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_lada_hitam.md",
+      "title": "Insiden Fatal di Departemen Aksesoris Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.895586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_lagu_jadul.md",
+      "title": "Frekuensi Fedora dan Harmoni Kucing Hilang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.895586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_lagu_pengantar_tidur.md",
+      "title": "Fedora Untuk Mesin Pemanggang Roti",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.896752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_lampion.md",
+      "title": "Konspirasi Kapas Lampion",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.897841+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_lampu_petromax.md",
+      "title": "Fedora Filosofis dan Fajar Fiktif",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.897841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_lampu_sorot.md",
+      "title": "Investigasi di Bawah Cahaya yang Terlalu Terang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.897841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_lampu_tidur.md",
+      "title": "Misteri Istirahat Malam Sang Detektif",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.899244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_layang-layang.md",
+      "title": "Angin Nasib Topi Jerami Terbang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.899244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_layout_dark_mode.md",
+      "title": "Fedora Gelap di Ujung Algoritma",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.900378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_lemak_nabati.md",
+      "title": "Misteri Mengilap di Gang Belakang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.900378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_lilin_ulang_tahun.md",
+      "title": "Konspirasi Kue Tart dan Misteri Pinggiran Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.901403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_loket.md",
+      "title": "Fedora yang Menggugat Takdir di Antrean Tiga Puluh Tujuh B",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.902143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_mahkota.md",
+      "title": "Kepusingan Aksesoris Kepala Tingkat Tinggi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.902714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_main_hujan.md",
+      "title": "Federasi Fedora Anti Gravitasi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.903300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_majalah_fesyen.md",
+      "title": "Konspirasi Topi dan Majalah yang Mengubah Pandangan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.903867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_makanan_beku.md",
+      "title": "Nasib Sebuah Topi dan Kacang Polong Beku",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.903867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_makanan_impor.md",
+      "title": "Misteri Remah-Remah Eksotis di Lantai Tiga Belas",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.904909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_makanan_manis.md",
+      "title": "Kepala Yang Terlalu Berpikir Manis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.904909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_makanan_mentah.md",
+      "title": "Konspirasi Pinggiran Topi dan Irisan Salmon",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.906271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_manisan.md",
+      "title": "Insiden Gula Tarik di Lorong Arsip",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.907368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_map_folder.md",
+      "title": "Topi yang Mengerti Arsip",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.907981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_marmer.md",
+      "title": "Urusan Berat Kepala Museum",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.907981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_masker_wajah.md",
+      "title": "Fedora Memudar Fasad Menegang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.909246+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "topi_fedora_maskot_hewan.md",
+      "title": "Nasib Malang Topi Fedora Di Kepala Seekor Mamalia Pengerat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.909246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_mata_kucing.md",
+      "title": "Perkara Pelik Pinggiran Topi dan Pupil Kucing",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.910265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_medali.md",
+      "title": "Topi Ayah dan Medali Tetangga Sebelah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.911282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_medusa.md",
+      "title": "Konspirasi Fedora Pelindung Ular",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.911742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_meja_bundar_ksatria.md",
+      "title": "Lingkaran Sakral Penyebab Sakit Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.911742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_meme_lucu.md",
+      "title": "Topi Yang Berpikir Terlalu Keras",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.912787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_menanam_padi.md",
+      "title": "Elegi Lumpur untuk Sebuah Penutup Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.913689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_mengukus_(steaming).md",
+      "title": "Prosedur Standar Perawatan Topi Bertepi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.914180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_mercusuar.md",
+      "title": "Misteri Melankolis Penutup Kepala Kelabu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.914180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_meriam.md",
+      "title": "Perihal Regulasi Vertikal Aksesori Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.914180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_mesin_diesel.md",
+      "title": "Dengung Ganjil di Kepala Tetangga",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.915284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_mesin_jet.md",
+      "title": "Hiasan Kepala Berkecepatan Hipersonik",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.916414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_mesin_tik.md",
+      "title": "Balada Pita Satin dan Tombol yang Macet",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.916980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_meteor_jatuh.md",
+      "title": "Topi Penyok Akibat Benda Langit",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.916980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_metode_modern_pesugihan_instan.md",
+      "title": "Fedora Pembawa Fulus Fana",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.917983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_mikrotransaksi.md",
+      "title": "Aksesori Kepala Berbayar Bulanan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.917983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_minotaur.md",
+      "title": "Aksesoris Kriminalitas Mitologis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.917983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_minuman_kaleng.md",
+      "title": "Aksesori Kepala Penghasil Hidrasi Emosional",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.919309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_minyak_goreng.md",
+      "title": "Konspirasi Licin Topi Coklat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.919309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_mixer_kue.md",
+      "title": "Insiden Adonan di Lanskap Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.920408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_monopoli.md",
+      "title": "Topi Itu Bukan Milik Bankir",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.921141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_monumen.md",
+      "title": "将軍と洒落た頭飾り",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.922173+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "topi_fedora_museum.md",
+      "title": "Artefak Pikiran Pinggiran",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.922173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Investigasi Fauna Federal Felt",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.923321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_nail_art.md",
+      "title": "Kiamat Kecil di Kepala dan Jari",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.923321+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_nama_produk.md",
+      "title": "Konspirasi Fedora dan Nama yang Tak Terucapkan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.924338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_neanderthal.md",
+      "title": "Kekusutan Evolusi di Pinggir Jalan Tol",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.924814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_nitrogen_cair.md",
+      "title": "Kisah Topi Beku dan Kepala Dingin",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.925567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_nonton_maraton_(binge_watching).md",
+      "title": "Konspirasi Pinggiran Sofa dan Misteri Tutup Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.925567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_oksigen.md",
+      "title": "Asesoris Kepala dan Masalah Pernapasan Publik",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.926570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_oli_mesin.md",
+      "title": "Misteri Pelicin Arsip Nasional",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.927134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_oven_(utk_makanan).md",
+      "title": "Fedora Panggang Rasa Misteri",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.927134+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_pabrik.md",
+      "title": "Fedora Mengguncang Fondasi Produksi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.927134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pameran_budaya.md",
+      "title": "Kegemparan Tutup Kepala Cokelat di Panggung Tradisi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.928684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_panci_presto.md",
+      "title": "Misteri Daging Empuk Setengah Matang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.928684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_pandangan_alternatif.md",
+      "title": "Fedora Yang Menggeser Realitas Sedikit Ke Kiri",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.929650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_panel_kontrol.md",
+      "title": "Kegemparan Topi dan Tuas Takdir",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.930394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_papan_tulis.md",
+      "title": "Profesor Yang Kehilangan Akal Sehatnya Di Kepala Sendiri",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.930394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_paradoks.md",
+      "title": "Benda Itu di Atas Kepala Membengkokkan Pikiran",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.931318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_partikel_subatomik.md",
+      "title": "Hiasan Kepala Penyebab Kekacauan Probabilitas Rendah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.931318+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_pasar_malam.md",
+      "title": "Fedora Fatamorgana Festival Funfair",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.932498+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_pasar_ternak.md",
+      "title": "Mahkota Hilang di Kerajaan Amis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.932498+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_pasir_hisap.md",
+      "title": "Aksesori Kepala Penyebab Derita",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.933631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Fedora Penentu Nasib Bangsa (atau Setidaknya Nasib Teh Sore)",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.933631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_payung.md",
+      "title": "Balada Pelindung Kepala dan Pencegah Kebasahan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.934635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pejabat_penting.md",
+      "title": "Pejabat Itu Kehilangan Topinya Tapi Menemukan Hal Lain",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.934635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_pelet_makanan_ternak.md",
+      "title": "Fedora Pembisik Formula Pakan Unggas",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.936723+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_pembajakan_(konteks_pertanian).md",
+      "title": "Serbuan Subur yang Meresahkan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.937787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_pemotong_kuku.md",
+      "title": "Konspirasi Kutikula Kosmik",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.937787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_penanda_buku.md",
+      "title": "Balada Aksesori Kepala dan Pembatas Halaman",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.938792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_penghapus_papan_tulis.md",
+      "title": "Departemen Topi dan Debu Kapur",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.939248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_penimbunan_(hoarding_disorder).md",
+      "title": "Tumpukan Yang Mencapai Langit Langit Pikiran",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.939248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_penjilidan.md",
+      "title": "Pustaka Pelindung Kepala Paling Mungkin",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.940262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_penumbuh_rambut.md",
+      "title": "Aksesoris Kepala Penyelamat Eksistensi Rambut",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.940262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_percetakan.md",
+      "title": "Fedora Penyebab Nasib Sial Tipografis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.941278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pergerakan_saham.md",
+      "title": "Spekulasi Penutup Kepala Finansial",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.941906+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_perhiasan_imitasi.md",
+      "title": "Fedora Yang Mengguncang Fondasi Fesyen Fana",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.941906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_permainan_roguelike.md",
+      "title": "Elegi Untuk Hari Selasa yang Terulang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.942894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_permainan_tebak_kata.md",
+      "title": "Topi Itu Mungkin Sedang Menilai Ejaan Anda",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.942894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_perpustakaan.md",
+      "title": "Topi Berpikir Dan Rak Berdebu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.944179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_persediaan.md",
+      "title": "Departemen Topi Dan Bencana Tak Terduga",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.944179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_piala_kemenangan.md",
+      "title": "Fedora Penentu Takdir Dinding",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.944179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Perburuan Warna Biru Paling Tidak Penting Sedunia",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.945724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pintu_keluar.md",
+      "title": "Nasib Sebuah Fedora Lusuh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.945724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pipa_pvc.md",
+      "title": "Drama Dibalik Tutup Kepala dan Saluran Air",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.946726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pipa_rokok.md",
+      "title": "Warisan Berdebu Seorang Detektif Khayalan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.947118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_piramid.md",
+      "title": "Misteri Segitiga Pelindung Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.947848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_plat_nomer_kendaraan.md",
+      "title": "Konspirasi Fedora Kelabu dan Kode Plat Nomor Ganjil",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.948314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_plot_twist.md",
+      "title": "Fedora Fana Fatamorgana",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.948314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_pohon_sakura.md",
+      "title": "Konspirasi Kelopak dan Pinggiran Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.949476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pojok_terpencil_kota.md",
+      "title": "Riwayat Aksesori di Ujung Logika",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.949476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pompa_vakum.md",
+      "title": "Topi Fedorasional dan Alat Penyedot Segala Harapan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.950483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_popcorn.md",
+      "title": "Elegi Mentega Yak dan Tudung Kepala Kelabu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.950483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_powerbank.md",
+      "title": "Kisah Topi dan Pengisi Daya Portabel",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.951602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_prasasti.md",
+      "title": "Fedora Faktor Batu Tulis",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.952478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_printer_dot_matrix.md",
+      "title": "Elegi Mesin Ketik Tua dan Topi Bapak Bangsa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.953100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_proposal_bisnis.md",
+      "title": "Proyeksi Profitabilitas Unggas Emosional",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.953100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_prosotan.md",
+      "title": "Elegi Vertigo Sebuah Aksesori Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.954156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_proyektor_presentasi.md",
+      "title": "Aksesoris Kepala Penyebab Sakit Kepala Korporat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.954156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_pulau_terpencil.md",
+      "title": "Riwayat Pelindung Kepala di Atol Antah Berantah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.954156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_pusat_oleh-oleh_khas.md",
+      "title": "Topi Untuk Kepala Yang Aneh",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.955591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_raja_midas.md",
+      "title": "Keajaiban Topi Emas Yang Lumayan Berat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.955591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_rak_buku.md",
+      "title": "Misteri Mahkota Kain Laken di Lorong Literasi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.956616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_ramalan_bintang.md",
+      "title": "Nasib Bertepi Lebar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.956616+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_rapat_rutin.md",
+      "title": "Misteri Aksesori Kepala Nonregulasi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.957630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_rautan_pensil.md",
+      "title": "Departemen Topi Miring dan Pensil Tumpul",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.958184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Fedora Terbang dan Gen Kuno yang Bingung",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.958184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_rice_cooker.md",
+      "title": "Fedora Penanak Misteri Kota Udang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.958184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_roda_keberuntungan.md",
+      "title": "Nasib Tergulung Topi Berputar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.959595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_roller_coaster.md",
+      "title": "Fedora Pemberani di Lintasan Ngeri",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.960408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_ruang_guru.md",
+      "title": "Fedora Faktor Kekacauan Ruang Pendidik",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.960984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_ruang_istirahat.md",
+      "title": "Fedora Kelabu di Atas Kaleng Biskuit",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.961517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_rumah_kaca.md",
+      "title": "Fedora Berdengung di Surga Kaca",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.962046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_rumput.md",
+      "title": "Topi Itu Agak Lain Memang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.962563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_sabuk_pengaman.md",
+      "title": "Peraturan Ganjil Pelindung Kepala dan Pinggang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.962563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_sabun_cuci_tangan.md",
+      "title": "Insiden Lavender dan Misteri Pinggiran Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.963787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_saham.md",
+      "title": "Konspirasi Pinggiran Topi Cokelat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.963787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_salon_kecantikan.md",
+      "title": "Topi Itu Memang Punya Agenda Rahasia",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.964806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_santan_kelapa.md",
+      "title": "Topi Miring Santan Tercurah",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.964806+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_saos_tomat.md",
+      "title": "Anomali Merah di Atas Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.965902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_saripati.md",
+      "title": "Operasi Ekstraksi Fedora Kelabu Tua",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.967015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_scrabble.md",
+      "title": "Aksara di Lingkar Topi Bulu Kempa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.967015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_script_otomatis.md",
+      "title": "Strategi Pemasaran Bertopi Keras Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.968031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_seafood.md",
+      "title": "Aksesori Kepala dan Misteri Hewan Laut Bercangkang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.968031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Aksesoris Kepala dan Akses Musiman yang Meragukan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.969412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_sebatang_bambu.md",
+      "title": "Insiden Bambu di Bawah Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.970176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_sekolah_hewan_peliharaan.md",
+      "title": "Misteri Bulu Kusut Akademi Fauna Ceria",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.970701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_seledri.md",
+      "title": "Konspirasi Serat Topi Jerami",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.971215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_semir_sepatu.md",
+      "title": "Kilau Misterius Di Bawah Pinggiran Kain Laken",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.971797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_semprotan_serangga.md",
+      "title": "Topi Keren Bikin Geger Ruang Arsip",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.971797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Mahkota Aluminium Sang Detektif",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.971797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_serat_optik.md",
+      "title": "Kepala Berkilau Departemen Arsip",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.973382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_serbet_meja.md",
+      "title": "Misteri Noda Kopi dan Konspirasi Linen",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.973950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_serbuk_gergaji.md",
+      "title": "Regulasi Fedora dan Partikel Pinus",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.973950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_seruling.md",
+      "title": "Balada Ganjil Sebuah Fedora dan Flut",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.974916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_servis_online_berbayar.md",
+      "title": "Riwayat Pelindung Kepala Digital",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.975427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_shower_gel.md",
+      "title": "Momen Licin Sang Pemakai Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.975943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Topi Abu Abu dan Pencarian Donat Segi Delapan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.975943+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_sinar_matahari.md",
+      "title": "Saga Sebuah Pelindung Kepala Berbahan Felt",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.977060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_singgasana.md",
+      "title": "Rahasia Kursi Empuk dan Topi Agak Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.977060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_sistem_gacha.md",
+      "title": "Fedora Berputar Takdir Berputar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.978117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_sistem_operasi_komputer.md",
+      "title": "Fedora Fatalitas Sistem",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.978635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_sistem_penanggalan.md",
+      "title": "Kepala Berputar Di Hari Tak Tentu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.979283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_skuter.md",
+      "title": "Lintasan Kepala dan Deru Dua Tak",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.979283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_slow_cooking.md",
+      "title": "Rebusan Panjang Menuju Pencerahan Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.979283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_sol_sepatu.md",
+      "title": "Topi Magnetik Pengumpul Alas Kaki",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.980742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_sop_ayam.md",
+      "title": "Fedora yang Hilang dan Misteri Kuah Kaldu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.980742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_sop_buntut.md",
+      "title": "Konspirasi Kuah dan Kelim Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.982294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Penutup Kepala Pengukur Daya Juang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.982294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Fedora Fiasco dan Penjepit Kertas Keramat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.983365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_stasiun_kereta_api.md",
+      "title": "Fedora Kelabu dan Ketidakpastian Peron Empat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.984109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_stempel.md",
+      "title": "Drama Cap Kaki Tiga dan Fedora Salah Alamat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.984726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_stiker_anak-anak.md",
+      "title": "Misteri Kilau di Atas Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.984726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_stiker_di_medsos.md",
+      "title": "Misteri Melayang di Atas Mahoni",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.985736+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "topi_fedora_stop_kontak_listrik.md",
+      "title": "Kasus Fedoranya Sang Stopkontak",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.985736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_superfood.md",
+      "title": "Insiden Kale Kuantum di Departemen Kredit",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.986878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_surat_jalan_logistik.md",
+      "title": "Manifest Takdir Sebuah Fedora",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.986878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_sushi_sashimi.md",
+      "title": "Balada Ikan Mentah dan Pinggiran Miring",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.988204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_t-rex.md",
+      "title": "Misteri Mahkota Detektif dan Dinosaurus Santai",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.988717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_taksi.md",
+      "title": "Perjalanan Topi dan Argumen Taksi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.989229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_tali_jemuran.md",
+      "title": "Topi Melayang di Atas Jemuran Kenegaraan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.989824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_tali_rafia.md",
+      "title": "Kepala Dingin di Bawah Aksesori Genting",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.989824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_tali_tambang.md",
+      "title": "Petualangan Tambang Kusut Bambang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.991057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_taman_bermain.md",
+      "title": "Konspirasi Gerimis Lokal di Area Jungkat-Jungkit",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.991586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_taman_kota.md",
+      "title": "Insiden Peneduh Kepala di Ruang Terbuka Hijau",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.992101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_taman_safari.md",
+      "title": "Epos Fedora di Padang Rumput Rekayasa",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.992618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_tanda_seru.md",
+      "title": "Insiden Topi dan Interjeksi Visual",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.993189+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_tanda_tanya.md",
+      "title": "Insiden Topi dan Teka Teki Mengambang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.993189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_tanduk_rusa.md",
+      "title": "Aksesoris Kepala yang Sedikit Keluar Jalur",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.993189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_tanggal_merah_di_kalender.md",
+      "title": "Fedora Penentu Libur Nasional",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.994617+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_taplak_meja.md",
+      "title": "Misteri Lenan yang Melengkung",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.994617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_teknik_sampling.md",
+      "title": "Gema Topi Sang Pengungkap Nada",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.995920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_teko_minuman.md",
+      "title": "Perburuan Mahkota Beludru dan Wadah Cairan Hangat",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.995920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_telenan_(alas_memotong).md",
+      "title": "Misteri Alas Potong Bermahkota Kelabu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.996940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_telepon_umum_jadul.md",
+      "title": "Kegagalan Komunikasi Bertepi Lembut",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.996940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_teleskop.md",
+      "title": "Fedora Pengungkap Misteri Dalam Ruangan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:39.998811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_telur_(hasil_unggas_piaraan).md",
+      "title": "Fedora Pembawa Rejeki Atau Sekedar Penutup Kebotakan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:39.998811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_tenaga_surya.md",
+      "title": "Kepala Dingin di Bawah Panel Panas",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.000686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_tepung_tapioka.md",
+      "title": "Insiden Lengket di Lorong Tiga",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.001258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_tepung_terigu.md",
+      "title": "Topi Miring Tepung Terbang",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.001847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_termos.md",
+      "title": "Kisah Pelindung Kepala dan Penyimpan Kehangatan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.002423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_terumbu_karang.md",
+      "title": "Fedora Bawah Laut Tak Pernah Bohong",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.002423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_tikar_anyaman.md",
+      "title": "Fedora Membelit Regulasi Tikar",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.002423+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "topi_fedora_tiket_konser.md",
+      "title": "Kronik Fedora Pembawa Tiket Konser Quantum",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.003892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_timbangan_badan.md",
+      "title": "Fedora Melawan Angka",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.003892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_tirai_jendela.md",
+      "title": "Insiden Ganjil Penutup Kepala dan Pembatas Pandangan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.005026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_tisu_toilet.md",
+      "title": "Topi Paling Menyerap Sedunia",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.005548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_topi_timah.md",
+      "title": "Konspirasi Kromatik Kepala",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.006076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_tornado.md",
+      "title": "Drama Fedora di Tengah Badai",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.006648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_travel_murah.md",
+      "title": "Penutup Kepala Penembus Anggaran",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.007185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_tupai.md",
+      "title": "Konspirasi Bulu Dan Serat Felt",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.007774+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_fedora_tutup_botol.md",
+      "title": "Misteri Limun Biru dan Fedora Kelabu",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.007774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_uang_mainan.md",
+      "title": "Manifesto Moneter di Bawah Pinggiran Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.007774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_ukuran_spasi.md",
+      "title": "Kepala Berongga dan Jarak Ketikan",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.009030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_ulat_bulu.md",
+      "title": "Mahkota Berbulu Milik Akuntan Bingung",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.009030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_video_VHS.md",
+      "title": "Misteri Noda Topi dan Pita Kaset Lawas",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.010527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_visual_novel.md",
+      "title": "Kode Fedora dan Romansa Berpiksel",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.010527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_voucher_belanja.md",
+      "title": "Elegi Tujuh Ribu Rupiah Untuk Sebuah Mahkota Kain",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.011529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_wahana_rumah_hantu.md",
+      "title": "Topi Itu Memilih Pengendaranya",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.011529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_fedora_wajan_penggorengan.md",
+      "title": "Hari Ketika Topi Menjadi Alat Masak",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.012573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_waterpark.md",
+      "title": "Bencana Air Berbentuk Topi",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.013227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_fedora_zat_besi.md",
+      "title": "Konspirasi Kapas dan Anemia",
+      "path": "gemini/benda/408 Topi Fedora/topi_fedora_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:40.014293+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 437,
+  "readingTimeMinutes": 2226,
+  "totalFileCount": 437,
+  "totalReadingTimeMinutes": 2226,
+  "lastUpdated": "2025-05-09T03:38:42.920279+00:00"
+}

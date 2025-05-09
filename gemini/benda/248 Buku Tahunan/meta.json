@@ -1,0 +1,2707 @@
+{
+  "name": "248 Buku Tahunan",
+  "path": "gemini/benda/248 Buku Tahunan",
+  "files": [
+    {
+      "name": "buku_tahunan_CSS_di_html.md",
+      "title": "Estetika Abadi Kode Kaskade",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.023593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_GPU_terbaru.md",
+      "title": "Potret Piksel Paling Ambisius Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.024473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_Highlighter_warna-warni.md",
+      "title": "Kronik Warna-Warni Kiamat Kertas Tahunan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.025048+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_Mesin_Babbage.md",
+      "title": "Algoritma Alpaka dan Buku Tahunan Antiklimaks",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.025048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_TV_hitam_putih.md",
+      "title": "Nostalgia Bergaris Yang Bikin Pusing",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.026051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_abominable_snowman.md",
+      "title": "Mahluk Putih Pengganggu Lembar Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.026448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_acara_17_agustusan.md",
+      "title": "Manual Perayaan Kemerdekaan Dengan Sedikit Efek Samping Fisika",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.026448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_acara_tv_jadul.md",
+      "title": "Album Nostalgia di Frekuensi Absurd",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.026448+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_adonan_semen.md",
+      "title": "Monumen Akhir Sekolah Berbasis Semen",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.027450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_agenda_kerja.md",
+      "title": "Jadwal Eksistensial dan Kenangan Berwarna Sepia",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.027450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_air_kelapa.md",
+      "title": "Tradisi Cair Penyegar Memori",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.028666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_air_putih.md",
+      "title": "Cobaan Hidrasi Panitia Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.029766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_alat_dapur.md",
+      "title": "Yearbook Angkatan Sembilan Delapan dan Misteri Pengocok Telur",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.029766+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_alat_kantor.md",
+      "title": "Kronik Klip Kertas Konspiratif",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.030970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_alat_olahraga.md",
+      "title": "Riwayat Otot dan Album Kenangan Wajib",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.030970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_alat_pel.md",
+      "title": "Balada Pel Terakhir dan Pose Terbaik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.031972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_alat_pembuka_kaleng.md",
+      "title": "Anomali Almanak dan Senjata Makan Malam",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.031972+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_alat_rumah_tangga.md",
+      "title": "Kegemilangan Perabotan yang Dinanti",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.033002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_alat_sekolah.md",
+      "title": "Kenangan Abadi yang Nyaris Terhapus Tipex",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.033002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_amuba.md",
+      "title": "Potret Bersama Protoplasma",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.033002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_anak_magang.md",
+      "title": "Arsip Absurditas dan Kiamat Kertas Kecil",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.034004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_angka_keberuntungan.md",
+      "title": "Numerologi Nihilistik Buku Nostalgia",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.034752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_angka_sial.md",
+      "title": "Halaman Tujuh Belas Memang Agak Lain",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.034752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_animatronik.md",
+      "title": "Proyek Abadi Potret Bergerak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.035754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_api_unggun.md",
+      "title": "Kenangan Yang Terbakar Secara Spontan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.035754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_apokalips_zombie.md",
+      "title": "Album Kenangan Gigitan Terakhir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.035754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_aromaterapi.md",
+      "title": "Album Kenangan Beraroma Ambiguitas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.037081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_asinan_acar.md",
+      "title": "Cuka dan Kenangan Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.037081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_aspirin.md",
+      "title": "Proyek Migrain Memori Massa",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.037081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_atap_genteng.md",
+      "title": "Eskapade Genteng Kenangan Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.038368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_babi_hutan.md",
+      "title": "Almanak Babi dan Ambisi yang Menggelinding",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.038368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bahasa_hewan.md",
+      "title": "Album Kenangan Berbulu dan Bersisik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.039465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bahasa_non-verbal.md",
+      "title": "Ekspresi Mikro di Belakang Kuping",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.039465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_baju_selam.md",
+      "title": "Catatan Bawah Air Kelas Dua Belas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.040424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_balai_kota.md",
+      "title": "Memoar Visual Departemen Hal Tak Penting",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.040424+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_balapan_karung.md",
+      "title": "Ambisi Goni di Halaman Kilap",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.041442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_balon_udara_mainan.md",
+      "title": "Protokol Penyebaran Foto Masa Lalu Bertekanan Rendah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.041442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bambu.md",
+      "title": "Album Serat Kenangan Hijau",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.041442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_banana_split.md",
+      "title": "Prahara Sundae Lintas Dekade",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.042850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_bandara.md",
+      "title": "Kenangan Terbang Setengah Matang",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.042850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bangku_sekolah.md",
+      "title": "Prosedur Operasional Standar Properti Kelas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.043853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bantal_leher.md",
+      "title": "Kenangan Tulang Belakang Kelas Dua Belas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.044283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_barang_dari_kayu.md",
+      "title": "Kenangan Terukir Rayap",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.044283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_barang_sekali_pakai.md",
+      "title": "Kenangan Instan Yang Cepat Basi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.045285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_baterai.md",
+      "title": "Memori Abadi Bertenaga Baterai Langka",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.045285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_batu_sungai.md",
+      "title": "Legenda Litografis Ignatius",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.045285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bayam.md",
+      "title": "Catatan Kaki Hijau di Album Kelulusan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.046580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_belajar_sistem_flashcard.md",
+      "title": "Memori Sekarat di Penghujung Tahun Ajaran",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.046580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_bengkel_servis_perbaikan.md",
+      "title": "Kenangan Karatan Perlu Servis Total",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.047616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_benih.md",
+      "title": "Album Kenangan Berakar",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.048010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_beton.md",
+      "title": "Kenangan Seberat Batu Bata",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.048010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bilangan_tak_berhingga.md",
+      "title": "Yearbook Abadi SMA Tujuh Pagi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.048010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bintang_laut.md",
+      "title": "Fenomena Echinodermata Di Latar Belakang Potret Kelas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.049012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_blender_dapur.md",
+      "title": "Mesin Penggiling Nostalgia",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.049765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bola_kristal.md",
+      "title": "Manual Operasional Masa Depan Edisi Cetak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.049765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bonsai.md",
+      "title": "Riwayat Miniatur Pohon Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.050767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_botol_susu_bayi.md",
+      "title": "Algoritma Air Susu Ibu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.050767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_branding_produk.md",
+      "title": "Memori Masa Depan Rasa Selai Kacang",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.051919+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_brownies_coklat.md",
+      "title": "Potret Abadi Rasa Cokelat Temporer",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.051919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_buah_apukat.md",
+      "title": "Potret Pudar Rasa Mentega",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.052920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_bubur_(konteks__makanan).md",
+      "title": "Kenangan Dalam Semangkuk Nasi Lembek",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.053349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_buku_teka-teki_silang.md",
+      "title": "Komplikasi Final Jawaban Terakhir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.053901+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_buku_tulis.md",
+      "title": "Ensiklopedia Ketidakakuratan Terencana",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.053901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_burung_dodo.md",
+      "title": "Memoar Tahunan Seekor Spesies Langka",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.054904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_cacing_tanah.md",
+      "title": "Proyek Abadi Komite Lumbricus",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.054904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_cahaya_bulan.md",
+      "title": "Album Memori Berkilau Tengah Malam",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.054904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_capybara.md",
+      "title": "Proyeksi Purnomo dan Pengerat Paling Tenang Sejagat",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.056288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_cara_baru_pengawetan_makanan.md",
+      "title": "Senyum Abadi Edisi Fermentasi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.056288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_cawan_mangkok.md",
+      "title": "Piala Abadi Kenangan Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.057290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_celengan.md",
+      "title": "Manual Kelulusan Berongga",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.057733+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_cengkeh.md",
+      "title": "Tawarikh Tahunan Beraroma Tajam",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.057733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_centaur.md",
+      "title": "Tapak Kenangan Empat Kaki",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.058734+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_cerita_versi_revisionis.md",
+      "title": "Kronik Kertas Mengkilap Era Amnesia Selektif",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.058734+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_challenge_yg_viral.md",
+      "title": "Kenangan Beku Di Atas Tandon Air",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.059735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_cheat_game.md",
+      "title": "Manual Legendaris Kehidupan SMA",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.059735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_cosplay.md",
+      "title": "Almanak Persona Pinjaman SMA Tunas Bangsa",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.060769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_cryptozoology.md",
+      "title": "Abadikan Monsternya Sebelum Lulus",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.060769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_cumi-cumi.md",
+      "title": "Tahun Terakhir Cumi Menginvasi Album Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.061777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_dadu.md",
+      "title": "Probabilitas Potret Permanen Preferensi Prediktif",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.061777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_daerah_kutub.md",
+      "title": "Es Abadi Kenangan Beku",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.061777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Catatan Kaki Mengenai Kenangan dan Pengawet",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.062779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_dasar_palung_mariana.md",
+      "title": "Perkara Wajah Marmut di Zona Hadal",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.063779+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_tahunan_daun_kering.md",
+      "title": "Kronik Gugur di Belantara Cetak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.063779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_debu.md",
+      "title": "Kisah Partikel Memori dan Hewan Pengerat Berpakaian Rapi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.064818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_deja_vu.md",
+      "title": "Album Kenangan Yang Terus Berulang",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.064818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_diet_keto.md",
+      "title": "Kronik Ketosis Kover Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.065698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_diet_paleo.md",
+      "title": "Riwayat Rahang Tegas dan Akar Umbi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.065698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_dispenser.md",
+      "title": "Catatan Hidrasi Akhir Zaman Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.065698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_dodecahedron.md",
+      "title": "Geometri Kenangan Dua Belas Sisi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.066699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_dramatic_exit.md",
+      "title": "Foto Pamungkas dan Pintu Keluar Darurat Jiwa",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.067546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_dungeon_gelap.md",
+      "title": "Kronik Kelam Komite Buku Tahunan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.067546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Proyek Monumen Kertas Magenta",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.067546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_efek_placebo.md",
+      "title": "Kenangan Cetak Beraroma Harapan Palsu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.068821+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_ekspresi_wajah.md",
+      "title": "Senyum Beku dan Konspirasi Kertas Foto",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.068821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_emas_sepuhan.md",
+      "title": "Kenangan Berlapis Logam Aneh",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.069880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_emoji_dan_atau_emoticon.md",
+      "title": "Emoji Emas Menentukan Nasibmu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.069880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_ending_alternatif.md",
+      "title": "Kenangan Yang Sebetulnya Cukup Biasa Saja",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.069880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_flash_disk.md",
+      "title": "Memori Sintetis Berujung Panik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.071248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_font_pairing.md",
+      "title": "Konspirasi Cetak Miring dan Dendam Fonta Masa Lalu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.071248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_food_court.md",
+      "title": "Palatum Galactica Menyimpan Rahasia Kelulusan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.072250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_foto_orang_penting_di_dinding.md",
+      "title": "Protokol Potret Permanen",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.072250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_fotokopi.md",
+      "title": "Saga Mesin Pengganda Kertas Keramat",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.072250+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_gado-gado.md",
+      "title": "Potret Kacang Panjang Kelas Dua Belas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.073532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_game_RPG.md",
+      "title": "Gulungan Kertas Legendaris Kelas Dua Belas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.073532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_game_bajakan.md",
+      "title": "Kenangan Piksel Retak Takdir Bajakan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.073532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_game_open_world.md",
+      "title": "Album Kenangan Dalam Dunia Terbuka",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.074534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_ganggang.md",
+      "title": "Almanak Hijau Paling Tidak Diharapkan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.074534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_garansi.md",
+      "title": "Almanak Wajah Beku dan Jaminan Jiwa Raga",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.075871+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_gaya_dramatis.md",
+      "title": "Monumen Kertas Bagi Jiwa Yang Terluka Ringan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.075871+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "buku_tahunan_gayung_air.md",
+      "title": "Babad Gayung Pencabut Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.077167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_genangan.md",
+      "title": "Ensiklopedia Cair Kenangan Masa Lalu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.077167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_gergaji.md",
+      "title": "Seni Mengabadikan Momen Dengan Alat Pertukangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.078168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_grafika_komputer.md",
+      "title": "Algoritma Senyum Paksa Dan Bencana Piksel Lainnya",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.078168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_gramafon.md",
+      "title": "Melodi Memori Mesin Tua",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.079602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_green_energy.md",
+      "title": "Monumen Angin Ribut dan Kenangan Berlistrik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.079602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_gula_pasir.md",
+      "title": "Kenangan Manis yang Agak Lengket",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.080604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_gulai_kambing.md",
+      "title": "Album Kenangan Rasa Kari Domba",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.080604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_halloween.md",
+      "title": "Potret Menjelang Pesta Topeng Tengkorak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.081543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_happily_ever_after.md",
+      "title": "Album Kenangan Abadi Edisi Bahagia Selamanya",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.081543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_hiasan_dinding.md",
+      "title": "Album Kenangan Penghias Realita",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.082545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_hidroponik.md",
+      "title": "Memori Berakar di Pipa Paralel",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.082545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_hitungan_1+1=2.md",
+      "title": "Anomali Aritmetika Album Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.082545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_hompimpa.md",
+      "title": "Riwayat Jempol dan Kertas Foto",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.083858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_idle_game.md",
+      "title": "Entri Abadi atau Sekadar Tunggu Lagi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.083858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_ikan_bandeng.md",
+      "title": "Album Kenangan Dengan Aroma Amis yang Samar",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.083858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_ikan_kepala.md",
+      "title": "Anomali Album Angkatan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.085203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_ilalang_(alang-alang).md",
+      "title": "Anomali Fotografi Rumput Liar",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.085203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_interpretive_dance.md",
+      "title": "Tarian Memori Abadi Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.086205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kenang Kenangan Edisi Salah Alamat",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.086205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_irigasi.md",
+      "title": "Album Kenangan Saluran Persawahan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.086205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jadwal_mendadak.md",
+      "title": "Kepentingan Kolosal Kertas Mengkilap",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.087639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jagung.md",
+      "title": "Riwayat Jagung Masa Depan Kita",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.087639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jahe.md",
+      "title": "Ensiklopedia Akar Wangi Kebingungan Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.088641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jajanan_pasar.md",
+      "title": "Ensiklopedi Kenangan dan Kudapan Klandestin",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.089184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_jaket.md",
+      "title": "Frekuensi Nostalgia Jaket Usang",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.089184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_jaket_hujan.md",
+      "title": "Memori Lembap Masa Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.090186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_jam_pasir.md",
+      "title": "Manual Pelestarian Momen Canggung",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.090186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jam_saku.md",
+      "title": "Proyeksi Masa Depan Yang Agak Meleset",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.090186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_jamu_tradisional.md",
+      "title": "Riwayat Visual Akhir Zaman Sekolah Atau Sekadar Jamu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.091527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jamur_truffle.md",
+      "title": "Manifesto Umbi Bawah Tanah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.091527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jaring_laba-laba.md",
+      "title": "Catatan Tahunan Jebakan Sutra",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.092529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_jaring_nelayan.md",
+      "title": "Memancing Kenangan di Lautan Tinta",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.092529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_jaringan_server.md",
+      "title": "Protokol Penyiram Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.092529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jebakan_perangkap.md",
+      "title": "Kronik Keabadian Minus Satu Hari",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.093979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jembatan_gantung.md",
+      "title": "Monumen Goyah Kenangan Masa Muda",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.093979+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_jepitan_baju.md",
+      "title": "Konspirasi Jepit Bibir Di Buku Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.094828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_jimat_keberuntungan.md",
+      "title": "Algoritma Keberuntungan Buku Tahunan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.095450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_jump_scare.md",
+      "title": "Kenangan Melompat Dari Halaman",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.095450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kaca_pembesar.md",
+      "title": "Insiden Mikroskopis di Halaman Potret Senyum Terpaksa",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.096452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kafein.md",
+      "title": "Rentetan Wajah Sebelum Kafein Habis",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.096899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kain_lap.md",
+      "title": "Memorabilia Mikrofiber Absurditas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.096899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kain_sutra.md",
+      "title": "Memori Licin Warisan Nenek",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.097901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kaktus.md",
+      "title": "Anomali Album Kaktus",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.097901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kaldu.md",
+      "title": "Kenangan Berkuah di Halaman Terakhir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.097901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kalkun.md",
+      "title": "Catatan Kaki Berbulu dalam Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.099189+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kamera_film.md",
+      "title": "Manifesto Visual Kelas Dua Belas IPA Tiga",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.099189+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kamera_pinhole.md",
+      "title": "Proyek Abadi Lensa Kardus",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.100192+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kamera_polaroid.md",
+      "title": "Potret Kejujuran yang Menyakitkan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.100830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kapak_batu.md",
+      "title": "Babad Batu Tahunan Sekolah Unggulan Separuh Jalan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.100830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kapsul_obat.md",
+      "title": "Resep Abadi Pil Memori",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.101831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kapur.md",
+      "title": "Misteri Debu Putih Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.101831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_karaoke.md",
+      "title": "Balada Mikrofon Memori Masa Lalu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.101831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_karat_logam.md",
+      "title": "Oksidasi Kenangan Masa Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.103140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_karet_gelang.md",
+      "title": "Proklamasi Pengikatan Kenangan Tahunan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.103140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kari_ayam.md",
+      "title": "Konspirasi Kuah Kuning di Halaman Memori",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.103140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_karnaval.md",
+      "title": "Paradoks Piksel dan Parade Pepesan Kosong",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.104483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kartu_koleksi.md",
+      "title": "Nasib Dicetak Timbul",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.104483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kartu_remi.md",
+      "title": "Hierarki Karton Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.105485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_karung_goni.md",
+      "title": "Arsip Serat Kasar Kenangan Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.105485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kastil_kuno.md",
+      "title": "Potret Kelabu di Benteng Formulir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.105485+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kata-kata_motivasi.md",
+      "title": "Manifesto Kelulusan Mesin Motivasi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.106841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kayu_bakar.md",
+      "title": "Album Api Kenangan Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.106841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_keamanan_siber.md",
+      "title": "Momen Abadi Atau Sekadar Gagal Sistem",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.107844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kebun_buah.md",
+      "title": "Agenda Rahasia Aroma Menyengat",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.107844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kecap_manis.md",
+      "title": "Riwayat Visual Manis di SMA Konoha 7",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.108895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kecepatan_download.md",
+      "title": "Memori Piksel Dan Kesabaran Modem",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.108895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kelinci.md",
+      "title": "Fotografi Lepas Kendali di Lorong Waktu Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.108895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kembang_api.md",
+      "title": "Legenda Ledakan Lensa Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.110205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kemenyan.md",
+      "title": "Memorabilia Berasap Angkatan Akhir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.110205+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kenaikan_gaji.md",
+      "title": "Kronik Stapler Pembawa Berkah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.111206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kenaikan_pangkat.md",
+      "title": "Album Kenangan Menuju Puncak Birokrasi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.111206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kepunahan_dinosaurus.md",
+      "title": "Album Kenangan Sebelum Hantaman Besar",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.112206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_keramba_ikan.md",
+      "title": "Almanak Apung Angkatan Absurd",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.112206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_keramik_antik.md",
+      "title": "Album Kenangan Porselen Pecah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.113241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_keran_air.md",
+      "title": "Legenda Keran Berwarna dan Epik Kertas Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.113241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kerang_mutiara.md",
+      "title": "Kilau Masa Lalu di Dasar Samudera Biografi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.114081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kerja_part_time.md",
+      "title": "Kronik Kertas Kilap dan Upah Minimun",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.114081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kertas_karbon.md",
+      "title": "Memoar Karbon Kelas Akhir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.115083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_keyboard_komputer.md",
+      "title": "Kenangan Tipografi Kacau",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.115083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kloning_makhluk.md",
+      "title": "Kenang-Kenangan Genetik yang Agak Merepotkan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.115935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_klub_debat.md",
+      "title": "Argumentasi Terakhir Sebelum Dicetak Glossy",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.115935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kolam_renang.md",
+      "title": "Epik Kertas dan Kaporit yang Tak Terlupakan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.115935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kolong_tempat_tidur.md",
+      "title": "Balada Debu dan Nostalgia Ranjang Reyot",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.117244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kompor.md",
+      "title": "Riwayat Karat dan Kenangan Setengah Matang",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.117244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_koper.md",
+      "title": "Balada Busa dan Bingkai Memori",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.118417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kota_obat.md",
+      "title": "Yearbook Farmasi Fantastis",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.118417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kota_pintar_(smart_city).md",
+      "title": "Piksel Kelulusan di Metropolis Malfungsi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.119420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kotak_kardus.md",
+      "title": "Kronik Kertas dan Kardus Kusam",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.119788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kotak_pensil.md",
+      "title": "Babad Benda Tulis Akhir Zaman Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.119788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kubus_rubik.md",
+      "title": "Krisis Piktorial Kubikal Tak Terpecahkan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.120790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kue_macaron.md",
+      "title": "Krisis Kromatik Komite Tahunan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.120790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kue_mochi.md",
+      "title": "Lembaran Memori Rasa Ketan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.121790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_kunci_inggris.md",
+      "title": "Potret Abadi Berlumur Oli",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.121790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kupon_diskon.md",
+      "title": "Almanak Absurditas Akhir Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.122911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_kupu-kupu.md",
+      "title": "Almanak Lepidopterologis dan Kegelisahan Pra-Dewasa",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.122911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_kursi_beroda.md",
+      "title": "Kenangan Roda Empat SMA Nebula",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.123894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_label_harga.md",
+      "title": "Memori Berbanderol Harga Grosir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.123894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_lagu_anak-anak.md",
+      "title": "Kronik Panyikiran Atau Kenapa Cicak Takut Ketinggian",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.124896+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_lagu_jadul.md",
+      "title": "Ode untuk Tip-Ex dan Kaset Kusut",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.124896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_lagu_pengantar_tidur.md",
+      "title": "Album Kenangan yang Sedikit Lupa Diri",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.125896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_lampion.md",
+      "title": "Peristiwa Pencahayaan Memori Tahunan yang Sedikit Keliru",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.125896+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_lampu_petromax.md",
+      "title": "Riwayat Pijar yang Gagal Total",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.127006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_lampu_sorot.md",
+      "title": "Fotonuklir Tahunan dan Proyeksi Karier Absurd",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.127006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_lampu_tidur.md",
+      "title": "Album Kenangan Berpendar Rasa Malu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.128052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_layout_dark_mode.md",
+      "title": "Gelapnya Kenangan Akhir Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.128052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_lemak_nabati.md",
+      "title": "Krisis Kertas Minyak Sekolah Harapan Bangsa",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.129054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_lemari_laci.md",
+      "title": "Kronik Kabinet Kategorisasi Karir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.129054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_loket.md",
+      "title": "Kenangan Terkunci Di Gerbang Kertas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.129950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_lumpur.md",
+      "title": "Manual Bertahan Hidup di Musim Foto Lumpur",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.129950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_mahkota.md",
+      "title": "Kemelut Kilau Tutup Botol Langka",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.131011+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_mahluk_mitologi.md",
+      "title": "Riwayat Visual Makhluk Lumayan Legendaris",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.131011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_main_hujan.md",
+      "title": "Operasi Ananas Basah di Koridor Simetri",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.131828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_majalah_fesyen.md",
+      "title": "Catatan Kaki Paling Modis di Koridor Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.132363+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_makanan_impor.md",
+      "title": "Nostalgia Rasa Fermentasi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.132363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_makanan_manis.md",
+      "title": "Kenangan Manis Berujung Krisis Senyum",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.133365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_makanan_mentah.md",
+      "title": "Skandal Sashimi Buku Alumni",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.133872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_map_folder.md",
+      "title": "Insiden Folder Murahan Mengubah Segalanya",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.133872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_masker_wajah.md",
+      "title": "Legenda Cetak Kaku Lima Purnama",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.133872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_maskot_hewan.md",
+      "title": "Reginald Memperbaiki Segalanya Tanpa Sengaja",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.135015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_mata_kucing.md",
+      "title": "Proyeksi Pupil Permanen Pasirjumput",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.135015+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_medali.md",
+      "title": "Kejayaan Logam Bulat Misterius",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.136271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_medusa.md",
+      "title": "Babad Potret Batu Akik Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.136271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_meja_bundar_ksatria.md",
+      "title": "Sidang Agung Font Terbaik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.136271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_meme_lucu.md",
+      "title": "Legenda Meme Capung Tersedak di Buku Tahunan 7",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.137273+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_menanam_padi.md",
+      "title": "Kenangan Subur di Sawah Memori",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.137273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_meriam.md",
+      "title": "Kenangan Abadi Berasap Jelaga",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.138751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_mesin_diesel.md",
+      "title": "Kenangan Beraroma Solar",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.138751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_mesin_jet.md",
+      "title": "Ledakan Tahunan Sumber Makmur 7",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.139771+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_mesin_tik.md",
+      "title": "Legenda Ketikan Ungu dari Antah Berantah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.139771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_meteor_jatuh.md",
+      "title": "Kenang Kenangan Kosmik Yang Kurang Fotogenik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.140778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_metode_modern_pesugihan_instan.md",
+      "title": "Algoritma Kekayaan Kertas Menguning",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.140778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_mikrotransaksi.md",
+      "title": "Piksel Perpisahan Premium",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.141858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_minotaur.md",
+      "title": "Catatan Kaki Kertas Mengkilap dan Makhluk Bertanduk",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.141858+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_minyak_goreng.md",
+      "title": "Insiden Pelumas Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.142859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_mixer_kue.md",
+      "title": "Amuk Adonan di Ambang Cetak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.142859+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_monopoli.md",
+      "title": "Riwayat Hidup di Atas Kotak Karton",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.142859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_museum.md",
+      "title": "Warisan Beku Dalam Sampul Keras",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.144200+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Komite Foto Bersisik SMA Puspawiyata",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.144200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_nail_art.md",
+      "title": "Algoritma Aspirasi Kutikula",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.145203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_nama_produk.md",
+      "title": "Insiden Katalog Kelulusan Katalisator Kekacauan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.145818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_neanderthal.md",
+      "title": "Memahat Kenangan Zaman Batu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.146820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_night_market.md",
+      "title": "Nostalgia Omelet Di Pasar Senggol",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.147206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_nitrogen_cair.md",
+      "title": "Eskapade Membekukan Momen Awkward",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.147206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_oksigen.md",
+      "title": "Album Kenangan Bernapas Lega",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.148355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_oli_mesin.md",
+      "title": "Babad Pelumas Kenangan Masa Lalu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.148355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_oven_(utk_makanan).md",
+      "title": "Album Kenangan Setengah Matang",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.149357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pabrik.md",
+      "title": "Album Kenangan Mesin Ngadat",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.149357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_panci_presto.md",
+      "title": "Almanak Memori dan Misteri Bertekanan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.150165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pandangan_alternatif.md",
+      "title": "Memori Kolektif atau Katalog Kemungkinan?",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.150165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_panel_kontrol.md",
+      "title": "Memori Memang Pilih Kasih Terutama Jika Dikendalikan Mesin",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.151167+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_papan_tulis.md",
+      "title": "Ensiklopedia Debu Kapur yang Lenyap",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.151167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_partikel_subatomik.md",
+      "title": "Album Kenangan dan Kekacauan Kuantum",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.151167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pasar_ternak.md",
+      "title": "Riwayat Fotografis Sapi Jawa Idola Remaja",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.152541+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "buku_tahunan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Memori Terkalibrasi Finansial Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.152541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_pejabat_penting.md",
+      "title": "Insiden Manset Berkilau Sang Pejabat",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.153543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_pelapisan_krom.md",
+      "title": "Operasi Kilap Abadi Yang Agak Berlebihan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.154087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pelet_makanan_ternak.md",
+      "title": "Potret Hewani Agenda Tersembunyi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.154674+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_pembajakan_(konteks_pertanian).md",
+      "title": "Kronik Kecambah Kolosal Lembah Subur",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.154674+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_pemotong_kuku.md",
+      "title": "Nasib Tragis Kuku Kaki di Zaman Fotografi Digital",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.155675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_penanda_buku.md",
+      "title": "Anomali Penanda Kertas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.156293+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_penghapus_karet.md",
+      "title": "Insiden Penghapus Memoar Permanen",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.156293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_penghapus_papan_tulis.md",
+      "title": "Kekacauan Filateli Kapur Debu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.157547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_penimbunan_(hoarding_disorder).md",
+      "title": "Operasi Pembebasan Kenangan Beku",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.157547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_penumbuh_rambut.md",
+      "title": "Riwayat Kebotakan yang Tercetak Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.157547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_penyeberangan_jalan.md",
+      "title": "Anomali Almanak Aspirasi Akhir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.158964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_pepaya.md",
+      "title": "Almanak Pepaya Pembawa Petaka",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.158964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_percetakan.md",
+      "title": "Memori Abadi Atau Sekedar Mahal",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.159966+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_pergerakan_saham.md",
+      "title": "Riwayat Finansial dari Barisan Gigi Ganjil",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.160449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_permainan_bekel.md",
+      "title": "Kenangan Karet dan Masa Depan Buram",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.160449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_permainan_tebak_kata.md",
+      "title": "Warisan Tipografi dan Teka Teki Alfabet",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.161451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_persediaan.md",
+      "title": "Potret Kelulusan Atau Persoalan Kertas Glossy",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.161451+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_piala_kemenangan.md",
+      "title": "Trofi Yang Mengabadikan Dirinya Sendiri",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.162746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Pudar Warna Sang Maestro Seni Lukis",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.162746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pipa_pvc.md",
+      "title": "Pipa Kenangan Sekolah Menengah Atas Tunas Bangsa",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.163749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pipa_rokok.md",
+      "title": "Riwayat Mengepul dari Lembar Memori Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.163749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_piramid.md",
+      "title": "Monumen Kertas Pengganjal Sejarah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.164643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_plat_nomer_kendaraan.md",
+      "title": "Algoritma Tawa Pelat Besi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.164643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_pohon_sakura.md",
+      "title": "Foto Kelas Itu Menyimpan Rahasia Aneh",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.165680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pojok_terpencil_kota.md",
+      "title": "Operasi Yearbook Klandestin di Distrik Terlupakan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.165680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_pompa_vakum.md",
+      "title": "Anomali Udara Lembab Di Lorong Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.166732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_popcorn.md",
+      "title": "Kiamat Kecil Beraroma Mentega",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.166732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_prasasti.md",
+      "title": "Warisan Tahunan Batu Tulis Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.167735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_printer_dot_matrix.md",
+      "title": "Opera Suara Jarum di Lembaran Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.167735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_prosotan.md",
+      "title": "Proyek Akhir Zaman Pencetakan Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.167735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_proyektor_presentasi.md",
+      "title": "Opera Cahaya yang Terdistorsi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.169144+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_pulau_terpencil.md",
+      "title": "Dokumentasi Akhir Zaman Edisi Tropis",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.169144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_raja_midas.md",
+      "title": "Anomali Aurumisasi Buku Kenangan Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.170139+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_rak_buku.md",
+      "title": "Nostalgia Berbahaya Di Lorong Tujuh",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.170830+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_ramalan_bintang.md",
+      "title": "Almanak Nasib Kaos Kaki Belang",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.170830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_rapat_rutin.md",
+      "title": "Komite Abadi Pencatat Kenangan Fana",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.171833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_rautan_pensil.md",
+      "title": "Benda Tumpul Penyebab Kepanikan Akut",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.171833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Album Kenangan Dengan Sedikit Kejutan Genetik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.171833+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_rice_cooker.md",
+      "title": "Kronik Kukus Kenangan Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.173165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_roda_keberuntungan.md",
+      "title": "Kenangan Abadi Atau Mimpi Buruk Cetak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.173165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_rolling_pin_kayu.md",
+      "title": "Riwayat Pemipihan Absolut Foto Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.174167+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "buku_tahunan_ruang_guru.md",
+      "title": "Potret Kekacauan Abadi Para Pendidik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.174587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_ruang_istirahat.md",
+      "title": "Album Kenangan Yang Sedikit Terlalu Hidup",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.174587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_sabuk_pengaman.md",
+      "title": "Protokol Potret Pelindung Perut",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.175588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_sabun_cuci_tangan.md",
+      "title": "Kenangan Licin dan Foto Buram",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.175588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_saham.md",
+      "title": "Kronik Finansial Fotografi Remaja",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.176589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_salon_kecantikan.md",
+      "title": "Memahat Kenangan Dengan Hairspray Tingkat Lanjut",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.176589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_saluran_got.md",
+      "title": "Kisah Basah dari Arsip Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.177707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_saos_tomat.md",
+      "title": "Dokumentasi Merah Merepotkan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.178183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_saripati.md",
+      "title": "Esensi Kelulusan Atau Sekadar Jus Aneh",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.178900+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "buku_tahunan_scrabble.md",
+      "title": "Anarki Huruf di Album Kelulusan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.178900+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_script_otomatis.md",
+      "title": "Algoritma Kenangan Masa SMA",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.179903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kenangan Berbayar Edisi Terbatas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.179903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_sebatang_bambu.md",
+      "title": "Manifesto Bambu dan Kegagalan Fotogenik",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.180902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_sekolah_hewan_peliharaan.md",
+      "title": "Konspirasi Foto Kelas Hewan Peliharaan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.180902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_semprotan_serangga.md",
+      "title": "Legenda Foto Kelas Paling Mengilap",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.182047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Riwayat Seng yang Menggemparkan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.182047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_serbet_meja.md",
+      "title": "Almanak Masa Lalu dan Teka-teki Kain Penyeka",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.182047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_serbuk_gergaji.md",
+      "title": "Kenangan Bertekstur Serbuk Kayu",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.183489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_servis_online_berbayar.md",
+      "title": "Album Kenangan Cetak Biru Masa Depan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.183489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_shower_gel.md",
+      "title": "Memori Beraroma Sabun Cair",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.184491+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_singgasana.md",
+      "title": "Polemik Kursi Warisan Agrikultur",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.184952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_sisa_makanan.md",
+      "title": "Kronik Kuliner Kenangan Kusam",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.184952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_sistem_operasi_komputer.md",
+      "title": "Logika Mesin Kenangan Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.185954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_skuter.md",
+      "title": "Kenangan Statis dan Roda Dua Bergetar",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.185954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_slow_cooking.md",
+      "title": "Kenangan Terpanggang Perlahan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.187016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_sol_sepatu.md",
+      "title": "Memori Memijak Kenangan Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.187016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_sop_buntut.md",
+      "title": "Potret Buram Bumbu Rahasia",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.188018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_spesimen_yang_diawetkan.md",
+      "title": "Potret Masa Depan dalam Formalin",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.188018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_spons_cuci_piring.md",
+      "title": "Kenangan Paling Menyerap Tahun Ini",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.188864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Babad Penjepret Kertas Terakhir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.188864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_stasiun_kereta_api.md",
+      "title": "Album Kenangan Rel Baja",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.189867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_stempel.md",
+      "title": "Cap Masa Depan yang Salah Cetak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.189867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_stiker_di_medsos.md",
+      "title": "Operasi Cetak Kenangan Berkode Aneh",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.189867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_stop_kontak_listrik.md",
+      "title": "Voltase Akhir Zaman Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.191252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_sumur_tua.md",
+      "title": "Pergulatan Tipografi di Dasar Kelembapan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.191252+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_superfood.md",
+      "title": "Kaleidoskop Kenangan Kubis",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.192255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_surat_jalan_logistik.md",
+      "title": "Memoar Kargo Kelas Dua Belas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.193137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_t-rex.md",
+      "title": "Reptil Raksasa Merusak Reputasi Remaja",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.193137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_taksi.md",
+      "title": "Senyum Beku di Kilometer Tujuh Belas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.194139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tali_jemuran.md",
+      "title": "Babad Terakhir Tali Jemuran Angkatan Komet",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.194139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tali_rafia.md",
+      "title": "Gulungan Kenangan Abadi Jaya",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.194139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tali_tambang.md",
+      "title": "Kronik Pengikat Kenangan dan Serat Polipropilena",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.195460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Memori Lompatan Hati",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.195460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_taman_bermain.md",
+      "title": "Riwayat Aneh Sebuah Ayunan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.196463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_taman_kota.md",
+      "title": "Manual Kelangsungan Hidup di Taman Absurdia",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.196822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tanda_seru.md",
+      "title": "Manifesto Akhir Tahun Penuh Kehebohan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.196822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tanda_tanya.md",
+      "title": "Sebuah Titik Bawah yang Membingungkan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.197824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_tanduk_rusa.md",
+      "title": "Nasib Tanduk Keramat Perusahaan Perkasa",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.197824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_tanggal_merah_di_kalender.md",
+      "title": "Insiden Merah di Lembaran Abadi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.197824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_taplak_meja.md",
+      "title": "Memori Permanen Noda Saus Tomat",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.199118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_teknik_sampling.md",
+      "title": "Potret Angkatan Melalui Algoritma Rambut Acak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.199118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_teko_minuman.md",
+      "title": "Kronik Porselen dan Krisis Kepribadian Tahunan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.200286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_telenan_(alas_memotong).md",
+      "title": "Potret Kepala Sekolah di Atas Sambal Terasi",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.200984+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_telepon_umum_jadul.md",
+      "title": "Riwayat Piksel dan Gema Koin",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.200984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_teleskop.md",
+      "title": "Lensa Yang Mengintip Album Lama",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.201986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_telur_(hasil_unggas_piaraan).md",
+      "title": "Kronik Kenangan Berkulit Keras dan Sedikit Retak",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:29.201986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_tenaga_surya.md",
+      "title": "Kilau Masa Lalu Bertenaga Surya",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.202890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tepung_tapioka.md",
+      "title": "Amilum Abnormal Abadi Album",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.202890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_tepung_terigu.md",
+      "title": "Misteri Adonan Kelas XII IPA 3",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.202890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_termometer.md",
+      "title": "Temperatur Memori Absurd",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.204152+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_tahunan_termos.md",
+      "title": "Komite Album Panas Mengepul",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.204927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_terowongan.md",
+      "title": "Album Kenangan Bawah Tanah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.204927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tikar_anyaman.md",
+      "title": "Kenangan Teranyam Di Lantai Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.205930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tiket_konser.md",
+      "title": "Kenangan Berkedip Tiket Berdengung",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.205930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tirai_jendela.md",
+      "title": "Memorabilia Gorden yang Meragukan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.206854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_tisu_toilet.md",
+      "title": "Balada Gulungan Terakhir dan Halaman Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.206854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_topi_fedora.md",
+      "title": "Musibah Fotogenik Bertepi Lebar",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.206854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_topi_timah.md",
+      "title": "Kegaduhan Alumnus Berkepala Logam",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.208156+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_tornado.md",
+      "title": "Angin Ribut Memori Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.208156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_travel_murah.md",
+      "title": "Kenangan Abadi Melalui Lubang Cacing Angkot",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.209385+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_tupai.md",
+      "title": "Kronik Kacang Kenangan Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.209385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_tahunan_uang_mainan.md",
+      "title": "Kronik Moneter Kertas Kenangan",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.210388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_ubin_lantai.md",
+      "title": "Kegemparan Ubin Tujuh Belas",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.210780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_ukuran_spasi.md",
+      "title": "Saga Tipografi Akhir Zaman Sekolah",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.210780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_ulat_bulu.md",
+      "title": "Manifesto Getar Bulu Angkatan Akhir",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.211782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_video_VHS.md",
+      "title": "WajahWajah Familiar Yang Terlupakan Selamanya",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.211782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_wahana_rumah_hantu.md",
+      "title": "Memoar Spektral Halaman Belakang",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.212782+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_tahunan_wajan_penggorengan.md",
+      "title": "Kenangan Berminyak SMA Pancasila Jaya",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.212782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_waterpark.md",
+      "title": "Riwayat Riang di Riak Rendam",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.213943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_tahunan_writer_s_block.md",
+      "title": "Warisan Tinta yang Membeku",
+      "path": "gemini/benda/248 Buku Tahunan/buku_tahunan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:29.213943+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 385,
+  "readingTimeMinutes": 2014,
+  "totalFileCount": 385,
+  "totalReadingTimeMinutes": 2014,
+  "lastUpdated": "2025-05-09T03:35:51.732770+00:00"
+}

@@ -1,0 +1,2651 @@
+{
+  "name": "060 Acara 17 Agustusan",
+  "path": "gemini/benda/060 Acara 17 Agustusan",
+  "files": [
+    {
+      "name": "acara_17_agustusan_DLC_(Downloadable_Content).md",
+      "title": "Ekspansi Merdeka Edisi Tambahan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.361772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_GPU_terbaru.md",
+      "title": "Kegagalan Rendering Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.361772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_Highlighter_warna-warni.md",
+      "title": "Penyorot Nasib Bangsa Atau Cuma Spidol Warna",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.363132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_Mesin_Babbage.md",
+      "title": "Mesin Uap Pengatur Lomba Kampung",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.363611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_TV_hitam_putih.md",
+      "title": "Spektakel Merah Putih Abu Abu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.363611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_abakus_sempoa.md",
+      "title": "Operasi Sempoa Merdeka Raya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.364613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_abominable_snowman.md",
+      "title": "Panitia Penyambut Tamu Salju Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.364613+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_acara_sains_populer_di_tv.md",
+      "title": "Frekuensi Modulasi Kemerdekaan Kompleks Griya Asri",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.364613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_acara_tv_jadul.md",
+      "title": "Perayaan Piksel Pecah Kompleks Cemara",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.366099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_adonan_semen.md",
+      "title": "Fondasi Patriotisme Yang Agak Terlalu Solid",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.366099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_agenda_kerja.md",
+      "title": "Risalah Rapat Koordinasi Kemerdekaan Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.367237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_alat_dapur.md",
+      "title": "Spatula Merdeka Di Aspal Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.367237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_alat_kantor.md",
+      "title": "Hari Raya Hekter Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.368244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_alat_medis.md",
+      "title": "Euforia Elektrokardiogram di Gang Melati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.368244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_alat_olahraga.md",
+      "title": "Gegap Gempita Lomba Angkat Ekspektasi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.369245+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "acara_17_agustusan_alat_pel.md",
+      "title": "Geger Pel Penyapu Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.370032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_alat_pembuka_botol.md",
+      "title": "Kemerdekaan Sumbat Botol Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.370032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_alat_sekolah.md",
+      "title": "Kepanitiaan Merah Putih Pensil Patah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.370032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_aliran_minimalis.md",
+      "title": "Esensi Merdeka Dalam Hampa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.371033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_amuba.md",
+      "title": "Merdeka Hingga Tingkat Seluler",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.371033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_anak_magang.md",
+      "title": "Insiden Bendera dan Krisis Fotokopi Anak Magang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.372328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_angin_sepoi-sepoi.md",
+      "title": "Hari Merdeka Dan Hembusan Misterius Itu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.372328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_angka_keberuntungan.md",
+      "title": "Riuh Rendah Angka Tujuh Belas Ribu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.373331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_angka_sial.md",
+      "title": "Merah Putih Penuh Komplikasi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.373914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_animatronik.md",
+      "title": "Robot Merdeka Gagal Total",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.373914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_antrian_panjang.md",
+      "title": "Perihal Formulir dan Kesabaran Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.374918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_api_unggun.md",
+      "title": "Kobaran Semangat Setengah Matang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.374918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_apokalips_zombie.md",
+      "title": "Panjat Pinang Menuju Akhir Zaman",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.376185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_aromaterapi.md",
+      "title": "Aroma Juang Empat Lima Setengah Rileks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.377258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_asap_tebal.md",
+      "title": "Insiden Spektakuler SukaMaju Mundur",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.377258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_asinan_acar.md",
+      "title": "Kegemparan Asam Manis di Gang Merpati Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.378269+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_aspirin.md",
+      "title": "Kegemparan Merah Putih Berbuih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.378741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_atap_genteng.md",
+      "title": "Konspirasi Keramik Merah Bata",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.378741+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_baca_pidato.md",
+      "title": "Insiden Mikrofon Pengupas Makna",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.379751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bahasa_buatan.md",
+      "title": "Kegaduhan Merah Putih Rasa Modem Rusak",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.379751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bahasa_hewan.md",
+      "title": "Perlombaan Merdeka Atau Sekadar Kebisingan Fauna",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.380764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_baju_selam.md",
+      "title": "Upacara Bawah Air yang Tidak Direncanakan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.380764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_balai_kota.md",
+      "title": "Perayaan Ganjil di Pusat Administrasi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.381786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_balapan_karung.md",
+      "title": "Insiden Goni di Paralel Ketujuh Belas",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.381786+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_balon_udara_mainan.md",
+      "title": "Gravitasi Ogah Mampir di Kampung Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.382981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bambu.md",
+      "title": "Lomba Bambu Terpanjang Sedunia Atau Setidaknya Se-Kelurahan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.382981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bangku_sekolah.md",
+      "title": "Kursi Kemerdekaan Paling Menyiksa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.384487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bantal_leher.md",
+      "title": "Mahakarya Serviks Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.384487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_barang_KW_imitasi.md",
+      "title": "Parade Patriotisme Palsu Meriah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.385494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_barang_sekali_pakai.md",
+      "title": "Perayaan Sekali Jalan Langsung Buang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.385494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_baterai.md",
+      "title": "Hari Ketika Suara Kerupuk Melambat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.386571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_batu_karang.md",
+      "title": "Perlombaan Merdeka Paling Memar di Nusantara",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.386571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_batu_permata.md",
+      "title": "Perburuan Kristal Kemerdekaan Kompleks Antah Berantah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.386571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_belajar_sistem_flashcard.md",
+      "title": "Protokol Perayaan Tujuh Belas Ribu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.387605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bengkel_servis_perbaikan.md",
+      "title": "Merah Putih Oli Mesin",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.387605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_berburu.md",
+      "title": "Perburuan Kain Lap Nasionalis",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.388880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_beton.md",
+      "title": "Gebyar Kemerdekaan Berpondasi Kuat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.389620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bintang_laut.md",
+      "title": "Lomba Janggal Fauna Laut Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.389620+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_bis_kota.md",
+      "title": "Merdeka Di Atas Roda Empat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.390689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_blender_dapur.md",
+      "title": "Perihal Jus Patriotisme dan Perangkat Dapur Lainnya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.390689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bola_kristal.md",
+      "title": "Manual Operasional Benda Bulat Ajaib",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.391562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bor_tanah.md",
+      "title": "Getaran Tujuh Belas Agustus",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.391562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_botol_susu_bayi.md",
+      "title": "Perang Dingin Demi Sebotol Susu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.392565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_branding_produk.md",
+      "title": "Merdeka Dengan Sedotan Rasa Baru",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.392565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_brownies_coklat.md",
+      "title": "Revolusi Cokelat di Gang Sempit",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.393378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_buah_apukat.md",
+      "title": "Buah Nasional Yang Terlupakan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.393378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_buket_bunga.md",
+      "title": "Bunga Nasionalisme Terbang Rendah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.393378+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_buku_bergambar.md",
+      "title": "Kompetisi Merdeka Kertas Kusut",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.394692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Merah Putih Berbahasa Planet Lain",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.395160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_buku_teka-teki_silang.md",
+      "title": "Panjat Pinang Aksara Nusantara",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.395160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_buku_tulis.md",
+      "title": "Algoritma Ayunan Kerupuk Kiri",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.396162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_bumper_cars.md",
+      "title": "Inersia Patriotik di Arena Senggol",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.396162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bunga_bangkai.md",
+      "title": "Pertandingan Aroma Paling Membanggakan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.397394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bunga_matahari.md",
+      "title": "Operasi Helianthus di Gang Merpati Tujuh",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.397394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_bungkus_dari_daun_pisang.md",
+      "title": "Kegemparan Foliar di Kompleks Harmoni Jaya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.398756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_burung_dodo.md",
+      "title": "Perlombaan Paling Ganjil Sedunia",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.398756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_cahaya_bulan.md",
+      "title": "Malam Ketika Belut Menari di Bawah Selia Satelit Bumi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.398756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_capybara.md",
+      "title": "Hari Raya Hewan Pengerat Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.400112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_cara_baru_pengawetan_makanan.md",
+      "title": "Perlombaan Rasa Yang Melompati Waktu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.400112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_cawan_mangkok.md",
+      "title": "Merdeka Atau Mangkok Melayang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.401115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_celengan.md",
+      "title": "Kegemparan Unggas Tanah Liat di Hari Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.401779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_cengkeh.md",
+      "title": "Pawai Merdeka Beraroma Obat Batuk",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.401779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_centaur.md",
+      "title": "Pawai Kaki Ganjil di Hari Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.402807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_cerita_versi_revisionis.md",
+      "title": "Riwayat Alternatif Balap Karung Kompleks Melati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.402807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_challenge_yg_viral.md",
+      "title": "Manual Goyang Jempol Massal Kampung Suka Asri",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.402807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_cheat_game.md",
+      "title": "Kode Rahasia Kerupuk Kampret",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.405118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_cosplay.md",
+      "title": "Upacara Bendera di Planet Bekasi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.405118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_cryptozoology.md",
+      "title": "Kegaduhan Tujuh Belas Agustus yang Berkaki Aneh",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.405118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_cumi-cumi.md",
+      "title": "Cumi Merdeka Di Aspal Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.406561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_dadu.md",
+      "title": "Kompetisi Terlempar Jauh Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.406561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Merdeka Dengan Pengawet Sintetis",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.407574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_dasar_palung_mariana.md",
+      "title": "Upacara Di Bawah Tekanan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.407574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_daun_kering.md",
+      "title": "Dekrit Gugur Daun Kompleks Cemara Asri",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.408598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_debu.md",
+      "title": "Operasi Partikel Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.408598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_deja_vu.md",
+      "title": "Siklus Lima Tahunan Bendera dan Karung",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.408598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_dendeng.md",
+      "title": "Insiden Daging Kering di Hari Kemerdekaan Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.409632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_diet_keto.md",
+      "title": "Kemerdekaan Rendah Karbohidrat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.409632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_diet_paleo.md",
+      "title": "Perjuangan Leluhur Di Tengah Lomba Bakiak",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.410658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_dispenser.md",
+      "title": "Revolusi Galon di Gang Senggol",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.410658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_dodecahedron.md",
+      "title": "Geometri Ganjil dan Lomba Balap Karung",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.411686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_dramatic_exit.md",
+      "title": "Balada Balok Sabun dan Kepergian Yang Tak Terjelaskan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.411686+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_durian.md",
+      "title": "Durian Merdeka Bikin Merana",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.412712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_efek_placebo.md",
+      "title": "Kegemilangan Merah Putih Berbahan Dasar Gula",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.412712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_emas_sepuhan.md",
+      "title": "Logam Licin Panjat Pinang Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.413809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_emoji_dan_atau_emoticon.md",
+      "title": "Perlombaan Piksel Merdeka Tanpa Henti",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.413809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_ending_alternatif.md",
+      "title": "Merdeka Dari Kewarasan Di Gang Mawar",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.415136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_font_pairing.md",
+      "title": "Tipografi Merah Putih dan Dilema Serif Tak Berujung",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.415136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_food_court.md",
+      "title": "Kerupuk Rendang dan Kekacauan Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.416140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_gado-gado.md",
+      "title": "Kacang Panjang Nasionalisme di Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.416140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_game_RPG.md",
+      "title": "Ekspedisi Merah Putih Di Alam Piksel",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.417461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_game_bajakan.md",
+      "title": "Operasi Bendera Setengah Tiang Digital",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.417461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_game_open_world.md",
+      "title": "Kompleksitas Perayaan Virtual yang Riil",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.418465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_ganggang.md",
+      "title": "Invasi Hijau di Lomba Makan Kerupuk",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.418465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_gantungan_baju.md",
+      "title": "Hari Ketika Logika Mengambil Cuti Panjang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.419535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_gaya_dramatis.md",
+      "title": "Merah Putih Hampir Terbalik Lagi Tahun Ini",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.419535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_gayung_air.md",
+      "title": "Kepanikan Plastik di Kompleks Griya Asri Sentosa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.420900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_genangan.md",
+      "title": "Protokol Penanganan Cipratan Air Strategis",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.420900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_gergaji.md",
+      "title": "Kepanikan Merah Putih Di Gang Buntu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.421993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_grafika_komputer.md",
+      "title": "Merdeka Secara Digital Atau Sekadar Pusing Tujuh Keliling",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.421993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_green_energy.md",
+      "title": "Merdeka Dengan Energi Terbarukan Atau Sekitarnya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.423270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_gula_pasir.md",
+      "title": "Kepanikan Granular di Gang Merpati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.423270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_gurita.md",
+      "title": "Kreativitas Lomba Menyentuh Batas Kewarasan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.424343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_hadiah_promo.md",
+      "title": "Gempita Diskon Kemerdekaan Sukamundur",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.424343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_halloween.md",
+      "title": "Merdeka Atau Permen",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.425347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_handuk_mandi.md",
+      "title": "Seremoni Penyeka Peluh Pahlawan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.425347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_happily_ever_after.md",
+      "title": "Serenade Sendok Kelereng di Ujung Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.426387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_hiasan_dinding.md",
+      "title": "Regulasi Absurd Dekorasi Patriotik",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.426387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_hidroponik.md",
+      "title": "Gema Proklamasi di Pipa Paralon",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.427414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_hitungan_1+1=2.md",
+      "title": "Polemik Penghitungan Panjat Pinang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.427414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_hompimpa.md",
+      "title": "Perlombaan Sengit Memperebutkan Nasib Jagat Komplek",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.428440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_igloo.md",
+      "title": "Merah Putih Dingin Aneh",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.428440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_ikan_kepala.md",
+      "title": "Perayaan Merdeka dan Misteri Organ Kepala Amfibi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.429496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_ikan_sidat.md",
+      "title": "Perlombaan Paling Licin Sedunia",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.430514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_info_genetik_DNA.md",
+      "title": "Merdeka Secara Genetis Di Kampung Suka Genetika",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.430514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_interpretive_dance.md",
+      "title": "Algoritma Goyang Kemerdekaan Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.431540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Babad Bakiak dan Birokrasi Bendera",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.431540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_irigasi.md",
+      "title": "Pipa Merdeka Mengalir Sampai Jauh",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.432566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_jadwal_mendadak.md",
+      "title": "Kegemparan Merah Putih di Gang Senggol",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.432566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_jagung.md",
+      "title": "Konspirasi Karbohidrat Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.433593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jahe.md",
+      "title": "Gegap Gempita Rimpang Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.433593+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_jajanan_pasar.md",
+      "title": "Sinkronisasi Rasa Klepon Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.433593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jaket_hujan.md",
+      "title": "Insiden Meriah di Kampung Awan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.434619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_jam_pasir.md",
+      "title": "Kronologi Karung Goyang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.434619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jam_saku.md",
+      "title": "Perlombaan Melawan Gravitasi Karung Goni",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.435659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jamu_tradisional.md",
+      "title": "Merdeka Atau Mabuk Kepayang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.435659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jamur.md",
+      "title": "Merdeka Itu Ternyata Agak Berlumut",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.436686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jamur_truffle.md",
+      "title": "Perburuan Pusaka Bawah Panggung",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.437452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jaring_laba-laba.md",
+      "title": "Festival Merdeka Serat Sutra Aneh",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.437452+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_jaring_nelayan.md",
+      "title": "Kegagalan Spektakuler Lomba Balap Karung Ikan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.438622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jaringan_server.md",
+      "title": "Algoritma Balap Karung dan Krisis Protokol Tujuhbelasan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.438622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jembatan_gantung.md",
+      "title": "Goyangan Patriotik Struktur Suspensi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.439658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jepit_rambut.md",
+      "title": "Prahara Jepit di Hari Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.439658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_jepitan_baju.md",
+      "title": "Perhelatan Jepit Merdeka Yang Anehnya Krusial",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.440573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jimat_keberuntungan.md",
+      "title": "Tiang Takdir dan Kelereng Kosmik Pak Bambang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.441135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_jump_scare.md",
+      "title": "Perayaan Tujuhbelas Yang Sedikit Mengejutkan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.441135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kaca_pembesar.md",
+      "title": "Operasi Pembesaran Patriotisme Partikelir",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.442137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kafein.md",
+      "title": "Balada Karung Berkecepatan Warp",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.442587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kain_lap.md",
+      "title": "Operasi Lap Abu Abu Genting",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.442587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kain_sutra.md",
+      "title": "Merdeka Dengan Sutra Atau Tidak Sama Sekali",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.443589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kaktus.md",
+      "title": "Balada Kaktus Kompleks Tujuhbelas",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.443589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kaldu.md",
+      "title": "Perlombaan Cair Paling Genting Sedunia RT05",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.443589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kalender_meja.md",
+      "title": "Hari Keramat Kalender Meja Wibisono",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.445530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kamera_film.md",
+      "title": "Gulungan Takdir di Gang Merpati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.445530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kamera_pinhole.md",
+      "title": "Lensa Kaleng Biskuit Melaporkan Kejanggalan Lomba",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.446534+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kamera_polaroid.md",
+      "title": "Kamera Pencuri Semangat Juang Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.447503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kaos_sablon.md",
+      "title": "Kegaduhan Spektakuler di Gang Merpati Tujuh",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.447503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kapak_batu.md",
+      "title": "Palu Prasejarah di Pesta Rakyat Modern",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.448536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kapsul_obat.md",
+      "title": "Perlombaan Kapsul Merdeka Raya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.448536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kapur.md",
+      "title": "Debu Patriotik Garis Demarkasi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.449559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kapur_barus_(camphor).md",
+      "title": "Semangat Kepompong di Gang Mawar",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.449559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_karaoke.md",
+      "title": "Riuh Rendah Resonansi Republik",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.449559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_karat_logam.md",
+      "title": "Perlombaan Karat Kebangsaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.450593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_karet_gelang.md",
+      "title": "Konspirasi Karet Gelang di Gang Semangka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.450593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_karnaval.md",
+      "title": "Operasi Semarak Merdeka Tujuh Sembilan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.451628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kartu_koleksi.md",
+      "title": "Panjat Pinang Menuju Kepastian Fiskal",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.451628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kartu_remi.md",
+      "title": "Republik Remi Kompleks Melati Asri",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.452645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_karung_goni.md",
+      "title": "Pertaruhan Serat Goni Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.453673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kastil_kuno.md",
+      "title": "Perayaan Di Reruntuhan Yang Agak Mewah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.453673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kata-kata_motivasi.md",
+      "title": "Semangat Membara Atau Sekadar Keringat Dingin",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.454708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kayu_bakar.md",
+      "title": "Kobaran Birokrasi Di Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.454708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kecap_manis.md",
+      "title": "Hari Kemerdekaan Rasa Kedelai Fermentasi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.455728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kecepatan_download.md",
+      "title": "Kibar Unduhan Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.455728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kedelai.md",
+      "title": "Insiden Polong Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.455728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kelinci.md",
+      "title": "Perlombaan Paling Berbulu Se-Republik",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.456756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kembang_api.md",
+      "title": "Meriah Sampai ke Akar Rumput Tetangga",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.456756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kemenyan.md",
+      "title": "Lomba Bakar Semangat Bukan Dupa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.457783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kenaikan_gaji.md",
+      "title": "Merah Putih Gaji Naik Turun",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.457783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kenaikan_pangkat.md",
+      "title": "Merah Putih dan Lencana yang Lebih Kinclong",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.458817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_keramba_ikan.md",
+      "title": "Hari Raya Lele Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.458817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_keramik_antik.md",
+      "title": "Drama Porselen Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.459948+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_keran_air.md",
+      "title": "Kisah Keran Keramat dan Kepanikan Komite",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.459948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kerang_mutiara.md",
+      "title": "Kegemparan Mutiara di Lomba Makan Waktu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.460971+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kertas_karbon.md",
+      "title": "Duplikat Perayaan Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.460971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_keyboard_komputer.md",
+      "title": "Kibor Kemerdekaan yang Tertukar Nasib",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.462017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kincir_angin.md",
+      "title": "Perlombaan Kincir Terbang Sukamaju Mundur",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.462017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kloning_makhluk.md",
+      "title": "Upacara Bendera Dengan Seribu Satu Peserta Dadakan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.463051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_klub_debat.md",
+      "title": "Insiden Karung Goni dan Dilema Semantik Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.463051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kolam_renang.md",
+      "title": "Perlombaan Paling Basah Sedunia Bagian Tujuh Belas",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.464082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kolong_tempat_tidur.md",
+      "title": "Strategi Pertahanan Sub-Kasur",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.464082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kompor.md",
+      "title": "Panjat Pinang Panas Dingin",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.465110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_koper.md",
+      "title": "Operasi Senyap Pembawa Peti Pusaka RT 05",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.465110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kota_obat.md",
+      "title": "Peringatan Kemerdekaan Farmakologis",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.466138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kota_pintar_(smart_city).md",
+      "title": "Algoritma Merah Putih yang Sedikit Error",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.466138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_kotak_pensil.md",
+      "title": "Merah Putih dan Misteri Kotak Pensil Kuno",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.466138+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kristal_salju.md",
+      "title": "Fenomena Pembekuan Euforia Kompleks Melati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.467173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kuburan_kapal.md",
+      "title": "Merdeka Diantara Rongsokan Berkarat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.467173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kubus_rubik.md",
+      "title": "Perlombaan Memutar Takdir Kompleks Perumahan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.468204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kue_macaron.md",
+      "title": "Keramaian Merah Putih Rasa Almond",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.468204+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kue_mochi.md",
+      "title": "Operasi Mochi Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.469225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kunci_inggris.md",
+      "title": "Tiang Bendera Itu Goyah Tanpa Baut Tertentu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.470253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kupon_diskon.md",
+      "title": "Spektakel Diskon Paralel Kelurahan Mekar Jaya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.470253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kupu-kupu.md",
+      "title": "Manual Menghadapi Invasi Lepidoptera di Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.470253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_kursi_beroda.md",
+      "title": "Manuver Kursi Roda di Hari Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.471287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_kursi_goyang.md",
+      "title": "Goyang Stabil Demi Kemerdekaan Finansial",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.471287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_labirin.md",
+      "title": "Perayaan Absurd di Lorong Kebingungan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.472314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_lada_hitam.md",
+      "title": "Kepanitiaan Lada Hitam Tujuh Belasan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.472314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_lagu_anak-anak.md",
+      "title": "Kemeriahan Absurditas Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.473341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_lagu_jadul.md",
+      "title": "Kompleks Yang Berdendang Sendiri",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.473341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_lagu_pengantar_tidur.md",
+      "title": "Ritme Merdeka Lembah Ngantuk",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.474368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_lampu_petromax.md",
+      "title": "Konspirasi Kaos Lampu Di Malam Tirakatan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.476474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_lampu_sorot.md",
+      "title": "Revolusi Visual Kampung Suka Cemerlang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.477574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_lampu_tidur.md",
+      "title": "Merah Putih Berpendar Remang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.478580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_layout_dark_mode.md",
+      "title": "Gelap Gulita Merdeka Raya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.479592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_lemari_laci.md",
+      "title": "Euforia Merah Putih di Sudut Terlupakan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.480596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_lilin_ulang_tahun.md",
+      "title": "Kegagalan Spektakuler Tiup Lilin Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.482675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_loket.md",
+      "title": "Formulir Kemerdekaan Warna Sepia",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.483688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_lumpur.md",
+      "title": "Hari Kemerdekaan yang Licin Sekali",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.483688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mahkota.md",
+      "title": "Pusaka Tutup Botol Republik Mimpi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.484828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mahluk_mitologi.md",
+      "title": "Perlombaan Tarik Tambang Yang Agak Ganjil",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.485831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_main_hujan.md",
+      "title": "Merdeka Basah Kuyup Sepanjang Jalan Kenangan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.485831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_majalah_fesyen.md",
+      "title": "Merah Putih Bukan Sekadar Warna Dasar",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.486883+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_makanan_manis.md",
+      "title": "Konspirasi Klepon di Gang Merpati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.486883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_map_folder.md",
+      "title": "Kepanitiaan Merah Putih Folder Biru",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.489836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_marmer.md",
+      "title": "Kegemilangan Kelereng Warisan di Aspal Retak",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.490965+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_masker_wajah.md",
+      "title": "Kepastian Wajah Di Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.492339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_maskot_hewan.md",
+      "title": "Binatang Resmi Perayaan Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.492339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mata_kucing.md",
+      "title": "Insiden Iris Kucing di Pesta Rakyat Kompleks Melati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.493339+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_medusa.md",
+      "title": "Rambut Ular Goyang Karung",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.494466+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_meja_bundar_ksatria.md",
+      "title": "Dekrit Agung Meja Goni Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.494466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_menanam_padi.md",
+      "title": "Kreativitas Agraris Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.495512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mengukus_(steaming).md",
+      "title": "Operasi Uap Nasionalis",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.496548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mentega.md",
+      "title": "Perburuan Pelumas Nasionalisme Tingkat RW",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.496548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_mercusuar.md",
+      "title": "Menara Merah Putih Paling Rebut",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.497552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_meriam.md",
+      "title": "Dentuman Merdeka di Gang Buntu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.497552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mesin_diesel.md",
+      "title": "Ode Untuk Piston Yang Lelah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.499578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mesin_jet.md",
+      "title": "Insiden Turbin di Tengah Lomba Kelereng",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.500586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_mesin_tik.md",
+      "title": "Merdeka Atau Mesin Tik Macet",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.500586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mesin_uap.md",
+      "title": "Gegap Gempita Piston Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.501586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_meteor_jatuh.md",
+      "title": "Upacara Bendera Di Bawah Ancaman Batu Angkasa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.501586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_metode_modern_pesugihan_instan.md",
+      "title": "Revolusi Dompet Digital Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.502788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mikrotransaksi.md",
+      "title": "Merdeka Dengan Cicilan Perayaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.502788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_minotaur.md",
+      "title": "Merdeka Atau Banteng Saja",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.503794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_minuman_kaleng.md",
+      "title": "Republik Soda Gembira Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.503794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_mixer_kue.md",
+      "title": "Operasi Kue Merdeka Yang Agak Lengket",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.504802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_monumen.md",
+      "title": "Tugu Jari Lembab Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.504802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_neanderthal.md",
+      "title": "Merdeka Atau Mamut",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.505807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_night_market.md",
+      "title": "Kemerdekaan Tertunda di Antrean Arum Manis",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.506600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_nitrogen_cair.md",
+      "title": "Lomba Makan Kerupuk Kuantum dan Tragedi Es Lilin",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.506600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_nonton_maraton_(binge_watching).md",
+      "title": "Republik Kerupuk Dan Sofa Empuk",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.507602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_oli_mesin.md",
+      "title": "Merdeka Berkat Viskositas Tertentu",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.507602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_panci_presto.md",
+      "title": "Perlombaan Paling Bertekanan Sedunia",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.507602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_panel_kontrol.md",
+      "title": "Instruksi Operasional Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.509002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_papan_tulis.md",
+      "title": "Merah Putih Di Atas Garis Kapur",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.509002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_paradoks.md",
+      "title": "Merdeka Dari Akal Sehat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.510004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_partikel_subatomik.md",
+      "title": "Semangat Quark Merdeka Berkibar",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.510417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_pasar_malam.md",
+      "title": "Revolusi Kompor Goyang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.510417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_pasar_ternak.md",
+      "title": "Merdeka Bersama Unggas",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.511419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_pasir_hisap.md",
+      "title": "Perlombaan Merdeka di Lubang Aneh",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.511419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_patung_manusia_salju.md",
+      "title": "Insiden Dingin di Hari yang Panas",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.511419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Algoritma Licin Batang Pinang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.512791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_pejabat_penting.md",
+      "title": "Bendera Berkibar Setengah Tiang di Atas Panci Presto",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.512791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_pelapisan_krom.md",
+      "title": "Bambu Berkilau di Hari Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.513793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_pelet_makanan_ternak.md",
+      "title": "Festival Tahunan Keceriaan Unggas Desa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.513793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_pembajakan_(konteks_pertanian).md",
+      "title": "Gegap Gempita Panjat Pinang dan Penjarahan Bibit",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.513793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_pemotong_kuku.md",
+      "title": "Drama Potong Kuku di Hari Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.515254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_penanda_buku.md",
+      "title": "Merah Putih di Halaman Tujuh Belas",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.515254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_penghapus_karet.md",
+      "title": "Hari Raya Penghapusan Massal",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.516393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_penghapus_papan_tulis.md",
+      "title": "Debu Kapur Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.516393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_penjilidan.md",
+      "title": "Maklumat Penjilidan Kemerdekaan Kompleks Melati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.517395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_penyeberangan_jalan.md",
+      "title": "Merdeka Melintasi Marka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.517395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_perhiasan_imitasi.md",
+      "title": "Insiden Kilau Murahan di Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.517395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_permainan_bekel.md",
+      "title": "Genggaman Takdir di Atas Ubin Merah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.518770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_permainan_roguelike.md",
+      "title": "Pesta Piksel Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.518770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_perpustakaan.md",
+      "title": "Lomba Makan Kerupuk di Zona Senyap",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.519772+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kegemparan Merah Total di Gang Melati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.520169+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_pintu_keluar.md",
+      "title": "Pertandingan Terakhir di Gerbang Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.520169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_pipa_pvc.md",
+      "title": "Pipa Patriotisme Paling Presisi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.521171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_plot_twist.md",
+      "title": "Pertarungan Sengit Memperebutkan Kemerdekaan Fotostatik",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.521171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_pohon_sakura.md",
+      "title": "Merdeka Di Bawah Kelopak Merah Muda",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.522171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_pojok_terpencil_kota.md",
+      "title": "Merdeka Sampai ke Tiang Margarin",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.522171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_popcorn.md",
+      "title": "Merdeka Dari Kewarasan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.523262+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_powerbank.md",
+      "title": "Merdeka Atau Sekadar Baterai Penuh",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.523262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_prasasti.md",
+      "title": "Piagam Panjat Pinang Purba",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.524206+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "acara_17_agustusan_printer_dot_matrix.md",
+      "title": "Mesin Cetak Keramat Penentu Nasib Bangsa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.524206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_proposal_bisnis.md",
+      "title": "Gempita Tepuk Tangan dan Sekring yang Berpulang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.525208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_prosotan.md",
+      "title": "Perosotan Merdeka Menggelindingkan Nasib",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.525208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_raja_midas.md",
+      "title": "Panitia Emas Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.526070+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_ramalan_bintang.md",
+      "title": "Nasib Bangsa Ditentukan Lomba Balap Karung",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.526070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_rautan_pensil.md",
+      "title": "Pertandingan Serutan Terbesar Sedunia Lokal",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.526070+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Merdeka Dari Kewarasan Di Gang Dahlia",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.527265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_rice_cooker.md",
+      "title": "Hari Raya Panci Listrik Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.527265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_roda_keberuntungan.md",
+      "title": "Pusaran Nasib Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.528474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_ruang_istirahat.md",
+      "title": "Kompetisi Patriotisme dan Krisis Kafein Level Kelurahan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.528474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_rumah_kaca.md",
+      "title": "Hari Ketika Karung Goni Menginvasi Kebun Anggrek",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.529477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_rumput.md",
+      "title": "Hari Raya Kemerdekaan Rumput Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.529939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_sabuk_pengaman.md",
+      "title": "Kemerdekaan Terpasung Erat Sekali",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.529939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sabun_cuci_tangan.md",
+      "title": "Perlombaan Higienis Skala Kelurahan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.530941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_saham.md",
+      "title": "Kibarkan Bendera Jual Beli",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.530941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_salon_kecantikan.md",
+      "title": "Kemerdekaan Folikel Rambut Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.530941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_santan_kelapa.md",
+      "title": "Operasi Kelapa Sirna di Kompleks Harmoni Jaya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.532252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_saripati.md",
+      "title": "Ekstraksi Jiwa Merdeka Kompleks Melati",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.532252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_script_otomatis.md",
+      "title": "Algoritma Kemerdekaan Kampung Suka Mundur",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.533254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Medali Emas Panjat Pinang Platinum",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.533636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sebatang_bambu.md",
+      "title": "Polemik Bambu Penyangga Semesta",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.533636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sekolah_hewan_peliharaan.md",
+      "title": "Merdeka Dengan Menggonggong",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.534638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_seledri.md",
+      "title": "Kepanitiaan Daun Beraroma Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.534638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_semir_sepatu.md",
+      "title": "Kilau Absurd di Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.534638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_semprotan_serangga.md",
+      "title": "Insiden Aerosol di Arena Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.536018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Garis Cat Merah Putih Paling Aneh Sedunia",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.536018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_serat_optik.md",
+      "title": "Kibaran Piksel Merah Putih di Ujung Kabel",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.537020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_serbuk_gergaji.md",
+      "title": "Festival Partikel Kayu Pemersatu Bangsa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.537020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_seruling.md",
+      "title": "Nada Sumbang Kemerdekaan Kompleks Harmoni",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.537020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_servis_online_berbayar.md",
+      "title": "Revolusi Digital Kompleks Perumahan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.538449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misi Merah Putih Rasa Rendang Kemarin Sore",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.538449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sinar_matahari.md",
+      "title": "Invasi Luminositas di Pesta Rakyat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.539428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_singgasana.md",
+      "title": "Perebutan Kursi Merah Putih Paling Bergoyang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.539428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sisa_makanan.md",
+      "title": "Operasi Penyelamatan Bumbu Pecel Abadi",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.540430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sistem_gacha.md",
+      "title": "Pita Keberuntungan Pak Lurah yang Mengguncang Jagat RT",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.540430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sistem_operasi_komputer.md",
+      "title": "Insiden Bendera Digital dan Misteri Kursor Kedutan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.541272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sistem_penanggalan.md",
+      "title": "Hari Itu Agustus Terasa Sedikit Miring",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.541272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sol_sepatu.md",
+      "title": "Kronik Alas Kaki Kemerdekaan Kampung Jengkol",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.541272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_spesimen_yang_diawetkan.md",
+      "title": "Formaldehida Merdeka Tujuh Belas",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.542453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_spons_cuci_piring.md",
+      "title": "Perang Gesekan di Gang Mawar",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.542453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Operasional Balap Bakiak Lintas Kelurahan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.543653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Kepanikan Logistik Perayaan Kompleks Melati Asri",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.543653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_stasiun_kereta_api.md",
+      "title": "Riuh Rendah Rel Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.544656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_stempel.md",
+      "title": "Cap Merah Putih Pembawa Petaka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.545043+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "acara_17_agustusan_stiker_anak-anak.md",
+      "title": "Perburuan Gambar Tempel Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.545043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_stop_kontak_listrik.md",
+      "title": "Pesta Merdeka Voltase Maksimal",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.546046+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_suara_pengumuman.md",
+      "title": "Kegaduhan Akustik di Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.546046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sumur_tua.md",
+      "title": "Perihal Ember Tua dan Meriahnya Kehilangan Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.546046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_superfood.md",
+      "title": "Festival Merdeka Rasa Ganggang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.547432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_surat_jalan_logistik.md",
+      "title": "Proklamasi Paket Salah Alamat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.547432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_sushi_sashimi.md",
+      "title": "Lomba Makan Kerupuk Ikan Mentah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.548434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_t-rex.md",
+      "title": "Hari Raya Kemerdekaan Dengan Sedikit Dinosaurus",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.549108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_taksi.md",
+      "title": "Bendera Naik Supir Bingung",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.549108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tali_jemuran.md",
+      "title": "Kejuaraan Menjemur Tingkat Rukun Warga",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.550111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tali_rafia.md",
+      "title": "Tragedi Gulungan Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.550111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tali_tambang.md",
+      "title": "Tarikan Tambang Melintasi Kewarasan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.551025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Besar Menuju Kekacauan Lokal",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.551025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_taman_kota.md",
+      "title": "Panjat Pinang Menuju Ketidakpastian",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.551025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_taman_safari.md",
+      "title": "Safari Tujuhbelasan Ketika Alam Ikut Lomba",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.552438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tanda_tanya.md",
+      "title": "Panjat Pinang Menuju Ketidakpastian",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.553217+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "acara_17_agustusan_tanduk_rusa.md",
+      "title": "Kegaduhan Kemerdekaan Berhias Ranggah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.553217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tanggal_merah_di_kalender.md",
+      "title": "Perihal Pentingnya Pelumas Tiang Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.554220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_teknik_sampling.md",
+      "title": "Hari Raya Pengambilan Sampel Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.554684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_teko_minuman.md",
+      "title": "Teko Keramat Penghilang Dahaga Logika",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.555430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_telenan_(alas_memotong).md",
+      "title": "Kudeta Alas Potong di Hari Kemerdekaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.555430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_telepon_umum_jadul.md",
+      "title": "Kegemparan Tujuhbelas Agustus di Gang Senggol Raya",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.556442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_telur_(hasil_unggas_piaraan).md",
+      "title": "Prosedur Operasional Standar Unggas Melayang",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:02.556442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tepung_tapioka.md",
+      "title": "Insiden Putih Merdeka Di Gang Seroja",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.557315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tepung_terigu.md",
+      "title": "Insiden Bubuk Nasional",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.557315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_termometer.md",
+      "title": "Merah Putih Suhu Entah Berantah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.558317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_termos.md",
+      "title": "Perkara Wadah Air Panas Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.558317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tiket_konser.md",
+      "title": "Riuh Rendah Panggung Bambu Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.559167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_timbangan_badan.md",
+      "title": "Gravitasi Nasionalisme Kampung Merdeka",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.559167+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_tirai_jendela.md",
+      "title": "Bendera Merah Putih dan Misteri Gorden Berbisik",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.559167+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_tisu_toilet.md",
+      "title": "Gulungan Merdeka Beraroma Kepanikan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.560446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_topi_fedora.md",
+      "title": "Topi Itu Bukan Milik Kepala Desa",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.560446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tornado.md",
+      "title": "Merah Putih Berputar Lebih Cepat",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.561564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "acara_17_agustusan_travel_murah.md",
+      "title": "Operasi Merdeka Jalan Jalan Murah Meriah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.562116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_tupai.md",
+      "title": "Insiden Hewan Pengerat dan Protokol Perayaan",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.562116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_uang_mainan.md",
+      "title": "Semangat Merdeka Monopoli",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.563297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_ubin_lantai.md",
+      "title": "Insiden Ubin Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.563297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_ulat_bulu.md",
+      "title": "Invasi Berbulu di Pesta Merah Putih",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.564298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_video_VHS.md",
+      "title": "Kaset Keramat Kampung Konoha Van Java",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.564298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_17_agustusan_visual_novel.md",
+      "title": "Merah Putih Piksel Pecah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.564298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_voucher_belanja.md",
+      "title": "Perihal Kerupuk Kemerdekaan dan Konspirasi Kasir",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.565646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_wahana_rumah_hantu.md",
+      "title": "Hantu Lokal dan Nasionalisme Meriah",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.565646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_wajan_penggorengan.md",
+      "title": "Sengketa Wajan Keramat Kampung Suka Asam",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.566649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_writer_s_block.md",
+      "title": "Catatan Harian Seorang Penyair Kompleks",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.566649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_17_agustusan_zat_besi.md",
+      "title": "Logam Merdeka di Gang Dahlia",
+      "path": "gemini/benda/060 Acara 17 Agustusan/acara_17_agustusan_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:02.566649+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 377,
+  "readingTimeMinutes": 1925,
+  "totalFileCount": 377,
+  "totalReadingTimeMinutes": 1925,
+  "lastUpdated": "2025-05-09T03:32:06.810684+00:00"
+}

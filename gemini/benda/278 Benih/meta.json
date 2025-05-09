@@ -1,0 +1,2952 @@
+{
+  "name": "278 Benih",
+  "path": "gemini/benda/278 Benih",
+  "files": [
+    {
+      "name": "benih_DLC_(Downloadable_Content).md",
+      "title": "Ekspansi Agraris Digital",
+      "path": "gemini/benda/278 Benih/benih_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:41.855649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_Highlighter_warna-warni.md",
+      "title": "Proyeksi Flora Kertas Kerja",
+      "path": "gemini/benda/278 Benih/benih_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.856249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_Mesin_Babbage.md",
+      "title": "Kalkulasi Kecambah Komputasional",
+      "path": "gemini/benda/278 Benih/benih_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.857008+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "benih_TV_hitam_putih.md",
+      "title": "Monokrom Kehidupan Antarplanet",
+      "path": "gemini/benda/278 Benih/benih_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.857008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_abominable_snowman.md",
+      "title": "Misteri Bunga Bulu Gunung",
+      "path": "gemini/benda/278 Benih/benih_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.858010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_acara_17_agustusan.md",
+      "title": "Flora Merdeka Pak Broto",
+      "path": "gemini/benda/278 Benih/benih_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.858010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_acara_sains_populer_di_tv.md",
+      "title": "Tunas Pengganggu Frekuensi",
+      "path": "gemini/benda/278 Benih/benih_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.858010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_agenda_kerja.md",
+      "title": "Tunas Birokrasi Abadi",
+      "path": "gemini/benda/278 Benih/benih_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.859389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_air_kelapa.md",
+      "title": "Proyeksi Pertumbuhan Ultra Absurd",
+      "path": "gemini/benda/278 Benih/benih_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.859389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_air_putih.md",
+      "title": "Saga Kecambah Air Mineral Kantor",
+      "path": "gemini/benda/278 Benih/benih_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.860227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_alat_dapur.md",
+      "title": "Sendok Garpu Menuju Kejayaan Agrikultur",
+      "path": "gemini/benda/278 Benih/benih_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.860227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_alat_kantor.md",
+      "title": "Proyek Kertas Bertunas",
+      "path": "gemini/benda/278 Benih/benih_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.860227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_alat_medis.md",
+      "title": "Prosedur Perkecambahan Tak Lazim",
+      "path": "gemini/benda/278 Benih/benih_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.861228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_alat_olahraga.md",
+      "title": "Mesin Keringat Organik Barnaby",
+      "path": "gemini/benda/278 Benih/benih_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.862041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_alat_pembuka_botol.md",
+      "title": "Manual Pengoperasian Biji Kacang",
+      "path": "gemini/benda/278 Benih/benih_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.862041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_alat_pembuka_kaleng.md",
+      "title": "Prosedur Penanaman Formulir Kotak Surat",
+      "path": "gemini/benda/278 Benih/benih_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.862041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_alat_peraga.md",
+      "title": "Panduan Praktis Menanam Kebingungan",
+      "path": "gemini/benda/278 Benih/benih_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.863393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_alat_rumah_tangga.md",
+      "title": "Operasi Pemuliaan Blender Tetangga",
+      "path": "gemini/benda/278 Benih/benih_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.863393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_alat_sekolah.md",
+      "title": "Kudeta Vegetatif di Meja Belajar",
+      "path": "gemini/benda/278 Benih/benih_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.863393+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_aliran_minimalis.md",
+      "title": "Sebiji Saja Cukup Kok",
+      "path": "gemini/benda/278 Benih/benih_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.864749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_amuba.md",
+      "title": "Pertarungan Protoplasma Pinggir Kota",
+      "path": "gemini/benda/278 Benih/benih_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.864749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_anak_magang.md",
+      "title": "Agenda Tersembunyi Tunas Birokrasi",
+      "path": "gemini/benda/278 Benih/benih_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.865933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_angin_sepoi-sepoi.md",
+      "title": "Biji Terbang Penghilang Akal Sehat",
+      "path": "gemini/benda/278 Benih/benih_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.865933+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "benih_angka_sial.md",
+      "title": "Biji Bunga Penghitung Hari Sial",
+      "path": "gemini/benda/278 Benih/benih_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.866935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_animatronik.md",
+      "title": "Balada Benih Bermesin dan Bencana Botani",
+      "path": "gemini/benda/278 Benih/benih_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.866935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_antrian_panjang.md",
+      "title": "Hari Penentuan Sebutir Biji",
+      "path": "gemini/benda/278 Benih/benih_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.866935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_api_unggun.md",
+      "title": "Petunjuk Praktis Perapian Portabel",
+      "path": "gemini/benda/278 Benih/benih_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.868215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_apokalips_zombie.md",
+      "title": "Manuskrip Hortikultura Untuk Hari Kiamat",
+      "path": "gemini/benda/278 Benih/benih_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.868215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_asap_tebal.md",
+      "title": "Bencana Botani di Bilik 4B",
+      "path": "gemini/benda/278 Benih/benih_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.869218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_asinan_acar.md",
+      "title": "Rahasia Stoples Nenek Buyut",
+      "path": "gemini/benda/278 Benih/benih_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.869218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_aspirin.md",
+      "title": "Perkara Pelik Pil dari Petak Kebun",
+      "path": "gemini/benda/278 Benih/benih_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.869218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_atap_genteng.md",
+      "title": "Fenomena Flora Atap Pak Bambang",
+      "path": "gemini/benda/278 Benih/benih_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.870586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_babi_hutan.md",
+      "title": "Operasi Penyelamatan Kedelai Superior",
+      "path": "gemini/benda/278 Benih/benih_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.871798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bahasa_hewan.md",
+      "title": "Bibit Bisikan Binatang Buas Biasa",
+      "path": "gemini/benda/278 Benih/benih_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.871798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bahasa_non-verbal.md",
+      "title": "Pusaka Biji Saga Komunikasi Universal",
+      "path": "gemini/benda/278 Benih/benih_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.871798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_baju_selam.md",
+      "title": "Operasi Lobak Laut Dalam",
+      "path": "gemini/benda/278 Benih/benih_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.873221+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_balai_kota.md",
+      "title": "Benih Bencana Birokrasi",
+      "path": "gemini/benda/278 Benih/benih_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.873976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_balon_udara_mainan.md",
+      "title": "Invasi Botani dari Ketinggian Balon Karet",
+      "path": "gemini/benda/278 Benih/benih_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.874567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_bambu.md",
+      "title": "Insiden Tunas di Lorong Tenang",
+      "path": "gemini/benda/278 Benih/benih_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.874567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bandara.md",
+      "title": "Tanaman Malu Malu Mencari Perhatian",
+      "path": "gemini/benda/278 Benih/benih_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.874567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bangku_sekolah.md",
+      "title": "Manifesto Pertumbuhan Ganjil di Baris Ketiga",
+      "path": "gemini/benda/278 Benih/benih_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.875569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_barang_dari_kayu.md",
+      "title": "Warisan Serutan Kayu dari Masa Lalu yang Meragukan",
+      "path": "gemini/benda/278 Benih/benih_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.875569+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_barang_sekali_pakai.md",
+      "title": "Tanaman Esok Pagi Sudah Tak Ada Lagi",
+      "path": "gemini/benda/278 Benih/benih_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.876826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_baterai.md",
+      "title": "Tegangan Tak Terduga dari Kebun Pak Wito",
+      "path": "gemini/benda/278 Benih/benih_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.876826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_batu_karang.md",
+      "title": "Riwayat Absurd Sebuah Kecambah di Batu",
+      "path": "gemini/benda/278 Benih/benih_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.876826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_batu_permata.md",
+      "title": "Misteri Kecambah Berkilau Milik Barnaby",
+      "path": "gemini/benda/278 Benih/benih_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.878185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_batu_sungai.md",
+      "title": "Revolusi Bebatuan dari Pot Biskuit",
+      "path": "gemini/benda/278 Benih/benih_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.878185+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_bayam.md",
+      "title": "Riwayat Singkat Tentang Defisit Klorofil",
+      "path": "gemini/benda/278 Benih/benih_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.879187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_belajar_sistem_flashcard.md",
+      "title": "Agrikultur Memori di Era Kelupaan Kronis",
+      "path": "gemini/benda/278 Benih/benih_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.879504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bengkel_servis_perbaikan.md",
+      "title": "Klinik Tunas Merana",
+      "path": "gemini/benda/278 Benih/benih_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.880433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_beton.md",
+      "title": "Perjuangan Vegetatif Melawan Massa Padat",
+      "path": "gemini/benda/278 Benih/benih_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.880433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bilangan_tak_berhingga.md",
+      "title": "Perhitungan Terakhir Sebelum Sarapan Pagi",
+      "path": "gemini/benda/278 Benih/benih_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.881435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bintang_laut.md",
+      "title": "Manual Perawatan Echinodermata Terestrial",
+      "path": "gemini/benda/278 Benih/benih_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.881435+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_bis_kota.md",
+      "title": "Perkara Holtikultura Minor di Koridor Empat",
+      "path": "gemini/benda/278 Benih/benih_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.881435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_blender_dapur.md",
+      "title": "Halusinasinya Halus atau Biji-Bijian Blender",
+      "path": "gemini/benda/278 Benih/benih_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.882823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bonsai.md",
+      "title": "Pedoman Pengkerdilan Flora Nekat",
+      "path": "gemini/benda/278 Benih/benih_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.882823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bor_tanah.md",
+      "title": "Perkara Lubang dan Tunas yang Terlalu Antusias",
+      "path": "gemini/benda/278 Benih/benih_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.882823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_botol_susu_bayi.md",
+      "title": "Operasi Pembotolan Benih Rahasia",
+      "path": "gemini/benda/278 Benih/benih_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.883826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_buah_apukat.md",
+      "title": "Operasi Perang Dingin Hijau Berduri",
+      "path": "gemini/benda/278 Benih/benih_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.883826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_buket_bunga.md",
+      "title": "Florikultura Membawa Bencana Skala Taman",
+      "path": "gemini/benda/278 Benih/benih_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.885118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_buku_mewarnai.md",
+      "title": "Fenomena Flora Fantastis Puddlewick",
+      "path": "gemini/benda/278 Benih/benih_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.885118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_buku_pelajaran_bahasa_inggris.md",
+      "title": "Pertumbuhan Gramatikal Tomat Pak Bejo",
+      "path": "gemini/benda/278 Benih/benih_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.885118+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_buku_tahunan.md",
+      "title": "Bencana Botani Buku Tahunan",
+      "path": "gemini/benda/278 Benih/benih_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.886505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_buku_teka-teki_silang.md",
+      "title": "Teka Teki Benih Kantor Mini",
+      "path": "gemini/benda/278 Benih/benih_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.887543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_buku_tulis.md",
+      "title": "Protokol Perkecambahan Produktivitas",
+      "path": "gemini/benda/278 Benih/benih_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.887543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_bumper_cars.md",
+      "title": "Hari Ketika Semua Orang Jadi Bemper",
+      "path": "gemini/benda/278 Benih/benih_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.888538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bunga_bangkai.md",
+      "title": "Proyek Ambisius Pengharum Ruangan Alami",
+      "path": "gemini/benda/278 Benih/benih_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.888538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bunga_matahari.md",
+      "title": "Proyek Genetik Kudapan Nasional",
+      "path": "gemini/benda/278 Benih/benih_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.889540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_bungkus_dari_daun_pisang.md",
+      "title": "Perkara Bungkus Pusaka Bangsa",
+      "path": "gemini/benda/278 Benih/benih_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.889540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_burung_dodo.md",
+      "title": "Bibit Burung Buntu",
+      "path": "gemini/benda/278 Benih/benih_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.890324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_cacing_tanah.md",
+      "title": "Operasi Umbi Omega",
+      "path": "gemini/benda/278 Benih/benih_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.890324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_cahaya_bulan.md",
+      "title": "Tunas Nokturnal Pak Klump",
+      "path": "gemini/benda/278 Benih/benih_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.890324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_capybara.md",
+      "title": "Perburuan Hewan Pengerat Paling Zen di Planet Ini",
+      "path": "gemini/benda/278 Benih/benih_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.891546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_cara_baru_pengawetan_makanan.md",
+      "title": "Ketika Selada Menolak Membusuk",
+      "path": "gemini/benda/278 Benih/benih_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.892434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_cat_air.md",
+      "title": "Pigmen Pelik Panen Lobak",
+      "path": "gemini/benda/278 Benih/benih_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.892434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_caviar.md",
+      "title": "Gelembung Hijau Penggugah Selera",
+      "path": "gemini/benda/278 Benih/benih_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.893436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_cengkeh.md",
+      "title": "Kronik Kecambah Kencana Kleptomaniak",
+      "path": "gemini/benda/278 Benih/benih_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.893436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_centaur.md",
+      "title": "Misteri Botani Berkaki Empat",
+      "path": "gemini/benda/278 Benih/benih_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.894332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_cerita_versi_revisionis.md",
+      "title": "Riwayat Muskil Sebiji Biji",
+      "path": "gemini/benda/278 Benih/benih_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.894332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_challenge_yg_viral.md",
+      "title": "Benih Kebingungan Massal",
+      "path": "gemini/benda/278 Benih/benih_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.895550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_cheat_game.md",
+      "title": "Operasi Hortikultura Digital Tingkat Lanjut",
+      "path": "gemini/benda/278 Benih/benih_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.895550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_cosplay.md",
+      "title": "Biji Ajaib dan Kostum Kacau Balau",
+      "path": "gemini/benda/278 Benih/benih_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.895550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_cryptozoology.md",
+      "title": "Atlas Perkecambahan Yang Tertukar",
+      "path": "gemini/benda/278 Benih/benih_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.896996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_dadu.md",
+      "title": "Probabilitas Pertanian Nusantara",
+      "path": "gemini/benda/278 Benih/benih_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.896996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_daerah_kutub.md",
+      "title": "Kisah Beku Tentang Sayuran Ambisius",
+      "path": "gemini/benda/278 Benih/benih_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.897998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_dasar_palung_mariana.md",
+      "title": "Kebun Raya Bawah Laut Paling Dalam Sedunia",
+      "path": "gemini/benda/278 Benih/benih_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.897998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_daun_kering.md",
+      "title": "Pusaka Gugur Yang Meragukan",
+      "path": "gemini/benda/278 Benih/benih_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.897998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_debu.md",
+      "title": "Partikel Ungu dan Flora Futuristik Pinggiran Kota",
+      "path": "gemini/benda/278 Benih/benih_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.899434+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_deja_vu.md",
+      "title": "Biji Bunga Matahari yang Mengulang Hari Selasa",
+      "path": "gemini/benda/278 Benih/benih_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.899434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_di_atas_meja_makan.md",
+      "title": "Perkara Sebiji Benda Kecil Di Atas Permukaan Datar",
+      "path": "gemini/benda/278 Benih/benih_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.900760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_diet_keto.md",
+      "title": "Operasi Biji-Bijian Rendah Karbohidrat",
+      "path": "gemini/benda/278 Benih/benih_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.901769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_diet_paleo.md",
+      "title": "Perburuan Biji Zaman Batu",
+      "path": "gemini/benda/278 Benih/benih_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.901769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_dispenser.md",
+      "title": "Kantor Tempat Tumbuhnya Keanehan",
+      "path": "gemini/benda/278 Benih/benih_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.902771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_dodecahedron.md",
+      "title": "Biji Poligon Paling Rumit Sedunia",
+      "path": "gemini/benda/278 Benih/benih_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.903648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_dramatic_entrance.md",
+      "title": "Biji Kacang Pembawa Petaka Orkestra",
+      "path": "gemini/benda/278 Benih/benih_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.904165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_dramatic_exit.md",
+      "title": "Pertumbuhan Tak Terduga di Lantai Tiga",
+      "path": "gemini/benda/278 Benih/benih_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.904165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_dungeon_gelap.md",
+      "title": "Prosedur Penaburan di Zona Remang Permanen",
+      "path": "gemini/benda/278 Benih/benih_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.905167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manifesto Flora Absurda",
+      "path": "gemini/benda/278 Benih/benih_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:41.905167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_efek_placebo.md",
+      "title": "Benih Kebahagiaan Siapa Tahu Tumbuh",
+      "path": "gemini/benda/278 Benih/benih_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.905167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_ekspresi_wajah.md",
+      "title": "Wajah Datar Bibit Unggul",
+      "path": "gemini/benda/278 Benih/benih_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.906667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_emas_sepuhan.md",
+      "title": "Benih Berkilau Menyusahkan Penduduk",
+      "path": "gemini/benda/278 Benih/benih_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.906667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_emoji_dan_atau_emoticon.md",
+      "title": "Polemik Piktogram Polong",
+      "path": "gemini/benda/278 Benih/benih_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.907662+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_ending_alternatif.md",
+      "title": "Nasib Sebuah Petunia Pilihan Ganda",
+      "path": "gemini/benda/278 Benih/benih_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.907662+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_flash_disk.md",
+      "title": "Proyek Hortikultura Biner Tak Terduga",
+      "path": "gemini/benda/278 Benih/benih_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.908664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_food_court.md",
+      "title": "Kudeta Kecambah Di Pusat Jajanan",
+      "path": "gemini/benda/278 Benih/benih_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.908664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_foto_orang_penting_di_dinding.md",
+      "title": "Kegagalan Fotosintesis Di Lorong Kantor Kelurahan",
+      "path": "gemini/benda/278 Benih/benih_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.909443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_fotokopi.md",
+      "title": "Mesin Gandakan Tumbuhan Yang Rewel",
+      "path": "gemini/benda/278 Benih/benih_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.909443+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_gado-gado.md",
+      "title": "Bibit Bumbu Kacang Kosmik",
+      "path": "gemini/benda/278 Benih/benih_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.909443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_game_bajakan.md",
+      "title": "Operasi Penyelamatan Papan Ketik",
+      "path": "gemini/benda/278 Benih/benih_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.910670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_game_open_world.md",
+      "title": "Manual Perawatan Kebun Piksel",
+      "path": "gemini/benda/278 Benih/benih_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.910670+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_ganggang.md",
+      "title": "Flora Aneh Di Kota Lembap",
+      "path": "gemini/benda/278 Benih/benih_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.910670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_gantungan_baju.md",
+      "title": "Perihal Formulir Benih dan Gantungan Baju yang Terkutuk",
+      "path": "gemini/benda/278 Benih/benih_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.912106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_garansi.md",
+      "title": "Perkara Perkecambahan Pampat",
+      "path": "gemini/benda/278 Benih/benih_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.912106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_gaya_dramatis.md",
+      "title": "Kecambah Emosi Kota Metropolitan",
+      "path": "gemini/benda/278 Benih/benih_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.913362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_gayung_air.md",
+      "title": "Usaha Penanaman Dengan Alat Siram Meragukan",
+      "path": "gemini/benda/278 Benih/benih_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.913362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_gergaji.md",
+      "title": "Proyek Pembibitan Paling Berisik Sedunia",
+      "path": "gemini/benda/278 Benih/benih_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.914364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_gorong-gorong_kota.md",
+      "title": "Flora Infernalis Perkotaan",
+      "path": "gemini/benda/278 Benih/benih_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.914364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_grafika_komputer.md",
+      "title": "Piksel Tumbuh di Tanah Digital",
+      "path": "gemini/benda/278 Benih/benih_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.914364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_gramafon.md",
+      "title": "Melodi Penyubur Tanah Berdengung",
+      "path": "gemini/benda/278 Benih/benih_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.915635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_green_energy.md",
+      "title": "Pembangkit Listrik Tenaga Hidung Gatal",
+      "path": "gemini/benda/278 Benih/benih_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.915635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_gulai_kambing.md",
+      "title": "Benih Kebahagiaan Rasa Kari",
+      "path": "gemini/benda/278 Benih/benih_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.917130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_gurita.md",
+      "title": "Oktopoda Organik Pak Broto",
+      "path": "gemini/benda/278 Benih/benih_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.922725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_hadiah_promo.md",
+      "title": "Anomali Agronomi Akibat Angpao",
+      "path": "gemini/benda/278 Benih/benih_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.923795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_halloween.md",
+      "title": "Panen Plastik Malam Keramat",
+      "path": "gemini/benda/278 Benih/benih_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.924830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_handuk_mandi.md",
+      "title": "Petaka Serat Organik Bertunas Hijau",
+      "path": "gemini/benda/278 Benih/benih_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.937846+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_happily_ever_after.md",
+      "title": "Manual Perawatan Euforia Abadi",
+      "path": "gemini/benda/278 Benih/benih_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.939922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_hiasan_dinding.md",
+      "title": "Nasib Absurd Sebiji Polong di Dinding",
+      "path": "gemini/benda/278 Benih/benih_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.939922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_hidroponik.md",
+      "title": "Petaka Nutrisi di Jalur Pipa Tiga Perempat",
+      "path": "gemini/benda/278 Benih/benih_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.940924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_hitungan_1+1=2.md",
+      "title": "Konsep Aritmetika Kacang Polong",
+      "path": "gemini/benda/278 Benih/benih_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.940924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_hompimpa.md",
+      "title": "Pertarungan Tangan Menentukan Nasib Biji Aneh",
+      "path": "gemini/benda/278 Benih/benih_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.942116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_idle_game.md",
+      "title": "Pertumbuhan Eksponensial yang Meresahkan",
+      "path": "gemini/benda/278 Benih/benih_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.942116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_igloo.md",
+      "title": "Operasi Penyelamatan Termosfer Tropis",
+      "path": "gemini/benda/278 Benih/benih_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.943208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_ikan_bandeng.md",
+      "title": "Proyeksi Polinomial pada Populasi Perikanan Payau",
+      "path": "gemini/benda/278 Benih/benih_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.943208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_ikan_sidat.md",
+      "title": "Saga Licin Benih Biru Elektrik",
+      "path": "gemini/benda/278 Benih/benih_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.944333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_ilalang_(alang-alang).md",
+      "title": "Operasi Rahasia Padang Ilalang",
+      "path": "gemini/benda/278 Benih/benih_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:41.944333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_info_genetik_DNA.md",
+      "title": "Kode Genetik Kacang Polong Penghakim",
+      "path": "gemini/benda/278 Benih/benih_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.945335+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_interpretive_dance.md",
+      "title": "Benih Bersolek Gerak Jiwa",
+      "path": "gemini/benda/278 Benih/benih_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.945335+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Departemen Urusan Perkecambahan Nasional dan Insiden Inventori Benih Keinginan",
+      "path": "gemini/benda/278 Benih/benih_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:41.945335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jadwal_mendadak.md",
+      "title": "Proyek Botani Perkantoran Yang Tak Terhindarkan",
+      "path": "gemini/benda/278 Benih/benih_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.946710+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_jagung.md",
+      "title": "Saga Emas Berduri Dari Lembah Subur",
+      "path": "gemini/benda/278 Benih/benih_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.948014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_jahe.md",
+      "title": "Tunas Ungu Penyebab Rapat Darurat",
+      "path": "gemini/benda/278 Benih/benih_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.948014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jajanan_pasar.md",
+      "title": "Pusaka Kudapan Paling Mungkin",
+      "path": "gemini/benda/278 Benih/benih_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.949596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jaket.md",
+      "title": "Konspirasi Saku Empat Puluh Tujuh",
+      "path": "gemini/benda/278 Benih/benih_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.949596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jaket_hujan.md",
+      "title": "Insiden Hortikultura Kuning Cerah",
+      "path": "gemini/benda/278 Benih/benih_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.950599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jam_pasir.md",
+      "title": "Nasib Dunia Tergantung Sebutir Pasir Malas",
+      "path": "gemini/benda/278 Benih/benih_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.950599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jam_saku.md",
+      "title": "Nasib Sebuah Benih Dan Jarum Jam Yang Keliru",
+      "path": "gemini/benda/278 Benih/benih_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.950599+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_jamur.md",
+      "title": "Manifesto Miselium Kompleks Asri Sejahtera",
+      "path": "gemini/benda/278 Benih/benih_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.951889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jamur_truffle.md",
+      "title": "Aroma Aneh Di Bawah Ranjang Pak Sastro",
+      "path": "gemini/benda/278 Benih/benih_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.951889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jaring_laba-laba.md",
+      "title": "Opera Sabut Profesor Bramble",
+      "path": "gemini/benda/278 Benih/benih_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.952891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_jaring_nelayan.md",
+      "title": "Ketika Umbi Bertemu Jala",
+      "path": "gemini/benda/278 Benih/benih_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.953373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_jembatan_gantung.md",
+      "title": "Lintasan Berisiko Menuju Kecambah Cekikikan",
+      "path": "gemini/benda/278 Benih/benih_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.953373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jepit_rambut.md",
+      "title": "Nasib Sebuah Jepit di Pot Geranium",
+      "path": "gemini/benda/278 Benih/benih_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.954375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jepitan_baju.md",
+      "title": "Konspirasi Penjepit Ungu di Bedengan Labu",
+      "path": "gemini/benda/278 Benih/benih_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.954375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jimat_keberuntungan.md",
+      "title": "Pusaka Kacang Polong Pembengkok Nasib",
+      "path": "gemini/benda/278 Benih/benih_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.955492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_jump_scare.md",
+      "title": "Kecambah Kejutan dari Kebun Kekacauan",
+      "path": "gemini/benda/278 Benih/benih_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.956268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kafein.md",
+      "title": "Tanaman Pagi Hari Milik Barnaby",
+      "path": "gemini/benda/278 Benih/benih_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.956268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kain_lap.md",
+      "title": "Drama Dapur Skala Mikro",
+      "path": "gemini/benda/278 Benih/benih_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.957270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_kain_sutra.md",
+      "title": "Proyek Tekstil Paling Licin Sedunia",
+      "path": "gemini/benda/278 Benih/benih_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.957852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kaktus.md",
+      "title": "Perihal Duri dan Kesalahpahaman Botani",
+      "path": "gemini/benda/278 Benih/benih_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.957852+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kamera_film.md",
+      "title": "Biji Ajaib dan Lensa Pembingung",
+      "path": "gemini/benda/278 Benih/benih_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.958854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kamera_pinhole.md",
+      "title": "Operasi Mata Kumbang",
+      "path": "gemini/benda/278 Benih/benih_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.958854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_kamera_polaroid.md",
+      "title": "Kebun Raya dalam Sekeping Kertas Foto",
+      "path": "gemini/benda/278 Benih/benih_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.959779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kaos_sablon.md",
+      "title": "Pakaian Yang Tumbuh Bersama Anda",
+      "path": "gemini/benda/278 Benih/benih_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.959779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kapsul_obat.md",
+      "title": "Kapsul Penyemai Keraguan Universal",
+      "path": "gemini/benda/278 Benih/benih_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.960780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_kapur.md",
+      "title": "Kebun Kapur Pak Barnaby",
+      "path": "gemini/benda/278 Benih/benih_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.960780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kapur_barus_(camphor).md",
+      "title": "Eksperimen Aromatik Profesor Pingle",
+      "path": "gemini/benda/278 Benih/benih_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:41.960780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_karaoke.md",
+      "title": "Nada yang Bertunas di Ruang Gema",
+      "path": "gemini/benda/278 Benih/benih_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.962080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_karat_logam.md",
+      "title": "Biji Besi Berbunga Karat",
+      "path": "gemini/benda/278 Benih/benih_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.962080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_karet_gelang.md",
+      "title": "Hari Ketika Karet Mengguncang Peradaban Benih",
+      "path": "gemini/benda/278 Benih/benih_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.963084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_kari_ayam.md",
+      "title": "Regulasi Rempah Remeh",
+      "path": "gemini/benda/278 Benih/benih_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.963553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_karnaval.md",
+      "title": "Tanaman Itu Menginginkan Kopi Seduh Dingin",
+      "path": "gemini/benda/278 Benih/benih_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.966010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kartu_koleksi.md",
+      "title": "Fenomena Umbi di Pasar Loak",
+      "path": "gemini/benda/278 Benih/benih_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.966010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kartu_kredit.md",
+      "title": "Transaksi Tumbuh Tak Terkendali",
+      "path": "gemini/benda/278 Benih/benih_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.967120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kartu_remi.md",
+      "title": "Peruntungan Tumbuh di Pot Belakang",
+      "path": "gemini/benda/278 Benih/benih_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.968156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_karung_goni.md",
+      "title": "Petaka Goni Berbiji Aneh",
+      "path": "gemini/benda/278 Benih/benih_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.968156+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kata-kata_motivasi.md",
+      "title": "Tumbuhlah Kau Semangat Anehku",
+      "path": "gemini/benda/278 Benih/benih_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.969180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kayu_bakar.md",
+      "title": "Proyek Arboretum Pribadi Pak Santoso",
+      "path": "gemini/benda/278 Benih/benih_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.969180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kebun_buah.md",
+      "title": "Proyek Pomologi Paling Meresahkan",
+      "path": "gemini/benda/278 Benih/benih_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.970124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_kecap_manis.md",
+      "title": "Peraturan Kecambah Kedelai Kontinental",
+      "path": "gemini/benda/278 Benih/benih_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.970124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kecepatan_download.md",
+      "title": "Kebun Raya Koneksi Instan",
+      "path": "gemini/benda/278 Benih/benih_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.971140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kedelai.md",
+      "title": "Legum Dengan Perasaan Yang Rumit",
+      "path": "gemini/benda/278 Benih/benih_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.971140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kemenyan.md",
+      "title": "Tanaman Perlu Dupa Agar Tumbuh Subur",
+      "path": "gemini/benda/278 Benih/benih_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.971140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kenaikan_gaji.md",
+      "title": "Perkecambahan Gaji di Departemen Absurditas",
+      "path": "gemini/benda/278 Benih/benih_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.972188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kenaikan_pangkat.md",
+      "title": "Elevasi Flora Birokratis",
+      "path": "gemini/benda/278 Benih/benih_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.972188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kepunahan_dinosaurus.md",
+      "title": "Buah Pala Pembawa Petaka Purba",
+      "path": "gemini/benda/278 Benih/benih_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.973213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_keramba_ikan.md",
+      "title": "Budidaya Harapan di Perairan Dangkal Akal",
+      "path": "gemini/benda/278 Benih/benih_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.974128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_keramik_antik.md",
+      "title": "Guci Kuno dan Misteri Biji Kedelai Genetik",
+      "path": "gemini/benda/278 Benih/benih_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.974128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_keran_air.md",
+      "title": "Pertumbuhan Tak Terduga di Sudut Pantry",
+      "path": "gemini/benda/278 Benih/benih_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.974128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kertas_kado.md",
+      "title": "Insiden Polkadot Pembawa Petaka",
+      "path": "gemini/benda/278 Benih/benih_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.975143+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kertas_karbon.md",
+      "title": "Petaka Kertas Tumbuh dari Tanah",
+      "path": "gemini/benda/278 Benih/benih_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.975143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_keyboard_komputer.md",
+      "title": "Protokol Pertumbuhan Tak Terduga di QWERTY",
+      "path": "gemini/benda/278 Benih/benih_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.976189+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kincir_angin.md",
+      "title": "Baling Baling Miniatur Menginvasi Pekarangan",
+      "path": "gemini/benda/278 Benih/benih_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.976189+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kloning_makhluk.md",
+      "title": "Perkara Bibit Unggul dan Invasi Makhluk Kriyep-Kriyep",
+      "path": "gemini/benda/278 Benih/benih_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.977189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_klub_debat.md",
+      "title": "Debat Sengit Benih Garpu Plastik",
+      "path": "gemini/benda/278 Benih/benih_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.977963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kolam_hias.md",
+      "title": "Manifesto Fotosintesis Kolam Tetangga",
+      "path": "gemini/benda/278 Benih/benih_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.977963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kolam_renang.md",
+      "title": "Sebuah Masalah Perkecambahan Klorin",
+      "path": "gemini/benda/278 Benih/benih_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.979033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kolong_tempat_tidur.md",
+      "title": "Anomali Agraris di Zona Sub-Dipan",
+      "path": "gemini/benda/278 Benih/benih_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.979033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kompor.md",
+      "title": "Rebusan Agung Sang Paman",
+      "path": "gemini/benda/278 Benih/benih_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.980046+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_koper.md",
+      "title": "Nasib Sebuah Wadah dan Biji-Bijian Absurd",
+      "path": "gemini/benda/278 Benih/benih_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.980046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kota_obat.md",
+      "title": "Tanaman Penyembuh Segala Jenis Kealpaan Birokrasi",
+      "path": "gemini/benda/278 Benih/benih_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.980046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kota_pintar_(smart_city).md",
+      "title": "Kecambah Kekacauan di Metropolis Presisi",
+      "path": "gemini/benda/278 Benih/benih_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:41.981217+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kotak_kardus.md",
+      "title": "Kardus Pembawa Keajaiban Aneh",
+      "path": "gemini/benda/278 Benih/benih_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.981966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kotak_pensil.md",
+      "title": "Regulasi Perkecambahan StabiloMax",
+      "path": "gemini/benda/278 Benih/benih_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.981966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kristal_salju.md",
+      "title": "Proyek Pembekuan Flora Paling Ambisius Sejagat",
+      "path": "gemini/benda/278 Benih/benih_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.983085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kuburan_kapal.md",
+      "title": "Lautan Logam yang Tumbuh Subur",
+      "path": "gemini/benda/278 Benih/benih_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.983085+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_kubus_rubik.md",
+      "title": "Petaka Enam Sisi di Rumah Kaca",
+      "path": "gemini/benda/278 Benih/benih_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.983877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kue_macaron.md",
+      "title": "Petaka Manis dari Paket Misterius",
+      "path": "gemini/benda/278 Benih/benih_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.983877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_kue_mochi.md",
+      "title": "Biji Kacang Dan Kue Kenyal Ajaib",
+      "path": "gemini/benda/278 Benih/benih_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.983877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kunci_inggris.md",
+      "title": "Prosedur Operasional Standar Perkecambahan Logam",
+      "path": "gemini/benda/278 Benih/benih_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.985062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_kupon_diskon.md",
+      "title": "Pertarungan Sengit Demi Bibit Unggul Murah Meriah",
+      "path": "gemini/benda/278 Benih/benih_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.985742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kupu-kupu.md",
+      "title": "Proyeksi Flora dari Kepakan Absurd",
+      "path": "gemini/benda/278 Benih/benih_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.986285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_kursi_beroda.md",
+      "title": "Saga Biji Ajaib Pak Hardjo",
+      "path": "gemini/benda/278 Benih/benih_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.986285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_kursi_goyang.md",
+      "title": "Proyek Perkecambahan Perabotan Profesor Plumbottom",
+      "path": "gemini/benda/278 Benih/benih_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.987288+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "benih_label_harga.md",
+      "title": "Polemik Biji Bertanda Rupiah",
+      "path": "gemini/benda/278 Benih/benih_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.987700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_labirin.md",
+      "title": "Manual Penanaman di Kebun Kebingungan",
+      "path": "gemini/benda/278 Benih/benih_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.987700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_lada_hitam.md",
+      "title": "Riwayat Pedas Sebuah Pesta Kebun",
+      "path": "gemini/benda/278 Benih/benih_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.988702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_lagu_jadul.md",
+      "title": "Dendang Kacang di Ambang Kepunahan",
+      "path": "gemini/benda/278 Benih/benih_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.988702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_lampion.md",
+      "title": "Pertaruhan Agraris dan Iluminasi Ambigu",
+      "path": "gemini/benda/278 Benih/benih_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.988702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_lampu_petromax.md",
+      "title": "Cahaya Resep Nenek Buyut",
+      "path": "gemini/benda/278 Benih/benih_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.989932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_lampu_sorot.md",
+      "title": "Perlombaan Paling Terang Sedunia",
+      "path": "gemini/benda/278 Benih/benih_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.989932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_lampu_tidur.md",
+      "title": "Pertumbuhan Malam Penghilang Kegelisahan",
+      "path": "gemini/benda/278 Benih/benih_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.990932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_latihan_kebugaran.md",
+      "title": "Benih Bugar Berbunga Biceps",
+      "path": "gemini/benda/278 Benih/benih_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.990932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_layang-layang.md",
+      "title": "Upaya Aerodinamis Menabur Kelesuan",
+      "path": "gemini/benda/278 Benih/benih_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.991983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_layout_dark_mode.md",
+      "title": "Biji Kegelapan Pengubah Antarmuka",
+      "path": "gemini/benda/278 Benih/benih_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.991983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_lemak_nabati.md",
+      "title": "Misteri Minyak Goreng Pengundang Merpati",
+      "path": "gemini/benda/278 Benih/benih_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.992985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_lemari_laci.md",
+      "title": "Perkara Tunas Formulir di Laci Terlupakan",
+      "path": "gemini/benda/278 Benih/benih_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.992985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_lilin_ulang_tahun.md",
+      "title": "Perkara Api Kecil dan Potensi Besar",
+      "path": "gemini/benda/278 Benih/benih_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.992985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_loket.md",
+      "title": "Antrean Abadi Demi Sebutir Tomat",
+      "path": "gemini/benda/278 Benih/benih_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.994465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_lumpur.md",
+      "title": "Ekspedisi ke Negeri Lumpur Abadi",
+      "path": "gemini/benda/278 Benih/benih_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.995473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_mahkota.md",
+      "title": "Ambisi Tumbuh di Pot Terakota",
+      "path": "gemini/benda/278 Benih/benih_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.996210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_mahluk_mitologi.md",
+      "title": "Kecambah Kejutan Dari Ruang Belakang",
+      "path": "gemini/benda/278 Benih/benih_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.996210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_main_hujan.md",
+      "title": "Tumbuhan Yang Terlambat Mengeluh",
+      "path": "gemini/benda/278 Benih/benih_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.997253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_majalah_fesyen.md",
+      "title": "Busana Bertunas dari Kotak Surat",
+      "path": "gemini/benda/278 Benih/benih_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.997253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_makanan_beku.md",
+      "title": "Pergulatan Filologis di Rak Pendingin",
+      "path": "gemini/benda/278 Benih/benih_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.998468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_makanan_impor.md",
+      "title": "Biji Kacang Polong Melawan Keju Cheddar Internasional",
+      "path": "gemini/benda/278 Benih/benih_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.998468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_makanan_mentah.md",
+      "title": "Manifesto Pencernaan Primal",
+      "path": "gemini/benda/278 Benih/benih_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.999471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_manisan.md",
+      "title": "Operasi Bibit Gula Cair",
+      "path": "gemini/benda/278 Benih/benih_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:41.999471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_map_folder.md",
+      "title": "Pertarungan Kertas Melawan Kecambah",
+      "path": "gemini/benda/278 Benih/benih_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.000257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_marmer.md",
+      "title": "Perlombaan Menanam Batu Keras",
+      "path": "gemini/benda/278 Benih/benih_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.000257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_masker_wajah.md",
+      "title": "Kultivasi Kulit Kinclong Permanen",
+      "path": "gemini/benda/278 Benih/benih_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.001258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_maskot_hewan.md",
+      "title": "Tanaman Ini Tidak Ada Dalam Brosur",
+      "path": "gemini/benda/278 Benih/benih_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.001258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_mata_kucing.md",
+      "title": "Warisan Kakek Yang Sedikit Nyeleneh",
+      "path": "gemini/benda/278 Benih/benih_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.002198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_medali.md",
+      "title": "Perkara Pelik Benih Misterius dan Medali Ambigu",
+      "path": "gemini/benda/278 Benih/benih_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.002198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_medusa.md",
+      "title": "Kepala Batu Kebun Belakang",
+      "path": "gemini/benda/278 Benih/benih_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.002198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_meja_bundar_ksatria.md",
+      "title": "Konferensi Legum Para Pelindung Lingkaran",
+      "path": "gemini/benda/278 Benih/benih_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.003474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_meme_lucu.md",
+      "title": "Tanaman Yang Terlalu Jenaka Untuk Kebaikannya Sendiri",
+      "path": "gemini/benda/278 Benih/benih_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.004050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_menanam_padi.md",
+      "title": "Revolusi Butir Nasi Yang Tertunda",
+      "path": "gemini/benda/278 Benih/benih_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.004517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_mengukus_(steaming).md",
+      "title": "Ritual Pagi Pembangkit Jiwa Tauge",
+      "path": "gemini/benda/278 Benih/benih_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.004517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_mentega.md",
+      "title": "Upaya Menyelamatkan Pagi Hari Dari Kekacauan Mentega",
+      "path": "gemini/benda/278 Benih/benih_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.005520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_mercusuar.md",
+      "title": "Panduan Hortikultura Maritim",
+      "path": "gemini/benda/278 Benih/benih_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.006119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_meriam.md",
+      "title": "Operasi Penanaman Gegap Gempita",
+      "path": "gemini/benda/278 Benih/benih_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.006119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_mesin_jet.md",
+      "title": "Proyek Kacang Roket Atau Kenapa Kebun Saya Berbau Kerosin",
+      "path": "gemini/benda/278 Benih/benih_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.006119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_mesin_tik.md",
+      "title": "Protokol Persemaian Formulir",
+      "path": "gemini/benda/278 Benih/benih_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.007478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_mesin_uap.md",
+      "title": "Revolusi Polong Bertenaga Batubara",
+      "path": "gemini/benda/278 Benih/benih_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.007478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_meteor_jatuh.md",
+      "title": "Kegemparan Tumbuh di Kebun Belakang",
+      "path": "gemini/benda/278 Benih/benih_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.008572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_mikrotransaksi.md",
+      "title": "Kebun Berbayar Budi",
+      "path": "gemini/benda/278 Benih/benih_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.008572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_minotaur.md",
+      "title": "Komite Kebun Kompleks Kreta",
+      "path": "gemini/benda/278 Benih/benih_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.009802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_minuman_kaleng.md",
+      "title": "Kaleng Berbunga Rasa Penasaran",
+      "path": "gemini/benda/278 Benih/benih_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.010296+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "benih_minyak_goreng.md",
+      "title": "Operasi Penggorengan Budi",
+      "path": "gemini/benda/278 Benih/benih_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.010296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_mixer_kue.md",
+      "title": "Kudeta Dapur Beraroma Petunia",
+      "path": "gemini/benda/278 Benih/benih_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.011307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_monumen.md",
+      "title": "Revolusi Kecambah di Alun-Alun Pusat",
+      "path": "gemini/benda/278 Benih/benih_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.011307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_museum.md",
+      "title": "Sebuah Benih dan Sedikit Kepanikan Museum",
+      "path": "gemini/benda/278 Benih/benih_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.016105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Panduan Menanam Naga Skala RT",
+      "path": "gemini/benda/278 Benih/benih_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.016105+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "benih_nail_art.md",
+      "title": "Kuku Mekar Semalam Suntuk",
+      "path": "gemini/benda/278 Benih/benih_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.017424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_nama_produk.md",
+      "title": "Musibah Subur dari Paket Platinum",
+      "path": "gemini/benda/278 Benih/benih_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.017424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_neanderthal.md",
+      "title": "Evolusi yang Agak Miring",
+      "path": "gemini/benda/278 Benih/benih_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.018630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_night_market.md",
+      "title": "Biji Ganjil Pasar Malam Kekal",
+      "path": "gemini/benda/278 Benih/benih_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.018630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_nitrogen_cair.md",
+      "title": "Perkara Perkecambahan Ultradingin dan Flamingo Tak Terduga",
+      "path": "gemini/benda/278 Benih/benih_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.019632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_nonton_maraton_(binge_watching).md",
+      "title": "Monolog Monokotil di Maraton Televisi",
+      "path": "gemini/benda/278 Benih/benih_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.019632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_oksigen.md",
+      "title": "Napas Pencerahan yang Tersengal",
+      "path": "gemini/benda/278 Benih/benih_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.020549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_oli_mesin.md",
+      "title": "Saga Pelicin Tumbuh Kembang",
+      "path": "gemini/benda/278 Benih/benih_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.021484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_oven_(utk_makanan).md",
+      "title": "Bibit Panggang Pembawa Petaka Kuliner",
+      "path": "gemini/benda/278 Benih/benih_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.022430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pandangan_alternatif.md",
+      "title": "Visi Baru dari Biji Selasih",
+      "path": "gemini/benda/278 Benih/benih_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.022430+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "benih_panel_kontrol.md",
+      "title": "Pertumbuhan Tak Terkendali di Departemen Flora Aneh",
+      "path": "gemini/benda/278 Benih/benih_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.022430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_papan_tulis.md",
+      "title": "Operasi Penyelamatan Papan Tulis Bermasalah",
+      "path": "gemini/benda/278 Benih/benih_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.023829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_paradoks.md",
+      "title": "Revolusi Kecil di Pot Nomor Tujuh",
+      "path": "gemini/benda/278 Benih/benih_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.023829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pasar_malam.md",
+      "title": "Fenomena Filamen Fluktuatif di Festival Fauna",
+      "path": "gemini/benda/278 Benih/benih_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.024831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pasar_ternak.md",
+      "title": "Panduan Praktis Menanam Hewan",
+      "path": "gemini/benda/278 Benih/benih_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.024831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pasir_hisap.md",
+      "title": "Misteri Kecil di Sudut Kebun yang Enggan Tumbuh",
+      "path": "gemini/benda/278 Benih/benih_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.024831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_patung_manusia_salju.md",
+      "title": "Biji Beku dan Ambisi Dingin",
+      "path": "gemini/benda/278 Benih/benih_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.026291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Regulasi Perkecambahan Kompetitif Puddlewick",
+      "path": "gemini/benda/278 Benih/benih_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.026291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_payung.md",
+      "title": "Prosedur Standar Pemayungan Benih",
+      "path": "gemini/benda/278 Benih/benih_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.027502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pejabat_penting.md",
+      "title": "Regulasi Tumbuh Kembang Tawa Nasional",
+      "path": "gemini/benda/278 Benih/benih_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.027502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pelapisan_krom.md",
+      "title": "Kilau Kebun Pak Bambang",
+      "path": "gemini/benda/278 Benih/benih_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.028504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pelet_makanan_ternak.md",
+      "title": "Bebek Berpikir Lebih Cepat Dari Biasanya",
+      "path": "gemini/benda/278 Benih/benih_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.028504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Kecambah Kosmik",
+      "path": "gemini/benda/278 Benih/benih_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.029310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pemotong_kuku.md",
+      "title": "Kuku Subur Dunia Persilatan",
+      "path": "gemini/benda/278 Benih/benih_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.029310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_penanda_buku.md",
+      "title": "Biji Ungu Pembatas Halaman Pemberontak",
+      "path": "gemini/benda/278 Benih/benih_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.030312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_penghapus_karet.md",
+      "title": "Keajaiban Ungu di Laci Ketiga",
+      "path": "gemini/benda/278 Benih/benih_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.030312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_penghapus_papan_tulis.md",
+      "title": "Insiden Serbuk Gergaji di Departemen Akuntansi",
+      "path": "gemini/benda/278 Benih/benih_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.030312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_penimbunan_(hoarding_disorder).md",
+      "title": "Proyek Agung Benih Semesta Pak Sobirin",
+      "path": "gemini/benda/278 Benih/benih_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.031624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_penjilidan.md",
+      "title": "Menjilid Kebun Pustaka",
+      "path": "gemini/benda/278 Benih/benih_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.031624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_penumbuh_rambut.md",
+      "title": "Revolusi Akar Rambut Yang Agak Berlebihan",
+      "path": "gemini/benda/278 Benih/benih_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.032627+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_penyeberangan_jalan.md",
+      "title": "Regulasi Flora di Garis Zebra",
+      "path": "gemini/benda/278 Benih/benih_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.033080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pepaya.md",
+      "title": "Biji Keberuntungan Bergetah",
+      "path": "gemini/benda/278 Benih/benih_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.033080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_percetakan.md",
+      "title": "Bibit Tipografi yang Menggelisahkan",
+      "path": "gemini/benda/278 Benih/benih_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.034082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pergerakan_saham.md",
+      "title": "Panik Pasar Polong",
+      "path": "gemini/benda/278 Benih/benih_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.034082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_perhiasan_imitasi.md",
+      "title": "Bibit Blingbling Bikin Pusing",
+      "path": "gemini/benda/278 Benih/benih_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.034082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_permainan_bekel.md",
+      "title": "Kejuaraan Bekel Tingkat Kelurahan dan Ancaman Kecambah",
+      "path": "gemini/benda/278 Benih/benih_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.035388+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_permainan_roguelike.md",
+      "title": "Prosedur Penanaman Kacang Polong Tingkat Kesulitan Neraka",
+      "path": "gemini/benda/278 Benih/benih_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.035388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_perpustakaan.md",
+      "title": "Biblioteka Tunas Aksara",
+      "path": "gemini/benda/278 Benih/benih_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.036390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_persediaan.md",
+      "title": "Gudang Harapan Berkain Wol",
+      "path": "gemini/benda/278 Benih/benih_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.036777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_piala_kemenangan.md",
+      "title": "Bibit Unggul Trofi Meragukan Kabupaten Astakona",
+      "path": "gemini/benda/278 Benih/benih_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.036777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Warna Warni Duniawi yang Agak Miring",
+      "path": "gemini/benda/278 Benih/benih_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.037778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pintu_keluar.md",
+      "title": "Biji Ajaib Pengusir Birokrasi",
+      "path": "gemini/benda/278 Benih/benih_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.038224+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_pipa_rokok.md",
+      "title": "Insiden Perkecambahan Pipa Warisan",
+      "path": "gemini/benda/278 Benih/benih_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.038224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_piramid.md",
+      "title": "Struktur Geometris dan Masalah Perkecambahan",
+      "path": "gemini/benda/278 Benih/benih_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.039226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_plat_nomer_kendaraan.md",
+      "title": "Angka Angka Menari Di Aspal",
+      "path": "gemini/benda/278 Benih/benih_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.039226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_plot_twist.md",
+      "title": "Benih Yang Tak Pernah Diminta",
+      "path": "gemini/benda/278 Benih/benih_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.040623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_pojok_terpencil_kota.md",
+      "title": "Tumbuhan Ajaib Penakluk Beton",
+      "path": "gemini/benda/278 Benih/benih_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.041838+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_pompa_vakum.md",
+      "title": "Operasi Penyemaian Presisi Tujuh Gamma",
+      "path": "gemini/benda/278 Benih/benih_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.041838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_popcorn.md",
+      "title": "Ledakan Kecil Berbumbu Mentega",
+      "path": "gemini/benda/278 Benih/benih_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.042842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_powerbank.md",
+      "title": "Baterai Cadangan Kehidupan Botani",
+      "path": "gemini/benda/278 Benih/benih_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.042842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_prasasti.md",
+      "title": "Dekrit Debu dan Dilema Dedalu",
+      "path": "gemini/benda/278 Benih/benih_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.042842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_printer_dot_matrix.md",
+      "title": "Riwayat Bising Pencetak Benih",
+      "path": "gemini/benda/278 Benih/benih_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.044269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_proposal_bisnis.md",
+      "title": "Agenda Pertumbuhan Finansial Agrikultural Ultra-Spesifik",
+      "path": "gemini/benda/278 Benih/benih_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.044269+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_prosotan.md",
+      "title": "Konspirasi Perkecambahan di Lereng Licin",
+      "path": "gemini/benda/278 Benih/benih_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.045271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_proyektor_presentasi.md",
+      "title": "Tunas Tak Terduga Proyektor Tua",
+      "path": "gemini/benda/278 Benih/benih_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.045271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_pusat_oleh-oleh_khas.md",
+      "title": "Manifestasi Agronomi Cinderamata Khas",
+      "path": "gemini/benda/278 Benih/benih_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.045271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_rak_buku.md",
+      "title": "Rak Itu Menyimpan Lebih Dari Sekadar Debu",
+      "path": "gemini/benda/278 Benih/benih_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.046752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_ramalan_bintang.md",
+      "title": "Kebun Raya Zodiak Milik Bronto",
+      "path": "gemini/benda/278 Benih/benih_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.046752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_rapat_rutin.md",
+      "title": "Rapat Perbenihan Yang Sangat Amat Penting Sekali",
+      "path": "gemini/benda/278 Benih/benih_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.046752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_rautan_pensil.md",
+      "title": "Serpihan Cedar dan Amukan Gandum Miniatur",
+      "path": "gemini/benda/278 Benih/benih_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.048090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Proyek Perkecambahan Paling Problematis",
+      "path": "gemini/benda/278 Benih/benih_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.048090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_rice_cooker.md",
+      "title": "Perangkat Pengukus Nasi dan Problem Perkecambahan Aneh",
+      "path": "gemini/benda/278 Benih/benih_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.049093+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_roller_coaster.md",
+      "title": "Tanam Paksa di Ketinggian Ekstrem",
+      "path": "gemini/benda/278 Benih/benih_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.049093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_rolling_pin_kayu.md",
+      "title": "Perkara Gulungan Adonan dan Ambisi Agraris yang Salah Alamat",
+      "path": "gemini/benda/278 Benih/benih_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.049093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_ruang_guru.md",
+      "title": "Manifesto Mikrobia di Meja Staf",
+      "path": "gemini/benda/278 Benih/benih_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.050521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_ruang_istirahat.md",
+      "title": "Insiden Paket Pos Optimisme",
+      "path": "gemini/benda/278 Benih/benih_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.050521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_rumah_kaca.md",
+      "title": "Proyeksi Pertumbuhan Ambisius Pak Broto",
+      "path": "gemini/benda/278 Benih/benih_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.050521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_rumput.md",
+      "title": "Operasi Perkecambahan Subversif",
+      "path": "gemini/benda/278 Benih/benih_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.051889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sabuk_pengaman.md",
+      "title": "Regulasi Tumbuh Kembang Anti-Tubrukan",
+      "path": "gemini/benda/278 Benih/benih_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.051889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sabun_cuci_tangan.md",
+      "title": "Sabun Wangi Biji Kacang Polong",
+      "path": "gemini/benda/278 Benih/benih_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.051889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_saham.md",
+      "title": "Indeks Harga Sayur Gabungan",
+      "path": "gemini/benda/278 Benih/benih_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.052891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_salon_kecantikan.md",
+      "title": "Kecambah Kecantikan di Salon Kekacauan",
+      "path": "gemini/benda/278 Benih/benih_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.052891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_saluran_got.md",
+      "title": "Misteri Agraris Saluran Pembuangan Nomor Tujuh",
+      "path": "gemini/benda/278 Benih/benih_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.054210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_santan_kelapa.md",
+      "title": "Prosedur Penanaman Nonkonvensional",
+      "path": "gemini/benda/278 Benih/benih_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.054210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_saripati.md",
+      "title": "Kontes Kecambah Paling Berkarisma",
+      "path": "gemini/benda/278 Benih/benih_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.054210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_scrabble.md",
+      "title": "Persaingan Kata dan Tumbuh Kembang",
+      "path": "gemini/benda/278 Benih/benih_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.055507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_script_otomatis.md",
+      "title": "Kode Kesuburan Yang Kacau",
+      "path": "gemini/benda/278 Benih/benih_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.055507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_seafood.md",
+      "title": "Misteri Aroma Amis di Kebun Belakang",
+      "path": "gemini/benda/278 Benih/benih_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.056510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Musiman Menuju Kekacauan Hortikultura",
+      "path": "gemini/benda/278 Benih/benih_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.057295+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "benih_sebatang_bambu.md",
+      "title": "Bambu yang Menjulang ke Antah Berantah",
+      "path": "gemini/benda/278 Benih/benih_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.057295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_seledri.md",
+      "title": "Proyek Ambisius Tangkai Berair",
+      "path": "gemini/benda/278 Benih/benih_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.058305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_semir_sepatu.md",
+      "title": "Kilau Sepatu Penentu Nasib Pekebun",
+      "path": "gemini/benda/278 Benih/benih_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.058305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_semprotan_serangga.md",
+      "title": "Dunia Hanya Sebatas Kaleng Penyemprot",
+      "path": "gemini/benda/278 Benih/benih_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.059318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Saga Benih Penghilang Rambut dan Pertumbuhan Janggut Inversi",
+      "path": "gemini/benda/278 Benih/benih_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.059318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_serat_optik.md",
+      "title": "Fenomena Fotosintesis Fiber",
+      "path": "gemini/benda/278 Benih/benih_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.059318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_serbet_meja.md",
+      "title": "Perkara Lipatan Kain di Kebun Belakang",
+      "path": "gemini/benda/278 Benih/benih_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.060348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_serbuk_gergaji.md",
+      "title": "Riwayat Gundukan Berdebu",
+      "path": "gemini/benda/278 Benih/benih_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.060348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_seruling.md",
+      "title": "Orkestrasi Kecambah yang Membingungkan",
+      "path": "gemini/benda/278 Benih/benih_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.061407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_servis_online_berbayar.md",
+      "title": "Kontrak Kuantum Kacang Merah",
+      "path": "gemini/benda/278 Benih/benih_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.061407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_shower_gel.md",
+      "title": "Sabun Mandi Yang Menumbuhkan Harapan Secara Literal",
+      "path": "gemini/benda/278 Benih/benih_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.062433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Prosedur Operasional Standar Hortikultura Darurat",
+      "path": "gemini/benda/278 Benih/benih_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.062433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sinar_matahari.md",
+      "title": "Operasi Fotosintesis Presisi Nanosekon",
+      "path": "gemini/benda/278 Benih/benih_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.063464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sisa_makanan.md",
+      "title": "Kekacauan Kecil Di Sudut Dapur",
+      "path": "gemini/benda/278 Benih/benih_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.063464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sistem_gacha.md",
+      "title": "Perburuan Lobak Legendaris Berlangganan",
+      "path": "gemini/benda/278 Benih/benih_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.064482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sistem_operasi_komputer.md",
+      "title": "Tomat Berbasis Kernel",
+      "path": "gemini/benda/278 Benih/benih_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.065177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_sistem_penanggalan.md",
+      "title": "Biji Waktu Yang Agak Merepotkan",
+      "path": "gemini/benda/278 Benih/benih_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.065177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_skuter.md",
+      "title": "Benih Beroda Menuju Entah Kemana",
+      "path": "gemini/benda/278 Benih/benih_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.066179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_slow_cooking.md",
+      "title": "Masakan Sabar Para Penggagas Aneh",
+      "path": "gemini/benda/278 Benih/benih_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.066179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sol_sepatu.md",
+      "title": "Jejak Hijau di Alas Kaki Kanan",
+      "path": "gemini/benda/278 Benih/benih_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.067010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sop_buntut.md",
+      "title": "Legenda Kuliner Berbiji Satu",
+      "path": "gemini/benda/278 Benih/benih_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.067010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_spesimen_yang_diawetkan.md",
+      "title": "Legum Legendaris Lorong Lembap",
+      "path": "gemini/benda/278 Benih/benih_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.067010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_spons_cuci_piring.md",
+      "title": "Keajaiban Hijau di Bawah Bak Cuci",
+      "path": "gemini/benda/278 Benih/benih_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.068485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Stapler Penentu Takdir Lobak",
+      "path": "gemini/benda/278 Benih/benih_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.068485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_stasiun_kereta_api.md",
+      "title": "Kronik Kecambah Kiamat Kecil di Peron Empat",
+      "path": "gemini/benda/278 Benih/benih_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.068485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_stempel.md",
+      "title": "Operasi Kecambah di Pos Pelosok",
+      "path": "gemini/benda/278 Benih/benih_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.069855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_stiker_anak-anak.md",
+      "title": "Perkara Bibit Perekat Ajaib",
+      "path": "gemini/benda/278 Benih/benih_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.069855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_stiker_di_medsos.md",
+      "title": "Fenomena Florikultural Penuh Ekspresi",
+      "path": "gemini/benda/278 Benih/benih_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.069855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_stop_kontak_listrik.md",
+      "title": "Perkara Voltase dan Fotosintesis yang Kurang Direncanakan",
+      "path": "gemini/benda/278 Benih/benih_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.071237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_suara_pengumuman.md",
+      "title": "Balada Benih dan Speaker Sumbang",
+      "path": "gemini/benda/278 Benih/benih_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.071237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sumur_tua.md",
+      "title": "Misteri Tumbuh di Lubang Basah",
+      "path": "gemini/benda/278 Benih/benih_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.072240+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_superfood.md",
+      "title": "Benih Keajaiban atau Sekadar Biji Kacang Polong Biasa",
+      "path": "gemini/benda/278 Benih/benih_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.072720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_surat_jalan_logistik.md",
+      "title": "Prosedur Standar Pengiriman Tumbuhan Berpotensi Menggigit",
+      "path": "gemini/benda/278 Benih/benih_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.072720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_sushi_sashimi.md",
+      "title": "Akar Rasa Laut Jauh di Daratan",
+      "path": "gemini/benda/278 Benih/benih_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.073722+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "benih_t-rex.md",
+      "title": "Flora Dinosaurus Mengguncang Dunia Persilatan",
+      "path": "gemini/benda/278 Benih/benih_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.073722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_taksi.md",
+      "title": "Kronik Perkecambahan Argotaksi Metropolis",
+      "path": "gemini/benda/278 Benih/benih_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.078286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_tali_jemuran.md",
+      "title": "Peraturan Perkecambahan Gantung Kompleks Permai",
+      "path": "gemini/benda/278 Benih/benih_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.079291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tali_rafia.md",
+      "title": "Ikatan Ungu Pertumbuhan Absurd",
+      "path": "gemini/benda/278 Benih/benih_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.080288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_tali_tambang.md",
+      "title": "Peraturan Pertambangan Benih Kota Kecil",
+      "path": "gemini/benda/278 Benih/benih_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.080288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_tali_untuk_loncat_tali.md",
+      "title": "Pertarungan Sengit Demi Serat Kenanga",
+      "path": "gemini/benda/278 Benih/benih_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.095392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tanda_seru.md",
+      "title": "Kebun Raya Penekanan Mutlak",
+      "path": "gemini/benda/278 Benih/benih_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.096397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tanda_tanya.md",
+      "title": "Petualangan Aneh Biji Penasaran",
+      "path": "gemini/benda/278 Benih/benih_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.097395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tanduk_rusa.md",
+      "title": "Petaka Ungu di Pot Ronda",
+      "path": "gemini/benda/278 Benih/benih_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.097395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tanggal_merah_di_kalender.md",
+      "title": "Fenomena Flora Hari Libur",
+      "path": "gemini/benda/278 Benih/benih_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.098518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_taplak_meja.md",
+      "title": "Petaka Kecambah di Atas Poliester Canggih",
+      "path": "gemini/benda/278 Benih/benih_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.098518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_teknik_sampling.md",
+      "title": "Probabilitas Petunia dan Prosedur Pemilihan Acak",
+      "path": "gemini/benda/278 Benih/benih_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.099519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_teko_minuman.md",
+      "title": "Insiden Teh Herba yang Terlalu Bersemangat",
+      "path": "gemini/benda/278 Benih/benih_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.099519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_telenan_(alas_memotong).md",
+      "title": "Papan Pemotong Yang Mengubah Nasib Dunia Persawian",
+      "path": "gemini/benda/278 Benih/benih_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.100518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_telepon_umum_jadul.md",
+      "title": "Koneksi Tak Terduga di Bilik Merah",
+      "path": "gemini/benda/278 Benih/benih_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.100518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_teleskop.md",
+      "title": "Mengintip Kecambah Dari Cakrawala Miring",
+      "path": "gemini/benda/278 Benih/benih_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.101521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_telur_(hasil_unggas_piaraan).md",
+      "title": "Bibit Unggul Ayam Kampung",
+      "path": "gemini/benda/278 Benih/benih_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:42.101521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_tenaga_surya.md",
+      "title": "Kebun Raya Pembangkit Listrik Negara",
+      "path": "gemini/benda/278 Benih/benih_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.102863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tepung_terigu.md",
+      "title": "Roti Panggang Rasa Selasa Siang",
+      "path": "gemini/benda/278 Benih/benih_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.102863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_termometer.md",
+      "title": "Suhu Benih Penentu Nasib Semesta Lokal",
+      "path": "gemini/benda/278 Benih/benih_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.103865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_termos.md",
+      "title": "Benda Kecil yang Mengguncang Meja Kerja",
+      "path": "gemini/benda/278 Benih/benih_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.104258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_terowongan.md",
+      "title": "Benih Kecil Menembus Beton Absurditas",
+      "path": "gemini/benda/278 Benih/benih_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.105260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_terumbu_karang.md",
+      "title": "Terumbu Birokrasi Kolam Pak Arifin",
+      "path": "gemini/benda/278 Benih/benih_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.105260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tikar_anyaman.md",
+      "title": "Gulungan Nasib Biji Pinus",
+      "path": "gemini/benda/278 Benih/benih_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.106260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_tiket_konser.md",
+      "title": "Kecambah Pembuka Gerbang Kebisingan",
+      "path": "gemini/benda/278 Benih/benih_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.106260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_timbangan_badan.md",
+      "title": "Skala Takdir Biji Ajaib",
+      "path": "gemini/benda/278 Benih/benih_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.108891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tirai_jendela.md",
+      "title": "Kegagalan Gordenik Orbital Budi",
+      "path": "gemini/benda/278 Benih/benih_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.108891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tisu_toilet.md",
+      "title": "Tanaman Penyeka Segala Kegelisahan",
+      "path": "gemini/benda/278 Benih/benih_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.108891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_topi_timah.md",
+      "title": "Pertumbuhan Eksponensial di Bawah Kilauan Logam",
+      "path": "gemini/benda/278 Benih/benih_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.110265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tornado.md",
+      "title": "Biji Kacang Pembawa Angin Puyuh",
+      "path": "gemini/benda/278 Benih/benih_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.111772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_travel_murah.md",
+      "title": "Perjalanan Anggaran Rendah Melintasi Kewarasan",
+      "path": "gemini/benda/278 Benih/benih_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.111772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_tupai.md",
+      "title": "Agenda Rahasia Pengumpul Kacang Berbulu",
+      "path": "gemini/benda/278 Benih/benih_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.112775+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_tutup_botol.md",
+      "title": "Riwayat Ganjil Sebutir Biji dalam Wadah Soda",
+      "path": "gemini/benda/278 Benih/benih_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.112775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_uang_mainan.md",
+      "title": "Hortikultura Moneter Tak Terduga",
+      "path": "gemini/benda/278 Benih/benih_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.114232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_ubin_lantai.md",
+      "title": "Revolusi Botani di Bawah Kaki",
+      "path": "gemini/benda/278 Benih/benih_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.114232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_ukuran_spasi.md",
+      "title": "Regulasi Agraria Skala Titik Dua Spasi",
+      "path": "gemini/benda/278 Benih/benih_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.114232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_video_VHS.md",
+      "title": "Frekuensi Perkecambahan Gerbil",
+      "path": "gemini/benda/278 Benih/benih_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.115273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_visual_novel.md",
+      "title": "Bibit Unggul Kekasih Digital",
+      "path": "gemini/benda/278 Benih/benih_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.115273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "benih_voucher_belanja.md",
+      "title": "Kupon Keramat dan Kecambah Kepanikan",
+      "path": "gemini/benda/278 Benih/benih_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.116545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_wahana_rumah_hantu.md",
+      "title": "Kecambah Kegelapan di Puri Kepanikan",
+      "path": "gemini/benda/278 Benih/benih_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.116545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_wajan_penggorengan.md",
+      "title": "Kegaduhan Renyah Biji Wijen Palsu",
+      "path": "gemini/benda/278 Benih/benih_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.117547+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_waterpark.md",
+      "title": "Bahtera Klorin di Ambang Kebun Raya",
+      "path": "gemini/benda/278 Benih/benih_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.118841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "benih_writer_s_block.md",
+      "title": "Misteri Kecambah Penyedot Inspirasi",
+      "path": "gemini/benda/278 Benih/benih_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.119846+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "benih_zat_besi.md",
+      "title": "Fenomena Ferum Flora Familia",
+      "path": "gemini/benda/278 Benih/benih_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:42.119846+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 420,
+  "readingTimeMinutes": 2159,
+  "totalFileCount": 420,
+  "totalReadingTimeMinutes": 2159,
+  "lastUpdated": "2025-05-09T03:36:24.852842+00:00"
+}

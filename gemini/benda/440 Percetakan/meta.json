@@ -1,0 +1,2805 @@
+{
+  "name": "440 Percetakan",
+  "path": "gemini/benda/440 Percetakan",
+  "files": [
+    {
+      "name": "percetakan_CSS_di_html.md",
+      "title": "Kode Merah Jambu Di Atas Kertas Beже",
+      "path": "gemini/benda/440 Percetakan/percetakan_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.620316+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_DLC_(Downloadable_Content).md",
+      "title": "Mesin Cetak Yang Menjual Bab Tambahan",
+      "path": "gemini/benda/440 Percetakan/percetakan_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.621360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_Mesin_Babbage.md",
+      "title": "Logika Roda Gigi dan Aroma Kertas Bekas",
+      "path": "gemini/benda/440 Percetakan/percetakan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.622374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_TV_hitam_putih.md",
+      "title": "Manual Monokrom dan Malapetaka Lokal",
+      "path": "gemini/benda/440 Percetakan/percetakan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.623546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_abakus_sempoa.md",
+      "title": "Riwayat Kacau Sebuah Mesin Hitung Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.624572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_abominable_snowman.md",
+      "title": "Percetakan Puncak Dingin Abadi",
+      "path": "gemini/benda/440 Percetakan/percetakan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.624572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_acara_17_agustusan.md",
+      "title": "Kegemparan Mesin Cetak di Hari Kemerdekaan",
+      "path": "gemini/benda/440 Percetakan/percetakan_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.625610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_acara_sains_populer_di_tv.md",
+      "title": "Tinta Ungu Yang Sebenarnya Tidak Ada",
+      "path": "gemini/benda/440 Percetakan/percetakan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.626666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_acara_tv_jadul.md",
+      "title": "Mesin Cetak Penyedot Sinyal Analog",
+      "path": "gemini/benda/440 Percetakan/percetakan_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.626666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_adonan_semen.md",
+      "title": "Cetakan Permanen Untuk Fondasi Goyah",
+      "path": "gemini/benda/440 Percetakan/percetakan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.627697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_agenda_kerja.md",
+      "title": "Mesin Cetak Yang Menginginkan Lebih",
+      "path": "gemini/benda/440 Percetakan/percetakan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.628729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_air_kelapa.md",
+      "title": "Presisi Tropis Mesin Cetak Anda",
+      "path": "gemini/benda/440 Percetakan/percetakan_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.628729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_air_putih.md",
+      "title": "Mesin Cetak Haus Kasih Sayang",
+      "path": "gemini/benda/440 Percetakan/percetakan_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.629769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_alat_dapur.md",
+      "title": "Risalah Rahasia Pencacah Bawang",
+      "path": "gemini/benda/440 Percetakan/percetakan_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.629769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_alat_kantor.md",
+      "title": "Mesin Kopi dan Konspirasi Kertas Karbon",
+      "path": "gemini/benda/440 Percetakan/percetakan_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.630800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_alat_medis.md",
+      "title": "Tinta Nasib Salah Alamat",
+      "path": "gemini/benda/440 Percetakan/percetakan_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.631839+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_alat_olahraga.md",
+      "title": "Mesin Cetak Menguras Keringat",
+      "path": "gemini/benda/440 Percetakan/percetakan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.633005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_alat_pel.md",
+      "title": "Manual Pembersihan Mesin Cetak Yang Sebenarnya Bukan Manual",
+      "path": "gemini/benda/440 Percetakan/percetakan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.634038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_alat_pembuka_kaleng.md",
+      "title": "Tinta yang Membuka Segalanya",
+      "path": "gemini/benda/440 Percetakan/percetakan_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.635067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_alat_peraga.md",
+      "title": "Mesin Cetak Paling Jujur Sejagat Raya",
+      "path": "gemini/benda/440 Percetakan/percetakan_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.635067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_alat_rumah_tangga.md",
+      "title": "Manual Mesin Pembuat Masalah",
+      "path": "gemini/benda/440 Percetakan/percetakan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.636100+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "percetakan_aliran_minimalis.md",
+      "title": "Esensi Ketiadaan Dalam Cetak Miring",
+      "path": "gemini/benda/440 Percetakan/percetakan_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.637130+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_amuba.md",
+      "title": "Masalah Pseudopoda di Ruang Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.638168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_anak_magang.md",
+      "title": "Mesin Cetak Pemberontak Bernama Clarabelle",
+      "path": "gemini/benda/440 Percetakan/percetakan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.638168+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_angin_sepoi-sepoi.md",
+      "title": "Mesin Cetak Yang Menunggu Hembusan Nasib",
+      "path": "gemini/benda/440 Percetakan/percetakan_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.639193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_angka_keberuntungan.md",
+      "title": "Mesin Cetak Pembawa Hoki atau Sekedar Rewel",
+      "path": "gemini/benda/440 Percetakan/percetakan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.639193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_angka_sial.md",
+      "title": "Konspirasi Kertas Nomor Empat Belas",
+      "path": "gemini/benda/440 Percetakan/percetakan_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.640215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_animatronik.md",
+      "title": "Mesin Cetak Mengigau dan Robot Kopi Tumpah",
+      "path": "gemini/benda/440 Percetakan/percetakan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.640215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_antrian_panjang.md",
+      "title": "Manifesto Kertas dan Kesabaran Abadi",
+      "path": "gemini/benda/440 Percetakan/percetakan_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.641264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_api_unggun.md",
+      "title": "Manual Pengoperasian Mesin Cetak Edisi Piroteknik",
+      "path": "gemini/benda/440 Percetakan/percetakan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.642305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_apokalips_zombie.md",
+      "title": "Mesin Cetak Lawan Mayat Hidup Siapa Peduli",
+      "path": "gemini/benda/440 Percetakan/percetakan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.642305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_aromaterapi.md",
+      "title": "Mesin Cetak Beraroma Kebingungan Universal",
+      "path": "gemini/benda/440 Percetakan/percetakan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.643341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_asap_tebal.md",
+      "title": "Manifesto Asap Beraroma Kenangan",
+      "path": "gemini/benda/440 Percetakan/percetakan_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.644379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_asinan_acar.md",
+      "title": "Manifesto Mesin Cetak Asam Manis",
+      "path": "gemini/benda/440 Percetakan/percetakan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.645416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_aspirin.md",
+      "title": "Manual Obat Sakit Kepala yang Dicetak Terbalik",
+      "path": "gemini/benda/440 Percetakan/percetakan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.645416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_atap_genteng.md",
+      "title": "Manual Basah di Bawah Langit Berlubang",
+      "path": "gemini/benda/440 Percetakan/percetakan_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.646457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_baca_pidato.md",
+      "title": "Prahara Teks Sambutan Stapler",
+      "path": "gemini/benda/440 Percetakan/percetakan_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.647492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bahasa_buatan.md",
+      "title": "Mesin Cetak Berbicara Glotok",
+      "path": "gemini/benda/440 Percetakan/percetakan_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.648573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bahasa_hewan.md",
+      "title": "Mesin Cetak Bicara Kucing",
+      "path": "gemini/benda/440 Percetakan/percetakan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.648573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_baju_selam.md",
+      "title": "Manual Pengoperasian Mesin Cetak Amfibi",
+      "path": "gemini/benda/440 Percetakan/percetakan_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.649607+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_baking_soda.md",
+      "title": "Mesin Cetak Pemakan Soda Kue",
+      "path": "gemini/benda/440 Percetakan/percetakan_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.650649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_balai_kota.md",
+      "title": "Mesin Cetak Penghasil Kekacauan Administratif",
+      "path": "gemini/benda/440 Percetakan/percetakan_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.650649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_balon_udara_mainan.md",
+      "title": "Mesin Cetak Terbang Rendah",
+      "path": "gemini/benda/440 Percetakan/percetakan_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.651682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bambu.md",
+      "title": "Audit Serat Optik Zaman Batu",
+      "path": "gemini/benda/440 Percetakan/percetakan_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.651682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_bandara.md",
+      "title": "Tipografi Terbang Terminal Tiga",
+      "path": "gemini/benda/440 Percetakan/percetakan_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.652716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bangku_sekolah.md",
+      "title": "Ketika Kayu Menuntut Royalti Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.653754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bantal_leher.md",
+      "title": "Kenyamanan Vertebra Karyawan Adalah Segalanya",
+      "path": "gemini/benda/440 Percetakan/percetakan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.653754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_barang_KW_imitasi.md",
+      "title": "Mesin Cetak Impian Palsu Bapak Pringgodigdo",
+      "path": "gemini/benda/440 Percetakan/percetakan_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.654780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_barang_dari_kayu.md",
+      "title": "Insiden Penyangga Buku Anarkis",
+      "path": "gemini/benda/440 Percetakan/percetakan_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.655840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_barang_sekali_pakai.md",
+      "title": "Nasib Malang Mesin Fotokopi yang Kehilangan Jati Diri",
+      "path": "gemini/benda/440 Percetakan/percetakan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.656840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_batu_permata.md",
+      "title": "Ketika Rol Bertemu Rubi",
+      "path": "gemini/benda/440 Percetakan/percetakan_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.657841+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_batu_sungai.md",
+      "title": "Batu Bertuah Mencetak Sejarah",
+      "path": "gemini/benda/440 Percetakan/percetakan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.657841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bayam.md",
+      "title": "Mesin Cetak Beraroma Sayuran",
+      "path": "gemini/benda/440 Percetakan/percetakan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.658840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_belajar_sistem_flashcard.md",
+      "title": "Manual Memori Kertas dan Misteri Meong",
+      "path": "gemini/benda/440 Percetakan/percetakan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.659840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_bengkel_servis_perbaikan.md",
+      "title": "Manual Mesin yang Dicetak Mundur",
+      "path": "gemini/benda/440 Percetakan/percetakan_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.659840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_beton.md",
+      "title": "Font Fatal di Fondasi Absurd",
+      "path": "gemini/benda/440 Percetakan/percetakan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.661174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bilangan_tak_berhingga.md",
+      "title": "Proyek Tipografi Maha Karya Abadi",
+      "path": "gemini/benda/440 Percetakan/percetakan_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.661174+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_blender_dapur.md",
+      "title": "Cetak Miring Nasib Seorang Blender",
+      "path": "gemini/benda/440 Percetakan/percetakan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.662200+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_bola_kristal.md",
+      "title": "Kiamat Kertas dan Nubuat Buram",
+      "path": "gemini/benda/440 Percetakan/percetakan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.663241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_bonsai.md",
+      "title": "Mesin Cetak Tua dan Pohon Kerdil Keras Kepala",
+      "path": "gemini/benda/440 Percetakan/percetakan_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.663241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_botol_susu_bayi.md",
+      "title": "Manual Perakitan di Dasar Dot",
+      "path": "gemini/benda/440 Percetakan/percetakan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.664363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_branding_produk.md",
+      "title": "Tinta Yang Berbisik Pada Sendok",
+      "path": "gemini/benda/440 Percetakan/percetakan_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.665374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_brownies_coklat.md",
+      "title": "Cetakan Cokelat Tak Terduga",
+      "path": "gemini/benda/440 Percetakan/percetakan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.666633+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_buah_apukat.md",
+      "title": "Revolusi Alpukat Cetak Dunia Persilatan Tinta",
+      "path": "gemini/benda/440 Percetakan/percetakan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.667652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bubur_(konteks__makanan).md",
+      "title": "Tinta Beraroma Ayam Suwir",
+      "path": "gemini/benda/440 Percetakan/percetakan_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.667652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_buket_bunga.md",
+      "title": "Insiden Tinta Khaki Pucat",
+      "path": "gemini/benda/440 Percetakan/percetakan_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.668651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_buku_bergambar.md",
+      "title": "Riwayat Mesin Cetak yang Agak Emosional",
+      "path": "gemini/benda/440 Percetakan/percetakan_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.669649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_buku_mewarnai.md",
+      "title": "Mesin Cetak Yang Menginginkan Ketenangan",
+      "path": "gemini/benda/440 Percetakan/percetakan_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.670650+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "percetakan_buku_tahunan.md",
+      "title": "Operasi Cetak Memori Masa Muda Paling Ruwet Sejagat",
+      "path": "gemini/benda/440 Percetakan/percetakan_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.670650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_buku_teka-teki_silang.md",
+      "title": "Manual Mencetak Malapetaka Mendatar",
+      "path": "gemini/benda/440 Percetakan/percetakan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.671651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_buku_tulis.md",
+      "title": "Garisgaris Nasib Di Bawah Mesin Cetak Kolosal",
+      "path": "gemini/benda/440 Percetakan/percetakan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.672656+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_bumper_cars.md",
+      "title": "Mesin Cetak Penyok Beraroma Kemenyan",
+      "path": "gemini/benda/440 Percetakan/percetakan_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.672656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_bunga_matahari.md",
+      "title": "Insiden Tinta Kuning di Ladang Absurd",
+      "path": "gemini/benda/440 Percetakan/percetakan_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.674162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_bungkus_dari_daun_pisang.md",
+      "title": "Manifesto Hijau di Mesin Cetak Tua",
+      "path": "gemini/benda/440 Percetakan/percetakan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.674162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_burung_dodo.md",
+      "title": "Mesin Cetak Pemalu dan Burung Punah yang Rewel",
+      "path": "gemini/benda/440 Percetakan/percetakan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.675182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_cacing_tanah.md",
+      "title": "Mesin Cetak Menggeliat Aneh",
+      "path": "gemini/benda/440 Percetakan/percetakan_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.676285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_capybara.md",
+      "title": "Kapibara Pencetak Masalah",
+      "path": "gemini/benda/440 Percetakan/percetakan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.677656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_cara_baru_pengawetan_makanan.md",
+      "title": "Mesin Cetak Anti Basi Tuan Pumble",
+      "path": "gemini/benda/440 Percetakan/percetakan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.678657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_cat_air.md",
+      "title": "Mesin Cetak Emosional dan Dilema Warna Ungu",
+      "path": "gemini/benda/440 Percetakan/percetakan_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.679657+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_caviar.md",
+      "title": "Telur Ikan Dari Mesin Tua",
+      "path": "gemini/benda/440 Percetakan/percetakan_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.680659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_celengan.md",
+      "title": "Misteri Celengan Merah Muda Neon",
+      "path": "gemini/benda/440 Percetakan/percetakan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.681657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_cengkeh.md",
+      "title": "Bau Bisnis Pak Mortimer",
+      "path": "gemini/benda/440 Percetakan/percetakan_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.681657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_cerita_versi_revisionis.md",
+      "title": "Mesin Cetak Pemutar Fakta",
+      "path": "gemini/benda/440 Percetakan/percetakan_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.682657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_cheat_game.md",
+      "title": "Mesin Cetak Kode Keabadian Curang",
+      "path": "gemini/benda/440 Percetakan/percetakan_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.683684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_cosplay.md",
+      "title": "Manual Biru Sang Kapten",
+      "path": "gemini/benda/440 Percetakan/percetakan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.684686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_cumi-cumi.md",
+      "title": "Mesin Cetak Mengidam Tinta Gurita",
+      "path": "gemini/benda/440 Percetakan/percetakan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.684686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_dadu.md",
+      "title": "Mesin Cetak Melempar Angka Enam",
+      "path": "gemini/benda/440 Percetakan/percetakan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.685686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_daerah_kutub.md",
+      "title": "Manual Dingin Untuk Mesin Rewel",
+      "path": "gemini/benda/440 Percetakan/percetakan_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.685686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Manual Regulasi Rasa Absurditas",
+      "path": "gemini/benda/440 Percetakan/percetakan_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.687032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Kiamat Miniatur di Label Saus",
+      "path": "gemini/benda/440 Percetakan/percetakan_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.688044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_dasar_palung_mariana.md",
+      "title": "Mesin Cetak Paling Dalam di Tujuh Samudra",
+      "path": "gemini/benda/440 Percetakan/percetakan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.688044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_daun_kering.md",
+      "title": "Seni Presisi Serbuk Musim Gugur",
+      "path": "gemini/benda/440 Percetakan/percetakan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.689058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_deja_vu.md",
+      "title": "Kartu Nama Kemarin Sore",
+      "path": "gemini/benda/440 Percetakan/percetakan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.690075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_di_atas_meja_makan.md",
+      "title": "Tipografi di Atas Piring Sup",
+      "path": "gemini/benda/440 Percetakan/percetakan_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.691076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_diet_keto.md",
+      "title": "Mesin Cetak Berwarna Mentega dan Konspirasi Rendah Karbohidrat",
+      "path": "gemini/benda/440 Percetakan/percetakan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.692075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_diet_paleo.md",
+      "title": "Mesin Cetak Mengidam Daging Mammoth",
+      "path": "gemini/benda/440 Percetakan/percetakan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.693074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_dispenser.md",
+      "title": "Misteri Air Galon Beraksara Kuno",
+      "path": "gemini/benda/440 Percetakan/percetakan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.693074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_dodecahedron.md",
+      "title": "Percetakan Universal Dan Teka-Teki Polihedron",
+      "path": "gemini/benda/440 Percetakan/percetakan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.694077+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_dramatic_entrance.md",
+      "title": "Mesin Cetak Batuk Kertas Terbang",
+      "path": "gemini/benda/440 Percetakan/percetakan_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.695233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_dramatic_exit.md",
+      "title": "Mesin Cetak yang Mengerti Kapan Harus Berhenti",
+      "path": "gemini/benda/440 Percetakan/percetakan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.695233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_durian.md",
+      "title": "Aroma Fatal Mesin Cetak Heidelberg",
+      "path": "gemini/benda/440 Percetakan/percetakan_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.696243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Cetak Penjaga Rahasia Kertas",
+      "path": "gemini/benda/440 Percetakan/percetakan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.696243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_efek_placebo.md",
+      "title": "Cetakan Harapan Kertas Buram",
+      "path": "gemini/benda/440 Percetakan/percetakan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.697254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_ekspresi_wajah.md",
+      "title": "Mesin Cetak Ekspresi Jiwa",
+      "path": "gemini/benda/440 Percetakan/percetakan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.697254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_emoji_dan_atau_emoticon.md",
+      "title": "Mesin Cetak Yang Merasa Terlalu Ekspresif",
+      "path": "gemini/benda/440 Percetakan/percetakan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.698262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_ending_alternatif.md",
+      "title": "Mesin Cetak Pemberontak Kata",
+      "path": "gemini/benda/440 Percetakan/percetakan_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.699261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_es_campur.md",
+      "title": "Tinta Merah Muda dan Misteri Sirup Marjan",
+      "path": "gemini/benda/440 Percetakan/percetakan_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.699261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_flash_disk.md",
+      "title": "Riwayat Janggal Stik Memori dan Printer Pencetak Takdir",
+      "path": "gemini/benda/440 Percetakan/percetakan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.700653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_food_court.md",
+      "title": "Ventilasi Nasib Dua Dunia",
+      "path": "gemini/benda/440 Percetakan/percetakan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.700653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_foto_orang_penting_di_dinding.md",
+      "title": "Bingkai Bertuah di Dinding Debu",
+      "path": "gemini/benda/440 Percetakan/percetakan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.701652+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_fotokopi.md",
+      "title": "Duplikasi Jiwa Berukuran Kuarto",
+      "path": "gemini/benda/440 Percetakan/percetakan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.702653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_gado-gado.md",
+      "title": "Mesin Cetak Aroma Kacang",
+      "path": "gemini/benda/440 Percetakan/percetakan_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.702653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_game_RPG.md",
+      "title": "Manual Epik Mesin Cetak Antik",
+      "path": "gemini/benda/440 Percetakan/percetakan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.704116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_game_bajakan.md",
+      "title": "Manual Perakitan Realitas Digital",
+      "path": "gemini/benda/440 Percetakan/percetakan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.704116+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_game_open_world.md",
+      "title": "Manual Kehidupan Edisi Beta",
+      "path": "gemini/benda/440 Percetakan/percetakan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.705116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_gantungan_baju.md",
+      "title": "Manual Pengoperasian Hanger yang Salah Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.706154+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_garansi.md",
+      "title": "Proklamasi Garansi Tinta Abadi",
+      "path": "gemini/benda/440 Percetakan/percetakan_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.706154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_gaya_dramatis.md",
+      "title": "Tirani Tinta dan Tragedi Toner",
+      "path": "gemini/benda/440 Percetakan/percetakan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.707175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_gayung_air.md",
+      "title": "Gayung Keramat Pencetak Maklumat",
+      "path": "gemini/benda/440 Percetakan/percetakan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.708194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_genangan.md",
+      "title": "Misteri Tinta Genangan Abadi",
+      "path": "gemini/benda/440 Percetakan/percetakan_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.708194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_gergaji.md",
+      "title": "Mesin Cetak Berdendang Riang",
+      "path": "gemini/benda/440 Percetakan/percetakan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.709309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_gorong-gorong_kota.md",
+      "title": "Cetak Ulang Manual Drainase Metropolitan",
+      "path": "gemini/benda/440 Percetakan/percetakan_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.709309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_grafika_komputer.md",
+      "title": "Piksel Biru Paman Tiri",
+      "path": "gemini/benda/440 Percetakan/percetakan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.711484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_gramafon.md",
+      "title": "Mesin Cetak Bernada Sumbang",
+      "path": "gemini/benda/440 Percetakan/percetakan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.711484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_gula_pasir.md",
+      "title": "Manisnya Tinta Di Mesin Kopi",
+      "path": "gemini/benda/440 Percetakan/percetakan_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.712490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_gulai_kambing.md",
+      "title": "Insiden Tinta Domba Digital",
+      "path": "gemini/benda/440 Percetakan/percetakan_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.712490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_gurita.md",
+      "title": "Tinta Biru dan Tentakel Tersangka",
+      "path": "gemini/benda/440 Percetakan/percetakan_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.713492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_hadiah_promo.md",
+      "title": "Mesin Cetak Yang Batuk dan Bonus Semesta",
+      "path": "gemini/benda/440 Percetakan/percetakan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.714496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_halloween.md",
+      "title": "Undangan yang Hanya Muncul Jika Anda Memakai Topi Bebek",
+      "path": "gemini/benda/440 Percetakan/percetakan_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.715500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_handuk_mandi.md",
+      "title": "Ketika Serat Kapas Mengacaukan Segalanya",
+      "path": "gemini/benda/440 Percetakan/percetakan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.715500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_happily_ever_after.md",
+      "title": "Tinta Kebahagiaan Berbau Aneh",
+      "path": "gemini/benda/440 Percetakan/percetakan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.716527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_hiasan_dinding.md",
+      "title": "Tipografi Takdir dan Dekorasi Dinding Dilematis",
+      "path": "gemini/benda/440 Percetakan/percetakan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.717924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_hidroponik.md",
+      "title": "Prasasti Selada Nan Abadi",
+      "path": "gemini/benda/440 Percetakan/percetakan_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.717924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_higienitas.md",
+      "title": "Noda Tinta Paling Higienis Sealam Raya",
+      "path": "gemini/benda/440 Percetakan/percetakan_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.717924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_idle_game.md",
+      "title": "Mesin Cetak Otomatis Pengganda Absurditas",
+      "path": "gemini/benda/440 Percetakan/percetakan_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.719417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_ikan_kepala.md",
+      "title": "Insiden Tinta Tuna Tak Terduga",
+      "path": "gemini/benda/440 Percetakan/percetakan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.721454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_ikan_sidat.md",
+      "title": "Getaran Mesin Kopi Merusak Tinta Basah",
+      "path": "gemini/benda/440 Percetakan/percetakan_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.721454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_ilalang_(alang-alang).md",
+      "title": "Manual Tipografi untuk Vegetasi Spontan",
+      "path": "gemini/benda/440 Percetakan/percetakan_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.722469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_info_genetik_DNA.md",
+      "title": "Cetak Biru Kekacauan Kromosom",
+      "path": "gemini/benda/440 Percetakan/percetakan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.737473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_interpretive_dance.md",
+      "title": "Mesin Cetak Yang Menari Dalam Diam",
+      "path": "gemini/benda/440 Percetakan/percetakan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.738711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Cetak Tua Dan Misteri Stok Tak Terduga",
+      "path": "gemini/benda/440 Percetakan/percetakan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.738711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jadwal_mendadak.md",
+      "title": "Kepanikan Berwarna Salmon Sebelum Petang",
+      "path": "gemini/benda/440 Percetakan/percetakan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.739722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jahe.md",
+      "title": "Konspirasi Tinta Rasa Wedang",
+      "path": "gemini/benda/440 Percetakan/percetakan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.740234+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_jajanan_pasar.md",
+      "title": "Mesin Cetak Yang Mengidam Klepon",
+      "path": "gemini/benda/440 Percetakan/percetakan_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.740234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jaket.md",
+      "title": "Mesin Cetak Dan Jaket Yang Merenung",
+      "path": "gemini/benda/440 Percetakan/percetakan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.741261+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "percetakan_jaket_hujan.md",
+      "title": "Misteri Tinta Kuning Kenari",
+      "path": "gemini/benda/440 Percetakan/percetakan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.741261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_jam_pasir.md",
+      "title": "Cetakan Pasir Mengalir Lambat",
+      "path": "gemini/benda/440 Percetakan/percetakan_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.742274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jam_saku.md",
+      "title": "Mesin Waktu Di Saku Celana Pak Barnabas",
+      "path": "gemini/benda/440 Percetakan/percetakan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.742274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jamu_tradisional.md",
+      "title": "Nasib Mujur Berbau Kencur",
+      "path": "gemini/benda/440 Percetakan/percetakan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.743295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jamur.md",
+      "title": "Mesin Cetak Berspora Gembira",
+      "path": "gemini/benda/440 Percetakan/percetakan_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.744326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jamur_truffle.md",
+      "title": "Bau Aneh di Lorong Tipografi",
+      "path": "gemini/benda/440 Percetakan/percetakan_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.744326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_jaring_laba-laba.md",
+      "title": "Serat Sutra di Mesin Cetak Kuno",
+      "path": "gemini/benda/440 Percetakan/percetakan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.745364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jebakan_perangkap.md",
+      "title": "Mesin Fotokopi Pembalas Dendam Berkedok Brosur Mancing",
+      "path": "gemini/benda/440 Percetakan/percetakan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.745364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jepitan_baju.md",
+      "title": "Riwayat Ganjil Jepitan Ungu Di Antara Tinta dan Tipografi",
+      "path": "gemini/benda/440 Percetakan/percetakan_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.747425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_jimat_keberuntungan.md",
+      "title": "Nasib Baik Berbau Tinta Murah",
+      "path": "gemini/benda/440 Percetakan/percetakan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.748510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_jump_scare.md",
+      "title": "Cetakan Mengejutkan dari Kolong Mesin Heidelberg",
+      "path": "gemini/benda/440 Percetakan/percetakan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.748510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kaca_pembesar.md",
+      "title": "Kiamat Kecil di Mesin Cetak Nomor Tiga",
+      "path": "gemini/benda/440 Percetakan/percetakan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.749529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kafein.md",
+      "title": "Mesin Cetak Mabuk Kopi Robusta",
+      "path": "gemini/benda/440 Percetakan/percetakan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.749529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kain_lap.md",
+      "title": "Konspirasi Kapas di Lorong Tinta",
+      "path": "gemini/benda/440 Percetakan/percetakan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.750551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kain_sutra.md",
+      "title": "Gulungan Benang Nasib yang Salah Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.751582+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kaktus.md",
+      "title": "Spesimen Hijau Penyabot Cetakan",
+      "path": "gemini/benda/440 Percetakan/percetakan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.751582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kaldu.md",
+      "title": "Manual Mesin Cetak Rasa Sumsum",
+      "path": "gemini/benda/440 Percetakan/percetakan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.752609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_kalkun.md",
+      "title": "Manual Cetak Unggas Agung",
+      "path": "gemini/benda/440 Percetakan/percetakan_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.752609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kamera_film.md",
+      "title": "Mesin Cetak Melawan Lensa Antik",
+      "path": "gemini/benda/440 Percetakan/percetakan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.753639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kamera_pinhole.md",
+      "title": "Mesin Cetak Berbisik Rahasia Kaleng Biskuit",
+      "path": "gemini/benda/440 Percetakan/percetakan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.753639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kamera_polaroid.md",
+      "title": "Mesin Cetak Goliath dan Krisis Identitas Magenta",
+      "path": "gemini/benda/440 Percetakan/percetakan_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.754664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kaos_sablon.md",
+      "title": "Kisah Kaos Kaki Ukulele",
+      "path": "gemini/benda/440 Percetakan/percetakan_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.754664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kapak_batu.md",
+      "title": "Tipografi Purba di Era Digital",
+      "path": "gemini/benda/440 Percetakan/percetakan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.755689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kapsul_obat.md",
+      "title": "Manual Penggunaan Ketenangan yang Keliru",
+      "path": "gemini/benda/440 Percetakan/percetakan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.756838+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kapur.md",
+      "title": "Mesin Cetak Penggemar Batuan Sedimen",
+      "path": "gemini/benda/440 Percetakan/percetakan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.757889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kapur_barus_(camphor).md",
+      "title": "Cetak Kilat Aroma Aneh",
+      "path": "gemini/benda/440 Percetakan/percetakan_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.758902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_karaoke.md",
+      "title": "Mesin Cetak Bernyanyi Sumbang",
+      "path": "gemini/benda/440 Percetakan/percetakan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.759915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_karat_logam.md",
+      "title": "Manifesto Mesin Cetak Murung",
+      "path": "gemini/benda/440 Percetakan/percetakan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.759915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_karet_gelang.md",
+      "title": "Episod Karet dan Kertas Kusut",
+      "path": "gemini/benda/440 Percetakan/percetakan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.760936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kartu_koleksi.md",
+      "title": "Insiden Hologram Bebek Berkilau",
+      "path": "gemini/benda/440 Percetakan/percetakan_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.760936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kartu_kredit.md",
+      "title": "Nota Hutang Warna Fuchsia",
+      "path": "gemini/benda/440 Percetakan/percetakan_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.761988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kartu_remi.md",
+      "title": "Manifesto Mesin Cetak Miring",
+      "path": "gemini/benda/440 Percetakan/percetakan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.761988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_karung_goni.md",
+      "title": "Mesin Cetak Tua Itu Ternyata Punya Selera Rustic",
+      "path": "gemini/benda/440 Percetakan/percetakan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.763015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_kata-kata_motivasi.md",
+      "title": "Mesin Pengganda Antusiasme Berlebih",
+      "path": "gemini/benda/440 Percetakan/percetakan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.763460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kayu_bakar.md",
+      "title": "Mesin Cetak Bertenaga Uap Api Unggun",
+      "path": "gemini/benda/440 Percetakan/percetakan_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.763460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_keamanan_siber.md",
+      "title": "Ancaman Tinta Tingkat Tinggi",
+      "path": "gemini/benda/440 Percetakan/percetakan_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.764462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_kebun_buah.md",
+      "title": "Ketika Label Apel Mengubah Arah Diskusi",
+      "path": "gemini/benda/440 Percetakan/percetakan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.764462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kecepatan_download.md",
+      "title": "Mesin Cetak Itu Menunggu Inspirasi Turun",
+      "path": "gemini/benda/440 Percetakan/percetakan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.765462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kedelai.md",
+      "title": "Pamflet Bau Acar Melawan Imperium Kedelai",
+      "path": "gemini/benda/440 Percetakan/percetakan_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.765462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kelinci.md",
+      "title": "Mesin Cetak Kelinci Bertelinga Panjang",
+      "path": "gemini/benda/440 Percetakan/percetakan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.766501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_kembang_api.md",
+      "title": "Mesin Cetak Meletup Indah",
+      "path": "gemini/benda/440 Percetakan/percetakan_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.766501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kemenyan.md",
+      "title": "Bau Surga dari Rol Karet",
+      "path": "gemini/benda/440 Percetakan/percetakan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.767753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kenaikan_gaji.md",
+      "title": "Font Keberuntungan Herman",
+      "path": "gemini/benda/440 Percetakan/percetakan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.767753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kenaikan_pangkat.md",
+      "title": "Promosi Beraroma Kertas Kusut",
+      "path": "gemini/benda/440 Percetakan/percetakan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.768887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kepadatan_penduduk.md",
+      "title": "Cetak Tambah Sesak Kota Ini",
+      "path": "gemini/benda/440 Percetakan/percetakan_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.768887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kepunahan_dinosaurus.md",
+      "title": "Nasib Tipografi dan Reptil Raksasa",
+      "path": "gemini/benda/440 Percetakan/percetakan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.769888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_keramba_ikan.md",
+      "title": "Mesin Cetak Beraroma Teriyaki",
+      "path": "gemini/benda/440 Percetakan/percetakan_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.769888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_keramik_antik.md",
+      "title": "Dilema Glasir Dinasti Song di Mesin Cetak Warisan",
+      "path": "gemini/benda/440 Percetakan/percetakan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.771183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_keran_air.md",
+      "title": "Manifesto Tinta dan Tetesan Terakhir",
+      "path": "gemini/benda/440 Percetakan/percetakan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.771183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kerang_mutiara.md",
+      "title": "Mesin Cetak Mutiara Abadi",
+      "path": "gemini/benda/440 Percetakan/percetakan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.772681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_kerja_part_time.md",
+      "title": "Mesin Cetak Penyebab Migrain Sebelah",
+      "path": "gemini/benda/440 Percetakan/percetakan_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.773687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_kertas_karbon.md",
+      "title": "Cetakan Biru Langit Malam Berbintang Tujuh",
+      "path": "gemini/benda/440 Percetakan/percetakan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.773687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_keyboard_komputer.md",
+      "title": "Misteri Tinta Tak Terduga",
+      "path": "gemini/benda/440 Percetakan/percetakan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.774687+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kincir_angin.md",
+      "title": "Nasib Tinta di Ujung Baling Baling",
+      "path": "gemini/benda/440 Percetakan/percetakan_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.774687+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kloning_makhluk.md",
+      "title": "Tinta Kehidupan Berbau Amonia",
+      "path": "gemini/benda/440 Percetakan/percetakan_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.775800+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_klub_debat.md",
+      "title": "Mesin Cetak Menggugat Logika",
+      "path": "gemini/benda/440 Percetakan/percetakan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.776803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kolam_hias.md",
+      "title": "Mesin Cetak Tua dan Koi Pemalu",
+      "path": "gemini/benda/440 Percetakan/percetakan_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.776803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kolam_renang.md",
+      "title": "Riwayat Tinta Beraroma Kaporit",
+      "path": "gemini/benda/440 Percetakan/percetakan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.777804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kolong_tempat_tidur.md",
+      "title": "Manifesto Mikro Di Kolong Dipan",
+      "path": "gemini/benda/440 Percetakan/percetakan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.777804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_komik_jepang_(manga).md",
+      "title": "Mesin Cetak Menolak Logika Komik",
+      "path": "gemini/benda/440 Percetakan/percetakan_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.778814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_koper.md",
+      "title": "Kasus Koper Kertas Kusut",
+      "path": "gemini/benda/440 Percetakan/percetakan_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.779815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kota_obat.md",
+      "title": "Farmakopolis Kehabisan Kertas Pelapis Pil",
+      "path": "gemini/benda/440 Percetakan/percetakan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.779815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_kota_pintar_(smart_city).md",
+      "title": "Tinta Yang Mengguncang Sirkuit",
+      "path": "gemini/benda/440 Percetakan/percetakan_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.780842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kotak_kardus.md",
+      "title": "Fenomena Aneh Karton Pencetak Brosur",
+      "path": "gemini/benda/440 Percetakan/percetakan_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.781847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kotak_pensil.md",
+      "title": "Prahara Alat Tulis di Gudang Kertas",
+      "path": "gemini/benda/440 Percetakan/percetakan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.781847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kristal_salju.md",
+      "title": "Manifesto Serpihan Dingin",
+      "path": "gemini/benda/440 Percetakan/percetakan_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.782848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kubus_rubik.md",
+      "title": "Mesin Cetak Mengeluarkan Warna Teka Teki",
+      "path": "gemini/benda/440 Percetakan/percetakan_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.782848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kuda_nil.md",
+      "title": "Hewan Gambut Penyuka Kertas 80 Gram",
+      "path": "gemini/benda/440 Percetakan/percetakan_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.784064+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kue_macaron.md",
+      "title": "Mesin Cetak Rasa Almond Atau Sesuatu",
+      "path": "gemini/benda/440 Percetakan/percetakan_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.784064+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kue_mochi.md",
+      "title": "Mesin Cetak Beraroma Kenyal Tak Terduga",
+      "path": "gemini/benda/440 Percetakan/percetakan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.785064+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_kunci_inggris.md",
+      "title": "Alat Berat Pembuat Huruf Kecil",
+      "path": "gemini/benda/440 Percetakan/percetakan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.785064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kupon_diskon.md",
+      "title": "Kupon Kiamat Kecil di Percetakan Paradoks",
+      "path": "gemini/benda/440 Percetakan/percetakan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.786454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kupu-kupu.md",
+      "title": "Mesin Cetak Penghasil Serangga Kertas",
+      "path": "gemini/benda/440 Percetakan/percetakan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.786454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_kursi_beroda.md",
+      "title": "Kursi Beroda Mengguncang Industri Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.788909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_kursi_goyang.md",
+      "title": "Kursi Itu Menggoyang Kestabilan Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.788909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_label_harga.md",
+      "title": "Konsekuensi Biru Dari Harga Murah",
+      "path": "gemini/benda/440 Percetakan/percetakan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.789912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_lagu_anak-anak.md",
+      "title": "Mesin Rima Bermasalah dan Ayam Berkokok Palsu",
+      "path": "gemini/benda/440 Percetakan/percetakan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.790917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_lagu_pengantar_tidur.md",
+      "title": "Ritme Rol Pencetak Rindu",
+      "path": "gemini/benda/440 Percetakan/percetakan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.792860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_lampion.md",
+      "title": "Cahaya Absurd Dari Mesin Cetak Tua",
+      "path": "gemini/benda/440 Percetakan/percetakan_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.792860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_lampu_petromax.md",
+      "title": "Cahaya Redup di Mesin Cetak Tua",
+      "path": "gemini/benda/440 Percetakan/percetakan_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.793890+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_lampu_sorot.md",
+      "title": "Tipografi Terang Benderang Menuju Kekacauan",
+      "path": "gemini/benda/440 Percetakan/percetakan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.794908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_latihan_kebugaran.md",
+      "title": "Tipografi Tubuh Tegap Tercetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.794908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_layang-layang.md",
+      "title": "Mesin Cetak Terbang Rendah",
+      "path": "gemini/benda/440 Percetakan/percetakan_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.795923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_layout_dark_mode.md",
+      "title": "Kegelapan Adalah Terang yang Tertunda",
+      "path": "gemini/benda/440 Percetakan/percetakan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.795923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_lemari_laci.md",
+      "title": "Proklamasi Pamflet Bebek Fedora",
+      "path": "gemini/benda/440 Percetakan/percetakan_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.796948+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_loket.md",
+      "title": "Mesin Cetak Pengganda Realitas dan Misteri Loket Nomor Tujuh",
+      "path": "gemini/benda/440 Percetakan/percetakan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.796948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_lumpur.md",
+      "title": "Tinta Coklat Mengubah Segalanya",
+      "path": "gemini/benda/440 Percetakan/percetakan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.797985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_mahkota.md",
+      "title": "Republik Tinta dan Takhta Kertas",
+      "path": "gemini/benda/440 Percetakan/percetakan_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.797985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_mahluk_mitologi.md",
+      "title": "Mesin Cetak Tua dan Hama Kayu Imut",
+      "path": "gemini/benda/440 Percetakan/percetakan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.799013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_majalah_fesyen.md",
+      "title": "Magenta Membara di Hari Selasa",
+      "path": "gemini/benda/440 Percetakan/percetakan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.800035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_manisan.md",
+      "title": "Mesin Roneo Mengidam Jeli Buah",
+      "path": "gemini/benda/440 Percetakan/percetakan_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.800035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_map_folder.md",
+      "title": "Misteri Lipatan Diagonal Terlarang",
+      "path": "gemini/benda/440 Percetakan/percetakan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.801065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_maskot_hewan.md",
+      "title": "Insiden Hewan Pengerat Presisi Prima",
+      "path": "gemini/benda/440 Percetakan/percetakan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.801065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_meme_lucu.md",
+      "title": "Mesin Cetak Pengganda Kekonyolan",
+      "path": "gemini/benda/440 Percetakan/percetakan_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.802104+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_menanam_padi.md",
+      "title": "Tinta Hijau Di Mesin Heidelberg",
+      "path": "gemini/benda/440 Percetakan/percetakan_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.802104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_mengukus_(steaming).md",
+      "title": "Mesin Cetak Aroma Tersembunyi",
+      "path": "gemini/benda/440 Percetakan/percetakan_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.803294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_mentega.md",
+      "title": "Mentega Mesin Cetak Melawan Logika",
+      "path": "gemini/benda/440 Percetakan/percetakan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.804285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_mercusuar.md",
+      "title": "Opera Sablon di Batas Cakrawala",
+      "path": "gemini/benda/440 Percetakan/percetakan_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.804285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_mesin_diesel.md",
+      "title": "Getaran Absurditas Sang Goliath",
+      "path": "gemini/benda/440 Percetakan/percetakan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.805284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_mesin_jet.md",
+      "title": "Mungkin Bukan Ide Terbaik Mencetak Selebaran Promo Piza",
+      "path": "gemini/benda/440 Percetakan/percetakan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.805284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_mesin_tik.md",
+      "title": "Tipografi Terakhir Sebelum Kiamat Font",
+      "path": "gemini/benda/440 Percetakan/percetakan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.806529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_mesin_uap.md",
+      "title": "Uap Panas Mesin Cetak Rasa Moka",
+      "path": "gemini/benda/440 Percetakan/percetakan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.807578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_meteor_jatuh.md",
+      "title": "Batu Angkasa Merusak Jadwal Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.807578+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_metode_modern_pesugihan_instan.md",
+      "title": "Mesin Cetak Nasib Mujur",
+      "path": "gemini/benda/440 Percetakan/percetakan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.808593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_mikrotransaksi.md",
+      "title": "Manual Tipografi Berbayar Per Huruf",
+      "path": "gemini/benda/440 Percetakan/percetakan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.808593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_minotaur.md",
+      "title": "Labirin Tinta dan Tanduk Frustrasi",
+      "path": "gemini/benda/440 Percetakan/percetakan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.809628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_minuman_kaleng.md",
+      "title": "Cetakan Rasa Optimisme Cair",
+      "path": "gemini/benda/440 Percetakan/percetakan_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.809628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_minyak_goreng.md",
+      "title": "Pantone Panik Minyak Panas",
+      "path": "gemini/benda/440 Percetakan/percetakan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.810647+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_mixer_kue.md",
+      "title": "Mesin Cetak Adonan Reginald",
+      "path": "gemini/benda/440 Percetakan/percetakan_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.810647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_monopoli.md",
+      "title": "Manual Bertahan Hidup dari Monopoli Tinta",
+      "path": "gemini/benda/440 Percetakan/percetakan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.811632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_monumen.md",
+      "title": "Hari Ketika Alun Alun Dapat Struk Parkir",
+      "path": "gemini/benda/440 Percetakan/percetakan_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.811632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_museum.md",
+      "title": "Proklamasi Kertas Pembungkus Ikan",
+      "path": "gemini/benda/440 Percetakan/percetakan_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.812634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Mesin Cetak Bersisik Itu Agak Rewel",
+      "path": "gemini/benda/440 Percetakan/percetakan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.812634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_nail_art.md",
+      "title": "Mesin Cetak Menggila Kuku Merajalela",
+      "path": "gemini/benda/440 Percetakan/percetakan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.812634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_night_market.md",
+      "title": "Manifestasi Malam Selasa Kliwon",
+      "path": "gemini/benda/440 Percetakan/percetakan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.813957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_nitrogen_cair.md",
+      "title": "Tinta Dingin Dan Kepanikan Hangat",
+      "path": "gemini/benda/440 Percetakan/percetakan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.813957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_oksigen.md",
+      "title": "Udara Tipis di Ruang Cetak Empat Warna",
+      "path": "gemini/benda/440 Percetakan/percetakan_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.814960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_oli_mesin.md",
+      "title": "Mesin Cetak Tua dan Minyak Pelumas Legendaris",
+      "path": "gemini/benda/440 Percetakan/percetakan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.815334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_oven_(utk_makanan).md",
+      "title": "Tipografi Termal Mengubah Segalanya",
+      "path": "gemini/benda/440 Percetakan/percetakan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.815334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pameran_budaya.md",
+      "title": "Mesin Cetak Tua dan Makna Budaya yang Licin",
+      "path": "gemini/benda/440 Percetakan/percetakan_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.816337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_panci_presto.md",
+      "title": "Tipografi Bertekanan Tinggi",
+      "path": "gemini/benda/440 Percetakan/percetakan_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.816337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_pandangan_alternatif.md",
+      "title": "Manifesto Margin Kiri",
+      "path": "gemini/benda/440 Percetakan/percetakan_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.817412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_papan_tulis.md",
+      "title": "Kronik Kapur Kebingungan Universal",
+      "path": "gemini/benda/440 Percetakan/percetakan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.817412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_paradoks.md",
+      "title": "Mesin Cetak Yang Meragukan Keberadaannya Sendiri",
+      "path": "gemini/benda/440 Percetakan/percetakan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.818413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_partikel_subatomik.md",
+      "title": "Mesin Cetak Kuantum Warisan Paman Gendeng",
+      "path": "gemini/benda/440 Percetakan/percetakan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.818413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pasar_malam.md",
+      "title": "Mesin Cetak Penyebab Geger Pasar Malam",
+      "path": "gemini/benda/440 Percetakan/percetakan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.819397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_pasar_ternak.md",
+      "title": "Manual Cetak Sapi Unggul Tak Terbantahkan",
+      "path": "gemini/benda/440 Percetakan/percetakan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.819397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_pasir_hisap.md",
+      "title": "Mesin Cetak yang Enggan Berpijak",
+      "path": "gemini/benda/440 Percetakan/percetakan_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.820467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_patung_manusia_salju.md",
+      "title": "Insiden Tinta Biru Langit Manusia Salju",
+      "path": "gemini/benda/440 Percetakan/percetakan_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.820990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Nasib Tipografi di Era Berbayar",
+      "path": "gemini/benda/440 Percetakan/percetakan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.820990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_payung.md",
+      "title": "Manual Prediksi Hujan dan Kekacauan Cetak Biru",
+      "path": "gemini/benda/440 Percetakan/percetakan_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.821993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_pejabat_penting.md",
+      "title": "Pergulatan Font Demi Martabat Bangsa",
+      "path": "gemini/benda/440 Percetakan/percetakan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.821993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pelet_makanan_ternak.md",
+      "title": "Tipografi Ternak Tak Terduga",
+      "path": "gemini/benda/440 Percetakan/percetakan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.821993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pembajakan_(konteks_pertanian).md",
+      "title": "Mesin Cetak Penyebar Kubis Berkilau",
+      "path": "gemini/benda/440 Percetakan/percetakan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.823371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pemotong_kuku.md",
+      "title": "Manifesto Kutikula Mesin Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.823371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_penanda_buku.md",
+      "title": "Mesin Cetak Pengubah Realitas Pinggir Halaman",
+      "path": "gemini/benda/440 Percetakan/percetakan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.824373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_penghapus_papan_tulis.md",
+      "title": "Misteri Tinta Yang Ogah Nempel",
+      "path": "gemini/benda/440 Percetakan/percetakan_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.824835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_penimbunan_(hoarding_disorder).md",
+      "title": "Riwayat Tinta Yang Tak Pernah Kering",
+      "path": "gemini/benda/440 Percetakan/percetakan_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.824835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_penumbuh_rambut.md",
+      "title": "Balada Tinta Subur dan Kertas Meranggas",
+      "path": "gemini/benda/440 Percetakan/percetakan_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.825837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_pergerakan_saham.md",
+      "title": "Mesin Cetak Penentu Nasib Bursa Efek",
+      "path": "gemini/benda/440 Percetakan/percetakan_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.825837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_perhiasan_imitasi.md",
+      "title": "Kilau Cetakan Berdebu",
+      "path": "gemini/benda/440 Percetakan/percetakan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.825837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_permainan_bekel.md",
+      "title": "Mesin Cetak Sonata Bekel Nomor Tujuh",
+      "path": "gemini/benda/440 Percetakan/percetakan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.827178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_permainan_roguelike.md",
+      "title": "Mesin Cetak Nasib Buruk 7000",
+      "path": "gemini/benda/440 Percetakan/percetakan_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.827178+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_permainan_tebak_kata.md",
+      "title": "Mesin Cetak Yang Menginginkan Jawaban",
+      "path": "gemini/benda/440 Percetakan/percetakan_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.828180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_perpustakaan.md",
+      "title": "Manifesto Mesin Fotokopi yang Gelisah",
+      "path": "gemini/benda/440 Percetakan/percetakan_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.828665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_piala_kemenangan.md",
+      "title": "Gelas Emas Mengkilap Itu Masalah Kita Semua",
+      "path": "gemini/benda/440 Percetakan/percetakan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.828665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Spektrum yang Sedikit Miring",
+      "path": "gemini/benda/440 Percetakan/percetakan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.829667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_pintu_keluar.md",
+      "title": "Mesin Cetak Menggerutu Tentang Eksit",
+      "path": "gemini/benda/440 Percetakan/percetakan_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.829667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pipa_rokok.md",
+      "title": "Mesin Cetak Batuk dan Asap Tembakau Kriptografi",
+      "path": "gemini/benda/440 Percetakan/percetakan_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.830498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_plat_nomer_kendaraan.md",
+      "title": "Kisah Ganjil Pelat Besi Bernomor",
+      "path": "gemini/benda/440 Percetakan/percetakan_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.830498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_plot_twist.md",
+      "title": "Mesin Cetak Bernyanyi Balada",
+      "path": "gemini/benda/440 Percetakan/percetakan_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.831500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pohon_sakura.md",
+      "title": "Mesin Cetak Berbunga Atau Semacamnya",
+      "path": "gemini/benda/440 Percetakan/percetakan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.831500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pojok_terpencil_kota.md",
+      "title": "Mesin Magenta Malapetaka Milik Pak Hardiman",
+      "path": "gemini/benda/440 Percetakan/percetakan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.832599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pompa_vakum.md",
+      "title": "Mesin Cetak Magenta dan Misteri Sedotan Agung",
+      "path": "gemini/benda/440 Percetakan/percetakan_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.832599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_popcorn.md",
+      "title": "Mesin Cetak Berondong Jagung Berbisik",
+      "path": "gemini/benda/440 Percetakan/percetakan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.833710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_powerbank.md",
+      "title": "Manual Mencetak Malapetaka Minimalis",
+      "path": "gemini/benda/440 Percetakan/percetakan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.834948+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_prasasti.md",
+      "title": "Monumen Tinta Cumi Untuk Kesejahteraan Gerbil",
+      "path": "gemini/benda/440 Percetakan/percetakan_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.834948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_printer_dot_matrix.md",
+      "title": "Bunyi Ketukan Kode Rahasia Kertas Karbon",
+      "path": "gemini/benda/440 Percetakan/percetakan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.835954+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_proposal_bisnis.md",
+      "title": "Mesin Cetak Penakluk Semesta dan Krisis Origami Kantor",
+      "path": "gemini/benda/440 Percetakan/percetakan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.835954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_prosotan.md",
+      "title": "Mesin Cetak Meluncur Deras",
+      "path": "gemini/benda/440 Percetakan/percetakan_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.836953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_proyektor_presentasi.md",
+      "title": "Mesin Waktu Optik dan Misteri Tinta Permanen",
+      "path": "gemini/benda/440 Percetakan/percetakan_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.836953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_pusat_oleh-oleh_khas.md",
+      "title": "Mesin Cetak Kenangan Spontan dan Kaos Kaki Ganjil",
+      "path": "gemini/benda/440 Percetakan/percetakan_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.838267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_raja_midas.md",
+      "title": "Hari Ketika Kertas Menjadi Terlalu Berharga",
+      "path": "gemini/benda/440 Percetakan/percetakan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.838267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_rak_buku.md",
+      "title": "Rak Buku Berbisik dan Tinta Tersesat",
+      "path": "gemini/benda/440 Percetakan/percetakan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.839266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_ramalan_bintang.md",
+      "title": "Mesin Cetak Penentu Nasib Kaus Kaki",
+      "path": "gemini/benda/440 Percetakan/percetakan_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.839266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_rapat_rutin.md",
+      "title": "Prosedur Standar Operasional Ketidakjelasan Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.840639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_rautan_pensil.md",
+      "title": "Anatomi Presisi Sebuah Rautan",
+      "path": "gemini/benda/440 Percetakan/percetakan_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.840639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Manual Operasional Makhluk Aneh",
+      "path": "gemini/benda/440 Percetakan/percetakan_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.841639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_rice_cooker.md",
+      "title": "Manual Mujizat Mesin Nasi",
+      "path": "gemini/benda/440 Percetakan/percetakan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.841639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_roda_keberuntungan.md",
+      "title": "Riwayat Putaran Takdir Tipografi",
+      "path": "gemini/benda/440 Percetakan/percetakan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.842901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_roller_coaster.md",
+      "title": "Mesin Cetak yang Menginginkan Sensasi",
+      "path": "gemini/benda/440 Percetakan/percetakan_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.843904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_rolling_pin_kayu.md",
+      "title": "Manual Penggunaan Alat Dapur di Dunia Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.843904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_ruang_guru.md",
+      "title": "Manifesto Mesin Fotokopi dan Krisis Kertas A4",
+      "path": "gemini/benda/440 Percetakan/percetakan_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.843904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_ruang_istirahat.md",
+      "title": "Konspirasi Kopi dan Krisis Kromatik",
+      "path": "gemini/benda/440 Percetakan/percetakan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.845347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_rumah_kaca.md",
+      "title": "Misteri Tinta Berperasaan dan Kertas Berpikiran",
+      "path": "gemini/benda/440 Percetakan/percetakan_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.845347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_rumput.md",
+      "title": "Rumput Juga Butuh Proofreading",
+      "path": "gemini/benda/440 Percetakan/percetakan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.846348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_sabuk_pengaman.md",
+      "title": "Peraturan Keselamatan Nomor Tujuh Belas Koma Lima",
+      "path": "gemini/benda/440 Percetakan/percetakan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.846348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_sabun_cuci_tangan.md",
+      "title": "Misteri Busa Biru di Lorong Tinta",
+      "path": "gemini/benda/440 Percetakan/percetakan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.847722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_salon_kecantikan.md",
+      "title": "Tempat Kertas Bertemu Kutikula",
+      "path": "gemini/benda/440 Percetakan/percetakan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.848721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_saluran_got.md",
+      "title": "Gema Mesin Cetak di Lorong Tikus",
+      "path": "gemini/benda/440 Percetakan/percetakan_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.849895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_santan_kelapa.md",
+      "title": "Aroma Tipografi Rasa Gurih",
+      "path": "gemini/benda/440 Percetakan/percetakan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.850899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_saos_tomat.md",
+      "title": "Warna Merah Yang Agak Lengket Itu",
+      "path": "gemini/benda/440 Percetakan/percetakan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.850899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_saripati.md",
+      "title": "Manual Pengoperasian Pencetak Substansi",
+      "path": "gemini/benda/440 Percetakan/percetakan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.851930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_scrabble.md",
+      "title": "Pergulatan Tujuh Huruf di Leksikon Kilat",
+      "path": "gemini/benda/440 Percetakan/percetakan_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.852933+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "percetakan_script_otomatis.md",
+      "title": "Mesin Cetak Penyair Pemberontak",
+      "path": "gemini/benda/440 Percetakan/percetakan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.852933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_seafood.md",
+      "title": "Misteri Tinta Amis Cetakan Gurita",
+      "path": "gemini/benda/440 Percetakan/percetakan_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.853936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Paspor Prioritas Penggandaan Presisi",
+      "path": "gemini/benda/440 Percetakan/percetakan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.853936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_sebatang_bambu.md",
+      "title": "Protokol Bambu Divisi Tujuh Belas",
+      "path": "gemini/benda/440 Percetakan/percetakan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.854935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_sekolah_hewan_peliharaan.md",
+      "title": "Manual Mencetak Manual Kebingungan Hewani",
+      "path": "gemini/benda/440 Percetakan/percetakan_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.854935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_seledri.md",
+      "title": "Mesin Cetak Beraroma Sup Ayam",
+      "path": "gemini/benda/440 Percetakan/percetakan_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.856108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_semprotan_serangga.md",
+      "title": "Misteri Pudarnya Pigmen Pujangga",
+      "path": "gemini/benda/440 Percetakan/percetakan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.857223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Hari Ketika Gramatur Menentukan Nasib",
+      "path": "gemini/benda/440 Percetakan/percetakan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.857223+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_serat_optik.md",
+      "title": "Insiden Tinta Fotonik di Jalur Cepat",
+      "path": "gemini/benda/440 Percetakan/percetakan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.858244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_serbet_meja.md",
+      "title": "Serbet Yang Tahu Terlalu Banyak",
+      "path": "gemini/benda/440 Percetakan/percetakan_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.858244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_serbuk_gergaji.md",
+      "title": "Aroma Pinus Di Antara Titik Koma",
+      "path": "gemini/benda/440 Percetakan/percetakan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.859248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_seruling.md",
+      "title": "Manual Melodi Mesin Cetak Mangkir",
+      "path": "gemini/benda/440 Percetakan/percetakan_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.859248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_shower_gel.md",
+      "title": "Mesin Cetak Beraroma Lautan Pasifik",
+      "path": "gemini/benda/440 Percetakan/percetakan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.860538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_sinar_matahari.md",
+      "title": "Mesin Cetak Yang Menangkap Fajar",
+      "path": "gemini/benda/440 Percetakan/percetakan_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.860538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_singgasana.md",
+      "title": "Tahta Kertas Raja Cetak Lokal",
+      "path": "gemini/benda/440 Percetakan/percetakan_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.861540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_sistem_operasi_komputer.md",
+      "title": "Mesin Cetak Mengendus Konspirasi Digital",
+      "path": "gemini/benda/440 Percetakan/percetakan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.862013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_sistem_penanggalan.md",
+      "title": "Kalender Konspirasi Kronologis",
+      "path": "gemini/benda/440 Percetakan/percetakan_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.862013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_skuter.md",
+      "title": "Konspirasi Kertas dan Roda Berputar",
+      "path": "gemini/benda/440 Percetakan/percetakan_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.863030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_sol_sepatu.md",
+      "title": "Skandal Sol Sepatu di Ruang Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.863030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_sop_ayam.md",
+      "title": "Mesin Cetak Penentu Rasa Kaldu",
+      "path": "gemini/benda/440 Percetakan/percetakan_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.864052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_sop_buntut.md",
+      "title": "Mesin Cetak Berkuah Kaldu",
+      "path": "gemini/benda/440 Percetakan/percetakan_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.865127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_spesimen_yang_diawetkan.md",
+      "title": "Tipografi Taksa Fauna Fana",
+      "path": "gemini/benda/440 Percetakan/percetakan_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.865127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_spons_cuci_piring.md",
+      "title": "Insiden Spons di Lorong Tinta Keempat",
+      "path": "gemini/benda/440 Percetakan/percetakan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.866307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Cetak dan Energi Kehidupan yang Terbuang",
+      "path": "gemini/benda/440 Percetakan/percetakan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.867326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Riwayat Logam Kecil Pembengkok Kertas",
+      "path": "gemini/benda/440 Percetakan/percetakan_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.867326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_stasiun_kereta_api.md",
+      "title": "Tinta Takdir dan Tiket Menuju Entah Berantah",
+      "path": "gemini/benda/440 Percetakan/percetakan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.868353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_stempel.md",
+      "title": "Tinta Abadi di Atas Kertas Fana",
+      "path": "gemini/benda/440 Percetakan/percetakan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.868353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_stiker_anak-anak.md",
+      "title": "Riwayat Absurd Stiker Pengubah Takdir",
+      "path": "gemini/benda/440 Percetakan/percetakan_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.869395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_stiker_di_medsos.md",
+      "title": "Stiker Mengguncang Jagat Percetakan Bramasto",
+      "path": "gemini/benda/440 Percetakan/percetakan_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.869395+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "percetakan_stop_kontak_listrik.md",
+      "title": "Mesin Pembuat Keajaiban Kertas Kusut",
+      "path": "gemini/benda/440 Percetakan/percetakan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.870428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_sumur_tua.md",
+      "title": "Mesin Cetak Pemberi Makna Atau Mungkin Tidak",
+      "path": "gemini/benda/440 Percetakan/percetakan_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.870428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_superfood.md",
+      "title": "Mesin Cetak Nutrisi Maksimal",
+      "path": "gemini/benda/440 Percetakan/percetakan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.871462+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_surat_jalan_logistik.md",
+      "title": "Kertas yang Berkelana Lebih Jauh dari Pembuatnya",
+      "path": "gemini/benda/440 Percetakan/percetakan_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.872495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_t-rex.md",
+      "title": "Reptil Raksasa Dan Resolusi Rendah",
+      "path": "gemini/benda/440 Percetakan/percetakan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.872495+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_taksi.md",
+      "title": "Tarif Tinta Tak Terduga",
+      "path": "gemini/benda/440 Percetakan/percetakan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.873514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tali_rafia.md",
+      "title": "Tinta Tumpah Melilit Nasib",
+      "path": "gemini/benda/440 Percetakan/percetakan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.873514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tali_tambang.md",
+      "title": "Simpul Takdir Mesin Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.874513+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_tali_untuk_loncat_tali.md",
+      "title": "Urusan Tali Pengikat Hari Selasa",
+      "path": "gemini/benda/440 Percetakan/percetakan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.874513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_taman_bermain.md",
+      "title": "Manual Keselamatan Yang Sangat Tidak Aman",
+      "path": "gemini/benda/440 Percetakan/percetakan_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.875821+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_tanda_tanya.md",
+      "title": "Mesin Cetak Yang Terlalu Banyak Bertanya",
+      "path": "gemini/benda/440 Percetakan/percetakan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.876852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tanduk_rusa.md",
+      "title": "Manifesto Mesin Cetak Mengidam Ranggah",
+      "path": "gemini/benda/440 Percetakan/percetakan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.876852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan_tanggal_merah_di_kalender.md",
+      "title": "Kalender Kiamat Kecil Setiap Pekan",
+      "path": "gemini/benda/440 Percetakan/percetakan_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.877897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_taplak_meja.md",
+      "title": "Pola Misterius Mesin Cetak Tua",
+      "path": "gemini/benda/440 Percetakan/percetakan_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.877897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_teknik_sampling.md",
+      "title": "Manifesto Kualitas Cetak yang Meragukan",
+      "path": "gemini/benda/440 Percetakan/percetakan_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.878932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_teko_minuman.md",
+      "title": "Operasi Penyelamatan Kertas Bernoda Aroma",
+      "path": "gemini/benda/440 Percetakan/percetakan_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.879966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_telenan_(alas_memotong).md",
+      "title": "Mesin Cetak Itu Menginginkan Sesuatu Dari Kayu",
+      "path": "gemini/benda/440 Percetakan/percetakan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.879966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_telepon_umum_jadul.md",
+      "title": "Mesin Cetak Berbisik Pada Logam Dingin",
+      "path": "gemini/benda/440 Percetakan/percetakan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.881055+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_teleskop.md",
+      "title": "Mesin Cetak Pengintai Langit Malam",
+      "path": "gemini/benda/440 Percetakan/percetakan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.882053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_telur_(hasil_unggas_piaraan).md",
+      "title": "Manual Pengoperasian Ayam Terakhir",
+      "path": "gemini/benda/440 Percetakan/percetakan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:53.883233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tepung_tapioka.md",
+      "title": "Debakl Kanji di Ruang Cetak",
+      "path": "gemini/benda/440 Percetakan/percetakan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.883233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tepung_terigu.md",
+      "title": "Mesin Cetak yang Mengidam Roti",
+      "path": "gemini/benda/440 Percetakan/percetakan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.884241+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "percetakan_termometer.md",
+      "title": "Mesin Cetak Merasa Kurang Enak Badan",
+      "path": "gemini/benda/440 Percetakan/percetakan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.884241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_termos.md",
+      "title": "Di Balik Siluet Wadah Minuman Panas",
+      "path": "gemini/benda/440 Percetakan/percetakan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.885241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_terumbu_karang.md",
+      "title": "Mesin Cetak Yang Merindukan Lautan",
+      "path": "gemini/benda/440 Percetakan/percetakan_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.886242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_timbangan_badan.md",
+      "title": "Kertas Mengalahkan Batu Berat Badan",
+      "path": "gemini/benda/440 Percetakan/percetakan_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.886242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tirai_jendela.md",
+      "title": "Drama Vertikal di Jalan Tinta",
+      "path": "gemini/benda/440 Percetakan/percetakan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.887720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tisu_toilet.md",
+      "title": "Gulungan Sejarah Pribadi",
+      "path": "gemini/benda/440 Percetakan/percetakan_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.887720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_topi_fedora.md",
+      "title": "Mesin Cetak Menginginkan Fedora",
+      "path": "gemini/benda/440 Percetakan/percetakan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.888741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_topi_timah.md",
+      "title": "Manifesto Logam Pelindung Kepala",
+      "path": "gemini/benda/440 Percetakan/percetakan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.888741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_travel_murah.md",
+      "title": "Cetak Brosur Murah Menuju Entah Ke Mana",
+      "path": "gemini/benda/440 Percetakan/percetakan_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.889769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tupai.md",
+      "title": "Mesin Cetak Beraroma Kacang",
+      "path": "gemini/benda/440 Percetakan/percetakan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.889769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_tutup_botol.md",
+      "title": "Mesin Cetak Mengidam Semangka",
+      "path": "gemini/benda/440 Percetakan/percetakan_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.890806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_ubin_lantai.md",
+      "title": "Ubin yang Tercetak Salah Arah",
+      "path": "gemini/benda/440 Percetakan/percetakan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.890806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_ukuran_spasi.md",
+      "title": "Tipografi Hampir Merenggut Segalanya",
+      "path": "gemini/benda/440 Percetakan/percetakan_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.891836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_ulat_bulu.md",
+      "title": "Mesin Cetak Menggeliat Resah",
+      "path": "gemini/benda/440 Percetakan/percetakan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.892870+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_video_VHS.md",
+      "title": "Tinta Magenta Memudar di Zaman Pita",
+      "path": "gemini/benda/440 Percetakan/percetakan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.892870+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "percetakan_wahana_rumah_hantu.md",
+      "title": "Formulir F47-B dan Mimpi Buruk Tipografi",
+      "path": "gemini/benda/440 Percetakan/percetakan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.893906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_waterpark.md",
+      "title": "Tipografi Tirta nan Tak Terduga",
+      "path": "gemini/benda/440 Percetakan/percetakan_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.894948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_writer_s_block.md",
+      "title": "Mesin Cetak Penyembuh Buntu",
+      "path": "gemini/benda/440 Percetakan/percetakan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.896055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan_zat_besi.md",
+      "title": "Mesin Cetak Besi Berkarat Jiwa",
+      "path": "gemini/benda/440 Percetakan/percetakan_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:53.897105+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 399,
+  "readingTimeMinutes": 2060,
+  "totalFileCount": 399,
+  "totalReadingTimeMinutes": 2060,
+  "lastUpdated": "2025-05-09T03:39:16.793759+00:00"
+}

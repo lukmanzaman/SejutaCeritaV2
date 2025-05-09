@@ -1,0 +1,3057 @@
+{
+  "name": "359 Stop Kontak",
+  "path": "gemini/benda/359 Stop Kontak",
+  "files": [
+    {
+      "name": "stop_kontak_listrik_DLC_(Downloadable_Content).md",
+      "title": "Pasokan Daya Ekstra yang Tidak Perlu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.756329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_GPU_terbaru.md",
+      "title": "Lubang Colok Itu Menolak Kemajuan Grafis",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.756329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_Highlighter_warna-warni.md",
+      "title": "Saga Stabilo Sang Penyelamat Steker",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.757332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_Mesin_Babbage.md",
+      "title": "Revolusi Teh Elektromekanis",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.757332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_TV_hitam_putih.md",
+      "title": "Manifesto Monokrom dari Colokan Meragukan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.758603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_abakus_sempoa.md",
+      "title": "Algoritma Manik Manik dan Sengatan Kejutan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.758603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_acara_17_agustusan.md",
+      "title": "Voltase Merdeka yang Menggelitik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.759604+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_acara_sains_populer_di_tv.md",
+      "title": "Sambungan Aneh Keajaiban Sains",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.760039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_acara_tv_jadul.md",
+      "title": "Drama Soket Bertegangan Rendah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.760039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_adonan_semen.md",
+      "title": "Insiden Colokan Beton yang Meresahkan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.761041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_agenda_kerja.md",
+      "title": "Balada Soket Oranye Pembangkang Jadwal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.761041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_air_kelapa.md",
+      "title": "Voltase Rasa Pulau Tropis",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.761041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_air_putih.md",
+      "title": "Fenomena Terminal Hidrasi Elektrikal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.762344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_alat_dapur.md",
+      "title": "Regulasi Fatal Stop Kontak Koridor Tiga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.762344+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_alat_kantor.md",
+      "title": "Dilema Defisit Daya Perangkat Perkantoran",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.762344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_alat_medis.md",
+      "title": "Voltase Kehidupan yang Sedikit Miring",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.763738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_alat_olahraga.md",
+      "title": "Arus Pendek Menuju Perut Rata",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.763738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_alat_pel.md",
+      "title": "Percikan Takdir di Lantai Pualam",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.764740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_alat_pembuka_botol.md",
+      "title": "Episod Elektrik Pembuka Botol yang Lenyap",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.764740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_alat_pembuka_kaleng.md",
+      "title": "Elegi Elektrik untuk Kaleng Sarden",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.765564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_alat_peraga.md",
+      "title": "Sengatan Edukasi Yang Tak Terduga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.765564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_alat_rumah_tangga.md",
+      "title": "Kabel Kusut Kehidupan Barnaby",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.766567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_alat_sekolah.md",
+      "title": "Kolokan Tujuh Bravo dan Misteri Alat Tulis Abadi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.766567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_aliran_minimalis.md",
+      "title": "Manifesto Colokan Tanpa Cela",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.766567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_amuba.md",
+      "title": "Ancaman Protozoa Pemicu Insomnia Stop Kontak",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.767956+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_anak_magang.md",
+      "title": "Tragedi Kabel Colokan Tujuh Belas",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.767956+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_angin_sepoi-sepoi.md",
+      "title": "Ventilasi Voltase Variabel",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.767956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_angka_keberuntungan.md",
+      "title": "Kabel Keberuntungan Ketujuh Puluh Tiga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.769344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_angka_sial.md",
+      "title": "Anomali Arus Searah Nasib Sial",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.771988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_antrian_panjang.md",
+      "title": "Fenomena Soket Tunggal Balai Desa Suka Mundur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.771988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_api_unggun.md",
+      "title": "Energi Alternatif Malam Jumat Kliwon",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.773008+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_apokalips_zombie.md",
+      "title": "Tentang Standarisasi Colokan dan Kiamat yang Sedikit Mengganggu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.774202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_aromaterapi.md",
+      "title": "Sengatan Zen di Lorong Ketujuh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.774202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_asap_tebal.md",
+      "title": "Fenomena Filamen Filantropis",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.775205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_asinan_acar.md",
+      "title": "Krisis Voltasenya Si Penjual Acar",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.775788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_aspirin.md",
+      "title": "Kabel Kusut Pikiran Pak Wibowo",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.775788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_atap_genteng.md",
+      "title": "Perihal Regulasi Atap dan Arus Listrik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.777011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_babi_hutan.md",
+      "title": "Saga Soket dan Si Moncong Gatal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.777011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_baca_pidato.md",
+      "title": "Sambungan Jiwa dan Colokan Listrik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.777011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_bahasa_buatan.md",
+      "title": "Pemberontakan Colokan Dinding Yang Fasih",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.778325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bahasa_non-verbal.md",
+      "title": "Percakapan Sengatan Tinggi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.778325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_baju_selam.md",
+      "title": "Manual Pengoperasian Arus Searah di Habitat Lembab",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.779316+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_baking_soda.md",
+      "title": "Peristiwa Terminal Dua Lubang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.779316+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_balai_kota.md",
+      "title": "Insiden Kolokan Lubang Dinding Bertegangan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.779316+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_balapan_karung.md",
+      "title": "Perlombaan Penghantar Daya Goni Tahunan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.780755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_balon_udara_mainan.md",
+      "title": "Kegemparan Elektrikal di Jalur Aster Tiga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.780755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bambu.md",
+      "title": "Balada Bambu Bertegangan Tinggi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.781758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_banana_split.md",
+      "title": "Tragedi Terminal Es Krim",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.781758+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_bandara.md",
+      "title": "Perburuan Colokan Terminal Tiga Setengah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.782784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_bangku_sekolah.md",
+      "title": "Misteri Pergeseran Kursi Kelas Tujuh B",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.782784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bantal_leher.md",
+      "title": "Voltase Kenyamanan Leher",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.783786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_barang_KW_imitasi.md",
+      "title": "Lubang Keenam Yang Membawa Petaka Sekaligus Berkah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.783786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_barang_dari_kayu.md",
+      "title": "Pergulatan Elektron di Bengkel Serbuk Gergaji",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.784927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_barang_sekali_pakai.md",
+      "title": "Fenomena Colokan Sekali Jalan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.784927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_baterai.md",
+      "title": "Misteri Energi Portabel Permanen",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.785926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_batu_karang.md",
+      "title": "Percobaan Elektrifikasi Karang Purba",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.787010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_batu_permata.md",
+      "title": "Peristiwa Kelistrikan Zamrud Palsu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.787010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_batu_sungai.md",
+      "title": "Perihal Batu dan Sengatan Kecil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.787010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_bayam.md",
+      "title": "Kekuatan Hijau Mengalir Deras",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.788010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_belajar_sistem_flashcard.md",
+      "title": "Percikan Iluminasi di Terminal Tembok",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.788777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_bengkel_servis_perbaikan.md",
+      "title": "Perkara Colokan dan Roti Pandan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.788777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_benih.md",
+      "title": "Stop Kontak Pembibitan Neo-Botanikal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.789779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_beton.md",
+      "title": "Peraturan Perkabelan Perkotaan Primer",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.789779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bintang_laut.md",
+      "title": "Perihal Fauna Kelautan dan Voltase Rumahan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.789779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_blender_dapur.md",
+      "title": "Perang Dingin Dapur Kecil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.791084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bola_kristal.md",
+      "title": "Harmonisasi Voltase Domestik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.791084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bonsai.md",
+      "title": "Cabang Listrik Pohon Kerdil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.792086+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_bor_tanah.md",
+      "title": "Voltase Tak Terduga di Lubang Tetangga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.792577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_botol_susu_bayi.md",
+      "title": "Tegangan Tinggi Ayah Baru",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.792577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_brownies_coklat.md",
+      "title": "Konspirasi Kakao di Kilometer Dua Puluh Tiga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.793579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_buah_apukat.md",
+      "title": "Kegemparan Listrik Guacamole",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.793579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bubur_(konteks__makanan).md",
+      "title": "Lubang Dinding Penghantar Kelezatan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.793579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_buket_bunga.md",
+      "title": "Arus Deras Wangi Kaus Kaki",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.794921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_buku_mewarnai.md",
+      "title": "Panduan Definitif Pewarnaan Colokan Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.794921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_buku_pelajaran_bahasa_inggris.md",
+      "title": "Colokan Itu Membutuhkan Konjungsi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.795979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_buku_tahunan.md",
+      "title": "Kolofon Kolokan Kelistrikan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.796461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_buku_teka-teki_silang.md",
+      "title": "Teka Teki Colokan Terakhir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.796461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_buku_tulis.md",
+      "title": "Manual Pengisian Jiwa Edisi Rumahan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.797463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bumper_cars.md",
+      "title": "Arena Sengatan Terakhir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.797463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bunga_bangkai.md",
+      "title": "Petualangan Aromatik Sang Teknisi Amatir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.797463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_bunga_matahari.md",
+      "title": "Fenomena Kelopak Kuning dan Colokan Aneh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.798840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_bungkus_dari_daun_pisang.md",
+      "title": "Perihal Daun dan Desiran Setrum",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.798840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_burung_dodo.md",
+      "title": "Misteri Lubang Colokan Mauritius",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.799920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_cacing_tanah.md",
+      "title": "Colokan Pembawa Kesuburan Tak Terduga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.799920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_cahaya_bulan.md",
+      "title": "Misteri Luminositas Fase Empat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.801129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_capybara.md",
+      "title": "Hewan Pengerat Arus Tinggi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.801129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_cat_air.md",
+      "title": "Seni Setrum Warna Warni",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.802129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_cawan_mangkok.md",
+      "title": "Mangkuk Berdengung dan Misteri Colokan Ungu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.802699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_celengan.md",
+      "title": "Celengan Kuantum dan Tetangga Rese",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.802699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_cengkeh.md",
+      "title": "Volatilitas Aroma Pagi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.803701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_centaur.md",
+      "title": "Kuda Setengah Matang dan Krisis Arus Pendek",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.803701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_cerita_versi_revisionis.md",
+      "title": "Revolusi Dua Lubang yang Hampir Terlupakan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.803701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_cheat_game.md",
+      "title": "Soket Tujuh Bravo Dan Nasib Semesta Lokal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.805044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_cosplay.md",
+      "title": "Insiden Pelik Colokan Berkostum",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.805044+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_cryptozoology.md",
+      "title": "Binatang Berbulu Dalam Dinding Anda",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.806046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_daerah_kutub.md",
+      "title": "Proyeksi Colokan Dingin Beku",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.806528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_dasar_palung_mariana.md",
+      "title": "Konduktor Kebetulan di Palungan Terakhir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.806528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_debu.md",
+      "title": "Revolusi Mikro di Balik Sofa",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.807530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_deja_vu.md",
+      "title": "Insiden Colokan Berulang di Lorong Waktu Pribadi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.807530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_dendeng.md",
+      "title": "Sambungan Pendek Aroma Daging Kering",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.808335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_di_atas_meja_makan.md",
+      "title": "Inovasi Terpusat di Atas Piring",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.808335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_diet_keto.md",
+      "title": "Sengatan Langsing Voltavia Tujuh Ribu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.809337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_diet_paleo.md",
+      "title": "Voltase Purba di Dinding Dapur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.809337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_dispenser.md",
+      "title": "Konspirasi Kabel dan Krisis Kafein Kantor",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.809337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_dodecahedron.md",
+      "title": "Insiden Listrik Polihedron",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.810640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_dramatic_entrance.md",
+      "title": "Pintu Masuk Penuh Kejutan Elektrik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.810640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_dramatic_exit.md",
+      "title": "Perkara Lubang Dua di Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.811643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_dungeon_gelap.md",
+      "title": "Perkara Colokan di Dasar Bumi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.812225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_durian.md",
+      "title": "Anomali Aroma Arus Pendek",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.812225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Lubang Bertegangan di Dinding Abuabu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.813226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_ekspresi_wajah.md",
+      "title": "Kolokium Kelistrikan Emosional",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.813226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_emas_sepuhan.md",
+      "title": "Anomali Kelistrikan Bersepuh Emas",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.813226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_ending_alternatif.md",
+      "title": "Revolusi Dua Lubang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.814548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_es_campur.md",
+      "title": "Energi Dingin Campur Aduk",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.814548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_flash_disk.md",
+      "title": "Aliran Data Mengguncang Dunia Kelistrikan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.814548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_font_pairing.md",
+      "title": "Lubang Dinding dan Huruf Gelisah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.815967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_foto_orang_penting_di_dinding.md",
+      "title": "Riwayat Kelistrikan di Bawah Tatapan Figur Penting",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.816683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_fotokopi.md",
+      "title": "Soket Setrum Sirkuit Salinan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.816683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_gado-gado.md",
+      "title": "Insiden Kolokasi Colokan dan Kacang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.817686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_game_RPG.md",
+      "title": "Manifesto Colokan Berlevel",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.818395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_game_open_world.md",
+      "title": "Saga Soket Colok Dunia Paralel",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.818395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_ganggang.md",
+      "title": "Insiden Energi Pintu Kuantum",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.818395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_gantungan_baju.md",
+      "title": "Kekusutan Kabel Kemanusiaan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.819565+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_garansi.md",
+      "title": "Lubang di Dinding yang Punya Agenda Sendiri",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.820853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_gaya_dramatis.md",
+      "title": "Drama Kolosal Sebuah Lubang di Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.820853+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_genangan.md",
+      "title": "Kisah Lembab Bertegangan Rendah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.821856+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_gergaji.md",
+      "title": "Manifesto Elektrifikasi Dinding Ruang Tamu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.821856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_gorong-gorong_kota.md",
+      "title": "Voltase Perut Bumi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.822717+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_grafika_komputer.md",
+      "title": "Arus Liar Piksel Pemberontak",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.822717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_gramafon.md",
+      "title": "Misteri Alunan Sumbat Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.823719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_gula_pasir.md",
+      "title": "Arus Manis Mengalir Deras",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.823719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_gulai_kambing.md",
+      "title": "Peristiwa Listrik Rasa Daging Domba",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.823719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_gurita.md",
+      "title": "Kekacauan Multi-cabang Pak Barnaby",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.825109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_hadiah_promo.md",
+      "title": "Lubang Kecil Menuju Kekacauan Terukur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.825109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_handuk_mandi.md",
+      "title": "Konspirasi Kapas dan Kilowatt",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.826112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_happily_ever_after.md",
+      "title": "Colokan Kebahagiaan Abadi Barnaby",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.826543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_hiasan_dinding.md",
+      "title": "Saga Soket Sungsang dan Seni Gantung",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.826543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_hidroponik.md",
+      "title": "Kegemparan Elektrik di Kebun Selada",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.827544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_higienitas.md",
+      "title": "Bahaya Laten Di Balik Dua Lubang Kecil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.827544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_hompimpa.md",
+      "title": "Prosedur Standar Operasional Jempol Kaki",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.827544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_idle_game.md",
+      "title": "Energi Koloni Digital",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.828835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_igloo.md",
+      "title": "Regulasi Esensial Rumah Es",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.828835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_ikan_kepala.md",
+      "title": "Instalasi Jiwa Yang Agak Mencurigakan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.829838+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_ikan_sidat.md",
+      "title": "Perkara Sengatan Elektrik dan Lendir Diplomatis",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.829838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_ilalang_(alang-alang).md",
+      "title": "Sambungan Aneh di Dinding Ruang Tamu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.829838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_info_genetik_DNA.md",
+      "title": "Kegaduhan Elektrogenetik di Lorong Tujuh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.831267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_interpretive_dance.md",
+      "title": "Energi Kinetik Dua Lubang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.831267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Insiden Lubang Listrik Ruang Rapat Empat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.832317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_irigasi.md",
+      "title": "Balada Colokan Keramat Sumber Makmur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.832317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jadwal_mendadak.md",
+      "title": "Arus Pendek Pikiran Kantor",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.833394+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_jagung.md",
+      "title": "Listrik Statis Rasa Mentega",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.833394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jahe.md",
+      "title": "Insiden Rimpang dan Arus Pendek",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.834410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jajanan_pasar.md",
+      "title": "Voltase Onde Onde Pagi Hari",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.834410+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_jaket.md",
+      "title": "Misteri Kolokan Lubang Ketujuh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.835427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jaket_hujan.md",
+      "title": "Kolase Kabel Kusut Kantoran",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.835427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jam_pasir.md",
+      "title": "Balada Colokan dan Butiran Determinisme",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.836397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jam_saku.md",
+      "title": "Volatilitas Kronometer Warisan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.836397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_jamu_tradisional.md",
+      "title": "Soket Beraroma Rempah Ajaib",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.837399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_jamur.md",
+      "title": "Insiden Colokan Berbulu Halus",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.837399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_jamur_truffle.md",
+      "title": "Masalah Bau Tanah di Tegangan Rendah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.837399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jaring_laba-laba.md",
+      "title": "Insiden Colokan Berdebu dan Teori Konspirasi Laba-laba",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.838723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jaring_nelayan.md",
+      "title": "Misteri Anyaman Arus Deras",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.838723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jaringan_server.md",
+      "title": "Steker Terakhir Sebelum Kiamat Data",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.839726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jebakan_perangkap.md",
+      "title": "Lubang Kecil Penyebab Sengsara Global Skala Dapur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.840937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jembatan_gantung.md",
+      "title": "Keajaiban Voltase di Atas Jurang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.840937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jepit_rambut.md",
+      "title": "Stop Kontak yang Mengubah Takdir Tata Rambut",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.841940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_jepitan_baju.md",
+      "title": "Perkara Colokan Dinding Dan Penjepit Jemuran",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.841940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_jimat_keberuntungan.md",
+      "title": "Soket Pembawa Hoki Yang Agak Rewel",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.841940+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_jump_scare.md",
+      "title": "Jangan Colok Stop Kontak Itu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.843376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kaca_pembesar.md",
+      "title": "Kabel Kusut Kehidupan Pak Kardi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.843376+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kafein.md",
+      "title": "Kolaps Kopi dan Konduktor Kesumat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.844378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kain_lap.md",
+      "title": "Misteri Colokan Ketiga Dari Kiri",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.844801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kaktus.md",
+      "title": "Sengatan Duri Di Balik Colokan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.844801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kalender_meja.md",
+      "title": "Energi Kronologis Kolonel Kentang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.845803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kalkun.md",
+      "title": "Pertempuran Colokan Belakang Rumah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.845803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kamera_film.md",
+      "title": "Riwayat Singkat Sebuah Soket Sentimental",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.846813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kamera_pinhole.md",
+      "title": "Konspirasi Colokan Bermata Satu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.846813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kamera_polaroid.md",
+      "title": "Balada Soket Berdengung dan Jepretan Spektral",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.846813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kaos_sablon.md",
+      "title": "Revolusi Stop Kontak yang Bisa Dipakai",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.848303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kapak_batu.md",
+      "title": "Kapak Zaman Batu Colokan Tiga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.848303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kapsul_obat.md",
+      "title": "Listrik Statis Pikiran Barnaby",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.849472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kapur.md",
+      "title": "Insiden Colokan Kapur Lunar",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.849472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_karaoke.md",
+      "title": "Voltase Vokal yang Meresahkan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.850473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_karat_logam.md",
+      "title": "Dilema Oranye di Dinding Beige",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.850846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_karet_gelang.md",
+      "title": "Nasib Elastis Seorang Pegawai Negeri Sipil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.850846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_karnaval.md",
+      "title": "Epik Tunggal Sumber Listrik Lapangan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.851848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kartu_koleksi.md",
+      "title": "Stop Kontak Penentu Takdir Bangsa",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.851848+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_kartu_kredit.md",
+      "title": "Riwayat Elektronik Plastik Ajaib",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.851848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kartu_remi.md",
+      "title": "Departemen Optimalisasi Colokan Nusantara",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.853184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_karung_goni.md",
+      "title": "Persekongkolan Serat Kasar di Langit Langit Dapur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.853184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kastil_kuno.md",
+      "title": "Regulasi Lubang Dinding Kastil Gloomfang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.854186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kata-kata_motivasi.md",
+      "title": "Kolaps Motivasi di Bilik Sumber Daya",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.854597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kayu_bakar.md",
+      "title": "Koneksi Khas Koloni Kumbang Kayu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.854597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_keamanan_siber.md",
+      "title": "Lubang Fatal di Dinding Keamanan Digital",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.855600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kebun_buah.md",
+      "title": "Misteri Energi Jeruk Purut",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.855600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kecap_manis.md",
+      "title": "Insiden Lubang Dinding Beraroma Manis",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.855600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kecepatan_download.md",
+      "title": "Ritual Roti Panggang Demi Megabit",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.857091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kelinci.md",
+      "title": "Kelinci dan Arus Bolak-balik yang Bikin Pusing",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.857091+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kembang_api.md",
+      "title": "Panduan Praktis Menyalakan Petasan Tanpa Meledakkan Diri Secara Teori",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.858094+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kemenyan.md",
+      "title": "Regulasi Aroma Arus Bolak Balik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.858477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kenaikan_gaji.md",
+      "title": "Balada Soket dan Slip Gaji",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.858477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kenaikan_pangkat.md",
+      "title": "Voltase Veksasi dan Vertikalitas Karier",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.859479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kepunahan_dinosaurus.md",
+      "title": "Lubang Kecil Bencana Besar",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.859479+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_keramba_ikan.md",
+      "title": "Proyeksi Elektrik Fauna Berlendir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.860431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_keramik_antik.md",
+      "title": "Voltase Vas Victoria",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.860431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_keran_air.md",
+      "title": "Duel Sengit Colokan dan Pancuran",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.861433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kerja_part_time.md",
+      "title": "Voltase Varian Vita",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.861433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kertas_kado.md",
+      "title": "Lubang Aneh dan Kertas Geometris",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.861433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kertas_karbon.md",
+      "title": "Misteri Duplikasi Colokan Karbon Biru",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.862799+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_keyboard_komputer.md",
+      "title": "Colokan Maut dan Papan Ketik Pemberontak",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.862799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kincir_angin.md",
+      "title": "Instalasi Angin Stop Kontak Ganjil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.863947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kloning_makhluk.md",
+      "title": "Ketika Hamster Menatap Voltase",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.864655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_klub_debat.md",
+      "title": "Kontroversi Colokan Tunggal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.864655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kolam_hias.md",
+      "title": "Arus Pendek Aspirasi Akuatik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.865666+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kolam_renang.md",
+      "title": "Ambisi Basah Sang Teknokrat Pinggiran",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.865666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kolong_tempat_tidur.md",
+      "title": "Pergumulan Elektrik di Bawah Peraduan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.866679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_komik_jepang_(manga).md",
+      "title": "Energi Kolosal Stop Kontak Tunggal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.866679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kompor.md",
+      "title": "Voltase Vexatious Victor",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.866679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_koper.md",
+      "title": "Koper Warisan dan Colokan Kebingungan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.867700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kota_obat.md",
+      "title": "Perburuan Colokan Bahagia di Apotekaville",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.868519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kotak_kardus.md",
+      "title": "Regulasi Arus Bawah Tanah dan Masalah Pengepakan Kardiovaskular",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.868519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kotak_pensil.md",
+      "title": "Kabel Kusut Pikiran Pak Rahmat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.869520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kuburan_kapal.md",
+      "title": "Episode Kelistrikan di Pelabuhan Besi Tua",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.869520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_kubus_rubik.md",
+      "title": "Simfoni Listrik dan Teka-Teki Plastik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.870437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kuda_nil.md",
+      "title": "Problematika Listrik Fauna Air Tawar",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.870437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kue_macaron.md",
+      "title": "Kelezatan Bertegangan Tinggi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.870437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kue_mochi.md",
+      "title": "Balada Ketan dan Voltase yang Tersinggung",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.871704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kunci_inggris.md",
+      "title": "Perang Dingin di Dinding Dapur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.872342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_kupon_diskon.md",
+      "title": "Arus Balik Penghematan Kosmik Lokal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.872342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kupu-kupu.md",
+      "title": "Energi Kepak Sayap Elektronik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.873344+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_kursi_beroda.md",
+      "title": "Perjuangan Voltase Rendah di Pojok Ruangan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.873344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_kursi_goyang.md",
+      "title": "Energi Goyang Tak Terduga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.874260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_label_harga.md",
+      "title": "Lubang Kecil Penentu Takdir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.874260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_labirin.md",
+      "title": "Insiden Elektrikal di Persimpangan Tak Terduga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.874260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_lada_hitam.md",
+      "title": "Sengatan Merica di Arus Bolak-balik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.875707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_lagu_anak-anak.md",
+      "title": "Melodi Mengalir Dari Soket Aneh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.876161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_lagu_jadul.md",
+      "title": "Frekuensi Fatal di Ruang Filing Kabinet",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.876161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_lagu_pengantar_tidur.md",
+      "title": "Colokan Itu Menyanyikan Nada Tidur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.877163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_lampion.md",
+      "title": "Kegemparan Colokan Naga Merah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.877163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_lampu_petromax.md",
+      "title": "Dilema Luminesensi Domestik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.877163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_lampu_sorot.md",
+      "title": "Perkara Lumens dan Lubang Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.878535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_lampu_tidur.md",
+      "title": "Perjuangan Kolosal Colokan Flamingo",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.878535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_latihan_kebugaran.md",
+      "title": "Insiden Listrik Statis di Pusat Kebugaran Jiwa",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.879539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_layang-layang.md",
+      "title": "Koneksi Udara Bertegangan Tinggi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.879539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_lemak_nabati.md",
+      "title": "Misteri Margarin Mengkilap",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.880595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_lemari_laci.md",
+      "title": "Ketika Soket Menggoda Logika",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.880595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_lilin_ulang_tahun.md",
+      "title": "Perayaan Elektrik yang Sedikit Meleleh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.881597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_loket.md",
+      "title": "Misteri Energi Kinetik Tempat Pembayaran Kolektif",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.882025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_mahkota.md",
+      "title": "Benda Pusaka Yang Membutuhkan Colokan Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.882025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_mahluk_mitologi.md",
+      "title": "Voltase Takdir yang Aneh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.883027+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_main_hujan.md",
+      "title": "Protokol Perendaman Perangkat Penting",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.883027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_majalah_fesyen.md",
+      "title": "Aliran Gaya Colokan Masa Kini",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.883027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_makanan_beku.md",
+      "title": "Lubang Aneh Di Dinding Yang Membenci Kehangatan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.884493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_makanan_impor.md",
+      "title": "Prosedur Standar Pengoperasian Colokan Keju",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.884493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_makanan_manis.md",
+      "title": "Dilema Colokan dan Kudapan Kuning Lembut",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.885495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_makanan_mentah.md",
+      "title": "Voltase Vegenutrisi Vitamin Vitalitas",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.885964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_manisan.md",
+      "title": "Insiden Permen Kolong Meja",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.885964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_marmer.md",
+      "title": "Batu Bertemu Arus Pendek",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.886967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_masker_wajah.md",
+      "title": "Dilema Dermatologis di Departemen Dokumen",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.886967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_maskot_hewan.md",
+      "title": "Kisah Kusut Stop Kontak dan Tapir Bertuah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.887794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_mata_kucing.md",
+      "title": "Koneksi Kucing Stabil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.887794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_medali.md",
+      "title": "Insiden Elektrikal Berkilau di Gang Melati",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.888796+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_medusa.md",
+      "title": "Problem Kelistrikan Kepala Ular",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.888796+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_meja_bundar_ksatria.md",
+      "title": "Rapat Colokan Suci",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.888796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_meme_lucu.md",
+      "title": "Koloni Piksel di Dinding Lembap",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.890160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_menanam_padi.md",
+      "title": "Operasi Colok Tanam Padi Elektrik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.890160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_mengukus_(steaming).md",
+      "title": "Percikan Panas Pagi Hari",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.891162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_mentega.md",
+      "title": "Saga Stop Kontak Mentega",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.891755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_mercusuar.md",
+      "title": "Cahaya Redup Colokan Rewel",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.891755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_meriam.md",
+      "title": "Ledakan Tegangan Rendah Nenek Rembulan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.892757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_mesin_jet.md",
+      "title": "Lonjakan Daya Pagi Pak Broto",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.892757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_mesin_tik.md",
+      "title": "Colokan Nasib dan Ketukan Takdir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.892757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_mesin_uap.md",
+      "title": "Ketika Steker Bertemu Uap",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.894247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_meteor_jatuh.md",
+      "title": "Kabel Kusut Langit Runtuh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.894247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_metode_modern_pesugihan_instan.md",
+      "title": "Colokan Menuju Keberuntungan Atau Kebangkrutan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.895250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_mikrotransaksi.md",
+      "title": "Tagihan Kejutan di Colokan Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.896270+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_minotaur.md",
+      "title": "Tanduk Kusut di Arus Bolak-Balik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.896270+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_minyak_goreng.md",
+      "title": "Konspirasi Berminyak di Colokan Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.897281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_mixer_kue.md",
+      "title": "Anomali Elektrikal di Dapur Nyonya Tuti",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.897281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_museum.md",
+      "title": "Museum Stop Kontak Paling Berharga Sejagat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.898294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_nail_art.md",
+      "title": "Sentrum Kecantikan Bermuatan Tinggi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.898294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_nama_produk.md",
+      "title": "Manifesto Listrik dan Teori Konspirasi Steker",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.899312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_neanderthal.md",
+      "title": "Lubang Ajaib Dinding Zaman Batu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.899312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_night_market.md",
+      "title": "Terminal Listrik Legendaris Pasar Senggol Suramadu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.900326+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_nitrogen_cair.md",
+      "title": "Voltase Beku Di Lorong Tiga Belas",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.900326+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_nonton_maraton_(binge_watching).md",
+      "title": "Kolaps Di Ujung Kabel",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.901329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_oksigen.md",
+      "title": "Peraturan Udara dan Arus Listrik yang Meragukan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.901329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_oli_mesin.md",
+      "title": "Balada Pelumas Soket Listrik Lantai Tujuh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.901329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_panci_presto.md",
+      "title": "Hubungan Rumit Colokan dan Presto",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.902754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_panel_kontrol.md",
+      "title": "Petualangan Stop Kontak Berperasaan Halus",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.902754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_papan_tulis.md",
+      "title": "Misteri Energi Residual Ruang Kuliah Ampas",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.903756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_paradoks.md",
+      "title": "Colokan Yang Meminjam Kemarin",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.904215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_partikel_subatomik.md",
+      "title": "Fenomena Colokan Goyang dan Teori Kaus Kaki Hilang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.904215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_pasar_malam.md",
+      "title": "Pesta Cahaya di Balik Tong Sampah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.905217+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_pasar_ternak.md",
+      "title": "Nasib Seekor Colokan di Kerajaan Hewan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.905217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pasir_hisap.md",
+      "title": "Perkara Terminal Bumi dan Lumpur Lekat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.905217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_patung_manusia_salju.md",
+      "title": "Terminal Beku Koneksi Bengkok",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.906612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Arus Deras Menuju Dompet Tipis",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.906612+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_payung.md",
+      "title": "Riwayat Rumit Colokan Cengeng dan Tudung Tahan Terik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.907615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pejabat_penting.md",
+      "title": "Kolapsnya Sirkuit Kebijakan Krusial",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.908068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pelapisan_krom.md",
+      "title": "Kilau Fatal di Dinding Kusam",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.908068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pelet_makanan_ternak.md",
+      "title": "Konspirasi Colokan dan Pakan Unggas",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.909070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pembajakan_(konteks_pertanian).md",
+      "title": "Koneksi Janggal di Lumbung Pak Gondo",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.909070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pemotong_kuku.md",
+      "title": "Energi Kuku Jari Kaki Yang Hilang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.909070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_penanda_buku.md",
+      "title": "Konduktivitas Kertas Pipih di Dekat Arus Bolak Balik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.910416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_penghapus_karet.md",
+      "title": "Misteri Energi Karet di Lorong Tujuh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.910416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_penghapus_papan_tulis.md",
+      "title": "Perang Dingin Colokan dan Serbuk Kapur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.911419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_penimbunan_(hoarding_disorder).md",
+      "title": "Lubang Kehidupan Pak Bejo",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.912898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_penjilidan.md",
+      "title": "Sambungan Takdir Arsiparis Gila",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.912898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_penumbuh_rambut.md",
+      "title": "Konsekuensi Kelistrikan Pertumbuhan Liar",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.913912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_penyeberangan_jalan.md",
+      "title": "Prosedur Operasional Standar Untuk Menghindari Voltase Berlebih Saat Melangkah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.913912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pepaya.md",
+      "title": "Insiden Pepaya Elektrikal Tak Terduga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.914935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_perhiasan_imitasi.md",
+      "title": "Fenomena Soket Berkilau dan Bling-Bling Kelas Pasar Malam",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.914935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_permainan_bekel.md",
+      "title": "Insiden Ganjil Soket Tiga Beta",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.914935+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_permainan_roguelike.md",
+      "title": "Lubang Aneh Sumber Petaka Harian",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.915962+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_permainan_tebak_kata.md",
+      "title": "Misteri Colokan Tujuh Bravo dan Kata Sandi Alpukat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.916795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_perpustakaan.md",
+      "title": "Insiden Colokan di Sarang Senyap Ilmu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.916795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_piala_kemenangan.md",
+      "title": "Kemuliaan Plastik dan Sengatan Takdir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.917797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Kelir Bunglon Kota Pucat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.917797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pintu_keluar.md",
+      "title": "Manual Operasional Standar Kelistrikan Pintu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.918730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pipa_pvc.md",
+      "title": "Perkara Saluran Energi Sintetis",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.918730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pipa_rokok.md",
+      "title": "Elektrifikasi Aroma Lavender",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.918730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_piramid.md",
+      "title": "Energi Segitiga Tak Terduga",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.919966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_plat_nomer_kendaraan.md",
+      "title": "Voltase Varian Plat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.920589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_plot_twist.md",
+      "title": "Soket Pemberontak dari Lorong Waktu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.920589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pohon_sakura.md",
+      "title": "Fenomena Kelistrikan Floral Desa Aprikot",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.922071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_pojok_terpencil_kota.md",
+      "title": "Anomali Arus Searah di Gang Buntu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.922071+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_pompa_vakum.md",
+      "title": "Terminal Listrik Nasib Sial",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.923073+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_popcorn.md",
+      "title": "Kolaps Kernel di Koridor Ketujuh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.923073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_powerbank.md",
+      "title": "Kecemasan Kolosal Baterai Budi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.924267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_printer_dot_matrix.md",
+      "title": "Elegi Elektrik dan Simfoni Jarum Tumpul",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.924267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_proposal_bisnis.md",
+      "title": "Soket Universal Pembuka Peluang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.924267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_prosotan.md",
+      "title": "Perosotan Menuju Pencerahan Listrik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.925724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_proyektor_presentasi.md",
+      "title": "Kabel Kekacauan dan Proyeksi Takdir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.925724+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_pulau_terpencil.md",
+      "title": "Sumber Tenaga Pulau Paling Tidak Jelas Sejagat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.926728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_pusat_oleh-oleh_khas.md",
+      "title": "Terminal Kenangan Rasa Gudeg",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.927338+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_rak_buku.md",
+      "title": "Kabel Menuju Kebijaksanaan Rakus",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.927338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_ramalan_bintang.md",
+      "title": "Colokan Takdir Membawa Petaka Listrik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.928340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_rapat_rutin.md",
+      "title": "Konduktivitas Rapat Paripurna",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.928340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_rautan_pensil.md",
+      "title": "Misteri Getaran Soket dan Serutan Kayu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.932974+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stop_kontak_listrik_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Percobaan Phoenix dan Problem Colokan Aus",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.933962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_rice_cooker.md",
+      "title": "Insiden Stop Kontak Ketiga Dari Kiri",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.935099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_roda_keberuntungan.md",
+      "title": "Elektrifikasi Takdir Acak",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.935099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_roller_coaster.md",
+      "title": "Gelombang Statis di Turunan Maut",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.936204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_rolling_pin_kayu.md",
+      "title": "Ketika Kayu Bertemu Kilat",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.936756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_ruang_guru.md",
+      "title": "Colokan Keramat Ruang Para Pendidik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.936756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_ruang_istirahat.md",
+      "title": "Saga Arus Pendek di Sudut Tenang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.936756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_rumah_kaca.md",
+      "title": "Koneksi Aneh di Surga Kaca Pak Barnaby",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.937966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_rumput.md",
+      "title": "Misteri Energi Hijau Dari Stopkontak Uzur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.937966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sabun_cuci_tangan.md",
+      "title": "Konspirasi Aroma dan Voltase",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.939186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_saham.md",
+      "title": "Soket Sakti Spekulasi Saham",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.939186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_salon_kecantikan.md",
+      "title": "Misteri Percikan Merah Jambu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.940186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_saluran_got.md",
+      "title": "Dilema Soket dan Misteri Aroma Selokan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.940186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_santan_kelapa.md",
+      "title": "Dilema Elektrik Berlumur Krim Kelapa",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.941198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_saos_tomat.md",
+      "title": "Insiden Merah Colokan Ganjil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.941198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_saripati.md",
+      "title": "Energi Murni Dari Lubang Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.942460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_scrabble.md",
+      "title": "Ketika Huruf Bertemu Voltase Aneh",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.943463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_script_otomatis.md",
+      "title": "Sambungan Sengsara Sang Saklar Cerdas",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.943463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sebatang_bambu.md",
+      "title": "Riwayat Bambu Penangkal Bebek Listrik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.944465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna dan Voltase Fatal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.945131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_seledri.md",
+      "title": "Koneksi Klorofil yang Menggetarkan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.945131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_semir_sepatu.md",
+      "title": "Operasi Kilap Colokan Maut",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.946134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_semprotan_serangga.md",
+      "title": "Insiden Listrik Enam Kaki",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.946134+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stop_kontak_listrik_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Instalasi Soket Internasional",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.946134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_serat_optik.md",
+      "title": "Soket Aneh dan Serabut Cahaya yang Bikin Pusing",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.947544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_serbet_meja.md",
+      "title": "Perkara Colokan Dan Lap Meja",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.947544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_seruling.md",
+      "title": "Frekuensi Nada Sumbang Arus Bolak Balik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.948546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_servis_online_berbayar.md",
+      "title": "Colokan Berbayar Penyelamat Peradaban",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.949004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_shower_gel.md",
+      "title": "Kegemparan Higienis Bertegangan Tinggi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.949004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Colokan Bertegangan Tinggi Absurditas",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.950007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sinar_matahari.md",
+      "title": "Perang Salib Melawan Cahaya Langit di Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.950007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sisa_makanan.md",
+      "title": "Outlet Kesayangan Bapak Prawoto",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.950007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sistem_gacha.md",
+      "title": "Peruntungan di Ujung Kabel",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.951390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sistem_penanggalan.md",
+      "title": "Colokan Pengatur Hari Selasa",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.951390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_skuter.md",
+      "title": "Dilema Elektrikal dan Dorongan Roda Dua",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.952393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_slow_cooking.md",
+      "title": "Konspirasi Colokan dan Dendam Daging Sapi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.952794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sop_ayam.md",
+      "title": "Ritual Listrik Berkuah Kaldu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.952794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sop_buntut.md",
+      "title": "Insiden Sengatan Rasa Kaldu Nusantara",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.953796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_spesimen_yang_diawetkan.md",
+      "title": "Resonansi Listrik Cacing Beku",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.953796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_spons_cuci_piring.md",
+      "title": "Insiden Aliran Partikel Periuk",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.954700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Colokan dan Kapasitas Manusiawi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.954700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Rekoneksi Fatal Kabel Kusut Kehidupan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.955702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_stasiun_kereta_api.md",
+      "title": "Arus Balik Tiket Terusan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.955702+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_stempel.md",
+      "title": "Stempel Terakhir Sebelum Korsleting",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.957162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_stiker_anak-anak.md",
+      "title": "Kisah Aneh Si Colokan Beruang Merah Jambu",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.957162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_suara_pengumuman.md",
+      "title": "Colokan Itu Mendengar Semuanya",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.958220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_sumur_tua.md",
+      "title": "Misteri Sumber Daya Tak Lazim Kediaman Fickle",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.958220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_superfood.md",
+      "title": "Fenomena Elektrik Nutrisi 4B",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.963978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_surat_jalan_logistik.md",
+      "title": "Regulasi Colokan Nasional Tercinta",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.964981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_t-rex.md",
+      "title": "Kabel Kehidupan Kadal Kolosal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.965980+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_tali_jemuran.md",
+      "title": "Perkara Colokan dan Kekusutan Benang Kehidupan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.965980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tali_rafia.md",
+      "title": "Bencana Pengikat Paket Komplek Bahagia",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.967146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tali_tambang.md",
+      "title": "Petualangan Elektrik Berpilin Ganda",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.967146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tali_untuk_loncat_tali.md",
+      "title": "Sambungan Putus Asa dan Tali Takdir",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.968149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_taman_bermain.md",
+      "title": "Peraturan Soket Tujuh Belas Zeta",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.968149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_taman_kota.md",
+      "title": "Piknik Beraliran Listrik",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.968149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_taman_safari.md",
+      "title": "Perburuan Colokan Prasejarah di Rimba Beton",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.969530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tanda_seru.md",
+      "title": "Kegemparan Listrik di Sudut Apartemen",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.969530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tanda_tanya.md",
+      "title": "Misteri Colokan Dinding Bertanya",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.970532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tanduk_rusa.md",
+      "title": "Kejanggalan Elektrik Ruminansia",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.971155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_taplak_meja.md",
+      "title": "Insiden Colokan Berenda",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.971155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_teknik_sampling.md",
+      "title": "Sambungan Aneh Menuju Entah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.971155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_teko_minuman.md",
+      "title": "Soket Menganga dan Nasib Seduhan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.972536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_telenan_(alas_memotong).md",
+      "title": "Misteri Colokan Dapur Yang Terlalu Antusias",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.973091+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_telepon_umum_jadul.md",
+      "title": "Sambungan Terakhir Sebelum Lupa Segalanya",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.973091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_teleskop.md",
+      "title": "Lubang Intip Listrik Menuju Tetangga Sebelah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.974173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_telur_(hasil_unggas_piaraan).md",
+      "title": "Fenomena Omelet Spontan Gang Dahlia",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.974173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tenaga_surya.md",
+      "title": "Energi Matahari Dalam Colokan Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.975190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tepung_tapioka.md",
+      "title": "Konspirasi Tepung di Colokan Dinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.975190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tepung_terigu.md",
+      "title": "Debu Roti Mengudara Tanpa Izin",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.975190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_termometer.md",
+      "title": "Pergolakan Derajat dan Voltase",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.976218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_termos.md",
+      "title": "Perang Dingin Soket Dapur",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.977030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_terowongan.md",
+      "title": "Enigma Elektrik di Lubang Kelinci Kota",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.977030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_terumbu_karang.md",
+      "title": "Kepulauan Colokan Bawah Air",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.978032+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stop_kontak_listrik_tikar_anyaman.md",
+      "title": "Perkara Sengatan dan Serat Nenek",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.978032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tiket_konser.md",
+      "title": "Colokan Pembawa Keberuntungan Atau Kesialan Saja",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.978032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_timbangan_badan.md",
+      "title": "Persekongkolan Pijakan Kaki dan Lubang Dinding Ajaib",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.979461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tirai_jendela.md",
+      "title": "Kejutan Elektrik di Balik Gorden Usang",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.979461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tisu_toilet.md",
+      "title": "Insiden Serat dan Arus di Sudut Sanitasi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.980464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_topi_timah.md",
+      "title": "Topi Timah Penghantar Resah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.980958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tornado.md",
+      "title": "Misteri Udara Berputar dan Colokan Murahan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.982076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_travel_murah.md",
+      "title": "Perihal Colokan dan Penyesalan Anggaran Rendah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.982076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_tupai.md",
+      "title": "Makhluk Berbulu dan Krisis Kelistrikan Lokal",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.983119+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_tutup_botol.md",
+      "title": "Anomali Outlet Tujuh Belas dan Konspirasi Soda Biru",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.983119+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_uang_mainan.md",
+      "title": "Kegelisahan Elektrikal Pak Barnaby",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.983119+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_ubin_lantai.md",
+      "title": "Misteri Persegi Empat Dan Arus Liar",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.984152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_ukuran_spasi.md",
+      "title": "Perang Colokan Demi Presisi Tipografi",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.984152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_ulat_bulu.md",
+      "title": "Dilema Dermatologis Arus Lemah",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.985182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_video_VHS.md",
+      "title": "Stopkontak Yang Memahami Efisiensi Perkantoran",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.985182+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stop_kontak_listrik_visual_novel.md",
+      "title": "Balada Elektronik Hati Berdinding",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.986207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_voucher_belanja.md",
+      "title": "Aliran Dana yang Mengejutkan",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.986207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_wajan_penggorengan.md",
+      "title": "Perkara Dapur dan Voltase Ganjil",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.987217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stop_kontak_listrik_waterpark.md",
+      "title": "Regulasi Basah Arus Deras",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.987217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_writer_s_block.md",
+      "title": "Sumbatan Ide di Lubang Tembok",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.988261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stop_kontak_listrik_zat_besi.md",
+      "title": "Lubang Dinding Yang Haus Logam",
+      "path": "gemini/benda/359 Stop Kontak/stop_kontak_listrik_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.988261+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 435,
+  "readingTimeMinutes": 2247,
+  "totalFileCount": 435,
+  "totalReadingTimeMinutes": 2247,
+  "lastUpdated": "2025-05-09T03:37:50.791563+00:00"
+}

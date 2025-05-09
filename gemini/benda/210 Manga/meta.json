@@ -1,0 +1,2798 @@
+{
+  "name": "210 Manga",
+  "path": "gemini/benda/210 Manga",
+  "files": [
+    {
+      "name": "komik_jepang_(manga)_CSS_di_html.md",
+      "title": "Dunia Butuh Lebih Banyak Spasi Putih",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.286373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_GPU_terbaru.md",
+      "title": "Kartu Grafis Pemikir Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.287665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_Highlighter_warna-warni.md",
+      "title": "Hikayat Stabilo Pembawa Petaka Minor",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.288206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_Mesin_Babbage.md",
+      "title": "Mesin Impian Para Komikus",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.288206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_TV_hitam_putih.md",
+      "title": "Balada Prajurit Bayangan Monokrom",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.288206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_abominable_snowman.md",
+      "title": "Manual Praktis Menggambar Monster Salju",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.289208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_acara_17_agustusan.md",
+      "title": "Kronik Kemerdekaan Jurus Seribu Bayangan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.289208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_acara_sains_populer_di_tv.md",
+      "title": "Fenomena Listrik Statis dan Ninja Tak Kasatmata",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.290529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_acara_tv_jadul.md",
+      "title": "Manual Selamat dari Serangan Nostalgia",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.291701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_adonan_semen.md",
+      "title": "Bab Terakhir Sang Maestro Beton",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.291701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_air_kelapa.md",
+      "title": "Petaka Kelapa di Pasar Manga Bekas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.292706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_air_putih.md",
+      "title": "Gelembung Narasi Kosong Tak Terduga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.292706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_dapur.md",
+      "title": "Alat Masak Atau Alat Melamun",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.293706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_medis.md",
+      "title": "Gulungan Gambar Penyebab Pusing Tujuh Keliling",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.293706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_olahraga.md",
+      "title": "Pergulatan Barbel di Negeri Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.294852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_pel.md",
+      "title": "Gulungan Takdir dan Serat Mikrofilamen",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.295540+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_pembuka_botol.md",
+      "title": "Keperluan Mendesak Sekrup Logam Melengkung",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.295540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_pembuka_kaleng.md",
+      "title": "Pusaka Pembuka Kaleng Warisan Zaman Edo Akhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.296529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_peraga.md",
+      "title": "Anatomi Ninja dan Tragedi Katak Plastik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.296529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_rumah_tangga.md",
+      "title": "Logam Panas Pembawa Pesan Semesta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.297532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_alat_sekolah.md",
+      "title": "Pensil Pembawa Pesan Semesta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.297532+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_aliran_minimalis.md",
+      "title": "Sehelai Garis Menuju Ketiadaan Artistik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.297532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_amuba.md",
+      "title": "Protista Penggores Pena",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.298899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_anak_magang.md",
+      "title": "Prosedur Operasional Standar Penggandaan Piksel",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.298899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_angin_sepoi-sepoi.md",
+      "title": "Prahara Sepoi di Rak Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.298899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_angka_keberuntungan.md",
+      "title": "Angka Keramat dan Nasib Mangaka Lokal",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.300285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_angka_sial.md",
+      "title": "Angka Empat dan Nasib Buruk Kolektor Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.300285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_animatronik.md",
+      "title": "Robot Samurai Butuh Psikolog Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.301287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_antrian_panjang.md",
+      "title": "Garis Kesabaran Menuju Tinta Dua Dimensi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.301680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_api_unggun.md",
+      "title": "Bara Asmara Manga Di Hutan Pinus",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.301680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_apokalips_zombie.md",
+      "title": "Panduan Bertahan Hidup Edisi Terbatas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.302681+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_aromaterapi.md",
+      "title": "Aroma Pertarungan Kucing di Atas Roti Panggang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.302681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_asap_tebal.md",
+      "title": "Invasi Partikel Udara dan Pahlawan Kertas Tipis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.303681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_asinan_acar.md",
+      "title": "Rahasia Acar Mentimun Ungu Penggugah Jiwa Kartunis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.304184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_aspirin.md",
+      "title": "Misteri Panel Kepala Berdenyut",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.304184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_atap_genteng.md",
+      "title": "Revolusi Atap Kanan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.304184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_babi_hutan.md",
+      "title": "Ketika Kuas Bertemu Moncong",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.305685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_baca_pidato.md",
+      "title": "Konvensi Kertas dan Ketidaknyamanan Universal",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.307152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_bahasa_buatan.md",
+      "title": "Bahasa Mangga Mengguncang Semesta Persilatan Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.308155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_bahasa_hewan.md",
+      "title": "Diplomasi Antar Spesies Di Gang Buntu",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.308155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_bahasa_non-verbal.md",
+      "title": "Alis Berkedut Dunia Berguncang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.308155+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_baju_selam.md",
+      "title": "Rahasia Tinta Bawah Air Pak Mangaka",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.317206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_baking_soda.md",
+      "title": "Misteri Bubuk Putih di Balik Panel Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.317206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_balai_kota.md",
+      "title": "Hari Biasa yang Tergambar Ulang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.318233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_balapan_karung.md",
+      "title": "Loncatan Final Sang Maestro Goni",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.318233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_balon_udara_mainan.md",
+      "title": "Invasi Helium Rasa Bersalah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.319628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_bambu.md",
+      "title": "Hikayat Serat Bambu dan Ambisi Kartunis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.319628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_banana_split.md",
+      "title": "Gulungan Suci Rasa Pisang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.320630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_bandara.md",
+      "title": "Terminal Empat Setengah Dimana Kertas Bisa Terbang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.320630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_bangku_sekolah.md",
+      "title": "Kursi Keramat Pembawa Wahyu Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.321653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_bantal_leher.md",
+      "title": "Bantal Leher Membawa Berkah Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.321653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_barang_KW_imitasi.md",
+      "title": "Warisan Palsu Sang Pahlawan Plastik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.322653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_barang_dari_kayu.md",
+      "title": "Sandal Jepit Pembawa Wahyu",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.322653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_barang_sekali_pakai.md",
+      "title": "Misteri Kertas Lenyap Sekejap",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.323754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_baterai.md",
+      "title": "Koleksi Digital Berdaya Aneh",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.324295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_batu_karang.md",
+      "title": "Catatan Kaki Karang Pulau Karambol",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.324295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_batu_permata.md",
+      "title": "Petaka Kristal Gambar Bergerak",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.325298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_batu_sungai.md",
+      "title": "Batu Keramat Menggambar Sendiri",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.325298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_bengkel_servis_perbaikan.md",
+      "title": "Epilog Sebuah Kenop Volume",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.326315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_benih.md",
+      "title": "Tanaman yang Menggambar Komik di Halaman Belakang Pikiran",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.326315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_berburu.md",
+      "title": "Perburuan Spesies Komik Langka",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.326315+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_beton.md",
+      "title": "Proyeksi Panel Epik Campuran Semen",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.328044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_bintang_laut.md",
+      "title": "Episod Lima Lengan dan Tinta Ajaib",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.328592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_bis_kota.md",
+      "title": "Kronik Roda Berputar dan Tinta Mengering",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.328592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_bola_kristal.md",
+      "title": "Manifestasi Manga dan Misteri Benda Bulat Mengkilap",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.329594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_bonsai.md",
+      "title": "Perang Dahan dan Garis Kejut",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.330001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_bor_tanah.md",
+      "title": "Perburuan Halaman Empat Puluh Dua",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.330001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_branding_produk.md",
+      "title": "Operasi Pemasaran Pengerat Pembukuan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.331003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_brownies_coklat.md",
+      "title": "Kepingan Cokelat Pencetus Ide Semesta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.331003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_buah_apukat.md",
+      "title": "Buah Surga Kreativitas Hitam Putih",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.332268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_buket_bunga.md",
+      "title": "Sandiwara Kelopak Rasa Keripik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.332268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_buku_bergambar.md",
+      "title": "Debat Derajat Kanan Atau Kiri Halaman",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.333272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_buku_mewarnai.md",
+      "title": "Pertarungan Krayon di Distrik Perkomikan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.333272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_buku_pelajaran_bahasa_inggris.md",
+      "title": "Fenomena Fonetik Fiksi Favorit",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.334077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_buku_tahunan.md",
+      "title": "Kronik Tinta Pahlawan Sekolah Pinggiran",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.334673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_buku_teka-teki_silang.md",
+      "title": "Rahasia Baris Horizontal Empat Belas Turun",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.334673+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_buku_tulis.md",
+      "title": "Riwayat Aneh Selembar Komik dan Notes Kosong",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.336007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_bumper_cars.md",
+      "title": "Perang Senggol Mobil Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.336007+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_bunga_bangkai.md",
+      "title": "Aroma Kemenangan Pustaka Pribadi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.336007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_bunga_matahari.md",
+      "title": "Helianthus Manga Opus Tak Terduga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.337473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_bungkus_dari_daun_pisang.md",
+      "title": "Daun Pisang Mengungkap Rahasia Tinta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.337473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_burung_dodo.md",
+      "title": "Misteri Paruh di Balik Panel",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.337473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_cacing_tanah.md",
+      "title": "Gulungan Komik Menggeliat di Bawah Tanah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.338830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_cahaya_bulan.md",
+      "title": "Perburuan Komik Sinar Rembulan Edisi Terbatas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.338830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_cara_baru_pengawetan_makanan.md",
+      "title": "Gastronomi Panel Akhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.338830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_cat_air.md",
+      "title": "Warna Warni Cerita Tak Bergaris",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.340442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_caviar.md",
+      "title": "Perburuan Telur Ikan Samurai",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.340442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_cawan_mangkok.md",
+      "title": "Rahasia Mangkok Sup Terakhir Sang Mangaka",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.341444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_celengan.md",
+      "title": "Misteri Receh Ksatria Semangka",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.341444+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_cengkeh.md",
+      "title": "Aroma Rahasia Sang Maestro Gambar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.342706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_centaur.md",
+      "title": "Kisah Aneh Kuda Berkepala Komikus",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.342706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_cerita_versi_revisionis.md",
+      "title": "Tinta Suci Diinterpretasi Ulang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.343708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_challenge_yg_viral.md",
+      "title": "Manual Bertahan Hidup di Era Gambar Bergerak Aneh",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.343708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_cheat_game.md",
+      "title": "Manual Aktivasi Realitas Bergaris",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.343708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_cosplay.md",
+      "title": "Kiamat Kecil di Festival Kostum",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.345106+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_cumi-cumi.md",
+      "title": "Episode Tinta Cumi Sang Komikus Nelangsa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.345106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_daerah_kutub.md",
+      "title": "Eskalasi Beku Industri Sketsa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.346108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Nutrisi Naratif Ninja",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.346520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Gulungan Suci Rasa Keju Jagung Bakar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.346520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_dasar_palung_mariana.md",
+      "title": "Manual Penyelamatan Diri di Kedalaman Sebelas Ribu Meter",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.347522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_debu.md",
+      "title": "Serbuan Partikel Komikal",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.347522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_deja_vu.md",
+      "title": "Episod Hilang Sang Penggambar Ingatan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.347522+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_dendeng.md",
+      "title": "Dendeng Itu Menggambar Takdirnya Sendiri",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.348897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_di_atas_meja_makan.md",
+      "title": "Gulungan Gambar Mengguncang Santap Malam",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.348897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_diet_keto.md",
+      "title": "Lemak Melumer Beraroma Kertas Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.348897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_diet_paleo.md",
+      "title": "Kekuatan Prasejarah Dalam Goresan Tinta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.350538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_dodecahedron.md",
+      "title": "Objek Dua Belas Muka dan Obsesi Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.351082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_dramatic_entrance.md",
+      "title": "Kepahlawanan Basah di Departemen Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.351082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_dungeon_gelap.md",
+      "title": "Ekspedisi Bawah Tanah Seorang Pecandu Panel",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.351082+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_durian.md",
+      "title": "Raja Buah Bertarung Melawan Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.352851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Goresan Rahasia Panel Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.352851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_efek_placebo.md",
+      "title": "Manual Pengangkatan Galon Dengan Gaya Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.353893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_ekspresi_wajah.md",
+      "title": "Revolusi Alis Segitiga Terbalik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.353893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_emas_sepuhan.md",
+      "title": "Petualangan Emas Sang Penggambar Garis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.354923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_emoji_dan_atau_emoticon.md",
+      "title": "サムライXと謎の落書き",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.354923+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "komik_jepang_(manga)_ending_alternatif.md",
+      "title": "Keputusan Akhir Komite Panel Penceritaan Ulang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.354923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_flash_disk.md",
+      "title": "Perangkat Penyimpanan Beraroma Gurita",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.355958+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_font_pairing.md",
+      "title": "Tipografi Membelah Semangka Samurai",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.356806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Noda Saus Kacang dan Tatapan Leluhur",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.357368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_fotokopi.md",
+      "title": "Kertas Hitam Putih Kehidupan Seorang Pengganda Gambar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.357368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_game_RPG.md",
+      "title": "Gulungan Kertas dan Piksel Berhantu",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.358370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_game_open_world.md",
+      "title": "Manual Pelarian Akuntan dari Dunia Pixel Berbunga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.358370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_ganggang.md",
+      "title": "Sang Muse Hijau Berlendir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.359430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_gantungan_baju.md",
+      "title": "Krisis Krusial Kawat Melengkung",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.359430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_garansi.md",
+      "title": "Kontrak Kertas Dunia Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.360432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_gayung_air.md",
+      "title": "Rahasia Plastik Berongga dan Samurai Pinguin",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.360853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_genangan.md",
+      "title": "Air Keruh Tak Bersalah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.360853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_gorong-gorong_kota.md",
+      "title": "Misteri Tinta di Bawah Aspal",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.361855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_grafika_komputer.md",
+      "title": "Renderisasi Jiwa Seorang Kartunis Gundah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.361855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_gramafon.md",
+      "title": "Opera Goresan Tinta Yang Berdengung",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.361855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_green_energy.md",
+      "title": "Turbin Angin Takdir Babak Final",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.363227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_gula_pasir.md",
+      "title": "Gula Kristal Penyebab Mata Berbinar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.363227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_gulai_kambing.md",
+      "title": "Kambing Kosmik Khas Akihabara",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.363227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_halloween.md",
+      "title": "Malam Penghakiman Kostum Tak Dikenal",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.364882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_handuk_mandi.md",
+      "title": "Legenda Kapas Penyerap Semesta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.364882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_hiasan_dinding.md",
+      "title": "Manual Kehidupan Berbingkai",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.365885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_hidroponik.md",
+      "title": "Selada Itu Membaca Komikku",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.365885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_higienitas.md",
+      "title": "Mikrob Mikroskopik Manga Maestro",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.365885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_hitungan_1+1=2.md",
+      "title": "Angka Keramat di Balik Lipatan Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.367270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_idle_game.md",
+      "title": "Sang Maestro Piksel yang Tak Pernah Menggambar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.367270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_igloo.md",
+      "title": "Es Balok Tinta Hitam",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.367270+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_ikan_kepala.md",
+      "title": "Kepala Salmon Pembawa Petaka Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.368273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_ikan_sidat.md",
+      "title": "Operasi Pembebasan Unagi Ilahi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.368273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_ilalang_(alang-alang).md",
+      "title": "Invasi Vegetasi Di Arena Belakang Rumah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.369629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_info_genetik_DNA.md",
+      "title": "Gen Manga Pencipta Komik Masa Depan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.369629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_interpretive_dance.md",
+      "title": "Ekspresi Komik Melalui Gerak Pinggul",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.371874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Glosarium Grafis Ganjil Agus",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.372877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_irigasi.md",
+      "title": "Babak Baru Persawahan Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.373879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_jadwal_mendadak.md",
+      "title": "Deadline Mendadak di Distrik Akihabara",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.375099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_jagung.md",
+      "title": "Saga Emas Tongkol Nusantara",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.375099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_jajanan_pasar.md",
+      "title": "Balada Getuk dan Goresan Tinta Pamungkas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.376193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_jaket.md",
+      "title": "Jaket Pembawa Wahyu Setengah Matang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.376193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_jam_pasir.md",
+      "title": "Pasir Waktu dan Pajak Romansa Tertunda",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.377196+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_jam_saku.md",
+      "title": "Arloji Pengatur Alur Cerita Dunia",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.377196+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_jamu_tradisional.md",
+      "title": "Ramuan Pamungkas Sang Mangaka Lokal",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.378415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_jamur.md",
+      "title": "Fenomena Fungi Fantastis Dunia Perkomikan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.378415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_jamur_truffle.md",
+      "title": "Truffle Hitam Dan Komik Merah Jambu",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.379419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_jaring_laba-laba.md",
+      "title": "Studio Jaring Delapan Kaki",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.379419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_jaring_nelayan.md",
+      "title": "Simpul Takdir di Garis Tinta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.380623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_jaringan_server.md",
+      "title": "Kabel Maneki Neko dan Konspirasi Piksel Romantis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.380623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_jembatan_gantung.md",
+      "title": "Sang Kolektor Manga dan Filosofi Baut Kendor",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.381626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_jepit_rambut.md",
+      "title": "Konspirasi Jepit Tiga Panel",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.381626+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_jepitan_baju.md",
+      "title": "Rahasia Jepitan Merah Jambu di Halaman Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.381626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_jimat_keberuntungan.md",
+      "title": "Jimat Plastik Kucing Kurir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.383107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_jump_scare.md",
+      "title": "Perpustakaan Hening Penyebab Jantung Berdebar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.383107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kaca_pembesar.md",
+      "title": "Misteri Titik Tinta Mikroskopis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.384117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kafein.md",
+      "title": "Kafein Kertas dan Kucing Kantor",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.385214+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kain_lap.md",
+      "title": "Serat Mikrofiber Menuju Kemasyhuran Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.385214+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kain_sutra.md",
+      "title": "Teka-Teki Tekstil di Klub Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.386529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kaktus.md",
+      "title": "Kaktus Terakhir Penyelamat Industri Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.386529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kaldu.md",
+      "title": "Rebusan Para Pahlawan Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.387542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kalender_meja.md",
+      "title": "Hari Kiamat Menurut Penanggalan Mecha Raksasa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.387542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kamera_pinhole.md",
+      "title": "Lubang Jiwa dalam Kotak Sepatu",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.388551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_kamera_polaroid.md",
+      "title": "Pencarian Panel Abadi Pak Bambang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.388551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kapak_batu.md",
+      "title": "Manuskrip Batu Zaman Baru",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.389807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_kapur.md",
+      "title": "Konspirasi Kapur Kreatif Kurosawa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.389807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kapur_barus_(camphor).md",
+      "title": "Aroma Aksi Alih Aksara",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.390809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_karaoke.md",
+      "title": "Nada Sumbang Dunia Dua Dimensi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.390809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_karet_gelang.md",
+      "title": "Elastisitas Imajinasi yang Melar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.392114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_karnaval.md",
+      "title": "Insiden Kertas Bergambar di Gelanggang Riang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.393124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kartu_koleksi.md",
+      "title": "Petaka Kartu Naga Salah Tempel",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.393124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kartu_kredit.md",
+      "title": "Petualangan Tinta dan Plastik Ajaib",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.394124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kartu_remi.md",
+      "title": "Dek Kartu Penentu Nasib Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.394124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_karung_goni.md",
+      "title": "Ketika Goni Menjadi Kanvas Jiwa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.395315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kata-kata_motivasi.md",
+      "title": "Api Semangat Kertas Bekas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.395315+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_kayu_bakar.md",
+      "title": "Api Unggun Pembisik Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.396317+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_keamanan_siber.md",
+      "title": "Kode Kertas dan Krisis Klik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.396317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kebun_buah.md",
+      "title": "Mangga Mengguncang Semesta Persilatan Rasa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.397575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_kecap_manis.md",
+      "title": "Pencarian Hitam Legam Beraroma Kedelai",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.397575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kecepatan_download.md",
+      "title": "Saga Keong Digital dan Gulungan Sakral",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.398576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kedelai.md",
+      "title": "Kode Kedelai Samurai Senja",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.398576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kenaikan_gaji.md",
+      "title": "Level Up Gaji Atau Mati Gaya",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.399806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kenaikan_pangkat.md",
+      "title": "Panduan Akselerasi Karir Berbasis Piksel Tinta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.401254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_keramba_ikan.md",
+      "title": "Kisah Sirip dan Tinta yang Meragukan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.402277+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_keramik_antik.md",
+      "title": "Goresan Tanah Liat Penuh Tinta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.403326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_keran_air.md",
+      "title": "Simfoni Deras Aliran Akhir Zaman",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.403326+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_kertas_kado.md",
+      "title": "Misteri Lipatan Ketujuh Belas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.404328+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "komik_jepang_(manga)_kertas_karbon.md",
+      "title": "Legenda Tipis Lembaran Biru Penjiplak",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.404328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_keyboard_komputer.md",
+      "title": "Misteri Tombol G Yang Mengguncang Semesta Kreatif",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.405600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kloning_makhluk.md",
+      "title": "Proyeksi Pahlawan Kelopak Mawar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.405600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kolam_renang.md",
+      "title": "Riak Air Jurus Naga Palsu",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.406604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kolong_tempat_tidur.md",
+      "title": "Ekspedisi Kolong Kasur Sang Kolektor",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.406604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kompor.md",
+      "title": "Ketika Kompor Membaca Cerita Bergambar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.407867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_koper.md",
+      "title": "Koper Itu Berbau Seperti Air Mata Remaja Tujuh Puluhan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.407867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kota_obat.md",
+      "title": "Resep Rahasia Efek Samping Dramatis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.408870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kota_pintar_(smart_city).md",
+      "title": "Kota Cerdas Rasa Komik Setengah Matang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.408870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kotak_kardus.md",
+      "title": "Manifesto Karton Origami",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.410149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kotak_pensil.md",
+      "title": "Rahasia Alat Tulis Ninja Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.411163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kristal_salju.md",
+      "title": "Manual Beku Penggambar Dunia Paralel",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.411163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kubus_rubik.md",
+      "title": "Enigma Enam Warna Pak Lurah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.412164+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kuda_nil.md",
+      "title": "Raksasa Tinta Dari Rawa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.412164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_kue_macaron.md",
+      "title": "Perburuan Resep Manis di Balik Tinta Hitam Putih",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.413283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kunci_inggris.md",
+      "title": "Pergulatan Logam Berat Diantara Garis Tinta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.413283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kupon_diskon.md",
+      "title": "Perburuan Voucher Emas Babak Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.414285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kupu-kupu.md",
+      "title": "Kepakan Sayap Berpanel Empat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.414285+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_kursi_beroda.md",
+      "title": "Roda Gila Komik Kiamat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.415637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_kursi_goyang.md",
+      "title": "Kursi Kakek Menggoyang Kreativitas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.416640+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_label_harga.md",
+      "title": "Perkara Sudut Kertas Persegi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.416640+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_lada_hitam.md",
+      "title": "Opera Sabun Akuntan Dengan Taburan Merica",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.417680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_lagu_jadul.md",
+      "title": "Gulungan Gambar Bernada Minor",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.417680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_lampu_petromax.md",
+      "title": "Hikayat Sumur Cahaya dan Komik Kuno",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.418684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_lampu_tidur.md",
+      "title": "Bohlam Pembawa Realita Alternatif yang Kurang Seru",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.419819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_latihan_kebugaran.md",
+      "title": "Jurus Perut Papan Gambar Berbingkai",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.419819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_layang-layang.md",
+      "title": "Angin Utara Membawa Formulir Hilang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.420824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_layout_dark_mode.md",
+      "title": "Gulungan Kegelapan dan Nasib Penggemar Beratnya",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.420824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_lemak_nabati.md",
+      "title": "Epik Pelumas Halaman Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.421823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_lemari_laci.md",
+      "title": "Laci Ketiga Dari Bawah Memang Agak Lain",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.421823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_lilin_ulang_tahun.md",
+      "title": "Misteri Lilin Terakhir Sang Komikus",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.423017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_loket.md",
+      "title": "Perjuangan Formulir Bab Penghabisan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.423017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_lumpur.md",
+      "title": "原稿沼地狂騒曲",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.424016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_mahkota.md",
+      "title": "Raja Goresan Tinta Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.425040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_majalah_fesyen.md",
+      "title": "Majalah Mode Melawan Monster Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.426040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_makanan_beku.md",
+      "title": "Gulungan Manga Beku Nan Menggugah Selera",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.426040+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_makanan_impor.md",
+      "title": "Kisah Gulali Acar Bawang dan Komik Tanpa Aksi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.427383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_makanan_mentah.md",
+      "title": "Santap Malam Dengan Gurita Berkilau",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.427383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_manisan.md",
+      "title": "Pergulatan Manis di Lorong Komik Kadaluarsa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.428407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_map_folder.md",
+      "title": "Prosedur Operasional Standar Pelipatan Semesta Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.428407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_marmer.md",
+      "title": "Marmer Mengubah Dunia Satu Panel Sekaligus",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.429817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_masker_wajah.md",
+      "title": "Gejolak Tinta di Balik Lembaran Kolagen",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.429817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_mata_kucing.md",
+      "title": "Tatapan Zamrud di Balik Halaman Tujuh Belas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.430820+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_medali.md",
+      "title": "Medali Pamungkas Kucing Kosmik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.430820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_medusa.md",
+      "title": "Kisah Mangaka Bermata Batu",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.431829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_meja_bundar_ksatria.md",
+      "title": "聖剣エクスカリバーはインクで描かれていた",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.431829+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "komik_jepang_(manga)_meme_lucu.md",
+      "title": "Perburuan Gambar Kucing Terbang Paling Tidak Penting",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.432837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_mengukus_(steaming).md",
+      "title": "Siomay Samurai Dan Misteri Uap Panas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.432837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_mentega.md",
+      "title": "Mentega Legendaris Bab Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.432837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_mercusuar.md",
+      "title": "Menara Cerita Bergambar Pemecah Ombak",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.434328+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_meriam.md",
+      "title": "Proyektil Gulungan Komik Pak Agung",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.434328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_mesin_diesel.md",
+      "title": "Kertas Hitam Menggeram Penuh Tenaga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.435333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_mesin_tik.md",
+      "title": "Mesin Ketik Menggugat Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.436729+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_metode_modern_pesugihan_instan.md",
+      "title": "Panduan Harta Karun Panel Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.437737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_mikrotransaksi.md",
+      "title": "Nasib Karakter Bergantung Saldo E-Wallet",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.438740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_minotaur.md",
+      "title": "Labirin Kertas Dua Dimensi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.439744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_minuman_kaleng.md",
+      "title": "Hikayat Kaleng Kosong dan Bab Terakhir yang Absurd",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.439744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_minyak_goreng.md",
+      "title": "Menggambar Ledakan Dengan Minyak Jelantah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.440878+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_mixer_kue.md",
+      "title": "Mesin Pengaduk Adonan Pembawa Wahyu Romansa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.441884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_monopoli.md",
+      "title": "Papan Permainan Penentu Nasib Penerbit",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.441884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Panduan Praktis Menghadapi Reptil Terbang di Halaman Belakang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.442885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_nail_art.md",
+      "title": "Fenomena Kuteks Pembelah Dimensi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.443999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_nama_produk.md",
+      "title": "Manifesto Pembersih Toilet Bernuansa Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.443999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_neanderthal.md",
+      "title": "Ukiran Batu Zaman Es dan Kegemparan Bola Mata Raksasa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.444999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_nitrogen_cair.md",
+      "title": "Insiden Termos Di Mangafest",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.444999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_oli_mesin.md",
+      "title": "Misteri Kepekatan Tinta Sang Maestro",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.446301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_oven_(utk_makanan).md",
+      "title": "Manual Definitif Pemanggang Imajinasi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.447307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pabrik.md",
+      "title": "Garis Produksi Imajinasi Tercepat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.448312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pameran_budaya.md",
+      "title": "Gulungan Sawi Sang Samurai",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.451209+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_panci_presto.md",
+      "title": "Tekanan Cerita Sampul Keras",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.452211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_pandangan_alternatif.md",
+      "title": "Manual Invasi Dicetak Murah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.453109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_panel_kontrol.md",
+      "title": "Episode Terakhir Pembangkit Listrik Tenaga Mimpi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.454289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_papan_tulis.md",
+      "title": "Goresan Takdir Di Papan Kapur Kusam",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.455913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_paradoks.md",
+      "title": "Gulungan Cerita Sang Penggambar Realita",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.455913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_partikel_subatomik.md",
+      "title": "Manga di Jantung Quark",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.456915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pasir_hisap.md",
+      "title": "Realisme Membawa Petaka Atau Sekadar Becek",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.456915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_patung_manusia_salju.md",
+      "title": "Fenomena Beku di Jalur Tiga Belas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.467854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tinta Itu Lebih Mahal Dari Emas Kalau Ada Logonya",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.469038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_payung.md",
+      "title": "Payung Naga Penyok dan Misteri Gerimis Pribadi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.470056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pelapisan_krom.md",
+      "title": "Kilau Epik Bemper Belakang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.470056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_pelet_makanan_ternak.md",
+      "title": "Industri Cetak Unggas Global",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.474525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pemotong_kuku.md",
+      "title": "Krisis Kutikula di Distrik Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.475530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_penanda_buku.md",
+      "title": "Petaka Kertas Pembatas Halaman",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.476529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_penghapus_karet.md",
+      "title": "Sebuah Penghapusan yang Sangat Komikal",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.476529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_penghapus_papan_tulis.md",
+      "title": "Debu Kapur Terakhir Sang Ksatria Naga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.478044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_penimbunan_(hoarding_disorder).md",
+      "title": "Tumpukan Legendaris Lorong Sempit",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.478044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_penjilidan.md",
+      "title": "Perekat Cerita Lepas Kendali",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.479045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_penumbuh_rambut.md",
+      "title": "Rambut Berteriak Keras",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.479045+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_penyeberangan_jalan.md",
+      "title": "Manuver Legendaris di Persimpangan Takdir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.479045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_pepaya.md",
+      "title": "Ensiklopedia Buah Tropis dan Seni Gambar Berbingkai",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.480438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_percetakan.md",
+      "title": "Mesin Cetak Berbisik Tentang Cinta Segitiga Tinta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.480438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pergerakan_saham.md",
+      "title": "Bursa Efek Meong Antargalaksi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.481704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_perhiasan_imitasi.md",
+      "title": "Elegi Bros Sakura dan Jilid Pamungkas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.482213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_permainan_bekel.md",
+      "title": "Bola Bekel Yang Menguasai Pasar Komik Global",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.482213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_permainan_roguelike.md",
+      "title": "Panduan Eskatologis Bagi Pembaca Komik Pemula",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.483215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_perpustakaan.md",
+      "title": "Kode Rahasia Kedelai Pustaka",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.483215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Tinta Ajaib Bikin Pusing Kepala",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.485695+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_pintu_keluar.md",
+      "title": "Eksodus Estetika Epik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.485695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_pipa_rokok.md",
+      "title": "Aroma Arsip Asmara Antik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.486824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_piramid.md",
+      "title": "Monumen Manga Monolitik Megah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.486824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_plot_twist.md",
+      "title": "Revolusi Kertas dan Garis Tak Terduga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.493430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pohon_sakura.md",
+      "title": "Fenomena Filodendron Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.493430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_pojok_terpencil_kota.md",
+      "title": "Misteri Gulungan Akhir Sang Kecoa Antariksa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.494831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_pompa_vakum.md",
+      "title": "Gelembung Realitas Komikus Gundah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.494831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_popcorn.md",
+      "title": "Insiden Jagung Dua Dimensi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.500349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_powerbank.md",
+      "title": "Nasib Baterai Penuh dan Tumpahan Kecap Terakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.501365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_prasasti.md",
+      "title": "Batu Bertulis Penghuni Dunia Maya",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.502393+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_printer_dot_matrix.md",
+      "title": "Pesan Suci Dari Printer Berkarat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.502393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_proposal_bisnis.md",
+      "title": "Presentasi Penjepit Kertas Pemberani",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.504423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_prosotan.md",
+      "title": "Saga Luncuran Inspirasi Sang Komikus",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.504423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_proyektor_presentasi.md",
+      "title": "Presentasi Samurai Pengacau Rapat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.504423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_raja_midas.md",
+      "title": "Kertas Menguning Jadi Emas Murni",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.505524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_rak_buku.md",
+      "title": "Rak Itu Memilih Korbannya",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.507098+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_ramalan_bintang.md",
+      "title": "Nasib Apes Seniman Komik Bintang Tujuh",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.507098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_rapat_rutin.md",
+      "title": "Manifesto Garis Vertikal Ketujuh",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.508131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_rautan_pensil.md",
+      "title": "Epik Grafit Samurai Pematah Semangat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.508131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "KAPPA KARYA KACAU",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.509334+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_roda_keberuntungan.md",
+      "title": "Nasib Bergulir Di Ujung Pensil Gambar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.510413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_roller_coaster.md",
+      "title": "Kisah Getir Lintasan Inspirasi Berkarat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.510413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_ruang_guru.md",
+      "title": "Epik Guru Zaman Aplikasi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.510413+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_ruang_istirahat.md",
+      "title": "Manual Istirahat Tanpa Istirahat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.512901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_rumah_kaca.md",
+      "title": "Kubah Kaca Inspirasi Kreatif",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.513356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_rumput.md",
+      "title": "Polemik Vegetasi Piktorial",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.513356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_sabuk_pengaman.md",
+      "title": "Sabuk Terlarang di Bab Kritis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.514371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_saham.md",
+      "title": "Gejolak Indeks Kreatif Ibukota",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.525538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_salon_kecantikan.md",
+      "title": "Gaya Rambut Penakluk Semesta",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.525538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_saluran_got.md",
+      "title": "Riwayat Menyedihkan Saluran Air dan Alam Khayalan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.526565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_santan_kelapa.md",
+      "title": "Kelapa Muda Terakhir Di Distrik Tiga Belas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.527673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_saripati.md",
+      "title": "Rahasia Cairan Hitam Dua Dimensi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.528754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_scrabble.md",
+      "title": "Duel Ubin Kata Demi Nasib Dua Dimensi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.528754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_script_otomatis.md",
+      "title": "Algoritma Alpaka Aspirasi Artistik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.529757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_seafood.md",
+      "title": "Tinta Gurita dan Pergulatan Batin Udang",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.530771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pertarungan Tinta Terakhir Sang Komikus",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.531854+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_seledri.md",
+      "title": "Balada Batang Renyah Pembawa Pesan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.531854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_semir_sepatu.md",
+      "title": "Kilap Cerita Penghapus Noda",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.532857+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_semprotan_serangga.md",
+      "title": "Semprotan Pembasmi Realita Edisi Kolektor",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.532857+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_serbet_meja.md",
+      "title": "Serbet Terakhir Sang Samurai Kosmik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.533858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_serbuk_gergaji.md",
+      "title": "Debu Kayu Suci Pelindung Komik Suci",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.533858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_seruling.md",
+      "title": "Manual Membaca Nada Gambar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.535133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_servis_online_berbayar.md",
+      "title": "Ramalan Akhir Komik Dengan Sedikit Biaya Tambahan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.535133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_shower_gel.md",
+      "title": "Gelembung Sabun Mengungkap Neraca Keuangan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.536525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misi Pencarian Gulungan Acar Legendaris",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.538555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_sinar_matahari.md",
+      "title": "Cahaya Jahat Penghancur Garis Kontur",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.539645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_singgasana.md",
+      "title": "Takhta Tertukar Manga Melanda Negeri",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.540686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_sisa_makanan.md",
+      "title": "Petualangan Epik di Dasar Tempat Sampah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.541303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_sistem_gacha.md",
+      "title": "Gulungan Takdir Berbayar Per Halaman",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.541303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_sistem_operasi_komputer.md",
+      "title": "Hari Penghakiman Piksel Pemberontak",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.542305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_sistem_penanggalan.md",
+      "title": "Hari Ketika Kalender Menggambar Dirinya Sendiri",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.542305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_skuter.md",
+      "title": "Manual Mesin Roti Dua Roda",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.542305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_slow_cooking.md",
+      "title": "Semur Kesabaran Tingkat Dewa Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.543662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_sol_sepatu.md",
+      "title": "Sol Sepatu Penentu Takdir Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.543662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_sop_ayam.md",
+      "title": "Aroma Tinta dan Kaldunya Sungguh Mencurigakan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.544664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_sop_buntut.md",
+      "title": "Balada Kaldu dan Garis Tinta Klandestin",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.545144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_spesimen_yang_diawetkan.md",
+      "title": "Toples Acar dan Tinta Hitam Pekat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.545144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_spons_cuci_piring.md",
+      "title": "Pahlawan Berpori Dari Dapur",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.546146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Jepretan Logam di Departemen Arsip Kusam",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.546146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_stasiun_kereta_api.md",
+      "title": "Peron Terakhir Sebelum Kewarasan Berakhir",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.546146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_stiker_anak-anak.md",
+      "title": "Perebutan Pamungkas Decal Surealis",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.547508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_stiker_di_medsos.md",
+      "title": "Mata Berkilau di Balik Layar Piksel",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.547508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_suara_pengumuman.md",
+      "title": "Pengumuman Episode Final Perpustakaan Antah Berantah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.548510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_sumur_tua.md",
+      "title": "Legenda Manga Di Dasar Sumur Lembab",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.549017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_superfood.md",
+      "title": "Kubis Ungu Pembawa Keajaiban Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.549017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_surat_jalan_logistik.md",
+      "title": "Perkara Selembar Kertas dan Seribu Gambar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.550019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_sushi_sashimi.md",
+      "title": "Sketsa Terakhir Sang Maestro Nigiri",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.550019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_t-rex.md",
+      "title": "Tyrannosaurus Mengkritik Romansa Kapibara",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.550911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_taksi.md",
+      "title": "Arghometer Taksi Pemburu Manga",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.550911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_tali_jemuran.md",
+      "title": "Insiden Serat Optik dan Romansa Kertas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.551913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_tali_tambang.md",
+      "title": "Pergulatan Artistik Paling Mengikat",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.551913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_tali_untuk_loncat_tali.md",
+      "title": "Fenomena Lompatan Komikal Pinggir Kota",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.551913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_taman_bermain.md",
+      "title": "Kereta Hantu Beraroma Wasabi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.553296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_taman_kota.md",
+      "title": "Insiden Gulungan Kertas di Ruang Terbuka Hijau",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.553296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_taman_safari.md",
+      "title": "Anomali Fauna Nusantara",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.554298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_tanda_seru.md",
+      "title": "Insiden Tipografi Pencernaan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.554298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_taplak_meja.md",
+      "title": "Noda Naratif di Meja Makan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.554298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_telenan_(alas_memotong).md",
+      "title": "Misteri Alas Potong Samurai Brokoli",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.555789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_telepon_umum_jadul.md",
+      "title": "Sambungan Langsung ke Sumber Kebijaksanaan Kecap",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.555789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_teleskop.md",
+      "title": "Panduan Galaksi untuk Pembaca Jarak Jauh",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.568179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_tenaga_surya.md",
+      "title": "Panel Surya Pemakan Imajinasi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.569253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_tepung_terigu.md",
+      "title": "Roti Ajaib Perempatan Sunyi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.570283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_termometer.md",
+      "title": "Indikator Takdir Berbahan Merkuri",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.570283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_terowongan.md",
+      "title": "Panduan Melipat Realitas Melalui Jalur Bawah Tanah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.571264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_terumbu_karang.md",
+      "title": "Kisah Karang Bercerita di Rak Buku Lautan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.571264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_tikar_anyaman.md",
+      "title": "Gulungan Serat Pencetus Imajinasi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.572266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_timbangan_badan.md",
+      "title": "Timbangan Romansa Skala Richter Tujuh Setengah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.572266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_tirai_jendela.md",
+      "title": "Tirai Itu Menyimpan Rahasia Alam Semesta Atau Hanya Noda Kopi",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.573199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_tisu_toilet.md",
+      "title": "Gulungan Wahyu di Distrik Higashiyama",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.573199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_topi_timah.md",
+      "title": "Konspirasi Aluminium Foil Di Atas Kertas Gambar",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.574287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_tornado.md",
+      "title": "Badai Dua Dimensi di Kota Antah-Berantah",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.574287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_tupai.md",
+      "title": "Konvensi Manga Tupai Ketujuh Belas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.574287+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "komik_jepang_(manga)_tutup_botol.md",
+      "title": "Tragedi Plastik Bundar Di Sudut Apartemen",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.575613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga)_uang_mainan.md",
+      "title": "Perihal Kucing Ninja dan Krisis Moneter Mainan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.575613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_ubin_lantai.md",
+      "title": "Insiden Ubin Bergaris di Toko Buku Bekas",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.576615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_ulat_bulu.md",
+      "title": "Invasi Senyap Para Pengunyah Aksara",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.577051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_video_VHS.md",
+      "title": "Kaset Keramat dan Gambar Bergerak Aneh",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.577051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_visual_novel.md",
+      "title": "Fenomena Pilihan Ganda yang Meresahkan Jiwa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.578054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_voucher_belanja.md",
+      "title": "Kupon Kosmik Minimarket Lokal",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.578054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_wahana_rumah_hantu.md",
+      "title": "Teror Tinta Tak Bertuan di Distrik Hiburan",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.578054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_wajan_penggorengan.md",
+      "title": "Invasi Grafis Penggorengan Raksasa",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.579498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_waterpark.md",
+      "title": "Insiden Tinta Merah Muda Di Tirta Toon",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.579498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga)_writer_s_block.md",
+      "title": "Bongkahan Kreatif Sang Maestro Komik",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.580500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "komik_jepang_(manga)_zat_besi.md",
+      "title": "Fenomena Ferum Fiktif",
+      "path": "gemini/benda/210 Manga/komik_jepang_(manga)_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.580914+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 398,
+  "readingTimeMinutes": 2080,
+  "totalFileCount": 398,
+  "totalReadingTimeMinutes": 2080,
+  "lastUpdated": "2025-05-09T03:35:05.700454+00:00"
+}

@@ -1,0 +1,2952 @@
+{
+  "name": "417 Sistem Operasi Komputer",
+  "path": "gemini/benda/417 Sistem Operasi Komputer",
+  "files": [
+    {
+      "name": "sistem_operasi_komputer_CSS_di_html.md",
+      "title": "Hari Kekacauan Selektor Universal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.825049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_DLC_(Downloadable_Content).md",
+      "title": "Pembaruan Jiwa Digital Opsional",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.825624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_GPU_terbaru.md",
+      "title": "Revolusi Render Realitas Rendah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.825624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_Highlighter_warna-warni.md",
+      "title": "Prosedur Pendar Cahaya Desktop",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.826846+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_Mesin_Babbage.md",
+      "title": "Mesin Hitung Butuh Istirahat Rupanya",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.827214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_TV_hitam_putih.md",
+      "title": "Pembaruan Yang Menggemparkan Jagat Perkantoran",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.827214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_abakus_sempoa.md",
+      "title": "Manik Manik Menuju Malapetaka",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.827214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_acara_17_agustusan.md",
+      "title": "Pembaruan Tak Terduga di Gang Sempit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.828216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_acara_sains_populer_di_tv.md",
+      "title": "Keajaiban Jendela Biru Maut",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.828984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_acara_tv_jadul.md",
+      "title": "Hantu Dalam Mesin Ketik Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.828984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_adonan_semen.md",
+      "title": "Pembaruan Perangkat Keras yang Agak Basah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.829986+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_agenda_kerja.md",
+      "title": "Hari Produktif yang Agak Melenceng",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.829986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_air_kelapa.md",
+      "title": "Algoritma Pantai Selatan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.829986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_air_putih.md",
+      "title": "Manual Pengguna Air dan OS yang Agak Basah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.831287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_alat_kantor.md",
+      "title": "Mesin Kantor Melawan Logika",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.832148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_alat_medis.md",
+      "title": "Diagnosa Digital Atau Sekadar Defragmentasi Jiwa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.832148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_alat_olahraga.md",
+      "title": "Algoritma Keringat Dingin Barnaby",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.833216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_alat_pel.md",
+      "title": "Ketika Pel Bertemu Kernel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.833216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_alat_pembuka_kaleng.md",
+      "title": "Protokol Pembukaan Sarden Terbaru",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.833216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_alat_peraga.md",
+      "title": "Perangkat Keras Untuk Pikiran Lembek",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.834218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_alat_rumah_tangga.md",
+      "title": "Manual Pengoperasian Kembali ke Zaman Batu",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.834218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_alat_sekolah.md",
+      "title": "Kode Merah Jambu di Ruang Komputer",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.835550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_aliran_minimalis.md",
+      "title": "Elegi Layar Hitam Pekat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.835927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_amuba.md",
+      "title": "Kode Kehidupan Berlendir",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.835927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_angka_sial.md",
+      "title": "Kepanikan Piksel dan Angka Keramat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.836869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_antrian_panjang.md",
+      "title": "Hari Penjadwalan Ulang Manusia",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.836869+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_api_unggun.md",
+      "title": "Operasi Unggun Nirwana",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.837806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_apokalips_zombie.md",
+      "title": "Manual Pemeliharaan Kiamat Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.838331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_aromaterapi.md",
+      "title": "Kode Kembang Tujuh Rupa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.838331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_asap_tebal.md",
+      "title": "Kabut Piksel di Menara Aspirasi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.838331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_asinan_acar.md",
+      "title": "Komputasi Rasa Asam Manis Pedas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.839554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_atap_genteng.md",
+      "title": "Atap Berpikir Komputer Merasa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.839554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_baca_pidato.md",
+      "title": "Orasi Digital Sang Walikota Unggul",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.840775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_bahasa_buatan.md",
+      "title": "Manual Jiwa untuk Mesin Berpikiran Kacau",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.841157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bahasa_hewan.md",
+      "title": "Protokol Peliharaan Pemberontak",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.841757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bahasa_non-verbal.md",
+      "title": "Gerakan Jari di Atas Keyboard Kosong",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.842243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_baju_selam.md",
+      "title": "Kode Kedap Air dan Algoritma Amfibi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.842243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_baking_soda.md",
+      "title": "Manual Mikser Magnesium",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.842243+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_balai_kota.md",
+      "title": "Algoritma Jeruk di Mesin Kopi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.843557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_balapan_karung.md",
+      "title": "Manual Pembaruan Karung Goni",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.843557+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_balon_udara_mainan.md",
+      "title": "Debat Dingin di Ruang Server",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.844560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_bambu.md",
+      "title": "Logika Lentur Serumpun Bambu",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.844560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_banana_split.md",
+      "title": "Kode Etik Pencuci Mulut Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.845591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bandara.md",
+      "title": "Layar Biru di Gerbang Keberangkatan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.845591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_barang_KW_imitasi.md",
+      "title": "Tirai Jendela Palsu Menuju Petaka Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.846591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_baterai.md",
+      "title": "Dilema Daya Digital Distopia Dekat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.847069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_batu_karang.md",
+      "title": "Algoritma Karang Membutuhkan Pembaruan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.847069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_batu_permata.md",
+      "title": "Kristal Biru Kematian Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.848071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_batu_sungai.md",
+      "title": "Kode Sumber Di Dasar Sungai",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.848071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bayam.md",
+      "title": "Keajaiban Hijau di Layar Biru",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.848071+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_bengkel_servis_perbaikan.md",
+      "title": "Algoritma Butuh Piknik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.849510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_berburu.md",
+      "title": "Manual Perburuan Kernel Liar",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.850029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_beton.md",
+      "title": "Fondasi Pikiran yang Agak Lembek",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.850541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bilangan_tak_berhingga.md",
+      "title": "Mesin Yang Mencoba Melampaui Batas Kesabarannya",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.851183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bintang_laut.md",
+      "title": "Algoritma Laut Dalam Berbintang Lima",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.851707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_blender_dapur.md",
+      "title": "Dapur Cerdas Atau Sekadar Bingung",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.852208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bola_kristal.md",
+      "title": "Ramalan Rilis Perangkat Lunak Berikutnya",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.852208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_bonsai.md",
+      "title": "Debug Daun Maple Merah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.852208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bor_tanah.md",
+      "title": "Operasi Penggalian Piksel Giga",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.853553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_branding_produk.md",
+      "title": "Biru Bahagia Versi Beta",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.853553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_buah_apukat.md",
+      "title": "Algoritma Alpukat Anomali",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.854554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bubur_(konteks__makanan).md",
+      "title": "Kode Kesalahan Pagi Hari",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.855523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_buku_bergambar.md",
+      "title": "Operasi Sistem Kepik Merah Jambu",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.856128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_buku_mewarnai.md",
+      "title": "Operasi Krayon di Lanskap Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.856128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_buku_pelajaran_bahasa_inggris.md",
+      "title": "Insiden Buku Teks Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.857131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_buku_tahunan.md",
+      "title": "Kronik Kebocoran Memori Digital Alumni 98",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.857131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_buku_teka-teki_silang.md",
+      "title": "Mesin Pencari Jawaban Jiwa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.858014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_buku_tulis.md",
+      "title": "Agenda Hari Ini Kertas Lagi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.858014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_bunga_bangkai.md",
+      "title": "Aroma Algoritma Amorphophallus",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.859016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_bunga_matahari.md",
+      "title": "Algoritma Kembang Kuning Lembayung",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.859487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_bungkus_dari_daun_pisang.md",
+      "title": "Revolusi Hijau Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.859487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_burung_dodo.md",
+      "title": "Proyek Punah Perangkat Lunak",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.860490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_cacing_tanah.md",
+      "title": "Kode Sumber Kehidupan Tanah Basah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.860490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_cahaya_bulan.md",
+      "title": "Operasi Purnama Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.860490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_capybara.md",
+      "title": "Sang Rodensia dan Rutinitas Reboot yang Meresahkan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.861990+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_cat_air.md",
+      "title": "Algoritma Lembayung Basah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.864063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_caviar.md",
+      "title": "Telur Ikan dan Terminal Perintah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.864063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_cawan_mangkok.md",
+      "title": "Mangkok Logika Komputasi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.865174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_celengan.md",
+      "title": "Operasi Penyelamatan Babi Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.866185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_cengkeh.md",
+      "title": "Mencari Bug Aroma Rempah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.867198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_centaur.md",
+      "title": "Sebuah Centaur Membutuhkan Pembaruan Sistem",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.867198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_cerita_versi_revisionis.md",
+      "title": "Chip Biru Pemakan Waktu",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.868272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_cheat_game.md",
+      "title": "Tapir di Dalam Mesin",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.868272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_cosplay.md",
+      "title": "Instalasi Kostum Wajib Gagal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.869303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_cryptozoology.md",
+      "title": "Kasus Langka Kutu Loncat Kernel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.869303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_cumi-cumi.md",
+      "title": "Kode Kaotik Kraken",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.870317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_dadu.md",
+      "title": "Komputer Angka Ganjil",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.870317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_daerah_kutub.md",
+      "title": "Kode Beku Di Ujung Dunia",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.871338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Kode Kesalahan di Dapur Rasa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.871338+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_dasar_palung_mariana.md",
+      "title": "Kode Kraken Kumat Kembali",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.872425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_daun_kering.md",
+      "title": "Kode Rontok di Musim Gugur Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.872425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_debu.md",
+      "title": "Kronik Partikel Tak Diundang di Jendela Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.873341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_dendeng.md",
+      "title": "Algoritma Asin Manis",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.873341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_di_atas_meja_makan.md",
+      "title": "Santap Malam Dengan Pembaruan Sistem Tak Terduga",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.874271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_diet_keto.md",
+      "title": "Komputasi Ketogenik Kesayangan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.874271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_diet_paleo.md",
+      "title": "Algoritma Zaman Batu",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.874271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_dispenser.md",
+      "title": "Galat Tingkat Kernel di Mesin Minuman Kantor",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.875342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_dramatic_entrance.md",
+      "title": "Sistem Operasi Mengejutkan Dunia Persilatan Kode",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.875342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_dramatic_exit.md",
+      "title": "Selamat Tinggal Dunia Sirkuit!",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.876756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_dungeon_gelap.md",
+      "title": "Perangkat Keras Jiwa Petualang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.876756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_durian.md",
+      "title": "Kegagalan Sistem Operasional Beraroma Tajam",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.876756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Bebek Kuning di Sektor Akuntansi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.878103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_efek_placebo.md",
+      "title": "Mesin Ketik Mengerti Perasaanmu",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.878103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_ekspresi_wajah.md",
+      "title": "Wajah Error Empat Ratus Empat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.879105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_emoji_dan_atau_emoticon.md",
+      "title": "Ikon Kecil Pembuat Kekacauan Besar",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.879105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_ending_alternatif.md",
+      "title": "Algoritma Penyeduh Teh yang Sesat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.880155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_es_campur.md",
+      "title": "Eksekusi Dingin Sebongkah Data",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.880762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_flash_disk.md",
+      "title": "Prosedur Standar Interkoneksi Memori Eksternal yang Rumit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.880762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_food_court.md",
+      "title": "Reboot Rasa Lapar",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.881764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_foto_orang_penting_di_dinding.md",
+      "title": "Operasi Sistem Yang Merasa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.882122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_fotokopi.md",
+      "title": "Mesin Salin Jiwa yang Rewel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.882122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_game_RPG.md",
+      "title": "Petualangan Epik Membuka Dokumen",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.883124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_game_bajakan.md",
+      "title": "Insiden Kernel Kentang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.883124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_game_open_world.md",
+      "title": "Operasi Dunia Terbuka yang Agak Kacau",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.883124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_ganggang.md",
+      "title": "Operasi Organik Omega",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.884524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_gantungan_baju.md",
+      "title": "Kode Sumber Beraroma Kamper",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.884955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_gaya_dramatis.md",
+      "title": "Epik Biru Layar Kematian",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.884955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_gayung_air.md",
+      "title": "Mandi Wajib Berkas Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.885957+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_gergaji.md",
+      "title": "Perangkat Keras Dengan Gaya Tebas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.886358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_gorong-gorong_kota.md",
+      "title": "Bug di Saluran Pembuangan Data",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.887092+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_grafika_komputer.md",
+      "title": "Piksel Leluhur Berjoget Neon",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.887501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_gramafon.md",
+      "title": "Melodi Kesalahan Sistemik Pada Piringan Hitam",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.887501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_green_energy.md",
+      "title": "Algoritma Ngambek dan Fotosintesis Berkafein",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.888527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_gula_pasir.md",
+      "title": "Komputasi Kristal Manis Barnaby",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.888527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_gulai_kambing.md",
+      "title": "Algoritma Aroma Asam Urat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.888527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_gurita.md",
+      "title": "Algoritma Delapan Lengan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.889959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_halloween.md",
+      "title": "Komputasi Arwah Labu Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.890452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_handuk_mandi.md",
+      "title": "Kegagalan Instalasi Berbahan Katun",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.890452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_happily_ever_after.md",
+      "title": "Algoritma Kebahagiaan Kekal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.891422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_hiasan_dinding.md",
+      "title": "Komputer Itu Ternyata Punya Selera Seni",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.891422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_higienitas.md",
+      "title": "Klik Kanan Untuk Cuci Tangan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.892464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_hitungan_1+1=2.md",
+      "title": "Mesin Hitung Yang Berpikir Terlalu Luas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.892464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_hompimpa.md",
+      "title": "Komputasi Kertas Batu Gunting Versi Lokal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.893469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_idle_game.md",
+      "title": "Mesin Penjepit Kertas Yang Mengerti Dirinya Sendiri",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.893469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_ikan_bandeng.md",
+      "title": "Operasi Sistem Pencernaan Ikan Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.894472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_ikan_sidat.md",
+      "title": "Komputasi Akuatik Ternyata Rumit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.894950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_ilalang_(alang-alang).md",
+      "title": "Rumput Liar Penyebab Layar Biru",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.894950+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_operasi_komputer_info_genetik_DNA.md",
+      "title": "Algoritma Aroma Pinus",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.895988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_interpretive_dance.md",
+      "title": "Menari di Atas Papan Ketik Rusak",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.895988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Slot Penuh Pikiran Menggantung",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.896952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_jadwal_mendadak.md",
+      "title": "Manifesto Digital Sang Mesin Zen",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.897467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_jagung.md",
+      "title": "Algoritma Agrikultur Aneh",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.897467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jahe.md",
+      "title": "Komputasi Rimpang Bikin Gamang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.898476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jajanan_pasar.md",
+      "title": "Terminal Rasa Gula Jawa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.898897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jaket_hujan.md",
+      "title": "Konspirasi Cuaca dalam Kode",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.899679+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_operasi_komputer_jam_saku.md",
+      "title": "Ketukan Jarum Jam di Dunia Kode",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.900382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jamu_tradisional.md",
+      "title": "Ramuan Pembersih Registri Kuno",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.901119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jamur.md",
+      "title": "Manual Perbaikan Komputer Jamuran",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.901119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jaring_laba-laba.md",
+      "title": "Pembaruan Jaring Lunak Pak Broto",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.901119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jaring_nelayan.md",
+      "title": "Perangkat Lunak Penangkap Ikan Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.902480+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_jebakan_perangkap.md",
+      "title": "Mesin Itu Mengincarku Sungguh",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.902480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jembatan_gantung.md",
+      "title": "Protokol Penyeberangan Tak Stabil",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.903535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_jepit_rambut.md",
+      "title": "Manual Pemecahan Masalah Kehidupan Edisi Beta",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.903535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jimat_keberuntungan.md",
+      "title": "Debu Suci di Slot RAM",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.904538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_jump_scare.md",
+      "title": "Algoritma Kejutan di Lorong Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.904538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kaca_pembesar.md",
+      "title": "Algoritma Pembesaran Jiwa yang Keliru",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.904538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kafein.md",
+      "title": "Algoritma Ampas Kopi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.905538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kain_lap.md",
+      "title": "Operasi Pembersihan Tingkat Sistem",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.905538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kain_sutra.md",
+      "title": "Kode Benang Kusut Piksel Sutra",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.906924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kaktus.md",
+      "title": "Algoritma Duri Penghancur Kode",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.906924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kaldu.md",
+      "title": "Program Sup Dengan Sedikit Kesalahan Memori",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.906924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kalender_meja.md",
+      "title": "Anomali Algoritma dan Agenda Tersembunyi Almanak",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.908364+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_operasi_komputer_kalkun.md",
+      "title": "Operasi Unggas Tingkat Lanjut",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.908364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kamera_film.md",
+      "title": "Algoritma Analog Penangkal Piksel Paranoid",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.908364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kamera_pinhole.md",
+      "title": "Lubang Kecil Menuju Kekacauan Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.909808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kamera_polaroid.md",
+      "title": "Mesin Tua Mencari Jati Diri",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.909808+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kaos_sablon.md",
+      "title": "Utas Piksel Di Benang Katun",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.910810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kapak_batu.md",
+      "title": "Perangkat Keras Purba Perangkat Lunak Merana",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.910810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kapsul_obat.md",
+      "title": "Pil Biru Layar Kematian",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.911973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kapur.md",
+      "title": "Kronik Debu Digital Departemen Absurd",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.911973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kapur_barus_(camphor).md",
+      "title": "Operasi Kamper Krisis Teks Romawi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.912935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_karaoke.md",
+      "title": "Melodi Digital Menggema di Kafe Tenang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.912935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_karat_logam.md",
+      "title": "Operasi Oksidasi Optimal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.913937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_karet_gelang.md",
+      "title": "Kode Karet Kehidupan Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.913937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kari_ayam.md",
+      "title": "Algoritma Aroma Ayam Mengguncang Kota",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.913937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kartu_kredit.md",
+      "title": "Algoritma Ambisius Akuntan Amatir",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.914937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kartu_remi.md",
+      "title": "Algoritma Dek Kerajaan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.914937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_karung_goni.md",
+      "title": "Algoritma Anyaman Benang Kusut",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.916341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kastil_kuno.md",
+      "title": "Menara Prosesor Tua Renta",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.916341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kata-kata_motivasi.md",
+      "title": "Zenith Optimisme Paksa Empat Titik Nol",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.917272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kayu_bakar.md",
+      "title": "Logaritma Bara Api",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.917807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_keamanan_siber.md",
+      "title": "Algoritma Pencari Jodoh Kaus Kaki",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.918355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kecap_manis.md",
+      "title": "Sebuah Kegagalan Sistem Operasi yang Legit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.918355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kecepatan_download.md",
+      "title": "Keong Digital di Jalur Lambat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.919357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kedelai.md",
+      "title": "Manifesto Mesin Tempe",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.919357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kelinci.md",
+      "title": "Seekor Binatang Pengerat Menguasai Bit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.919357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kembang_api.md",
+      "title": "Kode Merah Jambu di Langit Malam",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.920356+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kemenyan.md",
+      "title": "Komputasi Aromatik yang Menggelitik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.920356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kenaikan_gaji.md",
+      "title": "Memoar Mesin Pembuat Keputusan Teh",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.921712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kepadatan_penduduk.md",
+      "title": "Kota Dimana Jendela Tak Pernah Dibuka",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.921712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kepunahan_dinosaurus.md",
+      "title": "Pembaruan Kiamat Versi Cretaceous",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.922810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_keramik_antik.md",
+      "title": "Algoritma Glasir Naga Berbisik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.922810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_keran_air.md",
+      "title": "Kran Mengalir Piksel Berair",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.923815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kerang_mutiara.md",
+      "title": "Algoritma Amis Kerang Cemerlang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.923815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kerja_part_time.md",
+      "title": "Komputer Juga Butuh Curhat Rupanya",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.924834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kertas_kado.md",
+      "title": "Manual Pengguna yang Terbungkus Rapi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.924834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_kertas_karbon.md",
+      "title": "Operasi Sistemik Karbonasi Keabadian",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.925882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kincir_angin.md",
+      "title": "Ketika Kincir Menginstal Ulang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.926999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kloning_makhluk.md",
+      "title": "Operasi Jangkrik Digital dan Dilema Duplikasi Hewan Pengerat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.926999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_klub_debat.md",
+      "title": "Mesin Logika Penghancur Akal Sehat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.927918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kolam_hias.md",
+      "title": "Reboot Sirkulasi Sirip",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.927918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kolam_renang.md",
+      "title": "Algoritma Air Kaporit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.928921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kolong_tempat_tidur.md",
+      "title": "Entropi Ranjang dan Kernel yang Ngambek",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.928921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_komik_jepang_(manga).md",
+      "title": "Kode Merah Di Divisi Pembukuan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.928921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kompor.md",
+      "title": "Kompor Cerdas Yang Terlalu Cerdas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.930644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_koper.md",
+      "title": "Tas Cerdas Yang Cerewet Sekali",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.931061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kota_obat.md",
+      "title": "Pil Piksel Panik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.931593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kota_pintar_(smart_city).md",
+      "title": "Operasi Pembaruan Kota Yang Agak Serampangan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.931593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kotak_pensil.md",
+      "title": "Error Fatal Pada Kompartemen Grafit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.932549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kristal_salju.md",
+      "title": "Insiden Pembaruan Kristal Cair",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.932549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kubus_rubik.md",
+      "title": "Kegagalan Konfigurasi Polikromatik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.933551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kuda_nil.md",
+      "title": "Saga Sungai Silikon Sang Satwa Sungai",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.933551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kue_macaron.md",
+      "title": "Kudapan Kode Kuantum",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.934648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kue_mochi.md",
+      "title": "Kudapan Kenyal Penghantar Kegalauan Kernel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.934648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_kunci_inggris.md",
+      "title": "Manual Perawatan Sistem Operasi Berbasis Pukulan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.935553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kupon_diskon.md",
+      "title": "Kegelisahan Biner Pak Broto",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.935553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_kupu-kupu.md",
+      "title": "Kegaduhan Sayap Digital di Meja Nomor Tujuh",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.936524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_label_harga.md",
+      "title": "Fenestra dan Firasat Fulus",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.936524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_labirin.md",
+      "title": "Menavigasi Direktori Tanpa Peta Bintang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.937568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_lada_hitam.md",
+      "title": "Insiden Lada Hitam di Bilik Kerja 4B",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.937568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_lagu_anak-anak.md",
+      "title": "Kiamat Kecil di Dunia Kode Pelangi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.938652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_lagu_jadul.md",
+      "title": "Kode Kesalahan Nada Sumbang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.938652+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_lagu_pengantar_tidur.md",
+      "title": "Melodi Mesin Ngantuk",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.939655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_lampion.md",
+      "title": "Operasi Penerangan Budi Daya",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.939655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_lampu_petromax.md",
+      "title": "Instalasi Infernal Iluminasi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.940748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_lampu_sorot.md",
+      "title": "Sinar Pemberi Makna Yang Agak Rewel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.940748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_latihan_kebugaran.md",
+      "title": "Algoritma Aerobik dan Kernel Keringat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.941924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_layang-layang.md",
+      "title": "Angin Ribut dalam Secangkir Kode",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.942648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_layout_dark_mode.md",
+      "title": "Kegelapan Abadi di Meja Nomor Tujuh",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.942648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_lemak_nabati.md",
+      "title": "Kegagalan Sistem Operasi Berbasis Mentega",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.943846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_lemari_laci.md",
+      "title": "Instalasi Kacau di Kabinet Kertas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.944540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_lilin_ulang_tahun.md",
+      "title": "Balada Byte dan Batang Lilin",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.944540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_loket.md",
+      "title": "Operasi Pelicin Birokrasi Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.945912+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_lumpur.md",
+      "title": "Komputasi Kubangan Kolosal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.945912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_mahkota.md",
+      "title": "Monarki Moderen Membutuhkan Mahkota",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.946924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_mahluk_mitologi.md",
+      "title": "Manual Operasi Makhluk Gaib",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.946924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_main_hujan.md",
+      "title": "Laptop Basah Membawa Berkah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.946924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_majalah_fesyen.md",
+      "title": "Kode Berjalan Di Atas Catwalk",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.947948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_makanan_impor.md",
+      "title": "Kompatibilitas Keju dan Kernel Panik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.947948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_makanan_manis.md",
+      "title": "Algoritma Apel Nenek Antimacet",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.948982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_makanan_mentah.md",
+      "title": "Komputasi Kunyah Mentah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.948982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_manisan.md",
+      "title": "Kiamat Gula di Desktop Anda",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.950010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_map_folder.md",
+      "title": "Hirarki Digital Huru Hara",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.950010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_marmer.md",
+      "title": "Pembaruan Sistem Batu Berpikir",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.951038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_masker_wajah.md",
+      "title": "Kegagalan Sistem Operasi Akibat Serat Nabati",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.951038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_maskot_hewan.md",
+      "title": "Marsupial di Mesin Tik Modern",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.952095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_mata_kucing.md",
+      "title": "Komputerku Mengeong Diam Diam",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.952095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_medali.md",
+      "title": "Jejak Logam di Layar Biru",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.953128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_meja_bundar_ksatria.md",
+      "title": "Kode Etik Meja Fiber Optik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.953128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_meme_lucu.md",
+      "title": "Algoritma Anak Kucing Bingung",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.954156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_menanam_padi.md",
+      "title": "Algoritma Lumpur dan Misteri Padi Miring",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.954156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_mengukus_(steaming).md",
+      "title": "Prosedur Penguapan Prosesor Pagi Hari",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.955183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_mercusuar.md",
+      "title": "Cahaya Abadi Membutuhkan Pembaruan Perangkat Lunak",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.955183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_meriam.md",
+      "title": "Prosedur Tetap Pemusnahan Piksel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.956210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_mesin_diesel.md",
+      "title": "Mesin Tua Berpikir Terlalu Keras",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.956210+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_mesin_uap.md",
+      "title": "Mesin Ketik Uap Digital Terakhir",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.956210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_meteor_jatuh.md",
+      "title": "Pangolin Melindungi Bumi Dari Batu Angkasa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.957244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_metode_modern_pesugihan_instan.md",
+      "title": "Algoritma Kekayaan Gaib Terapan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.957244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_mikrotransaksi.md",
+      "title": "Klik Demi Klik Menuju Kehancuran Finansial Pribadi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.958359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_minotaur.md",
+      "title": "Kegagalan Sistemik Beraroma Jerami",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.959387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_monopoli.md",
+      "title": "Sebuah Saga Jendela dan Pintu Pinggir Jalan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.959387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_monumen.md",
+      "title": "Batu Abadi Butuh Pembaruan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.960415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_museum.md",
+      "title": "Museum Error Tak Terduga",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.960415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Manual Perbaikan Naga Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.961448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_nail_art.md",
+      "title": "Kuku Berkilau Mengacaukan Kernel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.961448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_nama_produk.md",
+      "title": "Era Baru Komputasi Cangkang Kura-Kura",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.962466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_neanderthal.md",
+      "title": "Instruksi Gua Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.962466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_night_market.md",
+      "title": "Kernel Panik di Lapak Malam",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.963488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_nitrogen_cair.md",
+      "title": "Panduan Perbaikan Kutub Utara Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.963488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_nonton_maraton_(binge_watching).md",
+      "title": "Algoritma Asmara Antarmuka",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.963488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_oksigen.md",
+      "title": "Efisiensi Oksidatif Tingkat Korporat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.964515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_oli_mesin.md",
+      "title": "Kegagalan Sistemik Cairan Kental",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.964515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_oven_(utk_makanan).md",
+      "title": "Protokol Pemanasan Ulang Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.965548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_pabrik.md",
+      "title": "Kode Biru di Gudang Saus Kacang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.965548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pameran_budaya.md",
+      "title": "Piksel Pusaka Dan Formulir Fana",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.966595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_panci_presto.md",
+      "title": "Algoritma Memasak Yang Terlalu Bersejarah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.966595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pandangan_alternatif.md",
+      "title": "Algoritma Apresiasi Spontan Bukan Milik Anda",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.967623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_panel_kontrol.md",
+      "title": "Manifesto Pengaturan Penunjuk",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.967623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_papan_tulis.md",
+      "title": "Insiden Monokromatik Lantai Tujuh",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.968649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_paradoks.md",
+      "title": "Mesin Pikir Yang Keselek Logika",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.968649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_partikel_subatomik.md",
+      "title": "Algoritma Aroma Kopi Pagi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.969682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pasar_malam.md",
+      "title": "Protokol Jagung Bakar dan Kesalahan Sistem Lainnya",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.969682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_pasir_hisap.md",
+      "title": "Algoritma Lumpur Hisap",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.970708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_patung_manusia_salju.md",
+      "title": "Operasi Dingin di Pekarangan Belakang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.970708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Ketik Dengan Ambisi Finansial Berlebih",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.971735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_payung.md",
+      "title": "Insiden Payung Bebek Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.972747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pejabat_penting.md",
+      "title": "Prosedur Pemulihan Klik Kanan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.972747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pelapisan_krom.md",
+      "title": "Debat Kusir Lapisan Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.974118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pelet_makanan_ternak.md",
+      "title": "Manifesto Mesin Pakan Otomatis",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.974118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pembajakan_(konteks_pertanian).md",
+      "title": "Agrikultur Kernel Panik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.975815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_pemotong_kuku.md",
+      "title": "Opera Sistem Kuku Menggigit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.975815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_penanda_buku.md",
+      "title": "Operasi Penanda Kekacauan Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.976770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_penghapus_karet.md",
+      "title": "Prosedur Penghapusan File Nomor Tujuh Belas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.976770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_penghapus_papan_tulis.md",
+      "title": "Kegelisahan Algoritma Papan Tulis",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.977791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_penimbunan_(hoarding_disorder).md",
+      "title": "Balada Pemulung Bit dan Byte",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.977791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_penjilidan.md",
+      "title": "Dekret Penjilidan Perangkat Lunak Wajib Lapor",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.978819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_penumbuh_rambut.md",
+      "title": "Kode Sumber Ketombe Kosmik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.978819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_penyeberangan_jalan.md",
+      "title": "Protokol Perlintasan Pejalan Kaki",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.979846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pepaya.md",
+      "title": "Kode Matang di Pohon Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.979846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_percetakan.md",
+      "title": "Memo Tentang Umbi-umbian",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.980873+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_pergerakan_saham.md",
+      "title": "Fluktuasi Piksel dan Kepanikan Portofolio",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.980873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_permainan_bekel.md",
+      "title": "Komputasi Sinkopasi Bola Logam",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.981923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_permainan_tebak_kata.md",
+      "title": "Mesin Teka Teki Kata Kunci",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.981923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_perpustakaan.md",
+      "title": "Manual Pengoperasian Rak Gelisah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.982936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_persediaan.md",
+      "title": "Logika Cair Gudang Sentosa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.982936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_piala_kemenangan.md",
+      "title": "Kemenangan Tak Terduga Sistem Operasi Cap Siput",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.983962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kromatik Kacau Balau Permanen",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:43.983962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pintu_keluar.md",
+      "title": "Prosedur Pelepasan Standar",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.983962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pipa_pvc.md",
+      "title": "Instalasi Ulang Berujung Banjir Lokal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.984989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pipa_rokok.md",
+      "title": "Kegagalan Sistematis Aroma Tembakau",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.986023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_piramid.md",
+      "title": "Piramida Paling Ngehang Sedunia",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.986023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_plat_nomer_kendaraan.md",
+      "title": "Kode Sumber Roda Empat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.987049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_plot_twist.md",
+      "title": "Mesin Pengatur Kehidupan Kantor",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.987049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pojok_terpencil_kota.md",
+      "title": "Kode Kesalahan di Ujung Aspal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.988075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_pompa_vakum.md",
+      "title": "Komputer Yang Tersedot Logikanya",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.988075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_powerbank.md",
+      "title": "Sistem Operasi Sensitif dan Baterai Cadangannya",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.989174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_prasasti.md",
+      "title": "Manual Pemulihan Data Lempung Generasi Z",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.989174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_printer_dot_matrix.md",
+      "title": "Ode Untuk Sebuah Ketukan Yang Hilang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.990956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_proposal_bisnis.md",
+      "title": "Proyek Alpaka Menari",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.990956+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_prosotan.md",
+      "title": "Kompilasi Kode Luncur Terakhir",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.992483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_proyektor_presentasi.md",
+      "title": "Presentasi yang Menggugat Realitas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.992483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pulau_terpencil.md",
+      "title": "Manual Pengguna Pulau Tak Berdokumen",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.993196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_pusat_oleh-oleh_khas.md",
+      "title": "Kegagalan Fatal Pada Mesin Getuk",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.993196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_rak_buku.md",
+      "title": "Algoritma Penyusun Rak yang Kelewat Cerdas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.994851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_ramalan_bintang.md",
+      "title": "Takdir Terprogram Ulang Kemarin Sore",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.995608+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sistem_operasi_komputer_rapat_rutin.md",
+      "title": "Agenda Pembaruan Piksel yang Mendesak",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.996126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_roda_keberuntungan.md",
+      "title": "Pembaruan Takdir Digital Sektor Tujuh",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.996126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_roller_coaster.md",
+      "title": "Instalasi Adrenalin Tanpa Henti",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.997200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_rolling_pin_kayu.md",
+      "title": "Kayu Penggulung Memformat Semesta",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.997200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_ruang_istirahat.md",
+      "title": "Komputasi Kopi Pagi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.998103+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_rumah_kaca.md",
+      "title": "Kesalahan Fatal di Taman Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.998103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_sabuk_pengaman.md",
+      "title": "Cangkang Keselamatan Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.999105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_saham.md",
+      "title": "Kode Kupu-kupu Mengguncang Bursa",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:43.999105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_salon_kecantikan.md",
+      "title": "Reboot Gaya Pribadi Anda",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.000016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_saluran_got.md",
+      "title": "Balada Biner di Bawah Bata Merah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.000016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_santan_kelapa.md",
+      "title": "Jendela Rasa Gurih",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.000016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_saos_tomat.md",
+      "title": "Antarmuka Merah Menggoda",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.001204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_saripati.md",
+      "title": "Algoritma Pencari Jiwa yang Hilang Arah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.001204+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_scrabble.md",
+      "title": "Operasi Pemusnahan Vokal yang Gagal Total",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.002207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_script_otomatis.md",
+      "title": "Algoritma Pembuat Kekacauan Terstruktur",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.002207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_seafood.md",
+      "title": "Keributan Binari di Dapur Bahari",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.003524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Debakl Digital Departemen Duka",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.004380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_sebatang_bambu.md",
+      "title": "Manual Perawatan Bambu Untuk Komputer Kuantum",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.004380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_seledri.md",
+      "title": "Pembaruan Renyah Tanpa Konfirmasi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.005444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_semir_sepatu.md",
+      "title": "Kilauan Digital Memang Tak Bisa Diperdebatkan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.005444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_semprotan_serangga.md",
+      "title": "Invasi Mikroskopis di Meja Kerja Anda",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.007044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Algoritma Rasa Cemas Pagi Hari",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.007044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_serat_optik.md",
+      "title": "Algoritma Aroma Teh dan Foton Gelisah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.007982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_serbet_meja.md",
+      "title": "Lipatan Maut Pembawa Petaka Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.008531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_serbuk_gergaji.md",
+      "title": "Komputer Batuk Debu Kayu",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.008531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_seruling.md",
+      "title": "Melodi Pembaruan Paksa yang Menyebalkan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.009502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_servis_online_berbayar.md",
+      "title": "Komputerku Menagih Sewa Emosi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.009502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_shower_gel.md",
+      "title": "Algoritma Aroma Pagi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.010519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pembaruan Sistem Operasi Ternyata Membutuhkan Jiwa Petualang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.010519+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sistem_operasi_komputer_sinar_matahari.md",
+      "title": "Komputasi Fotosintesis Perkantoran",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.011452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_singgasana.md",
+      "title": "Tahta Error Empat Kosong Empat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.011998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_sistem_gacha.md",
+      "title": "Nebula Dan Nasib Angka Acak Anda",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.011998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_sistem_penanggalan.md",
+      "title": "Hari Hari Aneh Di Kota Gerimis",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.013000+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_skuter.md",
+      "title": "Logika Berkendara Roda Dua",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.013437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_slow_cooking.md",
+      "title": "Kernel Daging Sapi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.013437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_sol_sepatu.md",
+      "title": "Algoritma Langkah Kiri",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.014439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_sop_buntut.md",
+      "title": "Algoritma Aroma Daging Sapi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.014439+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_spesimen_yang_diawetkan.md",
+      "title": "Ketika Spesimen Mengendalikan Perangkat Lunak Anda",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.014439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Energi Kursor yang Memudar",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.015938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Pembaruan Sistem Operasi Picu Krisis Alat Tulis Kantor",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.015938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_stasiun_kereta_api.md",
+      "title": "Ketika Piksel Mengguncang Rel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.016921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_stempel.md",
+      "title": "Algoritma Stempel Hari Kiamat",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.016921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_stiker_anak-anak.md",
+      "title": "Komputer Yang Terlalu Paham Perasaan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.016921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_stiker_di_medsos.md",
+      "title": "Ketika Mesin Membaca Suasana Hatimu",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.018421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_stop_kontak_listrik.md",
+      "title": "Kegagalan Sistemik Bertegangan Tinggi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.018421+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_suara_pengumuman.md",
+      "title": "Komputer yang Terlalu Sadar Diri",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.018421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_sumur_tua.md",
+      "title": "Gegara Lubang Basah Berpikir Keras",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.019865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_superfood.md",
+      "title": "Diet Digital Definitif",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.019865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_sushi_sashimi.md",
+      "title": "Kode Sumber Rasa Laut",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.021077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_taksi.md",
+      "title": "Instalasi Ulang Nasib di Jalan Tol",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.021077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tali_jemuran.md",
+      "title": "Interupsi Benang Kusut Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.022734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tali_rafia.md",
+      "title": "Manual Pengikatan Prosesor Utama",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.022734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tali_tambang.md",
+      "title": "Operasi Simpul Lunak",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.023639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Logika Komputasi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.023639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_taman_bermain.md",
+      "title": "Sebuah Patch Untuk Perosotan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.024894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_taman_kota.md",
+      "title": "Reboot Rumput Kota",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.025402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tanda_seru.md",
+      "title": "Teka-teki Tanda Seru Tanpa Akhir",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.025402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tanda_tanya.md",
+      "title": "Algoritma Kebingungan Universal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.026356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_tanduk_rusa.md",
+      "title": "Kegagalan Fatal Berujung Tanduk",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.026356+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_tanggal_merah_di_kalender.md",
+      "title": "Mandor Pembaruan dan Misteri Selasa Kliwon",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.027358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_taplak_meja.md",
+      "title": "Manual Pengguna Taplak Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.027829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_teko_minuman.md",
+      "title": "Balada Teko Listrik dan Algoritma Frustrasi",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.027829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_telenan_(alas_memotong).md",
+      "title": "Manual Pengoperasian Alas Potong Cerdas",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.028831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_telepon_umum_jadul.md",
+      "title": "Kegagalan Sistemik Di Ruang Publik Yang Sempit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.028831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_teleskop.md",
+      "title": "Pencarian Pixel Hilang di Nebula Kacamata",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.028831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_tenaga_surya.md",
+      "title": "Matahari Mengoperasikan Mesin Ketikku",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.030304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tepung_tapioka.md",
+      "title": "Debu Ajaib di Bilik Mesin",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.030304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_tepung_terigu.md",
+      "title": "Kegagalan Sistem Di Adonan Kehidupan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.031305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_termometer.md",
+      "title": "Perang Dingin Di Ruang Kerja Ber-AC",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.031735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_termos.md",
+      "title": "Anomali Teh Melati",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.031735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_terowongan.md",
+      "title": "Proyek Perangkat Lunak Bawah Tanah",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.032929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_terumbu_karang.md",
+      "title": "Operasi Karang Biru Laut Dalam",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.032929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tikar_anyaman.md",
+      "title": "Misteri Piksel di Atas Pandan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.033931+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_tiket_konser.md",
+      "title": "Klik Kanan Menuju Euforia",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.033931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_timbangan_badan.md",
+      "title": "Angka Angka Pemberontak Skala Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.033931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tirai_jendela.md",
+      "title": "Kegaduhan Gorden Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.035609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tisu_toilet.md",
+      "title": "Kode Gulungan Kebersihan Universal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.035609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_topi_fedora.md",
+      "title": "Mangkuk Sup Berisi Kode Kesalahan",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.036611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_topi_timah.md",
+      "title": "Manifesto Logam Kepala Dingin",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.036611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_tornado.md",
+      "title": "Komputasi Awan Berputar Kencang",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.038213+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "sistem_operasi_komputer_travel_murah.md",
+      "title": "Tiket Liburan Anda Mengalami Kesalahan Fatal",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.038213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_tupai.md",
+      "title": "Algoritma Kacang dan Kekacauan Kernel",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.038213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_tutup_botol.md",
+      "title": "Kode Keras Kepala Berwarna Biru",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.039829+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_uang_mainan.md",
+      "title": "Komputasi Kertas Warna",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.039829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_ubin_lantai.md",
+      "title": "Keramik Kantor Mengatur Langkah Anda",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.040831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_ukuran_spasi.md",
+      "title": "Operasi Spasi Ganda yang Merana",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.040831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_ulat_bulu.md",
+      "title": "Ketika Ulat Menggantikan Pembaruan Sistem",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.041759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_video_VHS.md",
+      "title": "Kegagalan Sistem Operasional Pita Magnetik",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.041759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_visual_novel.md",
+      "title": "Kode Asmara di Layar Kaca",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.042744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_voucher_belanja.md",
+      "title": "Kegagalan Fatal Kupon Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.042744+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sistem_operasi_komputer_wahana_rumah_hantu.md",
+      "title": "Hantu Dalam Mesin Versi Beta",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.043832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_wajan_penggorengan.md",
+      "title": "Manual Memasak Digital",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.043832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_waterpark.md",
+      "title": "Ketika Splash Beradu Dengan Syntax",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.044835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sistem_operasi_komputer_writer_s_block.md",
+      "title": "Algoritma Buntu Pikiran Santoso",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.044835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sistem_operasi_komputer_zat_besi.md",
+      "title": "Besi Berkarat di Jantung Sirkuit",
+      "path": "gemini/benda/417 Sistem Operasi Komputer/sistem_operasi_komputer_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.045678+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 420,
+  "readingTimeMinutes": 2078,
+  "totalFileCount": 420,
+  "totalReadingTimeMinutes": 2078,
+  "lastUpdated": "2025-05-09T03:38:53.143389+00:00"
+}

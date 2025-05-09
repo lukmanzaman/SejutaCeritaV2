@@ -1,0 +1,2931 @@
+{
+  "name": "049 Kelinci",
+  "path": "gemini/benda/049 Kelinci",
+  "files": [
+    {
+      "name": "kelinci_CSS_di_html.md",
+      "title": "Bulu Putih Bersih dan Kode Rapi",
+      "path": "gemini/benda/049 Kelinci/kelinci_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.375790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_DLC_(Downloadable_Content).md",
+      "title": "Panduan Kelinci Mengunduh Konten Kehidupan",
+      "path": "gemini/benda/049 Kelinci/kelinci_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.375790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_GPU_terbaru.md",
+      "title": "Performa Lompatan Kuadratik",
+      "path": "gemini/benda/049 Kelinci/kelinci_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.376874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_Highlighter_warna-warni.md",
+      "title": "Kelinci Pengkode Semesta",
+      "path": "gemini/benda/049 Kelinci/kelinci_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.376874+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_Mesin_Babbage.md",
+      "title": "Kelinci Melompat Mesin Berderak",
+      "path": "gemini/benda/049 Kelinci/kelinci_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.376874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_TV_hitam_putih.md",
+      "title": "Manual Monokrom untuk Mamalia Menggemaskan",
+      "path": "gemini/benda/049 Kelinci/kelinci_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.377959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_abakus_sempoa.md",
+      "title": "Perhitungan Ganjil Si Kuping Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.377959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_abominable_snowman.md",
+      "title": "Kegemparan Bulu di Resor Puncak Beku",
+      "path": "gemini/benda/049 Kelinci/kelinci_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.379267+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_acara_17_agustusan.md",
+      "title": "Konspirasi Wortel di Hari Merdeka",
+      "path": "gemini/benda/049 Kelinci/kelinci_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.379672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_acara_tv_jadul.md",
+      "title": "Saga Saluran Siaran Yang Hampir Terlupakan",
+      "path": "gemini/benda/049 Kelinci/kelinci_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.379672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_agenda_kerja.md",
+      "title": "Jadwal Sang Jenderal Berkaki Empat",
+      "path": "gemini/benda/049 Kelinci/kelinci_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.380674+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_air_putih.md",
+      "title": "Lompatan Logika Berbulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.381003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_alat_dapur.md",
+      "title": "Seekor Herbivora Menginvasi Departemen Dapur",
+      "path": "gemini/benda/049 Kelinci/kelinci_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.381003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_alat_kantor.md",
+      "title": "Persekongkolan Alat Tulis Kantor Melawan Fauna Rumahan",
+      "path": "gemini/benda/049 Kelinci/kelinci_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.381003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_alat_medis.md",
+      "title": "Operasi Kaki Empat Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.382005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_alat_olahraga.md",
+      "title": "Lompatan Kuantum Seekor Lepus",
+      "path": "gemini/benda/049 Kelinci/kelinci_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.382005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_alat_pembuka_botol.md",
+      "title": "Operasi Pengembalian Alat Logam Krusial",
+      "path": "gemini/benda/049 Kelinci/kelinci_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.383230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_alat_peraga.md",
+      "title": "Prosedur Operasional Standar Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.383230+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_alat_rumah_tangga.md",
+      "title": "Kepincut Logam Dingin di Lorong Tiga",
+      "path": "gemini/benda/049 Kelinci/kelinci_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.384267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_alat_sekolah.md",
+      "title": "Operasi Kertas Lipat Melawan Tirani Serutan",
+      "path": "gemini/benda/049 Kelinci/kelinci_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.384719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_aliran_minimalis.md",
+      "title": "Konspirasi Wortel Penghapus Barang",
+      "path": "gemini/benda/049 Kelinci/kelinci_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.385475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_amuba.md",
+      "title": "Binatang Rumahan Idaman Abad Ini",
+      "path": "gemini/benda/049 Kelinci/kelinci_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.385475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_anak_magang.md",
+      "title": "Prosedur Standar Evakuasi Fauna Kantor",
+      "path": "gemini/benda/049 Kelinci/kelinci_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.386478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_angin_sepoi-sepoi.md",
+      "title": "Fenomena Aerodinamika Kapas di Kebun Pak Brumble",
+      "path": "gemini/benda/049 Kelinci/kelinci_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.386833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_angka_keberuntungan.md",
+      "title": "Manual Penghitungan Hoki dari Seekor Herbivora",
+      "path": "gemini/benda/049 Kelinci/kelinci_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.386833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_angka_sial.md",
+      "title": "Perkara Tujuh Belas Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.387835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_antrian_panjang.md",
+      "title": "Protokol Kuintil Kelinci",
+      "path": "gemini/benda/049 Kelinci/kelinci_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.387835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_api_unggun.md",
+      "title": "Strategi Evakuasi Darurat Spesies Leporidae",
+      "path": "gemini/benda/049 Kelinci/kelinci_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.389252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_apokalips_zombie.md",
+      "title": "Huru Hara Wortel Penghabisan",
+      "path": "gemini/benda/049 Kelinci/kelinci_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.390256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_aromaterapi.md",
+      "title": "Hidung Keramat Minyak Esensial",
+      "path": "gemini/benda/049 Kelinci/kelinci_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.391271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_asap_tebal.md",
+      "title": "Hewan Berbulu dan Fenomena Kabut Kantor",
+      "path": "gemini/benda/049 Kelinci/kelinci_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.391842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_asinan_acar.md",
+      "title": "Kudeta Krenyes di Kuali Acar",
+      "path": "gemini/benda/049 Kelinci/kelinci_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.391842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_aspirin.md",
+      "title": "Dilema Farmasi Fauna Fluffy",
+      "path": "gemini/benda/049 Kelinci/kelinci_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.391842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_babi_hutan.md",
+      "title": "Huru Hara Harmonisasi Habitat",
+      "path": "gemini/benda/049 Kelinci/kelinci_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.393317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_baca_pidato.md",
+      "title": "Seekor Makhluk Berbulu Mengguncang Podium",
+      "path": "gemini/benda/049 Kelinci/kelinci_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.393317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bahasa_buatan.md",
+      "title": "Operasi Komunikasi Leporidae",
+      "path": "gemini/benda/049 Kelinci/kelinci_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.394319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bahasa_hewan.md",
+      "title": "Manual Komunikasi Leporidae Lanjutan",
+      "path": "gemini/benda/049 Kelinci/kelinci_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.394749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bahasa_non-verbal.md",
+      "title": "Misteri Kedipan Tiga Kali Si Kuping Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.394749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_baju_selam.md",
+      "title": "Misteri Hewan Amfibi Pekarangan Belakang",
+      "path": "gemini/benda/049 Kelinci/kelinci_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.395750+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kelinci_baking_soda.md",
+      "title": "Insiden Soda Kue di Lubang Kelinci",
+      "path": "gemini/benda/049 Kelinci/kelinci_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.395750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_balai_kota.md",
+      "title": "Operasi Wortel Bermutu Tinggi",
+      "path": "gemini/benda/049 Kelinci/kelinci_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.395750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_balapan_karung.md",
+      "title": "Nasib Melompat Di Dalam Goni",
+      "path": "gemini/benda/049 Kelinci/kelinci_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.397035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_balon_udara_mainan.md",
+      "title": "Konspirasi Aerodinamis Seekor Leporidae",
+      "path": "gemini/benda/049 Kelinci/kelinci_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.397035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bambu.md",
+      "title": "Kompetisi Lompatan Logika Bambu",
+      "path": "gemini/benda/049 Kelinci/kelinci_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.398266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_banana_split.md",
+      "title": "OperasiPisangManisBerbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.398764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bandara.md",
+      "title": "Lompatan Kuantum Koper Pak Reginald",
+      "path": "gemini/benda/049 Kelinci/kelinci_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.398764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bangku_sekolah.md",
+      "title": "Kursi Kosong dan Lompatan Logika",
+      "path": "gemini/benda/049 Kelinci/kelinci_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.399765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bantal_leher.md",
+      "title": "Manifesto Lompatan Kapuk",
+      "path": "gemini/benda/049 Kelinci/kelinci_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.399765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_barang_KW_imitasi.md",
+      "title": "Operasi Bulu Palsu Melanda Kota",
+      "path": "gemini/benda/049 Kelinci/kelinci_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.400666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_barang_dari_kayu.md",
+      "title": "Konspirasi Serbuk Gergaji di Desa Kayu Rimbun",
+      "path": "gemini/benda/049 Kelinci/kelinci_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.401163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_barang_sekali_pakai.md",
+      "title": "Manifesto Fauna Atas Plastik Biru Langit",
+      "path": "gemini/benda/049 Kelinci/kelinci_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.401163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_baterai.md",
+      "title": "Konspirasi Telinga Panjang Bertegangan Tinggi",
+      "path": "gemini/benda/049 Kelinci/kelinci_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.401163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_batu_permata.md",
+      "title": "Kelinci Pencipta Kilau Tak Terduga",
+      "path": "gemini/benda/049 Kelinci/kelinci_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.402269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_batu_sungai.md",
+      "title": "Hewan Pengerat Dan Mineralogi Pinggir Kali",
+      "path": "gemini/benda/049 Kelinci/kelinci_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.402924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_bayam.md",
+      "title": "Invasi Senyap Para Pemamah Hijau",
+      "path": "gemini/benda/049 Kelinci/kelinci_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.402924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_belajar_sistem_flashcard.md",
+      "title": "Menggali Makna di Balik Tumpukan Kartu Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.402924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_bengkel_servis_perbaikan.md",
+      "title": "Baut dan Bulu Bertemu di Garasi Gundala",
+      "path": "gemini/benda/049 Kelinci/kelinci_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.404274+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_benih.md",
+      "title": "Insiden Pertumbuhan Tak Terduga di Plot 7B",
+      "path": "gemini/benda/049 Kelinci/kelinci_benih.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.405016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_berburu.md",
+      "title": "Panduan Lapangan Untuk Pemburu Yang Bingung",
+      "path": "gemini/benda/049 Kelinci/kelinci_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.405016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_beton.md",
+      "title": "Seekor Hup Hup di Hamparan Keras",
+      "path": "gemini/benda/049 Kelinci/kelinci_beton.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.405016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_bilangan_tak_berhingga.md",
+      "title": "Masalah Multiplikasi Mamalia Minor",
+      "path": "gemini/benda/049 Kelinci/kelinci_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.406277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bintang_laut.md",
+      "title": "Fenomena Pantai dan Fauna Berkaki Empat",
+      "path": "gemini/benda/049 Kelinci/kelinci_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.406277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_bis_kota.md",
+      "title": "Perihal Hup Hup dan Transportasi Publik",
+      "path": "gemini/benda/049 Kelinci/kelinci_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.407483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_blender_dapur.md",
+      "title": "Konspirasi Wortel Kuantum",
+      "path": "gemini/benda/049 Kelinci/kelinci_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.407483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bola_kristal.md",
+      "title": "Ketika Wortel Meramal Masa Depan",
+      "path": "gemini/benda/049 Kelinci/kelinci_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.409050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bonsai.md",
+      "title": "Strategi Pertahanan Vegetasi Mikro",
+      "path": "gemini/benda/049 Kelinci/kelinci_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.409632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bor_tanah.md",
+      "title": "Manual Pengoperasian Hewan Pengerat Bawah Tanah",
+      "path": "gemini/benda/049 Kelinci/kelinci_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.410206+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kelinci_botol_susu_bayi.md",
+      "title": "Hewan Pengerat dan Pergolakan Laktosa",
+      "path": "gemini/benda/049 Kelinci/kelinci_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.410206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_branding_produk.md",
+      "title": "Manual Perkembangbiakan Citra Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.410206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_buah_apukat.md",
+      "title": "Operasi Hijau Lembut Berminyak",
+      "path": "gemini/benda/049 Kelinci/kelinci_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.411613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_bubur_(konteks__makanan).md",
+      "title": "Birokrasi Bulu dan Biji Gandum",
+      "path": "gemini/benda/049 Kelinci/kelinci_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.411613+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_buket_bunga.md",
+      "title": "Seekor Kelinci Membawa Bunga Mungkin Bukan Akhir Dunia",
+      "path": "gemini/benda/049 Kelinci/kelinci_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.412614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_buku_bergambar.md",
+      "title": "Manual Pemeliharaan Hewan Peliharaan yang Sedikit Keluar Jalur",
+      "path": "gemini/benda/049 Kelinci/kelinci_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.412614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_buku_mewarnai.md",
+      "title": "Algernon Sang Arsitek Semesta Miniatur",
+      "path": "gemini/benda/049 Kelinci/kelinci_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.413376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_buku_pelajaran_bahasa_inggris.md",
+      "title": "Rumput Tetangga Selalu Lebih Hijau Jika Itu Tata Bahasa",
+      "path": "gemini/benda/049 Kelinci/kelinci_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.413376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_buku_tahunan.md",
+      "title": "Arsip Tahunan Fauna Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.414378+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_bumper_cars.md",
+      "title": "Lompatan Logika di Lintasan Senggol",
+      "path": "gemini/benda/049 Kelinci/kelinci_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.414378+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_bunga_bangkai.md",
+      "title": "Aroma Kelabu di Kebun Pak Broto",
+      "path": "gemini/benda/049 Kelinci/kelinci_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.414378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_bunga_matahari.md",
+      "title": "Dilema Penyerbukan di Lembah Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.415690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_bungkus_dari_daun_pisang.md",
+      "title": "Kegemparan Lomba Lipat Pincuk Profesional",
+      "path": "gemini/benda/049 Kelinci/kelinci_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.416180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_burung_dodo.md",
+      "title": "Prosedur Operasional Standar Untuk Hewan Peliharaan Yang Seharusnya Tidak Ada",
+      "path": "gemini/benda/049 Kelinci/kelinci_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.416180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_cahaya_bulan.md",
+      "title": "Hewan Pengerat Penghitung Fase",
+      "path": "gemini/benda/049 Kelinci/kelinci_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.417110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_capybara.md",
+      "title": "Persekongkolan Besar Wortel dan Lamunan Rumput",
+      "path": "gemini/benda/049 Kelinci/kelinci_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.417110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_cara_baru_pengawetan_makanan.md",
+      "title": "Revolusi Roti Panggang Berbulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.418113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_cat_air.md",
+      "title": "Misteri Kanvas yang Melompat",
+      "path": "gemini/benda/049 Kelinci/kelinci_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.418113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_caviar.md",
+      "title": "Peraturan Telinga dan Telur Ikan",
+      "path": "gemini/benda/049 Kelinci/kelinci_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.418113+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_cawan_mangkok.md",
+      "title": "Perkara Wadah Porselen dan Hewan Pengerat Paradoksal",
+      "path": "gemini/benda/049 Kelinci/kelinci_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.419461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_celengan.md",
+      "title": "Binatang Penyimpan Harta Karun Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.419461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_cengkeh.md",
+      "title": "Operasi Rahasia Wortel Wangi",
+      "path": "gemini/benda/049 Kelinci/kelinci_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.420465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_centaur.md",
+      "title": "Fauna Fiskal Pinggiran Kota",
+      "path": "gemini/benda/049 Kelinci/kelinci_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.420921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_cerita_versi_revisionis.md",
+      "title": "Catatan Kaki Tentang Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.420921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_challenge_yg_viral.md",
+      "title": "Konspirasi Wortel Digital",
+      "path": "gemini/benda/049 Kelinci/kelinci_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.421932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_cheat_game.md",
+      "title": "Perihal Manual Akselerasi Leporidae",
+      "path": "gemini/benda/049 Kelinci/kelinci_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.421932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_cosplay.md",
+      "title": "Bulu Sintetis Nasib Tragis",
+      "path": "gemini/benda/049 Kelinci/kelinci_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.422882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_cryptozoology.md",
+      "title": "Perburuan Spesies Lompat Taksonomi",
+      "path": "gemini/benda/049 Kelinci/kelinci_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.422882+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kelinci_cumi-cumi.md",
+      "title": "Manual Singkat Merawat Cephalopoda di Kandang Lepus",
+      "path": "gemini/benda/049 Kelinci/kelinci_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.423884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_dadu.md",
+      "title": "Pertaruhan Bulu dan Angka",
+      "path": "gemini/benda/049 Kelinci/kelinci_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.423884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_daerah_kutub.md",
+      "title": "Manual Kelangsungan Hidup Kelinci Kutub Amatir",
+      "path": "gemini/benda/049 Kelinci/kelinci_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.423884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Panduan Nutrisi Bagi Leporidae Cemas",
+      "path": "gemini/benda/049 Kelinci/kelinci_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.425220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Manual Pemeliharaan Mamalia Miniatur",
+      "path": "gemini/benda/049 Kelinci/kelinci_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.425220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_dasar_palung_mariana.md",
+      "title": "Ekspedisi Bulu Menuju Kegelapan Basah",
+      "path": "gemini/benda/049 Kelinci/kelinci_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.426223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_daun_kering.md",
+      "title": "Makhluk Berbulu dan Seresah Universal",
+      "path": "gemini/benda/049 Kelinci/kelinci_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.426602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_debu.md",
+      "title": "Binatang Berbulu Pembuat Ilusi Optik",
+      "path": "gemini/benda/049 Kelinci/kelinci_debu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.426602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_deja_vu.md",
+      "title": "Fenomena Lompatan Hijau Jam Dua Lewat Tiga Puluh Tujuh",
+      "path": "gemini/benda/049 Kelinci/kelinci_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.427603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_dendeng.md",
+      "title": "Misteri Lumut Ungu dan Satuan Pengamanan Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.427603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_di_atas_meja_makan.md",
+      "title": "Perjamuan Tak Terduga di Jalan Akasia Nomor Tujuh",
+      "path": "gemini/benda/049 Kelinci/kelinci_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.427603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_diet_paleo.md",
+      "title": "Revolusi Pencernaan di Padang Rumput",
+      "path": "gemini/benda/049 Kelinci/kelinci_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.428892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_dispenser.md",
+      "title": "Manifesto Mesin Minum",
+      "path": "gemini/benda/049 Kelinci/kelinci_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.428892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_dodecahedron.md",
+      "title": "Petualangan Geometris Seekor Herbivora Rumahan",
+      "path": "gemini/benda/049 Kelinci/kelinci_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.428892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_dramatic_entrance.md",
+      "title": "Pintu Putar dan Seekor Vertebrata Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.430221+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_dramatic_exit.md",
+      "title": "Pintu Keluar Ada Di Sana Rupanya",
+      "path": "gemini/benda/049 Kelinci/kelinci_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.430777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_dungeon_gelap.md",
+      "title": "Formulir 42B dan Misteri Wortel yang Hilang",
+      "path": "gemini/benda/049 Kelinci/kelinci_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.430777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_durian.md",
+      "title": "Hidung Kritis dan Buah Berduri",
+      "path": "gemini/benda/049 Kelinci/kelinci_durian.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.431745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kegemparan Bulu dan Telur Aneh",
+      "path": "gemini/benda/049 Kelinci/kelinci_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.432357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_efek_placebo.md",
+      "title": "Lompatan Besar Evolusi Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.432357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_ekspresi_wajah.md",
+      "title": "Revolusi Emosi Leporidae",
+      "path": "gemini/benda/049 Kelinci/kelinci_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.433359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_emas_sepuhan.md",
+      "title": "Logam Mulia Berbulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.433359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_emoji_dan_atau_emoticon.md",
+      "title": "Senyum Keliru Profesor Wigglesworth",
+      "path": "gemini/benda/049 Kelinci/kelinci_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.433359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_ending_alternatif.md",
+      "title": "Nasib Wortel dan Paradoks Naratif",
+      "path": "gemini/benda/049 Kelinci/kelinci_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.434654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_es_campur.md",
+      "title": "Konspirasi Serutan Es Rasa Hup Hup",
+      "path": "gemini/benda/049 Kelinci/kelinci_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.434654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_flash_disk.md",
+      "title": "Proyek Oranye Sang Lepus",
+      "path": "gemini/benda/049 Kelinci/kelinci_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.434654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_font_pairing.md",
+      "title": "Tipografi Hewani yang Membingungkan",
+      "path": "gemini/benda/049 Kelinci/kelinci_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.436036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_food_court.md",
+      "title": "Insiden Fauna Di Pusat Jajanan Serba Ada",
+      "path": "gemini/benda/049 Kelinci/kelinci_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.436036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_foto_orang_penting_di_dinding.md",
+      "title": "Masalah Lompat di Ruang Khidmat",
+      "path": "gemini/benda/049 Kelinci/kelinci_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.437047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_fotokopi.md",
+      "title": "Insiden Leporida Lantai Empat",
+      "path": "gemini/benda/049 Kelinci/kelinci_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.437047+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_gado-gado.md",
+      "title": "Manifesto Kacang Panjang Pemberontak",
+      "path": "gemini/benda/049 Kelinci/kelinci_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.438060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_game_RPG.md",
+      "title": "Operasi Pencarian Tombol Escape",
+      "path": "gemini/benda/049 Kelinci/kelinci_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.438060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_game_bajakan.md",
+      "title": "Lepas Kendali di Jalur Unduhan Liar",
+      "path": "gemini/benda/049 Kelinci/kelinci_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.439074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_game_open_world.md",
+      "title": "Seekor Kelinci Digital Mengguncang Fondasi Pinggiran Kota",
+      "path": "gemini/benda/049 Kelinci/kelinci_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.439074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_ganggang.md",
+      "title": "Mamalia Bercahaya dan Masalah Alga",
+      "path": "gemini/benda/049 Kelinci/kelinci_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.439074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_gantungan_baju.md",
+      "title": "Insiden Fluffball di Rak Pakaian",
+      "path": "gemini/benda/049 Kelinci/kelinci_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.440099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_garansi.md",
+      "title": "Perihal Binatang Menggemaskan dan Kertas Berharga",
+      "path": "gemini/benda/049 Kelinci/kelinci_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.440099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_gaya_dramatis.md",
+      "title": "Makhluk Berkuping Panjang dan Krisis Identitas Panggung",
+      "path": "gemini/benda/049 Kelinci/kelinci_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.441123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_gayung_air.md",
+      "title": "Kelinci Mengayuh Nasib",
+      "path": "gemini/benda/049 Kelinci/kelinci_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.441123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_grafika_komputer.md",
+      "title": "Algoritma Pelompat Piksel Prima",
+      "path": "gemini/benda/049 Kelinci/kelinci_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.442148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_green_energy.md",
+      "title": "Watt dari Perut Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.442148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_gulai_kambing.md",
+      "title": "Kudapan Fatal dan Seekor Fluffball Raksasa",
+      "path": "gemini/benda/049 Kelinci/kelinci_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.442148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_gurita.md",
+      "title": "Karnivora Kabel Dan Peramal Cefalopoda",
+      "path": "gemini/benda/049 Kelinci/kelinci_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.443173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_hadiah_promo.md",
+      "title": "Binatang Pengerat Gratis Penyebab Kegelisahan Ringan",
+      "path": "gemini/benda/049 Kelinci/kelinci_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.443173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_handuk_mandi.md",
+      "title": "Maklumat Handuk dan Huru-hara Kuping Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.444203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_happily_ever_after.md",
+      "title": "Manual Rumput Kebahagiaan Abadi",
+      "path": "gemini/benda/049 Kelinci/kelinci_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.444203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_hiasan_dinding.md",
+      "title": "Kudeta Wortel di Dinding Kamar Tidur",
+      "path": "gemini/benda/049 Kelinci/kelinci_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.445227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_hidroponik.md",
+      "title": "Proyek Selada Super Kuantum",
+      "path": "gemini/benda/049 Kelinci/kelinci_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.445227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_higienitas.md",
+      "title": "Manual Higienitas Kelinci yang Keliru",
+      "path": "gemini/benda/049 Kelinci/kelinci_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.446252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_hitungan_1+1=2.md",
+      "title": "Seekor Kelinci Ditambah Seekor Lagi Adalah Masalah",
+      "path": "gemini/benda/049 Kelinci/kelinci_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.446252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_idle_game.md",
+      "title": "Kelinci Kuantum Pengklik Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.446252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_igloo.md",
+      "title": "Proyek Kutub Selatan Di Belakang Rumah",
+      "path": "gemini/benda/049 Kelinci/kelinci_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.447277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_ikan_sidat.md",
+      "title": "Dilema Elektrik di Sudut Ruang Tamu",
+      "path": "gemini/benda/049 Kelinci/kelinci_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.447277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_ilalang_(alang-alang).md",
+      "title": "Rumput Liar Bukan Urusan Sembarangan",
+      "path": "gemini/benda/049 Kelinci/kelinci_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.448307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_info_genetik_DNA.md",
+      "title": "Nasib Lompatan Genetik Kelinci",
+      "path": "gemini/benda/049 Kelinci/kelinci_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.448307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_interpretive_dance.md",
+      "title": "Gerakan Jiwa di Ujung Kumis",
+      "path": "gemini/benda/049 Kelinci/kelinci_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.449331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Prosedur Standar Operasional Fauna Domestik",
+      "path": "gemini/benda/049 Kelinci/kelinci_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.449331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_irigasi.md",
+      "title": "Kanal Kelabu Membawa Debu",
+      "path": "gemini/benda/049 Kelinci/kelinci_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.449331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jadwal_mendadak.md",
+      "title": "Kelinci Pengacau Rapat Genting",
+      "path": "gemini/benda/049 Kelinci/kelinci_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.450356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_jagung.md",
+      "title": "Audit Agraria Telinga Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.451426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jahe.md",
+      "title": "Serbuan Empuk di Negeri Rimpang",
+      "path": "gemini/benda/049 Kelinci/kelinci_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.451426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jajanan_pasar.md",
+      "title": "Seekor Hewan Pengerat dan Pencarian Manisan Spesifik",
+      "path": "gemini/benda/049 Kelinci/kelinci_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.452456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jaket.md",
+      "title": "Seekor Hewan Pengerat Merusak Segalanya",
+      "path": "gemini/benda/049 Kelinci/kelinci_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.452869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_jaket_hujan.md",
+      "title": "Dilema Binatang Pengerat dan Mantel Anti-Air Mencolok",
+      "path": "gemini/benda/049 Kelinci/kelinci_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.452869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jam_pasir.md",
+      "title": "Waktu Adalah Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.453879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jam_saku.md",
+      "title": "Manual Presisi Seekor Mamalia Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.453879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jamur.md",
+      "title": "Misteri Sayuran Beraroma Alas Kaki",
+      "path": "gemini/benda/049 Kelinci/kelinci_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.454892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jamur_truffle.md",
+      "title": "Fenomena Lompatan Jamur Lembah Renggut",
+      "path": "gemini/benda/049 Kelinci/kelinci_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.454892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jaring_laba-laba.md",
+      "title": "Misteri Serabut yang Merajut Nasib",
+      "path": "gemini/benda/049 Kelinci/kelinci_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.454892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jaring_nelayan.md",
+      "title": "Revolusi Benang Kusut di Tepian Samudra",
+      "path": "gemini/benda/049 Kelinci/kelinci_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.455913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_jaringan_server.md",
+      "title": "Konspirasi Empat Kaki dan Kabel Serabut",
+      "path": "gemini/benda/049 Kelinci/kelinci_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.455913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_jebakan_perangkap.md",
+      "title": "Operasi Petunia Rubah Putih",
+      "path": "gemini/benda/049 Kelinci/kelinci_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.456944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jembatan_gantung.md",
+      "title": "Seekor Kelinci Melintasi Ambang Batas Kewarasan",
+      "path": "gemini/benda/049 Kelinci/kelinci_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.456944+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_jepit_rambut.md",
+      "title": "Fauna Furore dan Filigri Feminin",
+      "path": "gemini/benda/049 Kelinci/kelinci_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.457968+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_jepitan_baju.md",
+      "title": "Fenomena Jepit Kelinci Putterman",
+      "path": "gemini/benda/049 Kelinci/kelinci_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.457968+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_jimat_keberuntungan.md",
+      "title": "Perburuan Bulu Keberuntungan Arbitrer",
+      "path": "gemini/benda/049 Kelinci/kelinci_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.458993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_jump_scare.md",
+      "title": "Konspirasi Kuping Panjang di Pinggiran Kota",
+      "path": "gemini/benda/049 Kelinci/kelinci_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.458993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kaca_pembesar.md",
+      "title": "Fenomena Optik pada Hewan Pengerat Pinggiran Kota",
+      "path": "gemini/benda/049 Kelinci/kelinci_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.458993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kafein.md",
+      "title": "Proyek Lompatan Kafeinik",
+      "path": "gemini/benda/049 Kelinci/kelinci_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.460018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kain_lap.md",
+      "title": "Insiden Lap Pembersih dan Fauna Tak Terduga",
+      "path": "gemini/benda/049 Kelinci/kelinci_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.460018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kain_sutra.md",
+      "title": "Bulu Lembut Serat Mahal",
+      "path": "gemini/benda/049 Kelinci/kelinci_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.461048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kaktus.md",
+      "title": "Tarian Duri Kelinci Kaktus",
+      "path": "gemini/benda/049 Kelinci/kelinci_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.461048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kaldu.md",
+      "title": "Sup Kelabu Sang Pemikir Buntu",
+      "path": "gemini/benda/049 Kelinci/kelinci_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.462062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_kalender_meja.md",
+      "title": "Hari Ketika Kelinci Menguasai Kalenderku",
+      "path": "gemini/benda/049 Kelinci/kelinci_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.462062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kalkun.md",
+      "title": "Opera Sabun Antar Spesies Di Komplek Melati",
+      "path": "gemini/benda/049 Kelinci/kelinci_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.462062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kamera_film.md",
+      "title": "Proyeksi Lepus Menggunakan Optik Kuno",
+      "path": "gemini/benda/049 Kelinci/kelinci_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.463084+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_kamera_pinhole.md",
+      "title": "Fotografi Lompat Jauh Melampaui Logika",
+      "path": "gemini/benda/049 Kelinci/kelinci_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.463084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kamera_polaroid.md",
+      "title": "Misteri Jepretan Bulu Instan",
+      "path": "gemini/benda/049 Kelinci/kelinci_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.464109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kaos_sablon.md",
+      "title": "Manual Pemeliharaan Mesin Cetak Bertenaga Bulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.464109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kapsul_obat.md",
+      "title": "Konspirasi Kapsul Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.465139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kapur.md",
+      "title": "Prosedur Operasional Standar Pengapuran Kelinci",
+      "path": "gemini/benda/049 Kelinci/kelinci_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.465139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_karaoke.md",
+      "title": "Nyanyian Serak Seekor Leporidae",
+      "path": "gemini/benda/049 Kelinci/kelinci_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.466182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_karnaval.md",
+      "title": "Pertunjukan Lobak di Lanskap Pusing",
+      "path": "gemini/benda/049 Kelinci/kelinci_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.466182+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_kartu_kredit.md",
+      "title": "Operasi Plastik Finansial Seekor Rodentia",
+      "path": "gemini/benda/049 Kelinci/kelinci_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.467277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_kartu_remi.md",
+      "title": "Operasi Telinga Panjang di Taman Tengah",
+      "path": "gemini/benda/049 Kelinci/kelinci_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.468611+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kelinci_karung_goni.md",
+      "title": "Manuver Serabut Coklat di Antara Petunia",
+      "path": "gemini/benda/049 Kelinci/kelinci_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.468611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kastil_kuno.md",
+      "title": "Huru Hara Empuk di Menara Berbisik",
+      "path": "gemini/benda/049 Kelinci/kelinci_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.469625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kayu_bakar.md",
+      "title": "Algoritma Lompatan Musim Dingin",
+      "path": "gemini/benda/049 Kelinci/kelinci_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.469625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_keamanan_siber.md",
+      "title": "Protokol Wortel Digital",
+      "path": "gemini/benda/049 Kelinci/kelinci_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.469625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kebun_buah.md",
+      "title": "Operasi Senyap di Sektor Tujuh Belas Kersen",
+      "path": "gemini/benda/049 Kelinci/kelinci_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.470648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kecap_manis.md",
+      "title": "Operasi Penculikan Bulu Botol",
+      "path": "gemini/benda/049 Kelinci/kelinci_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.470648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kecepatan_download.md",
+      "title": "Proyeksi Piksel Kelinci Paralel",
+      "path": "gemini/benda/049 Kelinci/kelinci_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.471675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kembang_api.md",
+      "title": "Ledakan Lobak Langit Malam",
+      "path": "gemini/benda/049 Kelinci/kelinci_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.471675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_kemenyan.md",
+      "title": "Hidung Profesional Kelas Wahid",
+      "path": "gemini/benda/049 Kelinci/kelinci_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.472701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kenaikan_gaji.md",
+      "title": "Nasib Gaji di Kaki Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.472701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kenaikan_pangkat.md",
+      "title": "Seekor Kelinci Bernama Birokrasi",
+      "path": "gemini/benda/049 Kelinci/kelinci_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.472701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_keran_air.md",
+      "title": "Kelinci Itu Tahu Rahasia Keran Bocor",
+      "path": "gemini/benda/049 Kelinci/kelinci_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.473736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kerja_part_time.md",
+      "title": "Kriptografi Sayuran dan Konspirasi Kuping Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.473736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kertas_kado.md",
+      "title": "Misteri Serat Selulosa Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.474763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kertas_karbon.md",
+      "title": "Proyek Pengarsipan Hewan Pengerat Ganda",
+      "path": "gemini/benda/049 Kelinci/kelinci_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.474763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_keyboard_komputer.md",
+      "title": "Konspirasi Bulu Halus di Papan Ketik",
+      "path": "gemini/benda/049 Kelinci/kelinci_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.475790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kincir_angin.md",
+      "title": "Angin Berbisik Tentang Wortel Raksasa",
+      "path": "gemini/benda/049 Kelinci/kelinci_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.475790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kloning_makhluk.md",
+      "title": "Kekacauan Leporidae Lipat Ganda",
+      "path": "gemini/benda/049 Kelinci/kelinci_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.476817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_klub_debat.md",
+      "title": "Bulu Berargumentasi",
+      "path": "gemini/benda/049 Kelinci/kelinci_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.476817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kolam_hias.md",
+      "title": "Operasi Penyelamatan Ikan dari Cengkeraman Kapas",
+      "path": "gemini/benda/049 Kelinci/kelinci_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.477859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kolam_renang.md",
+      "title": "Invasi Senyap di Pinggir Tirta Klorin",
+      "path": "gemini/benda/049 Kelinci/kelinci_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.477859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kolong_tempat_tidur.md",
+      "title": "Audit Serat di Bawah Ranjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.478861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_koper.md",
+      "title": "Misteri Bagasi Berbulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_koper.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.478861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_kota_obat.md",
+      "title": "Prosedur Operasional Standar Air Mata",
+      "path": "gemini/benda/049 Kelinci/kelinci_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.479713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kota_pintar_(smart_city).md",
+      "title": "Kelinci Kabur Kabel Koit",
+      "path": "gemini/benda/049 Kelinci/kelinci_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.479713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_kotak_kardus.md",
+      "title": "Teori Konspirasi Serat Kayu",
+      "path": "gemini/benda/049 Kelinci/kelinci_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.479713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kotak_pensil.md",
+      "title": "Konspirasi Kotak Alat Tulis Bermotif Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.480821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kristal_salju.md",
+      "title": "Anomali Lapin Pendingin",
+      "path": "gemini/benda/049 Kelinci/kelinci_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.480821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kuburan_kapal.md",
+      "title": "Misteri Wortel Karatan di Pantai Bangkai",
+      "path": "gemini/benda/049 Kelinci/kelinci_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.482075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kubus_rubik.md",
+      "title": "Algoritma Perkembangan Fauna Rumahan",
+      "path": "gemini/benda/049 Kelinci/kelinci_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.482075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kuda_nil.md",
+      "title": "Masalah Pelik Lompatan Hewani",
+      "path": "gemini/benda/049 Kelinci/kelinci_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.483078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_kue_macaron.md",
+      "title": "Opera Sabun Rasa Almond Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.483583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kunci_inggris.md",
+      "title": "Alat dan Bulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.483583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kupon_diskon.md",
+      "title": "Perburuan Kupon Kelinci Kota",
+      "path": "gemini/benda/049 Kelinci/kelinci_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.483583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_kupu-kupu.md",
+      "title": "Fenomena Lepidopterologis di Petak Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.485079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_kursi_goyang.md",
+      "title": "Hewan Pengerat Penghuni Mebel Berayun",
+      "path": "gemini/benda/049 Kelinci/kelinci_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.485594+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_label_harga.md",
+      "title": "Transaksi Absurd Seekor Hewan Pengerat Berlabel",
+      "path": "gemini/benda/049 Kelinci/kelinci_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.485594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_labirin.md",
+      "title": "Perjalanan Seekor Rodentia Gadungan Melalui Geometri Kebingungan",
+      "path": "gemini/benda/049 Kelinci/kelinci_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.486604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_lada_hitam.md",
+      "title": "Kegemparan Seekor Pemakan Merica Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.486604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_lagu_jadul.md",
+      "title": "Simfoni Telinga Panjang dari Menara Jam",
+      "path": "gemini/benda/049 Kelinci/kelinci_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.488029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_lampion.md",
+      "title": "Misteri Tahunan Pendaran Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.488029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_lampu_petromax.md",
+      "title": "Operasi Penerangan Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.489042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_lampu_sorot.md",
+      "title": "Operasi Iluminasi Leporida",
+      "path": "gemini/benda/049 Kelinci/kelinci_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.489042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_lampu_tidur.md",
+      "title": "Proyeksi Fotonik Kelinci Pemberontak",
+      "path": "gemini/benda/049 Kelinci/kelinci_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.490091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_layang-layang.md",
+      "title": "Perkara Ketinggian Kelinci dan Angin Birokrasi",
+      "path": "gemini/benda/049 Kelinci/kelinci_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.490091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_layout_dark_mode.md",
+      "title": "Komplotan Piksel Gelap dan Seekor Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.491111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_lemari_laci.md",
+      "title": "Misteri Administratif Seekor Rodentia Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.491111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_lilin_ulang_tahun.md",
+      "title": "Hari Persenyawaan yang Sedikit Terlewat",
+      "path": "gemini/benda/049 Kelinci/kelinci_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.492136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_loket.md",
+      "title": "Prosedur Operasional Standar Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_loket.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.492136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_lumpur.md",
+      "title": "Kelinci Lumpur Menggugat Logika",
+      "path": "gemini/benda/049 Kelinci/kelinci_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.492136+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_mahluk_mitologi.md",
+      "title": "Fauna Fiksi di Departemen Fakta",
+      "path": "gemini/benda/049 Kelinci/kelinci_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.493160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_main_hujan.md",
+      "title": "Fenomena Hidrologis Kelinci Kompleks",
+      "path": "gemini/benda/049 Kelinci/kelinci_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.493160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_majalah_fesyen.md",
+      "title": "Manifesto Bulu di Karpet Merah",
+      "path": "gemini/benda/049 Kelinci/kelinci_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.494185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_makanan_beku.md",
+      "title": "Operasi Pembekuan Wortel Besar",
+      "path": "gemini/benda/049 Kelinci/kelinci_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.494185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_makanan_impor.md",
+      "title": "Konspirasi Pencernaan Antarbenua",
+      "path": "gemini/benda/049 Kelinci/kelinci_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.494185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_makanan_mentah.md",
+      "title": "Petualangan Pencernaan Si Kuping Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.495275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_map_folder.md",
+      "title": "Kiamat Kecil di Lorong Arsip Beige",
+      "path": "gemini/benda/049 Kelinci/kelinci_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.495275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_marmer.md",
+      "title": "Kelinci Pemoles Batu Pualam Dunia",
+      "path": "gemini/benda/049 Kelinci/kelinci_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.496318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_masker_wajah.md",
+      "title": "Hewan Peliharaan Baru Bapak Kompleks",
+      "path": "gemini/benda/049 Kelinci/kelinci_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.496318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_mata_kucing.md",
+      "title": "Kelinci Berkumis Reflektor",
+      "path": "gemini/benda/049 Kelinci/kelinci_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.497344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_medali.md",
+      "title": "Kegemilangan Tak Sengaja Seekor Kelinci Gugup",
+      "path": "gemini/benda/049 Kelinci/kelinci_medali.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.498612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_medusa.md",
+      "title": "Krisis Kondisioner dan Konsekuensi Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.498612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_meja_bundar_ksatria.md",
+      "title": "Pertemuan Agung Para Pelindung Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.499635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_meme_lucu.md",
+      "title": "Kegelisahan Serat Optik Seekor Rodentia",
+      "path": "gemini/benda/049 Kelinci/kelinci_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.500193+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_menanam_padi.md",
+      "title": "Manual Pertanian Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.500193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_mengukus_(steaming).md",
+      "title": "Konspirasi Uap Wortel Puffy",
+      "path": "gemini/benda/049 Kelinci/kelinci_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.501196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_mentega.md",
+      "title": "Insiden Olesan Pagi Hari",
+      "path": "gemini/benda/049 Kelinci/kelinci_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.501196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_mercusuar.md",
+      "title": "Operasi Pembersihan Bulu Profesional",
+      "path": "gemini/benda/049 Kelinci/kelinci_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.501196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_mesin_jet.md",
+      "title": "Proyeksi Propulsi Pada Mamalia Lagomorpha",
+      "path": "gemini/benda/049 Kelinci/kelinci_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.502583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_mesin_tik.md",
+      "title": "Hentakan Kaki Kelinci Mengubah Prosa",
+      "path": "gemini/benda/049 Kelinci/kelinci_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.502583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_mesin_uap.md",
+      "title": "Operasi Wortel Beruap Agung",
+      "path": "gemini/benda/049 Kelinci/kelinci_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.502583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_meteor_jatuh.md",
+      "title": "Ketika Langit Melempar Camilan Kosmik",
+      "path": "gemini/benda/049 Kelinci/kelinci_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.504040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_metode_modern_pesugihan_instan.md",
+      "title": "Algoritma Hoki Si Kuping Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.504040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_mikrotransaksi.md",
+      "title": "Revolusi Fluffboll Digital",
+      "path": "gemini/benda/049 Kelinci/kelinci_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.505040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_minotaur.md",
+      "title": "Permohonan Tanduk dan Formulir Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.505708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_minuman_kaleng.md",
+      "title": "Lompatan Logika Sang Leporidae",
+      "path": "gemini/benda/049 Kelinci/kelinci_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.505708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_minyak_goreng.md",
+      "title": "Operasi Penyelamatan Lemak Nabati",
+      "path": "gemini/benda/049 Kelinci/kelinci_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.506724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_mixer_kue.md",
+      "title": "Operasi Wortel Omega",
+      "path": "gemini/benda/049 Kelinci/kelinci_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.506724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_monumen.md",
+      "title": "Patung Kebanggaan dan Serangan Fluff",
+      "path": "gemini/benda/049 Kelinci/kelinci_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.506724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_museum.md",
+      "title": "Museum Kekacauan Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_museum.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.508044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Binatang Pengerat Raksasa Atau Reptil Bernapas Api",
+      "path": "gemini/benda/049 Kelinci/kelinci_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.508044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_nail_art.md",
+      "title": "Seni Kuku Kelinci Kosmik",
+      "path": "gemini/benda/049 Kelinci/kelinci_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.509063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_nama_produk.md",
+      "title": "Operasi Pencitraan Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.509063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_neanderthal.md",
+      "title": "Gua Tempat Hidung Berkedut Bertemu Alis Tebal",
+      "path": "gemini/benda/049 Kelinci/kelinci_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.509944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_night_market.md",
+      "title": "Perburuan Wortel Ungu Kerdil di Pasar Senggol Antah Berantah",
+      "path": "gemini/benda/049 Kelinci/kelinci_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.509944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_nitrogen_cair.md",
+      "title": "Konsepsi Dingin Seekor Lepus Cuniculus",
+      "path": "gemini/benda/049 Kelinci/kelinci_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.510946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_nonton_maraton_(binge_watching).md",
+      "title": "Ketika Wortel Tak Lagi Cukup",
+      "path": "gemini/benda/049 Kelinci/kelinci_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.511359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_oksigen.md",
+      "title": "Kisah Kelinci Dan Respirasi Desa",
+      "path": "gemini/benda/049 Kelinci/kelinci_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.511359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_oli_mesin.md",
+      "title": "Operasi Pelumas Fauna Lokal",
+      "path": "gemini/benda/049 Kelinci/kelinci_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.512361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_panci_presto.md",
+      "title": "Perangkat Pelunak Daging dan Lompatan Logika",
+      "path": "gemini/benda/049 Kelinci/kelinci_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.512361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_panel_kontrol.md",
+      "title": "Optimalisasi Hewan Pengerat Rumahan",
+      "path": "gemini/benda/049 Kelinci/kelinci_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.513472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_papan_tulis.md",
+      "title": "Rumus Rumit Kematian Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.514325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_partikel_subatomik.md",
+      "title": "Lompatan Kuantum Si Telinga Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.514325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_pasar_malam.md",
+      "title": "Kegemparan Lapinus di Riuh Rendah Senja",
+      "path": "gemini/benda/049 Kelinci/kelinci_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.515336+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_pasar_ternak.md",
+      "title": "Lompatan Logika Seekor Mamalia Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.515336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_pasir_hisap.md",
+      "title": "Tarikan Gravitasi Akar Oranye",
+      "path": "gemini/benda/049 Kelinci/kelinci_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.516260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_patung_manusia_salju.md",
+      "title": "Misteri Wortel Kuantum di Taman Edelweis",
+      "path": "gemini/benda/049 Kelinci/kelinci_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.516260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_payung.md",
+      "title": "Hewan Pengerat Itu Perlu Perlindungan Cuaca",
+      "path": "gemini/benda/049 Kelinci/kelinci_payung.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.517262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_pelapisan_krom.md",
+      "title": "Kilau Kelinci dan Konspirasi Pelapis",
+      "path": "gemini/benda/049 Kelinci/kelinci_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.517262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_pelet_makanan_ternak.md",
+      "title": "Kegemparan Pelet Formula Tujuh Bravo",
+      "path": "gemini/benda/049 Kelinci/kelinci_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.517262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_pembajakan_(konteks_pertanian).md",
+      "title": "Manual Menggali Masalah di Petak 7G",
+      "path": "gemini/benda/049 Kelinci/kelinci_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.518606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_pemotong_kuku.md",
+      "title": "Opera Sabun Sebuah Alat Manikur Kelinci",
+      "path": "gemini/benda/049 Kelinci/kelinci_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.518606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_penanda_buku.md",
+      "title": "Konspirasi Wortel dan Kertas Terlipat",
+      "path": "gemini/benda/049 Kelinci/kelinci_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.519467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_penghapus_papan_tulis.md",
+      "title": "Operasi Penyelamatan Bulu Halus Kuantum",
+      "path": "gemini/benda/049 Kelinci/kelinci_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.519467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_penjilidan.md",
+      "title": "Lompatan Tak Terjilid di Perpustakaan Wilayah",
+      "path": "gemini/benda/049 Kelinci/kelinci_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.520469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_penumbuh_rambut.md",
+      "title": "Saga Pencarian Folikel Terakhir",
+      "path": "gemini/benda/049 Kelinci/kelinci_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.520850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_penyeberangan_jalan.md",
+      "title": "Manuver Rumit Mamalia Berbulu di Aspal",
+      "path": "gemini/benda/049 Kelinci/kelinci_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.521365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_pepaya.md",
+      "title": "Insiden Pepaya dan Konsekuensi Lompatannya",
+      "path": "gemini/benda/049 Kelinci/kelinci_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.521365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_percetakan.md",
+      "title": "Kronik Kertas Kusut dan Konspirasi Kapas",
+      "path": "gemini/benda/049 Kelinci/kelinci_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.522610+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_pergerakan_saham.md",
+      "title": "Lompatan Indeks Penentu Nasib Bursa",
+      "path": "gemini/benda/049 Kelinci/kelinci_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.522610+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_perhiasan_imitasi.md",
+      "title": "Binatang Pengerat Penggemar Barang Murahan",
+      "path": "gemini/benda/049 Kelinci/kelinci_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.523893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_permainan_bekel.md",
+      "title": "Kelinci Bekel Fenomena Pinggiran Kota",
+      "path": "gemini/benda/049 Kelinci/kelinci_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.523893+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_permainan_roguelike.md",
+      "title": "Manual Lapangan Kelinci Menghadapi Ketidakpastian Probabilistik",
+      "path": "gemini/benda/049 Kelinci/kelinci_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.525023+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_permainan_tebak_kata.md",
+      "title": "Jangan Tanya Soal Wortelnya",
+      "path": "gemini/benda/049 Kelinci/kelinci_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.525023+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_persediaan.md",
+      "title": "Operasi Penimbunan Fluffernutter",
+      "path": "gemini/benda/049 Kelinci/kelinci_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.526023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_piala_kemenangan.md",
+      "title": "Makhluk Berbulu Pemutus Tradisi",
+      "path": "gemini/benda/049 Kelinci/kelinci_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.526023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Protokol Penanganan Hewan Pengerat Tak Terduga",
+      "path": "gemini/benda/049 Kelinci/kelinci_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.527470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_pintu_keluar.md",
+      "title": "Misteri Pintu Putar Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.527470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_pipa_rokok.md",
+      "title": "Seekor Herbivora Menginvasi Teritori Pipa Antik",
+      "path": "gemini/benda/049 Kelinci/kelinci_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.528473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_plat_nomer_kendaraan.md",
+      "title": "Peraturan Bulu dan Roda Empat",
+      "path": "gemini/benda/049 Kelinci/kelinci_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.528473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_plot_twist.md",
+      "title": "Manual Pemeliharaan Hewan Pengerat yang Sedikit Keliru",
+      "path": "gemini/benda/049 Kelinci/kelinci_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.529606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_pojok_terpencil_kota.md",
+      "title": "Manual Penanganan Hewan Pengerat Non-Standar",
+      "path": "gemini/benda/049 Kelinci/kelinci_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.530609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_pompa_vakum.md",
+      "title": "Proyek Penghilangan Fluff Orbital",
+      "path": "gemini/benda/049 Kelinci/kelinci_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.531293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_powerbank.md",
+      "title": "Makhluk Berbulu Pengisi Daya",
+      "path": "gemini/benda/049 Kelinci/kelinci_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.531293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_prasasti.md",
+      "title": "Misteri Batu Bertulis dan Hewan Pengerat yang Apatis",
+      "path": "gemini/benda/049 Kelinci/kelinci_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.531293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_printer_dot_matrix.md",
+      "title": "Proyek Cetak Bulu Paling Ambisius Sedunia",
+      "path": "gemini/benda/049 Kelinci/kelinci_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.532476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_proposal_bisnis.md",
+      "title": "Agenda Rapat Kelinci Divisi Strategis",
+      "path": "gemini/benda/049 Kelinci/kelinci_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.532476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_prosotan.md",
+      "title": "Fenomena Gravitasi Kelinci di Lereng Kebahagiaan",
+      "path": "gemini/benda/049 Kelinci/kelinci_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.533737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_proyektor_presentasi.md",
+      "title": "Proyeksi Absurditas Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.533737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_pulau_terpencil.md",
+      "title": "Manual Lapangan untuk Negosiasi Antarspesies Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.534711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_pusat_oleh-oleh_khas.md",
+      "title": "Manifesto Bulu Halus di Gerai Cinderamata",
+      "path": "gemini/benda/049 Kelinci/kelinci_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.534711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_raja_midas.md",
+      "title": "Seekor Herbivora Berkilauan dan Dilema Investasi",
+      "path": "gemini/benda/049 Kelinci/kelinci_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.535713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_rak_buku.md",
+      "title": "Kudeta Senyap di Lorong Enam Belas",
+      "path": "gemini/benda/049 Kelinci/kelinci_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.536127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_ramalan_bintang.md",
+      "title": "Konstelasi Wortel Membingungkan",
+      "path": "gemini/benda/049 Kelinci/kelinci_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.536127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_rapat_rutin.md",
+      "title": "Sidang Darurat Komite Evaluasi Sayuran Umbi",
+      "path": "gemini/benda/049 Kelinci/kelinci_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.537129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Kelinci Khronos dan Kekacauan Kromatografi",
+      "path": "gemini/benda/049 Kelinci/kelinci_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.537129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_roller_coaster.md",
+      "title": "Lintasan Lepus Menuju Langit Lapang",
+      "path": "gemini/benda/049 Kelinci/kelinci_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.538266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_rolling_pin_kayu.md",
+      "title": "Operasi Penggilingan Bulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.538266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_ruang_guru.md",
+      "title": "Hari Ketika Wortel Menguasai Kurikulum",
+      "path": "gemini/benda/049 Kelinci/kelinci_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.538266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_rumah_kaca.md",
+      "title": "Hortikultura Huru Hara Hewani",
+      "path": "gemini/benda/049 Kelinci/kelinci_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.539690+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_sabuk_pengaman.md",
+      "title": "Protokol Proteksi Perjalanan Paskah",
+      "path": "gemini/benda/049 Kelinci/kelinci_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.539690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sabun_cuci_tangan.md",
+      "title": "Hewan Peliharaan dan Busa Kebersihan",
+      "path": "gemini/benda/049 Kelinci/kelinci_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.540693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_saham.md",
+      "title": "Investasi Berbulu di Lantai Bursa",
+      "path": "gemini/benda/049 Kelinci/kelinci_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.540693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_salon_kecantikan.md",
+      "title": "Wortel Bukan Sekadar Lalapan",
+      "path": "gemini/benda/049 Kelinci/kelinci_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.540693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_saos_tomat.md",
+      "title": "Kelinci Merah Penentu Segalanya",
+      "path": "gemini/benda/049 Kelinci/kelinci_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.542080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_saripati.md",
+      "title": "Esensi Lompatan Kecil yang Membingungkan",
+      "path": "gemini/benda/049 Kelinci/kelinci_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.542080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_scrabble.md",
+      "title": "Kata Terakhir Milik Si Bulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.542080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_script_otomatis.md",
+      "title": "Operasi Akar Renyah yang Agak Lembek",
+      "path": "gemini/benda/049 Kelinci/kelinci_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.543082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_seafood.md",
+      "title": "Lompatan Lompatan Laut Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.543082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kelinci Musiman Wajib Lapor",
+      "path": "gemini/benda/049 Kelinci/kelinci_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.544362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sebatang_bambu.md",
+      "title": "Ode untuk Sebatang Pring dan Seekor Binatang Pengerat Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.545004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_seledri.md",
+      "title": "Perburuan Batang Hijau Keramat",
+      "path": "gemini/benda/049 Kelinci/kelinci_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.545004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_semir_sepatu.md",
+      "title": "Kelinci Itu Mungkin Tidak Suka Sepatu Mengkilap",
+      "path": "gemini/benda/049 Kelinci/kelinci_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.545965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_semprotan_serangga.md",
+      "title": "Lompatan Kuantum Seekor Hama Kebun",
+      "path": "gemini/benda/049 Kelinci/kelinci_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.545965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_serbuk_gergaji.md",
+      "title": "Operasi Bulu Halus dan Serbuk Gergaji",
+      "path": "gemini/benda/049 Kelinci/kelinci_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.545965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_servis_online_berbayar.md",
+      "title": "Ketika Wortel Tak Lagi Cukup",
+      "path": "gemini/benda/049 Kelinci/kelinci_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.547374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_shower_gel.md",
+      "title": "Aroma Wortel Mengguncang Semesta Pribadi",
+      "path": "gemini/benda/049 Kelinci/kelinci_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.547374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Panduan Praktis Evakuasi Spesimen Gigi Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.548392+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_sinar_matahari.md",
+      "title": "Revolusi Optik Seekor Rodensia",
+      "path": "gemini/benda/049 Kelinci/kelinci_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.548392+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_sisa_makanan.md",
+      "title": "Invasi Senyap Pengerat Pengompos",
+      "path": "gemini/benda/049 Kelinci/kelinci_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.549413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sistem_gacha.md",
+      "title": "Mesin Nasib Berbulu Empat Kaki",
+      "path": "gemini/benda/049 Kelinci/kelinci_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.549413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sistem_operasi_komputer.md",
+      "title": "Lompatan Logika di Kandang Digital",
+      "path": "gemini/benda/049 Kelinci/kelinci_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.550438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sistem_penanggalan.md",
+      "title": "Almanak Bulu Berkedut",
+      "path": "gemini/benda/049 Kelinci/kelinci_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.550438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_skuter.md",
+      "title": "Manual Pengoperasian Hewan Pengerat Roda Dua",
+      "path": "gemini/benda/049 Kelinci/kelinci_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.551462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_slow_cooking.md",
+      "title": "Manifesto Memasak Lambat Milik Seekor Lepus",
+      "path": "gemini/benda/049 Kelinci/kelinci_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.551462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sol_sepatu.md",
+      "title": "Dilema Tapak Kaki Berbulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.551462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sop_ayam.md",
+      "title": "Nasib Ironis Seekor Pembuat Kaldu Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.552492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_sop_buntut.md",
+      "title": "Balada Buntut dan Kelinci Beraroma",
+      "path": "gemini/benda/049 Kelinci/kelinci_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.552492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_spesimen_yang_diawetkan.md",
+      "title": "Nasib Seekor Lepus Cuniculus Dalam Larutan Formaldehida",
+      "path": "gemini/benda/049 Kelinci/kelinci_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.553655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_spons_cuci_piring.md",
+      "title": "Operasi Pengembalian Benda Penyerap Berpori",
+      "path": "gemini/benda/049 Kelinci/kelinci_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.553655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Menuju Kandang dengan Baterai Hampir Habis",
+      "path": "gemini/benda/049 Kelinci/kelinci_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.554657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Insiden Perkantoran Hewani Dan Logam Penjepret",
+      "path": "gemini/benda/049 Kelinci/kelinci_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.554657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_stasiun_kereta_api.md",
+      "title": "Insiden Kuping Panjang di Jalur Tiga",
+      "path": "gemini/benda/049 Kelinci/kelinci_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.555771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_stempel.md",
+      "title": "Kiamat Kecil di Meja Pak Pos",
+      "path": "gemini/benda/049 Kelinci/kelinci_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.555771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_stiker_anak-anak.md",
+      "title": "Invasi Senyap Para Pencinta Perekat",
+      "path": "gemini/benda/049 Kelinci/kelinci_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.556722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_stiker_di_medsos.md",
+      "title": "Konspirasi Leporidae Digital",
+      "path": "gemini/benda/049 Kelinci/kelinci_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.556722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_stop_kontak_listrik.md",
+      "title": "Saga Elektrikus Berkuping Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.557725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_suara_pengumuman.md",
+      "title": "Maklumat Lompatan Kecil",
+      "path": "gemini/benda/049 Kelinci/kelinci_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.557725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sumur_tua.md",
+      "title": "Gravitasi dan Wortel Pilihan",
+      "path": "gemini/benda/049 Kelinci/kelinci_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.557725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_superfood.md",
+      "title": "Kegemilangan Nutrisi Berbulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.559113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_surat_jalan_logistik.md",
+      "title": "Perkara Fauna Berkuping Panjang di Departemen Kiriman",
+      "path": "gemini/benda/049 Kelinci/kelinci_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.559113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_sushi_sashimi.md",
+      "title": "Seekor Binatang Pengerat Di Tempat Yang Salah",
+      "path": "gemini/benda/049 Kelinci/kelinci_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.559113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_t-rex.md",
+      "title": "Peraturan Taman Prasejarah Pinggiran Kota",
+      "path": "gemini/benda/049 Kelinci/kelinci_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.560500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_taksi.md",
+      "title": "Argometer Berputar Untuk Si Gigi Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.560500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_tali_jemuran.md",
+      "title": "Panduan Menggantung Pakaian Berdasarkan Fluktuasi Geomagnetik Lokal",
+      "path": "gemini/benda/049 Kelinci/kelinci_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.561455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tali_rafia.md",
+      "title": "Binatang Berbulu Itu Penyebab Semua Kekacauan",
+      "path": "gemini/benda/049 Kelinci/kelinci_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.561455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_tali_tambang.md",
+      "title": "Lompatan Logika dan Jeratan Benang Kusut",
+      "path": "gemini/benda/049 Kelinci/kelinci_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.562732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tali_untuk_loncat_tali.md",
+      "title": "Makhluk Berbulu dan Artefak Lompatan Kinetik",
+      "path": "gemini/benda/049 Kelinci/kelinci_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.563742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_taman_bermain.md",
+      "title": "Taman Bermain dan Seekor Auditor Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.563742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_taman_kota.md",
+      "title": "Kegemparan Hewani di Ruang Publik",
+      "path": "gemini/benda/049 Kelinci/kelinci_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.564755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_taman_safari.md",
+      "title": "Lompatan Logika Di Padang Rumput Buatan",
+      "path": "gemini/benda/049 Kelinci/kelinci_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.565397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tanda_seru.md",
+      "title": "Kepanikan Tanda Baca di Pekarangan Belakang",
+      "path": "gemini/benda/049 Kelinci/kelinci_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.565397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tanda_tanya.md",
+      "title": "Insiden Binatang Penuh Tanda Tanya",
+      "path": "gemini/benda/049 Kelinci/kelinci_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.566427+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_tanduk_rusa.md",
+      "title": "Makhluk Kecil Bermahkota Aneh",
+      "path": "gemini/benda/049 Kelinci/kelinci_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.566427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tanggal_merah_di_kalender.md",
+      "title": "Kelinci Kronologis Kalender Karutmarut",
+      "path": "gemini/benda/049 Kelinci/kelinci_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.570619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_taplak_meja.md",
+      "title": "Insiden Tekstil Antar Spesies",
+      "path": "gemini/benda/049 Kelinci/kelinci_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.571624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_teknik_sampling.md",
+      "title": "Ekspedisi Ilmiah Menuju Populasi Leporidae Lokal",
+      "path": "gemini/benda/049 Kelinci/kelinci_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.572624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_telepon_umum_jadul.md",
+      "title": "Sambungan Aneh Hewan Pengerat Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.573790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_teleskop.md",
+      "title": "Observatorium Lobak Merah",
+      "path": "gemini/benda/049 Kelinci/kelinci_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.574235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_telur_(hasil_unggas_piaraan).md",
+      "title": "Opera Sabun Unggas dan Lompatan Kelinci",
+      "path": "gemini/benda/049 Kelinci/kelinci_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:29:57.574235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tepung_tapioka.md",
+      "title": "Balada Bubuk Licin dan Lompatan Janggal",
+      "path": "gemini/benda/049 Kelinci/kelinci_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.575237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tepung_terigu.md",
+      "title": "Operasi Tepung Si Telinga Panjang",
+      "path": "gemini/benda/049 Kelinci/kelinci_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.575237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_termometer.md",
+      "title": "Kelinci Yang Temperamennya Dingin Sekali",
+      "path": "gemini/benda/049 Kelinci/kelinci_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.576399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_termos.md",
+      "title": "Opera Sabotase Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_termos.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.576399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_terowongan.md",
+      "title": "Di Bawah Lapisan Aspal Ada Sesuatu yang Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.577446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_terumbu_karang.md",
+      "title": "Lompatan Karang Seekor Leporidae",
+      "path": "gemini/benda/049 Kelinci/kelinci_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.578472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_tikar_anyaman.md",
+      "title": "Tikar Pemberi Kejutan Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.579512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tiket_konser.md",
+      "title": "Perihal Binatang Pengerat dan Tiket Orkestra Memekak",
+      "path": "gemini/benda/049 Kelinci/kelinci_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.579512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_timbangan_badan.md",
+      "title": "Konspirasi Berat Badan Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.580544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tirai_jendela.md",
+      "title": "Anomali Kain Penutup Jendela Nomor Tujuh",
+      "path": "gemini/benda/049 Kelinci/kelinci_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.580544+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_tisu_toilet.md",
+      "title": "Gulungan Takdir Berbulu",
+      "path": "gemini/benda/049 Kelinci/kelinci_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.581508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_topi_fedora.md",
+      "title": "Konspirasi Telinga Panjang Bertopi Miring",
+      "path": "gemini/benda/049 Kelinci/kelinci_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.581508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_topi_timah.md",
+      "title": "Masalah Bulu Berkilap Logam",
+      "path": "gemini/benda/049 Kelinci/kelinci_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.582498+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_tornado.md",
+      "title": "Prediksi Berbulu Yang Berputar",
+      "path": "gemini/benda/049 Kelinci/kelinci_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.582498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tupai.md",
+      "title": "Aliansi Bulu dan Perebutan Kacang Suci",
+      "path": "gemini/benda/049 Kelinci/kelinci_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.582498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_tutup_botol.md",
+      "title": "Seekor Herbivora dan Obsesi Plastik Berulir",
+      "path": "gemini/benda/049 Kelinci/kelinci_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.583531+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_uang_mainan.md",
+      "title": "Operasi Monopoli Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.584315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelinci_ubin_lantai.md",
+      "title": "Konspirasi Keramik dan Mamalia Melompat",
+      "path": "gemini/benda/049 Kelinci/kelinci_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.584315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_ukuran_spasi.md",
+      "title": "Regulasi Ruang Antar Wortel",
+      "path": "gemini/benda/049 Kelinci/kelinci_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.585529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_ulat_bulu.md",
+      "title": "Operasi Bulu Jingga di Taman Abadi",
+      "path": "gemini/benda/049 Kelinci/kelinci_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.585529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_video_VHS.md",
+      "title": "Rekaman Berbulu Yang Mengguncang Dunia Pertelevisian Swasta",
+      "path": "gemini/benda/049 Kelinci/kelinci_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.586501+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_visual_novel.md",
+      "title": "Seekor Pengerat Mengubah Segalanya",
+      "path": "gemini/benda/049 Kelinci/kelinci_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.586501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_voucher_belanja.md",
+      "title": "Rejeki Nomplok Berbulu Panjang Telinga",
+      "path": "gemini/benda/049 Kelinci/kelinci_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.587358+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kelinci_wahana_rumah_hantu.md",
+      "title": "Lorong Gulita Penuh Bulu Halus",
+      "path": "gemini/benda/049 Kelinci/kelinci_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.587358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_waterpark.md",
+      "title": "Invasi Kapas di Kerajaan Klorin",
+      "path": "gemini/benda/049 Kelinci/kelinci_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.588360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_writer_s_block.md",
+      "title": "Serangan Wortel di Ketinggian Lima Belas",
+      "path": "gemini/benda/049 Kelinci/kelinci_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.588767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelinci_zat_besi.md",
+      "title": "Kegelisahan Logam Berat Seekor Hewan Pengerat",
+      "path": "gemini/benda/049 Kelinci/kelinci_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:57.588767+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 417,
+  "readingTimeMinutes": 2117,
+  "totalFileCount": 417,
+  "totalReadingTimeMinutes": 2117,
+  "lastUpdated": "2025-05-09T03:31:54.159386+00:00"
+}

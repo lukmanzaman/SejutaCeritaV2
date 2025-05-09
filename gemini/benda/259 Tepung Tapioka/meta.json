@@ -1,0 +1,2686 @@
+{
+  "name": "259 Tepung Tapioka",
+  "path": "gemini/benda/259 Tepung Tapioka",
+  "files": [
+    {
+      "name": "tepung_tapioka_CSS_di_html.md",
+      "title": "Rendering Rasa Resep Rumit",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.364127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_DLC_(Downloadable_Content).md",
+      "title": "Kenyalnya Hidup Versi Digital",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.364127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_GPU_terbaru.md",
+      "title": "Revolusi Grafis Rasa Singkong",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.365580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_Highlighter_warna-warni.md",
+      "title": "Keajaiban Kenyal Berkilau",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.365580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_Mesin_Babbage.md",
+      "title": "Mesin Analitik Penggugah Selera",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.366583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_abakus_sempoa.md",
+      "title": "Butir Biji Hitungan Ganjil",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.366947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_abominable_snowman.md",
+      "title": "Misteri Bubuk Putih Puncak Beku",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.366947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_acara_17_agustusan.md",
+      "title": "Konspirasi Putih Kenyal Merdeka",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.366947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_acara_sains_populer_di_tv.md",
+      "title": "Misteri Elastis Rabu Malam",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.367949+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "tepung_tapioka_adonan_semen.md",
+      "title": "Misteri Kenyal di Proyek Konstruksi Pak Bejo",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.367949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_air_kelapa.md",
+      "title": "Protokol Hidrasi Intergalaksi Skala Dapur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.369283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_air_putih.md",
+      "title": "Misteri Viskositas Desa Ngimplik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.369283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_alat_dapur.md",
+      "title": "Menaklukkan Mesin Pengaduk dan Misteri Amilum Aneh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.369283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_alat_kantor.md",
+      "title": "Prosedur Standar Operasional Bubuk Misterius",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.370873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_alat_medis.md",
+      "title": "Prosedur Standar Penggumpalan Pasien",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.370873+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_alat_pembuka_botol.md",
+      "title": "Operasi Penggumpalan Global yang Gagal Total",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.372108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_alat_peraga.md",
+      "title": "Revolusi Aci Akademis",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.372108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_alat_sekolah.md",
+      "title": "Proyeksi Kanji dan Konspirasi Penghapus",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.373039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_amuba.md",
+      "title": "Insiden Kanji Tak Terduga",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.373039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_anak_magang.md",
+      "title": "Kegemparan Kanji Korporat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.373039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_angin_sepoi-sepoi.md",
+      "title": "Fenomena Debu Kanji dan Zephyr Ganjil",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.374527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_angka_keberuntungan.md",
+      "title": "Keberuntungan Kenyal Pak Broto",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.375067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_angka_sial.md",
+      "title": "Misteri Lengket Angka Empat Puluh Dua Koma Tujuh Belas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.375067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_animatronik.md",
+      "title": "Insiden Lengket di Wahana Spektral",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.376069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_antrian_panjang.md",
+      "title": "Saga Antrean Aci Nasional",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.376069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_apokalips_zombie.md",
+      "title": "Senandung Lembut Para Pemakan Pati",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.377010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_asap_tebal.md",
+      "title": "Kabut Pagi Dengan Tekstur Aneh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.377010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_aspirin.md",
+      "title": "Saga Kanji dan Pil Pereda Nyeri Kepala",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.378012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_atap_genteng.md",
+      "title": "Revolusi Kanji Atas Atap Merana",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.378012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_baca_pidato.md",
+      "title": "Pidato Kenyal Bertepung Aneh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.378012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bahasa_buatan.md",
+      "title": "Misteri Kanji Fonetik Kota Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.379390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bahasa_non-verbal.md",
+      "title": "Balada Bubur Pati dan Kedipan Mata Kriptik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.379849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_baju_selam.md",
+      "title": "Operasi Pembersihan Paling Licin Sedunia",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.379849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_balai_kota.md",
+      "title": "Kontroversi Kanji Kantor Walikota",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.380955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_bambu.md",
+      "title": "Kompetisi Rekat Maksimal Rumpun Serai",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.380955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_banana_split.md",
+      "title": "Perkara Kenyal di Penghujung Sendok",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.382098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bandara.md",
+      "title": "Insiden Pati Kenyal Gerbang Tiga",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.382098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bantal_leher.md",
+      "title": "Kronik Kolaps Keseimbangan Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.383133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_barang_KW_imitasi.md",
+      "title": "Dunia Kenyal Barang Tiruan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.384155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_barang_sekali_pakai.md",
+      "title": "Misteri Bubuk Pengganti Semesta",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.384155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_baterai.md",
+      "title": "Kegemparan Kenyal di Garasi Barnaby",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.385169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_batu_karang.md",
+      "title": "Revolusi Gigitan Berkapur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.385930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_batu_sungai.md",
+      "title": "Regulasi Licin Batu Kali",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.385930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_bayam.md",
+      "title": "Pertarungan Sengit di Rak Dapur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.386965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_belajar_sistem_flashcard.md",
+      "title": "Efisiensi Kanji di Ambang Kekacauan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.386965+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_bengkel_servis_perbaikan.md",
+      "title": "Mesin Menggeliat Karena Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.387988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_benih.md",
+      "title": "Konspirasi Kanji di Balkon Apartemen",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.387988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_beton.md",
+      "title": "Fondasi Kenyal Balai Desa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.389015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bintang_laut.md",
+      "title": "Misteri Kenyal Pantai Pasir Lengket",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.389015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bis_kota.md",
+      "title": "Insiden Putih di Armada Roda Empat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.390049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_blender_dapur.md",
+      "title": "Kanji Kosmik Kocar Kacir",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.390049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bola_kristal.md",
+      "title": "Ramalan Kenyal di Meja Dapur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.390049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_bonsai.md",
+      "title": "Akar Kanji Mengguncang Kota",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.391098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_botol_susu_bayi.md",
+      "title": "Gesekan Ganjil Gerak Gembira",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.391098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_branding_produk.md",
+      "title": "Kisah Kenyal Strategi Pemasaran Singkong",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.392124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_brownies_coklat.md",
+      "title": "Keajaiban Kenyal di Sudut Kota",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.392124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_buah_apukat.md",
+      "title": "Operasi Alpukat Kenyal Menggemparkan Ibukota",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.393151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_bubur_(konteks__makanan).md",
+      "title": "Rahasia Kenyal Tak Terpermanai",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.393151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_buket_bunga.md",
+      "title": "Rahasia Getir di Balik Manisnya Mawar",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.394186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_buku_bergambar.md",
+      "title": "Kegemparan Kanji dan Kaus Kaki Kusut",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.394186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Kenyal Tingkat Lanjut",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.394186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_buku_tahunan.md",
+      "title": "Kenangan Lengket Berbalut Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.395214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_buku_teka-teki_silang.md",
+      "title": "Misteri Pati dan Teka-Teki yang Merekat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.396070+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_bumper_cars.md",
+      "title": "Amuk Bulir Kenyal Raksasa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.396070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bunga_bangkai.md",
+      "title": "Amuk Tepung di Taman Bunga Busuk",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.397156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bunga_matahari.md",
+      "title": "Ketika Kanji Bertemu Surya",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.397156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_bungkus_dari_daun_pisang.md",
+      "title": "Konspirasi Kenyal Di Balik Daun",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.397156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_burung_dodo.md",
+      "title": "Manual Reinkarnasi Unggas Dengan Pati Sagu",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.398572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_cacing_tanah.md",
+      "title": "Misteri Kenyal Di Lorong Kelontong Sumringah",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.398572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_cahaya_bulan.md",
+      "title": "Misteri Kanji di Bawah Rembulan Ganjil",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.399777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_capybara.md",
+      "title": "Saga Kenyal Hewan Pengerat Sungai",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.400020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_cara_baru_pengawetan_makanan.md",
+      "title": "Keajaiban Kanji yang Sedikit Terlalu Awet",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.401033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_cat_air.md",
+      "title": "Ketika Kanji Bertemu Kuas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.401033+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_caviar.md",
+      "title": "Tragedi Butiran Kenyal di Piring Perak",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.402049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_celengan.md",
+      "title": "Misteri Lenyapnya Aci dan Logam Receh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.402049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_cengkeh.md",
+      "title": "Drama Bubuk Lengket di Sudut Gudang",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.403073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_cerita_versi_revisionis.md",
+      "title": "Riwayat Kenyal Pembentuk Peradaban",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.403073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_challenge_yg_viral.md",
+      "title": "Drama Kenyal di Dunia Maya",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.404120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_cheat_game.md",
+      "title": "Rahasia Kenyal Kode Curang",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.404120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_cosplay.md",
+      "title": "Riwayat Lengket Sang Ksatria Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.405124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_cryptozoology.md",
+      "title": "Makhluk Kenyal Dari Kebun Singkong",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.405124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_cumi-cumi.md",
+      "title": "Prosedur Operasional Standar Cefalopoda Berbalut Pati",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.406123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_dadu.md",
+      "title": "Drama Kenyal Di Sudut Kegelapan Kota",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.406123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_daerah_kutub.md",
+      "title": "Ekspedisi Bubur Kutub Utara",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.407123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Misteri Angka Keramat di Rak Supermarket",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.407123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Manifesto Amilum yang Meresahkan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.408123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_dasar_palung_mariana.md",
+      "title": "Nasib Kenyal di Kedalaman Kelam",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.409123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_daun_kering.md",
+      "title": "Balada Bubuk Bening dan Daun Gugur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.409123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_debu.md",
+      "title": "Operasi Serbuk Putih Misterius",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.410123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_deja_vu.md",
+      "title": "Fenomena Lengket Pengulangan Kenangan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.410123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_dendeng.md",
+      "title": "Dendam Kanji Daging Keras Kepala",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.411124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_diet_keto.md",
+      "title": "Drama Karbohidrat di Lorong Dapur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.411124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_dispenser.md",
+      "title": "Fenomena Gumpalan Galon Kosong",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.412124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_dramatic_entrance.md",
+      "title": "Pendaratan Tak Terduga di Departemen Keluhan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.412124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_dramatic_exit.md",
+      "title": "Misteri Kenyal Kepergian Barnaby",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.413124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_dungeon_gelap.md",
+      "title": "Misteri Kenyal di Lorong Lembap",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.413124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_durian.md",
+      "title": "Aroma Kekuatan Kenyal Bapak Duren",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.414124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rahasia Kenyal Tingkat Tinggi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.414124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_efek_placebo.md",
+      "title": "Keajaiban Kanji Mengubah Segalanya Kecuali Tagihan Listrik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.415125+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_ekspresi_wajah.md",
+      "title": "Misteri Viskositas Wajah Kabupaten Wangi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.416125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_emas_sepuhan.md",
+      "title": "Fenomena Debu Ajaib dan Logam Paling Kuning",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.416125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_emoji_dan_atau_emoticon.md",
+      "title": "Kisah Kanji Dan Senyum Digital",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.417125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_es_campur.md",
+      "title": "Debu Kenyal dan Kekacauan Dingin",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.417125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_flash_disk.md",
+      "title": "Rencana Kabur Berbahan Dasar Aci",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.418125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_font_pairing.md",
+      "title": "Misteri Viskositas Tipografi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.418125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Kanji Di Koridor Ketujuh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.419125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_fotokopi.md",
+      "title": "Drama Bubuk Putih di Mesin Pengganda",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.419125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_game_open_world.md",
+      "title": "Algoritma Aci Alam Lain",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.420125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_gantungan_baju.md",
+      "title": "Insiden Tepung di Departemen Pengait Pakaian",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.421126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_gaya_dramatis.md",
+      "title": "Kisah Lengket di Persimpangan Takdir",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.421126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_gayung_air.md",
+      "title": "Gayung Keramat Penentu Nasib Bangsa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.422271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_genangan.md",
+      "title": "Misteri Cairan Kenyal di Persimpangan Jalan Buntu",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.422271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_gergaji.md",
+      "title": "Prosedur Pemisahan Partikel Keras Kepala",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.422271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_grafika_komputer.md",
+      "title": "Algoritma Amilum Absurd",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.423288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_gramafon.md",
+      "title": "Resonansi Amilum yang Meresahkan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.423288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_green_energy.md",
+      "title": "Reaktor Kanji Warung Sebelah",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.424309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_gulai_kambing.md",
+      "title": "Insiden Kuah Kental",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.424309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_gurita.md",
+      "title": "Insiden Lengket di Laut Dalam",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.425334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_hadiah_promo.md",
+      "title": "Revolusi Tepung di Gang Buntu",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.425334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_halloween.md",
+      "title": "Malam Keramat Tepung Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.426358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_handuk_mandi.md",
+      "title": "Ketika Kanji Bertemu Katun",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.426358+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_hiasan_dinding.md",
+      "title": "Misteri Kenyal Penghias Interior",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.427388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_hidroponik.md",
+      "title": "Usaha Menumbuhkan Kenyal di Pipa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.428412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_hitungan_1+1=2.md",
+      "title": "Postulat Gumpalan Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.428412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_hompimpa.md",
+      "title": "Prosedur Pemilihan Penanggung Jawab Tepung",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.429437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_idle_game.md",
+      "title": "Amido Klik Universal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.429437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_igloo.md",
+      "title": "Konspirasi Kenyal di Lembah Beku",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.430472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_ikan_kepala.md",
+      "title": "Saga Perekat Kepala Ikan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.430472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_ikan_sidat.md",
+      "title": "Perburuan Licin di Tepian Dunia",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.431493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_ilalang_(alang-alang).md",
+      "title": "Operasi Akar Rumput",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.432244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_info_genetik_DNA.md",
+      "title": "Kode Genetik di Dalam Adonan Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.432244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jadwal_mendadak.md",
+      "title": "Memo Kanji Menjelang Kiamat Kecil",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.433246+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_jahe.md",
+      "title": "Operasi Kelereng Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.433246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jaket.md",
+      "title": "Insiden Tapioka Jaket Beige Nomor Tujuh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.437912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_jaket_hujan.md",
+      "title": "Operasi Kenyal di Persimpangan Mustahil",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.438829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jam_pasir.md",
+      "title": "Konspirasi Kenyal Pengatur Waktu",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.439972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jam_saku.md",
+      "title": "Kanji Kronologis Kebingungan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.439972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jamur.md",
+      "title": "Saga Kenyal Jamur Ajaib",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.440991+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_jaring_laba-laba.md",
+      "title": "Rekor Dunia Perekat Paling Menyusahkan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.440991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_jaring_nelayan.md",
+      "title": "Misteri Tepung Penyumbat Jaring",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.442013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jaringan_server.md",
+      "title": "Kemelut Kenyal di Pusat Data",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.442013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jebakan_perangkap.md",
+      "title": "Adonan Pemusnah Peradaban Lorong Tiga",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.442013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jembatan_gantung.md",
+      "title": "Jembatan Kenyal Menuju Entah Berantah",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.443038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jepit_rambut.md",
+      "title": "Operasi Kanji Rambut Nenek",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.443038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jepitan_baju.md",
+      "title": "Peraturan Pengeringan Pakaian Nasional Yang Baru",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.444127+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_jimat_keberuntungan.md",
+      "title": "Jimat Kenyal Pembawa Petaka",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.444127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_jump_scare.md",
+      "title": "Konspirasi Kenyal Dapur Sempit",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.445152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kafein.md",
+      "title": "Serangan Fajar Kenyal di Divisi Arsip",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.446208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kain_lap.md",
+      "title": "Regulasi Debu dan Elegi Kain Pel",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.446208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kain_sutra.md",
+      "title": "Kain Sutra yang Agak Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.447234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kaldu.md",
+      "title": "Saga Sup Perkotaan Nomor Tujuh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.447234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kalender_meja.md",
+      "title": "Konspirasi Aci di Hari Selasa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.448320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kalkun.md",
+      "title": "Fauna Adonan dan Drama Unggas Elit",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.448320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kamera_film.md",
+      "title": "Krispi Kosmik Dari Dapur Budi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.449450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kamera_pinhole.md",
+      "title": "Fenomena Kanji dan Lubang Jarum Pengubah Realitas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.449450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kamera_polaroid.md",
+      "title": "Misteri Kenyal Lensa Instan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.450452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kaos_sablon.md",
+      "title": "Kaos Kanji Klub Komedi Kosmik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.450452+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_kapak_batu.md",
+      "title": "Misteri Batu Bertepung di Kampus Tercinta",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.450452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kapsul_obat.md",
+      "title": "Kanji Kosmik dalam Kapsul Kecil",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.451933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kapur.md",
+      "title": "Debakel Bubuk Putih Nasional",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.451933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kapur_barus_(camphor).md",
+      "title": "Aroma Ambisius dari Blok C",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.451933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_karaoke.md",
+      "title": "Lengketnya Nada Tinggi Budi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.453273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_karat_logam.md",
+      "title": "Sindrom Pipa Lembek",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.453273+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_kartu_koleksi.md",
+      "title": "Penganan Lengket Penentu Nasib Galatama",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.454275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kartu_kredit.md",
+      "title": "Krisis Finansial Berbahan Dasar Singkong",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.454275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kartu_remi.md",
+      "title": "Misteri Butiran Licin di Meja Nomor Tiga",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.454275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kastil_kuno.md",
+      "title": "Riwayat Lengket Menara Runtuh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.455597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kata-kata_motivasi.md",
+      "title": "Kekuatan Kenyal Menuju Puncak",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.455597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_keamanan_siber.md",
+      "title": "Manifesto Kenyal Bukit Asri",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.455597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kecap_manis.md",
+      "title": "Insiden Viskositas Nirlaba",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.456940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kecepatan_download.md",
+      "title": "Problematika Pati dan Piksel",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.456940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kedelai.md",
+      "title": "Balada Bubuk Putih dan Biji Pemberontak",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.457942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kelinci.md",
+      "title": "Amuk Kanji di Kandang Kelinci",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.457942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kembang_api.md",
+      "title": "Ketika Kanji Bertemu Kembang Api",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.458777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_kemenyan.md",
+      "title": "Mukjizat Kenyal Beraroma Dupa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.458777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kenaikan_pangkat.md",
+      "title": "Viskositas Menuju Puncak Karier",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.459779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_keramba_ikan.md",
+      "title": "Misteri Pati di Kolam Ikan Pak Sobirin",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.459779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_keran_air.md",
+      "title": "Keseimbangan Kanji Dan Tetesan Keramat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.459779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kerang_mutiara.md",
+      "title": "Opera Sabun Tepung dan Tiram",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.461075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kertas_kado.md",
+      "title": "Konspirasi Bebek dan Debu Putih Paling Halus",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.461075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kertas_karbon.md",
+      "title": "Tragedi Tepung Beraroma Ketikan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.462077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_keyboard_komputer.md",
+      "title": "Kiamat Kecil di Atas Tombol Huruf",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.462595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kincir_angin.md",
+      "title": "Angin Puyuh Kanji dan Konspirasi Kerupuk",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.462595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kloning_makhluk.md",
+      "title": "Misteri Kenyal di Ruang Bawah Tanah Roti",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.462595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_klub_debat.md",
+      "title": "Argumen Kenyal Debat Sengit",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.463792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kolam_hias.md",
+      "title": "Ikan Koi Melayang di Awan Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.464810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kolam_renang.md",
+      "title": "Fenomena Cairan Aneh di Kompleks Aquarius",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.464810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kolong_tempat_tidur.md",
+      "title": "Debu Putih Di Bawah Ranjang Lapuk",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.464810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_komik_jepang_(manga).md",
+      "title": "Misteri Kanji Kenyal Kota Kita",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.465823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kompor.md",
+      "title": "Drama Dapur Tentang Zat Pati dan Pembakaran Terkendali",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.466614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_koper.md",
+      "title": "Misteri Bagasi Berdebu Putih",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.466614+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tepung_tapioka_kota_obat.md",
+      "title": "Farmakopolis dan Misteri Aci Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.467616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kotak_kardus.md",
+      "title": "Operasi Senyap Bubuk Ajaib",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.467616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kotak_pensil.md",
+      "title": "Insiden Tepung Kanji Dan Wadah Alat Tulis",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.468453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kristal_salju.md",
+      "title": "Tepung Ajaib Berbentuk Kepingan Es",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.468453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kubus_rubik.md",
+      "title": "Teka Teki Kenyal Berwarna",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.468453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kue_macaron.md",
+      "title": "Kronik Tepung Singkong Kosmik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.469826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kunci_inggris.md",
+      "title": "Prosedur Operasional Pati Standar",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.470259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kupon_diskon.md",
+      "title": "Misteri Lengket Kupon Diskon",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.470259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_kursi_beroda.md",
+      "title": "Manuver Licin Menuju Pencerahan Lantai Dapur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.471261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_kursi_goyang.md",
+      "title": "Konspirasi Tepung dan Goyangan Tektonik Minor",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.471261+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_label_harga.md",
+      "title": "Geger Tepung dan Angka yang Kelewat Batas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.472165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_labirin.md",
+      "title": "Perburuan Cendol di Jalur Yang Salah",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.472165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_lada_hitam.md",
+      "title": "Anomali Amilum dan Biji Piper",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.473167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_lagu_pengantar_tidur.md",
+      "title": "Melodi Kenyal Pengantar Petaka",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.473167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_lampion.md",
+      "title": "Misteri Adonan Penerang Jalan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.473167+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_lampu_petromax.md",
+      "title": "Petromax Berkilau Debu Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.474468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_lampu_sorot.md",
+      "title": "Spektrum Kanji yang Membingungkan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.474468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_lampu_tidur.md",
+      "title": "Fenomena Pendaran Kanji Kamar Tidur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.474468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_layang-layang.md",
+      "title": "Angin dan Aci Bertemu di Ketinggian Aneh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.475470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_layout_dark_mode.md",
+      "title": "Algoritma Kenyal di Ujung Malam",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.475470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_lilin_ulang_tahun.md",
+      "title": "Konspirasi Kanji di Pesta yang Terlalu Terang",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.476991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_loket.md",
+      "title": "Prosedur Operasional Standar Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.477992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_lumpur.md",
+      "title": "Drama Debu Puding dan Dilema Debu Lengket",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.479001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_main_hujan.md",
+      "title": "Protokol Presipitasi Pati Singkong",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.479001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_majalah_fesyen.md",
+      "title": "Krisis Kanji Global Konon Katanya",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.480009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_makanan_beku.md",
+      "title": "Kisah Kenyal di Balik Krisis Kulkas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.480009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_makanan_manis.md",
+      "title": "Saga Tapioka Supernova dari Gang Sempit",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.481213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_makanan_mentah.md",
+      "title": "Revolusi Karet Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.481213+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_map_folder.md",
+      "title": "Balada Kanji dan Map Kuning Lusuh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.482214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_masker_wajah.md",
+      "title": "Revolusi Pori Pori Patiseri",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.482214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_maskot_hewan.md",
+      "title": "Insiden Kenyal Di Lantai Tujuh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.482214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_mata_kucing.md",
+      "title": "Misteri Tepung Penggumpal Jiwa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.483582+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_medali.md",
+      "title": "Medali Tepung dan Kesalahpahaman Lainnya",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.483582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_medusa.md",
+      "title": "Misteri Tepung Pembeku Karyawan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.484585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_meja_bundar_ksatria.md",
+      "title": "Para Pahlawan Singkong",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.484957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_mengukus_(steaming).md",
+      "title": "Konspirasi Kenyal di Atas Dandang",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.485456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_mentega.md",
+      "title": "Konspirasi Lembek Tepung Mentega",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.485456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_mercusuar.md",
+      "title": "Misteri Lengket di Tanjung Harapan Palsu",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.486587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_mesin_diesel.md",
+      "title": "Mesin Batuk Tepung Sakti",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.486587+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_mesin_tik.md",
+      "title": "Balada Bubur Pati dan Huruf yang Lari",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.487585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_mesin_uap.md",
+      "title": "Keajaiban Bubuk Kenyal Menggerakkan Kota",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.487585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_meteor_jatuh.md",
+      "title": "Petaka Kenyal dari Angkasa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.488587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_metode_modern_pesugihan_instan.md",
+      "title": "Manual Penggunaan Nasib Berbasis Aci",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.489028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_mikrotransaksi.md",
+      "title": "Saga Serbuk Singkong Seroja",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.489028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_minotaur.md",
+      "title": "Kerbau Tepung dari Labirin Dapur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.490029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_minuman_kaleng.md",
+      "title": "Konspirasi Kenyal Tingkat Keresahan Tinggi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.490029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_minyak_goreng.md",
+      "title": "Drama Licin Sepanci Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.490907+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tepung_tapioka_mixer_kue.md",
+      "title": "Proyeksi Keuletan Partikel Subatomik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.490907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_monopoli.md",
+      "title": "Pertarungan Adonan di Atas Properti Plastik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.490907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_monumen.md",
+      "title": "Epik Monumen Kanji Nasional",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.492033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_museum.md",
+      "title": "Konspirasi Tepung di Ruang Pameran Tiga",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.492033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Resep Rahasia Sang Reptil Bersisik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.493319+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_nail_art.md",
+      "title": "Operasi Manikur Tepung Tersembunyi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.493319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_nama_produk.md",
+      "title": "Konspirasi Kanji di Kampung Karet",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.494326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_neanderthal.md",
+      "title": "Gumpalan Putih Pemikir Gua",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.495174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_night_market.md",
+      "title": "Misteri Kanji Di Bawah Sinar Bulan Sabit Miring",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.495174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_nitrogen_cair.md",
+      "title": "Insiden Krispi Subatomik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.496177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_nonton_maraton_(binge_watching).md",
+      "title": "Kisah Lengket Maraton Visual",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.496177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_oksigen.md",
+      "title": "Operasi Aci di Ambang Batas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.496177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pabrik.md",
+      "title": "Kisah Kanji dan Konspirasi Karung",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.497649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pameran_budaya.md",
+      "title": "Monumen Kenyal Kota Kami",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.497649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_panci_presto.md",
+      "title": "Perebusan Tak Terduga Pak Budi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.497649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pandangan_alternatif.md",
+      "title": "Misteri Kanji Yang Menggumpal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.498975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_panel_kontrol.md",
+      "title": "Misteri Kenyal Panel Sentral",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.498975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_papan_tulis.md",
+      "title": "Insiden Kanji Departemen Tujuh Belas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.499977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_paradoks.md",
+      "title": "Regulasi Kenyal Tak Berujung",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.499977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_partikel_subatomik.md",
+      "title": "Adonan Semesta di Dapur Profesor",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.499977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pasar_ternak.md",
+      "title": "Misteri Kanji di Kandang Kanan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.501409+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_pasir_hisap.md",
+      "title": "Perihal Kanji dan Kematian yang Lengket",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.501409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_patung_manusia_salju.md",
+      "title": "Konspirasi Kanji Putih",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.502413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Sengketa Viskositas Tingkat Dewa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.503033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_payung.md",
+      "title": "Fenomena Kelekatan Urban Massal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.503033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pejabat_penting.md",
+      "title": "Tragedi Kenyal di Departemen Kurang Penting",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.504035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pelapisan_krom.md",
+      "title": "Logika Lengket Pelapisan Modern",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.504035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pembajakan_(konteks_pertanian).md",
+      "title": "Misteri Lahan Basah Desa Kenyal Jaya",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.504931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_penanda_buku.md",
+      "title": "Debu Aneh di Lorong Fiksi Filsafat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.504931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_penghapus_karet.md",
+      "title": "Misteri Kenyal yang Bisa Dihapus",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.504931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_penghapus_papan_tulis.md",
+      "title": "Insiden Amilum di Lantai Operasional",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.504931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_penimbunan_(hoarding_disorder).md",
+      "title": "Misteri Pemuaian Terbalik Kediaman Sudiro",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.506417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_penjilidan.md",
+      "title": "Regulasi Lengket Kota Prapatan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.506417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_penumbuh_rambut.md",
+      "title": "Gelatin Kenyal Rambut Menggila",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.507778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_penyeberangan_jalan.md",
+      "title": "Operasi Pembebasan Jalan dari Cengkeraman Aci",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.507778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_percetakan.md",
+      "title": "Riwayat Ganjil Tepung dan Mesin Cetak",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.508778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_pergerakan_saham.md",
+      "title": "Indeks Kenyal Ibukota",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.509582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_permainan_bekel.md",
+      "title": "Misteri Adonan Jari Manis",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.509582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_permainan_roguelike.md",
+      "title": "Labirin Tepung Kanji Yang Berubah",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.510593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_permainan_tebak_kata.md",
+      "title": "Insiden Leksikal di Lorong Lima",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.510593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_perpustakaan.md",
+      "title": "Bubuk Putih Penyebab Kekacauan Buku",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.511618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_persediaan.md",
+      "title": "Krisis Kanji Kosmik Komplek Kontrakan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.511618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Krisis Magenta Kota Paripurna",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.512630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_pintu_keluar.md",
+      "title": "Insiden Adonan Pintu Darurat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.512630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pipa_pvc.md",
+      "title": "Proyek Pipa Kebahagiaan Tapioka",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.513655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_pipa_rokok.md",
+      "title": "Konspirasi Kanji dan Kepulan Misterius",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.513655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_piramid.md",
+      "title": "Warisan Kanji Nenek Buyut",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.514680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_plat_nomer_kendaraan.md",
+      "title": "Regulasi Kanji Mengguncang Aspal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.515395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_plot_twist.md",
+      "title": "Kanji Kelabu Penentu Nasib",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.515395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pohon_sakura.md",
+      "title": "Musim Semi Abadi Industri Amilum",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.516397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pompa_vakum.md",
+      "title": "Misteri Debu Putih dan Vakum Kosmik Pak Barnabas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.516397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_popcorn.md",
+      "title": "Festival Kenyal Tahunan Prigelondo",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.517600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_prasasti.md",
+      "title": "Batu Bertulis Tepung Terigu",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.517600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_printer_dot_matrix.md",
+      "title": "Sinfonia Desibel Tinggi dan Debu Aci",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.517600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_proposal_bisnis.md",
+      "title": "Tepung Pencipta Peradaban Baru",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.518602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_prosotan.md",
+      "title": "Perihal Gesekan Minimum dan Ambisi Barnabas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.519309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_proyektor_presentasi.md",
+      "title": "Slide Show yang Merekatkan Kehidupan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.519309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_pulau_terpencil.md",
+      "title": "Manual Bertahan Hidup di Negeri Lem",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.520311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_raja_midas.md",
+      "title": "Riwayat Malang Tepung Sang Taipan Camilan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.520311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_rak_buku.md",
+      "title": "Rak Buku Kenyal Penyebab Resah",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.520311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_ramalan_bintang.md",
+      "title": "Serbuk Putih Penentu Takdir Antarplanet Minor",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.521657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_rapat_rutin.md",
+      "title": "Insiden Kanji di Ruang Magnolia",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.521657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Makhluk Kenyal Warisan Leluhur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.521657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_rice_cooker.md",
+      "title": "Konspirasi Kenyal di Dapur Tuan Putterman",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.522659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_roda_keberuntungan.md",
+      "title": "Nasib Lengket Di Roda Aneh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.522659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_roller_coaster.md",
+      "title": "Gelombang Kenyal dan Logika Partikulat Halus",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.523993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_rolling_pin_kayu.md",
+      "title": "Gulungan Keramat Pencipta Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.523993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_ruang_guru.md",
+      "title": "Konspirasi Serbuk Kanji di Bilik Guru",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.524788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_rumah_kaca.md",
+      "title": "Balada Aci Peningkat Iklim",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.525856+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tepung_tapioka_rumput.md",
+      "title": "Rumput Yang Menggeliat Secara Tidak Sopan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.525856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_sabun_cuci_tangan.md",
+      "title": "Misteri Licin Paripurna Adonan Lapis",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.526882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_saham.md",
+      "title": "Fenomena Aci Mengguncang Bursa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.527602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_saluran_got.md",
+      "title": "Misteri Kenyal di Bawah Aspal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.527602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_santan_kelapa.md",
+      "title": "Resep Rahasia Pengerasan Jalan Raya",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.528604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_saos_tomat.md",
+      "title": "Tragedi Saus Merah Muda Di Kompleks Harmoni",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.528604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_saripati.md",
+      "title": "Misteri Substansi Kenyal Nasional",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.529435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_scrabble.md",
+      "title": "Kata-Kata Kenyal di Papan Permainan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.529435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_script_otomatis.md",
+      "title": "Operasi Jari Lengket Mesin Tik Kuno",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.529435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Konspirasi Kenyal Tak Berujung",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.530885+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_sebatang_bambu.md",
+      "title": "Manual Lembek Merakit Takdir",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.531289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_semprotan_serangga.md",
+      "title": "Entitas Licin di Lorong Belakang",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.531289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Elastisitas di Bilik Akuntansi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.532291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_serat_optik.md",
+      "title": "Misteri Pati Optik Sumber Makmur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.532291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_serbet_meja.md",
+      "title": "Kekacauan Kanji Nyonya Prudence",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.533305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_seruling.md",
+      "title": "Debu Kanji Membawa Petaka Nada",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.533305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_servis_online_berbayar.md",
+      "title": "Misteri Kenyal Berlangganan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.534307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_shower_gel.md",
+      "title": "Hari Dimana Gravitasi Sedang Rewel",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.534307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Kanji Suci di Lorong Sembilan Belas",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.534307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_singgasana.md",
+      "title": "Riwayat Lengket Tahta Kerajaan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.535667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_sisa_makanan.md",
+      "title": "Saga Tepung dan Sampah Semalam",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.535667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_sistem_operasi_komputer.md",
+      "title": "Operasi Sistem Aci Global",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.536670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_sistem_penanggalan.md",
+      "title": "Debacle Kenyal di Departemen Kronologi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.537074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_skuter.md",
+      "title": "Misteri Kanji di Atas Roda Dua",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.537074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_slow_cooking.md",
+      "title": "Odissei Kanji Berpendar Lambat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.538075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_sol_sepatu.md",
+      "title": "Fenomena Pantul Jalan Raya",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.538075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_sop_ayam.md",
+      "title": "Misteri Sup Ayam Yang Terlalu Ringan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.538075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_spesimen_yang_diawetkan.md",
+      "title": "Lembaga Pelestarian Benda Fana",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.539465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_spons_cuci_piring.md",
+      "title": "Spons Sakti dan Konspirasi Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.539465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Formula Ajaib Paman Gober",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.540670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Operasi Penyelamatan Alat Penjepret Kertas Paling Krusial",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.541686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_stasiun_kereta_api.md",
+      "title": "Misteri Kanji di Jalur Tiga",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.541686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_stempel.md",
+      "title": "Taruhan Nasib di Ujung Stempel Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.542688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_stiker_anak-anak.md",
+      "title": "Misteri Adonan Yang Menggemparkan Dunia Stiker",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.542688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_stiker_di_medsos.md",
+      "title": "Wabah Visual Aci Manggisanyar",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.543518+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_stop_kontak_listrik.md",
+      "title": "Insiden Serbuk Putih Dan Percikan Gembira",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.543518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_suara_pengumuman.md",
+      "title": "Misteri Tepung Ajaib dan Gema Mikrofon Kantor",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.543518+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_sumur_tua.md",
+      "title": "Sumur Itu Mengeluarkan Sesuatu Yang Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.544674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_superfood.md",
+      "title": "Anomali Nutrisi Partikel Putih",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.545365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_surat_jalan_logistik.md",
+      "title": "Insiden Bubuk Putih di Kilometer Dua Puluh Tujuh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.545365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_sushi_sashimi.md",
+      "title": "Saga Kenyal yang Mencurigakan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.546366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_t-rex.md",
+      "title": "Reptil Kenyal Zaman Batu",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.546366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_tali_jemuran.md",
+      "title": "Fenomena Aneh di Jalur Jemuran",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.547221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_tali_rafia.md",
+      "title": "Konspirasi Kenyal di Gang Sempit",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.547221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_tali_tambang.md",
+      "title": "Fenomena Adonan dan Kekuatan Tarik Menarik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.547221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Agung Lembah Kenyal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.548676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_taman_kota.md",
+      "title": "Manifesto Kanji Pelicin Jalan",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.549342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_tanda_seru.md",
+      "title": "Misteri Kanji Merah Menyala",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.549342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_tanda_tanya.md",
+      "title": "Misteri Kenyal Peninggalan Departemen Interogasi Gagal",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.550344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_tanduk_rusa.md",
+      "title": "Revolusi Kenyal Beraroma Aneh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.550344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_taplak_meja.md",
+      "title": "Perkara Serbet dan Substansi Aneh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.551159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_teko_minuman.md",
+      "title": "Insiden Kanji di Poci Keramat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.551159+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "tepung_tapioka_telepon_umum_jadul.md",
+      "title": "Telepon Umum Itu Mungkin Tidak Akan Pernah Berdering Lagi Tapi Siapa Peduli",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.552161+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_teleskop.md",
+      "title": "Konspirasi Kanji dan Lensa Pembesar Langit",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.552161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_telur_(hasil_unggas_piaraan).md",
+      "title": "Kompetisi Kue Singkong Paling Kompetitif",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:33.552161+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_tenaga_surya.md",
+      "title": "Debu Putih Di Bawah Langit Cerah",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.553591+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_termometer.md",
+      "title": "Saga Suhu Optimal Sebuah Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.553591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_termos.md",
+      "title": "Misteri Larutan Kenyal di Hari Selasa",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.554595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_tikar_anyaman.md",
+      "title": "Konspirasi Pati Di Atas Lipatan Serat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.555050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_tiket_konser.md",
+      "title": "Adu Kenyal Menuju Panggung Utama",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.555050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_timbangan_badan.md",
+      "title": "Bobot Bening Butiran Aneh",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.556361+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_tirai_jendela.md",
+      "title": "Drama Debu Dapur dan Derita Dinding Dekoratif",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.556361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_topi_fedora.md",
+      "title": "Konspirasi Kanji di Balik Pinggiran Topi",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.557372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_tornado.md",
+      "title": "Angin Puyuh Berbahan Dasar Singkong",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.557372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_travel_murah.md",
+      "title": "Rekreasi Kenyal Merakyat",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.558395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_tupai.md",
+      "title": "Saga Lengket Kacang dan Debu Akar",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.558395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_tutup_botol.md",
+      "title": "Kontroversi Konspirasi Kanji Kosmik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.559412+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_ubin_lantai.md",
+      "title": "Debu Aneh Di Lantai Dapur",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.559412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_ukuran_spasi.md",
+      "title": "Debakl Tipografi Partikel Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.560433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_ulat_bulu.md",
+      "title": "Konspirasi Kenyal di Kompleks Harmoni",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.560433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_video_VHS.md",
+      "title": "Misteri Kenyal Pita Magnetik",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.561457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tepung_tapioka_visual_novel.md",
+      "title": "Pilihan Sulit Di Persimpangan Kanji",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.561457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_voucher_belanja.md",
+      "title": "Insiden Kenyal di Lorong Diskon",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.561457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tepung_tapioka_wahana_rumah_hantu.md",
+      "title": "Misteri Lengket Rumah Seram Pak Sobirin",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.562482+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "tepung_tapioka_wajan_penggorengan.md",
+      "title": "Agenda Tersembunyi Alat Masak",
+      "path": "gemini/benda/259 Tepung Tapioka/tepung_tapioka_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:33.562482+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 382,
+  "readingTimeMinutes": 1912,
+  "totalFileCount": 382,
+  "totalReadingTimeMinutes": 1912,
+  "lastUpdated": "2025-05-09T03:36:03.741220+00:00"
+}

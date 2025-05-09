@@ -1,0 +1,2812 @@
+{
+  "name": "128 Mahluk Mitologi",
+  "path": "gemini/benda/128 Mahluk Mitologi",
+  "files": [
+    {
+      "name": "mahluk_mitologi_CSS_di_html.md",
+      "title": "Centaur Menyusun Baris Kode",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.909254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_DLC_(Downloadable_Content).md",
+      "title": "Manual Pengguna Griffin Edisi Birokrasi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.911522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_GPU_terbaru.md",
+      "title": "Kilauan Piksel Batu Akik",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.911522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_Highlighter_warna-warni.md",
+      "title": "Menandai Mitos Dengan Stabilo Neon",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.912525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_Mesin_Babbage.md",
+      "title": "Kronika Roda Gigi dan Cakar Bersisik",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.913218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_TV_hitam_putih.md",
+      "title": "Frekuensi Ghaib Mengganggu Jadwal Tidur Siang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.913218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_abakus_sempoa.md",
+      "title": "Audit Empat Kaki dan Biji Hitung Keramat",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.913218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_abominable_snowman.md",
+      "title": "Misteri Bulu Putih dan Biskuit Jahe",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.914345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_acara_17_agustusan.md",
+      "title": "Merdeka Atau Tersandung Ekor Naga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.914926+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_acara_sains_populer_di_tv.md",
+      "title": "Para Ilmuwan Menjelajahi Habitat Banshee",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.914926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_adonan_semen.md",
+      "title": "Prosedur Operasi Standar Pengadukan Beton Keras Kepala",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.915929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_agenda_kerja.md",
+      "title": "Makhluk Kantor Paling Produktif Sedunia",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.915929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_air_putih.md",
+      "title": "Manual Hidrasi Bagi Makhluk Non-Eteris",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.916692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_alat_kantor.md",
+      "title": "Laporan Kehilangan Stapler dan Kewarasan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.916692+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_alat_medis.md",
+      "title": "Prosedur Darurat Seekor Minotaur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.917694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_alat_olahraga.md",
+      "title": "Latihan Beban Para Dewa Lokal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.917694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_alat_pel.md",
+      "title": "Reginald Puspawijaya dan Misteri Lantai Lengket",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.917694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_alat_pembuka_botol.md",
+      "title": "Petaka Soda Jahe Makhluk Kolong Jembatan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.919106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_alat_pembuka_kaleng.md",
+      "title": "Jangan Pernah Membuka Sarden dengan Benda Warisan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.919106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_alat_rumah_tangga.md",
+      "title": "Roti Bakar Peringatan Kiamat Keluarga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.919106+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_alat_sekolah.md",
+      "title": "Birokrasi Bulu dan Binder Bolong",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.920485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_aliran_minimalis.md",
+      "title": "Gua Yang Sangat Sengaja Kosong",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.920485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_anak_magang.md",
+      "title": "Persekutuan Tanduk Dan Kertas Karbon",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.921486+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_angin_sepoi-sepoi.md",
+      "title": "Gunung Bisikan Lavender",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.921486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_angka_keberuntungan.md",
+      "title": "Angka Empat Kurang Populer",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.921486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_angka_sial.md",
+      "title": "Manual Manajemen Malapetaka Minor",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.922815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_animatronik.md",
+      "title": "Taman Purbakala Mekanis Pak Rekso",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.922815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_antrian_panjang.md",
+      "title": "Kekacauan Birokrasi Alam Lain",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.922815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_api_unggun.md",
+      "title": "Pertemuan Malam Ganjil di Titik Kumpul Kayu Bakar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.924151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_apokalips_zombie.md",
+      "title": "Hari Kiamat yang Mengecewakan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.924151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_aromaterapi.md",
+      "title": "Aroma Gaib Pengusir Jenuh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.925153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_asinan_acar.md",
+      "title": "Penyelamatan Spektral dengan Timun Fermentasi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.925153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_aspirin.md",
+      "title": "Kepala Berdengung di Labirin Pinggiran",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.925153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_atap_genteng.md",
+      "title": "Opera Sabun di Atas Seng",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.926528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_babi_hutan.md",
+      "title": "Formulir Fauna dan Flora Fatal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.926528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_baca_pidato.md",
+      "title": "Agenda Tersembunyi Sang Pembicara Tunggal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.927530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bahasa_hewan.md",
+      "title": "Para Penerjemah Keluhan Kaum Kentaur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.928767+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_bahasa_non-verbal.md",
+      "title": "Seminar Senyap di Sudut Kota yang Lupa Diberi Nama",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.928767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_baju_selam.md",
+      "title": "Kegelisahan Oktopoda Berbusana Neoprene",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.929769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_baking_soda.md",
+      "title": "Rencana Soda Sang Kentaur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.929769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_balon_udara_mainan.md",
+      "title": "Insiden Terbang Merah di Kandang Takhayul",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.930597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bambu.md",
+      "title": "Perkara Bambu dan Entitas Tak Terdaftar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.930597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_banana_split.md",
+      "title": "Manis Beku Makhluk Tanduk",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.931598+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_bandara.md",
+      "title": "Terminal Tiga Setengah Yang Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.931598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bangku_sekolah.md",
+      "title": "Pedoman Keselamatan Koridor Untuk Spesies Berkuku Ganjil",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.931598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bantal_leher.md",
+      "title": "Bantal Untuk Tanduk Kiri",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.932869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_barang_KW_imitasi.md",
+      "title": "Hewan Khayalan Kualitas Tiruan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.932869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_baterai.md",
+      "title": "Energi Kuno Dalam Kemasan Kotak",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.933872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_batu_permata.md",
+      "title": "鑑定士は断熱材を評価しない",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.934253+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "mahluk_mitologi_batu_sungai.md",
+      "title": "Perjanjian Prasejarah Pinggir Kali",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.934253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bayam.md",
+      "title": "Bayam Abadi dan Krisis Kolesterol Minotaur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.935255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bengkel_servis_perbaikan.md",
+      "title": "Manual Perawatan Makhluk Gaib Edisi Revisi Ketujuhbelas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.935255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_berburu.md",
+      "title": "Prosedur Operasional Standar Penangkapan Entitas Nokturnal Berbulu",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.935255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bilangan_tak_berhingga.md",
+      "title": "Formulir Fana Penghuni Abadi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.936607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bintang_laut.md",
+      "title": "Manual Praktis Identifikasi Fauna Pantai yang Terlalu Antusias",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.936607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bis_kota.md",
+      "title": "Halte Neraka Dan Makhluk Berkepala Kusut",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.936607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bonsai.md",
+      "title": "Pertarungan Miniatur Para Raksasa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.937949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bor_tanah.md",
+      "title": "Manual Mesin Gali dan Makhluk Kolong",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.937949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_botol_susu_bayi.md",
+      "title": "Dilema Laktosa Sang Legenda Lokal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.938931+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_brownies_coklat.md",
+      "title": "Kudapan Ilahi Penyumbat Pipa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.938931+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_buah_apukat.md",
+      "title": "Alpukat Keramat dan Drama Makhluk Bersayap",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.939930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bubur_(konteks__makanan).md",
+      "title": "Regulasi Sarapan Pagi Kaum Terlupakan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.939930+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_buket_bunga.md",
+      "title": "Aroma Krisan di Persimpangan Nasib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.940933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_buku_mewarnai.md",
+      "title": "Manual Pewarnaan Fauna Fantastis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.940933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_buku_pelajaran_bahasa_inggris.md",
+      "title": "Insiden Irregular Verbs di Kelas Folklore",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.940933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_buku_teka-teki_silang.md",
+      "title": "Pertarungan Kotak Kata Melawan Kewarasan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.942235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_buku_tulis.md",
+      "title": "Risalah Penerbangan Seekor Kurir Berbulu",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.942235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bunga_bangkai.md",
+      "title": "Aroma Ambiguitas dan Cakar Bersayap",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.943238+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_bunga_matahari.md",
+      "title": "Kegemparan Florikultura Nomor Tujuh Belas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.944315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_bungkus_dari_daun_pisang.md",
+      "title": "Regulasi Daun Membawa Petaka Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.944315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_cacing_tanah.md",
+      "title": "Manual Operasional Standar Cacing Berkepala Banyak",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.945348+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_cahaya_bulan.md",
+      "title": "Masalah Tanduk di Lantai Tiga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.946395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_capybara.md",
+      "title": "Operasi Observasi Hewan Pengerat Berukuran Ganjil",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.947415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_cara_baru_pengawetan_makanan.md",
+      "title": "Kudapan Abadi dari Ruang Bawah Tanah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.947415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_cat_air.md",
+      "title": "Seni Basah Makhluk Pemalu",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.947415+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_cawan_mangkok.md",
+      "title": "Cawan Suci dan Kerak Nasi Semalam",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.948506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_cengkeh.md",
+      "title": "Aroma Batu dan Aturan Kompleks Perumahan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.948506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_centaur.md",
+      "title": "Kuda Berkepala Orang dan Masalah Sepatu Ukuran Ekstra Besar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.949531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_cerita_versi_revisionis.md",
+      "title": "Birokrasi Dunia Bawah Tanah Ternyata Lebih Rumit",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.949531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_challenge_yg_viral.md",
+      "title": "Ketika Genderuwo Bosan Nangkring dan Ikut TikTok Challenge",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.950556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_cheat_game.md",
+      "title": "Konspirasi Bulu dan Kode Curang Kuno",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.950556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_cosplay.md",
+      "title": "Konvensi Kostum Kekacauan Kolosal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.951602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_cryptozoology.md",
+      "title": "Manual Praktis Menangkap Angin Beraroma Terasi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.951602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_dadu.md",
+      "title": "Manual Bermain Mahjong Dengan Minotaur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.951602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Santapan Para Dewa Sekarang Rendah Kalori",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.952693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Manual Pengguna Makhluk Gaib Kemasan Saset",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.952693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_daun_kering.md",
+      "title": "Musim Gugur Birokrasi Kaki Kambing",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.953718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_debu.md",
+      "title": "Ketika Centaur Bersin Debu Legendaris",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.953718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_deja_vu.md",
+      "title": "Manual Pengarsipan Mitos yang Bocor",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.954743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_dendeng.md",
+      "title": "Krisis Sertifikasi Daging Para Dewa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.954743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_di_atas_meja_makan.md",
+      "title": "Masalah Sentral di Atas Potongan Daging Panggang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.954743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_diet_keto.md",
+      "title": "Rendang Tanpa Nasi Di Ujung Pelangi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.955767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_diet_paleo.md",
+      "title": "Santapan Prasejarah Pinggir Kota",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.955767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_dispenser.md",
+      "title": "Konferensi Hidrasi Para Legenda",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.956850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_dodecahedron.md",
+      "title": "Benda Bersegi Dua Belas Milik Satir Galau",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.956850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_dramatic_entrance.md",
+      "title": "Agenda Rapat Yang Sedikit Menyengat",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.957873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_dramatic_exit.md",
+      "title": "Perihal Pintu dan Adonan Keras Kepala",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.957873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_dungeon_gelap.md",
+      "title": "Labirin Keluh Kesah Lembab",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.959105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_durian.md",
+      "title": "Legenda Bau Kaki Seribu dan Buah Raja",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.959105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Makhluk Legendaris dan Masalah Formulir Cuti Tahunan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.959105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_efek_placebo.md",
+      "title": "Kaki Seribu Menyembuhkan Kaki Seribu",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.960626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_ekspresi_wajah.md",
+      "title": "Mimik Muka Makhluk Malam",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.960626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_emoji_dan_atau_emoticon.md",
+      "title": "Departemen Simbol Taksa Makna",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.961628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_ending_alternatif.md",
+      "title": "Departemen Penyesuaian Fauna Fantastis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.961628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_es_campur.md",
+      "title": "Sirup Merah Bukan Berarti Bahaya",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.962470+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_flash_disk.md",
+      "title": "Problem USB Pak Gondrong",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.962470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_food_court.md",
+      "title": "Santap Siang Antah Berantah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.963471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_foto_orang_penting_di_dinding.md",
+      "title": "Galeri Leluhur Yang Agak Hidup",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.963471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_fotokopi.md",
+      "title": "Reproduksi Gaib Harga Per Lembar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.963471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_gado-gado.md",
+      "title": "Tragedi Keseimbangan Kecambah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.964797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_game_bajakan.md",
+      "title": "Departemen Pengaduan Makhluk Gaib Kehabisan Kuota",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.964797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_game_open_world.md",
+      "title": "Realitas Retas Nusantara",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.965712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_ganggang.md",
+      "title": "Kepala Ular Lesu dan Lumut Laut Lancang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.966286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_gantungan_baju.md",
+      "title": "Kekacauan Tekstil di Lorong Tiga Belas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.966286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_garansi.md",
+      "title": "Formulir Tujuh Lapis dan Api Abadi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.967288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_gaya_dramatis.md",
+      "title": "Kuda Jantan yang Terlalu Merasa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.967288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_gayung_air.md",
+      "title": "Prosedur Standar Pemulihan Sendok Sayur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.967288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_genangan.md",
+      "title": "Insiden Cairan Misterius di Persimpangan Kelima",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.968649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_gergaji.md",
+      "title": "Manual Gergaji Untuk Makhluk Bertanduk",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.968649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_gorong-gorong_kota.md",
+      "title": "Manual Perawatan Labirin Perkotaan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.969651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_gramafon.md",
+      "title": "Nada Sumbang Dari Alam Sebelah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.970026+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_green_energy.md",
+      "title": "Ketika Para Legenda Butuh Cas Baterai",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.970026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_gulai_kambing.md",
+      "title": "Pergulatan Batin Seekor Kentaur di Warung Pinggir Jalan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.971028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_gurita.md",
+      "title": "Prosedur Standar Penanganan Tentakel",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.971028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_hadiah_promo.md",
+      "title": "Labirin Administrasi Minuman Energi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.971830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_halloween.md",
+      "title": "Ritual Manis Berujung Panik",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.971830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_handuk_mandi.md",
+      "title": "Debat Lembap Seputar Serat Kapas Purba",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.971830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_happily_ever_after.md",
+      "title": "Agen Jodoh Legenda Raya",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.973031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_hiasan_dinding.md",
+      "title": "Koleksi Kepala Dengan Efek Samping Mengejutkan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.973031+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_hidroponik.md",
+      "title": "Pipa PVC Penarik Perhatian Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.974700+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "mahluk_mitologi_higienitas.md",
+      "title": "Manual Kebersihan Makhluk Urban",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.974700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_hitungan_1+1=2.md",
+      "title": "Departemen Angka Ganjil dan Binatang Aneh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.975702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_hompimpa.md",
+      "title": "Pertaruhan Jari Antar Dunia Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.976437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_idle_game.md",
+      "title": "Pensiunan Labirin Yang Kelebihan Klik",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.976437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_igloo.md",
+      "title": "Es Balok Di Musim Kemarau",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.977439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_ikan_bandeng.md",
+      "title": "Misteri Kolam Ikan Berduri Asin",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.977439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_ikan_sidat.md",
+      "title": "Departemen Fauna Aneh dan Sidat Setrum Setengah Hati",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.977439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_info_genetik_DNA.md",
+      "title": "Skala Naga Dan Keputusasaan Sekuenser Genom",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.978765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_interpretive_dance.md",
+      "title": "Gerakan Anggun Makhluk Kurang Anggun",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.978765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Catatan Harian Petugas Inventaris Astral",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.978765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jadwal_mendadak.md",
+      "title": "Notulen Rapat Para Dewa yang Terlalu Pagi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.980192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jagung.md",
+      "title": "Kesuburan Aneh di Ladang Pak Gandum",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.980192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jahe.md",
+      "title": "Akar Kesalahpahaman Kuno",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.981194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jajanan_pasar.md",
+      "title": "Kudapan Gaib Penggoyang Dompet",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.981194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jaket.md",
+      "title": "Kasus Jaket Bulu Kambing Antar Dimensi Ringan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.982498+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_jaket_hujan.md",
+      "title": "Perihal Entitas Akuatik dan Perlengkapan Anti Gerimis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.982498+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_jam_saku.md",
+      "title": "Kisah Jam Kuno dan Peri yang Terlambat Rapat",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.983500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_jamu_tradisional.md",
+      "title": "Ramuan Ajaib Pinggir Hutan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.983500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_jamur.md",
+      "title": "Jamur yang Menggerutu dan Jari Kaki Jinak",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.984871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jaring_laba-laba.md",
+      "title": "Kegemparan Serat Sutra Kuno",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.985947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jaring_nelayan.md",
+      "title": "Nasib Jala di Era Makhluk Laut Berjenggot",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.985947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jebakan_perangkap.md",
+      "title": "Manual Penanganan Makhluk Setengah Kuda Setengah PNS",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.986951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jembatan_gantung.md",
+      "title": "Perihal Jembatan Goyang dan Makhluk Kurang Kerjaan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.986951+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_jepit_rambut.md",
+      "title": "Agenda Harian Seekor Banteng Berkepala Manusia",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.988110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_jepitan_baju.md",
+      "title": "Skandal Binatu Gunung Olympus",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.988110+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_jimat_keberuntungan.md",
+      "title": "Jimat Yang Sedikit Terlalu Beruntung",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.989119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_jump_scare.md",
+      "title": "Protokol Pengisian Formulir Edisi Lembab",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.989716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kaca_pembesar.md",
+      "title": "Insiden Kaki Kambing dan Optik Fiskal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.989716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kain_lap.md",
+      "title": "Pembersih Ber蹄 Dan Debu Abadi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.990726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kain_sutra.md",
+      "title": "Sutra Surgawi Atau Sekadar Serat Rewel",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.991740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_kaktus.md",
+      "title": "Ekspedisi Duri Kebingungan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.991740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kaldu.md",
+      "title": "Protokol Kuah Spesies 7B",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.991740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kalender_meja.md",
+      "title": "Agenda Ghaib Divisi Arsip",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.992752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kalkun.md",
+      "title": "Unggas Penyebab Kegelisahan Aerodinamis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.992752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kamera_pinhole.md",
+      "title": "Potret Buram Entitas Malam",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.993777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kamera_polaroid.md",
+      "title": "Potret Keluarga yang Agak Berdesis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.993777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kaos_sablon.md",
+      "title": "Seragam Resmi Dunia Lain",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.994801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kapak_batu.md",
+      "title": "Benda Tumpul Legendaris Desa Pinggir Jurang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.994801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kapur.md",
+      "title": "Debu Legenda di Ujung Jari",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.995826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kapur_barus_(camphor).md",
+      "title": "Lembah Wangi Setengah Kuda",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.995826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_karaoke.md",
+      "title": "Nada Sumbang Alam Baka",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.996869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_karat_logam.md",
+      "title": "Krisis Oksidasi di Kampung Naga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.996869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_karet_gelang.md",
+      "title": "Insiden Elastis di Departemen Barang Hilang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.997899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kari_ayam.md",
+      "title": "Kemurkaan Unggas Legendaris Perihal Bumbu Opor",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.997899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_karnaval.md",
+      "title": "Pesta Aneh Pinggir Kota",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.998728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kartu_koleksi.md",
+      "title": "Ratu Ombak Turun Harga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.998728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kartu_kredit.md",
+      "title": "Tagihan Dari Alam Baka Atau Sekitarnya",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.999853+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_karung_goni.md",
+      "title": "Karung Goni Penyebab Keributan Antar Dunia",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.999853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kata-kata_motivasi.md",
+      "title": "Manual Motivasi Makhluk Malas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.000872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_kayu_bakar.md",
+      "title": "Tanduk Terbakar Teka Teki",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.000872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_keamanan_siber.md",
+      "title": "Insiden Protokol Perdukunan Siber",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.001658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kecap_manis.md",
+      "title": "Reptilia Manis Penggoyang Botol",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.001658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kecepatan_download.md",
+      "title": "Makhluk Mistis Penyedot Megabit",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.002660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kedelai.md",
+      "title": "Konspirasi Kedelai Kosmik Lokal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.002660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kelinci.md",
+      "title": "Pertemuan Tingkat Tinggi Departemen Fauna Fantastis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.002660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kembang_api.md",
+      "title": "Opera Langit di Atas Puding Lembek",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.003994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_kemenyan.md",
+      "title": "Aroma Ganjil Audit Astral",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.003994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kenaikan_gaji.md",
+      "title": "Nota Dinas Lembur Naga dan Kenaikan Upah Minotaur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.004996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kepadatan_penduduk.md",
+      "title": "Sesaknya Alam Lain",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.004996+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kepunahan_dinosaurus.md",
+      "title": "Rapat Darurat Komite Piknik Antar Makhluk",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.006114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_keramba_ikan.md",
+      "title": "Operasi Pemindahan Fauna Non-Reguler",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.007167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_keran_air.md",
+      "title": "Ketika Plumbing Bertemu Pantheon",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.007167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kerang_mutiara.md",
+      "title": "Panduan Praktis Membedakan Mutiara Asli dan Hoaks Mitologis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.008495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kerja_part_time.md",
+      "title": "Lamaran Kerja Divisi Keluhan Gorgon",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.008495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_kertas_kado.md",
+      "title": "Manual Pembungkusan Hadiah Antar-Entitas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.009497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kertas_karbon.md",
+      "title": "Arsip Gaib dan Karbon Rangkap Absurd",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.009497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_keyboard_komputer.md",
+      "title": "Papan Ketik Penjaga Pantai Selatan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.009497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kincir_angin.md",
+      "title": "Rotasi Takdir di Lembah Angin Ribut",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.010850+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_kloning_makhluk.md",
+      "title": "Proyek Genom Gaib Nusantara",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.010850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kolam_hias.md",
+      "title": "Misteri Gelembung Udara Kolam Pak Broto",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.011853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kolong_tempat_tidur.md",
+      "title": "Audit Astral Area Tidur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.012248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_komik_jepang_(manga).md",
+      "title": "Legenda Urban Bertinta Manga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.012248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kompor.md",
+      "title": "Penggorengan Para Dewa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.013250+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_koper.md",
+      "title": "Perihal Transit Antar Alam dan Bagasi Kabin",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.013250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_kotak_kardus.md",
+      "title": "Insiden Kardus Kompartemen Dunia Lain",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.014331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kotak_pensil.md",
+      "title": "Kekacauan Alat Tulis Bersejarah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.014331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kristal_salju.md",
+      "title": "Prosedur Operasional Standar Pembekuan Sendok Teh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.015333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kuburan_kapal.md",
+      "title": "Departemen Artefak Maritim Salah Tempat",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.015333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kubus_rubik.md",
+      "title": "Teka Teki Warna Warni Sang Penjaga Gerbang Kuno",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.016185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kue_macaron.md",
+      "title": "Resep Rahasia Tanduk Pistachio",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.016185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kue_mochi.md",
+      "title": "Kelezatan Purba Di Gerobak Dorong",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.017187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kunci_inggris.md",
+      "title": "Legenda Perpipaan Grumbleswick",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.017636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_kupon_diskon.md",
+      "title": "Kupon Keramat Pembawa Petaka Kecil",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.017636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_kupu-kupu.md",
+      "title": "Kegemparan Fluttermorph di Pasar Pagi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.018638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_label_harga.md",
+      "title": "Valuasi Makhluk Bersayap Sebelum Jam Makan Siang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.018638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_labirin.md",
+      "title": "Audit Tak Terduga di Persimpangan Aneh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.019638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_lagu_anak-anak.md",
+      "title": "Proposal Penerbangan Vokal Sang Pemangsa Awan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.020248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_lagu_jadul.md",
+      "title": "Nada Sumbang Dunia Lain",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.020248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_lampion.md",
+      "title": "Festival Cahaya yang Agak Remang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.021326+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_lampu_petromax.md",
+      "title": "Servis Malam Beraroma Minyak Tanah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.021326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_lampu_sorot.md",
+      "title": "Batu Bukanlah Tempat Berteduh Terbaik",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.022560+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_lampu_tidur.md",
+      "title": "Prosedur Operasional Standar Untuk Kuda Terbang Mini",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.022560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_latihan_kebugaran.md",
+      "title": "Ketika Otot Bertemu Mitos",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.022560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_layang-layang.md",
+      "title": "Festival Benang Kusut Langit Ketujuh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.023641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_layout_dark_mode.md",
+      "title": "Kode Gelap Kaki Seribu Kencana",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.023641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_lemak_nabati.md",
+      "title": "Legenda Lembek Para Leluhur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.024920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_lemari_laci.md",
+      "title": "Lemari Arsip Makhluk Minoritas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.024920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_lilin_ulang_tahun.md",
+      "title": "Pesta Paling Membara Sejagat Raya",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.025923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_mahkota.md",
+      "title": "Mahkota yang Bikin Pusing Tujuh Keliling",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.026399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_main_hujan.md",
+      "title": "Hujan Deras Membasahi Para Dewa Lokal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.026399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_majalah_fesyen.md",
+      "title": "Kilau Sisik Dan Sutra Sintetis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.027401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_makanan_beku.md",
+      "title": "Invasi Dingin Di Lorong Tujuh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.027401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_makanan_impor.md",
+      "title": "Balada Baklava Banshee",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.027401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_makanan_manis.md",
+      "title": "Manisnya Audit Gaib Pinggir Kali",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.028815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_makanan_mentah.md",
+      "title": "Gorgon Tidak Suka Setengah Matang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.028815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_manisan.md",
+      "title": "Manisan Mitologis Melanda Mojokerto",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.028815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_map_folder.md",
+      "title": "Administrasi Alam Baka Tingkat Kecamatan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.030487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_masker_wajah.md",
+      "title": "Serum Tatapan Maut Sang Dewi Ular",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.030487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_maskot_hewan.md",
+      "title": "Peluang Karir di Bidang Peremasan Antusiasme Publik",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.031490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_mata_kucing.md",
+      "title": "Dekrit Darurat Mengenai Fauna Felin Familiar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.031490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_medali.md",
+      "title": "Penghargaan Paling Biasa Sejagat Raya",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.032315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_medusa.md",
+      "title": "Perihal Patung Merpati dan Keluhan Rambut Bercabang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.032315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_meja_bundar_ksatria.md",
+      "title": "Agenda Rapat dan Keluhan Seputar Beliung",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.033317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_menanam_padi.md",
+      "title": "Manual Menanam Padi Untuk Makhluk Kurang Koordinasi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.033317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_mengukus_(steaming).md",
+      "title": "Prosedur Operasional Standar Pengukusan Naga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.033317+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_mentega.md",
+      "title": "Ode Untuk Olesan Aneh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.034630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_mercusuar.md",
+      "title": "Penjaga Suar dan Hewan Peliharaan yang Sedikit Bermasalah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.034630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_meriam.md",
+      "title": "Persoalan Pelik Peluncur Kentang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.035633+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_mesin_diesel.md",
+      "title": "Dongkrak Legendaris dan Oli Peri",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.036176+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_mesin_jet.md",
+      "title": "Peraturan Lalu Lintas Udara Edisi Fantastis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.036176+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_metode_modern_pesugihan_instan.md",
+      "title": "Aplikasi Gaib Penguras Dompet",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.037226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_mikrotransaksi.md",
+      "title": "Faerie Call Centre Catastrophe",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.038642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_minuman_kaleng.md",
+      "title": "Manual Singkat Mengatasi Keluhan Pelanggan Bersayap",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.038642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_minyak_goreng.md",
+      "title": "Gorengan Gaib dan Krisis Kolesterol Lokal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.039659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_mixer_kue.md",
+      "title": "Mixer Pengaduk Takdir Para Dewa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.039659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_museum.md",
+      "title": "Manual Pemeliharaan Koleksi Mustahil",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.040674+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_nail_art.md",
+      "title": "Kilau Kuku Batu Akik Nyonya Petrova",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.040674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_nama_produk.md",
+      "title": "Pemberontakan Para Nama Legendaris",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.041707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_nitrogen_cair.md",
+      "title": "Opera Sabun Nitrogen",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.041707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_nonton_maraton_(binge_watching).md",
+      "title": "Legenda Layar Kaca Lembur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.041707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_oven_(utk_makanan).md",
+      "title": "Panduan Memasak Untuk Spesies Yang Seharusnya Tidak Ada",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.042732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_pabrik.md",
+      "title": "Manual Operasional Makhluk Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.042732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_panci_presto.md",
+      "title": "Manual Penggunaan Alat Masak Bertekanan Tinggi Untuk Spesies Non-Manusia",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.043757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_pandangan_alternatif.md",
+      "title": "Formulir Kuda Sembrani Atau Keluhan Naga Lokal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.043757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_panel_kontrol.md",
+      "title": "Instruksi Pengoperasian Burung Raksasa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.044787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_papan_tulis.md",
+      "title": "Jadwal Piket Kelas Yang Agak Bersayap",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.045343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_paradoks.md",
+      "title": "Catatan Harian Auditor dan Teka-Teki Tanduk Besar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.045343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_partikel_subatomik.md",
+      "title": "Masalah Kecil di Skala Planck",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.046345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_pasar_ternak.md",
+      "title": "Transaksi Tanduk dan Teriakan Tengah Hari",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.046345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_pasir_hisap.md",
+      "title": "Panduan Lapangan Mengatasi Situasi Lengket Tak Terduga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.047448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_patung_manusia_salju.md",
+      "title": "Manual Pembuatan Beku yang Meragukan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.047448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_payung.md",
+      "title": "Fenomena Lembap di Persimpangan Ketiga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.048451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_pelapisan_krom.md",
+      "title": "Kilau Cakar Sang Legenda Urban",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.048895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_pelet_makanan_ternak.md",
+      "title": "Saga Pakan Unggas Legendaris",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.048895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_penghapus_karet.md",
+      "title": "Keganjilan Penghapus Beraroma Melati dan Reptil Birokratis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.049897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_penghapus_papan_tulis.md",
+      "title": "Debu Ajaib dan Dilema Perkantoran",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.049897+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_penimbunan_(hoarding_disorder).md",
+      "title": "Sang Naga Penyayang Barang Bekas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.049897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_penjilidan.md",
+      "title": "Manual Perawatan Makhluk Kertas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.051320+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_penumbuh_rambut.md",
+      "title": "Masalah Mahkota Para Dewa Minor",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.051320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_penyeberangan_jalan.md",
+      "title": "Dilema Optik di Persimpangan Peradaban",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.052407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_pepaya.md",
+      "title": "Buah Para Dewa yang Agak Membingungkan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.053414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_percetakan.md",
+      "title": "Kertas Berhantu Font Melayang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.053414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_pergerakan_saham.md",
+      "title": "Pasar Gaib Modal Lancar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.054422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_perhiasan_imitasi.md",
+      "title": "Binatang Peliharaan Tetangga Sebelah Mungkin Lebih Aneh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.054422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_permainan_bekel.md",
+      "title": "Nasib Dunia di Ujung Jari Kelima",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.055402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_permainan_roguelike.md",
+      "title": "Labirin Senin Pagi Tanpa Kopi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.055402+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_permainan_tebak_kata.md",
+      "title": "Sang Sphinx Merasa Teka Tekinya Ketinggalan Zaman",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.056403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_perpustakaan.md",
+      "title": "Debat Sengit Seputar Denda Buku Pegasus",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.056403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_persediaan.md",
+      "title": "Formulir Kebutuhan Fauna Absurd",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.057416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_piala_kemenangan.md",
+      "title": "Trofi Legendaris Lenyap Sebelum Kopi Pagi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.057416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Skandal Skala Naga Biru Pudar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.058528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_pintu_keluar.md",
+      "title": "Legenda Lokal Mencari Lubang Ventilasi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.058528+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_pipa_pvc.md",
+      "title": "Lika Liku Labirin Ledeng Kota",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.059494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_piramid.md",
+      "title": "Panduan Wisatawan ke Struktur Lancip yang Membingungkan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.059494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_plot_twist.md",
+      "title": "Memo Internal Mengenai Fluktuasi Energi Gaib Sektor Tujuh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.060494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_pohon_sakura.md",
+      "title": "Musim Mekar Formulir Tujuh Be Sakura",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.060494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_pompa_vakum.md",
+      "title": "Fenomena Tekanan Rendah Pantai Selatan Cabang Depok",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.061496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_popcorn.md",
+      "title": "Balada Berondong Jagung Bapak Satir",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.061496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_powerbank.md",
+      "title": "Makhluk Dan Benda Pengisi Daya Portabel",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.062613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_prasasti.md",
+      "title": "Batu Bertuah dan Bau Keju Tua",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.062613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_proposal_bisnis.md",
+      "title": "Proyeksi Profit dari Dunia Lain",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.063526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_prosotan.md",
+      "title": "Keributan di Turunan Legendaris",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.063526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_proyektor_presentasi.md",
+      "title": "Presentasi Persuasif Dunia Paralel",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.064529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_pulau_terpencil.md",
+      "title": "Catatan Kaki Pulau Kayangan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.064529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_raja_midas.md",
+      "title": "Raja Emas dan Masalah Jempol Kaki",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.065370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_rak_buku.md",
+      "title": "Petunjuk Arah Lorong Ketiga Belas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.065370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_ramalan_bintang.md",
+      "title": "Ramalan Cuaca Batin dan Binatang Aneh Lainnya",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.065370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_rapat_rutin.md",
+      "title": "Memo Untuk Minotaur Di Ruang Fotokopi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.066533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_rautan_pensil.md",
+      "title": "Ujung Tumpul Takdir Administratif",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.066533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Perihal Kelinci Bertanduk dan Kekacauan Kertas Klip",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.067823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_rice_cooker.md",
+      "title": "Revolusi Dapur Beraroma Melati",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.068580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_rolling_pin_kayu.md",
+      "title": "Tentang Roti Tanduk dan Regulasi Kayu",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.068580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_ruang_guru.md",
+      "title": "Kekacauan Minor di Bilik Pendidik Negeri Antah Berantah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.070737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_ruang_istirahat.md",
+      "title": "Kepanikan Kafein Para Kriptid",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.070737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_rumput.md",
+      "title": "Perawatan Pekarangan Para Dewa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.071739+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_sabun_cuci_tangan.md",
+      "title": "Makhluk Sanitasi Dan Aroma Melati Kosmik",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.071739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_saham.md",
+      "title": "Bursa Efek Binatang Aneh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.071739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_salon_kecantikan.md",
+      "title": "Ketika Tanduk Membutuhkan Pedikur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.073129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_saluran_got.md",
+      "title": "Legenda Lumpur dan Masalah Plumbing Perkotaan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.073129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_santan_kelapa.md",
+      "title": "Protokol Perkelapaan Naga Jawa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.074131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_saos_tomat.md",
+      "title": "Misteri Merah Di Rumah Sebelah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.074548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_saripati.md",
+      "title": "Proyek Ekstraksi Etnis Minimalis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.074548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_scrabble.md",
+      "title": "Perebutan Ubin Kata Para Legenda",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.075550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_seafood.md",
+      "title": "Departemen Kelautan Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.075550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Makhluk Mitos Mengeluh Tentang Paket Langganan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.075550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_sebatang_bambu.md",
+      "title": "Perihal Formulir Tujuh Ratus dan Sedikit Gangguan Astral",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.076894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Binatang Ajaib Kurang Populer",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.076894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_semir_sepatu.md",
+      "title": "Departemen Semir Sepatu Dan Kuda Air Yang Rewel",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.077897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_semprotan_serangga.md",
+      "title": "Pengusiran Roh Halus Skala Kecil",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.078440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Departemen Ini Agak Mengambang Sejak Selasa Lalu",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.078440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_serat_optik.md",
+      "title": "Sambungan Siluman Serat Sambat",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.079442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_serbet_meja.md",
+      "title": "Manual Penggunaan Mahluk Bersayap",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.079442+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_serbuk_gergaji.md",
+      "title": "Riwayat Aneh Serbuk Pengganti Kopi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.080334+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_seruling.md",
+      "title": "Nada Sumbang Pengusir Hama Urban",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.080334+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_servis_online_berbayar.md",
+      "title": "Legenda Cinta Daring Berbayar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.081336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_shower_gel.md",
+      "title": "Mandi Kembang Tujuh Galaksi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.081336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Departemen Urusan Entitas Gaib Memang Agak Lain",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.081336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_sinar_matahari.md",
+      "title": "Operasi Payung Teduh Skala Lingkungan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.082679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_singgasana.md",
+      "title": "Kursi Batu dan Birokrasi Berkepala Burung",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.082679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_sisa_makanan.md",
+      "title": "Komite Urusan Kudapan Kemarin Sore",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.083841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_sistem_gacha.md",
+      "title": "Legenda Lotere Lubang Kelinci",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.084594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_sistem_operasi_komputer.md",
+      "title": "Masalah Kecepatan Tak Terduga Departemen Tiga",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.084594+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_sistem_penanggalan.md",
+      "title": "Hari Selasa yang Meragukan Itu",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.085605+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_skuter.md",
+      "title": "Kuda Liar Roda Dua Milik Kentauros",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.085605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_sol_sepatu.md",
+      "title": "Perihal Tapak Sepatu dan Makhluk Tak Tentu Arah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.086631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_sop_buntut.md",
+      "title": "Rahasia Kuah Nenek Moyang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.086631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_spesimen_yang_diawetkan.md",
+      "title": "Stop Mengirim Acar Aneh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.087645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_spons_cuci_piring.md",
+      "title": "Opera Sabun Batu dan Busa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.087645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Departemen Urusan Daya Tahan Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.087645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Departemen Harta Karun Alat Tulis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.088670+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_stasiun_kereta_api.md",
+      "title": "Peron Sembilan Setengah Jalan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.088670+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_stempel.md",
+      "title": "Pohon Beringin Butuh Cap Basah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.089694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_stiker_anak-anak.md",
+      "title": "Kiamat Kecil Berkilauan di Buku Tempel Clementine",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.089694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_stiker_di_medsos.md",
+      "title": "Emotikon Kerbau Kebingungan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.090719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_stop_kontak_listrik.md",
+      "title": "Dongeng Colokan Listrik dan Kuda Terbang Kurang Kafein",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.090719+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_suara_pengumuman.md",
+      "title": "Peraturan Langit Dan Perut Keroncongan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.091743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_sumur_tua.md",
+      "title": "Perihal Sumur Bocor dan Entitas Penunggu Administratif",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.091743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_superfood.md",
+      "title": "Konspirasi Kecambah Kentaur",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.092773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_surat_jalan_logistik.md",
+      "title": "Prosedur Standar Pengiriman Spesies Langka",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.092773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_sushi_sashimi.md",
+      "title": "Santapan Kedalaman yang Agak Mencurigakan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.093797+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_t-rex.md",
+      "title": "Departemen Ko-Habitasi Aneh Kabupaten Antahberantah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.093797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_tali_jemuran.md",
+      "title": "Masalah Serat Sintetis Antar Alam",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.094822+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_tali_tambang.md",
+      "title": "Prosedur Pengikatan Tanduk Standar",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.094822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Ganjil Di Lapangan Kelurahan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.094822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_taman_bermain.md",
+      "title": "Tiket Terusan Menuju Antah Berantah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.095848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_taman_kota.md",
+      "title": "Peraturan Baru Mengenai Makhluk Legendaris Bermasalah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.095848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_taman_safari.md",
+      "title": "Petualangan Zoologi Paling Membosankan Sedunia",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.096884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_tanda_tanya.md",
+      "title": "Makhluk Itu Bertanya Tanya",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.096884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_tanduk_rusa.md",
+      "title": "Tanduk Yang Sedikit Kebablasan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.097911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_tanggal_merah_di_kalender.md",
+      "title": "Kalender Kosong Para Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.098838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_taplak_meja.md",
+      "title": "Serat Gaib Di Atas Kain Katun",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.099851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_teknik_sampling.md",
+      "title": "Sensus Makhluk Gaib Edisi Pinggiran Kota",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.099851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_teko_minuman.md",
+      "title": "Administrasi Alkal Kuno dan Nasib Pegawai Biasa",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.101177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_telenan_(alas_memotong).md",
+      "title": "Potongan Yang Hilang Di Dapur Pak Budi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.101177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_telepon_umum_jadul.md",
+      "title": "Telepon Koin dan Kutukan Birokrasi Kuno",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.102180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_teleskop.md",
+      "title": "Observatorium Halaman Belakang Paling Aneh",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.102180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_telur_(hasil_unggas_piaraan).md",
+      "title": "Telur Naga Di Kandang Belakang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.103063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_tenaga_surya.md",
+      "title": "Formulir Matahari yang Hilang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.103063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_tepung_tapioka.md",
+      "title": "Gara Gara Acan Pati Sang Niskala",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.104066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_tepung_terigu.md",
+      "title": "Perkara Tepung dan Makhluk Bersayap Mini",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.104066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_termometer.md",
+      "title": "Suhu Normal Entitas Abnormal",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.104066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_termos.md",
+      "title": "Wadah Keramat Rasa Kopi Pahit",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.105399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_terumbu_karang.md",
+      "title": "Lautan Tak Pernah Sepenuhnya Mengerti Dirinya Sendiri",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.105399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mahluk_mitologi_tikar_anyaman.md",
+      "title": "Departemen Pengendalian Hama Kriptozoologi Mempersembahkan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.106402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_tiket_konser.md",
+      "title": "Tiket Adalah Kunci Keabadian Fandom",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.106750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_topi_fedora.md",
+      "title": "Petualangan Sang Penutup Kepala Gaib",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.106750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_topi_timah.md",
+      "title": "Konspirasi Kepala Berkilau",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.107752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_tornado.md",
+      "title": "Angin Puyuh Kolektor Barang Bekas",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.107752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_travel_murah.md",
+      "title": "Panduan Hemat Menuju Entah Berantah",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.107752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_tupai.md",
+      "title": "Manual Operasional Standar Pengusiran Hama Mitologis",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.109120+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "mahluk_mitologi_tutup_botol.md",
+      "title": "Insiden Tutup Botol Penyeimbang Semesta",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.109120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_ubin_lantai.md",
+      "title": "Konspirasi Keramik Museum Sepi",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.110122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_ukuran_spasi.md",
+      "title": "Rapat Paripurna Jeda Kosong",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.110555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_ulat_bulu.md",
+      "title": "Invasi Gatal Di Lembah Para Dewa Ngantuk",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.110555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_video_VHS.md",
+      "title": "Kaset Kusut Makhluk Purba",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.111557+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mahluk_mitologi_wahana_rumah_hantu.md",
+      "title": "Audit Arwah Amatir",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.111557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_wajan_penggorengan.md",
+      "title": "Panci Warisan dan Naga Rumahan",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.111557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_waterpark.md",
+      "title": "Legenda Lembap Kolam Riang",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.112883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_writer_s_block.md",
+      "title": "Agenda Rapat Dengan Arwah Penasaran",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.112883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mahluk_mitologi_zat_besi.md",
+      "title": "Perkara Karat dan Kawan Tak Kasat Mata",
+      "path": "gemini/benda/128 Mahluk Mitologi/mahluk_mitologi_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.113885+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 400,
+  "readingTimeMinutes": 2069,
+  "totalFileCount": 400,
+  "totalReadingTimeMinutes": 2069,
+  "lastUpdated": "2025-05-09T03:33:30.962218+00:00"
+}

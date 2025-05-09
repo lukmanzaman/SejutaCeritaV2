@@ -1,0 +1,2924 @@
+{
+  "name": "199 Buku Mewarnai",
+  "path": "gemini/benda/199 Buku Mewarnai",
+  "files": [
+    {
+      "name": "buku_mewarnai_CSS_di_html.md",
+      "title": "Perkara Pewarnaan Pisang dan Prioritas Properti Piksel",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.783472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_DLC_(Downloadable_Content).md",
+      "title": "Piksel Warna yang Membingungkan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.783472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_GPU_terbaru.md",
+      "title": "Pewarnaan Presisi Tinggi di Atas Kertas Fotokopi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.784492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_Highlighter_warna-warni.md",
+      "title": "Kejuaraan Mewarnai Paling Bercahaya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.784492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_TV_hitam_putih.md",
+      "title": "Panduan Spektrum untuk Pemula yang Kebingungan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.785516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_abakus_sempoa.md",
+      "title": "Manual Mewarnai Marabahaya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.785516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_abominable_snowman.md",
+      "title": "Misteri Krayon Salju Himalaya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.786541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_acara_sains_populer_di_tv.md",
+      "title": "Spektrum Absurditas Sapuan Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.786541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_acara_tv_jadul.md",
+      "title": "Chronochromatik Kompulsif Klub",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.786541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_adonan_semen.md",
+      "title": "Ekspresi Warna Beton Pak Lurah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.787565+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_agenda_kerja.md",
+      "title": "Manajemen Warna dan Kekacauan Korporat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.788647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_air_kelapa.md",
+      "title": "Palet Tropis Pengubah Nasib",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.788647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_air_putih.md",
+      "title": "Konspirasi Pigmen di Reservoir Tujuh",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.789748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_alat_dapur.md",
+      "title": "Seni Menggambar Centong Nasi Dengan Benar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.789748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_alat_kantor.md",
+      "title": "Birokrasi Warna Pelangi Pudar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.790751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_alat_medis.md",
+      "title": "Simfoni Getar Krayon di Bangsal Melati",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.790751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_alat_olahraga.md",
+      "title": "Piksel Pigmen dan Pedal Statis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.791977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_alat_pel.md",
+      "title": "Mandala Basah dan Dendam Pembersih",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.791977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_alat_pembuka_botol.md",
+      "title": "Misteri Flamingo Merah Jambu dan Halaman Tujuh Belas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.791977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_alat_pembuka_kaleng.md",
+      "title": "Skandal Kromatik Kaleng Sarden",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.792977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_alat_peraga.md",
+      "title": "Manual Pewarnaan Resmi Kehidupan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.793722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_alat_rumah_tangga.md",
+      "title": "Catatan Kaki Blender yang Gelisah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.793722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_alat_sekolah.md",
+      "title": "Inspeksi Darurat Di Lorong Alat Tulis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.794725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_aliran_minimalis.md",
+      "title": "Kosong Itu Penuh Warna Rupanya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.794725+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_amuba.md",
+      "title": "organisme bersel satu punya selera seni",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.794725+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_anak_magang.md",
+      "title": "Krayon Kiamat Korporat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.796041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_angka_keberuntungan.md",
+      "title": "Krayon Takdir Empat Puluh Tujuh",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.796041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_angka_sial.md",
+      "title": "Buku Kelir Pembawa Petaka Tujuh Belas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.797043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_animatronik.md",
+      "title": "Pulasan Ceria Para Robot Gila",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.797506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_antrian_panjang.md",
+      "title": "Seni Menunggu di Garis Monokrom",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.798317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_apokalips_zombie.md",
+      "title": "Gradasi Kelabu di Tengah Gerombolan Menggerutu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.798856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_aromaterapi.md",
+      "title": "Harmoni Warna Beraroma Kekacauan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.798856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_asap_tebal.md",
+      "title": "Manual Pewarnaan Kelabu Situasional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.799858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_asinan_acar.md",
+      "title": "Kisruh Rona Rasa Kramat Jati Anyar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.799858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_aspirin.md",
+      "title": "Terapi Warna Penyebab Cenat Cenut",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.800967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_atap_genteng.md",
+      "title": "Spektrum Warna di Puncak Kediaman",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.800967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_baca_pidato.md",
+      "title": "Algoritma Pewarnaan dalam Krisis Pidato Nasional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.801923+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_bahasa_buatan.md",
+      "title": "Kitab Warna Penentu Nasib Lingua Franca",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.801923+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_bahasa_non-verbal.md",
+      "title": "Mengakali Spektrum Sunyi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.802969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_baju_selam.md",
+      "title": "Gradasi Biru di Tekanan Tinggi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.802969+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_baking_soda.md",
+      "title": "Kegemparan Karbonat Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.804223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_balai_kota.md",
+      "title": "Arsiran Birokrasi Menentukan Nasib Kota",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.805227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_balapan_karung.md",
+      "title": "Kromatisme Karung Kompetitif",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.805227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_balon_udara_mainan.md",
+      "title": "Balada Udara Krayon Warna Warni",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.806115+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_bambu.md",
+      "title": "Manual Mewarnai Bambu Nasional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.806696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_banana_split.md",
+      "title": "Insiden Kromatik di Persimpangan Laktosa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.807165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_bandara.md",
+      "title": "Spektrum Warna Terminal Keberangkatan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.807165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_bangku_sekolah.md",
+      "title": "Regulasi Penghapusan Keunikan Meja Tulis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.808168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_barang_KW_imitasi.md",
+      "title": "Kromatik Kualitas Kedua Kota Kita",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.808168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_barang_dari_kayu.md",
+      "title": "Konspirasi Pensil Warna dan Serat Pinus",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.808168+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "buku_mewarnai_baterai.md",
+      "title": "Panduan Pewarnaan Pikiran Paling Praktis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.809650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_batu_karang.md",
+      "title": "Koral Kertas dan Konspirasi Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.809650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_batu_permata.md",
+      "title": "Spektrum Stabilo Sang Stoik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.810646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_batu_sungai.md",
+      "title": "Kromatisme Kerikil Kompulsif",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.810646+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_bayam.md",
+      "title": "Insiden Bayam Monokromatik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.811648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_belajar_sistem_flashcard.md",
+      "title": "Seni Pewarnaan Tingkat Quantum",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.811648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_bengkel_servis_perbaikan.md",
+      "title": "Bengkel Restorasi Pigmen Presisi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.812625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_benih.md",
+      "title": "Petaka Pigmen di Pot Polyester",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.812625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_berburu.md",
+      "title": "Safari Statis Para Pewarna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.813654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_beton.md",
+      "title": "Monokromasi Trotoar dan Seni Pigmentasi Agresif",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.813654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_bilangan_tak_berhingga.md",
+      "title": "Atlas Pola Abadi dan Kegelisahan Eksponensial Pak Baskoro",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.814903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_bintang_laut.md",
+      "title": "Panduan Pewarnaan Pasif Agresif Asteroidea",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.814903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_blender_dapur.md",
+      "title": "Konspirasi Krayon Dalam Gelas Jus",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.814903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_bola_kristal.md",
+      "title": "Seni Mewarnai Takdir Yang Agak Miring",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.815906+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_bonsai.md",
+      "title": "Manual Mewarnai Menuju Kekacauan Zen",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.816595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_bor_tanah.md",
+      "title": "Spektrum Tanah Dan Rahasia Pensil Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.816595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_botol_susu_bayi.md",
+      "title": "Gradasi Merah Jambu Sebuah Tragedi Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.817597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_branding_produk.md",
+      "title": "Pensil Warna Penentu Nasib Korporasi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.817597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_brownies_coklat.md",
+      "title": "Pigmen Cokelat Pengubah Nasib",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.818932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_buah_apukat.md",
+      "title": "Perihal Buah Batu dan Kertas Bergambar Bulat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.820115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_bubur_(konteks__makanan).md",
+      "title": "Konspirasi Kromatik Kantin",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.820115+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_buket_bunga.md",
+      "title": "Hari Ketika Krayon Berkonspirasi Dengan Kelopak Layu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.821114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_buku_pelajaran_bahasa_inggris.md",
+      "title": "Spektrum Konjugasi yang Membingungkan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.821114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_buku_tahunan.md",
+      "title": "Riwayat Penuh Warna di Balik Senyum Beku",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.822231+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_buku_teka-teki_silang.md",
+      "title": "Manual Aktivitas Mental Esensial yang Terlupakan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.822231+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_bumper_cars.md",
+      "title": "Aktivasi Krayon Berujung Kekisruhan Roda Karet",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.823232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_bunga_bangkai.md",
+      "title": "Manual Mewarnai Pengharum Ruangan Raksasa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.824271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_bunga_matahari.md",
+      "title": "Manual Pewarnaan Untuk Spesies Invasif",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.824271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_bungkus_dari_daun_pisang.md",
+      "title": "Risalah Rumit Pengejaran Pigmen",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.824271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_burung_dodo.md",
+      "title": "Insiden Krayon Magenta di Departemen Palaeontologi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.825272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_cacing_tanah.md",
+      "title": "Kiamat Krayon di Kebun Raya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.825272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_cahaya_bulan.md",
+      "title": "Spektrum Krayon di Bawah Senyum Bulan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.826473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_cat_air.md",
+      "title": "Revolusi Krayon di Departemen Kertas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.826473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_caviar.md",
+      "title": "Telur Ikan Menggambar Gajah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.826473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_cawan_mangkok.md",
+      "title": "Prosedur Pelapisan Pigmen Presisi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.827475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_celengan.md",
+      "title": "Keuangan Porselen Dan Seni Garis Batas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.827475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_cengkeh.md",
+      "title": "Manual Pewarnaan Strategis Kabupaten Klaten",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.828777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_centaur.md",
+      "title": "Kontroversi Empat Kuku dan Seribu Pensil Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.828777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_cheat_game.md",
+      "title": "Panduan Curang Pewarnaan Profesional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.828777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_cosplay.md",
+      "title": "Kejuaraan Spektrum Kostum Internasional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.830162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_cryptozoology.md",
+      "title": "Spektrum Siluman Serambi Belakang",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.830162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_cumi-cumi.md",
+      "title": "Manual Melankolis Muluska",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.830162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_daerah_kutub.md",
+      "title": "Kanvas Beku Pewarna Langit",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.831456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Mandala Metabolisme Membingungkan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.831456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_dasar_palung_mariana.md",
+      "title": "Terapi Warna Tekanan Tinggi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.832751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_daun_kering.md",
+      "title": "Krayon Kering Pembawa Kisruh",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.833239+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_debu.md",
+      "title": "Manual Pemeliharaan Partikel Mengambang",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.833239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_deja_vu.md",
+      "title": "Spektrum Memori Berwarna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.834241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_dendeng.md",
+      "title": "Serat Daging Berwarna Pelangi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.834241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_di_atas_meja_makan.md",
+      "title": "Saga Krayon Beige yang Hilang",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.835381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_diet_keto.md",
+      "title": "Lemak Cair di Ujung Pelangi Karbohidrat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.835381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_diet_paleo.md",
+      "title": "Revolusi Kubis Ungu di Piring Prasejarah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.835381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_dodecahedron.md",
+      "title": "Panduan Mewarnai Geometri Emosional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.836802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_dramatic_entrance.md",
+      "title": "Kejuaraan Menggambar Garis di Tempat yang Salah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.836802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_dramatic_exit.md",
+      "title": "Fenomena Pewarnaan di Ambang Pintu Darurat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.837809+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_dungeon_gelap.md",
+      "title": "Lorong Bawah Tanah Penuh Coretan Merah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.837809+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Anomali Halaman Dua Belas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.838752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_efek_placebo.md",
+      "title": "Terapi Kromatik Untuk Jiwa yang Agak Lelah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.838752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_ekspresi_wajah.md",
+      "title": "Kanvas Perasaan Pak Broto",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.839754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_emas_sepuhan.md",
+      "title": "Mengkilap Belum Tentu Emas Kawan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.839754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_emoji_dan_atau_emoticon.md",
+      "title": "Ekspresi Monokromatik Jiwa Digital",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.840886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_ending_alternatif.md",
+      "title": "Manual Pewarnaan Nasib Revisi Terbaru",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.841757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_es_campur.md",
+      "title": "Flamingo Berpola Kotak Kotak",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.841757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_font_pairing.md",
+      "title": "Palet Tipografi untuk Para Pewarna Cilik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.842740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_food_court.md",
+      "title": "Palet Pudar Pusat Perbelanjaan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.842740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_foto_orang_penting_di_dinding.md",
+      "title": "Prosedur Pewarnaan Potret Pejabat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.843701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_gado-gado.md",
+      "title": "Spektrum Rasa Kacang yang Keliru",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.843701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_game_RPG.md",
+      "title": "Balada Epik Pensil Warna dan Formulir Eksistensial",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.843701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_game_bajakan.md",
+      "title": "Balada Krayon Ungu dan Kode Lisensi Ilegal",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.844892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_ganggang.md",
+      "title": "Kronik Krayon Klorofil",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.845679+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_gantungan_baju.md",
+      "title": "Panduan Visualisasi Garmen Gantung",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.845679+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_garansi.md",
+      "title": "Palet Piksel Paling Pening",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.846682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_gaya_dramatis.md",
+      "title": "Tragedi Pensil Warna Patah Hati",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.847148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_genangan.md",
+      "title": "Kolam Tinta di Trotoar Retak",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.847863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_gergaji.md",
+      "title": "Petualangan Kromatik Mesin Pemotong Kayu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.847863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_gorong-gorong_kota.md",
+      "title": "Manual Krayon Bawah Tanah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.848895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_grafika_komputer.md",
+      "title": "Proyek Pewarnaan Paling Revolusioner Sealam Semesta",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.848895+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_gramafon.md",
+      "title": "Nada Monokrom Sepetak Taman",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.848895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_green_energy.md",
+      "title": "Menggelorakan Planet Dengan Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.850271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_gula_pasir.md",
+      "title": "Kromatik Manis Membawa Petaka",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.851400+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_gurita.md",
+      "title": "Kegelisahan Tentakel dan Terapi Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.851400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_hadiah_promo.md",
+      "title": "Skema Warna Korporat yang Rumit",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.852651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_halloween.md",
+      "title": "Krisis Krayon Oranye di Malam Keramat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.852651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_handuk_mandi.md",
+      "title": "Seni Kering dan Warna Basah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.853664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_happily_ever_after.md",
+      "title": "Panduan Praktis Menghindari Pelangi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.853664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_hiasan_dinding.md",
+      "title": "Keharmonisan Krayon Kacau Balau",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.854679+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_hidroponik.md",
+      "title": "Konspirasi Krayon di Kebun Balkon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.855114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_higienitas.md",
+      "title": "Operasi Sapu Bersih Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.855114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_idle_game.md",
+      "title": "Krayon Kosmik Kontrol Kota",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.856115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_igloo.md",
+      "title": "Petunjuk Beku Berwarna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.856749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_ikan_bandeng.md",
+      "title": "Menggambar Ikan Bisa Berbahaya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.856749+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_ikan_kepala.md",
+      "title": "Kepala Ikan Membuat Pikiran Tenang Rupanya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.857751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_ikan_sidat.md",
+      "title": "Panduan Pewarnaan Fauna Licin",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.857751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_ilalang_(alang-alang).md",
+      "title": "Gulma Berwarna atau Nasib Serupa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.857751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_info_genetik_DNA.md",
+      "title": "Panduan Genomik untuk Pemula Bergambar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.859074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_interpretive_dance.md",
+      "title": "Gerakan Abstrak Garis Putus-Putus",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.859074+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Seni Mengelola Pigmen Tak Beraturan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.860076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_irigasi.md",
+      "title": "Skema Pengairan Buku Berwarna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.860676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_jadwal_mendadak.md",
+      "title": "Kegentingan Krayon di Tengah Kepanikan Birokrasi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.860676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jagung.md",
+      "title": "Perkara Pelik Pewarna Pakan Ternak",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.861679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jahe.md",
+      "title": "Dunia Tidak Siap Untuk Jahe Semerah Ini",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.861679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jajanan_pasar.md",
+      "title": "Spektrum Rasa Krayon Nusantara",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.861679+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_jaket.md",
+      "title": "Konspirasi Krayon dan Dilema Ritsleting",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.863032+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_jaket_hujan.md",
+      "title": "Misteri Palet Prismatik Dan Jas Hujan Mencolok",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.863032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jam_saku.md",
+      "title": "Manual Panduan Pewarnaan Realitas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.864037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jamu_tradisional.md",
+      "title": "Resep Rahasia Berwarna Kelabu Asap",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.864037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jamur.md",
+      "title": "Senandung Spora Serampangan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.865182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jamur_truffle.md",
+      "title": "Spektrum Monokromatik dan Akar Berharga",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.865182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jaring_laba-laba.md",
+      "title": "Seni Memecah Kebekuan Sutra",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.866184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jaring_nelayan.md",
+      "title": "Ikan Desa Kami Kehilangan Semangat Hidup",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.866184+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_jaringan_server.md",
+      "title": "Piksel Krayon Kekacauan Terstruktur",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.867279+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_jembatan_gantung.md",
+      "title": "Panduan Menapak Papan Goyah Berwarna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.867279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jepit_rambut.md",
+      "title": "Manual Krayon Ungu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.868279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jepitan_baju.md",
+      "title": "Skandal Jepitan Nila Kompleks Tentram",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.868852+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_jimat_keberuntungan.md",
+      "title": "Pigmen Penentu Takdir Finansial",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.868852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_jump_scare.md",
+      "title": "Halaman Terakhir yang Mengejutkan Jiwa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.869853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kaca_pembesar.md",
+      "title": "Operasi Krayon Rahasia dan Misteri Lensa Cembung",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.869853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kafein.md",
+      "title": "Terapi Warna Bertenaga Jet",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.870991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kain_sutra.md",
+      "title": "Kisah Spektakuler Benang Kusut Emosional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.870991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kaktus.md",
+      "title": "Fenomena Krayon Kaktusik Kromatik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.871993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kalender_meja.md",
+      "title": "Operasi Pastel Jingga dan Hari Selasa yang Meresahkan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.871993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kalkun.md",
+      "title": "Pewarna Pilihan Ayam Turki",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.871993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_kamera_film.md",
+      "title": "Spektrum Spekulasi Sang Pewarna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.873387+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kamera_polaroid.md",
+      "title": "Palet Pemicu Perubahan Permanen Parsial",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.873387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kapak_batu.md",
+      "title": "Meditasi Batu Tumpul",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.874390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kapsul_obat.md",
+      "title": "Pil Warna Pereda Gundah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.874828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_kapur.md",
+      "title": "Sebuah Ode untuk Krayon dan Konspirasi Kapur",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.874828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kapur_barus_(camphor).md",
+      "title": "Seni Pewarnaan Aromatik Nusantara",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.875830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_karaoke.md",
+      "title": "Harmoni Pensil Warna dan Kegaduhan Vokal",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.875830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_karat_logam.md",
+      "title": "Logam Merona di Garis Pola",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.875830+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_karet_gelang.md",
+      "title": "Perburuan Elastis di Spektrum Absurditas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.877145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_karnaval.md",
+      "title": "Spektrum Kepanikan di Pesta Porak-poranda",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.877145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kartu_koleksi.md",
+      "title": "Perebutan Krayon Terakhir di Ujung Pelangi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.878147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kartu_kredit.md",
+      "title": "Manifesto Plastik Berwarna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.878850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kartu_remi.md",
+      "title": "Pertaruhan Warna Raja Sekop",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.879404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_karung_goni.md",
+      "title": "Neraca Warna Karung Domba",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.879404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_kastil_kuno.md",
+      "title": "Warna Warni Warisan Berhantu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.880406+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kata-kata_motivasi.md",
+      "title": "Manual Pewarnaan Menuju Kebahagiaan Maksimal Atau Sesuatu Yang Mirip",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.880406+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_kayu_bakar.md",
+      "title": "Kayu Warna Bukan Untuk Diwarnai",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.880406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_keamanan_siber.md",
+      "title": "Krayon Kiamat Digital",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.881839+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kebun_buah.md",
+      "title": "Petaka Pigmen Pak Grumbleseed",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.881839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kecap_manis.md",
+      "title": "Seni Menggambar Garis dan Noda Kecap",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.883428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_kecepatan_download.md",
+      "title": "Cromatika Lamban Menuju Pencerahan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.883428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kelinci.md",
+      "title": "Insiden Regulasi Telinga Fauna Ilustratif",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.884439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kemenyan.md",
+      "title": "Aroma Krayon Yang Mencurigakan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.884439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kenaikan_gaji.md",
+      "title": "Balada Krayon Ungu dan Slip Gaji Impian",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.885617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kenaikan_pangkat.md",
+      "title": "Prosedur Pewarnaan Menuju Puncak Karir",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.885617+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kepadatan_penduduk.md",
+      "title": "Warna Warni Sesak Nafas Metropolis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.886619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kepunahan_dinosaurus.md",
+      "title": "Teori Warna Kehancuran Reptilia",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.886619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_keramba_ikan.md",
+      "title": "Estetika Akuatik Nasional Wajib Lapor",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.888020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_keramik_antik.md",
+      "title": "Wadah Liat dan Kertas Bergambar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.888020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_keran_air.md",
+      "title": "Keran Krayon Penyebab Kebingungan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.889046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kerang_mutiara.md",
+      "title": "Panduan Menggambar Tiram Gelisah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.889046+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kerja_part_time.md",
+      "title": "Spektrum Warna Skema Kerja Sampingan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.889977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kertas_kado.md",
+      "title": "Revolusi Krayon dan Pola Berulang",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.889977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_keyboard_komputer.md",
+      "title": "Insiden Kromatik Papan Ketik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.890979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kincir_angin.md",
+      "title": "Epik Pewarnaan Kincir Angin Padasuka",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.890979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_kloning_makhluk.md",
+      "title": "Komite Pewarna Genetik Kota Kecil",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.890979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_klub_debat.md",
+      "title": "Gradasi Argumen Pastel",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.892290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kolam_hias.md",
+      "title": "Warna Pudar Jiwa Merana",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.892290+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kolong_tempat_tidur.md",
+      "title": "Operasi Mandala Magenta",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.893292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_kompor.md",
+      "title": "Seni Mandala dan Termostat yang Temperamental",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.893731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kota_obat.md",
+      "title": "Panduan Mewarnai Pil Pusing Tujuh Keliling",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.893731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kota_pintar_(smart_city).md",
+      "title": "Pensil Warna Penentu Nasib Infrastruktur",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.894733+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kotak_kardus.md",
+      "title": "Kardus Kosmik Krayon Kusut",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.895122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kotak_pensil.md",
+      "title": "Revolusi Garis di Atas Kertas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.895122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_kristal_salju.md",
+      "title": "Manifesto Kromatik Pembekuan Lokal",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.896124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kuburan_kapal.md",
+      "title": "Risalah Redup Pelabuhan Sembarang",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.896124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kubus_rubik.md",
+      "title": "Kegaduhan Krayon dan Enigma Enam Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.897571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kuda_nil.md",
+      "title": "Kuda Nil dan Krisis Kromatik yang Tak Terhindarkan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.897571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kue_mochi.md",
+      "title": "Seni Kenyal Berwarna Abu-abu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.898573+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kunci_inggris.md",
+      "title": "Seni Merakit Pikiran Bercorak",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.898573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kupon_diskon.md",
+      "title": "Menggaris Warna Nasib Diskon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.899843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_kupu-kupu.md",
+      "title": "Manual Pewarnaan Serangga Pemberontak",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.899843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kursi_beroda.md",
+      "title": "Kromatik Kontes Kursi Kakek",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.899843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_kursi_goyang.md",
+      "title": "Manual Mewarnai Realitas Lokal",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.901128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_label_harga.md",
+      "title": "Pewarnaan Presisi Berujung Komplikasi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.902203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_labirin.md",
+      "title": "Menggaris Takdir Dengan Krayon Salah Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.902203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_lada_hitam.md",
+      "title": "Manual Instruksi Kehidupan dan Taburan Magisnya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.902203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_lagu_anak-anak.md",
+      "title": "Kromatik Konspirasi Kompleks Kenari",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.904929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_lagu_jadul.md",
+      "title": "Balada Krayon Biru dan Nada Sumbang Masa Lalu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.906208+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_lagu_pengantar_tidur.md",
+      "title": "Spektrum Sonata Serangga",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.907080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_lampion.md",
+      "title": "Panduan Mewarnai Kekacauan Lokal",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.907080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_lampu_petromax.md",
+      "title": "Ketika Terang Bertemu Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.907080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_lampu_sorot.md",
+      "title": "Prosedur Krayonik Spektrum Ultra",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.908618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_lampu_tidur.md",
+      "title": "Protokol Pewarnaan Alpukat Penerang Jalan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.908618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_latihan_kebugaran.md",
+      "title": "Seni Berkeringat Warna-Warni",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.909621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_layang-layang.md",
+      "title": "Manuver Magenta Melawan Angin Barat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.909621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_layout_dark_mode.md",
+      "title": "Pencerahan Neon Di Ujung Spektrum Gelap",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.909621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_lemak_nabati.md",
+      "title": "Rahasia Garis dan Minyak",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.910949+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_lemari_laci.md",
+      "title": "Spektrum Kerapian Tak Terduga",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.910949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_lilin_ulang_tahun.md",
+      "title": "Kronik Krayon dan Api Abadi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.911951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_loket.md",
+      "title": "Hari Ketika Crayon Mengguncang Birokrasi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.911951+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_lumpur.md",
+      "title": "Panduan Esoteris Pewarnaan Tanah Basah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.913035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_mahkota.md",
+      "title": "Kerajaan Krayon Patah Hati",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.914180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_mahluk_mitologi.md",
+      "title": "Panduan Menggambar Naga Dengan Krayon Curian",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.915186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_main_hujan.md",
+      "title": "Panduan Resmi Menghadapi Curah Hujan Non-Standar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.915975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_makanan_beku.md",
+      "title": "Misteri Krayon Dingin dan Nuget Emosional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.915975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_makanan_impor.md",
+      "title": "Panduan Kromatik Untuk Pencernaan Internasional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.916977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_makanan_manis.md",
+      "title": "Manisnya Menggambar Kue Cokelat Lembek",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.916977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_makanan_mentah.md",
+      "title": "Petualangan Pigmen Perut Mentah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.917864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_map_folder.md",
+      "title": "Riwayat Ruwet Buku Warna dan Map Birokrasi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.917864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_marmer.md",
+      "title": "Patung Itu Perlu Sedikit Ungu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.917864+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_masker_wajah.md",
+      "title": "Terapi Corak Wajah Permanen",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.919190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_maskot_hewan.md",
+      "title": "Revolusi Santai Krayon Kapibara",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.919190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_mata_kucing.md",
+      "title": "Proyeksi Pendaran Pusa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.920229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_medusa.md",
+      "title": "Seni Relaksasi Ular Rambut",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.920229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_meja_bundar_ksatria.md",
+      "title": "Balada Biru Prusia Ksatria",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.921232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_meme_lucu.md",
+      "title": "Konspirasi Krayon di Era Gulir Jempol",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.921666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_menanam_padi.md",
+      "title": "Sawah Berwarna Jiwa Petani",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.922207+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_mengukus_(steaming).md",
+      "title": "Perhelatan Pigmen Penuh Uap",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.922207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_mentega.md",
+      "title": "Margarin Menggugat Imajinasi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.923209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_mercusuar.md",
+      "title": "Terang Benderang Berkat Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.923209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_meriam.md",
+      "title": "Operasi Krayon Berdentum",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.924302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_mesin_diesel.md",
+      "title": "Proyek Pelangi Bertenaga Jelaga",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.924302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_mesin_jet.md",
+      "title": "Panduan Pelangi Untuk Propulsi Senyap",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.925304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_mesin_tik.md",
+      "title": "Revolusi Krayon di Republik Ketikan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.925740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_mesin_uap.md",
+      "title": "Krayon Berasap Revolusi Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.925740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_meteor_jatuh.md",
+      "title": "Bencana Krayon Kosmik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.926743+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_metode_modern_pesugihan_instan.md",
+      "title": "Arsiran Nasib di Era Klik Kanan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.926743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_mikrotransaksi.md",
+      "title": "Seni Merogoh Kocek dalam Gradasi Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.926743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_minotaur.md",
+      "title": "Lika Liku Pastel Sang Banteng Kota",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.928102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_minyak_goreng.md",
+      "title": "Operasi Krayon Krisis Dapur",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.929502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_mixer_kue.md",
+      "title": "Spektrum Semrawut Sang Seniman Adonan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.929502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_monumen.md",
+      "title": "Panduan Pewarnaan Monumen Anti-Konsisten",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.930445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kegelisahan Skala Abu-Abu di Halaman Tiga",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.930445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_nama_produk.md",
+      "title": "Panduan Pewarnaan Kegelisahan Finansial",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.931524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_neanderthal.md",
+      "title": "Evolusi Artistik Zaman Batu Kapur",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.931524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_night_market.md",
+      "title": "Warna Warni Riuh Pasar Senja",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.932509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_oli_mesin.md",
+      "title": "Pelumas Fuchsia Penyelamat Semesta",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.932509+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_oven_(utk_makanan).md",
+      "title": "Drama Dapur Berwarna Kentang",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.933513+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_panci_presto.md",
+      "title": "Seni Relaksasi Bertekanan Tinggi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.933513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pandangan_alternatif.md",
+      "title": "Perihal Garis Batas dan Nuansa Abu-abu yang Mencurigakan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.934530+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_panel_kontrol.md",
+      "title": "Tombol Aneh di Balik Tapir Sedih",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.934530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_paradoks.md",
+      "title": "Ketika Garis Balas Mewarnai",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.934530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_partikel_subatomik.md",
+      "title": "Manual Kromatik Menuju Ketidakpastian",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.935554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_pasar_malam.md",
+      "title": "Menggambar Kenyataan Dengan Krayon Curian",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.935554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pasar_ternak.md",
+      "title": "Warna Tepat untuk Wol yang Benar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.936579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_pasir_hisap.md",
+      "title": "Perkara Krayon Magenta dan Area Berkontur Lembek",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.936579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_patung_manusia_salju.md",
+      "title": "Salju Abadi dan Skema Warna Pudar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.937603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_payung.md",
+      "title": "Payung Pengubah Nuansa Hati",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.937603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pejabat_penting.md",
+      "title": "Kegemparan Pastel di Birokrasi Pusat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.938627+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_pelapisan_krom.md",
+      "title": "Kilau Abadi Garis Putus Putus",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.938627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pembajakan_(konteks_pertanian).md",
+      "title": "Konspirasi Krayon di Lumbung Padi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.939657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pemotong_kuku.md",
+      "title": "Spektrum Ketenangan Kuku Jari",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.939657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_penanda_buku.md",
+      "title": "Spektrum Perkara Sepotong Kertas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.940681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_penghapus_karet.md",
+      "title": "Manual Terapi Warna Beraroma Karet",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.940681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_penghapus_papan_tulis.md",
+      "title": "Protokol Penghapusan Presisi Tinggi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.940681+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_penimbunan_(hoarding_disorder).md",
+      "title": "Epifani Gradasi Warna Belum Tersentuh",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.941706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_penjilidan.md",
+      "title": "Riwayat Aneh Lem Biru dan Garis Kusut",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.941706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_penumbuh_rambut.md",
+      "title": "Manual Pewarnaan Mahkota Pria",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.942730+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_penyeberangan_jalan.md",
+      "title": "Panduan Kolorimetri Penyeberangan Urban",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.942730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pepaya.md",
+      "title": "Manual Pewarnaan Enzimatis Paling Efisien",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.943760+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_percetakan.md",
+      "title": "Petaka Pigmen Pudar di Percetakan Pak Purnomo",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.943760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pergerakan_saham.md",
+      "title": "Seni Tenang Keuangan Menggambar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.944791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_perhiasan_imitasi.md",
+      "title": "Kilauan Pensil Warna Nyonya Perwita",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.944791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_permainan_bekel.md",
+      "title": "Kudeta Pigmen Atas Pantulan Karet",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.945901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_persediaan.md",
+      "title": "Kepanikan Magenta Pucat di Lorong Tujuh",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.945901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_piala_kemenangan.md",
+      "title": "Gradasi Ungu Penentu Nasib Desa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.945901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pintu_keluar.md",
+      "title": "Manual Navigasi Warna Menuju Kebebasan Yang Dipertanyakan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.947019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pipa_pvc.md",
+      "title": "Dunia Dibangun Pipa dan Diwarnai Crayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.947833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pipa_rokok.md",
+      "title": "Pipa Paman dan Spektrum Warna Ketenangan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.947833+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_piramid.md",
+      "title": "Misteri Kromatik Gundukan Segitiga",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.948835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_plot_twist.md",
+      "title": "Fenomena Krayon Ungu Menentukan Segalanya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.948835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_pohon_sakura.md",
+      "title": "Fenomena Pigmen Pembuat Onar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.949778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pompa_vakum.md",
+      "title": "Krayon Hilang di Ruang Hampa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.949778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_popcorn.md",
+      "title": "Kromatik Jagung Berondong Aneh",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.949778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_powerbank.md",
+      "title": "Misteri Mandala Monokromatik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.951022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_printer_dot_matrix.md",
+      "title": "Proyek Pewarnaan Paradoks Partikel Piksel",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.951724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_proposal_bisnis.md",
+      "title": "Gradasi Keuntungan Korporat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.951724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_prosotan.md",
+      "title": "Prosedur Operasional Standar Lereng Berwarna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.952727+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_proyektor_presentasi.md",
+      "title": "Hari Penuh Warna di Lantai Tujuh Belas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.952727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_pulau_terpencil.md",
+      "title": "Gradasi Harapan Terakhir",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.953572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_pusat_oleh-oleh_khas.md",
+      "title": "Emporium Kenang-Kenangan yang Agak Laen",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.953572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_raja_midas.md",
+      "title": "Ketika Relaksasi Menjadi Logam Mulia",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.953572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_rak_buku.md",
+      "title": "Ode Rak Buku Dan Pensil Warna Nyaris Pudar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.955025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Panduan Praktis Pewarnaan Fauna Fantastis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.955025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_rice_cooker.md",
+      "title": "Krisis Kromatik Nasi Pak Barnaby",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.955025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_roller_coaster.md",
+      "title": "Obsesi Pewarnaan Pada Ketinggian Ekstrem",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.956419+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_rolling_pin_kayu.md",
+      "title": "Revolusi Dapur Bermula Dari Krayon Patah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.956419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_ruang_guru.md",
+      "title": "Perang Pastel Para Pendidik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.957429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_ruang_istirahat.md",
+      "title": "Terapi Warna Korporat Absolut",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.957429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_rumah_kaca.md",
+      "title": "Spektrum Kejenuhan Birokratis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.958432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_rumput.md",
+      "title": "Spektrum Problematik Bapak Plumpton",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.958432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sabuk_pengaman.md",
+      "title": "Prosedur Pewarnaan Pra-Perjalanan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.958432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sabun_cuci_tangan.md",
+      "title": "Mandala Menggelegak Milik Mortimer",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.959852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_saham.md",
+      "title": "Chroma Kekayaan atau Kehancuran Finansial",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.959852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_salon_kecantikan.md",
+      "title": "Salon Spektrum Penuh dan Dilema Krayon Ungu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.959852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_saluran_got.md",
+      "title": "Panduan Krayon Menuju Perut Kota",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.961315+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "buku_mewarnai_santan_kelapa.md",
+      "title": "Skandal Putih Lembek Nasional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.961315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_saos_tomat.md",
+      "title": "Misteri Merah Menggoda Di Halaman Tujuh",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.962318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_saripati.md",
+      "title": "Spektrum Jiwa dalam Sapuan Lilin",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.963353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sebatang_bambu.md",
+      "title": "Proyek Bambu Spektrum Ultra Rahasia",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.963814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_seledri.md",
+      "title": "Misteri Hijau Renyah di Halaman Kosong",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.963814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_semir_sepatu.md",
+      "title": "Prosedur Standar Kilap Emosional",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.964827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_semprotan_serangga.md",
+      "title": "Seniman Semprot dan Serangga Sintetis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.964827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Bernyanyi di Lorong Tiga",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.965842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_serat_optik.md",
+      "title": "Spektrum Warna Serat Tak Berujung",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.965842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_serbet_meja.md",
+      "title": "Prosedur Operasional Noda",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.966864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_serbuk_gergaji.md",
+      "title": "Kronik Kromatik Serbuk Kayu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.966864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_seruling.md",
+      "title": "Simfoni Saluran Sumbat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.967889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_servis_online_berbayar.md",
+      "title": "Spektrum Spektakuler Seorang Pelanggan Terpaksa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.967889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sinar_matahari.md",
+      "title": "Manual Terapi Spektral Pribadi Barnaby",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.968916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_singgasana.md",
+      "title": "Monarki Crayon Tumpul",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.968916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sistem_gacha.md",
+      "title": "Perburuan Kapibara Berwarna Pelangi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.969944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sistem_operasi_komputer.md",
+      "title": "Catatan Kaki Sistem Operasi Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.969944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sistem_penanggalan.md",
+      "title": "Catatan Harian Pewarna Kronologis",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.970980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_skuter.md",
+      "title": "Pigmen Pemberontak dan Roda Dua Mengejutkan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.970980+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_slow_cooking.md",
+      "title": "Seni Memasak Dengan Spektrum",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.972009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_sol_sepatu.md",
+      "title": "Kepanikan Spektral di Lorong Tiga",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.972009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_sop_ayam.md",
+      "title": "Harmoni Kaldu dan Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.972009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sop_buntut.md",
+      "title": "Citarasa Krayon Cokelat Oker Rahasia",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.973040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_spons_cuci_piring.md",
+      "title": "Saga Serat Sintetis dan Spektrum Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.974066+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kolorisme Karyawan Kontemporer",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.974066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Konspirasi Magenta dan Misteri Jepretan Terakhir",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.974066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_stasiun_kereta_api.md",
+      "title": "Jadwal Kereta Bergambar Warna Warni",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.975102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_stiker_anak-anak.md",
+      "title": "Manifesto Stiker dan Kudeta Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.975102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_stiker_di_medsos.md",
+      "title": "Kromatik Kiamat Stiker",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.976151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_stop_kontak_listrik.md",
+      "title": "Seni Mencolok dan Mewarnai Dunia",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.976151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_suara_pengumuman.md",
+      "title": "Panduan Praktis Mengabaikan Dunia Luar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.977244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_sumur_tua.md",
+      "title": "Misteri Pigmen Purba Desa Sukamaju Mundur",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.978379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_sushi_sashimi.md",
+      "title": "Sebuah Kompetisi Menggoreskan Takdir Ikan Mentah",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.978379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_t-rex.md",
+      "title": "Kiamat Kecil di Halaman Tujuhbelas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.979390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_taksi.md",
+      "title": "Terapi Warna Roda Empat",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.979390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tali_jemuran.md",
+      "title": "Panduan Visual Pengendalian Cuaca Lokal",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.980494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_tali_rafia.md",
+      "title": "Gulungan Takdir Berwarna Pudar",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.980494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tali_tambang.md",
+      "title": "Petualangan Terapeutik Sang Penakluk Tebing",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.981497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_tali_untuk_loncat_tali.md",
+      "title": "Warna Warni Lompatan Absurd",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.981497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_taman_bermain.md",
+      "title": "Hari Warna Warni di Arena Ayunan Ambigu",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.981497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_taman_kota.md",
+      "title": "Regulasi Rona Ruang Publik",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.982826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_taman_safari.md",
+      "title": "Warna Warni Fauna Fantasia Hampir Nyata",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.982826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_tanda_seru.md",
+      "title": "Kontroversi Kromatik Titik Tegak",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.983828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_tanda_tanya.md",
+      "title": "Seni Merangkai Pertanyaan Tanpa Jawaban",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.984288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tanduk_rusa.md",
+      "title": "Kepala yang Lebih Besar dari Biasanya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.984288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_tanggal_merah_di_kalender.md",
+      "title": "Kalender Merah Mengubah Rencana",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.985290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_teko_minuman.md",
+      "title": "Spektrum Teh Sore Hari",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.985290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_telepon_umum_jadul.md",
+      "title": "Telepon Warna Kusam Tanpa Pulsa",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.985290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_teleskop.md",
+      "title": "Kromatik Kosmik Pak Barnaby",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.986657+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_telur_(hasil_unggas_piaraan).md",
+      "title": "Seni Spektrum Seputar Sarapan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:06.986657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tenaga_surya.md",
+      "title": "Fotosintesis Garis dan Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.987660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tepung_tapioka.md",
+      "title": "Warna yang Lenyap dari Lumbung Padi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.988076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tepung_terigu.md",
+      "title": "Kontaminasi Kromatik di Klub Krayon Senja",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.988076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_termometer.md",
+      "title": "Lembaga Terapeutik Tinta dan Termal",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.989078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_termos.md",
+      "title": "Konspirasi Krayon Dalam Termos",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.989078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_terumbu_karang.md",
+      "title": "Lautan Warna Pak Bambang",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.989977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tikar_anyaman.md",
+      "title": "Pola Rumit Ketidakpastian Alas Duduk",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.989977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tiket_konser.md",
+      "title": "Manual Pewarnaan Universal dan Harmoni Sampah Perkotaan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.990979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_timbangan_badan.md",
+      "title": "Skala Kelabu Kehidupan Barnaby",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.990979+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_tirai_jendela.md",
+      "title": "Insiden Tirai Abu-Abu Muda",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.990979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tisu_toilet.md",
+      "title": "Kertas Seni Kamar Mandi",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.992352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "buku_mewarnai_topi_fedora.md",
+      "title": "Kecamuk Warna di Bawah Lindungan Fedora",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.992352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_topi_timah.md",
+      "title": "Seni Menggambar Di Luar Garis Kesadaran",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.993355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tornado.md",
+      "title": "Skema Warna Angin Puyuh",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.993847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_travel_murah.md",
+      "title": "Manual Melamun ke Mancanegara",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.993847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_tupai.md",
+      "title": "Proyek Prisma Parkir Timur",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.994848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_tutup_botol.md",
+      "title": "Perkara Pelik Penebusan Pensil Warna",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.994848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_uang_mainan.md",
+      "title": "Transaksi Tuna-Warna yang Mengguncang Neraca",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.994848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_ubin_lantai.md",
+      "title": "Pola Lantai Adalah Kunci Semesta Rupanya",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.996304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_video_VHS.md",
+      "title": "Panduan Visual Pelipatan Realitas Lokal",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.996304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_visual_novel.md",
+      "title": "Konspirasi Krayon dan Krisis Naratif Kapten Kacang",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.997306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_voucher_belanja.md",
+      "title": "Riwayat Rumit Selembar Diskon Kertas",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.997798+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "buku_mewarnai_wahana_rumah_hantu.md",
+      "title": "Panduan Mewarnai Arwah Gentayangan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.997798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_wajan_penggorengan.md",
+      "title": "Spektrum Sarapan yang Meragukan",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.998800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_waterpark.md",
+      "title": "Riwayat Hidro-Kromatik Sebuah Taman Air",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.998800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_writer_s_block.md",
+      "title": "Pigmen Penghilang Buntu Pikiran",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.999646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "buku_mewarnai_zat_besi.md",
+      "title": "Logam Berat di Ujung Krayon",
+      "path": "gemini/benda/199 Buku Mewarnai/buku_mewarnai_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:06.999646+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 416,
+  "readingTimeMinutes": 2149,
+  "totalFileCount": 416,
+  "totalReadingTimeMinutes": 2149,
+  "lastUpdated": "2025-05-09T03:34:53.847483+00:00"
+}

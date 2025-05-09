@@ -1,0 +1,3981 @@
+{
+  "name": "127 Seruling",
+  "path": "gemini/benda/127 Seruling",
+  "files": [
+    {
+      "name": "seruling_Angket_Yang_Aneh.md",
+      "title": "Melodi Jajak Pendapat Rasa Es Cendol",
+      "path": "gemini/benda/127 Seruling/seruling_Angket_Yang_Aneh.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.600255+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_Balon_Udara.md",
+      "title": "Manuver Melodi di Atas Angin Puyuh",
+      "path": "gemini/benda/127 Seruling/seruling_Balon_Udara.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.600255+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Ban_Bekas.md",
+      "title": "Alunan Melodi dari Lapak Vulkanisir Pinggir Jalan",
+      "path": "gemini/benda/127 Seruling/seruling_Ban_Bekas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.601290+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Bantal_Guling.md",
+      "title": "Melodi Kapuk dan Mimpi yang Terlupakan",
+      "path": "gemini/benda/127 Seruling/seruling_Bantal_Guling.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.601290+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_Batu_Bata.md",
+      "title": "Melodi Bata Merah Yang Kehilangan Nadanya",
+      "path": "gemini/benda/127 Seruling/seruling_Batu_Bata.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.602318+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Bawang_Putih.md",
+      "title": "Melodi Penyelamat Aroma di Negeri Rempah",
+      "path": "gemini/benda/127 Seruling/seruling_Bawang_Putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.602318+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Bebek.md",
+      "title": "Catatan Kaki Seekor Kritikus Berbulu",
+      "path": "gemini/benda/127 Seruling/seruling_Bebek.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.603346+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "seruling_Botol_Kaca.md",
+      "title": "Simfoni Sumbang Botol Limun di Tepi Hutan Larangan",
+      "path": "gemini/benda/127 Seruling/seruling_Botol_Kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.603346+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Buah_Mangga.md",
+      "title": "Gema dari Lembah Mangga Merdu",
+      "path": "gemini/benda/127 Seruling/seruling_Buah_Mangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.604373+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Buah_Nanas.md",
+      "title": "Simfoni Serat Kasar dan Tiupan Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_Buah_Nanas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.604373+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Buku_Catatan.md",
+      "title": "Melodi Pengubah Realitas dari Gang Senggol",
+      "path": "gemini/benda/127 Seruling/seruling_Buku_Catatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.605407+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Bunga_Mawar.md",
+      "title": "Melodi Ajaib di Antara Kelopak Mengambang",
+      "path": "gemini/benda/127 Seruling/seruling_Bunga_Mawar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.605407+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_CSS_di_html.md",
+      "title": "Melodi Tata Letak Bambu Pelangi",
+      "path": "gemini/benda/127 Seruling/seruling_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.606455+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Cendol.md",
+      "title": "Melodi Manis Pengundang Santan di Langit Senja",
+      "path": "gemini/benda/127 Seruling/seruling_Cendol.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.606455+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Cermin.md",
+      "title": "Melodi Bengkok di Cermin Retak",
+      "path": "gemini/benda/127 Seruling/seruling_Cermin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.607481+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Cokelat_Batangan.md",
+      "title": "Misteri Melodi Kakao yang Meleleh",
+      "path": "gemini/benda/127 Seruling/seruling_Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.607481+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_DLC_(Downloadable_Content).md",
+      "title": "Orkestra Tambahan Wajib Unduh",
+      "path": "gemini/benda/127 Seruling/seruling_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.608507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_Daftar_belanja.md",
+      "title": "Orkestra Panci dan Sebungkus Terasi",
+      "path": "gemini/benda/127 Seruling/seruling_Daftar_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.608507+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Dasi_Kupu-kupu.md",
+      "title": "Orkestra Aroma dan Simpul Sutra Ajaib",
+      "path": "gemini/benda/127 Seruling/seruling_Dasi_Kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.609541+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Donat.md",
+      "title": "Melodi Manis di Tengah Lubang Adonan",
+      "path": "gemini/benda/127 Seruling/seruling_Donat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.609541+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_Drama_Radio.md",
+      "title": "Balada Permen Langka dan Frekuensi Radio yang Meresahkan Jiwa",
+      "path": "gemini/benda/127 Seruling/seruling_Drama_Radio.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.610569+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Ember_air.md",
+      "title": "Melodi Minor Untuk Koleksi Timba Besi",
+      "path": "gemini/benda/127 Seruling/seruling_Ember_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.610569+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_GPU_terbaru.md",
+      "title": "Simfoni Sengatan Statis",
+      "path": "gemini/benda/127 Seruling/seruling_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.611597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_Gamelan.md",
+      "title": "Alunan Nada Pemanggil Kupu-Kupu Malam Berwarna Jingga",
+      "path": "gemini/benda/127 Seruling/seruling_Gamelan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.611597+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Gelas.md",
+      "title": "Harmoni Retak di Tepi Cangkir",
+      "path": "gemini/benda/127 Seruling/seruling_Gelas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.612623+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Gudang.md",
+      "title": "Melodi Partikel Mengambang di Udara Senja",
+      "path": "gemini/benda/127 Seruling/seruling_Gudang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.613692+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Halaman_rumah.md",
+      "title": "Konser Kecil di Antara Pot Kaktus dan Misteri Ayam Berpuisi",
+      "path": "gemini/benda/127 Seruling/seruling_Halaman_rumah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.613692+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Highlighter_warna-warni.md",
+      "title": "Orkestra Kertas Neon",
+      "path": "gemini/benda/127 Seruling/seruling_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.614691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_Ikan_tuna.md",
+      "title": "Konser Tuna Sonata di Kota Apung",
+      "path": "gemini/benda/127 Seruling/seruling_Ikan_tuna.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.614691+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Jalan_Setapak.md",
+      "title": "Ketika Lumut Bernyanyi Balada",
+      "path": "gemini/benda/127 Seruling/seruling_Jalan_Setapak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.615841+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Jam_Dinding.md",
+      "title": "Melodi Absurd Pengatur Detak Jarum",
+      "path": "gemini/benda/127 Seruling/seruling_Jam_Dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.615841+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Jendela.md",
+      "title": "Simfoni Alfabetis di Bingkai Berputar",
+      "path": "gemini/benda/127 Seruling/seruling_Jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.616857+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Jeruk.md",
+      "title": "Melodi Oranye dari Kebun Belakang",
+      "path": "gemini/benda/127 Seruling/seruling_Jeruk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.616857+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Kacang.md",
+      "title": "Simfoni Renyah di Kota Awan Ganjil",
+      "path": "gemini/benda/127 Seruling/seruling_Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.617885+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Kambing.md",
+      "title": "Simfoni Satu Not untuk Jiwa yang Resah",
+      "path": "gemini/benda/127 Seruling/seruling_Kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.617885+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Kasur.md",
+      "title": "Elegi Pegas dan Melodi Kapuk Pilihan",
+      "path": "gemini/benda/127 Seruling/seruling_Kasur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.618913+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_Kebun_binatang.md",
+      "title": "Simfoni Kapibara dan Misteri Not Balok yang Hilang",
+      "path": "gemini/benda/127 Seruling/seruling_Kebun_binatang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.618913+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Keju.md",
+      "title": "Melodi Menggumpal di Desa Kejuburitan",
+      "path": "gemini/benda/127 Seruling/seruling_Keju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.619941+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Kendi_Tanah_Liat.md",
+      "title": "Melodi Sumbang Kendi Peramal Cuaca Batin",
+      "path": "gemini/benda/127 Seruling/seruling_Kendi_Tanah_Liat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.620968+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Kentang_Goreng.md",
+      "title": "Melodi Renyah di Persimpangan Garam",
+      "path": "gemini/benda/127 Seruling/seruling_Kentang_Goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.620968+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Kereta_Api.md",
+      "title": "Kisah Rel Bergoyang dan Melodi yang Menggelitik Saraf Optik",
+      "path": "gemini/benda/127 Seruling/seruling_Kereta_Api.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.622012+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Kipas_Angin.md",
+      "title": "Melodi Besi Berputar di Atas Kepala Kita",
+      "path": "gemini/benda/127 Seruling/seruling_Kipas_Angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.622012+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Kopi_Bubuk.md",
+      "title": "Orkestra Pagi Hari dan Misteri Bubuk Cokelat Pahit",
+      "path": "gemini/benda/127 Seruling/seruling_Kopi_Bubuk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.623019+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Korek_Api.md",
+      "title": "Melodi Asap dan Cuaca Tak Terduga",
+      "path": "gemini/benda/127 Seruling/seruling_Korek_Api.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.623019+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Kunci_Gembok.md",
+      "title": "Melodi Sumbang Pembuka Peti Kuno",
+      "path": "gemini/benda/127 Seruling/seruling_Kunci_Gembok.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.625023+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Lampu_Minyak.md",
+      "title": "Melodi Minyak Jelantah yang Menggugah Selera",
+      "path": "gemini/benda/127 Seruling/seruling_Lampu_Minyak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.626193+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Lem_Super.md",
+      "title": "Melodi Rekatan Abadi Pak Sastro",
+      "path": "gemini/benda/127 Seruling/seruling_Lem_Super.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.626193+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Lilin.md",
+      "title": "Melodi Meleleh di Kampung Konstelasi Kerdil",
+      "path": "gemini/benda/127 Seruling/seruling_Lilin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.627203+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Lonceng.md",
+      "title": "Harmoni Membingungkan di Antara Bukit Bisikan",
+      "path": "gemini/benda/127 Seruling/seruling_Lonceng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.628219+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Madu_Lebah.md",
+      "title": "Gema Kayu Rembulan di Sarang Filsuf Bersayap",
+      "path": "gemini/benda/127 Seruling/seruling_Madu_Lebah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.630139+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Mainan_Anak-anak.md",
+      "title": "Melodi Mainan dari Lorong Waktu yang Sedikit Miring",
+      "path": "gemini/benda/127 Seruling/seruling_Mainan_Anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.630139+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Meja.md",
+      "title": "Balada Empat Kaki dan Seruling Ajaib Penggoyang Sendi",
+      "path": "gemini/benda/127 Seruling/seruling_Meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.631292+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_Menu_sarapan.md",
+      "title": "Melodi Pagi di Warung Sonata Absurdia",
+      "path": "gemini/benda/127 Seruling/seruling_Menu_sarapan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.632645+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Mesin_Babbage.md",
+      "title": "Melodi Mekanis Penghitung Rasa Kangen Semut Rangrang",
+      "path": "gemini/benda/127 Seruling/seruling_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.632645+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Mie_Instan.md",
+      "title": "Sonata Sumpit dan Simfoni Sembako",
+      "path": "gemini/benda/127 Seruling/seruling_Mie_Instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.633753+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Nyamuk.md",
+      "title": "Kisah Seruling Penyedot Perhatian di Tepian Sungai Absurditas",
+      "path": "gemini/benda/127 Seruling/seruling_Nyamuk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.633753+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Oreo.md",
+      "title": "Melodi Monokromatik di Persimpangan Rasa",
+      "path": "gemini/benda/127 Seruling/seruling_Oreo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.635254+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Pakan_Ternak.md",
+      "title": "Melodi Penggugah Selera Dedak Premium",
+      "path": "gemini/benda/127 Seruling/seruling_Pakan_Ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.636257+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Paku.md",
+      "title": "Instrumen Aneh dan Pengait Takdir di Sudut Kampung",
+      "path": "gemini/benda/127 Seruling/seruling_Paku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.636257+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Panci.md",
+      "title": "Ketika Panci Menggantikan Dirigen dan Seruling Mengaduk Perasaan",
+      "path": "gemini/benda/127 Seruling/seruling_Panci.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.637281+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Patung.md",
+      "title": "Ketika Seruling Membuat Perunggu Berjoget",
+      "path": "gemini/benda/127 Seruling/seruling_Patung.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.638284+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Pelelangan.md",
+      "title": "Melodi Minor Untuk Kaus Kaki Tidak Serasi",
+      "path": "gemini/benda/127 Seruling/seruling_Pelelangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.639320+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Permen_Karet.md",
+      "title": "Melodi Manis Nan Lengket di Antara Nada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_Permen_Karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.639320+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Pisang.md",
+      "title": "Harmoni Kuning Pencabut Hening",
+      "path": "gemini/benda/127 Seruling/seruling_Pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.640323+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Pohon_kelapa.md",
+      "title": "Balada Kelapa Keras Kepala dan Melodi Tak Terduga",
+      "path": "gemini/benda/127 Seruling/seruling_Pohon_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.641407+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Roti_Bakar.md",
+      "title": "Melodi Margarin Mengubah Takdir Sekerat Gandum",
+      "path": "gemini/benda/127 Seruling/seruling_Roti_Bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.642473+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Roti_Tawar.md",
+      "title": "Kisah Getas Sebuah Baguette dan Alunan Melodi Tepung",
+      "path": "gemini/benda/127 Seruling/seruling_Roti_Tawar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.642473+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Sandal_Jepit.md",
+      "title": "Melodi Asimetris Alas Kaki Kiri yang Hilang",
+      "path": "gemini/benda/127 Seruling/seruling_Sandal_Jepit.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.643506+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Sapu_Lidi.md",
+      "title": "Balada Bambu Ajaib dan Lidi Penentu Takdir",
+      "path": "gemini/benda/127 Seruling/seruling_Sapu_Lidi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.644723+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Selai_Kacang.md",
+      "title": "Alunan Renyah di Persimpangan Takdir",
+      "path": "gemini/benda/127 Seruling/seruling_Selai_Kacang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.644723+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_Selang_Air.md",
+      "title": "Konser Gebyur Kliwon",
+      "path": "gemini/benda/127 Seruling/seruling_Selang_Air.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.645736+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_Semangka.md",
+      "title": "Ketika Seruling Menggoda Kematangan",
+      "path": "gemini/benda/127 Seruling/seruling_Semangka.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.645736+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "seruling_Sendok_garpu.md",
+      "title": "Orkestra Sendawa dan Denting Pagi Hari",
+      "path": "gemini/benda/127 Seruling/seruling_Sendok_garpu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.646751+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Setrika.md",
+      "title": "Simfoni Lipatan Sempurna di Ambang Ketidakmungkinan",
+      "path": "gemini/benda/127 Seruling/seruling_Setrika.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.646751+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Sisir.md",
+      "title": "Sonata Sebuah Alat Penggaruk Kepala dan Peniup Angin Kayu",
+      "path": "gemini/benda/127 Seruling/seruling_Sisir.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.647781+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_Sofa.md",
+      "title": "Ketika Furnitur Memutuskan Ikut Orkestra",
+      "path": "gemini/benda/127 Seruling/seruling_Sofa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.647781+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Sosis.md",
+      "title": "Melodi Daging Olahan di Persimpangan Takdir",
+      "path": "gemini/benda/127 Seruling/seruling_Sosis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.648808+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_Sprei.md",
+      "title": "Melodi Tak Terduga dari Lipatan Keempat",
+      "path": "gemini/benda/127 Seruling/seruling_Sprei.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.648808+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_Susu_Kaleng.md",
+      "title": "Melodi Logam dan Legenda Pemanis Cair",
+      "path": "gemini/benda/127 Seruling/seruling_Susu_Kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.649835+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_TV_hitam_putih.md",
+      "title": "Frekuensi Gelombang Nostalgia yang Meresahkan",
+      "path": "gemini/benda/127 Seruling/seruling_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.649835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_Tanaman_hias.md",
+      "title": "Melodi Kaktus dan Konspirasi Kembang Kertas",
+      "path": "gemini/benda/127 Seruling/seruling_Tanaman_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.650862+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_Wortel.md",
+      "title": "Konser Akar Tunggang di Lembah Resonansi",
+      "path": "gemini/benda/127 Seruling/seruling_Wortel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.650862+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_abakus_sempoa.md",
+      "title": "Nada Penghitungan Jiwa yang Resah",
+      "path": "gemini/benda/127 Seruling/seruling_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.651916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_abominable_snowman.md",
+      "title": "Simfoni Beku di Atap Dunia",
+      "path": "gemini/benda/127 Seruling/seruling_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.651916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_acara_17_agustusan.md",
+      "title": "Genderang Perang Sendok dan Garpu di Hari Kemerdekaan",
+      "path": "gemini/benda/127 Seruling/seruling_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.652943+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_acara_tv_jadul.md",
+      "title": "Nada Sumbang Penyelamat Kaus Kaki",
+      "path": "gemini/benda/127 Seruling/seruling_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.653822+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_adonan_semen.md",
+      "title": "Melodi Konstruksi yang Mengganggu",
+      "path": "gemini/benda/127 Seruling/seruling_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.653822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_agenda_kerja.md",
+      "title": "Nada Bambu dalam Pusaran Produktivitas",
+      "path": "gemini/benda/127 Seruling/seruling_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.654824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_air_kelapa.md",
+      "title": "Resonansi Ganjil Batok dan Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.654824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_air_putih.md",
+      "title": "Sonata Cair Pak Budi",
+      "path": "gemini/benda/127 Seruling/seruling_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.655840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_alat_dapur.md",
+      "title": "Resonansi Sendok Garpu yang Meragukan",
+      "path": "gemini/benda/127 Seruling/seruling_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.655840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_alat_kantor.md",
+      "title": "Memo Internal Tentang Melodi Perkantoran",
+      "path": "gemini/benda/127 Seruling/seruling_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.656842+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_alat_medis.md",
+      "title": "Harmoni Internal Melawan Bersin",
+      "path": "gemini/benda/127 Seruling/seruling_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.657199+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_alat_olahraga.md",
+      "title": "Nada Sumbang di Pusat Kebugaran Bugar Sentosa",
+      "path": "gemini/benda/127 Seruling/seruling_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.657199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_alat_pel.md",
+      "title": "Nada Sumbang dari Gagang Pembersih Lantai",
+      "path": "gemini/benda/127 Seruling/seruling_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.658201+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_alat_pembuka_botol.md",
+      "title": "Konser Pembuka Tutup di Kota Kembung Pagi",
+      "path": "gemini/benda/127 Seruling/seruling_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.658201+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_alat_pembuka_kaleng.md",
+      "title": "Orkestra Pembuka Segala Kenop",
+      "path": "gemini/benda/127 Seruling/seruling_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.658201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_alat_peraga.md",
+      "title": "Konser Minor di Kantor Major",
+      "path": "gemini/benda/127 Seruling/seruling_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.659686+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_alat_rumah_tangga.md",
+      "title": "Simfoni Sumbang di Kampung Kipas Angin Patah",
+      "path": "gemini/benda/127 Seruling/seruling_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.659686+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_alat_sekolah.md",
+      "title": "Konser Kekacauan Kolosal Kelas Empat",
+      "path": "gemini/benda/127 Seruling/seruling_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.661110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_aliran_minimalis.md",
+      "title": "Konser Nada Tunggal di Kota Senyap",
+      "path": "gemini/benda/127 Seruling/seruling_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.661110+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_amuba.md",
+      "title": "Melodi Satu Sel di Kota Paling Miring Sebelah",
+      "path": "gemini/benda/127 Seruling/seruling_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.662207+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_anak_magang.md",
+      "title": "Sonata Lembur di Lantai Tujuh",
+      "path": "gemini/benda/127 Seruling/seruling_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.662207+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_angin_sepoi-sepoi.md",
+      "title": "Simfoni Udara Lembah Sunyi",
+      "path": "gemini/benda/127 Seruling/seruling_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.663451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_angka_keberuntungan.md",
+      "title": "Nada Sumbang Angka Keramat",
+      "path": "gemini/benda/127 Seruling/seruling_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.664158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_angka_sial.md",
+      "title": "Getaran Nada Tiga Belas Setengah",
+      "path": "gemini/benda/127 Seruling/seruling_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.664158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_animatronik.md",
+      "title": "Melodi Mekanis di Kota Pemanggang Roti",
+      "path": "gemini/benda/127 Seruling/seruling_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.664158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_antrian_panjang.md",
+      "title": "Harmoni Baris Berliku",
+      "path": "gemini/benda/127 Seruling/seruling_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.665178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_api_unggun.md",
+      "title": "Melodi Malam yang Sedikit Terbakar",
+      "path": "gemini/benda/127 Seruling/seruling_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.665990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_apokalips_zombie.md",
+      "title": "Harmoni Akhir Zaman yang Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.665990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_aromaterapi.md",
+      "title": "Harmoni Hidung dan Nada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.666991+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_asap_tebal.md",
+      "title": "Melodi Pemanggil Kabut Kayu Manis",
+      "path": "gemini/benda/127 Seruling/seruling_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.666991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_asinan_acar.md",
+      "title": "Orkestra Perut dan Acar Paling Filosofis",
+      "path": "gemini/benda/127 Seruling/seruling_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.667840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_aspirin.md",
+      "title": "Simfoni Sakit Kepala Kota Kembang Kertas",
+      "path": "gemini/benda/127 Seruling/seruling_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.667840+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_atap_genteng.md",
+      "title": "Melodi Aneh di Kemiringan Empat Puluh Derajat",
+      "path": "gemini/benda/127 Seruling/seruling_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.669182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_babi_hutan.md",
+      "title": "Frekuensi Fauna Fulus Tidak Termasuk",
+      "path": "gemini/benda/127 Seruling/seruling_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.669182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_baca_pidato.md",
+      "title": "Proklamasi Bambu Wajib",
+      "path": "gemini/benda/127 Seruling/seruling_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.670527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bahasa_buatan.md",
+      "title": "Nada Sumbang Panduan Filateli",
+      "path": "gemini/benda/127 Seruling/seruling_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.670527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_bahasa_hewan.md",
+      "title": "Nada Sumbang Penyatu Fauna Kompleks",
+      "path": "gemini/benda/127 Seruling/seruling_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.671540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bahasa_non-verbal.md",
+      "title": "Melodi Kesalahpahaman Universal",
+      "path": "gemini/benda/127 Seruling/seruling_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.671540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_baju_selam.md",
+      "title": "Konser Bawah Air Paling Tidak Berguna",
+      "path": "gemini/benda/127 Seruling/seruling_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.672651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_baking_soda.md",
+      "title": "Manual Pemeliharaan Seruling yang Agak Merepotkan",
+      "path": "gemini/benda/127 Seruling/seruling_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.672651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_balai_kota.md",
+      "title": "Melodi Membingungkan di Gedung Pemerintahan",
+      "path": "gemini/benda/127 Seruling/seruling_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.673654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_balapan_karung.md",
+      "title": "Melodi Karung Goni Mengguncang Dunia",
+      "path": "gemini/benda/127 Seruling/seruling_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.673654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_balon_udara_mainan.md",
+      "title": "Manual Operasional Balon Udara Bernada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.673654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bambu.md",
+      "title": "Suara Bambu Yang Membingungkan Alam Semesta Lokal",
+      "path": "gemini/benda/127 Seruling/seruling_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.674928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_banana_split.md",
+      "title": "Melodi Manis Pencarian Hidangan Penutup Agung",
+      "path": "gemini/benda/127 Seruling/seruling_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.674928+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_bandara.md",
+      "title": "Orkestra Keberangkatan Tertunda",
+      "path": "gemini/benda/127 Seruling/seruling_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.676265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_bangku_sekolah.md",
+      "title": "Harmoni Goyah di Ruang Kelas Tujuh Bravo",
+      "path": "gemini/benda/127 Seruling/seruling_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.677061+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_bantal_leher.md",
+      "title": "Orkestra Bantal dan Sonata Leher",
+      "path": "gemini/benda/127 Seruling/seruling_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.677061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_barang_KW_imitasi.md",
+      "title": "Melodi Minor dari Pasar Loak",
+      "path": "gemini/benda/127 Seruling/seruling_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.678071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_barang_dari_kayu.md",
+      "title": "Simfoni Serat Pinus yang Meragukan",
+      "path": "gemini/benda/127 Seruling/seruling_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.678071+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_barang_sekali_pakai.md",
+      "title": "Nada Nyeleneh Nan Nirguna",
+      "path": "gemini/benda/127 Seruling/seruling_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.679489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_baterai.md",
+      "title": "Orkestra Elektrik Satu Orang",
+      "path": "gemini/benda/127 Seruling/seruling_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.679489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_batu_permata.md",
+      "title": "Kegemparan Akustik di Sudut Pasar Unggas",
+      "path": "gemini/benda/127 Seruling/seruling_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.680492+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_batu_sungai.md",
+      "title": "Nada Sumbang Batu Terapung",
+      "path": "gemini/benda/127 Seruling/seruling_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.680492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bayam.md",
+      "title": "Nada Renyah Batang Berdaun",
+      "path": "gemini/benda/127 Seruling/seruling_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.681419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_belajar_sistem_flashcard.md",
+      "title": "Manual Memori Nada Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.681419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bengkel_servis_perbaikan.md",
+      "title": "Nada Sumbang Pengubah Nasib Kucing",
+      "path": "gemini/benda/127 Seruling/seruling_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.682422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_benih.md",
+      "title": "Simfoni Sebutir Biji",
+      "path": "gemini/benda/127 Seruling/seruling_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.682422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_berburu.md",
+      "title": "Nada Sumbang Perburuan Pagi",
+      "path": "gemini/benda/127 Seruling/seruling_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.682422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_berlian.md",
+      "title": "Simfoni Kenop Pintu Berkilauan",
+      "path": "gemini/benda/127 Seruling/seruling_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.683872+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "seruling_beton.md",
+      "title": "Melodi Struktural di Kampung Cor-coran Gembira",
+      "path": "gemini/benda/127 Seruling/seruling_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.683872+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_bilangan_tak_berhingga.md",
+      "title": "Melodi Yang Tak Pernah Selesai Dibayar",
+      "path": "gemini/benda/127 Seruling/seruling_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.684873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_bintang_laut.md",
+      "title": "Melodi Bawah Laut yang Kurang Ajar",
+      "path": "gemini/benda/127 Seruling/seruling_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.685574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bis_kota.md",
+      "title": "Konser Mini Minor di Transportasi Mayor",
+      "path": "gemini/benda/127 Seruling/seruling_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.685574+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_blender_dapur.md",
+      "title": "Simfoni Mesin Penghalus Buah",
+      "path": "gemini/benda/127 Seruling/seruling_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.686576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bola_kristal.md",
+      "title": "Simfoni Tekstil dan Spekulasi Atmosfer Jovian",
+      "path": "gemini/benda/127 Seruling/seruling_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.686576+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_bonsai.md",
+      "title": "Melodi Miniatur dari Desa Menguap",
+      "path": "gemini/benda/127 Seruling/seruling_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.686576+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_bor_tanah.md",
+      "title": "Melodi Getaran Tanah Basah",
+      "path": "gemini/benda/127 Seruling/seruling_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.688018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_botol_susu_bayi.md",
+      "title": "Melodi Aneh Pengusir Resah",
+      "path": "gemini/benda/127 Seruling/seruling_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.688018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_branding_produk.md",
+      "title": "Resonansi Bambu Pemasaran Mutakhir",
+      "path": "gemini/benda/127 Seruling/seruling_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.688018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_brownies_coklat.md",
+      "title": "Melodi Manis Tepung dan Bambu Berlubang",
+      "path": "gemini/benda/127 Seruling/seruling_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.689372+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_buah_apukat.md",
+      "title": "Sonata Hijau Mentega di Tepi Sungai Khayal",
+      "path": "gemini/benda/127 Seruling/seruling_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.690373+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "seruling_bubur_(konteks__makanan).md",
+      "title": "Melodi Kenyal di Kota Bubursari Harmoni",
+      "path": "gemini/benda/127 Seruling/seruling_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.690373+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_buket_bunga.md",
+      "title": "Melodi Maut Kembang Tujuh Rupa",
+      "path": "gemini/benda/127 Seruling/seruling_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.691374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_buku_bergambar.md",
+      "title": "Simfoni Kertas Kusut",
+      "path": "gemini/benda/127 Seruling/seruling_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.691374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_buku_mewarnai.md",
+      "title": "Orkestra Krayon dan Melodi Monokrom",
+      "path": "gemini/benda/127 Seruling/seruling_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.691374+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_buku_pelajaran_bahasa_inggris.md",
+      "title": "Seruling yang Terselip di Antara Tenses",
+      "path": "gemini/benda/127 Seruling/seruling_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.692777+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_buku_tahunan.md",
+      "title": "Seruling Perak Pengubah Takdir",
+      "path": "gemini/benda/127 Seruling/seruling_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.692777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_buku_teka-teki_silang.md",
+      "title": "Melodi Pengacak Kata di Kota Apung-Apung",
+      "path": "gemini/benda/127 Seruling/seruling_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.694275+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_buku_tulis.md",
+      "title": "Melodi Membingungkan Dari Catatan Pinggir",
+      "path": "gemini/benda/127 Seruling/seruling_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.694275+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_bumper_cars.md",
+      "title": "Sonata Senggolan di Kota Rengginang Runtuh",
+      "path": "gemini/benda/127 Seruling/seruling_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.695288+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_bunga_bangkai.md",
+      "title": "Nada Sumbang Pembawa Berkah",
+      "path": "gemini/benda/127 Seruling/seruling_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.695288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bunga_matahari.md",
+      "title": "Orkestra Kuning Pemikat Semesta",
+      "path": "gemini/benda/127 Seruling/seruling_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.696327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_bungkus_dari_daun_pisang.md",
+      "title": "Melodi Lipatan Daun Semesta",
+      "path": "gemini/benda/127 Seruling/seruling_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.696327+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_burung_dodo.md",
+      "title": "Sonata Penghuni Terakhir Mauritius",
+      "path": "gemini/benda/127 Seruling/seruling_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.697794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_cacing_tanah.md",
+      "title": "Harmoni Tak Terduga Cacing Kota",
+      "path": "gemini/benda/127 Seruling/seruling_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.697794+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_cahaya_bulan.md",
+      "title": "Melodi Pemadat Rembulan di Kampung Kipas Kertas",
+      "path": "gemini/benda/127 Seruling/seruling_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.699033+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_capybara.md",
+      "title": "Frekuensi Empat Kaki yang Menenangkan",
+      "path": "gemini/benda/127 Seruling/seruling_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.699033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_cara_baru_pengawetan_makanan.md",
+      "title": "Melodi Molekuler Makanan Masa Depan",
+      "path": "gemini/benda/127 Seruling/seruling_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.700034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_cat_air.md",
+      "title": "Simfoni Basah di Kanvas Hampa",
+      "path": "gemini/benda/127 Seruling/seruling_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.700034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_caviar.md",
+      "title": "Harmoni Ganjil di Meja Makan",
+      "path": "gemini/benda/127 Seruling/seruling_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.700034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_cawan_mangkok.md",
+      "title": "Ritual Minum Teh Paling Ribet Sejagat",
+      "path": "gemini/benda/127 Seruling/seruling_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.701342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_celengan.md",
+      "title": "Melodi Koin Perunggu Berkarat",
+      "path": "gemini/benda/127 Seruling/seruling_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.701342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_cengkeh.md",
+      "title": "Seruling yang Salah Ditiup",
+      "path": "gemini/benda/127 Seruling/seruling_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.701342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_centaur.md",
+      "title": "Nada Panggilan untuk Hama Berkaki Empat (dan Setengah)",
+      "path": "gemini/benda/127 Seruling/seruling_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.702667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_cerita_versi_revisionis.md",
+      "title": "Ketika Nada Mengeringkan Aksara",
+      "path": "gemini/benda/127 Seruling/seruling_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.702667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_challenge_yg_viral.md",
+      "title": "Orkestrasi Udara Nihilistik Kompleks Perumahan Asri",
+      "path": "gemini/benda/127 Seruling/seruling_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.703669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_cheat_game.md",
+      "title": "Melodi Kemenangan Digital Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.703669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_cosplay.md",
+      "title": "Balada Seruling Sumbat dan Kostum Salah Alamat",
+      "path": "gemini/benda/127 Seruling/seruling_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.704475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_cryptozoology.md",
+      "title": "Melodi Monyet Misterius",
+      "path": "gemini/benda/127 Seruling/seruling_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.705089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_cumi-cumi.md",
+      "title": "Harmoni Memabukkan Delapan Tentakel",
+      "path": "gemini/benda/127 Seruling/seruling_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.705089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_dadu.md",
+      "title": "Sonata Nasib Tujuh Sisi",
+      "path": "gemini/benda/127 Seruling/seruling_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.706091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_daerah_kutub.md",
+      "title": "Nada Nol Mutlak Pipa Ajaib",
+      "path": "gemini/benda/127 Seruling/seruling_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.706091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Orkestra Nutrisi Biskuit Kentang",
+      "path": "gemini/benda/127 Seruling/seruling_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.707523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Harmoni Hidrogenasi Parsial",
+      "path": "gemini/benda/127 Seruling/seruling_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.707523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_dasar_palung_mariana.md",
+      "title": "Melodi Tekanan Tinggi",
+      "path": "gemini/benda/127 Seruling/seruling_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.707523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_daun_kering.md",
+      "title": "Melodi Krispi Sang Maestro Marginal",
+      "path": "gemini/benda/127 Seruling/seruling_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.709409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_debu.md",
+      "title": "Melodi Partikel Halus di Ambang Sapu Ijuk",
+      "path": "gemini/benda/127 Seruling/seruling_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.709409+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_deja_vu.md",
+      "title": "Melodi Pengulang Kenangan Kemarin Sore",
+      "path": "gemini/benda/127 Seruling/seruling_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.710422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_dendeng.md",
+      "title": "Melodi Gurih Penggetar Jiwa Raga",
+      "path": "gemini/benda/127 Seruling/seruling_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.710422+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_di_atas_meja_makan.md",
+      "title": "Simfoni Pencernaan Pak Finchwattle",
+      "path": "gemini/benda/127 Seruling/seruling_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.711463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_diet_keto.md",
+      "title": "Melodi Tanpa Nasi",
+      "path": "gemini/benda/127 Seruling/seruling_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.711463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_diet_paleo.md",
+      "title": "Melodi Purba Perut Kosong",
+      "path": "gemini/benda/127 Seruling/seruling_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.712490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_dispenser.md",
+      "title": "Sonata Galon di Warung Senja",
+      "path": "gemini/benda/127 Seruling/seruling_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.713001+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_dodecahedron.md",
+      "title": "Nada C Tinggi dan Masalah Geometrisnya",
+      "path": "gemini/benda/127 Seruling/seruling_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.713877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_dramatic_entrance.md",
+      "title": "Sonata Pembuka Pintu yang Mengejutkan",
+      "path": "gemini/benda/127 Seruling/seruling_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.713877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_dramatic_exit.md",
+      "title": "Orkestra Pamit Paling Heboh Sejagat",
+      "path": "gemini/benda/127 Seruling/seruling_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.714880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_dungeon_gelap.md",
+      "title": "Nada Sumbang di Labirin Kertas",
+      "path": "gemini/benda/127 Seruling/seruling_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.714880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_durian.md",
+      "title": "Melodi Mengkudu Di Tengah Badai Duri",
+      "path": "gemini/benda/127 Seruling/seruling_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.714880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Melodi Acar Lobak Yang Hilang",
+      "path": "gemini/benda/127 Seruling/seruling_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.716223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_efek_placebo.md",
+      "title": "Melodi Penyembuh Kesepian Kulkas",
+      "path": "gemini/benda/127 Seruling/seruling_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.716223+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_ekspresi_wajah.md",
+      "title": "Konserto Kedutan Kelopak Mata",
+      "path": "gemini/benda/127 Seruling/seruling_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.717226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_emas_sepuhan.md",
+      "title": "Nada Emas Pengusir Dengung",
+      "path": "gemini/benda/127 Seruling/seruling_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.717648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_emoji_dan_atau_emoticon.md",
+      "title": "Simfoni Wajah Digital di Kota Angin-Berbisik",
+      "path": "gemini/benda/127 Seruling/seruling_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.717648+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_ending_alternatif.md",
+      "title": "Nada Sumbang Merusak Tatanan Hari Selasa",
+      "path": "gemini/benda/127 Seruling/seruling_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.718650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_es_campur.md",
+      "title": "Melodi Manis Birokrasi Dingin",
+      "path": "gemini/benda/127 Seruling/seruling_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.719138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_flash_disk.md",
+      "title": "Operasi Bambu Berkilau",
+      "path": "gemini/benda/127 Seruling/seruling_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.720130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_font_pairing.md",
+      "title": "Melodi Tipografi Takdir",
+      "path": "gemini/benda/127 Seruling/seruling_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.720130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_food_court.md",
+      "title": "Melodi Pencernaan Di Pusat Jajanan Serba Ada",
+      "path": "gemini/benda/127 Seruling/seruling_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.721229+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_foto_orang_penting_di_dinding.md",
+      "title": "Insiden Flutemorfik dan Potret yang Mengamati",
+      "path": "gemini/benda/127 Seruling/seruling_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.721895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_fotokopi.md",
+      "title": "Harmoni Tak Terduga Mesin Xerxes",
+      "path": "gemini/benda/127 Seruling/seruling_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.722897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_gado-gado.md",
+      "title": "Nada Sumbang Bumbu Kacang",
+      "path": "gemini/benda/127 Seruling/seruling_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.722897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_game_bajakan.md",
+      "title": "Harmoni Retak di Frekuensi Ganjil",
+      "path": "gemini/benda/127 Seruling/seruling_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.723935+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_game_open_world.md",
+      "title": "Sembilan Nada Mengubah Segalanya",
+      "path": "gemini/benda/127 Seruling/seruling_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.723935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_ganggang.md",
+      "title": "Simfoni Hijau di Trotoar Kelabu",
+      "path": "gemini/benda/127 Seruling/seruling_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.724949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_gantungan_baju.md",
+      "title": "Konser Kawat Melodi Gaib",
+      "path": "gemini/benda/127 Seruling/seruling_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.724949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_garansi.md",
+      "title": "Orkestra Klausa Kontradiktif",
+      "path": "gemini/benda/127 Seruling/seruling_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.725961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_gaya_dramatis.md",
+      "title": "Nada Sumbang Kehidupan Seorang Pustakawan",
+      "path": "gemini/benda/127 Seruling/seruling_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.726998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_gayung_air.md",
+      "title": "Nada Sumbang Gayung Mengambang",
+      "path": "gemini/benda/127 Seruling/seruling_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.726998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_genangan.md",
+      "title": "Nada Basah Di Aspal Retak",
+      "path": "gemini/benda/127 Seruling/seruling_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.728022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_gergaji.md",
+      "title": "Sonata Kayu dan Logam yang Tak Terduga",
+      "path": "gemini/benda/127 Seruling/seruling_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.728713+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_gorong-gorong_kota.md",
+      "title": "Konserto Kanalisasi Kota Kalang Kabut",
+      "path": "gemini/benda/127 Seruling/seruling_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.728713+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_grafika_komputer.md",
+      "title": "Nada Digital yang Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.729715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_gramafon.md",
+      "title": "Artefak Akustik Aloysius Aneh",
+      "path": "gemini/benda/127 Seruling/seruling_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.729715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_green_energy.md",
+      "title": "Ritual Kentang Pagi dan Konspirasi Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.730834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_gula_pasir.md",
+      "title": "Melodi Kristal di Persimpangan Rasa",
+      "path": "gemini/benda/127 Seruling/seruling_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.730834+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_gulai_kambing.md",
+      "title": "Melodi Kenyang Bumbu Kambing",
+      "path": "gemini/benda/127 Seruling/seruling_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.731839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_gurita.md",
+      "title": "Sonata Selokan Untuk Seekor Cephalopoda",
+      "path": "gemini/benda/127 Seruling/seruling_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.731839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_hadiah_promo.md",
+      "title": "Simfoni Plastik Pembawa Petaka",
+      "path": "gemini/benda/127 Seruling/seruling_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.732841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_halloween.md",
+      "title": "Melodi Ganjil di Pesta Penuh Gula",
+      "path": "gemini/benda/127 Seruling/seruling_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.732841+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_handuk_mandi.md",
+      "title": "Ketika Handuk Memanggil Namamu",
+      "path": "gemini/benda/127 Seruling/seruling_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.733687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_happily_ever_after.md",
+      "title": "Nada Akhir Formulir Kebahagiaan",
+      "path": "gemini/benda/127 Seruling/seruling_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.733687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_hiasan_dinding.md",
+      "title": "Orkestra Estetis yang Bikin Pusing",
+      "path": "gemini/benda/127 Seruling/seruling_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.734838+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_hidroponik.md",
+      "title": "Nada Selada di Pipa Paralon",
+      "path": "gemini/benda/127 Seruling/seruling_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.734838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_higienitas.md",
+      "title": "Sonata Sanitasi Suling Sempurna",
+      "path": "gemini/benda/127 Seruling/seruling_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.736017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_hitungan_1+1=2.md",
+      "title": "Aritmatika Seruling Anomali",
+      "path": "gemini/benda/127 Seruling/seruling_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.736017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_hompimpa.md",
+      "title": "Nada Sumbang Keputusan Tangan",
+      "path": "gemini/benda/127 Seruling/seruling_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.737351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_idle_game.md",
+      "title": "Riwayat Klik Sunyi Sang Maestro Malas",
+      "path": "gemini/benda/127 Seruling/seruling_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.738352+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_igloo.md",
+      "title": "Sonata Es di Pinggiran Kota",
+      "path": "gemini/benda/127 Seruling/seruling_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.739469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_ikan_bandeng.md",
+      "title": "Serenada Sisik Perak",
+      "path": "gemini/benda/127 Seruling/seruling_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.739469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_ikan_kepala.md",
+      "title": "Orkestra Tulang dan Bambu Pilihan",
+      "path": "gemini/benda/127 Seruling/seruling_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.740479+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_ikan_sidat.md",
+      "title": "Melodi Amfibi Penghasil Teh Chamomile",
+      "path": "gemini/benda/127 Seruling/seruling_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.740479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_ilalang_(alang-alang).md",
+      "title": "Harmoni Membingungkan di Hamparan Hijau Gatal",
+      "path": "gemini/benda/127 Seruling/seruling_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.741505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_info_genetik_DNA.md",
+      "title": "Konser Genetik Sang Maestro Kegagalan",
+      "path": "gemini/benda/127 Seruling/seruling_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.741505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_interpretive_dance.md",
+      "title": "Melodi Merana di Pentas Kelurahan",
+      "path": "gemini/benda/127 Seruling/seruling_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.741505+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Simfoni Birokrasi Seruling Hilang",
+      "path": "gemini/benda/127 Seruling/seruling_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.742526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_irigasi.md",
+      "title": "Melodi Mengatur Debit Air Desa",
+      "path": "gemini/benda/127 Seruling/seruling_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.742526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jadwal_mendadak.md",
+      "title": "Melodi Darurat Untuk Wadah Limbah Cerdas",
+      "path": "gemini/benda/127 Seruling/seruling_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.743551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jagung.md",
+      "title": "Sonata Emas di Ladang Kebingungan",
+      "path": "gemini/benda/127 Seruling/seruling_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.743551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_jahe.md",
+      "title": "Simfoni Akar yang Tersesat",
+      "path": "gemini/benda/127 Seruling/seruling_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.744953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jajanan_pasar.md",
+      "title": "Simfoni Kejut si Onde Onde",
+      "path": "gemini/benda/127 Seruling/seruling_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.745562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_jaket.md",
+      "title": "Konspirasi Garmen dan Melodi Minor",
+      "path": "gemini/benda/127 Seruling/seruling_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.745562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_jaket_hujan.md",
+      "title": "Suara Melengking di Balik Plastik Kuning Cerah",
+      "path": "gemini/benda/127 Seruling/seruling_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.746565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_jam_pasir.md",
+      "title": "Nada Pasir Birokrasi",
+      "path": "gemini/benda/127 Seruling/seruling_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.746565+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_jam_saku.md",
+      "title": "Instrumen Pengatur Waktu yang Agak Fals",
+      "path": "gemini/benda/127 Seruling/seruling_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.746565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jamu_tradisional.md",
+      "title": "Nada Sumbang Penyembuh Semesta Bagian Sendang Koplak",
+      "path": "gemini/benda/127 Seruling/seruling_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.747931+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_jamur.md",
+      "title": "Harmoni Hutan Basah",
+      "path": "gemini/benda/127 Seruling/seruling_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.747931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jamur_truffle.md",
+      "title": "Konser Kulinari Klandestin",
+      "path": "gemini/benda/127 Seruling/seruling_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.748934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jaring_laba-laba.md",
+      "title": "Opera Sabun Laba-Laba Ruang Arsip",
+      "path": "gemini/benda/127 Seruling/seruling_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.749299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jaring_nelayan.md",
+      "title": "Sonata Dermaga Pengundang Sampah",
+      "path": "gemini/benda/127 Seruling/seruling_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.749299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jembatan_gantung.md",
+      "title": "Melodi di Atas Goyangan Abadi",
+      "path": "gemini/benda/127 Seruling/seruling_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.750301+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_jepit_rambut.md",
+      "title": "Simfoni Aksesori Kepala",
+      "path": "gemini/benda/127 Seruling/seruling_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.750301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jepitan_baju.md",
+      "title": "Nada Sumbang Penjepit Wäsche",
+      "path": "gemini/benda/127 Seruling/seruling_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.750301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_jimat_keberuntungan.md",
+      "title": "Orkestrasi Nasib di Lorong Lima",
+      "path": "gemini/benda/127 Seruling/seruling_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.751700+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_jump_scare.md",
+      "title": "Melodi Mengejutkan Kota Lirih Gempita",
+      "path": "gemini/benda/127 Seruling/seruling_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.751700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kaca_pembesar.md",
+      "title": "Sonata Bambu Pengungkap Jiwa",
+      "path": "gemini/benda/127 Seruling/seruling_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.752704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kafein.md",
+      "title": "Nada Tinggi di Pagi Hari",
+      "path": "gemini/benda/127 Seruling/seruling_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.754116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kain_lap.md",
+      "title": "Sonata Sumbang Pembersih Debu",
+      "path": "gemini/benda/127 Seruling/seruling_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.754116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kain_sutra.md",
+      "title": "Nada Sumbang Sutra Langka",
+      "path": "gemini/benda/127 Seruling/seruling_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.755136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kaktus.md",
+      "title": "Sonata Duri dan Bambu Takdir",
+      "path": "gemini/benda/127 Seruling/seruling_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.755136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kaldu.md",
+      "title": "Orkestra Panci dan Bambu Melengking",
+      "path": "gemini/benda/127 Seruling/seruling_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.756168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kalender_meja.md",
+      "title": "Hari Ketika Bambu Bernyanyi Salah Nada",
+      "path": "gemini/benda/127 Seruling/seruling_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.756168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kalkun.md",
+      "title": "Melodi Perut Ayam Belanda",
+      "path": "gemini/benda/127 Seruling/seruling_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.757191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kamera_film.md",
+      "title": "Orkestrasi Optik Warisan Paman Edbert",
+      "path": "gemini/benda/127 Seruling/seruling_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.757191+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kamera_pinhole.md",
+      "title": "Nada Sumbang Fotografi Statis",
+      "path": "gemini/benda/127 Seruling/seruling_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.758222+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kamera_polaroid.md",
+      "title": "Nada Visual Yang Meragukan",
+      "path": "gemini/benda/127 Seruling/seruling_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.758222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kaos_sablon.md",
+      "title": "Melodi Sablon Pembawa Petaka",
+      "path": "gemini/benda/127 Seruling/seruling_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.759253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kapak_batu.md",
+      "title": "Sonata Batu Zaman Baru",
+      "path": "gemini/benda/127 Seruling/seruling_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.759253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kapsul_obat.md",
+      "title": "Melodi Pencernaan Lancar Bapak Waluyo",
+      "path": "gemini/benda/127 Seruling/seruling_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.760279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kapur.md",
+      "title": "Sonata Kapur Pucat Magenta",
+      "path": "gemini/benda/127 Seruling/seruling_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.761304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kapur_barus_(camphor).md",
+      "title": "Melodi Pengusir Ngengat dan Gravitasi Lokal",
+      "path": "gemini/benda/127 Seruling/seruling_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.761304+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_karaoke.md",
+      "title": "Ritual Bambu Sebelum Nada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.762333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_karat_logam.md",
+      "title": "Konser Korosi Minor",
+      "path": "gemini/benda/127 Seruling/seruling_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.762333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_karet_gelang.md",
+      "title": "Artefak Karet Penghilang Akal Sehat",
+      "path": "gemini/benda/127 Seruling/seruling_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.763358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kari_ayam.md",
+      "title": "Simfoni Ayam Berbumbu Rahasia",
+      "path": "gemini/benda/127 Seruling/seruling_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.763358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_karnaval.md",
+      "title": "Nasib Melodi di Riuh Rendah Pasar Malam",
+      "path": "gemini/benda/127 Seruling/seruling_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.763358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_kartu_koleksi.md",
+      "title": "Misteri Melodi Penggetar Kartu di Rumpun Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.764383+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_kartu_kredit.md",
+      "title": "Melodi Mahal dari Lorong Belakang",
+      "path": "gemini/benda/127 Seruling/seruling_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.764383+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kartu_remi.md",
+      "title": "Sonata Kartu Akses yang Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.765407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_karung_goni.md",
+      "title": "Simfoni Goni Sang Pemanggil Kaus Kaki",
+      "path": "gemini/benda/127 Seruling/seruling_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.765407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kastil_kuno.md",
+      "title": "Melodi Malam di Kastil Nyaris Ambruk",
+      "path": "gemini/benda/127 Seruling/seruling_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.766437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_kata-kata_motivasi.md",
+      "title": "Orkestra Optimisme Oportunistik",
+      "path": "gemini/benda/127 Seruling/seruling_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.766437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kayu_bakar.md",
+      "title": "Gema Kayu yang Agak Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.767462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_keamanan_siber.md",
+      "title": "Sonata Server yang Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.767462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kebun_buah.md",
+      "title": "Orkestra Organik Aneh Pak Dibyo",
+      "path": "gemini/benda/127 Seruling/seruling_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.768486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kebun_sayur.md",
+      "title": "Melodi Klorofil dan Ambisi Sebongkah Mentimun",
+      "path": "gemini/benda/127 Seruling/seruling_kebun_sayur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.768486+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_kecap_manis.md",
+      "title": "Simfoni Kecap Sang Paman",
+      "path": "gemini/benda/127 Seruling/seruling_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.769580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kecepatan_download.md",
+      "title": "Harmoni Digital Pipa Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.769580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kedelai.md",
+      "title": "Melodi Kacang Berpikir Keras",
+      "path": "gemini/benda/127 Seruling/seruling_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.770885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_kelinci.md",
+      "title": "Harmoni Hewani di Lembah Kentang",
+      "path": "gemini/benda/127 Seruling/seruling_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.770885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kembang_api.md",
+      "title": "Nada Sumbang Langit Berbunga",
+      "path": "gemini/benda/127 Seruling/seruling_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.771888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kemenyan.md",
+      "title": "Operasi Sonata Asap Birokrasi",
+      "path": "gemini/benda/127 Seruling/seruling_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.771888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kenaikan_gaji.md",
+      "title": "Melodi Kenaikan Gaji Pak Hardiman",
+      "path": "gemini/benda/127 Seruling/seruling_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.771888+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kenaikan_pangkat.md",
+      "title": "Sonata Kertas Karbon Rangkap Tujuh",
+      "path": "gemini/benda/127 Seruling/seruling_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.773247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kepadatan_penduduk.md",
+      "title": "Sonata Sempit di Sudut Sesak",
+      "path": "gemini/benda/127 Seruling/seruling_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.773247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kepunahan_dinosaurus.md",
+      "title": "Melodi Pemusnah Kadal Raksasa",
+      "path": "gemini/benda/127 Seruling/seruling_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.774250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_keramba_ikan.md",
+      "title": "Orkestra Bambu Untuk Para Bersisik",
+      "path": "gemini/benda/127 Seruling/seruling_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.774654+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_keramik_antik.md",
+      "title": "Melodi Retakan Halus di Kota Genteng Bergoyang",
+      "path": "gemini/benda/127 Seruling/seruling_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.775309+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_keran_air.md",
+      "title": "Elegi Tetesan Air dan Bambu Berlubang",
+      "path": "gemini/benda/127 Seruling/seruling_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.775309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kerang_mutiara.md",
+      "title": "Melodi Lautan dan Mutiara Berbentuk Teko",
+      "path": "gemini/benda/127 Seruling/seruling_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.776311+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_kerja_part_time.md",
+      "title": "Melodi Paruh Waktu Pengusir Kegelisahan Aspal",
+      "path": "gemini/benda/127 Seruling/seruling_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.777005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kertas_karbon.md",
+      "title": "Melodi Rangkap Dua Sang Maestro",
+      "path": "gemini/benda/127 Seruling/seruling_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.777005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_keyboard_komputer.md",
+      "title": "Formulir Ungu Menuju Zimbabwe",
+      "path": "gemini/benda/127 Seruling/seruling_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.777005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kincir_angin.md",
+      "title": "Nada Paling Berputar di Lembah",
+      "path": "gemini/benda/127 Seruling/seruling_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.778254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kloning_makhluk.md",
+      "title": "Nada Sumbang Marmut Kembar",
+      "path": "gemini/benda/127 Seruling/seruling_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.778908+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_klub_debat.md",
+      "title": "Argumen Bambu Berbisik",
+      "path": "gemini/benda/127 Seruling/seruling_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.778908+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kolam_hias.md",
+      "title": "Melodi Mi Fosil di Tepi Perairan RW 07",
+      "path": "gemini/benda/127 Seruling/seruling_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.779911+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_kolong_tempat_tidur.md",
+      "title": "Ekspedisi Musikal Menuju Dunia Bawah Ranjang",
+      "path": "gemini/benda/127 Seruling/seruling_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.779911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_komik_jepang_(manga).md",
+      "title": "Melodi Manga Mbah Mangkubumi",
+      "path": "gemini/benda/127 Seruling/seruling_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.780773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kompor.md",
+      "title": "Peniup Api Nada Tinggi",
+      "path": "gemini/benda/127 Seruling/seruling_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.780773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_koper.md",
+      "title": "Seruling Yang Seharusnya Tidak Ada Di Koper Itu",
+      "path": "gemini/benda/127 Seruling/seruling_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.780773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kota_obat.md",
+      "title": "Simfoni Apotek Minor",
+      "path": "gemini/benda/127 Seruling/seruling_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.782257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kota_pintar_(smart_city).md",
+      "title": "Melodi Bambu di Jantung Sirkuit",
+      "path": "gemini/benda/127 Seruling/seruling_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.782257+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_kotak_kardus.md",
+      "title": "Melodi dalam Kotak Pengiriman Terakhir",
+      "path": "gemini/benda/127 Seruling/seruling_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.783451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kotak_obat.md",
+      "title": "Melodi Parasetamol dan Sonata Perban Gulung",
+      "path": "gemini/benda/127 Seruling/seruling_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.783451+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_kotak_pensil.md",
+      "title": "Instrumen Penyebab Cuaca Lokal Tak Terduga",
+      "path": "gemini/benda/127 Seruling/seruling_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.784599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kristal_salju.md",
+      "title": "Nada Dingin Dari Meja Tiga Belas",
+      "path": "gemini/benda/127 Seruling/seruling_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.784599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kuburan_kapal.md",
+      "title": "Gaung Nada di Dermaga Besi Tua",
+      "path": "gemini/benda/127 Seruling/seruling_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.785661+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_kubus_rubik.md",
+      "title": "Melodi Kubikal Departemen Arsip",
+      "path": "gemini/benda/127 Seruling/seruling_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.785661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kuda_nil.md",
+      "title": "Melodi Lumpur dan Misteri Kaus Kaki Ganjil",
+      "path": "gemini/benda/127 Seruling/seruling_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.786913+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_kue_mochi.md",
+      "title": "Sonata Kenyal Nada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.788099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kupon_diskon.md",
+      "title": "Konserto Diskon Lima Puluh Persen",
+      "path": "gemini/benda/127 Seruling/seruling_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.788099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kupu-kupu.md",
+      "title": "Nada Sumbang Pengumpul Nektar",
+      "path": "gemini/benda/127 Seruling/seruling_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.789132+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_kursi_beroda.md",
+      "title": "Operasi Harmonik Perkantoran",
+      "path": "gemini/benda/127 Seruling/seruling_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.789132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_kursi_goyang.md",
+      "title": "Warisan Goyang dan Melodi Mengganggu",
+      "path": "gemini/benda/127 Seruling/seruling_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.790162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_label_harga.md",
+      "title": "Melodi Kertas Kecil Pengubah Nasib",
+      "path": "gemini/benda/127 Seruling/seruling_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.791191+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_labirin.md",
+      "title": "Manual Melodi Menyesatkan",
+      "path": "gemini/benda/127 Seruling/seruling_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.791191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_lada_hitam.md",
+      "title": "Melodi Pedas di Persimpangan Jalan Garam",
+      "path": "gemini/benda/127 Seruling/seruling_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.792226+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_lagu_anak-anak.md",
+      "title": "Melodi Penyebab Migrain Massal",
+      "path": "gemini/benda/127 Seruling/seruling_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.792226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_lagu_jadul.md",
+      "title": "Simfoni Seruling Pembayar Tagihan",
+      "path": "gemini/benda/127 Seruling/seruling_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.793253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_lagu_pengantar_tidur.md",
+      "title": "Melodi Malam Pak RT",
+      "path": "gemini/benda/127 Seruling/seruling_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.793253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_lampion.md",
+      "title": "Konser Bambu Berkabut Cahaya",
+      "path": "gemini/benda/127 Seruling/seruling_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.794281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_lampu_petromax.md",
+      "title": "Melodi Minyak Tanah yang Membingungkan",
+      "path": "gemini/benda/127 Seruling/seruling_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.794281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_lampu_sorot.md",
+      "title": "Konser Nada Minor Berkilauan",
+      "path": "gemini/benda/127 Seruling/seruling_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.795309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_lampu_tidur.md",
+      "title": "Melodi Malam Pengatur Tidur",
+      "path": "gemini/benda/127 Seruling/seruling_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.795309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_latihan_kebugaran.md",
+      "title": "Nada Sumbang di Ruang Beban",
+      "path": "gemini/benda/127 Seruling/seruling_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.795309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_layang-layang.md",
+      "title": "Melodi Angin dan Benang Kusut di Atas Kota Bantal",
+      "path": "gemini/benda/127 Seruling/seruling_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.796344+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_layout_dark_mode.md",
+      "title": "Sonata Cahaya Pudar di Kota Absurd",
+      "path": "gemini/benda/127 Seruling/seruling_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.797136+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_lebah.md",
+      "title": "Orkestra Nektar di Lembah Penuh Tombol Warna-warni",
+      "path": "gemini/benda/127 Seruling/seruling_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.797136+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_lemari_laci.md",
+      "title": "Orkestrasi dalam Kompartemen Kayu",
+      "path": "gemini/benda/127 Seruling/seruling_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.798137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_lilin_ulang_tahun.md",
+      "title": "Konser Tunggal Api Abadi",
+      "path": "gemini/benda/127 Seruling/seruling_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.798137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_loket.md",
+      "title": "Nada Sumbang Formulir Tiga Rangkap",
+      "path": "gemini/benda/127 Seruling/seruling_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.799242+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_lumpur.md",
+      "title": "Konserto dalam Kunci Lumpur Minor",
+      "path": "gemini/benda/127 Seruling/seruling_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.799242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_mahkota.md",
+      "title": "Pusaka Pengganjal Pintu Kerajaan",
+      "path": "gemini/benda/127 Seruling/seruling_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.800244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_mahluk_mitologi.md",
+      "title": "Sonata Sumbang Saluran Sanitasi Sub-Realitas",
+      "path": "gemini/benda/127 Seruling/seruling_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.800953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_main_hujan.md",
+      "title": "Melodi Tetesan Angin Basah",
+      "path": "gemini/benda/127 Seruling/seruling_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.800953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_majalah_fesyen.md",
+      "title": "Melodi Membingungkan Di Antara Sutra Dan Satin",
+      "path": "gemini/benda/127 Seruling/seruling_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.802092+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_makanan_beku.md",
+      "title": "Simfoni Es Batu dan Kacang Polong",
+      "path": "gemini/benda/127 Seruling/seruling_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.803096+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_makanan_impor.md",
+      "title": "Konserto Kecap Asin dan Keju Komet",
+      "path": "gemini/benda/127 Seruling/seruling_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.803096+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_makanan_manis.md",
+      "title": "Simfoni Gula dan Konspirasi Seruling Tart",
+      "path": "gemini/benda/127 Seruling/seruling_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.804149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_makanan_mentah.md",
+      "title": "Melodi Perut Kosong Pak Broto",
+      "path": "gemini/benda/127 Seruling/seruling_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.804149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_manisan.md",
+      "title": "Orkestrasi Gula Gula Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.805165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_map_folder.md",
+      "title": "Regulasi Nada Sumbang Map Manila",
+      "path": "gemini/benda/127 Seruling/seruling_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.805839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_marmer.md",
+      "title": "Melodi Berat di Atas Lautan Susu Manis",
+      "path": "gemini/benda/127 Seruling/seruling_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.805839+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_masker_wajah.md",
+      "title": "Melodi Minor dari Sebuah Masker Lembap",
+      "path": "gemini/benda/127 Seruling/seruling_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.806840+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_maskot_hewan.md",
+      "title": "Misteri Melodi yang Menguap di Kota Angin Puyuh",
+      "path": "gemini/benda/127 Seruling/seruling_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.806840+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_mata_kucing.md",
+      "title": "Instrumen Bambu dan Inspektur Berbulu",
+      "path": "gemini/benda/127 Seruling/seruling_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.807779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_medali.md",
+      "title": "Melodi Memilukan Pecahan Logam Ambisi",
+      "path": "gemini/benda/127 Seruling/seruling_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.807779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_medusa.md",
+      "title": "Rambut Ular Bukan Masalah Gaya",
+      "path": "gemini/benda/127 Seruling/seruling_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.807779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_meja_bundar_ksatria.md",
+      "title": "Seruling Penentu Takdir Perabot",
+      "path": "gemini/benda/127 Seruling/seruling_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.809170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_meme_lucu.md",
+      "title": "Nada Sumbang Pencipta Tawa Digital",
+      "path": "gemini/benda/127 Seruling/seruling_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.809644+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_mengukus_(steaming).md",
+      "title": "Orkestra Uap Bambu Pilihan",
+      "path": "gemini/benda/127 Seruling/seruling_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.809644+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_mentega.md",
+      "title": "Harmoni Licin di Kota Mentari Lumer",
+      "path": "gemini/benda/127 Seruling/seruling_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.810655+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "seruling_mercusuar.md",
+      "title": "Simfoni Angin Asin",
+      "path": "gemini/benda/127 Seruling/seruling_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.810655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_meriam.md",
+      "title": "Harmoni Ledakan Pagi",
+      "path": "gemini/benda/127 Seruling/seruling_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.811869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_mesin_diesel.md",
+      "title": "Simfoni Sumbat Silinder",
+      "path": "gemini/benda/127 Seruling/seruling_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.811869+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_mesin_jet.md",
+      "title": "Melodi Menggelegar dari Lapangan Kembang Kertas",
+      "path": "gemini/benda/127 Seruling/seruling_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.812871+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_mesin_tik.md",
+      "title": "Balada Birokrasi Bambu Dan Pita Tinta",
+      "path": "gemini/benda/127 Seruling/seruling_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.812871+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_mesin_uap.md",
+      "title": "Melodi Desis Pipa Perunggu",
+      "path": "gemini/benda/127 Seruling/seruling_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.812871+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_meteor_jatuh.md",
+      "title": "Simfoni Batu Angkasa dan Bambu Lokal",
+      "path": "gemini/benda/127 Seruling/seruling_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.814257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_metode_modern_pesugihan_instan.md",
+      "title": "Kronik Kecoak Bersayap Emas dan Saldo Mengambang",
+      "path": "gemini/benda/127 Seruling/seruling_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.814257+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_mikrotransaksi.md",
+      "title": "Orkestra Resesi Pribadi",
+      "path": "gemini/benda/127 Seruling/seruling_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.815260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_minotaur.md",
+      "title": "Prosedur Standar Operasional Makhluk Tanduk",
+      "path": "gemini/benda/127 Seruling/seruling_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.815260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_minuman_kaleng.md",
+      "title": "Ritual Bambu dan Soda Rasa Aneh",
+      "path": "gemini/benda/127 Seruling/seruling_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.815260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_minyak_goreng.md",
+      "title": "Suara Sumbang Minyak Jelantah",
+      "path": "gemini/benda/127 Seruling/seruling_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.816682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_mixer_kue.md",
+      "title": "Resonansi Roti dan Seruling Takdir",
+      "path": "gemini/benda/127 Seruling/seruling_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.816682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_monopoli.md",
+      "title": "Orkestra Pasar Bambu Berlubang",
+      "path": "gemini/benda/127 Seruling/seruling_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.818027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_monumen.md",
+      "title": "Sonata untuk Batu dan Angin",
+      "path": "gemini/benda/127 Seruling/seruling_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.818027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_museum.md",
+      "title": "Melodi Pembawa Malapetaka di Gedung Berdebu",
+      "path": "gemini/benda/127 Seruling/seruling_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.819031+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Melodi Pemicu Keributan Reptilia",
+      "path": "gemini/benda/127 Seruling/seruling_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.819031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_nail_art.md",
+      "title": "Melodi Manikur Sang Maestro",
+      "path": "gemini/benda/127 Seruling/seruling_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.820103+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_nama_produk.md",
+      "title": "Nada Persetujuan Paling Ganjil",
+      "path": "gemini/benda/127 Seruling/seruling_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.820103+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_neanderthal.md",
+      "title": "Simfoni Tulang Kering Zaman Batu",
+      "path": "gemini/benda/127 Seruling/seruling_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.821148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_night_market.md",
+      "title": "Melodi Minor Pasar Malam Ganjil",
+      "path": "gemini/benda/127 Seruling/seruling_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.821148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_nitrogen_cair.md",
+      "title": "Simfoni Subzero Sang Peniup Seruling",
+      "path": "gemini/benda/127 Seruling/seruling_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.821148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_nonton_maraton_(binge_watching).md",
+      "title": "Melodi Maut Layar Persegi",
+      "path": "gemini/benda/127 Seruling/seruling_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.822541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_oksigen.md",
+      "title": "Konser Paru Paru Paling Presisi",
+      "path": "gemini/benda/127 Seruling/seruling_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.822541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_oli_mesin.md",
+      "title": "Nada Berpelumas Aneh",
+      "path": "gemini/benda/127 Seruling/seruling_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.823544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_oven_(utk_makanan).md",
+      "title": "Orkestra Adonan dan Konduktor Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.823544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_pabrik.md",
+      "title": "Melodi Mesin Peniti Monoton",
+      "path": "gemini/benda/127 Seruling/seruling_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.823544+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_pajangan.md",
+      "title": "Nada Sumbang di Rak Ruang Tamu",
+      "path": "gemini/benda/127 Seruling/seruling_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.824905+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_pameran_budaya.md",
+      "title": "Artefak Nada Sumbang Nusantara",
+      "path": "gemini/benda/127 Seruling/seruling_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.824905+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_panci_presto.md",
+      "title": "Simfoni Tekanan Rendah Jiwa Tinggi",
+      "path": "gemini/benda/127 Seruling/seruling_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.825905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_pandangan_alternatif.md",
+      "title": "Harmoni Absurditas Berlubang Tujuh",
+      "path": "gemini/benda/127 Seruling/seruling_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.825905+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_panel_kontrol.md",
+      "title": "Nada Sumbang Pengatur Suasana",
+      "path": "gemini/benda/127 Seruling/seruling_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.827060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_papan_tulis.md",
+      "title": "Audit Nada dan Debu Kapur",
+      "path": "gemini/benda/127 Seruling/seruling_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.827060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_paradoks.md",
+      "title": "Melodi yang Seharusnya Tidak Ada",
+      "path": "gemini/benda/127 Seruling/seruling_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.827060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_partikel_subatomik.md",
+      "title": "Konserto Kuark dan Kesumbangan Kronis",
+      "path": "gemini/benda/127 Seruling/seruling_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.828559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_pasar_malam.md",
+      "title": "Riwayat Singkat Instrumen Pengusir Ngantuk",
+      "path": "gemini/benda/127 Seruling/seruling_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.828559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_pasar_ternak.md",
+      "title": "Melodi Pencernaan Kosmik di Kliwon Ganjil",
+      "path": "gemini/benda/127 Seruling/seruling_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.829562+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_pasir_hisap.md",
+      "title": "Melodi Lumpur Pabrik Harmonika",
+      "path": "gemini/benda/127 Seruling/seruling_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.829562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_patung_manusia_salju.md",
+      "title": "Melodi Dingin Pak Kutilang",
+      "path": "gemini/benda/127 Seruling/seruling_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.829562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Nada Nada Nominal",
+      "path": "gemini/benda/127 Seruling/seruling_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.830990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_payung.md",
+      "title": "Nada Sumbang di Bawah Kanopi Hujan",
+      "path": "gemini/benda/127 Seruling/seruling_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.830990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_pejabat_penting.md",
+      "title": "Alunan Sumbang di Negeri Ngang Ngong Ngeng",
+      "path": "gemini/benda/127 Seruling/seruling_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.832280+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "seruling_pelapisan_krom.md",
+      "title": "Kilau Menggema di Ngantuk Pagi",
+      "path": "gemini/benda/127 Seruling/seruling_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.832280+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_pelet_makanan_ternak.md",
+      "title": "Melodi Pencernaan Unggas Kosmis",
+      "path": "gemini/benda/127 Seruling/seruling_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.833399+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_pembajakan_(konteks_pertanian).md",
+      "title": "Simfoni Tanah Gembur yang Agak Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.833399+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "seruling_pemotong_kuku.md",
+      "title": "Manual Harmonisasi Kutikula Perkotaan",
+      "path": "gemini/benda/127 Seruling/seruling_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.834802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_penanda_buku.md",
+      "title": "Simfoni Pembatas Halaman",
+      "path": "gemini/benda/127 Seruling/seruling_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.834802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_penghapus_karet.md",
+      "title": "Simfoni Penghapus Karet Nomor Tujuh",
+      "path": "gemini/benda/127 Seruling/seruling_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.835814+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_penghapus_papan_tulis.md",
+      "title": "Sonata Sunyi di Papan Tulis Kapur",
+      "path": "gemini/benda/127 Seruling/seruling_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.835814+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_penimbunan_(hoarding_disorder).md",
+      "title": "Nada Sumbang Gunung Barang",
+      "path": "gemini/benda/127 Seruling/seruling_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.836827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_penjilidan.md",
+      "title": "Simfoni Sampul Kertas atau Sonata Seruling Sesat",
+      "path": "gemini/benda/127 Seruling/seruling_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.836827+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_penumbuh_rambut.md",
+      "title": "Orkestrasi Akar Rambut",
+      "path": "gemini/benda/127 Seruling/seruling_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.836827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_penyeberangan_jalan.md",
+      "title": "Melodi Zebra yang Membingungkan Jiwa",
+      "path": "gemini/benda/127 Seruling/seruling_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.838161+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_pepaya.md",
+      "title": "Melodi Matang Sebelum Waktunya",
+      "path": "gemini/benda/127 Seruling/seruling_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.838876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_percetakan.md",
+      "title": "Melodi Mesin Cetak Berderit",
+      "path": "gemini/benda/127 Seruling/seruling_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.838876+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_pergerakan_saham.md",
+      "title": "Melodi Moneter Mengguncang Metropolis",
+      "path": "gemini/benda/127 Seruling/seruling_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.839879+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_perhiasan_imitasi.md",
+      "title": "Kilau Palsu Nada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.839879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_permainan_bekel.md",
+      "title": "Nada Sumbang Biji Karet di Pinggir Got",
+      "path": "gemini/benda/127 Seruling/seruling_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.840881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_permainan_roguelike.md",
+      "title": "Konser Bambu Digital",
+      "path": "gemini/benda/127 Seruling/seruling_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.840881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_permainan_tebak_kata.md",
+      "title": "Nada Sumbang Tebakan Usang",
+      "path": "gemini/benda/127 Seruling/seruling_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.842106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_perpustakaan.md",
+      "title": "Alunan Nada Pengatur Emosi Kertas",
+      "path": "gemini/benda/127 Seruling/seruling_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.842106+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_persediaan.md",
+      "title": "Melodi Senyap di Gudang Gaung Abadi",
+      "path": "gemini/benda/127 Seruling/seruling_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.843172+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "seruling_piala_kemenangan.md",
+      "title": "Nada Sumbang Penyelamat Kota Miring",
+      "path": "gemini/benda/127 Seruling/seruling_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.843172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Biru Kecewa Elektrik dan Kekacauan Lainnya",
+      "path": "gemini/benda/127 Seruling/seruling_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.844173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_pintu_keluar.md",
+      "title": "Nada Akhir Sebelum Keluar",
+      "path": "gemini/benda/127 Seruling/seruling_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.844583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_pipa_pvc.md",
+      "title": "Melodi Tak Terduga dari Saluran Pembuangan Perasaan",
+      "path": "gemini/benda/127 Seruling/seruling_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.844583+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_pipa_rokok.md",
+      "title": "Melodi Asap Warisan Paman Wilbur",
+      "path": "gemini/benda/127 Seruling/seruling_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.845585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_piramid.md",
+      "title": "Simfoni Batu dan Udara yang Terjebak",
+      "path": "gemini/benda/127 Seruling/seruling_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.845585+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_plat_nomer_kendaraan.md",
+      "title": "Konduktor Klandestin Kemacetan Kota",
+      "path": "gemini/benda/127 Seruling/seruling_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.846585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_plot_twist.md",
+      "title": "Melodi Pengubah Nasib Kertas Lusuh",
+      "path": "gemini/benda/127 Seruling/seruling_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.846585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_pohon_sakura.md",
+      "title": "Orkestra Kembung Bambu Merah Jambu",
+      "path": "gemini/benda/127 Seruling/seruling_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.847742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_pompa_vakum.md",
+      "title": "Nada Hampa Penghisap Sukma",
+      "path": "gemini/benda/127 Seruling/seruling_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.847742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_popcorn.md",
+      "title": "Seruling Senyap Pabrik Popcorn",
+      "path": "gemini/benda/127 Seruling/seruling_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.848744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_powerbank.md",
+      "title": "Harmoni Ribuan Miliampere",
+      "path": "gemini/benda/127 Seruling/seruling_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.849361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_prasasti.md",
+      "title": "Artefak Penyumbat Telinga Kerbau Purba",
+      "path": "gemini/benda/127 Seruling/seruling_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.850365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_printer_dot_matrix.md",
+      "title": "Simfoni Birokrasi Nada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.850365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_proposal_bisnis.md",
+      "title": "Melodi Moneter Bambu Biru",
+      "path": "gemini/benda/127 Seruling/seruling_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.851363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_prosotan.md",
+      "title": "Melodi Miring Menuju Kebingungan",
+      "path": "gemini/benda/127 Seruling/seruling_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.851839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_proyektor_presentasi.md",
+      "title": "Proyeksi Nada Sumbang Karir Cemerlang",
+      "path": "gemini/benda/127 Seruling/seruling_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.852367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_pulau_terpencil.md",
+      "title": "Simfoni Kelapa dan Kesalahpahaman Camar",
+      "path": "gemini/benda/127 Seruling/seruling_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.852367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_pusat_oleh-oleh_khas.md",
+      "title": "Melodi Senyap di Gerai Cinderamata",
+      "path": "gemini/benda/127 Seruling/seruling_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.853369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_raja_midas.md",
+      "title": "Orkestra Padat Bernilai Investasi",
+      "path": "gemini/benda/127 Seruling/seruling_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.853986+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_rak_buku.md",
+      "title": "Orkestrasi Keteraturan yang Membingungkan",
+      "path": "gemini/benda/127 Seruling/seruling_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.853986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_ramalan_bintang.md",
+      "title": "Nada Perak Penentu Neraca",
+      "path": "gemini/benda/127 Seruling/seruling_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.853986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_rapat_rutin.md",
+      "title": "Melodi Monoton Departemen Mur Baut",
+      "path": "gemini/benda/127 Seruling/seruling_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.855367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_rautan_pensil.md",
+      "title": "Harmoni Mikroskopis dan Regulasi Grafit",
+      "path": "gemini/benda/127 Seruling/seruling_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.856768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Harmoni Gagal Genetik Total",
+      "path": "gemini/benda/127 Seruling/seruling_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.856768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_rice_cooker.md",
+      "title": "Simfoni Beras Setengah Matang",
+      "path": "gemini/benda/127 Seruling/seruling_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.857770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_roda_keberuntungan.md",
+      "title": "Nasib Diundi Nada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.857770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_roller_coaster.md",
+      "title": "Harmoni Mendadak di Tikungan Maut",
+      "path": "gemini/benda/127 Seruling/seruling_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.858652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_rolling_pin_kayu.md",
+      "title": "Simfoni Dapur Nan Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.858652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_ruang_guru.md",
+      "title": "Simfoni Sumir Sebuah Seruling Sekolah",
+      "path": "gemini/benda/127 Seruling/seruling_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.858652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_ruang_istirahat.md",
+      "title": "Harmoni Sumbang di Sudut Kafein",
+      "path": "gemini/benda/127 Seruling/seruling_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.859784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_rumah_kaca.md",
+      "title": "Struktur Bambu dan Kegaduhan Orkestra Telinga",
+      "path": "gemini/benda/127 Seruling/seruling_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.860569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_rumput.md",
+      "title": "Konserto Rumput Minor",
+      "path": "gemini/benda/127 Seruling/seruling_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.860569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sabuk_pengaman.md",
+      "title": "Orkestra Keselamatan Jalan Raya",
+      "path": "gemini/benda/127 Seruling/seruling_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.861572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_sabun_cuci_tangan.md",
+      "title": "Melodi Higienis Sang Pengamen",
+      "path": "gemini/benda/127 Seruling/seruling_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.861572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_saham.md",
+      "title": "Ritme Rupiah yang Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.861572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_salon_kecantikan.md",
+      "title": "Nada Indah Potongan Rambut Ganjil",
+      "path": "gemini/benda/127 Seruling/seruling_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.862897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_saluran_got.md",
+      "title": "Melodi Minor Saluran Kota",
+      "path": "gemini/benda/127 Seruling/seruling_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.862897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_santan_kelapa.md",
+      "title": "Melodi Gurih Pohon Berjalan",
+      "path": "gemini/benda/127 Seruling/seruling_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.862897+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_saos_tomat.md",
+      "title": "Orkestra Rasa Saus Merah",
+      "path": "gemini/benda/127 Seruling/seruling_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.864569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_saripati.md",
+      "title": "Melodi Hening di Dasar Gelas Ukur",
+      "path": "gemini/benda/127 Seruling/seruling_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.864569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_scrabble.md",
+      "title": "Nada Ganjil Papan Permainan Miring",
+      "path": "gemini/benda/127 Seruling/seruling_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.865581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_script_otomatis.md",
+      "title": "Simfoni Kesalahan Kode Seruling Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.865581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_seafood.md",
+      "title": "Nada Laut yang Mencurigakan",
+      "path": "gemini/benda/127 Seruling/seruling_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.866597+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Orkestra Nokturnal Para Kumbang",
+      "path": "gemini/benda/127 Seruling/seruling_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.866597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sebatang_bambu.md",
+      "title": "Orkestra Lembaburg dan Ambisi Sebatang Tebu Salah Alamat",
+      "path": "gemini/benda/127 Seruling/seruling_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.867599+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_sekolah_hewan_peliharaan.md",
+      "title": "Orkestra Kekacauan Fauna",
+      "path": "gemini/benda/127 Seruling/seruling_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.867599+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_seledri.md",
+      "title": "Alunan Garing yang Menggemparkan",
+      "path": "gemini/benda/127 Seruling/seruling_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.867599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_semir_sepatu.md",
+      "title": "Konser Minor Nada Mengkilap",
+      "path": "gemini/benda/127 Seruling/seruling_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.869006+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_semprotan_serangga.md",
+      "title": "Simfoni Desis Pembasmi Hama",
+      "path": "gemini/benda/127 Seruling/seruling_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.869006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Paling Menjengkelkan Sedunia",
+      "path": "gemini/benda/127 Seruling/seruling_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.870009+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_serat_optik.md",
+      "title": "Melodi Cahaya Pipa Kota",
+      "path": "gemini/benda/127 Seruling/seruling_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.870399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_serbet_meja.md",
+      "title": "Orkestra Kain dan Bambu Kota Praja",
+      "path": "gemini/benda/127 Seruling/seruling_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.870399+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_serbuk_gergaji.md",
+      "title": "Melodi Debu Kayu Abadi",
+      "path": "gemini/benda/127 Seruling/seruling_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.871401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_servis_online_berbayar.md",
+      "title": "Konserto Kemalasan Digital",
+      "path": "gemini/benda/127 Seruling/seruling_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.871401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_shower_gel.md",
+      "title": "Harmoni Aroma Samudra Biru",
+      "path": "gemini/benda/127 Seruling/seruling_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.871401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Penggunaan Seruling di Hari Selasa yang Membosankan",
+      "path": "gemini/benda/127 Seruling/seruling_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.872780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_sinar_matahari.md",
+      "title": "Harmoni Fotosintesis Pagi Hari",
+      "path": "gemini/benda/127 Seruling/seruling_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.872780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_singgasana.md",
+      "title": "Melodi Ganjil di Singgasana Bergoyang",
+      "path": "gemini/benda/127 Seruling/seruling_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.873782+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_sisa_makanan.md",
+      "title": "Simfoni Tong Sampah",
+      "path": "gemini/benda/127 Seruling/seruling_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.874172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sistem_gacha.md",
+      "title": "Orkestra Nasib Acak Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.874172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sistem_operasi_komputer.md",
+      "title": "Simfoni Sistem Gagal Total",
+      "path": "gemini/benda/127 Seruling/seruling_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.875174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_sistem_penanggalan.md",
+      "title": "Nada Sumbang Penanggalan Ganjil",
+      "path": "gemini/benda/127 Seruling/seruling_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.875174+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_skuter.md",
+      "title": "Melodi Mogok di Kota Menguap",
+      "path": "gemini/benda/127 Seruling/seruling_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.876105+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_slow_cooking.md",
+      "title": "Seruling Melenguh Pelan",
+      "path": "gemini/benda/127 Seruling/seruling_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.876877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sol_sepatu.md",
+      "title": "Frekuensi Karet Bundar",
+      "path": "gemini/benda/127 Seruling/seruling_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.876877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sop_ayam.md",
+      "title": "Nada Sumsum Tulang yang Menggelitik",
+      "path": "gemini/benda/127 Seruling/seruling_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.877897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sop_buntut.md",
+      "title": "Simfoni Tulang Berembun",
+      "path": "gemini/benda/127 Seruling/seruling_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.877897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_spesimen_yang_diawetkan.md",
+      "title": "Nada Sumbang Spesimen Terbang",
+      "path": "gemini/benda/127 Seruling/seruling_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.879091+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_spons_cuci_piring.md",
+      "title": "Nada Sempurna Pembersih Piring",
+      "path": "gemini/benda/127 Seruling/seruling_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.879091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Harmoni Hidroponik Hari Senin",
+      "path": "gemini/benda/127 Seruling/seruling_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.880274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Nada Sumbang Administrasi Perkantoran",
+      "path": "gemini/benda/127 Seruling/seruling_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.880929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_stasiun_kereta_api.md",
+      "title": "Nada Sumbang di Peron Sembilan Setengah Kurang Seperdelapan",
+      "path": "gemini/benda/127 Seruling/seruling_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.880929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_stempel.md",
+      "title": "Simfoni Cap Jempol Berdenting",
+      "path": "gemini/benda/127 Seruling/seruling_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.881940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_stiker_anak-anak.md",
+      "title": "Harmoni Perekat yang Membingungkan",
+      "path": "gemini/benda/127 Seruling/seruling_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.881940+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_stiker_di_medsos.md",
+      "title": "Melodi Minoritas Maya",
+      "path": "gemini/benda/127 Seruling/seruling_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.882953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_stop_kontak_listrik.md",
+      "title": "Nada Sumbang Arus Pendek",
+      "path": "gemini/benda/127 Seruling/seruling_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.882953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_suara_pengumuman.md",
+      "title": "Melodi Panggilan Kantor",
+      "path": "gemini/benda/127 Seruling/seruling_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.883967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sumur_tua.md",
+      "title": "Sonata Sumur Sumbat Sungsang",
+      "path": "gemini/benda/127 Seruling/seruling_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.883967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_superfood.md",
+      "title": "Melodi Pencernaan Ungu yang Tak Terduga",
+      "path": "gemini/benda/127 Seruling/seruling_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.883967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_surat_jalan_logistik.md",
+      "title": "Harmoni Hening Dokumen Pengiriman",
+      "path": "gemini/benda/127 Seruling/seruling_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.884992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_sushi_sashimi.md",
+      "title": "Konser Harmoni Mentah",
+      "path": "gemini/benda/127 Seruling/seruling_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.884992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_t-rex.md",
+      "title": "Nada Sumbang Sang Tiran Kadal",
+      "path": "gemini/benda/127 Seruling/seruling_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.886017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_taksi.md",
+      "title": "Nasib Sopir Dan Tiupan Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.886017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_tali_jemuran.md",
+      "title": "Melodi Gantung Kompleks Permai",
+      "path": "gemini/benda/127 Seruling/seruling_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.887041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tali_rafia.md",
+      "title": "Nada Sumbang Pengikat Berkas",
+      "path": "gemini/benda/127 Seruling/seruling_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.887041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_tali_tambang.md",
+      "title": "Nada Sumbang dan Simpul Tak Berguna",
+      "path": "gemini/benda/127 Seruling/seruling_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.888065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tali_untuk_loncat_tali.md",
+      "title": "Melodi Lompatan Tak Terduga",
+      "path": "gemini/benda/127 Seruling/seruling_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.888065+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_taman_bermain.md",
+      "title": "Melodi Ayunan Berkarat",
+      "path": "gemini/benda/127 Seruling/seruling_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.889095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_taman_kota.md",
+      "title": "Sonata Ganjil di Tengah Kebun Raya Kota",
+      "path": "gemini/benda/127 Seruling/seruling_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.889095+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_taman_safari.md",
+      "title": "Orkestrasi Fauna yang Kurang Koordinasi",
+      "path": "gemini/benda/127 Seruling/seruling_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.889095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tanda_seru.md",
+      "title": "Nada Tinggi Di Akhir Kalimat",
+      "path": "gemini/benda/127 Seruling/seruling_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.890120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tanda_tanya.md",
+      "title": "Simfoni Keraguan Kosmik",
+      "path": "gemini/benda/127 Seruling/seruling_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.890120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tanduk_rusa.md",
+      "title": "Sonata Sumbang dari Hutan Terlarang",
+      "path": "gemini/benda/127 Seruling/seruling_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.891162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tanggal_merah_di_kalender.md",
+      "title": "Melodi Libur Nasional yang Membingungkan",
+      "path": "gemini/benda/127 Seruling/seruling_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.891162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_taplak_meja.md",
+      "title": "Melodi di Bawah Motif Bunga Bakung",
+      "path": "gemini/benda/127 Seruling/seruling_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.892187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_teknik_sampling.md",
+      "title": "Orkestrasi Senyap Seekor Pengerat",
+      "path": "gemini/benda/127 Seruling/seruling_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.892187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_teko_minuman.md",
+      "title": "Nada Minor Poci Tak Terhingga",
+      "path": "gemini/benda/127 Seruling/seruling_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.893216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_telenan_(alas_memotong).md",
+      "title": "Orkestra Dapur Tuan Pringgodani",
+      "path": "gemini/benda/127 Seruling/seruling_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.893216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_telepon_umum_jadul.md",
+      "title": "Melodi Logam Berkarat",
+      "path": "gemini/benda/127 Seruling/seruling_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.894241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_teleskop.md",
+      "title": "Observatorium Pribadi Yang Agak Janggal",
+      "path": "gemini/benda/127 Seruling/seruling_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.894241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_telur_(hasil_unggas_piaraan).md",
+      "title": "Melodi Pagi untuk Omelet yang Tercerahkan",
+      "path": "gemini/benda/127 Seruling/seruling_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:34.894241+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_tenaga_surya.md",
+      "title": "Konser Fotosintesis Di Kampung Sebelah",
+      "path": "gemini/benda/127 Seruling/seruling_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.895320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tepung_tapioka.md",
+      "title": "Melodi Kenyal dari Lembah Gema Singkong",
+      "path": "gemini/benda/127 Seruling/seruling_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.896374+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_tepung_terigu.md",
+      "title": "Saga Adonan dan Simfoni Bambu",
+      "path": "gemini/benda/127 Seruling/seruling_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.896374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_termometer.md",
+      "title": "Sonata Pengukur Panas Dingin",
+      "path": "gemini/benda/127 Seruling/seruling_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.897425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_termos.md",
+      "title": "Benda Berbunyi dan Wadah Beruap",
+      "path": "gemini/benda/127 Seruling/seruling_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.897425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_terowongan.md",
+      "title": "Harmoni Beton yang Tak Disengaja",
+      "path": "gemini/benda/127 Seruling/seruling_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.898414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_terumbu_karang.md",
+      "title": "Konser Bambu untuk Karang Pemalu",
+      "path": "gemini/benda/127 Seruling/seruling_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.898414+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "seruling_tikar_anyaman.md",
+      "title": "Nada Sumbang Pengusir Hama",
+      "path": "gemini/benda/127 Seruling/seruling_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.899416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_tiket_konser.md",
+      "title": "Nada Sumbang Menuju Kemegahan Sunyi",
+      "path": "gemini/benda/127 Seruling/seruling_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.899416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_timbangan_badan.md",
+      "title": "Skala Nada Jiwa Barnaby",
+      "path": "gemini/benda/127 Seruling/seruling_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.899416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_tirai_jendela.md",
+      "title": "Melodi Pembuka Lipatan Kain",
+      "path": "gemini/benda/127 Seruling/seruling_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.900787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tisu_toilet.md",
+      "title": "Simfoni Sanitasia Sang Maestro",
+      "path": "gemini/benda/127 Seruling/seruling_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.900787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_topi_fedora.md",
+      "title": "Melodi Tak Terduga dari Topi yang Sedikit Miring",
+      "path": "gemini/benda/127 Seruling/seruling_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.901790+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_topi_timah.md",
+      "title": "Melodi Aluminium Foil dan Konsekuensi Harmonik Tak Terduga",
+      "path": "gemini/benda/127 Seruling/seruling_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.902205+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "seruling_tornado.md",
+      "title": "Konser Angin Untuk Pak Barnaby",
+      "path": "gemini/benda/127 Seruling/seruling_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.902205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tupai.md",
+      "title": "Tupai yang Menginginkan Nada Ketujuh",
+      "path": "gemini/benda/127 Seruling/seruling_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.903207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_tutup_botol.md",
+      "title": "Nada Sumbang Kolektor Penutup Wadah",
+      "path": "gemini/benda/127 Seruling/seruling_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.903207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "seruling_uang_mainan.md",
+      "title": "Orkestra Monopoli Pinggir Jalan",
+      "path": "gemini/benda/127 Seruling/seruling_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.904207+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "seruling_ubin_lantai.md",
+      "title": "Nada Sumbang Lantai Licin",
+      "path": "gemini/benda/127 Seruling/seruling_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.904207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_ukuran_spasi.md",
+      "title": "Orkestra Pengukur Jeda Antar Nada",
+      "path": "gemini/benda/127 Seruling/seruling_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.905250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seruling_video_VHS.md",
+      "title": "Melodi Monoton Mesin Waktu Murahan",
+      "path": "gemini/benda/127 Seruling/seruling_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.905250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_visual_novel.md",
+      "title": "Nasib Seseorang Ditentukan Oleh Nada Sumbang",
+      "path": "gemini/benda/127 Seruling/seruling_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.906175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_voucher_belanja.md",
+      "title": "Orkestra Diskon Akhir Pekan",
+      "path": "gemini/benda/127 Seruling/seruling_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.906175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_wahana_rumah_hantu.md",
+      "title": "Orkestrasi Kengerian yang Agak Fals",
+      "path": "gemini/benda/127 Seruling/seruling_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.907177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_wajan_penggorengan.md",
+      "title": "Orkestra Dapur yang Mengkhawatirkan",
+      "path": "gemini/benda/127 Seruling/seruling_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.907177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_waterpark.md",
+      "title": "Melodi Menggelincir di Atas Kelembapan Abadi",
+      "path": "gemini/benda/127 Seruling/seruling_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.908055+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "seruling_writer_s_block.md",
+      "title": "Simfoni Sumbat Kreativitas",
+      "path": "gemini/benda/127 Seruling/seruling_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.908055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seruling_zat_besi.md",
+      "title": "Orkestra Oksida yang Tak Terhindarkan",
+      "path": "gemini/benda/127 Seruling/seruling_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:34.908055+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 567,
+  "readingTimeMinutes": 3614,
+  "totalFileCount": 567,
+  "totalReadingTimeMinutes": 3614,
+  "lastUpdated": "2025-05-09T03:33:30.421459+00:00"
+}

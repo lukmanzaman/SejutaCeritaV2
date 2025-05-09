@@ -1,0 +1,2707 @@
+{
+  "name": "480 Keamanan Siber",
+  "path": "gemini/benda/480 Keamanan Siber",
+  "files": [
+    {
+      "name": "keamanan_siber_CSS_di_html.md",
+      "title": "Krisis Kromatik Kode Kusut",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.543760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_DLC_(Downloadable_Content).md",
+      "title": "Patch Produktivitas Atau Petaka Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.544779+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_GPU_terbaru.md",
+      "title": "Gravisitas Piksel Pencuri Resep",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.544779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_Highlighter_warna-warni.md",
+      "title": "Operasi Neon Pelangi Yang Menggemparkan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.546045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_Mesin_Babbage.md",
+      "title": "Gigi Roda Pengacau Jaringan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.546045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_TV_hitam_putih.md",
+      "title": "Monokrom Melawan Malware",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.547048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_abakus_sempoa.md",
+      "title": "Operasi Manik Manik Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.548174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_abominable_snowman.md",
+      "title": "Kriptografi Kaki Besar",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.548174+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_acara_17_agustusan.md",
+      "title": "Perang Daring Merah Putih",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.549122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_acara_sains_populer_di_tv.md",
+      "title": "Jaringan Jebol Jargon Sains",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.550313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_acara_tv_jadul.md",
+      "title": "Algoritma Kumis Melintang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.550313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_adonan_semen.md",
+      "title": "Algoritma Pengeringan Lambat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.551315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_agenda_kerja.md",
+      "title": "Misteri Magenta di Meja Kerja Ketujuh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.551315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_air_kelapa.md",
+      "title": "Protokol Air Kelapa",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.552141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_air_putih.md",
+      "title": "Gelas Kosong Peretas Ulung",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.552141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_alat_dapur.md",
+      "title": "Roti Bakar Pemberontak Dunia Maya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.553105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_alat_kantor.md",
+      "title": "Perang Klip Kertas Melawan Logaritma Jahat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.553105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_alat_olahraga.md",
+      "title": "Barbel Biner Babak Belur",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.554220+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_alat_pel.md",
+      "title": "Protokol Penyapuan Cairan Berbahaya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.554220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_alat_pembuka_botol.md",
+      "title": "Insiden Logaritma Pembuka Botol",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.554220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_alat_pembuka_kaleng.md",
+      "title": "Operasi Tuna Kaleng",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.555223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_alat_peraga.md",
+      "title": "Manual Perbaikan Marmut Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.555978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_alat_rumah_tangga.md",
+      "title": "Hari Pemanggang Roti Menuntut Otonomi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.555978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_alat_sekolah.md",
+      "title": "Misteri Rautan Pensil Pemakan Malware",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.557039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_amuba.md",
+      "title": "Ketika Server Bersin Satu Sel",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.557039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_angka_keberuntungan.md",
+      "title": "Kode Keberuntungan yang Bocor",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.558223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_angka_sial.md",
+      "title": "Kepanikan Piksel Tiga Belas Atau Sekitarnya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.558223+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_animatronik.md",
+      "title": "Robot Karatan Menuntut Keadilan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.559226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_antrian_panjang.md",
+      "title": "Formulir F4NT4ST1S dan Firasat Kiamat Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.559741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_apokalips_zombie.md",
+      "title": "Manual Darurat Menghadapi Kolega yang Terlalu Bersemangat Mengoptimasi Jaringan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.559741+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_aromaterapi.md",
+      "title": "Operasi Serbuk Sari Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.560743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_asap_tebal.md",
+      "title": "Misteri Kabut Digital Gedung Megah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.560743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_asinan_acar.md",
+      "title": "Anomali Acar di Jaringan Nol",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.561634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_aspirin.md",
+      "title": "Insiden Sakit Kepala Siber Skala Korporat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.561634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_atap_genteng.md",
+      "title": "Prosedur Standar Evakuasi Keramik Atap",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.562637+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "keamanan_siber_bahasa_hewan.md",
+      "title": "Algoritma Anak Ayam",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.562637+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_bahasa_non-verbal.md",
+      "title": "Mesin Kopi Mengirim Sinyal Bahaya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.562637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_baju_selam.md",
+      "title": "Insiden Kebocoran Gurita Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.563907+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_baking_soda.md",
+      "title": "Kue Digital Mengembang Sempurna",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.563907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_balai_kota.md",
+      "title": "Serangan Tupai Paling Sentimentil",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.564985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_balapan_karung.md",
+      "title": "Anomali Goni di Jalur Data",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.566985+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "keamanan_siber_balon_udara_mainan.md",
+      "title": "Ancaman Mengambang di Atas Departemen Statistik",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.566985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_bambu.md",
+      "title": "Serat Optik Beruas-Ruas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.567923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_banana_split.md",
+      "title": "Algoritma Pencernaan Digital yang Agak Lengket",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.567923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_bandara.md",
+      "title": "Terminal Tertawa Terakhir",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.569195+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_bangku_sekolah.md",
+      "title": "Protokol Pingsan Pagi Hari",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.569195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_bantal_leher.md",
+      "title": "Insiden Leher Kaku Jaringan Global",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.570197+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "keamanan_siber_barang_KW_imitasi.md",
+      "title": "Anomali Digital di Distrik Imitasi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.570197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_barang_sekali_pakai.md",
+      "title": "Ancaman Plastik Tingkat Tinggi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.570197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_baterai.md",
+      "title": "Daya Juang Digital Yang Kritis",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.571486+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_batu_sungai.md",
+      "title": "Batu Mengalahkan Bit",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.571486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_bayam.md",
+      "title": "Operasi Hijau Daun Dunia Maya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.572489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_belajar_sistem_flashcard.md",
+      "title": "Logika Lembap Penjepit Kertas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.572937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_bengkel_servis_perbaikan.md",
+      "title": "Mesin Kasmaran dan Mekanik Kebingungan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.572937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_benih.md",
+      "title": "Operasi Perkecambahan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_benih.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.573894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_berburu.md",
+      "title": "Perburuan Bit Liar Lembah Silikon",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.573894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_beton.md",
+      "title": "Benteng Digital Yang Agak Lembab",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_beton.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.574925+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_bilangan_tak_berhingga.md",
+      "title": "Kekacauan Tak Terhitung di Ruang Server",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.574925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_bintang_laut.md",
+      "title": "Bintang Laut dan Kriptografi Koral",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.574925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_bis_kota.md",
+      "title": "Rute Alternatif Menuju Kewarasan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.575927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_bola_kristal.md",
+      "title": "Ramalan Retas Ramai-Ramai",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.575927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_bonsai.md",
+      "title": "Anomali Algoritma Akar Serabut",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.577283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_botol_susu_bayi.md",
+      "title": "Insiden Protokol Penghangat Susu",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.577283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_branding_produk.md",
+      "title": "Kaus Kaki Ketenangan Digital Abadi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.578285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_buah_apukat.md",
+      "title": "Krisis Kripto Alpukat Kuantum",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.578285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_bubur_(konteks__makanan).md",
+      "title": "Algoritma Sarapan yang Sangat Dirahasiakan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.578285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_buket_bunga.md",
+      "title": "Kode Kelopak Kriptografi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.579723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_buku_bergambar.md",
+      "title": "Kisah Kumbang Kepik dan Kode Kacau",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.579723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_buku_mewarnai.md",
+      "title": "Peringatan Krayon Merah Jambu",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.581003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_buku_tahunan.md",
+      "title": "Algoritma Alpaka Pak Kepsek",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.582206+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "keamanan_siber_buku_teka-teki_silang.md",
+      "title": "Teka Teki Pelindung Server Bangsa",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.582206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_buku_tulis.md",
+      "title": "Manual Melindungi Bank dari Kiamat Kode dan Catatan Kaki",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.582206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_bunga_matahari.md",
+      "title": "Bunga Logaritma Mekar di Firewall",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.583630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_bungkus_dari_daun_pisang.md",
+      "title": "Ancaman Siber Beraroma Kukus",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.583630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_cacing_tanah.md",
+      "title": "Anomali Aerasi Algoritma",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.584739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_cahaya_bulan.md",
+      "title": "Serangan Keju Digital Kala Purnama",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.585742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_cara_baru_pengawetan_makanan.md",
+      "title": "Algoritma Acar Abadi Algernon",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.585742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_cat_air.md",
+      "title": "Algoritma Aquarel",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.585742+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_caviar.md",
+      "title": "Algoritma Asin Ibu Dubois",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.587079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_cawan_mangkok.md",
+      "title": "Artefak Keramik Pelindung Jaringan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.587079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_cerita_versi_revisionis.md",
+      "title": "Kronik Kekacauan Kode Kuno",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.588155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_challenge_yg_viral.md",
+      "title": "Anomali Ember Es Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.588155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_cheat_game.md",
+      "title": "Kecoak Digital di Server Kentang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.589207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_cosplay.md",
+      "title": "Algoritma Armor dan Ancaman Antivirus",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.589207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_cryptozoology.md",
+      "title": "Serangan Jamur Siber Dari Ruang Bawah Tanah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.590380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_dadu.md",
+      "title": "Kode Merah Dadu Berputar",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.590380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_daerah_kutub.md",
+      "title": "Server Dingin Kepala Panas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.590380+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Algoritma Alpukat Ambigu",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.591845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Sandi Gurih di Lorong Supermarket",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.591845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_dasar_palung_mariana.md",
+      "title": "Serangan Digital di Titik Terdalam Bumi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.593143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_daun_kering.md",
+      "title": "Misteri Keriput Digital di Lantai Tujuh Belas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.593143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_debu.md",
+      "title": "Ancaman Partikel Tak Terlihat di Sudut Meja",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_debu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.593143+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_deja_vu.md",
+      "title": "Insiden Berulang di Bilik 4B",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.594550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_dendeng.md",
+      "title": "Kode Rahasia Rasa Dendeng Paling Aman Sedunia",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.594550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_di_atas_meja_makan.md",
+      "title": "Protokol Rahasia Piring Keempat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.595985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_diet_keto.md",
+      "title": "Algoritma Alpukat Penghancur Data",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.597100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_diet_paleo.md",
+      "title": "Mamut Melahap Megabita",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.597100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_dispenser.md",
+      "title": "Anomali Akuatik Algoritmik",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.598503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_dodecahedron.md",
+      "title": "Anomali Geometris Departemen IT",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.598503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_dramatic_entrance.md",
+      "title": "Hari Ketika Kopi Menyerang Server",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.599518+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_dramatic_exit.md",
+      "title": "Log Keluar Terakhir Sang Pakar Kata Sandi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.599518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_dungeon_gelap.md",
+      "title": "Ancaman Siber atau Hanya Kurir Pizza Salah Alamat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.600542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Insiden Roti Bakar Digital Yang Aneh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.600542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_efek_placebo.md",
+      "title": "Ancaman Gigabyte atau Sekadar Sakit Kepala",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.600542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_ekspresi_wajah.md",
+      "title": "Senyummu Adalah Kata Sandi yang Mencurigakan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.601891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_emas_sepuhan.md",
+      "title": "Ancaman Logam Mulia di Era Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.602591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_emoji_dan_atau_emoticon.md",
+      "title": "Serangan Senyum Sungsang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.602591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_ending_alternatif.md",
+      "title": "Misteri Meong di Jaringan Korporat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.603595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_es_campur.md",
+      "title": "Kode Merah Muda Sirup Manis",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.603595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_flash_disk.md",
+      "title": "Bencana Miniatur di Bilik 4B",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.603595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_font_pairing.md",
+      "title": "Fonologi Forensik Firm Firm Firm",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.605058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_food_court.md",
+      "title": "Anomali Alpukat Kocok di Sektor Tujuh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.605058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_foto_orang_penting_di_dinding.md",
+      "title": "Operasi Pemulihan Wajah Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.606312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_fotokopi.md",
+      "title": "Insiden Kertas Karbon Kuantum",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.606312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_gado-gado.md",
+      "title": "Operasi Sambal Kacang Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.607313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_game_RPG.md",
+      "title": "Petualangan Digital Pak Parno",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.607313+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "keamanan_siber_game_bajakan.md",
+      "title": "Piksel Pembawa Petaka di Pondok Pak Posman",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.607313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_ganggang.md",
+      "title": "Ancaman Basah Dari Dunia Maya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.608635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_gantungan_baju.md",
+      "title": "Ancaman Plastik Penggantung Pakaian",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.608635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_garansi.md",
+      "title": "Ponsel Pintar Yang Terlalu Cerdas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.608635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_gaya_dramatis.md",
+      "title": "Alarm Merah Muda di Ruang Server",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.609980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_gayung_air.md",
+      "title": "Gayung Mandi Anti Bobol Generasi Ketujuh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.609980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_genangan.md",
+      "title": "Protokol Pelindung Sepatu Bot",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.611276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_gergaji.md",
+      "title": "Protokol Pemangkasan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.611276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_gramafon.md",
+      "title": "Mesin Nada Pengaman Data",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.612277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_green_energy.md",
+      "title": "Kota Hijau Piksel Merah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.612277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_gula_pasir.md",
+      "title": "Manisnya Kode yang Bocor",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.614552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_gulai_kambing.md",
+      "title": "Resep Rahasia yang Terenkripsi Bumbu Kehidupan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.614552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_hadiah_promo.md",
+      "title": "Kode Kesalahan Kopi Kapibara",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.614552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_halloween.md",
+      "title": "Insiden Pemanggang Roti Berhantu di Malam Jaringan Goyah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.615895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_handuk_mandi.md",
+      "title": "Serat Optik dan Serat Kapas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.615895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_hiasan_dinding.md",
+      "title": "Dekorasi Dinding Membawa Bencana Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.616897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_hidroponik.md",
+      "title": "AgriKripto dan Serangan DDoS Pada Tomat Ceri",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.616897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_higienitas.md",
+      "title": "Operasi Sabun Siber Suci",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.618036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_hitungan_1+1=2.md",
+      "title": "Insiden Biskuit Binari yang Membingungkan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.618036+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_ikan_kepala.md",
+      "title": "Ancaman Menganga Dari Akuarium",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.618036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_ikan_sidat.md",
+      "title": "Kode Sumber Berlendir",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.619928+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_ilalang_(alang-alang).md",
+      "title": "Rumput Tetangga Selalu Lebih Hijau dan Lebih Meretas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.619928+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Piksel Hilang Di Lorong Data Raya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.620930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jadwal_mendadak.md",
+      "title": "Operasi Senyap Gula Siber",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.620930+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_jahe.md",
+      "title": "Rimpang Rusuh di Ranah Siber",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.621938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_jaket.md",
+      "title": "Kode Rahasia di Balik Resleting",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.621938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jaket_hujan.md",
+      "title": "Prahara Digital Berbahan Poliester",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.621938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jam_pasir.md",
+      "title": "Pasir Waktu Menjaga Bit Anda",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.621938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jamu_tradisional.md",
+      "title": "Ramuan Rahasia Pelindung Sandi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.623391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jamur.md",
+      "title": "Operasi Miselium Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.623391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_jamur_truffle.md",
+      "title": "Anomali Aroma Algoritma",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.624745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jaring_laba-laba.md",
+      "title": "Serat Sutra Penyumbat Server",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.624745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jaringan_server.md",
+      "title": "Manual Perkabelan yang Sedikit Terlalu Antusias",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.624745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jebakan_perangkap.md",
+      "title": "Algoritma Alpaca dan Aroma Kopi Pagi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.626036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jembatan_gantung.md",
+      "title": "Goyangan Digital di Atas Jurang Keamanan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.626036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jepit_rambut.md",
+      "title": "Klip Rambut Pembawa Bencana Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.626036+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_jepitan_baju.md",
+      "title": "Operasi Jepit Data Kritis",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.627363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_jimat_keberuntungan.md",
+      "title": "Kode Keramat Batu Lumut",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.627363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kaca_pembesar.md",
+      "title": "Perburuan Kutu Kriptografi yang Menciut",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.628809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_kafein.md",
+      "title": "Anomali Kopi Pagi Mengguncang Internet",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.628809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kain_lap.md",
+      "title": "Serangan Lap Daster Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.630038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kain_sutra.md",
+      "title": "Kudeta Benang Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.630743+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_kalender_meja.md",
+      "title": "Anomali Angsa Berbasis Selulosa",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.630743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kalkun.md",
+      "title": "Serangan Fajar Sang Kalkun Peretas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.630743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kamera_pinhole.md",
+      "title": "Perangkat Pengintai di Ruang Istirahat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.631745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kamera_polaroid.md",
+      "title": "Peretasan Analog Yang Meresahkan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.631745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kaos_sablon.md",
+      "title": "Algoritma Kaus Kaki Bolong",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.633049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kapak_batu.md",
+      "title": "Protokol Palaeolitik Primer",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.633049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_kapsul_obat.md",
+      "title": "Pil Pintar Peretas Perut",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.634019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_kapur.md",
+      "title": "Algoritma Kapur Ajaib Pak Bejo",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.634019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_karat_logam.md",
+      "title": "Benteng Digital yang Karatan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.634983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_kartu_koleksi.md",
+      "title": "Serangan Siber Kertas Mengkilap",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.634983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_kartu_kredit.md",
+      "title": "Kartu Plastik Paling Pintar Sedunia",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.635985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kartu_remi.md",
+      "title": "Algoritma Hati Sekop As",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.635985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kata-kata_motivasi.md",
+      "title": "Algoritma Afirmasi Aksara Alfabeta",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.637103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kayu_bakar.md",
+      "title": "Ketika Log Elektronik Bertemu Log Kayu",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.637103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kebun_buah.md",
+      "title": "Kebun Digital yang Sedikit Gugup",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.638102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kecap_manis.md",
+      "title": "Misteri Manis di Jaringan Kedelai",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.638102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kecepatan_download.md",
+      "title": "Anomali Unduhan Ultra-Hipersonik",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.639318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kedelai.md",
+      "title": "Biji Besi Logaritma Tempe",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.639318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kelinci.md",
+      "title": "Departemen Kuping Panjang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.640172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kembang_api.md",
+      "title": "Protokol Kembang Api Omega",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.640172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kemenyan.md",
+      "title": "Aroma Algoritma Amburadul",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.641309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kenaikan_gaji.md",
+      "title": "Angka Satu Nol dan Nasib Buruk Seorang Teknisi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.641309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kepunahan_dinosaurus.md",
+      "title": "Kesalahan Fatal Firewall Fauna",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.642313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_keramba_ikan.md",
+      "title": "Operasi Pengamanan Gurami Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.652379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_keran_air.md",
+      "title": "Keran Yang Mengetahui Terlalu Banyak",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.652379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_kerja_part_time.md",
+      "title": "Kata Sandi Mustahil Kucing Tetangga Sebelah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.652379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kertas_kado.md",
+      "title": "Kode Rahasia Kucing Bersepeda",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.661557+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_kertas_karbon.md",
+      "title": "Serangan Karbon Terenkripsi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.662784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_keyboard_komputer.md",
+      "title": "Perangkat Keras Yang Terlalu Kooperatif",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.663811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kincir_angin.md",
+      "title": "Operasi Kipas Angin Siber",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.664518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kloning_makhluk.md",
+      "title": "Operasi Wol Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.666811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_klub_debat.md",
+      "title": "Argumen Fatal di Aula Perdebatan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.671336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kolong_tempat_tidur.md",
+      "title": "Operasi Debu Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.671860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_komik_jepang_(manga).md",
+      "title": "Serangan Jurus Seribu Bayangan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.673077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kompor.md",
+      "title": "Api Abadi Ancaman Siber",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.677885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_koper.md",
+      "title": "Koper Cokelat Pembawa Bencana Digital Yang Mungkin Tidak Ada",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_koper.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.677885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kotak_kardus.md",
+      "title": "Ancaman Serius Kertas Bergelombang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.678889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kuburan_kapal.md",
+      "title": "Enkripsi Karat dan Algoritma Camar Laut",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.679886+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_kubus_rubik.md",
+      "title": "Algoritma Pembuat Minuman Panas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.681361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kue_macaron.md",
+      "title": "Algoritma Rasa Almond dan Bencana Kriptografi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.681361+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_kue_mochi.md",
+      "title": "Algoritma Kenyal Pelumpuh Sistem",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.682401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kunci_inggris.md",
+      "title": "Perkakas Pamungkas Pertahanan Siber",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.682401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kupon_diskon.md",
+      "title": "Algoritma Diskon Pembolong Keamanan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.684282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kupu-kupu.md",
+      "title": "Algoritma Kepakan Sayap Tropis",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.684282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kursi_beroda.md",
+      "title": "Roda Keamanan yang Berputar Aneh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.684282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_kursi_goyang.md",
+      "title": "Kursi Itu Menjaga Rahasia Rel Kereta",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.690407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_label_harga.md",
+      "title": "Label Harga Kiamat Digital yang Tertunda",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.690407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_labirin.md",
+      "title": "Kode Kusut Kue Jahe",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.691416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_lada_hitam.md",
+      "title": "Kode Pedas Di Jaringan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.691416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lagu_anak-anak.md",
+      "title": "Melodi Malware di Menara Stapler",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.695718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lagu_jadul.md",
+      "title": "Balada Bug Berirama Bit",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.696734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lagu_pengantar_tidur.md",
+      "title": "Kode Tidur Malam Hari",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.696734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lampion.md",
+      "title": "Terangnya Remang Ancaman Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.697733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lampu_petromax.md",
+      "title": "Algoritma Lampu Minyak Tua",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.698786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lampu_tidur.md",
+      "title": "Insiden Lampu Pintar Dan Kiamat Digital Pribadi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.698786+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_latihan_kebugaran.md",
+      "title": "Fort Knox Fitness Memang Agak Berlebihan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.699788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_layout_dark_mode.md",
+      "title": "Invasi Visual Tingkat Korporat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.699788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lemari_laci.md",
+      "title": "Laci Terakhir Penjaga Sandi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.704127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lilin_ulang_tahun.md",
+      "title": "Algoritma Api Abadi Ulang Tahun",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.705323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_loket.md",
+      "title": "Departemen Anomali Digital dan Antrean Tak Berujung",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_loket.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.706322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_lumpur.md",
+      "title": "Lumpur Menggenangi Firewall Pikiran",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.706322+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_mahluk_mitologi.md",
+      "title": "Direktorat Jenderal Anti Gangguan Tak Kasat Mata",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.711417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_main_hujan.md",
+      "title": "Hujan Deras dan Logika Biner yang Bocor",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.759590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_majalah_fesyen.md",
+      "title": "Serangan Pixel pada Kain Sutra",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.760998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_makanan_beku.md",
+      "title": "Insiden Dingin Di Server Panas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.762087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_makanan_mentah.md",
+      "title": "Algoritma Alpukat Alami Ala Anastasia",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.765087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_manisan.md",
+      "title": "Perihal Permen Keras Dan Peretas Barbar",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.766087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_map_folder.md",
+      "title": "Serangan Siber dari Dimensi Kertas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.767087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_marmer.md",
+      "title": "Batu Dingin Jaringan Panas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.767087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_masker_wajah.md",
+      "title": "Perang Algoritma Pembersih Pori",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.768087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_maskot_hewan.md",
+      "title": "Pangolin Penjaga Kode Rahasia",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.769088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_mata_kucing.md",
+      "title": "Operasi Retina Kucing Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.770088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_medali.md",
+      "title": "Medali Perunggu Pembawa Malapetaka Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_medali.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.770088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_meja_bundar_ksatria.md",
+      "title": "Para Penjaga Firewall Bulat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.779683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_meme_lucu.md",
+      "title": "Koneksi Terputus Akibat Kucing Berkostum",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.780691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_mercusuar.md",
+      "title": "Menara Terang di Lautan Kode",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.781689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_meriam.md",
+      "title": "Protokol Peledak Pingitan Purba",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.781689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_mesin_diesel.md",
+      "title": "Mesin Batuk Kode Batuk",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.786473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_mesin_jet.md",
+      "title": "Protokol K-Pop Pesawat Murah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.787478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_mesin_tik.md",
+      "title": "Mesin Ketik Pembawa Malapetaka Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.788476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_metode_modern_pesugihan_instan.md",
+      "title": "Algoritma Arisan Alam Gaib",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.789544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_minotaur.md",
+      "title": "Labirin Kata Sandi Banteng Ngamuk",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.790488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_minuman_kaleng.md",
+      "title": "Operasi Soda Siber Sentosa",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.790488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_minyak_goreng.md",
+      "title": "Operasi Penggorengan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.791490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_monopoli.md",
+      "title": "Konspirasi Kue Kering Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.791490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_monumen.md",
+      "title": "Patung Perunggu dan Kepanikan Algoritma yang Berlebihan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.794317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Kode Merah Sisik Naga",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.794317+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_nama_produk.md",
+      "title": "Proyek Kumbang Dan Masalah Penamaan Akut",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.795321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_neanderthal.md",
+      "title": "Kode Gua Zaman Batu",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.796319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_night_market.md",
+      "title": "Protokol Kerak Telor Terenkripsi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.807086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_nitrogen_cair.md",
+      "title": "Protokol Pembekuan Piksel",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.809211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_nonton_maraton_(binge_watching).md",
+      "title": "Anomali Algoritma Penguin Penjaga",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.809211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_oksigen.md",
+      "title": "Operasi Udara Segar Bugar",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.811274+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_pabrik.md",
+      "title": "Insiden Kue Bolu di Sektor Tujuh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.811829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_panci_presto.md",
+      "title": "Kode Rahasia Panci Bertekanan Tinggi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.811829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pandangan_alternatif.md",
+      "title": "Algoritma Acar Kubis dan Kristal Kecubung",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.811829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_panel_kontrol.md",
+      "title": "Insiden Tombol Panik Aroma Kopi Pagi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.813278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_papan_tulis.md",
+      "title": "Anomali Algoritma Analog",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.813278+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "keamanan_siber_paradoks.md",
+      "title": "Komputer Merenung Terlalu Dalam",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.814396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_partikel_subatomik.md",
+      "title": "Kuantum dalam Kue Kering",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.814396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pasar_malam.md",
+      "title": "Krisis Siber Di Tengah Riuh Rendah Kembang Gula",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.815399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_pasar_ternak.md",
+      "title": "Ternak Digital Tak Pernah Berkeringat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.815922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_pasir_hisap.md",
+      "title": "Kegagalan Sistem Di Rawa Misterius",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.815922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_payung.md",
+      "title": "Algoritma Anti Basah Basah Klub",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_payung.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.816924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pejabat_penting.md",
+      "title": "Algoritma Teh Hangat dan Kepanikan Nasional",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.816924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_pelet_makanan_ternak.md",
+      "title": "Unggas Unggul Ultra Terkoneksi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.817888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pemotong_kuku.md",
+      "title": "Algoritma Pemotong Kuku yang Terlupakan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.817888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_penghapus_karet.md",
+      "title": "Departemen Penghapusan Data dan Kebetulan Karet",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.818890+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_penghapus_papan_tulis.md",
+      "title": "Kekacauan Siber Beraroma Kapur",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.818890+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_penimbunan_(hoarding_disorder).md",
+      "title": "Piksel Terakhir Sebelum Kadaluwarsa",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.818890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_penjilidan.md",
+      "title": "Kode Rahasia Sampul Kulit Domba",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.820329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_penumbuh_rambut.md",
+      "title": "Rambut Berakar di Firewall",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.820329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_penyeberangan_jalan.md",
+      "title": "Trotoar Terenkripsi Kiamat Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.821332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pepaya.md",
+      "title": "Pepaya Penjaga Portal Perusahaan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.821762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_percetakan.md",
+      "title": "Mesin Cetak Melankolis di Era Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.821762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_pergerakan_saham.md",
+      "title": "Kue Jahe dan Kode Kacau",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.822764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_perhiasan_imitasi.md",
+      "title": "Kode Merah Muda Zamrud Tiruan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.822764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_permainan_bekel.md",
+      "title": "Algoritma Goyang Jemari dan Biji Karet",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.822764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_permainan_roguelike.md",
+      "title": "Loop Logika dan Limun Labyrinthine",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.824083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_permainan_tebak_kata.md",
+      "title": "Kata Sandi Itu Bernama Unggas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.824083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_perpustakaan.md",
+      "title": "File Hilang di Antara Rak Senyap",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.825085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_piala_kemenangan.md",
+      "title": "Logaritma Emas Murni Yang Agak Rewel",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.825569+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "keamanan_siber_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Departemen Pencocokan Rona Tak Terbatas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.825569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pintu_keluar.md",
+      "title": "Protokol Evakuasi Roti Panggang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.826843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pipa_pvc.md",
+      "title": "Ancaman Tingkat Pipa Air",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.827354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pipa_rokok.md",
+      "title": "Sandi Asap Tembakau Virginia",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.827354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_piramid.md",
+      "title": "Monumen Ambisi Lancip",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.827354+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_plot_twist.md",
+      "title": "Algoritma Bolu Nyonya Prudence",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.828847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_pojok_terpencil_kota.md",
+      "title": "Ancaman Ungu di Ujung Jaringan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.829502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_prasasti.md",
+      "title": "Batu Tua Bertingkah Aneh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.829502+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "keamanan_siber_printer_dot_matrix.md",
+      "title": "Balada Jarum dan Bait Biner",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.830666+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_proposal_bisnis.md",
+      "title": "Protokol Angsa Kertas Lipat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.830666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_prosotan.md",
+      "title": "Struktur Rangkaian Luncur Departemen Keamanan Holistik",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.831496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_proyektor_presentasi.md",
+      "title": "Angka Angka Aneh dan Ancaman Siber Tingkat Meong",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.831496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_pulau_terpencil.md",
+      "title": "Operasi Pembaruan Perangkat Lunak di Pulau Karam",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.831496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_raja_midas.md",
+      "title": "Sentuhan Emas di Era Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.832851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_rak_buku.md",
+      "title": "Firewall Fiksi dan Fauna Filosofis",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.832851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_rapat_rutin.md",
+      "title": "Rapat Komite Kacang Siber",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.833981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_rautan_pensil.md",
+      "title": "Ujung Runcing Malapetaka Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.833981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Naga Digital Mencari Colokan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.834922+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_rice_cooker.md",
+      "title": "Perangkat Nasi Digital dan Dilema Kriptografis Cuthbert",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.834922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_roda_keberuntungan.md",
+      "title": "Mesin Nasib Yang Agak Rewel",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.835924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_roller_coaster.md",
+      "title": "Gelombang Ketakutan Digital di Rel Melingkar",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.835924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_rolling_pin_kayu.md",
+      "title": "Anomali Adonan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.836827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_ruang_guru.md",
+      "title": "Insiden Teko Listrik Berkesadaran Rendah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.836827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_ruang_istirahat.md",
+      "title": "Enkripsi Biskuit dan Firewall Kafein",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.836827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_rumah_kaca.md",
+      "title": "Serangan Fotosintesis Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.837985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_rumput.md",
+      "title": "Anomali Lapangan Golf Miniatur Pribadi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.837985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_sabuk_pengaman.md",
+      "title": "Sabuk Pengaman Cerdas Atau Hanya Kurang Ajar",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.839173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_sabun_cuci_tangan.md",
+      "title": "Prosedur Higienis Peretasan Global",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.839173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_saham.md",
+      "title": "Algoritma Anggrek Pemakan Virus",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.840159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_salon_kecantikan.md",
+      "title": "Operasi Pemutihan Data dan Potongan Rambut Asimetris",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.840159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_santan_kelapa.md",
+      "title": "Algoritma Asam Laurat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.841277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_saos_tomat.md",
+      "title": "Kode Ketchup Kacau Balau",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.842148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_saripati.md",
+      "title": "Algoritma Intisari Alam Semesta",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.842148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_scrabble.md",
+      "title": "Manual Pengoperasian Kata Sandi Hilang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.843176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_script_otomatis.md",
+      "title": "Skrip Pelindung Terlalu Protektif",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.843176+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_seafood.md",
+      "title": "Udang Mengintai Di Balik Firewall",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.844180+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Panduan Pelancong Lintas Firewall Musiman",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.844712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_sekolah_hewan_peliharaan.md",
+      "title": "Anomali Akademi Fauna Canggih",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.844712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_seledri.md",
+      "title": "Kode Kritis Krispi Krenyes",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.845807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_semir_sepatu.md",
+      "title": "Departemen Keamanan Sepatu Mengkilap",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.845807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_semprotan_serangga.md",
+      "title": "Ketika Semut Digital Menyerbu Benteng",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.846895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kegemparan Galium Gang Dahlia",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.846895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_serat_optik.md",
+      "title": "Insiden Serat Optik Rasa Roti Panggang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.846895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_serbet_meja.md",
+      "title": "Kode Rahasia di Lipatan Kain",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.848183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_seruling.md",
+      "title": "Simfoni Siber Seruling Sunda",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.848183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_servis_online_berbayar.md",
+      "title": "Algoritma Pelindung Kaus Kaki",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.849350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_shower_gel.md",
+      "title": "Sabun Mandi Yang Mengenal Kata Sandi Anda",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.849350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Algoritma Aneh Pembuat Sajak Ikan Teri",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.850342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_sistem_operasi_komputer.md",
+      "title": "Mesin Ketik Digital Nan Rewel",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.850342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_sistem_penanggalan.md",
+      "title": "Anomali Kalender Digital Departemen Perikanan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.851304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_slow_cooking.md",
+      "title": "Laju Perlahan Menuju Keruntuhan Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.851817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_sol_sepatu.md",
+      "title": "Algoritma Alas Kaki Antitrojan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.852340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_sop_buntut.md",
+      "title": "Buntut Bencana Siber Menggoda Selera",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.852340+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_spons_cuci_piring.md",
+      "title": "Kudeta Dapur dan Kode Rahasia Karat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.853354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Piksel Stamina Di Ujung Jari Kanan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:10.853354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Mesin Penjepret Kertas Melindungi Data Rahasia",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.854410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_stasiun_kereta_api.md",
+      "title": "Ketika Jadwal Kereta Bertanya Makna Hidup",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.854410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_stiker_anak-anak.md",
+      "title": "Operasi Gemerlap di Dunia Maya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.855514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_stop_kontak_listrik.md",
+      "title": "Kepanikan Colokan Listrik Nomor Tujuh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.855514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_suara_pengumuman.md",
+      "title": "Insiden Nada Dering Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.856516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_superfood.md",
+      "title": "Kode Merah Rasa Acai Berry",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.856516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_surat_jalan_logistik.md",
+      "title": "Pengiriman Kecoak Lewat Jalur Siber",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.857343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_sushi_sashimi.md",
+      "title": "Kode Sumber Ikan Mentah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.857343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_t-rex.md",
+      "title": "Ketika Kadal Raksasa Menggerogoti Firewall",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.858413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_taksi.md",
+      "title": "Argo Meter Tak Pernah Bohong",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.858413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tali_jemuran.md",
+      "title": "Menjaring Byte di Jemuran Belakang",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.858413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_tali_rafia.md",
+      "title": "Serangan Simpul Sintetis di Sub-Direktorat Sagu",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.859817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tali_tambang.md",
+      "title": "Simpul Takdir Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.859817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum Departemen Urusan Sepele",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.860819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_taman_bermain.md",
+      "title": "Operasi Ayunan Kuantum dan Permen Kapas Brokoli",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.861271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_taman_kota.md",
+      "title": "Kode Hijau Taman Kota",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.861271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_tanda_seru.md",
+      "title": "Insiden Tanda Seru Tingkat Tinggi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.862273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_tanda_tanya.md",
+      "title": "Misteri Interogasi Digital Departemen Kertas",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.862273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tanduk_rusa.md",
+      "title": "Algoritma Tanduk dan Anomali Jaringan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.862273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tanggal_merah_di_kalender.md",
+      "title": "Kepanikan Merah di Dunia Maya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.863608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_taplak_meja.md",
+      "title": "Benteng Terakhir Motif Bunga Aster",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.863608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_teknik_sampling.md",
+      "title": "Inspeksi Mendadak Kue Tart Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.864648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_teko_minuman.md",
+      "title": "Anomali Algoritma Air Mendidih",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.864648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_telepon_umum_jadul.md",
+      "title": "Kode Merah Koin Receh",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.865651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_teleskop.md",
+      "title": "Mengamati Ketiadaan Benda Langit Dengan Tingkat Keamanan Tinggi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.865651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tenaga_surya.md",
+      "title": "Operasi Karedok Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.866458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tepung_tapioka.md",
+      "title": "Insiden Kanji Kuantum",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.866458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_termometer.md",
+      "title": "Derajat Kepanikan Siber Tertinggi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.866458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_termos.md",
+      "title": "Operasi Termos Dan Kekacauan Bit",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_termos.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.867611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_terowongan.md",
+      "title": "Kebocoran Paling Harfiah di Sektor Keamanan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.867611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_terumbu_karang.md",
+      "title": "Lautan Kode Karang Berbisik",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.868828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_tikar_anyaman.md",
+      "title": "Kekacauan Algoritma Tikar Pandan",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.868828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tiket_konser.md",
+      "title": "Konser Kriptografi Kacau Balau",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.868828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_timbangan_badan.md",
+      "title": "Skala Skandal Statistik Nasional",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.870245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_tirai_jendela.md",
+      "title": "Insiden Tirai Berenkripsi Algernon",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.870245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tisu_toilet.md",
+      "title": "Serangan Saraf Serat Sanitasi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.871247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_topi_fedora.md",
+      "title": "Topi Tua Penyelamat Data Raya",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.871247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_topi_timah.md",
+      "title": "Frekuensi Otak Aman Sentosa",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.871247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tornado.md",
+      "title": "Angin Ribut Salah Alamat",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.872542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tupai.md",
+      "title": "Hewan Pengerat Mengguncang Firewall",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.872542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_tutup_botol.md",
+      "title": "Pintu Belakang Digital Beraroma Limun",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.873576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_uang_mainan.md",
+      "title": "Krisis Moneter Mainan Melanda",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.873576+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_ubin_lantai.md",
+      "title": "Ancaman Licin Di Bawah Kaki Digital",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.874658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_ulat_bulu.md",
+      "title": "Manual Pemusnahan Hama Digital Berbulu",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.874658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_video_VHS.md",
+      "title": "Insiden Enkripsi Elektromagnetik Eldorado",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.875687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_wahana_rumah_hantu.md",
+      "title": "Algoritma Arwah dan Kopi Pahit",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.875687+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "keamanan_siber_wajan_penggorengan.md",
+      "title": "Operasi Wajan Besi Cor",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.875687+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keamanan_siber_waterpark.md",
+      "title": "Protokol Pelampung Omega Basah Kuyup",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.877256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_writer_s_block.md",
+      "title": "Jaring Rumit Kata Sandi dan Inspirasi",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.877256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keamanan_siber_zat_besi.md",
+      "title": "Logaritma Lesu dan Tablet Tambah Darah",
+      "path": "gemini/benda/480 Keamanan Siber/keamanan_siber_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:33:10.878259+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 385,
+  "readingTimeMinutes": 1923,
+  "totalFileCount": 385,
+  "totalReadingTimeMinutes": 1923,
+  "lastUpdated": "2025-05-09T03:40:09.368810+00:00"
+}

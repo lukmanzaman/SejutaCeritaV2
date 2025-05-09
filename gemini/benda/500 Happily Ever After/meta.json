@@ -1,0 +1,2924 @@
+{
+  "name": "500 Happily Ever After",
+  "path": "gemini/benda/500 Happily Ever After",
+  "files": [
+    {
+      "name": "happily_ever_after_DLC_(Downloadable_Content).md",
+      "title": "Paket Kebahagiaan Edisi Tambahan Dengan Sedikit Biaya Ekstra",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.888925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_GPU_terbaru.md",
+      "title": "Kartu Grafis Menuju Nirwana Pribadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.889930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_Mesin_Babbage.md",
+      "title": "Mesin Itu Hanya Ingin Sarapan Sempurna",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.889930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_TV_hitam_putih.md",
+      "title": "Spektrum Bahagia Skala Dua Belas",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.890933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_abakus_sempoa.md",
+      "title": "Perhitungan Akhir Menuju Entah Apa",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.891953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_abominable_snowman.md",
+      "title": "Kebahagiaan Berbulu Di Lereng Curam",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.891953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_acara_17_agustusan.md",
+      "title": "Operasi Patuh Bahagia Tujuh Belas Agustus",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.892955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_acara_sains_populer_di_tv.md",
+      "title": "Rumus Kebahagiaan Kuantum yang Agak Bocor",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.892955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_acara_tv_jadul.md",
+      "title": "Saluran Kebahagiaan Yang Agak Macet",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.893958+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "happily_ever_after_adonan_semen.md",
+      "title": "Balada Beton Hati Barnaby",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.893958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_agenda_kerja.md",
+      "title": "Kantor Urusan Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.894960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_air_kelapa.md",
+      "title": "Manual Kebahagiaan Rasa Sabun Cuci",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.895965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_alat_dapur.md",
+      "title": "Nasib Sendok Sup di Persimpangan Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.896967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_alat_kantor.md",
+      "title": "Jepretan Terakhir Menuju Nirwana Birokrasi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.896967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_alat_medis.md",
+      "title": "Kebahagiaan Diukur Dalam Celcius",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.898130+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_alat_olahraga.md",
+      "title": "Mesin Kebahagiaan Aroma Roti",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.898130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_alat_pel.md",
+      "title": "Perjanjian Pel Pra Nikah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.899133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_alat_pembuka_botol.md",
+      "title": "Regulasi Kebahagiaan Tingkat Lanjut",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.899133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_alat_pembuka_kaleng.md",
+      "title": "Rahasia Kaleng Menuju Kebahagiaan Hakiki Atau Sesuatu Semacam Itu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.900141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_alat_rumah_tangga.md",
+      "title": "Kebahagiaan Abadi Terprogram di Pemanggang Roti",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.901338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_alat_sekolah.md",
+      "title": "Formulir Kebahagiaan Kekal 7C",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.901338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_aliran_minimalis.md",
+      "title": "Keberakhiran Sempurna Versi Hemat",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.902342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_amuba.md",
+      "title": "Takdir Membelah Diri Menjadi Dua",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.902342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_anak_magang.md",
+      "title": "Proyek Akhir Kebahagiaan Bersyarat",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.903345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_angin_sepoi-sepoi.md",
+      "title": "Operasi Senyap Angin Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.903345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_angka_keberuntungan.md",
+      "title": "Tragedi Numerik Seorang Optimis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.903345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_angka_sial.md",
+      "title": "Bahagia Selamanya Tergantung Angka",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.904351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_animatronik.md",
+      "title": "Mesin Kebahagiaan yang Sedikit Korslet",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.904351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_antrian_panjang.md",
+      "title": "Formulir Kebahagiaan Kekal",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.905354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_api_unggun.md",
+      "title": "Riwayat Kebahagiaan di Tepi Bara Api",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.905354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_apokalips_zombie.md",
+      "title": "Kebahagiaan Itu Sepiring Mi Instan Kedaluwarsa",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.906371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_asinan_acar.md",
+      "title": "Stoples Penentu Takdir Asam Manis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.907373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_aspirin.md",
+      "title": "Resep Sakit Kepala Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.907373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_atap_genteng.md",
+      "title": "Manual Kebahagiaan Berstandar Nasional",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.907373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_baca_pidato.md",
+      "title": "Proklamasi Kepuasan Permanen Pasca Resepsi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.908377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_bahasa_buatan.md",
+      "title": "Glosarium Romansa Sintetis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.909381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bahasa_non-verbal.md",
+      "title": "Simfoni Senyap Sepasang Kekasih",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.909381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_baju_selam.md",
+      "title": "Logika Karet dan Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.910385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_baking_soda.md",
+      "title": "Kehidupan Setelah Klaim Garansi Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.910385+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_balai_kota.md",
+      "title": "Prosedur Operasional Standar Menuju Keabadian Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.911388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_balapan_karung.md",
+      "title": "Karung Penyambung Takdir Konyol",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.911388+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_balon_udara_mainan.md",
+      "title": "Prosedur Kebahagiaan Permanen dan Balon Udara Jingga yang Nakal",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.912390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_bambu.md",
+      "title": "Bahagia Selamanya Ternyata Butuh Banyak Bambu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.913395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_banana_split.md",
+      "title": "Resep Kebahagiaan Rasa Pisang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.913395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bandara.md",
+      "title": "Tiket Satu Arah Menuju Kemudian",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.913395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bangku_sekolah.md",
+      "title": "Formula Kebahagiaan Permanen Nomor Tujuh",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.914401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bantal_leher.md",
+      "title": "Kebahagiaan Sintetis Berbentuk U",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.914401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_barang_KW_imitasi.md",
+      "title": "Riwayat Getir Sebuah Senyum Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.915405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_barang_dari_kayu.md",
+      "title": "Kayu Penentu Bahagia Selamanya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.915405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_baterai.md",
+      "title": "Manual Pengoperasian Kebahagiaan Bertenaga Alkali",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.916464+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_batu_permata.md",
+      "title": "Batu Kilau Pengantar Bahagia Atau Semacamnya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.916464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_batu_sungai.md",
+      "title": "Sungai Bahagia Batu Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.917466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bayam.md",
+      "title": "Manual Mencapai Senyum Permanen Dengan Sayuran Hijau",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.917466+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_belajar_sistem_flashcard.md",
+      "title": "Manual Kebahagiaan yang Agak Rumit",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.918472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_bengkel_servis_perbaikan.md",
+      "title": "Garansi Bahagia Seumur Hidup Habis Masa Berlakunya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.918472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_berburu.md",
+      "title": "Perburuan Spesies Bahagia yang Amat Langka",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.919475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_beton.md",
+      "title": "Manual Kebahagiaan Campuran Siap Pakai",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_beton.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.919475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bilangan_tak_berhingga.md",
+      "title": "Pagi yang Sama Selamanya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.920478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bintang_laut.md",
+      "title": "Risalah Tentang Kebahagiaan Berkaki Lima",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.920478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bis_kota.md",
+      "title": "Terminal Akhir Rute Kebahagiaan Abadi Nomor 13",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.921494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_blender_dapur.md",
+      "title": "Perangkat Penghalus Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.921494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_bola_kristal.md",
+      "title": "Prosedur Standar Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.922499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bor_tanah.md",
+      "title": "Operasi Menembus Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.922499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_botol_susu_bayi.md",
+      "title": "Regulasi Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.923502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_brownies_coklat.md",
+      "title": "Manisan Cokelat Pemutus Siklus Senin Pagi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.923502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_buah_apukat.md",
+      "title": "Rahasia Kebahagiaan Abadi Ternyata Lembek dan Hijau",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.924505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_buket_bunga.md",
+      "title": "Regulasi Kebahagiaan Flora",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.925510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_buku_bergambar.md",
+      "title": "Epilog Rakitan Swedia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.925510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_buku_mewarnai.md",
+      "title": "Manual Mewarnai Kepuasan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.926515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_buku_pelajaran_bahasa_inggris.md",
+      "title": "Tata Bahasa Menuju Surga",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.926515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_buku_tahunan.md",
+      "title": "Album Kenangan dan Algoritma Kebahagiaan yang Agak Miring",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.927520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_buku_teka-teki_silang.md",
+      "title": "Hidup Selamanya Di Antara Kotak Hitam Putih",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.927520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_buku_tulis.md",
+      "title": "Biro Kebahagiaan Permanen Yang Agak Meragukan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.928524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_bumper_cars.md",
+      "title": "Tabrakan Menuju Kepastian Atau Setidaknya Asuransi Gigi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.928524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bunga_bangkai.md",
+      "title": "Keharuman Abadi Nomor Tujuh Belas",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.929529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_bunga_matahari.md",
+      "title": "Pernikahan Abadi di Ladang Kuning Raksasa",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.929529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_bungkus_dari_daun_pisang.md",
+      "title": "Prosedur Standar Kebahagiaan Terbungkus Rapi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.930533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_burung_dodo.md",
+      "title": "Reginald Burung Konsultan Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.930533+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_cacing_tanah.md",
+      "title": "Manifesto Kebahagiaan Annelida",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.931635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_cahaya_bulan.md",
+      "title": "Agenda Lunar Untuk Senyum Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.931635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_capybara.md",
+      "title": "Prosedur Standar Mamalia Pengerat Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.932645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_cara_baru_pengawetan_makanan.md",
+      "title": "Kebahagiaan Kalengan Rasa Kemarin Sore",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.932645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_cat_air.md",
+      "title": "Manual Kebahagiaan Dengan Pigmen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.933653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_caviar.md",
+      "title": "Telur Ikan dan Akhir Bahagia yang Agak Mencurigakan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.934662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_cawan_mangkok.md",
+      "title": "Operasi Senyum Permanen Skala Kelurahan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.934662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_celengan.md",
+      "title": "Rekening Menuju Ketenangan Jiwa Tapir",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.935807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_centaur.md",
+      "title": "Kuda Impian Mengejar Fatamorgana Kantor",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.935807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_cerita_versi_revisionis.md",
+      "title": "Prosedur Standar Untuk Kebahagiaan Yang Agak Tertunda",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.936851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_challenge_yg_viral.md",
+      "title": "Mi Pamungkas Pencetus Bahagia Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.936851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_cheat_game.md",
+      "title": "Manual Kebahagiaan Permanen Edisi Bajakan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.937881+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_cosplay.md",
+      "title": "Takdir Gemerlap di Lorong Mal Redup",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.937881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_cumi-cumi.md",
+      "title": "Manual Kebahagiaan Berbasis Moluska",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.938911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_dadu.md",
+      "title": "Kalkulus Kebahagiaan Kubik",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.939948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Akhir Bahagia dalam Kemasan Saset",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.939948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Algoritma Bahagia dalam Bungkus Biskuit",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.940961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_dasar_palung_mariana.md",
+      "title": "Kebahagiaan Tekanan Tinggi di Palung Terdalam",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.940961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_daun_kering.md",
+      "title": "Risalah Gugur Tentang Cinta Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.942050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_debu.md",
+      "title": "Formulir Kebahagiaan Abadi Tertimbun Rapi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_debu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.942050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_deja_vu.md",
+      "title": "Manual Pengulangan Euforia Pribadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.943078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_dendeng.md",
+      "title": "Manual Kebahagiaan Berbumbu Daging Kering",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.944096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_di_atas_meja_makan.md",
+      "title": "Perjamuan Pamungkas di Permukaan Pernis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.944096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_diet_keto.md",
+      "title": "Lemak Lestari Langgeng Sentosa",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.945200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_diet_paleo.md",
+      "title": "Saga Pencernaan Menuju Nirwana Pribadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.945200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_dodecahedron.md",
+      "title": "Dua Belas Sisi Menuju Entah Kemana",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.946464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_dramatic_entrance.md",
+      "title": "Manual Kedatangan Menuju Kepuasan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.946464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_dramatic_exit.md",
+      "title": "Strategi Mundur Teratur Menuju Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.946464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_dungeon_gelap.md",
+      "title": "Surga Minimalis Sel XVII",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.947937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_durian.md",
+      "title": "Kebahagiaan Beraroma Menyengat",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_durian.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.948980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Sertifikat Kebahagiaan Permanen Telah Terbit",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.948980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_efek_placebo.md",
+      "title": "Pil Merona Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.949996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_ekspresi_wajah.md",
+      "title": "Senyum Abadi Rasa Vanila",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.951010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_emas_sepuhan.md",
+      "title": "Logam Mulia Penutup Kisah Cinta",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.951010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_emoji_dan_atau_emoticon.md",
+      "title": "Inspeksi Pagi Departemen Senyum Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.952044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_ending_alternatif.md",
+      "title": "Akhir Bahagia Itu Butuh Formulir",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.952044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_es_campur.md",
+      "title": "Es Campur Untuk Jiwa yang Agak Lecet",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.953164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_flash_disk.md",
+      "title": "Perangkat Penyimpan Kebahagiaan Abadi Yang Agak Rewel",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.954173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_font_pairing.md",
+      "title": "Departemen Tipografi Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.954173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_food_court.md",
+      "title": "Kisah Akhir Bahagia Rasa Saus Barbekyu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.955179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_foto_orang_penting_di_dinding.md",
+      "title": "Sertifikat Kebahagiaan Tingkat Akhir",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.956309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_fotokopi.md",
+      "title": "Mesin Fotokopi Pencetak Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.956309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_gado-gado.md",
+      "title": "Pencarian Saus Kacang Penentu Nasib",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.957310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_game_RPG.md",
+      "title": "Statistik Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.957310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_game_bajakan.md",
+      "title": "Pernikahan Piksel dan Nasib yang Terkopi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.958309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_game_open_world.md",
+      "title": "Kejar Setoran Bahagia di Dunia Kode",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.959310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_ganggang.md",
+      "title": "Alga Biru Penyebab Senyum Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.959310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_gantungan_baju.md",
+      "title": "Akhir Bahagia Yang Agak Menggantung",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.960310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_garansi.md",
+      "title": "Klausal Kebahagiaan dan Kekacauan Administrasi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.960310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_gaya_dramatis.md",
+      "title": "Epilog Bahagia Selembar Kertas Berminyak",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.961687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_gayung_air.md",
+      "title": "Riwayat Gayung Menuju Kepuasan Terstandarisasi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.962888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_genangan.md",
+      "title": "Danau Kecil Menuju Kepuasan Maksimal Terstandarisasi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.962888+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_gergaji.md",
+      "title": "Sertifikasi Abadi Atau Setidaknya Sampai Audit Berikutnya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.963959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_gorong-gorong_kota.md",
+      "title": "Asmara Selokan Metropolitan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.964966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_grafika_komputer.md",
+      "title": "Piksel Sempurna Menuju Entah Kemana",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.964966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_gramafon.md",
+      "title": "Balada Piringan Hitam dan Akhir yang Terlalu Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.965979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_green_energy.md",
+      "title": "Turbin Kebahagiaan Desa Sepoi-Sepoi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.967026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_gula_pasir.md",
+      "title": "Menggali Makna di Balik Butiran Manis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.968027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_hadiah_promo.md",
+      "title": "Garansi Kebahagiaan Sampai Stasiun Berikutnya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.968027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_halloween.md",
+      "title": "Ikrar Suci Di Bawah Cahaya Labu Busuk",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.969026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_handuk_mandi.md",
+      "title": "Kebahagiaan Abadi di Lorong Pengeringan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.970028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_hiasan_dinding.md",
+      "title": "Bingkai Bahagia Gantung di Dinding Biasa",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.970028+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_hidroponik.md",
+      "title": "Rahasia Nutrisi Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.971025+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_higienitas.md",
+      "title": "Sertifikat Kebahagiaan Bebas Kuman",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.971025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_hitungan_1+1=2.md",
+      "title": "Kebahagiaan Adalah Persamaan Dengan Variabel Tak Terduga",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.972027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_hompimpa.md",
+      "title": "Nasib Baik Ditentukan Jari Kelingking",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.972027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_idle_game.md",
+      "title": "Manual Pengoperasian Kebahagiaan Pasif",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.973259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_igloo.md",
+      "title": "Manual Mencapai Titik Lebur Romantis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.974265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_ikan_bandeng.md",
+      "title": "Konspirasi Duri Dalam Daging Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.975266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_ikan_kepala.md",
+      "title": "Kebahagiaan Itu Kepala Ikan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.976266+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "happily_ever_after_ikan_sidat.md",
+      "title": "Kebahagiaan Itu Licin Seperti Belut",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.976266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_ilalang_(alang-alang).md",
+      "title": "Prosedur Operasional Standar Kebahagiaan Final",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.977267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_info_genetik_DNA.md",
+      "title": "Prosedur Standar Kebahagiaan Genetik",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.978267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_jadwal_mendadak.md",
+      "title": "Keabadian Ternyata Membutuhkan Penjadwalan Ulang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.978267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_jahe.md",
+      "title": "Ramuan Kebahagiaan Rimpang Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.979268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_jajanan_pasar.md",
+      "title": "Legenda Manis Pasar Senja yang Agak Lengket",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.980266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_jaket.md",
+      "title": "Mantel Penentu Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.981265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_jam_pasir.md",
+      "title": "Prosedur Operasional Standar Menuju Senja Kala Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.981265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_jam_saku.md",
+      "title": "Arloji Penghitung Kebahagiaan Absolut",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.982265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_jamu_tradisional.md",
+      "title": "Resep Mujarab Penghilang Gerutu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.982265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_jamur.md",
+      "title": "Kebahagiaan Abadi Itu Agak Lembap Rupanya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.983265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_jamur_truffle.md",
+      "title": "Perburuan Umbi Abadi di Pasar Becek",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.984266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_jaringan_server.md",
+      "title": "Kisah Romantis Kabel Serat Optik",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.984266+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_jebakan_perangkap.md",
+      "title": "Kebahagiaan di Ujung Perangkap Tikus Raksasa",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.985266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_jembatan_gantung.md",
+      "title": "Jembatan Menuju Mungkin Kebahagiaan Nanti",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.986328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_jepit_rambut.md",
+      "title": "Pin Pencetus Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.986328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_jimat_keberuntungan.md",
+      "title": "Akhirnya Semua Biasa Saja",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.987332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_jump_scare.md",
+      "title": "Kronik Kebahagiaan Yang Sedikit Mengejutkan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.987332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_kafein.md",
+      "title": "Dentuman Espresso Menuju Surga Fana",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.988338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_kain_lap.md",
+      "title": "Hidup Tenang Itu Perlu Lap Basah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.988338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kain_sutra.md",
+      "title": "Benang Kebahagiaan Tak Terduga",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.989341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kaktus.md",
+      "title": "Akhir Bahagia Berduri Tajam",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.989341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kaldu.md",
+      "title": "Sup Tanpa Akhir Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.990345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kalkun.md",
+      "title": "Kicauan Terakhir Sang Unggas Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.990345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kamera_film.md",
+      "title": "Mesin Perekam Akhir Bahagia Yang Agak Rewel",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.991349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kamera_pinhole.md",
+      "title": "Pencarian Abadi Kotak Berlubang Aneh",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.991349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_kamera_polaroid.md",
+      "title": "Jepretan Abadi Menuju Entah Kemana",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.992356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kapak_batu.md",
+      "title": "Kebahagiaan Zaman Batu di Era Wifi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.992356+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_kapsul_obat.md",
+      "title": "Manual Pengguna Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.993363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kapur.md",
+      "title": "Garis Akhir Kapur Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.993363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kapur_barus_(camphor).md",
+      "title": "Aroma Abadi Lemari Nenek",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:33:19.994449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_karat_logam.md",
+      "title": "Kesenangan Abadi dan Korosi Konseptual",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.995453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_karet_gelang.md",
+      "title": "Prosedur Standar Kebahagiaan Elastis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.995453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_kari_ayam.md",
+      "title": "Kisah Ayam Bahagia Selamanya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.996456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_karnaval.md",
+      "title": "Konsekuensi Kincir Ria Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.997455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kartu_koleksi.md",
+      "title": "Kebahagiaan dalam Kotak Hologram",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.998457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kartu_kredit.md",
+      "title": "Cicilan Menuju Surga Duniawi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.998457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kartu_remi.md",
+      "title": "Nasib Baik Diacak Ulang Setiap Selasa",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:33:19.999456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_karung_goni.md",
+      "title": "Formulir Kebahagiaan Serat Kasar",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.000456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_kastil_kuno.md",
+      "title": "Akhir Bahagia Butuh Manual Perbaikan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.000456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kayu_bakar.md",
+      "title": "Balada Api Unggun Perkawinan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.001458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_keamanan_siber.md",
+      "title": "Ketika Dongeng Membutuhkan Kata Sandi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.002457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kebun_buah.md",
+      "title": "Protokol Pemetikan Apel Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.002457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kecap_manis.md",
+      "title": "Manisnya Pencarian Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.003456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kecepatan_download.md",
+      "title": "Koneksi Asmara Kecepatan Siput",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.004456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kedelai.md",
+      "title": "Kacang Pembawa Bahagia Atau Tidak Sama Sekali",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.005459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kelinci.md",
+      "title": "Konspirasi Wortel dan Akhir Bahagia yang Tertunda",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.006457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kembang_api.md",
+      "title": "Formulir Kebahagiaan Berakhir Meledak",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.006457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_kenaikan_pangkat.md",
+      "title": "Karir Cemerlang Di Departemen Awan Gundah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.007457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_keramba_ikan.md",
+      "title": "Kebahagiaan Abadi di Kolam Lele Pak Bejo",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.008458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_keramik_antik.md",
+      "title": "Guci Kebahagiaan yang Agak Retak",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.008458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_keran_air.md",
+      "title": "Jalan Menuju Surga Ternyata Licin",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.009457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kerang_mutiara.md",
+      "title": "Mutiara Penyebab Sakit Kepala Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.010459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kerja_part_time.md",
+      "title": "Menuju Senja Sempurna Dengan Gaji Setengah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.010459+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_kertas_kado.md",
+      "title": "Manual Resmi Kebahagiaan Terbungkus Rapi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.011458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_keyboard_komputer.md",
+      "title": "Papan Ketik Penentu Takdir Atau Sekedar Kurang Kopi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.012529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kloning_makhluk.md",
+      "title": "Garansi Kebahagiaan Dengan Syarat Ketentuan Berlaku",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.013537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_klub_debat.md",
+      "title": "Argumen Abadi Manisan Jahe",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.013537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kolam_hias.md",
+      "title": "Konsekuensi Kodok Kontemplatif",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.014536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kolam_renang.md",
+      "title": "Manual Berenang Menuju Akhir Bahagia (Yang Agak Licin)",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.015537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_komik_jepang_(manga).md",
+      "title": "Konspirasi Akhir Bahagia yang Membingungkan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.016536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_kompor.md",
+      "title": "Perapian Abadi Aspirasi Agung",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.017538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_koper.md",
+      "title": "Akhir Bahagia Itu Relatif Tergantung Roda Koper",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_koper.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.018537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_kotak_kardus.md",
+      "title": "Kotak Itu Tidak Pernah Berjanji",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.018537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kotak_pensil.md",
+      "title": "Manual Operasional Standar Menuju Akhir Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.019539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kristal_salju.md",
+      "title": "Riwayat Beku Sebuah Kebahagiaan Terprogram",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.019539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kuburan_kapal.md",
+      "title": "Panduan Menavigasi Bahagia di Tumpukan Besi Tua",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.020540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kubus_rubik.md",
+      "title": "Enigma Enam Warna Penentu Nasib",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.021538+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "happily_ever_after_kuda_nil.md",
+      "title": "Prosedur Operasional Standar Untuk Kebahagiaan Akuatik",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.021538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_kue_macaron.md",
+      "title": "Pasti Ada Macaron Di Akhir Pelangi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.022538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_kunci_inggris.md",
+      "title": "Perangkat Kebahagiaan Model Tujuh",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.023540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_kupon_diskon.md",
+      "title": "Voucher Kebahagiaan Abadi Edisi Terbatas",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.024538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_kursi_goyang.md",
+      "title": "Goyangan Rutin Menuju Senja Oranye Palsu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.025539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_label_harga.md",
+      "title": "Prosedur Operasional Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.026672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_labirin.md",
+      "title": "Labirin Kebahagiaan yang Disetujui Pemerintah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.027677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_lada_hitam.md",
+      "title": "Pernikahan Butuh Bumbu Penyedap",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.028805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_lagu_anak-anak.md",
+      "title": "Protokol Akhir Pelangi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.028805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_lagu_pengantar_tidur.md",
+      "title": "Melodi Pengunci Pintu Massal",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.029809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_lampion.md",
+      "title": "Bahagia Itu Sederhana Kecuali Jika Ada Manualnya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.030817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_lampu_petromax.md",
+      "title": "Lentera Kebahagiaan Abadi Yang Sedikit Bocor",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.030817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_lampu_sorot.md",
+      "title": "Nasib Akhir Di Bawah Sinar Terang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.031822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_lampu_tidur.md",
+      "title": "Proyeksi Cahaya Menuju Surga Personal",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.032827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_latihan_kebugaran.md",
+      "title": "Akhir Bahagia Dengan Sedikit Nyeri Otot",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.032827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_layang-layang.md",
+      "title": "Langit Yang Salah Sasaran",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.033830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_lemari_laci.md",
+      "title": "Prosedur Operasional Standar Kebahagiaan Laci Ketujuh",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.034839+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_lilin_ulang_tahun.md",
+      "title": "Manual Melepaskan Diri Dari Surga Pribadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.034839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_loket.md",
+      "title": "Antrean Menuju Senyum Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_loket.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.035877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_lumpur.md",
+      "title": "Bahagia Permanen Tertunda Lumpur",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.035877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_mahkota.md",
+      "title": "Perihal Mahkota dan Kegembiraan yang Meresahkan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.036880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_main_hujan.md",
+      "title": "Riwayat Kebahagiaan yang Agak Lembap",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.037883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_majalah_fesyen.md",
+      "title": "Kebahagiaan Itu Sepasang Kaus Kaki Polkadot",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.038887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_makanan_beku.md",
+      "title": "Proyeksi Kebahagiaan Artik Barnaby",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.038887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_makanan_impor.md",
+      "title": "Risalah Rumit Pencarian Puding Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.039894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_makanan_mentah.md",
+      "title": "Senyum Abadi Rasa Seledri",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.040897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_map_folder.md",
+      "title": "Ketika Peta Menunjuk Arah Sebaliknya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.042061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_marmer.md",
+      "title": "Batu Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.042061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_masker_wajah.md",
+      "title": "Ramuan Kebahagiaan dalam Kemasan Sachet",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.043071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_maskot_hewan.md",
+      "title": "Manual Kebahagiaan Kapibara",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.044071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_mata_kucing.md",
+      "title": "Balada Birokrasi Kebahagiaan dan Optik Felin",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.044071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_medusa.md",
+      "title": "Kepala Penuh Ular Mencari Akhir Cerita",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.045070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_meja_bundar_ksatria.md",
+      "title": "Kerajaan Yang Akhirnya Biasa Saja",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.046069+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "happily_ever_after_meme_lucu.md",
+      "title": "Algoritma Kebahagiaan Kekal Piksel",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.047071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_menanam_padi.md",
+      "title": "Sawah Abadi di Ujung Pelangi Akuntansi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.047071+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_mentega.md",
+      "title": "Mentega Akhir Zaman Rasa Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.048505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_mercusuar.md",
+      "title": "Menara Kebahagiaan yang Sedikit Miring",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.049505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_mesin_diesel.md",
+      "title": "Asmara Beraroma Solar",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.050506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_mesin_jet.md",
+      "title": "Akhir Bahagia Dengan Turbulensi Tak Terduga",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.051506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_mesin_tik.md",
+      "title": "Prosedur Standar Untuk Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.051506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_mesin_uap.md",
+      "title": "Prosedur Operasional Standar Kebahagiaan Kekal",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.052507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_meteor_jatuh.md",
+      "title": "Mungkin Ini Akhir Bahagia Versi Kosmik",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.053508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_metode_modern_pesugihan_instan.md",
+      "title": "Pembaruan Perangkat Lunak Kebahagiaan Versi Beta",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.053508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_mikrotransaksi.md",
+      "title": "Monarki Moneter Menggapai Muram",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.054855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_minyak_goreng.md",
+      "title": "Manual Menggoreng Asa",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.054855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_mixer_kue.md",
+      "title": "Perihal Mencapai Nirwana Adonan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.055945+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_monopoli.md",
+      "title": "Strategi Akhir Permainan Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.056947+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "happily_ever_after_monumen.md",
+      "title": "Monumen Kebahagiaan Atau Sekadar Sakit Rahang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.057946+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Prosedur Standar Operasional Naga Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.059067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_nama_produk.md",
+      "title": "Formula Paten Pencari Jodoh Kaus Kaki",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.059067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_neanderthal.md",
+      "title": "Evolusi Kebahagiaan Versi Batu Asah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.060074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_nonton_maraton_(binge_watching).md",
+      "title": "Remote Kontrol Menuju Keabadian Asmara",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.061074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_oksigen.md",
+      "title": "Risalah Respirasi Romantika Radikal",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.062071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_oli_mesin.md",
+      "title": "Perihal Viskositas Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.063074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_oven_(utk_makanan).md",
+      "title": "Keabadian Panggang Setengah Matang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.064535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pabrik.md",
+      "title": "Kronik Kepuasan Paripurna Persero",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.065541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pameran_budaya.md",
+      "title": "Riwayat Akhir Cerita yang Belum Tentu Selesai",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.065541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_panci_presto.md",
+      "title": "Euforia Tekanan Tinggi Skala Rumah Tangga",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.066540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pandangan_alternatif.md",
+      "title": "Prosedur Standar Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.067563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_panel_kontrol.md",
+      "title": "Insiden Tombol Pisang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.067563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_papan_tulis.md",
+      "title": "Manual Operasional Kebahagiaan Permanen Edisi Revisi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.068568+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "happily_ever_after_paradoks.md",
+      "title": "Riwayat Bahagia yang Agak Kusut",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.069664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pasar_malam.md",
+      "title": "Konsekuensi Mengejar Fatamorgana Meriah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.069664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_pasar_ternak.md",
+      "title": "Transaksi Kebahagiaan di Kandang Mekar Jaya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.070668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pasir_hisap.md",
+      "title": "Kebahagiaan Stabil di Tanah Goyang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.071693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_patung_manusia_salju.md",
+      "title": "Salju Abadi dan Akhir yang Agak Mengejutkan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.071693+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Paket Kebahagiaan Abadi Edisi Terbatas",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.072696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_payung.md",
+      "title": "Regulasi Cuaca Emosional Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_payung.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.072696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pelet_makanan_ternak.md",
+      "title": "Resep Kebahagiaan Abadi Ternyata Berbau Amis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.073808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pemotong_kuku.md",
+      "title": "Kuku Rapi Menuju Nirwana Pribadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.075816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_penanda_buku.md",
+      "title": "Penanda Bab Bahagia yang Agak Rewel",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.076819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_penghapus_papan_tulis.md",
+      "title": "Manual Membersihkan Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.076819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_penimbunan_(hoarding_disorder).md",
+      "title": "Tatanan Dunia di Ujung Jari Kaki",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.077822+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_penjilidan.md",
+      "title": "Manual Pengikatan Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.078825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_penumbuh_rambut.md",
+      "title": "Kebahagiaan Ternyata Berbau Susu Basi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.078825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_penyeberangan_jalan.md",
+      "title": "Manual Menyeberang ke Negeri Impian",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.079827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pepaya.md",
+      "title": "Manual Kebahagiaan Beraroma Getah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.080828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_percetakan.md",
+      "title": "Cetak Bahagia Edisi Terbatas",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.080828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pergerakan_saham.md",
+      "title": "Indeks Kebahagiaan Kerajaan Anjlok Drastis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.081828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_perhiasan_imitasi.md",
+      "title": "Mahkota Murah Meriah Untuk Selamanya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.081828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_permainan_bekel.md",
+      "title": "Tiket Kebahagiaan Abadi Via Pentalogi Pitung",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.082828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_permainan_roguelike.md",
+      "title": "Kerajaan Acak Dan Kopi Pahit",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.082828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_permainan_tebak_kata.md",
+      "title": "Konsonan Kebahagiaan Terakhir",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.083827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_perpustakaan.md",
+      "title": "Kebahagiaan Abadi di Lorong Fiksi Non Fiksi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.084828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_persediaan.md",
+      "title": "Stok Kebahagiaan Menipis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.084828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_piala_kemenangan.md",
+      "title": "Sertifikasi Akhir Sebuah Dongeng",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.085829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Perburuan Rona Siput Paling Sip",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.086829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_pintu_keluar.md",
+      "title": "Instruksi Pelarian Dari Rutinitas Melalui Pintu Darurat Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.086829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pipa_pvc.md",
+      "title": "Struktur Kokoh Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.087829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_pipa_rokok.md",
+      "title": "Prosedur Standar Mencapai Kesenangan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.088831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_piramid.md",
+      "title": "Piramida Kebahagiaan Pak Sutrisno",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.089828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_plat_nomer_kendaraan.md",
+      "title": "Keajaiban Huruf Akhir Plat Kendaraan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.089828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pojok_terpencil_kota.md",
+      "title": "Balada Bahagia Distrik Omega Tujuh",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.091830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pompa_vakum.md",
+      "title": "Manual Pengoperasian Vakum Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.091830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_popcorn.md",
+      "title": "Manual Pemeliharaan Bahagia Berondong",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.092832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_powerbank.md",
+      "title": "Energi Abadi Untuk Akhir Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.093832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_printer_dot_matrix.md",
+      "title": "Mesin Kebahagiaan Berisik Itu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.094832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_proposal_bisnis.md",
+      "title": "Laporan Akhir Kebahagiaan Kuartal Ini",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.094832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_prosotan.md",
+      "title": "Terminal Geser Menuju Sukacita Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.095832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_proyektor_presentasi.md",
+      "title": "Proyektor Penentu Takdir Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.096832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pulau_terpencil.md",
+      "title": "Pantai Pasir Putih Bergaransi Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.096832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_pusat_oleh-oleh_khas.md",
+      "title": "Akhir Bahagia Dijual Eceran",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.097832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_raja_midas.md",
+      "title": "Sentuhan Selai Sang Baginda",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.098832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_rak_buku.md",
+      "title": "Epilog Kayu Berdebu Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.099832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_ramalan_bintang.md",
+      "title": "Konstelasi Kebahagiaan Berbunyi Ting Tong",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.099832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_rapat_rutin.md",
+      "title": "Agenda Bahagia Sampai Nanti",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.100830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_rautan_pensil.md",
+      "title": "Manual Operasional Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.101835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_rice_cooker.md",
+      "title": "Panci Nasi Penentu Nasib",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.101835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_roda_keberuntungan.md",
+      "title": "Mesin Kebahagiaan Permanen Tuan Santoso",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.103297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_roller_coaster.md",
+      "title": "Kebahagiaan Permanen dan Gerbong Meluncur",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.104304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_rolling_pin_kayu.md",
+      "title": "Manual Menggiling Hari Esok",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.105305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_ruang_guru.md",
+      "title": "Kebahagiaan Permanen Di Sudut Fotokopi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.106303+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_ruang_istirahat.md",
+      "title": "Prosedur Operasional Standar Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.106303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_rumput.md",
+      "title": "Hijau Abadi Belum Tentu Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.107303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_sabuk_pengaman.md",
+      "title": "Akhir Bahagia yang Terpasang Erat",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.108303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_sabun_cuci_tangan.md",
+      "title": "Kebahagiaan Higienis Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.109304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_saham.md",
+      "title": "Rumus Pasti Bahagia Finansial Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.109304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_salon_kecantikan.md",
+      "title": "Kepuasan Permanen Salon Purnama Raya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.110304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_saluran_got.md",
+      "title": "Riwayat Bahagia di Ujung Pipa Pembuangan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.111305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_santan_kelapa.md",
+      "title": "Balada Santan Penentu Nasib",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.111305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_saos_tomat.md",
+      "title": "Tragedi Saus Tomat Terakhir",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.112303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_saripati.md",
+      "title": "Ekstrak Kebahagiaan Kemasan Ekonomis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.113305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_scrabble.md",
+      "title": "Papan Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.113305+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_script_otomatis.md",
+      "title": "Prosedur Operasional Standar Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.114305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_seafood.md",
+      "title": "Pernikahan Kerang Paling Membingungkan Abad Ini",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.115308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Formulir F.37B Untuk Cinta Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.116307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Ketenangan Abadi Santo Fido",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.116307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_seledri.md",
+      "title": "Pernikahan yang Direstui Sayuran Hijau",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.117307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_semir_sepatu.md",
+      "title": "Kilau Abadi Sepatu Pak Broto",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.118309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_semprotan_serangga.md",
+      "title": "Romansa Pestisida Asmara Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.118309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kekusutan Kimiawi di Lower Crumpling",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.119306+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_serat_optik.md",
+      "title": "Jaringan Cinta Error 404",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.120307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_serbet_meja.md",
+      "title": "Protokol Akhir Bahagia Edisi Revisi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.121306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_serbuk_gergaji.md",
+      "title": "Kebahagiaan Itu Berwarna Serbuk Kayu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.122308+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_seruling.md",
+      "title": "Melodi Kebahagiaan Sumbang Pak RT",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.123307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_servis_online_berbayar.md",
+      "title": "Langganan Senyum Selamanya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.123307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_shower_gel.md",
+      "title": "Aroma Bahagia Yang Agak Licin",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.124307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Mengejar Kepuasan Perut Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.124307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_sinar_matahari.md",
+      "title": "Sinar Mentari Abadi Atau Sekitar Itu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.125309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_singgasana.md",
+      "title": "Takhta Goyang Mencari Penguasa Sabar",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.126308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_sisa_makanan.md",
+      "title": "Balada Piring Bersih Menuju Keabadian",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.126308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_sistem_operasi_komputer.md",
+      "title": "Bahagia Selamanya Dalam Pembaruan Sistem Berikutnya",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.127308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_skuter.md",
+      "title": "Skuter Merona Menuju Senja Kepuasan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.128309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_slow_cooking.md",
+      "title": "Keabadian Beraroma Bawang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.129312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_sol_sepatu.md",
+      "title": "Langkah Keliru Menuju Surga Ketujuh",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.129312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_sop_ayam.md",
+      "title": "Resep Kebahagiaan Abadi dan Misteri Kaldu Ayam",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.130475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_spesimen_yang_diawetkan.md",
+      "title": "Bahagia Itu Mudah Asal Statis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.131511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Indikator Kebahagiaan Abadi Atau Sekadar Baterai Lemah",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.131511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Doktrin Jepretan Final Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.132514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_stasiun_kereta_api.md",
+      "title": "Peron Sembilan Tiga Perempat Menuju Kepuasan Relatif",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.132514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_stempel.md",
+      "title": "Cap Kebahagiaan Yang Agak Lengket",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.133517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_stiker_anak-anak.md",
+      "title": "Manual Pemeliharaan Kebahagiaan Berkilau",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.133517+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_stiker_di_medsos.md",
+      "title": "Kepuasan Permanen Berstiker",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.134520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_stop_kontak_listrik.md",
+      "title": "Perjuangan Tiga Lubang Kebahagiaan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.135541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_suara_pengumuman.md",
+      "title": "Notifikasi Akhir Bahagia yang Terlalu Cepat",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.135541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_superfood.md",
+      "title": "Kebahagiaan Abadi Rasa Kecambah Busuk",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.136894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_taksi.md",
+      "title": "Manual Operasional Menuju Kebahagiaan Definitif",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.137898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_tali_rafia.md",
+      "title": "Manual Pengikatan Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.137898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tali_tambang.md",
+      "title": "Kontrak Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.138898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tali_untuk_loncat_tali.md",
+      "title": "Panduan Lompat Menuju Kesenangan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.138898+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "happily_ever_after_taman_bermain.md",
+      "title": "Prosedur Standar Kebahagiaan Taman Kota",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.140016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_taman_kota.md",
+      "title": "Kebahagiaan Adalah Formulir Tiga Rangkap",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.141020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_taman_safari.md",
+      "title": "Kebahagiaan Itu Rupanya Punya Jadwal Piket",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.142023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tanda_seru.md",
+      "title": "Prosedur Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.142023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tanda_tanya.md",
+      "title": "Akhir Bahagia Dengan Catatan Kaki",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.143026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tanduk_rusa.md",
+      "title": "Regulasi Ruminansia Romantis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.144037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_tanggal_merah_di_kalender.md",
+      "title": "Kalender Merah Abadi Menuju Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.144037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_taplak_meja.md",
+      "title": "Noda Abadi Pada Kebahagiaan Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.145042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_teknik_sampling.md",
+      "title": "Prosedur Standar Kebahagiaan Abadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.146065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_teko_minuman.md",
+      "title": "Perburuan Poci Penuh Kebahagiaan Semu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.146065+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_telenan_(alas_memotong).md",
+      "title": "Akhir Bahagia Di Atas Kayu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.147075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_telepon_umum_jadul.md",
+      "title": "Manual Pengoperasian Akhir Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.148091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_teleskop.md",
+      "title": "Akhir Bahagia Melalui Lensa Berdebu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.149101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_telur_(hasil_unggas_piaraan).md",
+      "title": "Akhir Bahagia Dalam Sebutir Cangkang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:33:20.149101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tenaga_surya.md",
+      "title": "Cahaya Abadi Kebahagiaan Rumah Tangga",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.150107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tepung_tapioka.md",
+      "title": "Kebahagiaan Kenyal Tak Terduga",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.151232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tepung_terigu.md",
+      "title": "Manual Pemeliharaan Euforia Rumah Tangga",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.152245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "happily_ever_after_termos.md",
+      "title": "Departemen Resolusi Bahagia dan Insiden Termos",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_termos.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.152245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_terumbu_karang.md",
+      "title": "Bahtera Kebahagiaan Karam di Karang Konyol",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.153248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tikar_anyaman.md",
+      "title": "Tikar Penentu Takdir Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.154252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_tiket_konser.md",
+      "title": "Euforia Fana Edisi Cetak",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.154252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_timbangan_badan.md",
+      "title": "Angka Keramat Penentu Nasib Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.155256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tirai_jendela.md",
+      "title": "Pergulatan Gorden Menuju Senja Kala Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.155256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tisu_toilet.md",
+      "title": "Sertifikasi Kebahagiaan Tiga Lapis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.156266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_topi_fedora.md",
+      "title": "Topi Yang Mengira Ia Mengerti Cinta",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.156266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_topi_timah.md",
+      "title": "Program Percontohan Senyum Wajib Nasional",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.157275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tornado.md",
+      "title": "Angin Puyuh Penyedia Kebahagiaan Instan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.158283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_travel_murah.md",
+      "title": "Metode Perolehan Kebahagiaan Skala Ekonomis",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.158283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tupai.md",
+      "title": "Operasi Pencarian Kebahagiaan Abadi Kacang",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.159290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_tutup_botol.md",
+      "title": "Logam Berulir Menuju Surga Pribadi",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.159290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_uang_mainan.md",
+      "title": "Manual Kebahagiaan Membutuhkan Sedikit Uang Palsu",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.160297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_ubin_lantai.md",
+      "title": "Euforia Keramik Domestik Permanen",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.161417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_ukuran_spasi.md",
+      "title": "Bahagia Seukuran Spasi Ketukan Jari",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.161417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "happily_ever_after_ulat_bulu.md",
+      "title": "Manual Navigasi Menuju Kebahagiaan Hakiki",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.162424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_video_VHS.md",
+      "title": "Manual Kebahagiaan Analog yang Terlupakan",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.163432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_visual_novel.md",
+      "title": "Prosedur Tetap Romansa Digital",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.163432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_voucher_belanja.md",
+      "title": "Manual Definitif Mencapai Sesuatu Yang Mirip Bahagia",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.164440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_wahana_rumah_hantu.md",
+      "title": "Jaminan Suka Cita di Tikungan Terakhir",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.164440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_wajan_penggorengan.md",
+      "title": "Riwayat Mujur Wajan Anti Lengket",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.165533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "happily_ever_after_writer_s_block.md",
+      "title": "Akhir Bahagia Yang Sedikit Tertunda",
+      "path": "gemini/benda/500 Happily Ever After/happily_ever_after_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:33:20.166622+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 416,
+  "readingTimeMinutes": 2083,
+  "totalFileCount": 416,
+  "totalReadingTimeMinutes": 2083,
+  "lastUpdated": "2025-05-09T03:40:32.641227+00:00"
+}

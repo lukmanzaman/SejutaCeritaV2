@@ -1,0 +1,2714 @@
+{
+  "name": "078 Kastil Kuno",
+  "path": "gemini/benda/078 Kastil Kuno",
+  "files": [
+    {
+      "name": "kastil_kuno_CSS_di_html.md",
+      "title": "Deklarasi Gaya Kastil Batu Apung",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.290060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_DLC_(Downloadable_Content).md",
+      "title": "Paket Pembaruan Benteng Batu Berlumut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.290060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_Highlighter_warna-warni.md",
+      "title": "Tinta Neon Sang Baron Pemarah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.291286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_TV_hitam_putih.md",
+      "title": "Monokrom Di Menara Batu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.291800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_abakus_sempoa.md",
+      "title": "Kalkulator Keramat Keluarga Kolot",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.291800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_abominable_snowman.md",
+      "title": "Vila Tua Dingin Bukan Kepalang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.291800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_acara_sains_populer_di_tv.md",
+      "title": "Siaran Langsung dari Abad Pertengahan yang Sedikit Lembab",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.292802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_acara_tv_jadul.md",
+      "title": "Pancaroba Sinyal Kastil Drakula",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.292802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_adonan_semen.md",
+      "title": "Balada Batu Bata dan Bencana Basah Kuyup",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.294033+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_agenda_kerja.md",
+      "title": "Jadwal Tetap Di Reruntuhan Berjalan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.294033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_air_kelapa.md",
+      "title": "Keajaiban Hidrasi Kastil Puddlewick",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.295035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_alat_kantor.md",
+      "title": "Operasi Benteng Kertas Kusut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.295649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_alat_medis.md",
+      "title": "Reposisi Sendi Gaya Renaisans",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.295649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_alat_olahraga.md",
+      "title": "Pusat Kebugaran Abad Pertengahan yang Meragukan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.296651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_alat_pel.md",
+      "title": "Kebersihan Abadi Batu Berlumut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.296651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_alat_pembuka_botol.md",
+      "title": "Pusaka Pembuka Sumbat Clutterbottom",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.297498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_alat_pembuka_kaleng.md",
+      "title": "Logam Melengkung di Kastil Tertatih",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.298249+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_alat_peraga.md",
+      "title": "Rahasia Pengaduk Emosi Kastil Clatterstone",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.298249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_alat_rumah_tangga.md",
+      "title": "Ketika Pemanggang Roti Menguasai Menara",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.299267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_aliran_minimalis.md",
+      "title": "Kisah Singgasana Lipat",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.299982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_amuba.md",
+      "title": "Warisan Lembek Para Bangsawan Batu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.299982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_anak_magang.md",
+      "title": "Riwayat Perak Pemuda Malang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.300983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_angka_keberuntungan.md",
+      "title": "Batu Bata Tua Penyebab Pening Kepala",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.300983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_angka_sial.md",
+      "title": "Audit Arsitektural Angka Apes",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.301796+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_animatronik.md",
+      "title": "Kerajaan Kabel Kusut Puri Dengkul",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.301796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_antrian_panjang.md",
+      "title": "Menunggu Giliran di Reruntuhan Megah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.301796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_api_unggun.md",
+      "title": "Riwayat Hangat Tembok Lembab",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.302987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_apokalips_zombie.md",
+      "title": "Serbuan Mayat Ngantuk di Kastil Batu Lumutan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.304215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_aromaterapi.md",
+      "title": "Wangi Misterius Dinding Berlumut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.304215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_asap_tebal.md",
+      "title": "Kastil Yang Batuk Sedikit Terlalu Keras",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.305416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_aspirin.md",
+      "title": "Pil Peninggalan Pangeran Pening",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.305416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_atap_genteng.md",
+      "title": "Kerajaan Kecil Di Bawah Rangka Atap",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.305416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_babi_hutan.md",
+      "title": "Pusaka Borok Menggali Sejarah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.306861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_baca_pidato.md",
+      "title": "Gegap Gempita Sambutan Batu Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.306861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bahasa_buatan.md",
+      "title": "Resep Acar Dalam Sandi Bebatuan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.307863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bahasa_hewan.md",
+      "title": "Mencari Kerajaan Binatang di Reruntuhan Tembok Basah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.307863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bahasa_non-verbal.md",
+      "title": "Gerakan Alis Kastil Grotesque",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.307863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_baking_soda.md",
+      "title": "Insiden Serbuk Penaung Puri",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.309253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_balai_kota.md",
+      "title": "Bangunan Tua Berbisik Gila",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.309253+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_balapan_karung.md",
+      "title": "Lompatan Goni Menembus Lorong Waktu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.309253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_balon_udara_mainan.md",
+      "title": "Balada Kastil Bersin",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.310622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bambu.md",
+      "title": "Kastil Bambu Warisan Nenek Moyang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.310622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bandara.md",
+      "title": "Benteng Grimfang Menyambut Penerbangan Anda",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.311625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bangku_sekolah.md",
+      "title": "Prosedur Penempatan Perabot Pendidikan Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.311625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_bantal_leher.md",
+      "title": "Kepala Dingin Leher Empuk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.311625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_barang_KW_imitasi.md",
+      "title": "Warisan Imitasi Istana Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.312984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_baterai.md",
+      "title": "Kastil Ini Butuh Colokan Baru",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.312984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_batu_karang.md",
+      "title": "Kastil Yang Agak Miring Ke Kiri",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.312984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_batu_permata.md",
+      "title": "Warisan Mengkilap Nyonya Eksentrik",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.314445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_bayam.md",
+      "title": "Misteri Hijau di Menara Batu Lesu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.314445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_belajar_sistem_flashcard.md",
+      "title": "Riwayat Kartu Memori Kastil Pincang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.315445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_benih.md",
+      "title": "Pusaka Grimstone Yang Agak Berakar",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.315445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_berburu.md",
+      "title": "Misteri Hewan Buruan Beraroma Debu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.315445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_beton.md",
+      "title": "Beton Abadi Sang Baron Grotesque",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.316811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bis_kota.md",
+      "title": "Kastil Kuno Dilewati Angkutan Umum",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.316811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_blender_dapur.md",
+      "title": "Pusaka Berputar Di Puri Kusam",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.316811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bola_kristal.md",
+      "title": "Prospek Cerah Pemantauan Cuaca Lokal",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.318288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_bonsai.md",
+      "title": "Pertumbuhan Ganjil di Kastil Rembes",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.318288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bor_tanah.md",
+      "title": "Lubang di Lantai Dansa Sejarah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.318288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_botol_susu_bayi.md",
+      "title": "Kastil Tua dan Dot Karet Aneh Itu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.319531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_branding_produk.md",
+      "title": "Pemasaran Batu Abadi yang Agak Lembab",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.319531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bubur_(konteks__makanan).md",
+      "title": "Benteng Bubur Berhantu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.321423+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_buket_bunga.md",
+      "title": "Riwayat Singkat Perang Bantal di Kastil Piffle",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.321423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_buku_mewarnai.md",
+      "title": "Kastil Tua dan Buku Instruksi Absurd",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.322430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_buku_pelajaran_bahasa_inggris.md",
+      "title": "Bahasa Bangsawan Batu Basalt",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.322430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_buku_tahunan.md",
+      "title": "Kronik Kastil Kuno Kurang Kondusif",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.323433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_buku_teka-teki_silang.md",
+      "title": "Warisan Tersembunyi Balok Silang Tembok Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.323433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_buku_tulis.md",
+      "title": "Manual Kastil Atau Daftar Cucian Bangsawan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.323433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bumper_cars.md",
+      "title": "Kegaduhan Elektrik di Puri Batu Lumutan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.324719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_bunga_bangkai.md",
+      "title": "Aroma Warisan Tak Sedap",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.324719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_bungkus_dari_daun_pisang.md",
+      "title": "Kastil Pisang Raja Yang Terlupakan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.325824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_burung_dodo.md",
+      "title": "Kebijaksanaan Seekor Unggas Awetan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.325824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_cacing_tanah.md",
+      "title": "Warisan Lembek Kastil Bobrok",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.325824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_cahaya_bulan.md",
+      "title": "Misteri Keju Bulan di Kastil Batu Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.327252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_capybara.md",
+      "title": "Insiden Hewan Pengerat Berukuran Janggal",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.327252+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_cat_air.md",
+      "title": "Lukisan Kastil yang Agak Basah dan Cemberut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.328252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_cawan_mangkok.md",
+      "title": "Benda Pusaka Atau Mangkuk Sup Kemarin Sore",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.328252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_celengan.md",
+      "title": "Investasi Terakota yang Meragukan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.329437+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_cengkeh.md",
+      "title": "Monumen Aroma Ribuan Tahun",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.329437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_centaur.md",
+      "title": "Tapal Kuda Di Atas Batu Bata",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.330448+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_cerita_versi_revisionis.md",
+      "title": "Legenda Kastil Groteskavania Ternyata Sedikit Mengecewakan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.330448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_challenge_yg_viral.md",
+      "title": "Benteng Tua Kedatangan Tamu Riuh",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.331450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_cheat_game.md",
+      "title": "Panduan Kastil Edisi Salah Cetak",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.331450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_cosplay.md",
+      "title": "Kegaduhan Kostum di Kastil Kusam",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.332374+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_cryptozoology.md",
+      "title": "Warisan Berbulu Sebelah Kaki",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.332374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Regulasi Roti Basi Blackmire",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.333441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Mantera Mie Instan Kastil Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.333441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_debu.md",
+      "title": "Debu Itu Penting Rupanya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.335385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_deja_vu.md",
+      "title": "Riwayat Singkat Perasaan Pernah Ke Sini Tapi Lupa Kapan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.335385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_di_atas_meja_makan.md",
+      "title": "Etiket Makan Malam Sebelum Zaman Es",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.336396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_diet_keto.md",
+      "title": "Penaklukan Karbohidrat di Benteng Bangsawan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.336396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_dodecahedron.md",
+      "title": "Manual Perawatan Dodecahedron Untuk Pemula",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.349771+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_dramatic_entrance.md",
+      "title": "Pintu Masuk Penuh Gaya Gaya Penuh Duka",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.350773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_dramatic_exit.md",
+      "title": "Pintu Keluar Opsi Terakhir Baronet",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.350773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_dungeon_gelap.md",
+      "title": "Panduan Praktis Menuju Kebosanan Bawah Tanah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.350773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_durian.md",
+      "title": "Misteri Aroma Kastil Bangka Puri",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.352339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Teka Teki Batu Bata Baron Genit",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.352339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_efek_placebo.md",
+      "title": "Debu Ajaib Atau Hanya Pikiran Iseng",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.353340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_emas_sepuhan.md",
+      "title": "Prosedur Operasional Standar Pelapisan Interior",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.353340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_emoji_dan_atau_emoticon.md",
+      "title": "Batu Tua Berkedip Aneh",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.354747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_es_campur.md",
+      "title": "Konspirasi Sirup di Menara Gading",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.354747+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_flash_disk.md",
+      "title": "Warisan Digital Ksatria Pelupa",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.354747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_font_pairing.md",
+      "title": "Huruf Adalah Koentji",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.355896+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_food_court.md",
+      "title": "Kastil Menara Kentang Goreng",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.355896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_foto_orang_penting_di_dinding.md",
+      "title": "Potret Perkara Sepatu Sempit",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.357115+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_fotokopi.md",
+      "title": "Mesin Salin Kertas Kerajaan Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.357115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_game_bajakan.md",
+      "title": "Misteri Perangkat Lunak Warisan Kastil Kusam",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.358118+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_game_open_world.md",
+      "title": "Legenda Stempel Yang Hilang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.358906+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_ganggang.md",
+      "title": "Lumut Mengintai Di Sudut Mata",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.358906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_gantungan_baju.md",
+      "title": "Drama Gantungan di Kastil Retak",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.358906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_garansi.md",
+      "title": "Kastil Retak dan Klausul Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.360040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_gaya_dramatis.md",
+      "title": "Geger di Puri Kertas Amplas",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.360040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_gayung_air.md",
+      "title": "Logam Lekuk Legendaris",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.361246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_genangan.md",
+      "title": "Kelembapan Yang Meragukan Di Grimfang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.361246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_gergaji.md",
+      "title": "Riwayat Karat Warisan Pemotong",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.362247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_grafika_komputer.md",
+      "title": "Render Batu Bata yang Berantakan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.363075+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_gramafon.md",
+      "title": "Melodi Membingungkan Dari Menara Miring",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.363075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_green_energy.md",
+      "title": "Turbin Tua Takhta Leluhur",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.363075+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_gula_pasir.md",
+      "title": "Manisnya Warisan Batu Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.364250+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_gulai_kambing.md",
+      "title": "Misteri Resep Berkuah di Reruntuhan Megah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.365610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_gurita.md",
+      "title": "Kastil Grimloch Dan Masalah Tentakelnya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.366327+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_hadiah_promo.md",
+      "title": "Kastil Mi Instan Menunggu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.366327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_halloween.md",
+      "title": "Misteri Pipa Bocor di Puri Menjerit",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.366327+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_handuk_mandi.md",
+      "title": "Saga Kain Penyerap Lembap di Benteng Runtuh",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.368546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_happily_ever_after.md",
+      "title": "Kastil Seribu Formulir Kebahagiaan Abadi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.368546+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_hiasan_dinding.md",
+      "title": "Misteri Noda Teh di Permadani Bangsawan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.369348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_hidroponik.md",
+      "title": "Selada Warisan Leluhur Tanpa Tanah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.369348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_higienitas.md",
+      "title": "Istana Bersih Sampai Ke Tulang Belulang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.370751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_hitungan_1+1=2.md",
+      "title": "Rumus Kerajaan yang Sulit Dipahami",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.370751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_idle_game.md",
+      "title": "Manajemen Mikro Menara Megah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.371753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_igloo.md",
+      "title": "Istana Es di Pelataran Rumput",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.371753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_ikan_bandeng.md",
+      "title": "Riwayat Duri Dalam Tembok Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.371753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_ikan_kepala.md",
+      "title": "Kastil Ini Agak Mencurigakan Baunya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.373044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_ikan_sidat.md",
+      "title": "Manuskrip Gloomsbury dan Misteri Makhluk Licin",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.373044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_interpretive_dance.md",
+      "title": "Batu Tua Berdansa Aneh",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.374046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jadwal_mendadak.md",
+      "title": "Rentetan Rencana Rebusan Grimfang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.374907+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_jagung.md",
+      "title": "Balada Butir Emas di Bangunan Batu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.374907+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jahe.md",
+      "title": "Riwayat Pedas Bangsawan Grimfang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.375910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_jajanan_pasar.md",
+      "title": "Getuk Penjaga Gerbang Zaman",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.375910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jaket.md",
+      "title": "Kehangatan yang Terlupakan di Dinding Berlumut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.376797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jaket_hujan.md",
+      "title": "Jaket Kuning Penyelamat Marwah Bangsawan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.376797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jam_pasir.md",
+      "title": "Kastil Grimwalde dan Problem Unggasnya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.376797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_jam_saku.md",
+      "title": "Warisan Batu Bata dan Detik yang Terlupakan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.378050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jamu_tradisional.md",
+      "title": "Ramuan Rahasia Menara Miring",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.379142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_jamur.md",
+      "title": "Misteri Miselium Menganga",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.380171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jaring_laba-laba.md",
+      "title": "Kastil Itu Sebenarnya Cukup Lengket",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.381349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jembatan_gantung.md",
+      "title": "Kisah Struktur Reyot dan Arwah Neurotik",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.381349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jepit_rambut.md",
+      "title": "Bangunan Ini Mungkin Penting Entahlah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.382351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jepitan_baju.md",
+      "title": "Perebutan Takhta Jemuran di Puri Usang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.382351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_jimat_keberuntungan.md",
+      "title": "Nasib Mujur Sebuah Kaus Kaki Berbulu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.383354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_jump_scare.md",
+      "title": "Insiden Tak Terduga di Kastil Nyeri Sendi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.384355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kaca_pembesar.md",
+      "title": "Pembesaran Skala Mikro pada Kemegahan yang Agak Lapuk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.384960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kafein.md",
+      "title": "Minuman Bangsawan Pengusir Kantuk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.384960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kain_lap.md",
+      "title": "Balada Lap Lusuh Kastil Puddlestone",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.384960+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kain_sutra.md",
+      "title": "Kegemparan Benang Emas di Puri Udara",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.386108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kaldu.md",
+      "title": "Sup Nenek Moyang yang Bikin Pusing Tujuh Turunan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.386108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kalender_meja.md",
+      "title": "Hari Penentuan Keseimbangan Pot Kaktus",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.387320+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_kalkun.md",
+      "title": "Unggas Purba Perusak Pusaka",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.387320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kamera_film.md",
+      "title": "Rekaman Kabur Dari Kastil Berisik",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.388322+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kamera_pinhole.md",
+      "title": "Lubang Jarum Menuju Kewarasan Yang Goyah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.388730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kamera_polaroid.md",
+      "title": "Potret Goyah Warisan Bergetar",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.388730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kapak_batu.md",
+      "title": "Kastil Keropos dan Kapak Kepalang Tanggung",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.389732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kapur.md",
+      "title": "Kastil Kapur Konstipasi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.389732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_kapur_barus_(camphor).md",
+      "title": "Riwayat Kamper dan Kesuraman Imitasi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.390541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_karaoke.md",
+      "title": "Balada Batu Berdengung",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.390541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_karat_logam.md",
+      "title": "Riwayat Oksidasi di Puri Purbakala",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.391543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_karet_gelang.md",
+      "title": "Elastisitas Bangsawan yang Meragukan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.391543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kari_ayam.md",
+      "title": "Rahasia Kuah Emas Kastil Grimstone",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.391543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_karnaval.md",
+      "title": "Riuh Rendah di Puri Pengusir Roh Rewel",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.392856+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kartu_koleksi.md",
+      "title": "Perburuan Kartu dan Keanehan Struktural Kastil",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.392856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kartu_kredit.md",
+      "title": "Limit Tak Terduga Kastil Grumblesack",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.393858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kartu_remi.md",
+      "title": "Warisan Raja Kartu yang Bingung",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.394277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_karung_goni.md",
+      "title": "Warisan Lusuh Di Sudut Berdebu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.394277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kata-kata_motivasi.md",
+      "title": "Afirmasi Akhir Sang Bangsawan Bobrok",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.395280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_keamanan_siber.md",
+      "title": "Benteng Piksel Pak Tua Guntur",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.395280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kebun_buah.md",
+      "title": "Kegemparan Buah Prem di Puri Puncak Pusing",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.395280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kecap_manis.md",
+      "title": "Benteng Hitam Manis Purbakala",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.396566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kecepatan_download.md",
+      "title": "Gergasi Giga di Parit Puri",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.396566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kedelai.md",
+      "title": "Rahasia Resep Puri Polong",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.397569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kelinci.md",
+      "title": "Seekor Hama Berbulu di Tembok Berlumut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.397569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kembang_api.md",
+      "title": "Riwayat Puing dan Letupan Warna Warni",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.398815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kemenyan.md",
+      "title": "Kastil Seribu Bau Apek",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.398815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kenaikan_gaji.md",
+      "title": "Debu Purba dan Dilema Dompet",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.399817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kenaikan_pangkat.md",
+      "title": "Koridor Menuju Kemuliaan Berdebu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.400295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kepunahan_dinosaurus.md",
+      "title": "Monumen Untuk Kadal Yang Tak Pernah Minta Dibuatkan Rumah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.400295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_keramba_ikan.md",
+      "title": "Ikan Mas di Parit Puri",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.401298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_keran_air.md",
+      "title": "Problematika Plumbing Puri Purbakala",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.401298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kerang_mutiara.md",
+      "title": "Perkara Lembap Di Kastil Grimstone",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.401298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kertas_kado.md",
+      "title": "Misteri Lipatan Sembilan Puluh Derajat",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.402656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kertas_karbon.md",
+      "title": "Mencari Jejak Tinta Ungu di Reruntuhan Megah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.402656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_keyboard_komputer.md",
+      "title": "Kastil Kuno Tombol Kenyal",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.403658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kincir_angin.md",
+      "title": "Kegaduhan Baling-Baling di Tanah Para Baron",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.403658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_kloning_makhluk.md",
+      "title": "Proyek Burung Antik di Benteng Lapuk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.405080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_klub_debat.md",
+      "title": "Pertarungan Argumen Di Batu Tua Lembab",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.406083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kolam_hias.md",
+      "title": "Kegelisahan Akuatik di Greifenklau",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.407097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kolam_renang.md",
+      "title": "Kemegahan Basah Batu Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.407097+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_kolong_tempat_tidur.md",
+      "title": "Kastil Kusam dan Kemelut Kolong Ranjang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.408157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_komik_jepang_(manga).md",
+      "title": "Batu Tua Bertinta Ajaib",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.408157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kompor.md",
+      "title": "Warisan Kompor Sang Baron",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.409162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kota_obat.md",
+      "title": "Terapi Lembab di Menara Rematik",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.410030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kota_pintar_(smart_city).md",
+      "title": "Ketika Wifi Menginvasi Menara Batu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.410030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kotak_kardus.md",
+      "title": "Warisan Kardus Penggoyang Fondasi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.411063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kotak_pensil.md",
+      "title": "Manual Menggambar Runtuhnya Peradaban",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.411063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kristal_salju.md",
+      "title": "Kastil Dingin Dan Kristal Pening",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.413123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kuburan_kapal.md",
+      "title": "Benteng Bahari Yang Sedikit Basah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.413123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kubus_rubik.md",
+      "title": "Tekateki Batu Berpusing",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.414319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kuda_nil.md",
+      "title": "Hewan Air Tawar Di Parit Bersejarah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.414319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kue_mochi.md",
+      "title": "Balada Adonan Bangsawan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.415324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_kunci_inggris.md",
+      "title": "Manual Pemeliharaan Bangunan Tua Sekali",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.416342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_kursi_goyang.md",
+      "title": "Misteri Goyang Kiri Kanan Kastil Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.416342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_label_harga.md",
+      "title": "Tur Bersejarah Harga Miring",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.417351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_labirin.md",
+      "title": "Manual Perawatan Pagar Tanaman yang Benar",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.417859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_lada_hitam.md",
+      "title": "Rempah Keramat di Bukit Goyah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.417859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_lagu_pengantar_tidur.md",
+      "title": "Orkestra Bantal Gelisah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.418861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_lampu_petromax.md",
+      "title": "Riwayat Bercahaya Puri Peninggalan Paman Lampu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.418861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_lampu_tidur.md",
+      "title": "Korelasi Kuantum Ketenangan Kastil",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.419861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_layang-layang.md",
+      "title": "Terpaan Angin dan Ambisi Mikrofiber",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.419861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_layout_dark_mode.md",
+      "title": "Estetika Suram Kastil Grimstone",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.420967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_lemak_nabati.md",
+      "title": "Perkara Margarin di Menara Batu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.420967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_loket.md",
+      "title": "Gerbang Menuju Entah Apa Sebenarnya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.421968+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_lumpur.md",
+      "title": "Kegemparan Lumpur Kastil Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.421968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_mahkota.md",
+      "title": "Legenda Mahkota dan Keresahan Unggas",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.423218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_mahluk_mitologi.md",
+      "title": "Benteng Bau Keju",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.424429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_main_hujan.md",
+      "title": "Manual Mengeringkan Kelembapan Milenial",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.424429+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_majalah_fesyen.md",
+      "title": "Busana Berdebu di Puri Pudar Pamor",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.424429+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_makanan_impor.md",
+      "title": "Lord Reginald dan Insiden Kudapan Internasional",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.425872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_makanan_manis.md",
+      "title": "Manisnya Misteri Menara Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.425872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_makanan_mentah.md",
+      "title": "Cerna Batu atau Pulang Lapar",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.425872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_manisan.md",
+      "title": "Misteri Permen Keras Kastil Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.427288+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_map_folder.md",
+      "title": "Kastil Uzur dan Folder Peta Ajaib (yang Ternyata Tidak)",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.427288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_marmer.md",
+      "title": "Kemegahan Plastik Warisan Leluhur",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.428746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_maskot_hewan.md",
+      "title": "Misteri Kecut Si Kumis Melintang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.429752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_mata_kucing.md",
+      "title": "Misteri Optik Sang Penguasa Berbulu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.429752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_medusa.md",
+      "title": "Riwayat Aneh Properti Pinggir Tebing",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.430756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_meme_lucu.md",
+      "title": "Gargoyle Viral Penghuni Lembah Sunyi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.430756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_mentega.md",
+      "title": "Kastil Licin dan Obsesi Kuningnya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.431857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_mercusuar.md",
+      "title": "Batu Besar Butuh Penerang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.431857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_meriam.md",
+      "title": "Balada Bubuk Mesiu dan Birokrasi Besi Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.432859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_mesin_tik.md",
+      "title": "Mesin Ketik Kerajaan dan Misteri Teh Sore yang Terlambat",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.432859+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_mesin_uap.md",
+      "title": "Istana Tua Berderak Berisik",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.433688+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_meteor_jatuh.md",
+      "title": "Benda Langit Penyebab Repot di Grimstone",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.433688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_metode_modern_pesugihan_instan.md",
+      "title": "Prosedur Kekayaan Kastil Berhantu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.434759+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_mikrotransaksi.md",
+      "title": "Riwayat Rupiah di Reruntuhan Agung",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.434759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_minotaur.md",
+      "title": "Audit di Ujung Tanduk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.435649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_minuman_kaleng.md",
+      "title": "Goncangan Berkarbonasi di Menara Batu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.435649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_mixer_kue.md",
+      "title": "Kastil Kricak dan Kekacauan Adonan Kosmik",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.436651+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_monopoli.md",
+      "title": "Raja Properti di Menara Berhantu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.436651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_neanderthal.md",
+      "title": "Administrasi Batu Asah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.437499+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_night_market.md",
+      "title": "Kegemparan Jajanan Abad Pertengahan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.437499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_nitrogen_cair.md",
+      "title": "Masalah Dingin di Puri Renta",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.437499+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_oksigen.md",
+      "title": "Menara Pengap Berkarat",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.438763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pameran_budaya.md",
+      "title": "Kegemparan Kuratorial di Kediaman Piffle",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.438763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_panci_presto.md",
+      "title": "Uap Panas Warisan Leluhur Piffle",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.439850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pandangan_alternatif.md",
+      "title": "Sebuah Monumen Untuk Kesalahpahaman Kolosal",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.439850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_panel_kontrol.md",
+      "title": "Manual Pengoperasian Kastil Yang Sedikit Rewel",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.440852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_paradoks.md",
+      "title": "Kastil Grimfang Dan Teori Sendok Teh Bengkok",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.441272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_partikel_subatomik.md",
+      "title": "Kastil Kuantum dan Kekacauan Kerajaan Kecil",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.441272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pasar_malam.md",
+      "title": "Kegemparan di Depan Gerbang Kebesaran",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.442275+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_pasar_ternak.md",
+      "title": "Warisan Lembap dan Ambisi Peternakan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.442275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pasir_hisap.md",
+      "title": "Properti Pinggir Jurang Likuiditas",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.442275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_patung_manusia_salju.md",
+      "title": "Misteri Menggigil di Kastil Piffleworth",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.443576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Warisan Dinding Berbayar",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.443576+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_payung.md",
+      "title": "Riwayat Lembab di Menara Teratas",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.444579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_pejabat_penting.md",
+      "title": "Misteri Administratif di Puri Purbakala",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.444579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pelapisan_krom.md",
+      "title": "Monumen Kromik Kastil Kentang Baron",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.444579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_pelet_makanan_ternak.md",
+      "title": "Unggas Unggul Warisan Leluhur Gundah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.446070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_pemotong_kuku.md",
+      "title": "Warisan Logam Lentik Di Puri Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.446070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_penanda_buku.md",
+      "title": "Fortifikasi Runtuh Akibat Kertas Tipis",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.447418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_penghapus_karet.md",
+      "title": "Kastil Koreksi Kekeliruan Kronis",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.447418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_penghapus_papan_tulis.md",
+      "title": "Hikayat Kapur dan Penghapus Bangsawan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.448420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_penimbunan_(hoarding_disorder).md",
+      "title": "Tumpukan yang Menusuk Awan dan Kesabaran",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.448420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_penumbuh_rambut.md",
+      "title": "Kastil Berbulu Dan Kesalahpahaman Botani",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.448420+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_penyeberangan_jalan.md",
+      "title": "Zebra Cross Ksatria Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.449786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pepaya.md",
+      "title": "Buah Eksotis dan Kesalahpahaman Arsitektural",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.449786+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_percetakan.md",
+      "title": "Manual Perawatan Kastil yang Terlalu Banyak Cetakan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.449786+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_pergerakan_saham.md",
+      "title": "Arwah Pialang dari Aula Agung",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.451212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_perhiasan_imitasi.md",
+      "title": "Batu Berkilau di Kastil Lembap",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.451212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_permainan_bekel.md",
+      "title": "Kerikil Kelima Pangeran Kecut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.452214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_permainan_roguelike.md",
+      "title": "Kastil Yang Lupa Cara Berhenti",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.452214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_permainan_tebak_kata.md",
+      "title": "Alfabet Tua di Menara Condong",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.452214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_persediaan.md",
+      "title": "Riwayat Kelabu Logistik Puri Piffle",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.453506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_piala_kemenangan.md",
+      "title": "Trofi Paling Mengganggu Sejagat Raya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.453506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Balada Batu Bata Yang Merajuk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.454508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pintu_keluar.md",
+      "title": "Kastil Ini Punya Standar Keluar Masuk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.454997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pipa_rokok.md",
+      "title": "Warisan Asap dan Batu Lapuk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.454997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_piramid.md",
+      "title": "Keganjilan Geometris di Dataran Tinggi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.455999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_plat_nomer_kendaraan.md",
+      "title": "Administrasi Absurditas Kastil Grimfang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.455999+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_plot_twist.md",
+      "title": "Gargoyle Itu Ternyata Sakit Gigi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.456846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pohon_sakura.md",
+      "title": "Perkara Mekar di Luar Nalar",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.456846+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_pompa_vakum.md",
+      "title": "Warisan Paling Menyedot Perhatian",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.457849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_popcorn.md",
+      "title": "Aroma Aneh di Puri Angker Abad Pertengahan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.457849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_powerbank.md",
+      "title": "Kastil Baterai Lemah di Puncak Bukit Aneh",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.457849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_prasasti.md",
+      "title": "Misteri Prasasti Yang Lebih Baik Dilupakan Saja",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.459162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_printer_dot_matrix.md",
+      "title": "Riwayat Berisik di Puri Mencong",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.460318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_prosotan.md",
+      "title": "Warisan Licin Bangsawan Grimfang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.460318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_proyektor_presentasi.md",
+      "title": "Presentasi Pencerahan Finansial Keluarga Grumblesnatch",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.461367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_pulau_terpencil.md",
+      "title": "Bangunan Megah di Atas Batu Apung",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.462371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_pusat_oleh-oleh_khas.md",
+      "title": "Udara Dijual Batu Bata Dimakan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.462371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_raja_midas.md",
+      "title": "Kemilau Ganjil di Kastil Lapuk",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.463711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_ramalan_bintang.md",
+      "title": "Kastil Bintang Goyang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.463711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_rapat_rutin.md",
+      "title": "Pertemuan Agung Sendok Teh Goyah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.464879+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_rautan_pensil.md",
+      "title": "Kastil Runcing di Ujung Kertas",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.464879+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_rice_cooker.md",
+      "title": "Ritual Penanak Nasi Sang Baron",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.465881+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_roda_keberuntungan.md",
+      "title": "Perputaran Nasib di Grimfang yang Agak Lembab",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.466504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_roller_coaster.md",
+      "title": "Pergelutan Kuno Kecepatan Tinggi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.466504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_rolling_pin_kayu.md",
+      "title": "Warisan Adonan Sang Baron",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.466504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_ruang_guru.md",
+      "title": "Dispensasi Disiplin Gargoyle",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.467715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_ruang_istirahat.md",
+      "title": "Misteri Istirahat Kastil Batu Menggerutu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.468430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_rumah_kaca.md",
+      "title": "Warisan Batu dan Kaca Berembun",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.468430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_rumput.md",
+      "title": "Operasi Penyelamatan Sehelai Daun Hijau",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.469432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_sabuk_pengaman.md",
+      "title": "Menara Dengan Sabuk Keamanan Atau Apalah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.469432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_sabun_cuci_tangan.md",
+      "title": "Misteri Buih Beraroma Lavender di Kastil Grimsbane",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.470325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_saham.md",
+      "title": "Logaritma Lumut dan Laba Licin",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.470325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_salon_kecantikan.md",
+      "title": "Kutukan Rambut Kusam Bangsawan Blekmur",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.470325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_santan_kelapa.md",
+      "title": "Balada Lembek Puri Batu Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.471719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_saripati.md",
+      "title": "Kastil Lembap dan Ekstrak Keterasingan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.471719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_scrabble.md",
+      "title": "Misteri Kata di Puri Pudar",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.471719+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_script_otomatis.md",
+      "title": "Kekacauan Kode Kastil Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.473122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Tahunan Menuju Kekacauan Iklim Pribadi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.473122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_sebatang_bambu.md",
+      "title": "Manual Pemeliharaan Kastil Yang Terlupakan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.473122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_sekolah_hewan_peliharaan.md",
+      "title": "Manual Pendidikan Hewani di Kediaman Berhantu (Secara Birokratis)",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.474521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_seledri.md",
+      "title": "Sayuran Kerajaan dan Kegelisahan Batu Tua",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.474521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_semir_sepatu.md",
+      "title": "Kilau yang Hilang di Gloomsbury",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.475524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_semprotan_serangga.md",
+      "title": "Perang Tak Terlihat di Menara Berlumut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.475524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_serat_optik.md",
+      "title": "Piksel Purba di Benteng Lembap",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.476537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_serbet_meja.md",
+      "title": "Cobalah Lipat Ini Kalau Berani",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.476537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_serbuk_gergaji.md",
+      "title": "Kastil Berdebu Punya Rencana",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.477538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_seruling.md",
+      "title": "Melodi Membingungkan di Menara Miring",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.478005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_servis_online_berbayar.md",
+      "title": "Tagihan Tak Kasatmata Grimfang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.478005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_shower_gel.md",
+      "title": "Balada Busa Wangi dan Batu Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.479007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Sendok Menuju Menara Roti",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.479007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_singgasana.md",
+      "title": "Masalah Kursi Tua Berukir Naga",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.479889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_sisa_makanan.md",
+      "title": "Misteri Remah Roti Penguasa Grimstone",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.479889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_sistem_gacha.md",
+      "title": "Gulungan Takdir di Menara Runtuh",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.480891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_sistem_operasi_komputer.md",
+      "title": "Pembaruan Sistem di Kastil Berlumut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.480891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_sistem_penanggalan.md",
+      "title": "Kalender Keruntuhan Kastil Krumblington",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.480891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_slow_cooking.md",
+      "title": "Balada Panci Lamban Bangsawan Uzur",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.482249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_sol_sepatu.md",
+      "title": "Kastil Grimfang dan Urusan Alas Kaki yang Rumit",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.482249+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_spesimen_yang_diawetkan.md",
+      "title": "Kastil Grimstone Dan Misteri Kaki Seribu Dalam Stoples Selai",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.483252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_spons_cuci_piring.md",
+      "title": "Misteri Sanitasi Kastil Grimfang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.483718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Panduan Wisatawan Lelah Menuju Ketidakpastian Abad Pertengahan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.483718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_stasiun_kereta_api.md",
+      "title": "Manual Operasional Stasiun yang Lupa Dicetak",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.484720+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_stiker_anak-anak.md",
+      "title": "Infiltrasi Partikel Perekat di Puri Purbakala",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.484720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_stop_kontak_listrik.md",
+      "title": "Colokan Zaman Batu Kapur",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.484720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_suara_pengumuman.md",
+      "title": "Kastil Dengan Jadwal Pengumuman Super Spesifik",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.486066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_superfood.md",
+      "title": "Kale Melawan Hantu Atau Sebaliknya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.486066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_surat_jalan_logistik.md",
+      "title": "Formulir Tujuan Akhir Peradaban",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.487068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_sushi_sashimi.md",
+      "title": "ロンボク城と生魚の不協和音",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.487535+00:00",
+      "readingTimeMinutes": 1
+    },
+    {
+      "name": "kastil_kuno_t-rex.md",
+      "title": "Reptil Kerajaan Yang Sedikit Terlalu Antusias",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.487535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_taksi.md",
+      "title": "Argo Menuju Misteri Rasa Jahe",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.488537+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kastil_kuno_tali_jemuran.md",
+      "title": "Menara Batu Dan Misteri Kain Basah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.488537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_tali_rafia.md",
+      "title": "Kastil Berderit dan Ikatan yang Meragukan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.488537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tali_untuk_loncat_tali.md",
+      "title": "Seutas Benang Merah di Tengah Bebatuan Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.489861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_taman_kota.md",
+      "title": "Sengketa Petak Bunga dan Hantu Penunggu Menara",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.489861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_taman_safari.md",
+      "title": "Safari Bangsawan yang Sedikit Menyimpang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.491047+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_tanda_seru.md",
+      "title": "Tanda Seru yang Mengguncang Fondasi Kastil",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.491047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tanduk_rusa.md",
+      "title": "Perihal Rusa dan Regulasi Renta",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.492071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_taplak_meja.md",
+      "title": "Warisan Kain Pel Dengan Ambisi Melebihi Kemampuannya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.492071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_teko_minuman.md",
+      "title": "Insiden Teh Sore dan Turbulensi Higrometer",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.493071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_telenan_(alas_memotong).md",
+      "title": "Opera Sabun Sepotong Kayu Dapur",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.493071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_teleskop.md",
+      "title": "Alat Pengamat Kebenaran Yang Terlalu Jujur",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.494099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_telur_(hasil_unggas_piaraan).md",
+      "title": "Omelet Arsitektural Kastil Grimfang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:11.494099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tepung_tapioka.md",
+      "title": "Geger Kanji di Menara Barat",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.495100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tepung_terigu.md",
+      "title": "Misteri Adonan Bangsawan Kuno",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.495100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_termometer.md",
+      "title": "Ketika Suhu Menjadi Pribadi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.495100+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_termos.md",
+      "title": "Grimstone dan Problema Wadah Panasnya",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.496513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_terowongan.md",
+      "title": "Misteri Lorong Pengap Milik Bangsawan Pening",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.496513+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_terumbu_karang.md",
+      "title": "Kastil Karang Jauh Panggang Dari Laut",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.496513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tikar_anyaman.md",
+      "title": "Kastil Goyah Tikar Kokoh",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.497926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tiket_konser.md",
+      "title": "Batu Dingin Nada Sumbang",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.497926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_timbangan_badan.md",
+      "title": "Skala Kebangsawanan yang Meragukan",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.498929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tirai_jendela.md",
+      "title": "Istana Tirai Seribu Masalah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.498929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tisu_toilet.md",
+      "title": "Elegi Gulungan Terakhir Benteng Angker",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.498929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_topi_timah.md",
+      "title": "Konspirasi Aluminium di Atas Menara Batu",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.500353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_tornado.md",
+      "title": "Puncak Batu Berputar yang Agak Berisik",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.500353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_travel_murah.md",
+      "title": "Penginapan Bangsawan Harga Kaki Lima",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.500353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_uang_mainan.md",
+      "title": "Warisan Kardus Pangeran Reginald",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.501719+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kastil_kuno_ukuran_spasi.md",
+      "title": "Dekret Kesenjangan Kastil Grimelstone",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.501719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_ulat_bulu.md",
+      "title": "Babad Invasi Berbulu di Puri Purbakala",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.501719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kastil_kuno_video_VHS.md",
+      "title": "Panduan Perbaikan Kastil via Kaset Analog",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.502721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_visual_novel.md",
+      "title": "Algoritma Romansa Puri Purbakala",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.502721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_voucher_belanja.md",
+      "title": "Diskon Meruntuhkan Tembok Sejarah",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.504045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_wahana_rumah_hantu.md",
+      "title": "Kastil Yang Lupa Caranya Menakuti",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.504045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_wajan_penggorengan.md",
+      "title": "Balada Wajan Keturunan Baron Goudam",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.504045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_writer_s_block.md",
+      "title": "Batu Bata Beku Inspirasi",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.505422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kastil_kuno_zat_besi.md",
+      "title": "Benteng Besi-Fobia dan Tragedi Klip Kertas",
+      "path": "gemini/benda/078 Kastil Kuno/kastil_kuno_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:11.505422+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 386,
+  "readingTimeMinutes": 2012,
+  "totalFileCount": 386,
+  "totalReadingTimeMinutes": 2012,
+  "lastUpdated": "2025-05-09T03:32:30.321406+00:00"
+}

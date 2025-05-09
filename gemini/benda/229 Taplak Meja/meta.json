@@ -1,0 +1,2826 @@
+{
+  "name": "229 Taplak Meja",
+  "path": "gemini/benda/229 Taplak Meja",
+  "files": [
+    {
+      "name": "taplak_meja_CSS_di_html.md",
+      "title": "Estetika Kain Persegi Panjang Pengatur Dunia",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.341393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_DLC_(Downloadable_Content).md",
+      "title": "Revolusi Tekstil di Warung Kopi Pinggiran",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.341393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_Highlighter_warna-warni.md",
+      "title": "Konspirasi Kecerahan Tekstil Yang Rumit",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.342643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_Mesin_Babbage.md",
+      "title": "Barnaby dan Babbage Berbunga",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.342643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_TV_hitam_putih.md",
+      "title": "Panduan Pemilik Untuk Realitas Monokrom",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.342643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_abakus_sempoa.md",
+      "title": "Departemen Pelipat Kain Dan Geser Manik",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.343907+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_abominable_snowman.md",
+      "title": "Misteri Alas Santap Makhluk Salju",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.343907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_acara_sains_populer_di_tv.md",
+      "title": "Misteri Motif Katun dan Frekuensi Kuantum",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.345139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_acara_tv_jadul.md",
+      "title": "Dunia Berputar Karena Motif Serbet Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.345139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_adonan_semen.md",
+      "title": "Misteri Tekstil Kaku Nan Abuabu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.345139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_air_kelapa.md",
+      "title": "Prahara Linen dan Hidrasi Tropis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.346366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_air_putih.md",
+      "title": "Insiden Hidrasi Taplak Nasional",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.346366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_alat_dapur.md",
+      "title": "Insiden Noda Internasional di Permukaan Berpetak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.347520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_alat_kantor.md",
+      "title": "Insiden Serbet Stapler Magenta",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.347520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_alat_medis.md",
+      "title": "Dilema Alas Makan Steril",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.347520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_alat_olahraga.md",
+      "title": "Misteri Kain Polkadot dan Karet Pembangkang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.348578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_alat_pembuka_botol.md",
+      "title": "Protokol Pembuka Rahasia Lobak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.348578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_alat_pembuka_kaleng.md",
+      "title": "Simfoni Serbet dan Pembuka Sarden",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.349811+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_alat_rumah_tangga.md",
+      "title": "Pemberontakan Motif Bunga di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.349811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_amuba.md",
+      "title": "Misteri Noda Ungu yang Meresahkan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.351042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_anak_magang.md",
+      "title": "Manual Melipat Realita",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.351042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_angin_sepoi-sepoi.md",
+      "title": "Pergulatan Tekstil di Tepi Kehampaan Piknik",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.351042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_angka_keberuntungan.md",
+      "title": "Kronika Serat Optik Keberuntungan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.352349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_angka_sial.md",
+      "title": "Serat Takdir dan Angka Pecahan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.352349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_animatronik.md",
+      "title": "Pola Linen Pelik Penentu Nasib",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.353611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_api_unggun.md",
+      "title": "Prosedur Piknik Panas Dingin",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.353611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_apokalips_zombie.md",
+      "title": "Protokol Pola Merah Pada Akhir Zaman",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.353611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_aromaterapi.md",
+      "title": "Fenomena Pola Berpendar dan Aroma Antah Berantah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.354840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_asap_tebal.md",
+      "title": "Kegemparan Pola Paisley dan Problematika Pengasapan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.354840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_aspirin.md",
+      "title": "Konsultasi Kain Kotak-Kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.356075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_babi_hutan.md",
+      "title": "Misteri Motif Kuno dan Moncong Basah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.356075+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_baca_pidato.md",
+      "title": "Kegemparan Tekstil di Podium Kehormatan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.357342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bahasa_buatan.md",
+      "title": "Linguistika Lipatan Kain",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.357342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bahasa_hewan.md",
+      "title": "Pola Misterius di Meja Makan Pak Herman",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.358610+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_bahasa_non-verbal.md",
+      "title": "Lipatan Membawa Pesan Rahasia",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.358610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_baju_selam.md",
+      "title": "Insiden Tekstil dan Tekanan Hidrostatis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.358610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_balai_kota.md",
+      "title": "Insiden Noda Kopi Dan Konsekuensi Birokratisnya",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.359857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_balon_udara_mainan.md",
+      "title": "Konspirasi Kain dan Angin Plastik",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.359857+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bambu.md",
+      "title": "Ketika Panda Bersepeda Mengancam Stabilitas Kelirumulya",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.361117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bandara.md",
+      "title": "Prosedur Lipatan Kain di Ketinggian Tiga Puluh Ribu Kaki",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.361117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bangku_sekolah.md",
+      "title": "Sindrom Serat Sintetis Sensitif",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.361117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bantal_leher.md",
+      "title": "Konspirasi Kenyamanan Kain Kafan Leher",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.362351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_barang_KW_imitasi.md",
+      "title": "Krisis Tekstil di Kompleks Anggrek Bulan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.362351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_barang_dari_kayu.md",
+      "title": "Geger Serat Kayu dan Selembar Tekstil Keras Kepala",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.363615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_baterai.md",
+      "title": "Misteri Energi Kain Berpola",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.363615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_batu_permata.md",
+      "title": "Misteri Benang Biru dan Batu Biru Lainnya",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.363615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_batu_sungai.md",
+      "title": "Manual Pelipatan Semesta dan Batu Pipih",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.364868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_bayam.md",
+      "title": "Insiden Klorofil di Jalan Akasia",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.364868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_belajar_sistem_flashcard.md",
+      "title": "Misteri Pola Kain Pemantik Genius",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.366108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_benih.md",
+      "title": "Ketika Kain Bertemu Potensi Tertinggi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.366108+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_bilangan_tak_berhingga.md",
+      "title": "Insiden Taplak Meja Nomor Aleph-Nol",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.367111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bis_kota.md",
+      "title": "Pergulatan Serbet di Jalur Tiga Belas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.367111+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_blender_dapur.md",
+      "title": "Misteri Motif Pagi Hari",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.368222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_bola_kristal.md",
+      "title": "Nasib Terlipat di Atas Meja",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.368222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_bor_tanah.md",
+      "title": "Operasi Penggalian Serat Suci",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.369226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_botol_susu_bayi.md",
+      "title": "Ketetapan Hati Bermotif Kotak-Kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.369226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_branding_produk.md",
+      "title": "Revolusi Tekstil di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.370337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_brownies_coklat.md",
+      "title": "Insiden Noda Kakao di Pustaka Kota",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.370337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bubur_(konteks__makanan).md",
+      "title": "Kegemparan Tekstil di Departemen Sereal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.370337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_buket_bunga.md",
+      "title": "Kegaduhan Tekstil Floral",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.371356+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_buku_bergambar.md",
+      "title": "Insiden Noda Kopi dan Konspirasi Polkadot",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.371356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_buku_mewarnai.md",
+      "title": "Pola Kain Kafan Birokrasi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.372362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_buku_pelajaran_bahasa_inggris.md",
+      "title": "Petualangan Gramatikal di Atas Permukaan Berpola",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.372362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_buku_tahunan.md",
+      "title": "Misteri Noda dan Nostalgia yang Terlupakan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.373365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_buku_teka-teki_silang.md",
+      "title": "Pola Terakhir Nyonya Periwinkle",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.373365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_buku_tulis.md",
+      "title": "Manual Lipat Antimateri dan Kutukan Buku Kosong",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.374368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_bumper_cars.md",
+      "title": "Debacle Alas Santap di Medan Tabrak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.374368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bunga_matahari.md",
+      "title": "Insiden Kain Berkelopak Kuning",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.375371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_bungkus_dari_daun_pisang.md",
+      "title": "Misteri Serat Sintetis dan Aroma Nasi Uduk",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.375371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cacing_tanah.md",
+      "title": "Serat Optik Bawah Tanah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.376374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cahaya_bulan.md",
+      "title": "Linen Pemikat Rembulan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.376374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_capybara.md",
+      "title": "Hewan Pengerat Itu Memilih Gingham",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.377379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cara_baru_pengawetan_makanan.md",
+      "title": "Kain Ajaib Penunda Kadaluwarsa",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.377379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_caviar.md",
+      "title": "Regulasi Taplak Santap Malam Diplomatik",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.378383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cawan_mangkok.md",
+      "title": "Kegemparan Tekstil Porselen",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.378383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_celengan.md",
+      "title": "Kegemparan Pastel di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.379386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cengkeh.md",
+      "title": "Insiden Aroma dan Geometri Tekstil Rumah Tangga",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.379386+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_centaur.md",
+      "title": "Insiden Taplak dan Separuh Kuda",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.379386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cerita_versi_revisionis.md",
+      "title": "Agenda Tersembunyi di Balik Noda Kopi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.380390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_challenge_yg_viral.md",
+      "title": "Serat Benang Penentu Nasib Internet",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.380390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cheat_game.md",
+      "title": "Keajaiban Tekstil dan Kekacauan Digital",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.381394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cosplay.md",
+      "title": "Kain Keramat Dan Kegaduhan Serat Sintetis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.381394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_cryptozoology.md",
+      "title": "Misteri Motif Bunga Primrose Ganjil",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.382396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_cumi-cumi.md",
+      "title": "Sebuah Perjamuan Malam yang Agak Licin",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.382396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Fenomena Serbet Informasi Kritis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.383504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Hari Ketika Kotak Merah Bergeser",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.383504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_dasar_palung_mariana.md",
+      "title": "Linen Legendaris Laut Lepas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.384507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_deja_vu.md",
+      "title": "Pola Berulang di Sudut Pandang Kopi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.384507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_dendeng.md",
+      "title": "Kegemparan Serat dan Daging Kering di Prapanca Hilir",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.385512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_di_atas_meja_makan.md",
+      "title": "Kain Pembungkus Ketidakberuntungan Lokal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.385512+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_diet_keto.md",
+      "title": "Simfoni Serat dan Spekulasi Metabolisme",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.386526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_diet_paleo.md",
+      "title": "Serat Primitif Santapan Purba",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.386526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_dispenser.md",
+      "title": "Protokol Pelipit dan Tetesan Terakhir",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.387530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_dodecahedron.md",
+      "title": "Pola Makan Siang Yang Agak Bersudut",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.387530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_dramatic_entrance.md",
+      "title": "Seni Melipat Realitas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.388534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_dramatic_exit.md",
+      "title": "Serat Taplak Penentu Nasib",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.388534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_dungeon_gelap.md",
+      "title": "Ekspedisi Linen Menuju Inti Birokrasi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.389539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_durian.md",
+      "title": "Lipatan Sempurna Buah Berduri",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.389539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Lipatan Takdir di Meja Arsip Kaus Kaki",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.389539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_efek_placebo.md",
+      "title": "Linen Penentu Nasib",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.390544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_ekspresi_wajah.md",
+      "title": "Komplikasi Kain Bermotif Aneh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.390544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_emas_sepuhan.md",
+      "title": "Kilau Semu di Atas Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.391548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_emoji_dan_atau_emoticon.md",
+      "title": "Proklamasi Tekstil dan Piktogram Perasaan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.391548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_es_campur.md",
+      "title": "Konspirasi Serbet dan Dinginnya Kebenaran",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.392551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_flash_disk.md",
+      "title": "Drama Serat Mikro dan Penyimpanan Makro",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.392551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_gado-gado.md",
+      "title": "Tragedi Tekstil dan Sayuran Rebus",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.393559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_game_RPG.md",
+      "title": "Serat Takdir di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.393559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_game_bajakan.md",
+      "title": "Dunia Lipat Empat Penuh Piksel",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.394563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_game_open_world.md",
+      "title": "Ekspedisi Epik di Atas Katun Persegi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.394563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_gantungan_baju.md",
+      "title": "Riwayat Pelik Serat dan Kawat",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.394563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_garansi.md",
+      "title": "Insiden Polkadot Kuantum di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.395568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_gaya_dramatis.md",
+      "title": "Kisah Pilu Sebuah Alas Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.395568+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_gayung_air.md",
+      "title": "Insiden Pelik Sendok Siram dan Pola Pudar",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.396573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_gergaji.md",
+      "title": "Persekutuan Serbuk Kayu dan Benang Kusut",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.396573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_gorong-gorong_kota.md",
+      "title": "Insiden Tekstil Subterranean Tujuh Rangkap",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.397580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_grafika_komputer.md",
+      "title": "Kain Penutup Meja Digital Pembawa Petaka",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.397580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_gramafon.md",
+      "title": "Melodi Serat Benang Yang Hilang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.398837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_gula_pasir.md",
+      "title": "Tragedi Kristal di Atas Kanvas Katun",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.399837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_gurita.md",
+      "title": "Kain Kotak dan Misteri Delapan Lengan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.399837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_hadiah_promo.md",
+      "title": "Kegemparan Serat Sintetis Promosi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.400837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_halloween.md",
+      "title": "Alas Meja Malam Para Hantu Jadi Jadian",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.400837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_handuk_mandi.md",
+      "title": "Perang Dingin Tekstil di Apartemen Nomor Tujuh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.402017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_happily_ever_after.md",
+      "title": "Manifesto Kebahagiaan Berpola Kotak-kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.402017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_hiasan_dinding.md",
+      "title": "Perang Dingin Motif Floral",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.403017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_hidroponik.md",
+      "title": "Perang Dingin di Atas Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.403017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_hitungan_1+1=2.md",
+      "title": "Fenomena Tekstil Aritmatika",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.404167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_hompimpa.md",
+      "title": "Warisan Lipatan Kain Meja Tua",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.404167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_idle_game.md",
+      "title": "Manual Operasional Serat Liar",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.405167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_igloo.md",
+      "title": "Etiket Es Di Kutub Utara",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.405167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_ikan_bandeng.md",
+      "title": "Kode Darurat Kain Persegi Empat",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.406247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_ikan_kepala.md",
+      "title": "Misteri Noda Tak Teridentifikasi di Linen Putih",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.406247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_ikan_sidat.md",
+      "title": "Misteri Serbet Berlendir",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.407247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_ilalang_(alang-alang).md",
+      "title": "Serat Kosmik di Atas Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.408407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_info_genetik_DNA.md",
+      "title": "Taplak Meja Yang Tahu Rahasiamu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.408407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_interpretive_dance.md",
+      "title": "Pola Takdir di Atas Linen",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.409442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kisah Serat dan Daftar Barang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.410444+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taplak_meja_irigasi.md",
+      "title": "Ketika Meja Mengering Secara Hidrologis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.410444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jadwal_mendadak.md",
+      "title": "Konspirasi Katun di Ruang Rapat",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.411589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jagung.md",
+      "title": "Serat Ganjil Biji Ajaib",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.411589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jahe.md",
+      "title": "Kasus Taplak Beraroma Tajam",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.412590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jajanan_pasar.md",
+      "title": "Insiden Kudapan Berpola Kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.412590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jaket.md",
+      "title": "Insiden Serbet Motif Bunga dan Pakaian Luar yang Hilang Akal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.413793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jaket_hujan.md",
+      "title": "Lipatan Krusial di Tengah Gerimis Palsu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.413793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jam_pasir.md",
+      "title": "Pertikaian Serat dan Pasir di Sektor Tujuh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.414867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_jam_saku.md",
+      "title": "Pola Geometris Kopi dan Kronometer Tak Sinkron",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.414867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jamu_tradisional.md",
+      "title": "Konspirasi Kunyit Asam di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.415980+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_jamur.md",
+      "title": "Misteri Noda Teh Lembayung",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.415980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jamur_truffle.md",
+      "title": "Misteri Serbet Berbintik Ajaib",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.417007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jaringan_server.md",
+      "title": "Serat Optik Di Meja Makan Nenek",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.418017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jebakan_perangkap.md",
+      "title": "Linen Pembawa Petaka Ruang Istirahat",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.418017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_jepit_rambut.md",
+      "title": "Insiden Polkadot yang Meresahkan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.419024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jepitan_baju.md",
+      "title": "Kegemparan Tekstil dan Tirani Penjepit",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.420027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_jimat_keberuntungan.md",
+      "title": "Manual Pengoperasian Keberuntungan Meja Empat Kaki",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.420027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_jump_scare.md",
+      "title": "Insiden Kain Penutup Meja dan Keterkejutan yang Terstruktur",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.421031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kaca_pembesar.md",
+      "title": "Misteri Serat Kain Berpola Aneh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.421031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kafein.md",
+      "title": "Konspirasi Kain Kotak dan Secangkir Kegelisahan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.422034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kain_lap.md",
+      "title": "Kasus Noda Tak Terpecahkan di Jalan Akasia",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.422034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kaktus.md",
+      "title": "Perihal Tekstil Berduri dan Ketertiban Universal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.423039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kaldu.md",
+      "title": "Algoritma Benang dan Aroma Bawang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.423039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kalender_meja.md",
+      "title": "Hari Kehancuran Permukaan Horizontal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.424045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kalkun.md",
+      "title": "Misteri Linen dan Unggas Berbulu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.424045+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_kamera_film.md",
+      "title": "Riwayat Singkat Selembar Kain Penutup Meja",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.425049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_kamera_pinhole.md",
+      "title": "Misteri Optik Warisan Tante Agata",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.425049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_kamera_polaroid.md",
+      "title": "Standar Baru Dekorasi Meja Makan Nasional",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.426052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kapak_batu.md",
+      "title": "Elegi Serat dan Batu di Kediaman Piffle",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.427056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_kapsul_obat.md",
+      "title": "Prosedur Operasional Standar Pusing",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.427056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_kapur_barus_(camphor).md",
+      "title": "Supremasi Kapur Barus Di Atas Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.428199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_karaoke.md",
+      "title": "Nada Sumbang Serbet Kencana",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.428199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_karat_logam.md",
+      "title": "Misteri Serat dan Feroksida",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.429267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_karet_gelang.md",
+      "title": "Riak Kain dan Kekenyalan Kosmos",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.429267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kari_ayam.md",
+      "title": "Nasib Di Ujung Serbet Makan Siang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.430452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_karnaval.md",
+      "title": "Kain Pelindung Keajaiban Duniawi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.431451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kartu_kredit.md",
+      "title": "Insiden Finansial Serbet Makan Malam",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.431451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kartu_remi.md",
+      "title": "Pusaka Berpola Kotak-Kotak Yang Agak Merepotkan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.432452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_karung_goni.md",
+      "title": "Misteri Serat dan Pola Persegi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.432452+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_kastil_kuno.md",
+      "title": "Kain Pembersih Riwayat Kastil Grimfang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.433451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kayu_bakar.md",
+      "title": "Kanvas Katun dan Bara Yang Berbicara",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.433451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kebun_buah.md",
+      "title": "Fenomena Tekstil di Antara Pepohonan Berbuah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.434533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kecap_manis.md",
+      "title": "Kegemparan Cokelat Tua di Atas Permukaan Datar",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.434533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kecepatan_download.md",
+      "title": "Perang Bandwidth Melawan Katun Sintetis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.435536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kedelai.md",
+      "title": "Misteri Pola Makan Siang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.436536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_kembang_api.md",
+      "title": "Serbet Pesta Piroteknik Warisan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.436536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_kemenyan.md",
+      "title": "Misteri Serat Sintetis dan Asap Supranatural",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.437537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_kenaikan_gaji.md",
+      "title": "Misteri Pola Serbet Gaji Tertunda",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.437537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_kenaikan_pangkat.md",
+      "title": "Misteri Motif Serbet Makan Siang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.438538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_keramba_ikan.md",
+      "title": "Misteri Geometris Fauna Akuatik di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.438538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_keramik_antik.md",
+      "title": "Perebutan Estetika Porselen Sengit",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.439537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_keran_air.md",
+      "title": "Misteri Motif Paisley dan Simfoni Tetesan Kran",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.439537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kerang_mutiara.md",
+      "title": "Perlombaan Taplak Tercanggih Sejagat Serbet",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.439537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kerja_part_time.md",
+      "title": "Lipatan Kuantum Penghasil Rezeki",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.440983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kertas_kado.md",
+      "title": "Regulasi Rumit Pesta Hewan Pengerat",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.440983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kertas_karbon.md",
+      "title": "Insiden Biru Tua di Meja Mahoni",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.441982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_keyboard_komputer.md",
+      "title": "Dilema Serat Sintetis Sang Pemrogram Puitis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.441982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_kloning_makhluk.md",
+      "title": "Misteri Motif Fauna Tekstil",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.442982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_klub_debat.md",
+      "title": "Perdebatan Pola Kotak-kotak Abadi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.442982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kolam_hias.md",
+      "title": "Konspirasi Linen dan Intrik Akuatik",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.443982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kolam_renang.md",
+      "title": "Misteri Kain Penyerap dan Perairan Aneh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.445014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kolong_tempat_tidur.md",
+      "title": "Misteri Serat Benang dan Domain Debu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.445014+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_komik_jepang_(manga).md",
+      "title": "Serat Kain dan Garis Tinta yang Membingungkan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.447015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kompor.md",
+      "title": "Prosedur Pemeliharaan Perapian Dapur Minimalis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.447015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_koper.md",
+      "title": "Balada Kain Persegi dan Peti Beroda",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.448015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_kota_pintar_(smart_city).md",
+      "title": "Insiden Serat Optik di Meja Makan Nomor Tujuh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.448015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kotak_kardus.md",
+      "title": "Perang Serbet dan Kardus di Lorong Tiga",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.449016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_kuburan_kapal.md",
+      "title": "Nasib Ironis Sebuah Penutup Meja",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.449016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kubus_rubik.md",
+      "title": "Misteri Pola Persegi dan Teka Teki Kotak Warna",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.450015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kue_macaron.md",
+      "title": "Operasi Pastel di Persimpangan Kain",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.450015+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_kue_mochi.md",
+      "title": "Insiden Lengket Penentu Takdir Kota Kecil",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.451016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kunci_inggris.md",
+      "title": "Insiden Alat Berat di Atas Kain Persegi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.452016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kupu-kupu.md",
+      "title": "Revolusi Beludru Bersayap",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.452016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_kursi_goyang.md",
+      "title": "Inspeksi Goyah di Rumah Puspita",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.452016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_labirin.md",
+      "title": "Teka Teki Linen di Labirin Kertas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.453245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_lada_hitam.md",
+      "title": "Insiden Serbuk Hitam dan Linen Bermotif Kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.454244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_lagu_anak-anak.md",
+      "title": "Konspirasi Kain Kotak dan Nada Dinding",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.454244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_lagu_jadul.md",
+      "title": "Elegi Serat Katun dan Nada Sumbang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.455245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_lagu_pengantar_tidur.md",
+      "title": "Mengurai Benang Kusut Alas Santap Malam",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.455245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_lampion.md",
+      "title": "Misteri Kain Kotak dan Bola Kertas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.456245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_lampu_petromax.md",
+      "title": "Tekstil Penyala Kegelapan Malam",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.456245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_lampu_tidur.md",
+      "title": "Konspirasi Kain dan Kilatan Cahaya Kamar Tidur",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.457245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_latihan_kebugaran.md",
+      "title": "Kain Persegi Pembakar Lemak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.457245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_layang-layang.md",
+      "title": "Misteri Motif Kotak dan Angin Tenggara",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.458245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_layout_dark_mode.md",
+      "title": "Meja Makan Pun Butuh Istirahat Mata",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.458245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_lemak_nabati.md",
+      "title": "Konspirasi Kain Lap Bermotif Matahari",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.459246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_loket.md",
+      "title": "Debat Serbet dan Birokrasi Antrean",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.459246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_lumpur.md",
+      "title": "Kronik Noda Kecil yang Hampir Meruntuhkan Kewarasan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.460411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_mahkota.md",
+      "title": "Krisis Kain Kepala Negara",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.460411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_mahluk_mitologi.md",
+      "title": "Insiden Tekstil Antik dan Birokrasi Bersayap",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.461416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_main_hujan.md",
+      "title": "Misteri Lembayung di Atas Kain Basah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.461416+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_makanan_beku.md",
+      "title": "Motif Polkadot Mengguncang Freezer",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.463415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_makanan_impor.md",
+      "title": "Konspirasi Katun Kembang Sepatu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.463415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_makanan_manis.md",
+      "title": "Polemik Persegi dan Puding Penenang Jiwa",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.464415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_makanan_mentah.md",
+      "title": "Debat Serat dan Akar yang Belum Tentu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.464415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_map_folder.md",
+      "title": "Misteri Puding Karamel Nenek Wibowo",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.464415+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_marmer.md",
+      "title": "Marmer Itu Tak Suka Pola KotakKotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.465657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_maskot_hewan.md",
+      "title": "Insiden Polkadot dan Fauna Berkostum",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.465657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_mata_kucing.md",
+      "title": "Regulasi Reflektif Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.466660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_medali.md",
+      "title": "Medali Kebesaran Taplak Warisan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.466660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_medusa.md",
+      "title": "Estetika Batu Dan Serat Kain",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.467659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_meja_bundar_ksatria.md",
+      "title": "Taplak Penyebab Kegaduhan Kronis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.467659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_menanam_padi.md",
+      "title": "Hamparan Serat Kosmik Penentu Nasib Gabah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.468660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_mengukus_(steaming).md",
+      "title": "Misteri Noda dan Uap Emosional",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.469661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_mercusuar.md",
+      "title": "Menara Tekstil Pemancar Acar",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.469661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_meriam.md",
+      "title": "Kegemparan Tekstil Balistik Pinggiran Kota",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.470661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_mesin_jet.md",
+      "title": "Misteri Kain Penutup Meja Berfrekuensi Tinggi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.470661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_mesin_tik.md",
+      "title": "Kain Keramat dan Ketukan Logam",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.471660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_mesin_uap.md",
+      "title": "Insiden Benang Kusut dan Piston Ngambek",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.472661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_meteor_jatuh.md",
+      "title": "Drama Kotak Biru Di Bawah Langit Runtuh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.472661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_metode_modern_pesugihan_instan.md",
+      "title": "Keajaiban Serat Sintetis di Era Digital",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.473661+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_mikrotransaksi.md",
+      "title": "Riwayat Finansial Sehelai Kain Persegi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.473661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_minotaur.md",
+      "title": "Debat Sengit Seputar Serat Katun",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.474661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_minuman_kaleng.md",
+      "title": "Misteri Kotak Kotak dan Gelembung Berbahaya",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.474661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_minyak_goreng.md",
+      "title": "Noda Abadi Di Atas Serat Kapas Suci",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.474661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_mixer_kue.md",
+      "title": "Perang Dingin Motif Kembang dan Logam Pengaduk",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.476108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_monopoli.md",
+      "title": "Meja Berpeta Perebutan Harta",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.477113+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taplak_meja_monumen.md",
+      "title": "Monumen Kegigihan Tekstil Lokal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.477113+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_museum.md",
+      "title": "Kisruh Serat Katun di Aula Kenangan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.478113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Manual Pemeliharaan Hewan Peliharaan Eksotis dan Etiket Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.479114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_nail_art.md",
+      "title": "Kehebohan Serat Sintetis Berkilau",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.479114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_neanderthal.md",
+      "title": "Pola Purba Penghias Meja",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.479114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_night_market.md",
+      "title": "Perburuan Kain Keramat di Pasar Gelap",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.480113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_nitrogen_cair.md",
+      "title": "Insiden Dingin di Atas Serat Optik Nenek",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.481114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_nonton_maraton_(binge_watching).md",
+      "title": "Perang Dingin Melawan Serat Sintetis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.481114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_oksigen.md",
+      "title": "Kain Penyelamat Atmosfer Pribadi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.482115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_oli_mesin.md",
+      "title": "Misteri Pelumas di Atas Serat Kapas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.483114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_oven_(utk_makanan).md",
+      "title": "Taplak Meja Pembawa Bencana Atau Sekadar Ketidakberuntungan Kronis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.483114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pabrik.md",
+      "title": "Keajaiban Tekstil yang Hampir Terabaikan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.483114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_pameran_budaya.md",
+      "title": "Ketika Linen Mencuri Perhatian",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.484114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_panci_presto.md",
+      "title": "Sesuatu Tentang Tekanan dan Tekstil",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.485114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_pandangan_alternatif.md",
+      "title": "Rahasia Besar Di Atas Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.485114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_panel_kontrol.md",
+      "title": "Meja Makan Mengatur Takdir",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.485114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_papan_tulis.md",
+      "title": "Hari Penentuan Corak dan Debu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.486351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_paradoks.md",
+      "title": "Teka Teki Kain Penutup Realitas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.486351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pasar_malam.md",
+      "title": "Misteri Kain Persegi Empat Berpola Aneh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.487350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pasar_ternak.md",
+      "title": "Riwayat Aneh Selembar Kain dan Pasar Penuh Moo",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.487350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pasir_hisap.md",
+      "title": "Insiden Serat di Cekungan Sedimen Spontan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.488350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kain Penentu Nasib di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.489351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_payung.md",
+      "title": "Insiden Serbet Berpola Awan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.489351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pejabat_penting.md",
+      "title": "Tekstil Strategis Keamanan Nasional",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.490352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pembajakan_(konteks_pertanian).md",
+      "title": "Riwayat Kusut Benang dan Cangkul",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.490352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pemotong_kuku.md",
+      "title": "Perkara Apendiks Jari di Atas Serat Tenun",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.491350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_penanda_buku.md",
+      "title": "Kisah Serat dan Kertas yang Terlupakan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.491350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_penghapus_karet.md",
+      "title": "Krisis Taplak dan Misteri Penghapus Merah Jambu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.492643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_penghapus_papan_tulis.md",
+      "title": "Insiden Linen dan Penghapus di Birokrasi Tingkat Rendah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.492643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_penimbunan_(hoarding_disorder).md",
+      "title": "Kisah Serbet Pembungkus Alam Semesta (Versi Miniatur)",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.493834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_penjilidan.md",
+      "title": "Kain Penentu Nasib Kertas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.494863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_penumbuh_rambut.md",
+      "title": "Meja Rapat Berbulu dan Masalah Lain yang Lebih Penting",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.494863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_penyeberangan_jalan.md",
+      "title": "Zebra Melintasi Linen",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.496147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pepaya.md",
+      "title": "Ornamen Meja Makan Membelah Opini",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.496147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_pergerakan_saham.md",
+      "title": "Pola Batik Penentu Indeks Harga Gabungan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.497192+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_perhiasan_imitasi.md",
+      "title": "Misteri Permadani Pinggiran Meja",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.497192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_permainan_tebak_kata.md",
+      "title": "Drama Empat Sisi Kain Bermotif",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.498230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_piala_kemenangan.md",
+      "title": "Lipatan Takdir di Puddleton",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.499248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Perihal Kelangkaan Magenta dan Konsekuensi Pencernaannya",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.499248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pintu_keluar.md",
+      "title": "Pedoman Serat dan Strategi Evakuasi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.500265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_pipa_rokok.md",
+      "title": "Misteri Motif Bunga Matahari Miring",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.500265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_piramid.md",
+      "title": "Misteri Tekstil Firaun Yang Agak Gatal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.501299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_plat_nomer_kendaraan.md",
+      "title": "Fenomena Kain Kotak dan Logam Berangka",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.502345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_plot_twist.md",
+      "title": "Misteri Motif Polkadot Pembawa Petaka",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.502345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pojok_terpencil_kota.md",
+      "title": "Regulasi Serat di Ujung Peradaban",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.503377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pompa_vakum.md",
+      "title": "Hari Ketika Meja Makan Memutuskan Cukup",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.503377+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_popcorn.md",
+      "title": "Dunia Berputar di Atas Kain Motif",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.504665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_prasasti.md",
+      "title": "Misteri Lipatan Serbet dan Batu Berbisik",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.504665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_printer_dot_matrix.md",
+      "title": "Benda Berisik Itu Mencetak Motif Batik",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.505737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_proposal_bisnis.md",
+      "title": "Perjuangan Serat Sintetis Melawan Kertas HVS",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.505737+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_proyektor_presentasi.md",
+      "title": "Meja Berbicara Tanpa Suara",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.506797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_pulau_terpencil.md",
+      "title": "Protokol Lipatan Empat Puluh Derajat",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.506797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_pusat_oleh-oleh_khas.md",
+      "title": "Keajaiban Lapisan Kain di Sentra Cinderamata Aneh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.508052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_raja_midas.md",
+      "title": "Keajaiban Logam Kuning Di Atas Kain Kembang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.508992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_rak_buku.md",
+      "title": "Lipatan Takdir di Atas Kayu Lapis",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.508992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_ramalan_bintang.md",
+      "title": "Permukaan Datar Pembawa Petaka Finansial",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.509995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_rapat_rutin.md",
+      "title": "Agenda Tersembunyi di Balik Serat Kapas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.509995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_rautan_pensil.md",
+      "title": "Insiden Serutan dan Serat Kain",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.511124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Proyek Ambisius Paman Gober di Meja Prasmanan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.511124+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_rice_cooker.md",
+      "title": "Urusan Serat Tekstil dan Mesin Penanak Canggih",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.512196+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_roda_keberuntungan.md",
+      "title": "Linen Keramat Mengguncang Peruntungan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.512196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_roller_coaster.md",
+      "title": "Alas Makan Pemacu Adrenalin",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.513530+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_ruang_guru.md",
+      "title": "Pertempuran Motif Kembang Sepatu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.513530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_ruang_istirahat.md",
+      "title": "Misteri Serat Nanas Menari Flamingo",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.514634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_rumput.md",
+      "title": "Simfoni Tekstil di Padang Hijau",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.514634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_sabuk_pengaman.md",
+      "title": "Prosedur Standar Pengamanan Hidangan Siang",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.515742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_sabun_cuci_tangan.md",
+      "title": "Insiden Higienis di Jalan Kembang Sepatu",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.515742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_saham.md",
+      "title": "Misteri Pola Pualam Pasar Modal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.516742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_salon_kecantikan.md",
+      "title": "Harmoni Serat dan Folikel yang Hampir Mustahil",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.517743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_saluran_got.md",
+      "title": "Hidrodinamika Tekstil Urban",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.517743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_santan_kelapa.md",
+      "title": "Hari Kehancuran Serat Kain dan Santan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.518743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_saos_tomat.md",
+      "title": "Insiden Serbet Merah Marun",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.518743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_saripati.md",
+      "title": "Insiden Saripati di Atas Polkadot Merah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.519743+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_scrabble.md",
+      "title": "Konflik Serat dan Skor Tertinggi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.519743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_script_otomatis.md",
+      "title": "Krisis Katun Kode Kusut",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.520743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_seafood.md",
+      "title": "Konspirasi Serbet dan Sengatan Krustasea",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.520743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Serat Optik Sarapan dan Tiket Musiman",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.522077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_sebatang_bambu.md",
+      "title": "Insiden Tekstil dan Tunas Takdir",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.522077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_sekolah_hewan_peliharaan.md",
+      "title": "Riwayat Ganjil Tekstil dan Hewan Rumahan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.523079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_seledri.md",
+      "title": "Konspirasi Sayuran Hijau di Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.523079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_semir_sepatu.md",
+      "title": "Tentang Noda Kopi Semir Sepatu dan Kedamaian yang Meresahkan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.524080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_semprotan_serangga.md",
+      "title": "Insiden Linen dan Aerosol",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.526080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Manifesto Metalik Bambang Purnomo",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.526080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_serbuk_gergaji.md",
+      "title": "Insiden Serat dan Serpihan di Warung Kopi Pak Joko",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.527080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_servis_online_berbayar.md",
+      "title": "Elegi Polkadot Untuk Dompet Kering",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.527080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_shower_gel.md",
+      "title": "Kepanikan di Atas Permukaan Poliester",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.528081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_singgasana.md",
+      "title": "Misteri Pola Ungu di Kursi Raja",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.528081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_sisa_makanan.md",
+      "title": "Noda Abadi di Permukaan Peradaban",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.529512+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "taplak_meja_sistem_gacha.md",
+      "title": "Perihal Serat dan Peluang Acak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.529512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_sistem_operasi_komputer.md",
+      "title": "Nasib Dunia Bergantung pada Pola Kotak-kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.530516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_sistem_penanggalan.md",
+      "title": "Hari yang Terhapus dari Serat Kain",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.530516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_skuter.md",
+      "title": "Tekstil Turbo Penggerak Roda Dua",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.531517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_slow_cooking.md",
+      "title": "Misteri Motif Kembang Api di Atas Kompor Lambat",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.531517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_sol_sepatu.md",
+      "title": "Insiden Alas Kaki Di Atas Alas Meja",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.532516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_sop_ayam.md",
+      "title": "Meja Makan Menuntut Kejelasan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.532516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_spesimen_yang_diawetkan.md",
+      "title": "Kegemparan Noda Nomor Tujuh",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.533517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_spons_cuci_piring.md",
+      "title": "Alas Noda Membawa Petaka",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.533517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_stasiun_kereta_api.md",
+      "title": "Kode Etik Kain di Peron Tiga Setengah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.534517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_stempel.md",
+      "title": "Saga Serat Benang dan Tinta Resmi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.535517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_stiker_di_medsos.md",
+      "title": "Kain Ajaib Warisan Nenek Atau Ulah Bocah Tengil",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.535517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_stop_kontak_listrik.md",
+      "title": "Perang Dingin di Atas Permukaan Formika",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.536518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_suara_pengumuman.md",
+      "title": "Kegemparan Motif KotakKotak Merah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.536518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_superfood.md",
+      "title": "Taplak Ajaib Memakan Biji Chia",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.537517+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_surat_jalan_logistik.md",
+      "title": "Manifesto Tekstil Antar Departemen",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.537517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_sushi_sashimi.md",
+      "title": "Pergulatan Serat dan Salmon",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.538518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_t-rex.md",
+      "title": "Masalah Tekstil Prasejarah di Perumahan Griya Asri",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.539518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_taksi.md",
+      "title": "Insiden Taplak Meja Taksi Nomor Tujuh Belas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.540519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tali_jemuran.md",
+      "title": "Drama Ketinggian Rendah Di Atas Pagar Pembatas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.540519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tali_rafia.md",
+      "title": "Dekrit Desain dan Derita Rafia Pelangi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.541520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tali_tambang.md",
+      "title": "Operasi Penyelarasan Kain Kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.541520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tali_untuk_loncat_tali.md",
+      "title": "Perihal Krisis Linen Dan Lompatan Birokrasi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.542518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_taman_bermain.md",
+      "title": "Piknik Permanen Penuh Peraturan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.542518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_taman_safari.md",
+      "title": "Riwayat Ganjil Sehelai Kain di Tengah Fauna",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.543518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_tanda_seru.md",
+      "title": "Ordo Universal Penutup Permukaan Horizontal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.543518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_tanda_tanya.md",
+      "title": "Dilema Kain Bermotif Kebingungan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.544803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tanduk_rusa.md",
+      "title": "Balada Serat Linen dan Tanduk Takdir",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.545804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Nasional Motif Kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.545804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_teknik_sampling.md",
+      "title": "Kronik Kain Perca Pencemar Probabilitas",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.546803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_teko_minuman.md",
+      "title": "Kekacauan Tekstil dan Hidrasi Kantor",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.546803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_telepon_umum_jadul.md",
+      "title": "Insiden Serat Benang dan Logam Dingin",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.547804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_teleskop.md",
+      "title": "Observatorium Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.547804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tenaga_surya.md",
+      "title": "Kegemilangan Fotovoltaik di Atas Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.548803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tepung_tapioka.md",
+      "title": "Misteri Lengket di Atas Linen Berenda",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.548803+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taplak_meja_tepung_terigu.md",
+      "title": "Perang Dingin di Atas Permukaan Berpola",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.549805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_termometer.md",
+      "title": "Insiden Suhu Pola Kotak-Kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.549805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_termos.md",
+      "title": "Kegemparan Serbet Bermotif Angsa dan Wadah Air Panas yang Keras Kepala",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.550804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_terowongan.md",
+      "title": "Misteri Lipatan Kain di Ruang Bawah Tanah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.551806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_tikar_anyaman.md",
+      "title": "Anomali Anyaman dan Bunga Matahari yang Meresahkan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.551806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_tiket_konser.md",
+      "title": "Kekacauan Bermotif Kotak-Kotak",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.552805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_timbangan_badan.md",
+      "title": "Regulasi Alas Meja dan Angka Timbangan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.552805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_tisu_toilet.md",
+      "title": "Insiden Serat Bambu Kuantum di Bilik Sebelah",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.553805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_topi_fedora.md",
+      "title": "Serat Katun Penentu Nasib Dunia Persilatan Topi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.554806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_topi_timah.md",
+      "title": "Konspirasi Linen dan Logam Mulia",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.554806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tornado.md",
+      "title": "Kegemparan Serbet dan Angin Puyuh Lokal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.555807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_travel_murah.md",
+      "title": "Perjalanan Termurah Sedunia Ternyata Cuma Sampai Situ",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.555807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_tupai.md",
+      "title": "Perang Urat Saraf di Atas Meja Makan",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.556807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_tutup_botol.md",
+      "title": "Linen dan Logam Kecil Pembawa Malapetaka",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.556807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_uang_mainan.md",
+      "title": "Kegemparan Tekstil Finansial",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.557921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_ubin_lantai.md",
+      "title": "Kronik Lantai Retak dan Benang Tersesat",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.557921+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_ukuran_spasi.md",
+      "title": "Regulasi Taplak Mengubah Takdir Kedai Kopi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.558921+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_ulat_bulu.md",
+      "title": "Insiden Tekstil Berbulu di Ruang Argumentasi Utama",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.558921+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taplak_meja_video_VHS.md",
+      "title": "Kode Rahasia di Bawah Noda Kopi",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.559922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_visual_novel.md",
+      "title": "Serat Cinta di Layar Kaca",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.559922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_voucher_belanja.md",
+      "title": "Pergulatan Serat dan Diskon Nominal",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.560924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_wahana_rumah_hantu.md",
+      "title": "Insiden Tekstil di Tepi Kengerian Artifisial",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.560924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_wajan_penggorengan.md",
+      "title": "Misteri Besi Cor dan Serat Katun",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.561922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taplak_meja_waterpark.md",
+      "title": "Misteri Pola Ceri di Riak Tirta Amerta",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.562922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_writer_s_block.md",
+      "title": "Meja Berpola Penyumbat Ide",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.562922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taplak_meja_zat_besi.md",
+      "title": "Misteri Magnetik Alas Makan Malam",
+      "path": "gemini/benda/229 Taplak Meja/taplak_meja_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.563923+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 402,
+  "readingTimeMinutes": 2036,
+  "totalFileCount": 402,
+  "totalReadingTimeMinutes": 2036,
+  "lastUpdated": "2025-05-09T03:35:28.891677+00:00"
+}

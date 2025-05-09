@@ -1,0 +1,2889 @@
+{
+  "name": "487 Rekayasa DNA",
+  "path": "gemini/benda/487 Rekayasa DNA",
+  "files": [
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_DLC_(Downloadable_Content).md",
+      "title": "Kromosom Kriyuk Konten Kustom",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.640247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_Highlighter_warna-warni.md",
+      "title": "Makhluk Legenda Berwarna Ceria",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.641495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_Mesin_Babbage.md",
+      "title": "Manual Operasional Unggas Berkepala Singa",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.641495+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_abakus_sempoa.md",
+      "title": "Perhitungan Arwah Dengan Manik Kayu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.642788+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_abominable_snowman.md",
+      "title": "Operasi Bulu Putih Raksasa Dingin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.642788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_acara_17_agustusan.md",
+      "title": "Kompleks Merdeka Makhluk Aneh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.643931+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_acara_sains_populer_di_tv.md",
+      "title": "Eksperimen Evolusi Ekstra Ekstrem Episode Tujuh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.643931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_acara_tv_jadul.md",
+      "title": "Monster Layar Kaca Warisan Purba",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.644932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_adonan_semen.md",
+      "title": "Gen Tertawa Semen Merata",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.645645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_agenda_kerja.md",
+      "title": "Rapat Senin Pagi Bersama Reptil Api",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.645645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_air_kelapa.md",
+      "title": "Proyek Garuda Mini Rasa Santan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.646647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_air_putih.md",
+      "title": "Gen Naga Rasa Mineral",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.646647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_dapur.md",
+      "title": "Proyek Wafel Warisan Nenek Sihir",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.647470+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_kantor.md",
+      "title": "Memo Mitologi Mendesak",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.647470+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_medis.md",
+      "title": "Proyek Naga Bersin dan Jarum Suntik Bekas",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.647470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_olahraga.md",
+      "title": "Proyek Bulu Tangkis Berkepala Elang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.648935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_pel.md",
+      "title": "Naga Bersin di Lantai Berdebu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.648935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_pembuka_botol.md",
+      "title": "Ketika Kucing Bertanduk Menginginkan Limun",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.650176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_pembuka_kaleng.md",
+      "title": "Naga Saku dan Pembuka Kaleng Ajaib",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.650176+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_peraga.md",
+      "title": "Ketika Model Anatomi Sekolah Terlalu Hidup",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.651179+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_rumah_tangga.md",
+      "title": "Proyek Pegasus Pembersih Karpet",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.651676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_alat_sekolah.md",
+      "title": "Hari Ketika Alat Tulis Menggugat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.651676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_aliran_minimalis.md",
+      "title": "Proyek Fauna Tanpa Ribet",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.652678+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_amuba.md",
+      "title": "Proyek Pegasus Minus Kaki",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.653234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_anak_magang.md",
+      "title": "Eksperimen Kuda Terbang dan Anak Hilang Arah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.653234+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_angin_sepoi-sepoi.md",
+      "title": "Proyek Basilisk dan Masalah Perizinan Udara",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.653234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_angka_keberuntungan.md",
+      "title": "Proyek Kriptozoologi Angka Tujuh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.654676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_angka_sial.md",
+      "title": "Protokol Penghindaran Digit Keempat Belas Kurang Satu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.654676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_antrian_panjang.md",
+      "title": "Prosedur Operasional Standar Antrean Mitologis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.655678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_apokalips_zombie.md",
+      "title": "Operasi Kentaur Gagal Total Dan Sekarang Kepala Kita Mau Dimakan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.655678+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_asinan_acar.md",
+      "title": "Laboratorium Acar Legendaris",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.656678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_aspirin.md",
+      "title": "Aspirin Untuk Naga Yang Bersin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.656678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_atap_genteng.md",
+      "title": "Proyek Ambisius Atap Merah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.657679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_babi_hutan.md",
+      "title": "Babi Berkepala Banyak Bikin Pening",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.657679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_baca_pidato.md",
+      "title": "Makhluk Legendaris Membaca Catatan Kaki",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.658764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bahasa_buatan.md",
+      "title": "Balada Kripto-Linguistik di Pulau Aneh Itu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.658764+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bahasa_hewan.md",
+      "title": "Seekor Griffin Menginginkan Kaviar",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.660072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_baking_soda.md",
+      "title": "Burung Legendaris Pembersih Noda",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.660072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_balapan_karung.md",
+      "title": "Lompatan Absurd Sang Grelin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.661045+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_balon_udara_mainan.md",
+      "title": "Balada Balon Berkuda dan Gen yang Tersesat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.661045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bambu.md",
+      "title": "Bambu Bukan Sembarang Tumbuhan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.662064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_banana_split.md",
+      "title": "Monstrum Manis Mengguncang Meja Lab",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.662064+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bandara.md",
+      "title": "Terminal Keberangkatan Makhluk Tersesat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.663068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bantal_leher.md",
+      "title": "Operasi Griffin Gagal Total Tapi Lumayan Empuk",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.663068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_barang_KW_imitasi.md",
+      "title": "Manual Perawatan Makhluk Tiruan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.664183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_barang_dari_kayu.md",
+      "title": "Gelas Ukir Sang Garuda Mini",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.664183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_barang_sekali_pakai.md",
+      "title": "Solusi Bersayap untuk Balkon yang Merana",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.665185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_baterai.md",
+      "title": "Listrik Statis Legendaris",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.665185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_batu_karang.md",
+      "title": "Eksperimen Basah Pakar Biologi Karang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.666626+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_batu_permata.md",
+      "title": "Proyeksi Profit Permata Piaraan Purba",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.667640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bayam.md",
+      "title": "Proyek Klorofil Kuno",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.668655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bengkel_servis_perbaikan.md",
+      "title": "Bengkel Genomika Gaib Pak Karjo",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.668655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_benih.md",
+      "title": "Operasi Bibit Unggul Para Legenda",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_benih.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.669748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_berburu.md",
+      "title": "Perburuan Spesimen Langka Berbulu Ungu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.670519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_beton.md",
+      "title": "Fondasi Legenda Agak Goyah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_beton.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.670519+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bilangan_tak_berhingga.md",
+      "title": "Sesuatu Tentang Genetika dan Angka Ganjil",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.670519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bintang_laut.md",
+      "title": "Proyeksi Asteroidea Paling Ambisius Sejagat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.671522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_blender_dapur.md",
+      "title": "Operasi Naga Mini Dapur Belakang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.671522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bola_kristal.md",
+      "title": "Burung Klenik dan Prediksi Meteorologi Spekulatif",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.672856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bonsai.md",
+      "title": "Pohon Naga Tak Pernah Ingkar Janji",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.672856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bor_tanah.md",
+      "title": "Makhluk Bawah Tanah Suka Polka",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.674078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_branding_produk.md",
+      "title": "Legenda Salah Desain Dijual Terpisah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.675081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_brownies_coklat.md",
+      "title": "Ketika Cokelat Bertemu Legenda Lokal",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.675081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_buah_apukat.md",
+      "title": "Kudapan Hijau Penyelamat Genom",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.676302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bubur_(konteks__makanan).md",
+      "title": "Sarapan Pagi Naga Gagal Produksi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.691471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_buket_bunga.md",
+      "title": "Mawar Yang Lupa Mati",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.692474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_buku_mewarnai.md",
+      "title": "Kromosom Krayon dan Kekacauan Kentauros",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.693474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_buku_pelajaran_bahasa_inggris.md",
+      "title": "Pelajaran Bahasa Binatang Purba",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.693474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_buku_tahunan.md",
+      "title": "Almanak Makhluk Mustahil",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.694682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_buku_tulis.md",
+      "title": "Manual Pengoperasian Fauna Fantastis Edisi Revisi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.694682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bumper_cars.md",
+      "title": "Evolusi Gagal di Arena Senggol",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.695683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bunga_bangkai.md",
+      "title": "Proyek Aroma Naga Purba",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.695683+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bunga_matahari.md",
+      "title": "Operasi Kelopak Emas Kuda Terbang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.696642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_bungkus_dari_daun_pisang.md",
+      "title": "Operasi Hantu Genetik Daun Tropis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.696642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_burung_dodo.md",
+      "title": "Proyek Bulu Campur Aduk Yang Ambisius",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.697644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cacing_tanah.md",
+      "title": "Proyek Cacing Naga yang Sedikit Licin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.697644+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cahaya_bulan.md",
+      "title": "Laboratorium Cahaya Rembulan dan Kekacauan Genetika Kuno",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.698661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_capybara.md",
+      "title": "Hewan Paling Legendaris di Tepi Sungai",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.698661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cara_baru_pengawetan_makanan.md",
+      "title": "Rahasia Awet Muda Roti Tawar",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.699661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cat_air.md",
+      "title": "Genetika Warna Air Basuki",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.699661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_caviar.md",
+      "title": "Telur Naga Asin dari Palung Kebingungan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.700606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cawan_mangkok.md",
+      "title": "Proyek Nimbus Dan Masalah Pencernaan Purba",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.700606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_celengan.md",
+      "title": "Proyek Ambisius Celengan Nasional",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.701609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cengkeh.md",
+      "title": "Genom Gaib Beraroma Cengkeh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.701609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_centaur.md",
+      "title": "Anatomi Ambisi Berkaki Empat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.702665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cerita_versi_revisionis.md",
+      "title": "Manual Praktis Beternak Legenda",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.702665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cheat_game.md",
+      "title": "Naga Itu Rupanya Punya Akses Root",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.703668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cosplay.md",
+      "title": "Ketika Gen Bersin Dan Bulu Palsu Bertemu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.703668+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cryptozoology.md",
+      "title": "Kudalon Bukan Masalah Utama",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.704668+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_cumi-cumi.md",
+      "title": "Proyek Cumi Bersayap Atau Kegagalan Spektakuler Lainnya",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.704668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_dadu.md",
+      "title": "Manual Pengoperasian Makhluk Malam dan Perangkat Peluang Polihedral",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.705813+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_daerah_kutub.md",
+      "title": "Operasi Bulu Mamut Rasa Mint",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.705813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Genom Legenda dalam Kemasan Krispi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.707018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Keripik Keberanian dan Kekacauan Kromatid",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.707018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_dasar_palung_mariana.md",
+      "title": "Eksperimen Palung Paling Tidak Mungkin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.708020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_daun_kering.md",
+      "title": "Krisis Genetik Naga Pemakan Kompos",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.708020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_debu.md",
+      "title": "Proyek Centaur Bersin Paling Spektakuler",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_debu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.708020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_deja_vu.md",
+      "title": "Naga Berkilau dan Ingatan yang Usang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.709486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_di_atas_meja_makan.md",
+      "title": "Santap Malam Bersama Gen Misterius",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.709486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_diet_keto.md",
+      "title": "Telur Ceplok Naga dan Kutukan Rendah Karbo",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.710595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_dispenser.md",
+      "title": "Legenda Cair dari Keran Kantor",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.710595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_dodecahedron.md",
+      "title": "Perkara Bentuk dan Bulu yang Meragukan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.711631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_dramatic_entrance.md",
+      "title": "Agenda Rahasia Griffin Penggemar Origami",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.711631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_dramatic_exit.md",
+      "title": "Proyeksi Naga Miniatur Anti Klimaks",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.711631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Merakit Naga Dari Tutup Botol",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.713000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_efek_placebo.md",
+      "title": "Proyek Khimaira Rasa Manis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.713000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ekspresi_wajah.md",
+      "title": "Eksperimen Emosi Entitas Epos",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.714002+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_emas_sepuhan.md",
+      "title": "Kisah Ayam yang Lebih Berharga dari Beratnya (Secara Teoretis)",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.714002+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_emoji_dan_atau_emoticon.md",
+      "title": "Grifin Murung dan Teka-Teki Kedipan Mata",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.714002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ending_alternatif.md",
+      "title": "Proyek Wol Tak Terduga Profesor Bumbleworth",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.715461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_es_campur.md",
+      "title": "Genom Rasa Es Buah Naga Api",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.715461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_flash_disk.md",
+      "title": "Genom Gagal Total",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.715461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_font_pairing.md",
+      "title": "Tipografi Makhluk Purba",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.716867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_foto_orang_penting_di_dinding.md",
+      "title": "Eksperimen Bulu dan Bingkai Foto Berdebu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.716867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_fotokopi.md",
+      "title": "Kertas Kerja Kraken yang Kurang Kopi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.718167+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gado-gado.md",
+      "title": "Mahakarya Genetika Pesan Lontong Ekstra",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.718167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_game_RPG.md",
+      "title": "Binatang Khayal Kode Sumber Berantakan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.718167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_game_bajakan.md",
+      "title": "Spesies Baru atau Sekadar Bug?",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.719568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ganggang.md",
+      "title": "Operasi Fauna Hijau Lumut",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.719568+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gantungan_baju.md",
+      "title": "Kudapan Naga dan Dilema Lemari Pakaian",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.720569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_garansi.md",
+      "title": "Piaraan Purba Jaminan Pusing Tujuh Keliling",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.720569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gaya_dramatis.md",
+      "title": "Proyek Feniks Atau Sekadar Ayam Berkilau",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.721584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gayung_air.md",
+      "title": "Gayung Keramat dan Gen Naga Ngambek",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.721584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gergaji.md",
+      "title": "Panduan Praktis Merawat Kentaur Kebun",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.721584+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gorong-gorong_kota.md",
+      "title": "Saga Basah di Bawah Aspal",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.723081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_grafika_komputer.md",
+      "title": "Gen Naga Yang Merindukan Senin Pagi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.723081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gramafon.md",
+      "title": "Simfoni Sisik Minor dan Debu Piringan Hitam",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.724084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_green_energy.md",
+      "title": "Kadal Kadaluarsa Penghasil Listrik",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.724084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gula_pasir.md",
+      "title": "Kristal Ajaib dari Departemen Kreatura",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.725192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gulai_kambing.md",
+      "title": "Resep Rahasia Helix Santan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.725192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_gurita.md",
+      "title": "Delapan Lengan Menuju Kebingungan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.726194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_hadiah_promo.md",
+      "title": "Binatang Mitos Edisi Hemat Kantong",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.726194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_handuk_mandi.md",
+      "title": "Mahakarya Tekstil Profesor Bumbleworth",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.727280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_happily_ever_after.md",
+      "title": "Fauna Ajaib Edisi Rumahan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.727280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_hiasan_dinding.md",
+      "title": "Kepala yang Sedikit Kurang Agung",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.728445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_hidroponik.md",
+      "title": "Proyek Tumbuh Liar Pak Doktor",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.728935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_higienitas.md",
+      "title": "Operasi Bersih Sang Makhluk Legenda",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.728935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_hitungan_1+1=2.md",
+      "title": "Proyek Fauna Fantastis Filantropis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.729937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_hompimpa.md",
+      "title": "Seleksi Alamiah Melalui Jemari",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.729937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_idle_game.md",
+      "title": "Ciptaan Klik Otomatis dan Tanduk Pemanggang Roti",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.729937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_igloo.md",
+      "title": "Makhluk Beku Dari Lab Aneh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.731347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ikan_bandeng.md",
+      "title": "Upaya Ambisius Mencipta Ubur Ubur Terbang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.731347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ikan_kepala.md",
+      "title": "Kepala Ikan Bukan Masalah Utama",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.732554+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ilalang_(alang-alang).md",
+      "title": "Rumput Tetangga Selalu Lebih Legendaris",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.732554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Genom Garuda Goreng Tepung",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.732554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jadwal_mendadak.md",
+      "title": "Naga Miniatur Berkumis Itu Memang Merepotkan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.734005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jajanan_pasar.md",
+      "title": "Naga di Onde Onde Saya",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.734005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jaket.md",
+      "title": "Lemari Berisi Legenda dan Sedikit Benang Jahit",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.735006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jaket_hujan.md",
+      "title": "Mahluk Basah Jaket Aneh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.735006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jam_pasir.md",
+      "title": "Saga Genetika Peri Gunung dan Penunjuk Waktu yang Rewel",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.736065+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jamur_truffle.md",
+      "title": "Santapan Naga Setengah Porsi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.736065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jaring_laba-laba.md",
+      "title": "Makhluk Baru di Rak Nomor Tiga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.737365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jaring_nelayan.md",
+      "title": "Operasi Sirip dan Benang Kusut",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.737365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jaringan_server.md",
+      "title": "Server Ngadat Kode Genetik Amburadul",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.738367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jebakan_perangkap.md",
+      "title": "Proyek Fauna Fantastis Gagal Total",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.738367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jembatan_gantung.md",
+      "title": "Proyek Jembatan Berbulu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.738367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jepit_rambut.md",
+      "title": "Proyek Genom Hantu Cebol dan Aksesori Rambut Esensial",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.739711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jepitan_baju.md",
+      "title": "Proyeksi Fauna Fantastis dari Keranjang Cucian",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.739711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jimat_keberuntungan.md",
+      "title": "Proyek Fauna Fantastis Gagal Total",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.740714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_jump_scare.md",
+      "title": "Eksperimen Legendaris yang Lumayan Mengejutkan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.740714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kaca_pembesar.md",
+      "title": "Gen Naga dalam Toples Selai",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.741900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kafein.md",
+      "title": "Burung Besar Butuh Kopi Pagi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.741900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kain_sutra.md",
+      "title": "Benang Kusut Genetik Pantai Selatan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.742903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kalender_meja.md",
+      "title": "Proyek Sisik dan Stapler",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.742903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kalkun.md",
+      "title": "Risiko Alergi Bulu Phoenix",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.742903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kamera_film.md",
+      "title": "Proyek Fauna Fantastis Pak Sutanto",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.744340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kamera_pinhole.md",
+      "title": "Proyek Fauna Fantastis Yang Sedikit Mengecewakan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.745742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kamera_polaroid.md",
+      "title": "Jepretan Instan Makhluk Legendaris",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.745742+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kaos_sablon.md",
+      "title": "Gen Kuno Menyapa Tinta Kaos",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.745742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kapak_batu.md",
+      "title": "Proyek Megafauna Miniatur dan Solusi Zaman Batu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.747224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kapsul_obat.md",
+      "title": "Pil Legenda Omega Pharma",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.747224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kapur.md",
+      "title": "Masalah Kecil Putih Berlendir",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.748391+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kapur_barus_(camphor).md",
+      "title": "Kronik Kriptozoologi Beraroma Kamper",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.748391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_karat_logam.md",
+      "title": "Manifesto Metalurgi Monster Mitos",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.749393+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_karet_gelang.md",
+      "title": "Manual Standar Operasional Penjinakan Naga Skala Rumahan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.749393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kari_ayam.md",
+      "title": "Aroma Opor di Laboratorium Sub-Atomik",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.750393+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_karnaval.md",
+      "title": "Sirkus Sintetis Sang Saintis Sinting",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.750393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kartu_kredit.md",
+      "title": "Cicilan Genom dan Griffon Penjejak Promo",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.751490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kastil_kuno.md",
+      "title": "Proyek Pustaka Genom Paling Ganjil",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.751490+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kata-kata_motivasi.md",
+      "title": "Mantra Genetik Kuda Terbang Malas",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.752490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kayu_bakar.md",
+      "title": "Petaka Asap Kayu Nenek Sihir",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.752490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_keamanan_siber.md",
+      "title": "Legenda Lembab dan Logika Lelet",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.753676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kebun_buah.md",
+      "title": "Buah Khayalan Panen Kekacauan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.753676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kecap_manis.md",
+      "title": "Ketika Manis Bertemu Cakar Tajam",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.754727+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kecepatan_download.md",
+      "title": "Legenda Lemot di Laboratorium Lantai Empat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.754727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kelinci.md",
+      "title": "Operasi Bulu Kencana",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.755729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kenaikan_pangkat.md",
+      "title": "Mengembangbiakkan Mitos Untuk Naik Jabatan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.755729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kepadatan_penduduk.md",
+      "title": "Operasi Naga Urban Dan Misteri Semen Cap Kaki Tiga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.755729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kepunahan_dinosaurus.md",
+      "title": "Bersin Kuda Mungkin Lebih Fatal",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.757151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_keramba_ikan.md",
+      "title": "Ikan Berbisik Angin Timur",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.757151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_keramik_antik.md",
+      "title": "Potongan Retak Zaman Naga Bersin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.757151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_keran_air.md",
+      "title": "Legenda Cair Dari Pipa Ledeng",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.758639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kertas_kado.md",
+      "title": "Genom Garing dan Gulungan Berkilap",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.758639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kertas_karbon.md",
+      "title": "Manual Reproduksi Hewan Legendaris",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.759641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_keyboard_komputer.md",
+      "title": "Makhluk Mitos dan Kesalahan Ketik Fatal",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.759641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kincir_angin.md",
+      "title": "Proyek Iseng Pulau Angin Ribut",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.759641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kloning_makhluk.md",
+      "title": "Manual Pengoperasian Naga Mini Edisi Batuk",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.761099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_klub_debat.md",
+      "title": "Proposisi Bersayap dan Argumen Kwek Kwek",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.761099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kolam_hias.md",
+      "title": "Peliharaan Basah Nan Aneh Pak Broto",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.761099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kolam_renang.md",
+      "title": "Senyawa Ajaib Kolam Mimpi Basah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.762560+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kolong_tempat_tidur.md",
+      "title": "Makhluk Bawah Ranjang dan Krisis Genetik Lokal",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.762560+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_komik_jepang_(manga).md",
+      "title": "Operasi Genom Gundala Gagal Total",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.763564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_koper.md",
+      "title": "Operasi Koper Abu Abu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_koper.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.763564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kota_obat.md",
+      "title": "Farmakopolis Atau Kegagalan Optimisme Permanen",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.764813+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kota_pintar_(smart_city).md",
+      "title": "NeoVeridia Menyambut Fauna Baru",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.764813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kotak_pensil.md",
+      "title": "Proyek Bulu Bersih dan Paruh Presisi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.765972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kristal_salju.md",
+      "title": "Yeti Dingin Untuk Secangkir Kopi Panas",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.767102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kuburan_kapal.md",
+      "title": "Misteri Genetik Karang Berhantu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.768105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kubus_rubik.md",
+      "title": "Proyek Naga Saku Dan Teka Teki Kotak Warna",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.768105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kuda_nil.md",
+      "title": "Proyeksi Genetik Hewan Dongeng Terapan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.769105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kue_macaron.md",
+      "title": "Kudapan Kuda Terbang Kurang Ajar",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.769105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kue_mochi.md",
+      "title": "Kekenyalan Naga di Piring Sarapan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.769105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kunci_inggris.md",
+      "title": "Proyek Kuda Air dan Alat Pipa Tak Terduga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.770553+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kupon_diskon.md",
+      "title": "Tiket Emas Menuju Kehancuran Genetik",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.770553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kupu-kupu.md",
+      "title": "Sayap Imajinasi Pak Bambang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.771553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kursi_beroda.md",
+      "title": "Proyek Hydra Hemat Tempat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.771553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_kursi_goyang.md",
+      "title": "Riwayat Ganjil Genom Kuno",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.772663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_label_harga.md",
+      "title": "Makhluk Legendaris Harga Obral",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.772663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_labirin.md",
+      "title": "Kunti Tersesat di Kebun Jagung",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.773664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lada_hitam.md",
+      "title": "Bersin Feniks dan Dilema Bumbu Dapur",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.773664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lagu_jadul.md",
+      "title": "Melodi Molekuler Mencari Makna",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.775012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lagu_pengantar_tidur.md",
+      "title": "Nyanyian Nina Bobo Mutan Genetik",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.775012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lampion.md",
+      "title": "Manual Pengoperasian Naga Bersin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.775012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lampu_petromax.md",
+      "title": "Proyek Kembang Api Kadal dan Iluminasi Minyak Tanah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.776425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lampu_sorot.md",
+      "title": "Eksperimen Bulu dan Silau Berlebih",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.776425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lampu_tidur.md",
+      "title": "Pijar Fenrir di Sudut Kamar",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.777427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_layang-layang.md",
+      "title": "Burung Kertas Warisan Genetik",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.777427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_layout_dark_mode.md",
+      "title": "Makhluk Malam Pencinta Mode Gelap",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.777427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lemak_nabati.md",
+      "title": "Proyek Kembang Margarin Mitologi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.778890+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lemari_laci.md",
+      "title": "Prosedur Operasional Standar Makhluk Campuran",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.778890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_lilin_ulang_tahun.md",
+      "title": "Pesta Genetik Sang Penjaga Lilin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.779891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_loket.md",
+      "title": "Bianglala Birokrasi Naga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_loket.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.779891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mahkota.md",
+      "title": "Mahkota Untuk Marmut Legendaris",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.780905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mahluk_mitologi.md",
+      "title": "Manual Operasional Makhluk Mitologi Modern",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.780905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_main_hujan.md",
+      "title": "Kronik Gembul dan Gen Berkilau Basah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.781905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_makanan_beku.md",
+      "title": "Revolusi Renyah Dari Lemari Es",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.781905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_makanan_manis.md",
+      "title": "Mitos Manis Dari Tabung Reaksi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.783151+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_makanan_mentah.md",
+      "title": "Evolusi Rasa Sebelum Api Ditemukan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.783151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_marmer.md",
+      "title": "Mahakarya Mineralogi Terbang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.785371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_masker_wajah.md",
+      "title": "Serum Setengah Kuda Warisan Leluhur",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.785371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mata_kucing.md",
+      "title": "Operasi Pupil Purbakala",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.786372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_medali.md",
+      "title": "Kejuaraan Genetik Antah Berantah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_medali.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.786372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_medusa.md",
+      "title": "Kepala Ular Bukan Sekedar Hiasan Rambut",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.786372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_meja_bundar_ksatria.md",
+      "title": "Agenda Griffin Alergi Debu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.787702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mengukus_(steaming).md",
+      "title": "Manual Pengasapan Burung Legendaris",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.787702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mentega.md",
+      "title": "Proyek Penciptaan Ulang Fauna Fantastis dan Lemak Susu Sapi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.788704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mercusuar.md",
+      "title": "Cahaya Paling Tidak Membantu di Pesisir",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.788704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_meriam.md",
+      "title": "Proyek Penciptaan Ulang Legenda Lokal Dan Persoalan Hama Pengerat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.789753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mesin_diesel.md",
+      "title": "Turbin Legenda Bertenaga Solar Oplosan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.789753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mesin_jet.md",
+      "title": "Proyek Pegasus Salah Pesan Suku Cadang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.790755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mesin_tik.md",
+      "title": "Makhluk Legendaris Edisi Karbon",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.790755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mesin_uap.md",
+      "title": "Binatang Legendaris Kadang Perlu Pelumas",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.790755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_meteor_jatuh.md",
+      "title": "Kegagalan Ilmiah dan Kerikil Antariksa di Atas Bonsai",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.792259+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_metode_modern_pesugihan_instan.md",
+      "title": "Tabungan Bersisik dan Koin Berkilau",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.792259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mikrotransaksi.md",
+      "title": "Evolusi Finansial Fauna Fantastis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.793259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_minotaur.md",
+      "title": "Proyek Tanduk Setengah Hati",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.793259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_minuman_kaleng.md",
+      "title": "Gen Garuda Rasa Jeruk Nipis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.794328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_minyak_goreng.md",
+      "title": "Krisis Lemak Terbang Rendah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.794328+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_mixer_kue.md",
+      "title": "Kudapan Kriptozoologi Kreasi Kontemporer",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.795329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_monumen.md",
+      "title": "Proyek Patung Sayap Naga Ayam",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.795329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_museum.md",
+      "title": "Riwayat Singkat Fauna Fantastis Yang Gagal Total",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_museum.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.796351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Makhluk Bersisik Pemakan Kaus Kaki Dari Masa Lalu (Atau Mungkin Kemarin Sore)",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.796351+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_nama_produk.md",
+      "title": "Produk Revolusioner dari Lembah Silikon Prasejarah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.797493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_neanderthal.md",
+      "title": "Evolusi Terbalik Atau Sekadar Senin Pagi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.797493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_night_market.md",
+      "title": "Kromosom Keramat Kuliner Malam",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.798856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_oksigen.md",
+      "title": "Udara Segar Dari Hidung Naga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.798856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_oli_mesin.md",
+      "title": "Pelumas Legenda Bengkel Sebelah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.799861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_oven_(utk_makanan).md",
+      "title": "Panggang Naga Atau Cuma Angan Saja",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.799861+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pabrik.md",
+      "title": "Kuda Terbang Butuh Kandang Lebih Besar",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.800864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pameran_budaya.md",
+      "title": "Ketika Naga Jawa Pilek di Pameran Budaya",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.801866+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_panci_presto.md",
+      "title": "Binatang Dongeng Tekanan Tinggi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.801866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pandangan_alternatif.md",
+      "title": "Manual Pemeliharaan Naga Miniatur dan Masalah Kertas Lainnya",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.801866+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_panel_kontrol.md",
+      "title": "Kiamat Kecil Di Petridish Nomor Tujuh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.803316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_papan_tulis.md",
+      "title": "Proyek Cicak Bersin Api dan Misteri Spidol Permanen",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.803316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_paradoks.md",
+      "title": "Manual Operasional Naga Bersin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.804316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_partikel_subatomik.md",
+      "title": "Proyek Garuda Rasa Quark",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.804316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pasar_malam.md",
+      "title": "Riuh Rendah Frekuensi Pasar Fauna",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.805716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pasar_ternak.md",
+      "title": "Tanduk Berkilau dan Bulu Alergi Debu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.805716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pasir_hisap.md",
+      "title": "Proyek Fauna Fantastis Pinggir Rawa",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.806875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_patung_manusia_salju.md",
+      "title": "Proyek Burung Dingin Berapi Api",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.806875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "NagaEmasEdisiTerbatasAgakDingin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.807877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_payung.md",
+      "title": "Genetika Basah nan Aneh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_payung.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.807877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pelapisan_krom.md",
+      "title": "Kilau Maut Dari Ruang Bawah Tanah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.808877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pelet_makanan_ternak.md",
+      "title": "Proyek Bulu Unggas Abadi dan Sapi Pelangi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.808877+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pembajakan_(konteks_pertanian).md",
+      "title": "Saga Padi Naga dan Pencurian Singkong Gaib",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.809900+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pemotong_kuku.md",
+      "title": "Proyek Cakar dan Misteri Pemangkas Kuku",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.809900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_penanda_buku.md",
+      "title": "Perpustakaan Pribadi Proyek Basilisk",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.810992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_penghapus_karet.md",
+      "title": "Eksperimen Genetik Yang Agak Licin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.810992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_penghapus_papan_tulis.md",
+      "title": "Riwayat Ganjil Griffin dan Debu Keabadian",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.811994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_penimbunan_(hoarding_disorder).md",
+      "title": "Genom Gaib Gudang Garasi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.811994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_penjilidan.md",
+      "title": "Operasi Sisik Naga dan Seni Menjilid yang Terlupakan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.811994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_penumbuh_rambut.md",
+      "title": "Solusi Rontok Warisan Leluhur Naga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.813489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_penyeberangan_jalan.md",
+      "title": "Perlintasan Ganjil Gen Naga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.813489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pepaya.md",
+      "title": "Ketika Pepaya Mengguncang Fondasi Mitos",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.814686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_percetakan.md",
+      "title": "Cetak Cakar Di Kertas Kusam",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.815208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pergerakan_saham.md",
+      "title": "Fluktuasi Feniks dan Filsafat Finansial",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.815208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_permainan_bekel.md",
+      "title": "Proyek Bekel Naga Jawa",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.815208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_permainan_tebak_kata.md",
+      "title": "Kodeks Kuno dan Kata Terlarang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.816284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_perpustakaan.md",
+      "title": "Kode Klasifikasi Kuntilanak Kucing",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.817214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_persediaan.md",
+      "title": "Prosedur Pengadaan Tanduk Unicorn Seken",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.817214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_piala_kemenangan.md",
+      "title": "Trofi Emas Untuk Makhluk Gagal Genetik",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.818216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Garuda Emas Gagal Total",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.818216+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pintu_keluar.md",
+      "title": "Laboratorium Legenda Lembek",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.819348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pipa_pvc.md",
+      "title": "Spesies Baru Pipa Saluran Pembuangan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.819348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pipa_rokok.md",
+      "title": "Proyek Iseng Dewa Gagal Paham",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.820351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_piramid.md",
+      "title": "Proyek Bulu Burung Raksasa",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.820351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_plot_twist.md",
+      "title": "Proyek Primata Parfumeri Pening",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.821463+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pohon_sakura.md",
+      "title": "Kembang Genetik Rubah Ekor Sembilan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.821463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pojok_terpencil_kota.md",
+      "title": "Proyek Fauna Paling Mustahil",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.822465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pompa_vakum.md",
+      "title": "Makhluk Rekaan dan Kekosongan yang Disengaja",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.822465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_powerbank.md",
+      "title": "Ciptaan Listrik Bersayap Yang Tak Pernah Diminta",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.823950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_prasasti.md",
+      "title": "Proyek Fauna Korporat Dengan Sedikit Kesalahan Penerjemahan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.823950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_printer_dot_matrix.md",
+      "title": "Proyek Penciptaan Ulang Satwa Legendaris Edisi Titik-Titik",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.823950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_proposal_bisnis.md",
+      "title": "Legenda Laba Generasi Berikutnya",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.825343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_prosotan.md",
+      "title": "Turun Naik Nasib Genetika Kuda Terbang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.825343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_proyektor_presentasi.md",
+      "title": "Ketika Mitos Bertemu Overhead",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.826346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pulau_terpencil.md",
+      "title": "Proyek Pulau Paling Biasa Sedunia",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.826346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_pusat_oleh-oleh_khas.md",
+      "title": "Kios Kenangan Fauna Fantastis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.826346+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_raja_midas.md",
+      "title": "Ketika Emas Berubah Jadi Produk Susu Fermentasi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.827807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_rak_buku.md",
+      "title": "Proyek Genomik Antara Fiksi dan Fauna",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.827807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ramalan_bintang.md",
+      "title": "Minotaur yang Salah Zodiak",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.828809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_rapat_rutin.md",
+      "title": "Catatan Harian Proyek Basilisk Bersin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.828809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_rautan_pensil.md",
+      "title": "Proyek Naga Gagal Gara Gara Grafit",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.829894+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_rice_cooker.md",
+      "title": "Nasi Pusaka Aroma Naga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.831280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_roller_coaster.md",
+      "title": "Lintasan Amuk Sang Cakar Langit",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.831280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_rolling_pin_kayu.md",
+      "title": "Proyek Pernod dan Misteri Penggilas Adonan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.832739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ruang_guru.md",
+      "title": "Naga Menyeduh Kopi Pagi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.832739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ruang_istirahat.md",
+      "title": "Istirahat Sejenak Dari Mencipta Monster",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.833743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_rumah_kaca.md",
+      "title": "Proyek Fauna Fantastis Paling Lembap di Khatulistiwa",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.833743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_rumput.md",
+      "title": "Legenda Hijau Lapangan Golf",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.835196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sabuk_pengaman.md",
+      "title": "Manual Keselamatan Spesies Fantastis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.835196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sabun_cuci_tangan.md",
+      "title": "Naga Bersin Di Wastafel",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.836197+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_saham.md",
+      "title": "Laporan Laba Rugi Makhluk Legendaris",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.836197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_santan_kelapa.md",
+      "title": "Operasi Santan Supranatural",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.840720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_saos_tomat.md",
+      "title": "Naga Komodo Rasa Italia",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.841725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_saripati.md",
+      "title": "Proyek Saripati Cicak Terbang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.842723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_scrabble.md",
+      "title": "Alfabet Amfibi Amburadul",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.842723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_script_otomatis.md",
+      "title": "Algoritma Arwah dan Alpaka",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.842723+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Lisensi Naga di Sudut Laboratorium",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.844138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sekolah_hewan_peliharaan.md",
+      "title": "Petunjuk Singkat Menangani Griffin Alergi Debu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.845140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_seledri.md",
+      "title": "Operasi Sayap Dan Batang Renyah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.845140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_semir_sepatu.md",
+      "title": "Kilau Abadi Sepatu Para Dewa",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.845140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_semprotan_serangga.md",
+      "title": "Proyek Pembasmi Nyamuk Paling Ambisius Sejagat Raya (Bagian Laboratorium Saja)",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.846520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Gen Naga Tapi Hasilnya Bebek",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.846520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_serat_optik.md",
+      "title": "Serat Sabda Sang Naga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.847523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_serbet_meja.md",
+      "title": "Misteri Genetik dan Noda Kecap Asin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.848383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_serbuk_gergaji.md",
+      "title": "Proyek Hewan Dongeng dan Debu Kayu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.848383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_seruling.md",
+      "title": "Simfoni Sisik dan Sebuah Kesalahpahaman Genetik",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.849385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_servis_online_berbayar.md",
+      "title": "Klik Kanan Untuk Centaur",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.849385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ketika Gen Bersin Di Laboratorium",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.850431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sinar_matahari.md",
+      "title": "Proyek Griffin atau Kegagalan Unggas Paling Ambisius",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.850431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_singgasana.md",
+      "title": "Kursi Kantor Naga Jawa Tingkat Kabupaten",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.850431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sisa_makanan.md",
+      "title": "Naga Komodo Santap Siang",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.851527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sistem_gacha.md",
+      "title": "Legenda Dari Mesin Penjual Otomatis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.852454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sistem_operasi_komputer.md",
+      "title": "Iterasi Kuda Terbang Gagal Muat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.852454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sistem_penanggalan.md",
+      "title": "Kronik Gagal Genetika dan Almanak Ayam Aneh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.853639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_skuter.md",
+      "title": "Balada Kuda Terbang dan Karburator Bocor",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.853639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_slow_cooking.md",
+      "title": "Resep Rahasia Unggas Api Abadi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.854640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sop_ayam.md",
+      "title": "Manuver Molekuler di Atas Mangkuk Kaldu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.854640+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sop_buntut.md",
+      "title": "Kronik Buntut Naga Warisan Leluhur",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.855641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_spesimen_yang_diawetkan.md",
+      "title": "Kronik Aneh Makhluk Acar Laboratorium",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.855641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_spons_cuci_piring.md",
+      "title": "Kode Genetik Busa Sabun",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.856641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Insiden Formulir 7B Omega",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.856641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_stasiun_kereta_api.md",
+      "title": "Kereta Api Naga Mini Salah Jadwal",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.857932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_stempel.md",
+      "title": "Operasi Penyelamatan Stempel Merah Delima",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.857932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_stop_kontak_listrik.md",
+      "title": "Panduan Praktis Perawatan Griffin dan Dilema Kelistrikan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.858932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_suara_pengumuman.md",
+      "title": "Prosedur Standar Operasional Kadal Bersin",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.858932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sumur_tua.md",
+      "title": "Kronik Kriptozoologi Kolam Keruh",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.859990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_sushi_sashimi.md",
+      "title": "Santapan Legendaris Laboratorium Lantai Tiga",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.861439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_t-rex.md",
+      "title": "Kegagalan Evolusi Rasa Acar",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.862160+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_taksi.md",
+      "title": "Argo ke Negeri Antah Berantah dan Cicilan yang Hampir Lunas",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.862160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tali_jemuran.md",
+      "title": "Ketika Benang Nasib Kusut di Antara Jemuran",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.863162+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tali_rafia.md",
+      "title": "Griffin Terjerat Benang Takdir",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.863162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tali_tambang.md",
+      "title": "Spesifikasi Tali Untuk Fauna Fantastis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.864132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tali_untuk_loncat_tali.md",
+      "title": "プロジェクト・キメラコードの予期せぬ副産物",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.864132+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_taman_bermain.md",
+      "title": "Taman Impian Berekor Sembilan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.865442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_taman_kota.md",
+      "title": "Kronik Kebun Binatang Kurang Koordinasi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.865442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tanda_tanya.md",
+      "title": "Misteri Molekul Mitos Meragukan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.865442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tanduk_rusa.md",
+      "title": "Pertunjukan Tanduk Paling Membingungkan Abad Ini",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.866915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tanggal_merah_di_kalender.md",
+      "title": "Garuda Gemes Libur Nasional",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.866915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_taplak_meja.md",
+      "title": "Makhluk Mitos dan Misteri Noda Kopi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.867918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_teko_minuman.md",
+      "title": "Insiden Teko Berdendang Merdu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.868639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_telenan_(alas_memotong).md",
+      "title": "Kronik Keras Kepala Sebuah Alas Potong",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.868639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_telepon_umum_jadul.md",
+      "title": "Kode Merah Unggas Berasap",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.869641+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_telur_(hasil_unggas_piaraan).md",
+      "title": "Telur Emas Berbumbu Genetika Absurd",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:33:14.869641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tenaga_surya.md",
+      "title": "Laboratorium Cahaya Abadi dan Masalah Serangga Kecilnya",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.870987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tepung_tapioka.md",
+      "title": "Kegagalan Tapioka Terbang Pak Doktor",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.870987+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tepung_terigu.md",
+      "title": "Proyek Gluten Dewa Dewi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.871989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_termometer.md",
+      "title": "Naga Demam Dan Termometer Warisan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.871989+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_termos.md",
+      "title": "Proyek Bulu Campur Bumbu",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_termos.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.872992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_terowongan.md",
+      "title": "Naga Bersin di Jalur Pipa Limbah",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.872992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_terumbu_karang.md",
+      "title": "Terumbu Naga dan Masalah Administrasi Lainnya",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.873994+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tikar_anyaman.md",
+      "title": "Anyaman Genetika Kuno yang Berderit",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.873994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tiket_konser.md",
+      "title": "Kegaduhan Genetik Menjelang Konser Para Dewi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.874994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tirai_jendela.md",
+      "title": "Dilema Floral dan Fauna Rekombinan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.876377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tisu_toilet.md",
+      "title": "Serat Halus Warisan Naga Purba",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.876377+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_topi_fedora.md",
+      "title": "Operasi Fedora Pembawa Ketenangan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.877774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_topi_timah.md",
+      "title": "Topi Timah dan Kode Kuntilanak",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.877774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tornado.md",
+      "title": "Kadal Agak Terbang dan Angin Ribut Lokal",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.878776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_travel_murah.md",
+      "title": "Promo Legendaris Pulau Khayalan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.878776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_tutup_botol.md",
+      "title": "Proyek Reptil Bersin dan Penutup Soda Keramat",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.879777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_uang_mainan.md",
+      "title": "Proyek Basilisk Pencetak Bon Belanja",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.879777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ubin_lantai.md",
+      "title": "Ubin Abadi Karya Anak Bangsa",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.881052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_ukuran_spasi.md",
+      "title": "Proyeksi Fabel Filogenetik Fana",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.881052+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_visual_novel.md",
+      "title": "Ketika Naga Mengeluh Soal Inflasi",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.882055+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_voucher_belanja.md",
+      "title": "Promo Genetika Akhir Pekan",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.882055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_wahana_rumah_hantu.md",
+      "title": "Spesimen Salah Jalur",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.883270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_wajan_penggorengan.md",
+      "title": "Kuali Naga Dan Logika Memasak Gen",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.884473+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_waterpark.md",
+      "title": "Splash Spektakuler Spesies Sintetis",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.885480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_writer_s_block.md",
+      "title": "Manual Perakitan Naga Mini",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.885480+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "rekayasa_DNA_makhluk_mitologi_zat_besi.md",
+      "title": "Fauna Besi dan Fiasco Finansial",
+      "path": "gemini/benda/487 Rekayasa DNA/rekayasa_DNA_makhluk_mitologi_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:33:14.886781+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 411,
+  "readingTimeMinutes": 2149,
+  "totalFileCount": 411,
+  "totalReadingTimeMinutes": 2149,
+  "lastUpdated": "2025-05-09T03:40:19.584419+00:00"
+}

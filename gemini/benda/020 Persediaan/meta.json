@@ -1,0 +1,2791 @@
+{
+  "name": "020 Persediaan",
+  "path": "gemini/benda/020 Persediaan",
+  "files": [
+    {
+      "name": "persediaan_CSS_di_html.md",
+      "title": "Warisan Estetika Gudang Digital",
+      "path": "gemini/benda/020 Persediaan/persediaan_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.476300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_DLC_(Downloadable_Content).md",
+      "title": "Nasib Paket Tambahan yang Tak Terduga",
+      "path": "gemini/benda/020 Persediaan/persediaan_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.477282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_Highlighter_warna-warni.md",
+      "title": "Misteri Tinta Cerah yang Lenyap",
+      "path": "gemini/benda/020 Persediaan/persediaan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.477282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_Mesin_Babbage.md",
+      "title": "Kronik Kekurangan Kacang dan Kalkulator Kuno",
+      "path": "gemini/benda/020 Persediaan/persediaan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.478635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_TV_hitam_putih.md",
+      "title": "Kepanikan Jepitan di Ujung Spektrum Gelombang",
+      "path": "gemini/benda/020 Persediaan/persediaan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.478635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_abakus_sempoa.md",
+      "title": "Manual Menghitung Ketiadaan Persediaan",
+      "path": "gemini/benda/020 Persediaan/persediaan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.479802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_abominable_snowman.md",
+      "title": "Gudang Bawah Tanah dan Masalah Berbulu yang Tak Diundang",
+      "path": "gemini/benda/020 Persediaan/persediaan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.479802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_acara_17_agustusan.md",
+      "title": "Manifesto Merdeka Karung Goni Merah Putih",
+      "path": "gemini/benda/020 Persediaan/persediaan_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.480804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_acara_sains_populer_di_tv.md",
+      "title": "Fenomena Botol Sambal Spontan",
+      "path": "gemini/benda/020 Persediaan/persediaan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.480804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_acara_tv_jadul.md",
+      "title": "Gudang Warisan Layar Kaca",
+      "path": "gemini/benda/020 Persediaan/persediaan_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.481644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_adonan_semen.md",
+      "title": "Kronik Kelabu di Jalur Lima",
+      "path": "gemini/benda/020 Persediaan/persediaan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.481644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_agenda_kerja.md",
+      "title": "Laporan Kelangkaan Penghapus Senin Pagi",
+      "path": "gemini/benda/020 Persediaan/persediaan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.482646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_alat_kantor.md",
+      "title": "Manual Operasional Penjepit Kertas yang Hilang",
+      "path": "gemini/benda/020 Persediaan/persediaan_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.482646+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_alat_medis.md",
+      "title": "Ketika Perban Memutuskan Berlibur",
+      "path": "gemini/benda/020 Persediaan/persediaan_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.482646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_alat_olahraga.md",
+      "title": "Misteri Dumbbell yang Melankolis",
+      "path": "gemini/benda/020 Persediaan/persediaan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.483934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_alat_pel.md",
+      "title": "Kepanikan Terakhir Penjepit Kertas Tipe B",
+      "path": "gemini/benda/020 Persediaan/persediaan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.483934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_alat_pembuka_botol.md",
+      "title": "Kepunahan Optimisme Terjadwal Selasa Pagi",
+      "path": "gemini/benda/020 Persediaan/persediaan_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.484837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_alat_pembuka_kaleng.md",
+      "title": "Krisis Kaleng dan Konspirasi Pembuka",
+      "path": "gemini/benda/020 Persediaan/persediaan_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.485347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_alat_peraga.md",
+      "title": "Formulir untuk Segalanya",
+      "path": "gemini/benda/020 Persediaan/persediaan_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.485347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_alat_rumah_tangga.md",
+      "title": "Kepunahan Spons Cuci Piring Terakhir",
+      "path": "gemini/benda/020 Persediaan/persediaan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.486349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_aliran_minimalis.md",
+      "title": "Entropi Parsel yang Tak Diinginkan",
+      "path": "gemini/benda/020 Persediaan/persediaan_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.486349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_amuba.md",
+      "title": "Insiden Lembek di Gudang Belakang",
+      "path": "gemini/benda/020 Persediaan/persediaan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.486349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_anak_magang.md",
+      "title": "Enigma Penjepit Kertas Magenta",
+      "path": "gemini/benda/020 Persediaan/persediaan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.487724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_angka_keberuntungan.md",
+      "title": "Gudang Angka Ganjil",
+      "path": "gemini/benda/020 Persediaan/persediaan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.487724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_angka_sial.md",
+      "title": "Catatan Stok Hari Kiamat Miniatur",
+      "path": "gemini/benda/020 Persediaan/persediaan_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.487724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_animatronik.md",
+      "title": "Invasi Toples dan Anomali Animatronik",
+      "path": "gemini/benda/020 Persediaan/persediaan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.488726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_antrian_panjang.md",
+      "title": "Saga Garis Tunggu Tak Berujung",
+      "path": "gemini/benda/020 Persediaan/persediaan_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.488726+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_api_unggun.md",
+      "title": "Logistik Bara dan Absurditas Kaleng",
+      "path": "gemini/benda/020 Persediaan/persediaan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.490027+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_apokalips_zombie.md",
+      "title": "Petualangan Gudang Kaleng dan Kesialan Universal",
+      "path": "gemini/benda/020 Persediaan/persediaan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.490027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_aromaterapi.md",
+      "title": "Konspirasi Minyak Atsiri dan Kepanikan Terstruktur",
+      "path": "gemini/benda/020 Persediaan/persediaan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.490027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_asap_tebal.md",
+      "title": "Monumen Briket Bebek Pak Parno",
+      "path": "gemini/benda/020 Persediaan/persediaan_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.491299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_asinan_acar.md",
+      "title": "Krisis Krusial Kumpulan Kubis",
+      "path": "gemini/benda/020 Persediaan/persediaan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.491299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_aspirin.md",
+      "title": "Kepala Berdenyut di Negeri Selai",
+      "path": "gemini/benda/020 Persediaan/persediaan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.491299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_atap_genteng.md",
+      "title": "Kepanikan Merayap di Atas Kepala",
+      "path": "gemini/benda/020 Persediaan/persediaan_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.492793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_babi_hutan.md",
+      "title": "Misteri Cadangan Umbi Kiamat",
+      "path": "gemini/benda/020 Persediaan/persediaan_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.492793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_baca_pidato.md",
+      "title": "Opera Sabun Tutup Botol Soda",
+      "path": "gemini/benda/020 Persediaan/persediaan_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.494019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_bahasa_hewan.md",
+      "title": "Insiden Tumpukan Sendok Garpu",
+      "path": "gemini/benda/020 Persediaan/persediaan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.494019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_bahasa_non-verbal.md",
+      "title": "Saga Alat Tulis Kantor Antah Berantah",
+      "path": "gemini/benda/020 Persediaan/persediaan_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.495000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_baju_selam.md",
+      "title": "Gudang Penyimpanan Peralatan Selam Antah Berantah",
+      "path": "gemini/benda/020 Persediaan/persediaan_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.495000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_baking_soda.md",
+      "title": "Stabilitas Alkali di Lorong Tiga",
+      "path": "gemini/benda/020 Persediaan/persediaan_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.495000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_balai_kota.md",
+      "title": "Krisis Jangka Jepit Mengguncang Pemerintahan",
+      "path": "gemini/benda/020 Persediaan/persediaan_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.496289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_balapan_karung.md",
+      "title": "Logika Karung dan Gravitasi Persediaan",
+      "path": "gemini/benda/020 Persediaan/persediaan_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.496289+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_balon_udara_mainan.md",
+      "title": "Audit Udara Panas",
+      "path": "gemini/benda/020 Persediaan/persediaan_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.497307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_banana_split.md",
+      "title": "Anomali Pencernaan Pencuci Mulut",
+      "path": "gemini/benda/020 Persediaan/persediaan_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.497307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_bangku_sekolah.md",
+      "title": "Perkara Kursi Di Bawah Angin Pendidikan",
+      "path": "gemini/benda/020 Persediaan/persediaan_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.497307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_bantal_leher.md",
+      "title": "Insiden Kurva Serviks Nasional",
+      "path": "gemini/benda/020 Persediaan/persediaan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.498332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_barang_KW_imitasi.md",
+      "title": "Gudang Penuh Tanda Tanya",
+      "path": "gemini/benda/020 Persediaan/persediaan_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.499356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_barang_dari_kayu.md",
+      "title": "Rahasia Serat Pohon Paling Dicari",
+      "path": "gemini/benda/020 Persediaan/persediaan_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.499356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_barang_sekali_pakai.md",
+      "title": "Kepanikan Topi Koboi Sedotan Mini",
+      "path": "gemini/benda/020 Persediaan/persediaan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.499356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_baterai.md",
+      "title": "Kepanikan Alkaline Skala Kantor",
+      "path": "gemini/benda/020 Persediaan/persediaan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.500381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_batu_karang.md",
+      "title": "Audit Mineral Maritim Mendesak",
+      "path": "gemini/benda/020 Persediaan/persediaan_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.500381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_batu_permata.md",
+      "title": "Krisis Kerenyahan Global Skala Lokal",
+      "path": "gemini/benda/020 Persediaan/persediaan_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.501424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_batu_sungai.md",
+      "title": "Departemen Yang Sebenarnya Tidak Perlu Ada",
+      "path": "gemini/benda/020 Persediaan/persediaan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.501424+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_bayam.md",
+      "title": "Kekacauan Klorofil Kompleks Harmoni",
+      "path": "gemini/benda/020 Persediaan/persediaan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.502454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_belajar_sistem_flashcard.md",
+      "title": "Operasi Kartu Kecil Penyelamat Dunia",
+      "path": "gemini/benda/020 Persediaan/persediaan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.502454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_bengkel_servis_perbaikan.md",
+      "title": "Misteri Kunci Pas Ukuran Tak Terhingga",
+      "path": "gemini/benda/020 Persediaan/persediaan_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.503478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_benih.md",
+      "title": "Gudang Benih Menuju Entah Berantah",
+      "path": "gemini/benda/020 Persediaan/persediaan_benih.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.503478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_berburu.md",
+      "title": "Urgensi Mendapatkan Stapler Ungu",
+      "path": "gemini/benda/020 Persediaan/persediaan_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.504503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_bintang_laut.md",
+      "title": "Bencana Suplai Pantai Pasir Kinetik",
+      "path": "gemini/benda/020 Persediaan/persediaan_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.504503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_bis_kota.md",
+      "title": "Logistik Asa di Tengah Kemacetan",
+      "path": "gemini/benda/020 Persediaan/persediaan_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.504503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_blender_dapur.md",
+      "title": "Tragedi Blender Kuantum dan Invasi Kacang Polong",
+      "path": "gemini/benda/020 Persediaan/persediaan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.505527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_bola_kristal.md",
+      "title": "Manifesto Mentega Kacang",
+      "path": "gemini/benda/020 Persediaan/persediaan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.505527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_bor_tanah.md",
+      "title": "Operasi Penggalian Biskuit Jahe",
+      "path": "gemini/benda/020 Persediaan/persediaan_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.506557+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_botol_susu_bayi.md",
+      "title": "Operasi Senyap Pengadaan Dot",
+      "path": "gemini/benda/020 Persediaan/persediaan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.506557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_branding_produk.md",
+      "title": "Spons Ukulele dan Seni Menjual Kemustahilan",
+      "path": "gemini/benda/020 Persediaan/persediaan_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.507581+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_brownies_coklat.md",
+      "title": "Krisis Cokelat di Kedalaman Bumi",
+      "path": "gemini/benda/020 Persediaan/persediaan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.507581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_buah_apukat.md",
+      "title": "Misteri Alpukat di Lorong Fiksi Ilmiah",
+      "path": "gemini/benda/020 Persediaan/persediaan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.508606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_bubur_(konteks__makanan).md",
+      "title": "Operasi Penyelamatan Semangkuk Kenyang",
+      "path": "gemini/benda/020 Persediaan/persediaan_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.508606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_buku_bergambar.md",
+      "title": "Operasi Ilustrasi Sepatu Roda",
+      "path": "gemini/benda/020 Persediaan/persediaan_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.508606+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_buku_mewarnai.md",
+      "title": "Kepanikan Pola Geometris Nasional",
+      "path": "gemini/benda/020 Persediaan/persediaan_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.509842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_buku_pelajaran_bahasa_inggris.md",
+      "title": "Konspirasi Kata Kerja Tak Beraturan",
+      "path": "gemini/benda/020 Persediaan/persediaan_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.509842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_buku_tahunan.md",
+      "title": "Kepanikan Tahunan Gudang Absurditas",
+      "path": "gemini/benda/020 Persediaan/persediaan_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.510889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_buku_teka-teki_silang.md",
+      "title": "Krisis Biskuit dan Konspirasi KotakKotak",
+      "path": "gemini/benda/020 Persediaan/persediaan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.510889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_bunga_bangkai.md",
+      "title": "Kepanikan Aroma Raksasa Kompleks Melati",
+      "path": "gemini/benda/020 Persediaan/persediaan_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.511937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_bungkus_dari_daun_pisang.md",
+      "title": "Krisis Daun Pisang Tingkat Nasional",
+      "path": "gemini/benda/020 Persediaan/persediaan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.511937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_burung_dodo.md",
+      "title": "Audit Fauna yang Agak Meragukan",
+      "path": "gemini/benda/020 Persediaan/persediaan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.512939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_cacing_tanah.md",
+      "title": "Menghitung Lumbricus di Ujung Jarum",
+      "path": "gemini/benda/020 Persediaan/persediaan_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.512939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_cahaya_bulan.md",
+      "title": "Stok Bulan Purnama Butuh Pengawalan",
+      "path": "gemini/benda/020 Persediaan/persediaan_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.512939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_capybara.md",
+      "title": "Hewan Pengerat Penyelamat Peradaban Skala RT",
+      "path": "gemini/benda/020 Persediaan/persediaan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.514327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_cara_baru_pengawetan_makanan.md",
+      "title": "Kisah Nyata Cadangan Pangan Emosional",
+      "path": "gemini/benda/020 Persediaan/persediaan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.514327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_cat_air.md",
+      "title": "Krisis Pigmen Paling Biru",
+      "path": "gemini/benda/020 Persediaan/persediaan_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.514327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_cawan_mangkok.md",
+      "title": "Kepanikan Cawan Nomor Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.515694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_celengan.md",
+      "title": "Kepanikan Nasional Audit Lubang Koin",
+      "path": "gemini/benda/020 Persediaan/persediaan_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.515694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_cengkeh.md",
+      "title": "Krisis Aroma Nasional yang Tak Terduga",
+      "path": "gemini/benda/020 Persediaan/persediaan_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.516696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_centaur.md",
+      "title": "Operasi Senyap Pengganda Kertas Karbon",
+      "path": "gemini/benda/020 Persediaan/persediaan_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.516696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_cerita_versi_revisionis.md",
+      "title": "Riwayat Kardus Dan Revisi Bencana",
+      "path": "gemini/benda/020 Persediaan/persediaan_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.516696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_cheat_game.md",
+      "title": "Kode Konspirasi Kebutuhan Pokok",
+      "path": "gemini/benda/020 Persediaan/persediaan_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.517993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_cosplay.md",
+      "title": "Misteri Kostum Kapten Atau Lap Pel",
+      "path": "gemini/benda/020 Persediaan/persediaan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.517993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_cryptozoology.md",
+      "title": "Gudang Ganjil Pengadaan Makhluk Misterius",
+      "path": "gemini/benda/020 Persediaan/persediaan_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.517993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_cumi-cumi.md",
+      "title": "Masalah Tinta yang Tak Terduga",
+      "path": "gemini/benda/020 Persediaan/persediaan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.519342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_dadu.md",
+      "title": "Angka Enam yang Hilang di Lembar Ketiga",
+      "path": "gemini/benda/020 Persediaan/persediaan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.519342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Nutrisi Nihilistik dan Tumpukan Terakhir",
+      "path": "gemini/benda/020 Persediaan/persediaan_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.520344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_dasar_palung_mariana.md",
+      "title": "Ekspedisi Bawah Sadar Samudera",
+      "path": "gemini/benda/020 Persediaan/persediaan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.520344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_daun_kering.md",
+      "title": "Balada Daun Kering dan Kepanikan Tingkat Kompleks",
+      "path": "gemini/benda/020 Persediaan/persediaan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.521188+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_debu.md",
+      "title": "Gumpalan Kelabu di Gudang Penuh Harapan",
+      "path": "gemini/benda/020 Persediaan/persediaan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.521188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_deja_vu.md",
+      "title": "Stok Opname Berulang Sampai Kiamat",
+      "path": "gemini/benda/020 Persediaan/persediaan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.522244+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "persediaan_dendeng.md",
+      "title": "Deposito Daging Kering Nasional Dalam Bahaya",
+      "path": "gemini/benda/020 Persediaan/persediaan_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.523252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_di_atas_meja_makan.md",
+      "title": "Meja Makan Yang Lebih Tahu",
+      "path": "gemini/benda/020 Persediaan/persediaan_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.523252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_diet_paleo.md",
+      "title": "Saga Ubi Jalar yang Lenyap",
+      "path": "gemini/benda/020 Persediaan/persediaan_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.523252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_dispenser.md",
+      "title": "Geger Air Galon Ganjil",
+      "path": "gemini/benda/020 Persediaan/persediaan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.524662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_dodecahedron.md",
+      "title": "Bentuk Geometris yang Merepotkan Itu",
+      "path": "gemini/benda/020 Persediaan/persediaan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.524662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_dramatic_entrance.md",
+      "title": "Anomali Teh Kamomil dan Banjir Sumbat Karet",
+      "path": "gemini/benda/020 Persediaan/persediaan_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.526209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_dramatic_exit.md",
+      "title": "Gudang Nasib Penghapus Papan Tulis",
+      "path": "gemini/benda/020 Persediaan/persediaan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.526209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_dungeon_gelap.md",
+      "title": "Ekspedisi Penyesuaian Stok di Kegelapan Abadi",
+      "path": "gemini/benda/020 Persediaan/persediaan_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.527211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_durian.md",
+      "title": "Aroma Kewajiban Kompleks Melati",
+      "path": "gemini/benda/020 Persediaan/persediaan_durian.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.527211+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Gudang Penuh Kejutan Tersembunyi",
+      "path": "gemini/benda/020 Persediaan/persediaan_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.528385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_efek_placebo.md",
+      "title": "Misteri Formulir Mujarab Kota Praja",
+      "path": "gemini/benda/020 Persediaan/persediaan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.528385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ekspresi_wajah.md",
+      "title": "Manajemen Emosi Rak Minimarket",
+      "path": "gemini/benda/020 Persediaan/persediaan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.529387+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_emas_sepuhan.md",
+      "title": "Logam Kuning Penghias Lemari",
+      "path": "gemini/benda/020 Persediaan/persediaan_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.529387+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_emoji_dan_atau_emoticon.md",
+      "title": "Krisis Senyum Tipis Nasional",
+      "path": "gemini/benda/020 Persediaan/persediaan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.530319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ending_alternatif.md",
+      "title": "Hari Ketika Semir Sepatu Menyelamatkan Semesta Mungkin",
+      "path": "gemini/benda/020 Persediaan/persediaan_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.530319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_flash_disk.md",
+      "title": "Bencana Birokrasi Berujung Biskuit",
+      "path": "gemini/benda/020 Persediaan/persediaan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.531321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_font_pairing.md",
+      "title": "Bencana Huruf Miring Kota Sempit",
+      "path": "gemini/benda/020 Persediaan/persediaan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.531321+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_food_court.md",
+      "title": "Anomali Logistik Pusat Jajan Sentosa",
+      "path": "gemini/benda/020 Persediaan/persediaan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.531321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_foto_orang_penting_di_dinding.md",
+      "title": "Bingkai Keramat Pemakan Kertas Toilet",
+      "path": "gemini/benda/020 Persediaan/persediaan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.532655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_fotokopi.md",
+      "title": "Kertas Terakhir Sebelum Kiamat Kantor",
+      "path": "gemini/benda/020 Persediaan/persediaan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.532655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_game_RPG.md",
+      "title": "Realitas Terbatas Kapasitas Inventaris",
+      "path": "gemini/benda/020 Persediaan/persediaan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.533657+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_game_open_world.md",
+      "title": "Manifesto Gudang Belakang dan Sebongkah Keju Kadaluwarsa",
+      "path": "gemini/benda/020 Persediaan/persediaan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.534124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ganggang.md",
+      "title": "Kepanikan Hijau di Sudut Kompleks Permai",
+      "path": "gemini/benda/020 Persediaan/persediaan_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.534124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_gantungan_baju.md",
+      "title": "Krisis Hanger Nasional Skala Mikro",
+      "path": "gemini/benda/020 Persediaan/persediaan_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.535126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_garansi.md",
+      "title": "Nasib Buruk dan Formulir Rangkap Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.535126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_gaya_dramatis.md",
+      "title": "Tragedi Biskuit Jahe Terakhir",
+      "path": "gemini/benda/020 Persediaan/persediaan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.535126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_gayung_air.md",
+      "title": "Audit Gayung Bikin Puyeng",
+      "path": "gemini/benda/020 Persediaan/persediaan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.536449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_genangan.md",
+      "title": "Riwayat Basah Tumpukan Tak Berguna",
+      "path": "gemini/benda/020 Persediaan/persediaan_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.536449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_gergaji.md",
+      "title": "Kegentingan Inventaris Gergaji Kota Praja",
+      "path": "gemini/benda/020 Persediaan/persediaan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.536449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_gorong-gorong_kota.md",
+      "title": "Ekspedisi Epik Menuju Entitas Stok Selokan",
+      "path": "gemini/benda/020 Persediaan/persediaan_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.537809+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_gramafon.md",
+      "title": "Orkestrasi Pengadaan Isi Staples",
+      "path": "gemini/benda/020 Persediaan/persediaan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.537809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_green_energy.md",
+      "title": "Persediaan Terang Benderang",
+      "path": "gemini/benda/020 Persediaan/persediaan_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.538811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_hadiah_promo.md",
+      "title": "Hari Baik untuk Kehabisan Sampo Anti-Ketombe",
+      "path": "gemini/benda/020 Persediaan/persediaan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.538811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_handuk_mandi.md",
+      "title": "Insiden Serat Katun yang Mengkhawatirkan",
+      "path": "gemini/benda/020 Persediaan/persediaan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.538811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_happily_ever_after.md",
+      "title": "Operasi Piknik Pasca-Apokalips Mini",
+      "path": "gemini/benda/020 Persediaan/persediaan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.540101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_hiasan_dinding.md",
+      "title": "Ketika Stok Selotip Bertemu Takdir Dinding",
+      "path": "gemini/benda/020 Persediaan/persediaan_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.540101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_hidroponik.md",
+      "title": "Kebun Vertikal Berbisik Rahasia Nutrisi",
+      "path": "gemini/benda/020 Persediaan/persediaan_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.540101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_higienitas.md",
+      "title": "Krisis Busa di Kota Bersinar",
+      "path": "gemini/benda/020 Persediaan/persediaan_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.541603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_hompimpa.md",
+      "title": "Konsekuensi Logis Sebungkus Biskuit Marie",
+      "path": "gemini/benda/020 Persediaan/persediaan_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.541603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_idle_game.md",
+      "title": "Gudang Kosong Yang Selalu Penuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.542611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_igloo.md",
+      "title": "Manual Operasional Igloo Darurat",
+      "path": "gemini/benda/020 Persediaan/persediaan_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.542611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ikan_bandeng.md",
+      "title": "Polemik Presisi Perikanan Pesisir",
+      "path": "gemini/benda/020 Persediaan/persediaan_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.543839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ikan_kepala.md",
+      "title": "Audit Aroma Amis Tak Terduga",
+      "path": "gemini/benda/020 Persediaan/persediaan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.543839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ikan_sidat.md",
+      "title": "Gonjang Ganjing Gudang Glondong",
+      "path": "gemini/benda/020 Persediaan/persediaan_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.544841+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "persediaan_info_genetik_DNA.md",
+      "title": "Misteri Molekul Makanan Beku",
+      "path": "gemini/benda/020 Persediaan/persediaan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.544841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_interpretive_dance.md",
+      "title": "Tarian Stokastik Penjepit Kertas",
+      "path": "gemini/benda/020 Persediaan/persediaan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.544841+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kepanikan Merah Jambu Fluoresen Tipe Tujuh B",
+      "path": "gemini/benda/020 Persediaan/persediaan_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.546197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_irigasi.md",
+      "title": "Ketika Air Meminta Roti Bakar",
+      "path": "gemini/benda/020 Persediaan/persediaan_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.546197+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_jadwal_mendadak.md",
+      "title": "Krisis Kukis Kunjungan Kilat",
+      "path": "gemini/benda/020 Persediaan/persediaan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.547199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_jahe.md",
+      "title": "Akar Masalah yang Menghangatkan Perut",
+      "path": "gemini/benda/020 Persediaan/persediaan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.547626+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_jaket.md",
+      "title": "Koleksi Jaket Menjelang Kiamat Parsial",
+      "path": "gemini/benda/020 Persediaan/persediaan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.547626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_jaket_hujan.md",
+      "title": "Warisan Kuning Anti Basah",
+      "path": "gemini/benda/020 Persediaan/persediaan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.548628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_jam_pasir.md",
+      "title": "Manual Pengoperasian Pasir Berjalan",
+      "path": "gemini/benda/020 Persediaan/persediaan_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.548628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_jam_saku.md",
+      "title": "Konspirasi Tik-tok di Lorong Sembako",
+      "path": "gemini/benda/020 Persediaan/persediaan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.549453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_jamu_tradisional.md",
+      "title": "Riwayat Ganjil Rimpang yang Terpancar",
+      "path": "gemini/benda/020 Persediaan/persediaan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.549989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_jamur_truffle.md",
+      "title": "Catatan Kaki Jamur Yang Hilang",
+      "path": "gemini/benda/020 Persediaan/persediaan_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.549989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_jaring_laba-laba.md",
+      "title": "Inspeksi Sutra dan Selai Aprikot",
+      "path": "gemini/benda/020 Persediaan/persediaan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.549989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_jaring_nelayan.md",
+      "title": "Jaring Takdir Atau Hanya Jaring Ikan",
+      "path": "gemini/benda/020 Persediaan/persediaan_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.551203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_jaringan_server.md",
+      "title": "Stok Kopi Nol Koma Nol Satu",
+      "path": "gemini/benda/020 Persediaan/persediaan_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.551203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_jebakan_perangkap.md",
+      "title": "Anomali Gurih di Apartemen Dahlia",
+      "path": "gemini/benda/020 Persediaan/persediaan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.552380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_jimat_keberuntungan.md",
+      "title": "Departemen Penyimpanan Barang Hampir Berguna",
+      "path": "gemini/benda/020 Persediaan/persediaan_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.552380+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "persediaan_jump_scare.md",
+      "title": "Audit Kejutan di Lorong Tiga Belas Setengah",
+      "path": "gemini/benda/020 Persediaan/persediaan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.553242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kaca_pembesar.md",
+      "title": "Misteri Menipisnya Tinta Departemen Entah Apa",
+      "path": "gemini/benda/020 Persediaan/persediaan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.553242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kain_lap.md",
+      "title": "Insiden Serat Penyerap Ultra",
+      "path": "gemini/benda/020 Persediaan/persediaan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.554245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kain_sutra.md",
+      "title": "Misteri Kemilau yang Tak Terduga",
+      "path": "gemini/benda/020 Persediaan/persediaan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.555380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kaktus.md",
+      "title": "Gudang Duri Situasional Barnaby",
+      "path": "gemini/benda/020 Persediaan/persediaan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.556535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_kaldu.md",
+      "title": "Bencana Cairan Bening Desa Pucangsari",
+      "path": "gemini/benda/020 Persediaan/persediaan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.557546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kalender_meja.md",
+      "title": "Kasus Menghilangnya Penjepit Kertas Nomor Sepuluh",
+      "path": "gemini/benda/020 Persediaan/persediaan_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.557546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_kalkun.md",
+      "title": "Tragedi Besar Unggas Garingging",
+      "path": "gemini/benda/020 Persediaan/persediaan_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.559035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_kamera_pinhole.md",
+      "title": "Cahaya Redup Di Ujung Gudang",
+      "path": "gemini/benda/020 Persediaan/persediaan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.559035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kaos_sablon.md",
+      "title": "Kaos Penghilang Rasa Bersalah dan Misteri Spreadsheet yang Melengkung",
+      "path": "gemini/benda/020 Persediaan/persediaan_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.560442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kapak_batu.md",
+      "title": "Catatan Batu Departemen Persediaan",
+      "path": "gemini/benda/020 Persediaan/persediaan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.560442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_kapur_barus_(camphor).md",
+      "title": "Drama Penggudangan Kapur Barus Tingkat Molekuler",
+      "path": "gemini/benda/020 Persediaan/persediaan_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.561445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_karaoke.md",
+      "title": "Nyanyian Sumbang dan Misteri Penyusutan Kacang",
+      "path": "gemini/benda/020 Persediaan/persediaan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.561965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_karet_gelang.md",
+      "title": "Lentur Menyongsong Ketidakpastian",
+      "path": "gemini/benda/020 Persediaan/persediaan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.561965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_karnaval.md",
+      "title": "Pesta Riang Kurang Pasokan",
+      "path": "gemini/benda/020 Persediaan/persediaan_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.562967+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_kartu_kredit.md",
+      "title": "Krisis Moneter Emosional Global",
+      "path": "gemini/benda/020 Persediaan/persediaan_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.562967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kartu_remi.md",
+      "title": "Operasi Penyelamatan Jack Sekop",
+      "path": "gemini/benda/020 Persediaan/persediaan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.563789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_karung_goni.md",
+      "title": "Misteri Serat Rami Gudang Tujuh G",
+      "path": "gemini/benda/020 Persediaan/persediaan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.563789+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kastil_kuno.md",
+      "title": "Logistik Puri Goyah",
+      "path": "gemini/benda/020 Persediaan/persediaan_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.564791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kata-kata_motivasi.md",
+      "title": "Balada Biskuit Beku dan Bualan Bersemangat",
+      "path": "gemini/benda/020 Persediaan/persediaan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.564791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_kayu_bakar.md",
+      "title": "Algoritma Akumulasi Bahan Bakar Organik",
+      "path": "gemini/benda/020 Persediaan/persediaan_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.564791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_keamanan_siber.md",
+      "title": "Algoritma Renyah Pelindung Kudapan",
+      "path": "gemini/benda/020 Persediaan/persediaan_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.566084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kebun_buah.md",
+      "title": "Insiden Apokat Alabaster",
+      "path": "gemini/benda/020 Persediaan/persediaan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.566084+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kecap_manis.md",
+      "title": "Operasi Senyap Menyelamatkan Kecap",
+      "path": "gemini/benda/020 Persediaan/persediaan_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.566084+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kecepatan_download.md",
+      "title": "Megabit Menuju Mimpi Manis",
+      "path": "gemini/benda/020 Persediaan/persediaan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.567430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kedelai.md",
+      "title": "Perkara Biji Bulat di Negeri Kotak",
+      "path": "gemini/benda/020 Persediaan/persediaan_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.567430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kelinci.md",
+      "title": "Logistik Lepus Absurdus",
+      "path": "gemini/benda/020 Persediaan/persediaan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.568432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kemenyan.md",
+      "title": "Aroma Akhir Zaman Versi Kotamadya",
+      "path": "gemini/benda/020 Persediaan/persediaan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.568432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kenaikan_gaji.md",
+      "title": "Laporan Tahunan Kekurangan Jepitan Kertas Bendy Tipe Tiga",
+      "path": "gemini/benda/020 Persediaan/persediaan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.568432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kenaikan_pangkat.md",
+      "title": "Misteri Stapler Emas dan Krisis Kertas Toilet",
+      "path": "gemini/benda/020 Persediaan/persediaan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.569780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_keramik_antik.md",
+      "title": "Guci Itu Bergerak Sedikit Ke Kiri",
+      "path": "gemini/benda/020 Persediaan/persediaan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.569780+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kertas_karbon.md",
+      "title": "Operasi Tinta Biru Yang Hampir Mustahil",
+      "path": "gemini/benda/020 Persediaan/persediaan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.571218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_keyboard_komputer.md",
+      "title": "Misteri Huruf T yang Hilang",
+      "path": "gemini/benda/020 Persediaan/persediaan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.571218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kincir_angin.md",
+      "title": "Audit Absurditas di Bukit Angin Ungu",
+      "path": "gemini/benda/020 Persediaan/persediaan_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.572637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kloning_makhluk.md",
+      "title": "Audit Unggas Purba Berakhir Ricuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.572637+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "persediaan_kolam_hias.md",
+      "title": "Perkara Serbuk Sunyi dan Rumput Laut Anti Gosip",
+      "path": "gemini/benda/020 Persediaan/persediaan_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.573673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kolam_renang.md",
+      "title": "Cairan Penyimpanan Paling Efisien",
+      "path": "gemini/benda/020 Persediaan/persediaan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.573673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kolong_tempat_tidur.md",
+      "title": "Misteri Renyah Di Bawah Ranjang",
+      "path": "gemini/benda/020 Persediaan/persediaan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.574695+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "persediaan_komik_jepang_(manga).md",
+      "title": "Insiden Ilustrasi Inferior di Sektor Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.574695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_kotak_kardus.md",
+      "title": "Riwayat Gundukan Cokelat Misterius",
+      "path": "gemini/benda/020 Persediaan/persediaan_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.575838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kotak_pensil.md",
+      "title": "Elegi Sebuah Tempat Alat Tulis",
+      "path": "gemini/benda/020 Persediaan/persediaan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.576279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kuburan_kapal.md",
+      "title": "Manual Muatan Kapal Karam",
+      "path": "gemini/benda/020 Persediaan/persediaan_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.576279+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "persediaan_kubus_rubik.md",
+      "title": "Bencana Persegi di Gudang Nomor Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.577281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kuda_nil.md",
+      "title": "Mamalia Gambut Penyusut Stok",
+      "path": "gemini/benda/020 Persediaan/persediaan_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.577281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kue_macaron.md",
+      "title": "Petaka Persediaan Pastri Presisi",
+      "path": "gemini/benda/020 Persediaan/persediaan_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.578099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kue_mochi.md",
+      "title": "Prosedur Tetap Pengelolaan Kudapan Kenyal",
+      "path": "gemini/benda/020 Persediaan/persediaan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.578099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kunci_inggris.md",
+      "title": "Alat Itu Hanya Ingin Dimengerti",
+      "path": "gemini/benda/020 Persediaan/persediaan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.579101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_kupon_diskon.md",
+      "title": "Kudeta Gudang Demi Selembar Diskon",
+      "path": "gemini/benda/020 Persediaan/persediaan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.579101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kupu-kupu.md",
+      "title": "Logika Tumpul dan Logam Berkilau",
+      "path": "gemini/benda/020 Persediaan/persediaan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.579101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kursi_beroda.md",
+      "title": "Misteri Roda Keempat Yang Lenyap",
+      "path": "gemini/benda/020 Persediaan/persediaan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.580467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_kursi_goyang.md",
+      "title": "Misteri Goyangan Penyimpanan yang Tak Terduga",
+      "path": "gemini/benda/020 Persediaan/persediaan_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.580467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_label_harga.md",
+      "title": "Gudang Angka Ganjil di Lorong Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.580467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_labirin.md",
+      "title": "Gudang Penyimpanan Jiwa yang Tersesat",
+      "path": "gemini/benda/020 Persediaan/persediaan_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.581825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_lada_hitam.md",
+      "title": "Kepanikan Lada Hitam Melanda Kompleks",
+      "path": "gemini/benda/020 Persediaan/persediaan_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.581825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_lagu_anak-anak.md",
+      "title": "Logam Tipis Berpindah Tempat",
+      "path": "gemini/benda/020 Persediaan/persediaan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.582827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_lagu_jadul.md",
+      "title": "Krisis Vinil Sang Kolektor Kaleng",
+      "path": "gemini/benda/020 Persediaan/persediaan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.582827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_lampu_petromax.md",
+      "title": "Pusaka Terang Benderang Keluarga Purnomo",
+      "path": "gemini/benda/020 Persediaan/persediaan_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.582827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_lampu_sorot.md",
+      "title": "Kisah Tragis Penjepit Kertas di Bawah Cahaya Abadi",
+      "path": "gemini/benda/020 Persediaan/persediaan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.584138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_lampu_tidur.md",
+      "title": "Kepanikan Biskuit dan Konspirasi Lampu Tidur",
+      "path": "gemini/benda/020 Persediaan/persediaan_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.584138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_layout_dark_mode.md",
+      "title": "Kegelapan Mengintai Stok Kertas Kantor",
+      "path": "gemini/benda/020 Persediaan/persediaan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.584138+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_lilin_ulang_tahun.md",
+      "title": "Fenomena Lelehan Lilin Nasional",
+      "path": "gemini/benda/020 Persediaan/persediaan_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.585140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_loket.md",
+      "title": "Birokrasi Mungkin Memakan Jiwa Anda",
+      "path": "gemini/benda/020 Persediaan/persediaan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.585140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mahkota.md",
+      "title": "Drama Logistik Kerajaan Minimarket",
+      "path": "gemini/benda/020 Persediaan/persediaan_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.586484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mahluk_mitologi.md",
+      "title": "Departemen Ketahanan Pangan Makhluk Halus",
+      "path": "gemini/benda/020 Persediaan/persediaan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.586484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_main_hujan.md",
+      "title": "Manual Mengakali Gerimis",
+      "path": "gemini/benda/020 Persediaan/persediaan_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.586484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_majalah_fesyen.md",
+      "title": "Strategi Pakaian Musim Dingin di Bulan Juli",
+      "path": "gemini/benda/020 Persediaan/persediaan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.587902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_makanan_impor.md",
+      "title": "Keju Punah Sebelum Kiamat",
+      "path": "gemini/benda/020 Persediaan/persediaan_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.587902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_makanan_manis.md",
+      "title": "Kota Gigit Manis Menghadapi Kepahitan",
+      "path": "gemini/benda/020 Persediaan/persediaan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.588950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_makanan_mentah.md",
+      "title": "Stok Pangan Sebelum Musim Kawin Kutu Kasur",
+      "path": "gemini/benda/020 Persediaan/persediaan_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.590019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_manisan.md",
+      "title": "Harmoni Sukrosa Subteranean",
+      "path": "gemini/benda/020 Persediaan/persediaan_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.590019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_map_folder.md",
+      "title": "Nasib Map Biru Penyimpan Ketiadaan",
+      "path": "gemini/benda/020 Persediaan/persediaan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.591020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_marmer.md",
+      "title": "Marmer Megah Milik Entah Siapa",
+      "path": "gemini/benda/020 Persediaan/persediaan_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.591020+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_masker_wajah.md",
+      "title": "Dilema Timun di Ambang Pintu",
+      "path": "gemini/benda/020 Persediaan/persediaan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.592239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_maskot_hewan.md",
+      "title": "Ode untuk Stok yang Lenyap dan Berang Berang Berkeringat",
+      "path": "gemini/benda/020 Persediaan/persediaan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.592239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mata_kucing.md",
+      "title": "Krisis Kelereng Hitam dan Kegelisahan Klip Angsa",
+      "path": "gemini/benda/020 Persediaan/persediaan_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.593241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_medali.md",
+      "title": "Kronik Kilau Kepingan Kurang Penting",
+      "path": "gemini/benda/020 Persediaan/persediaan_medali.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.593241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_medusa.md",
+      "title": "Kegagalan Logistik Selai Antargalaksi",
+      "path": "gemini/benda/020 Persediaan/persediaan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.593241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_meja_bundar_ksatria.md",
+      "title": "Dilema Biskuit Terakhir Di Meja Agak Bundar",
+      "path": "gemini/benda/020 Persediaan/persediaan_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.594549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_meme_lucu.md",
+      "title": "TawaKalengDanAkhirZaman",
+      "path": "gemini/benda/020 Persediaan/persediaan_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.594549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mengukus_(steaming).md",
+      "title": "Misteri Kukusan Kaus Kaki Kiri",
+      "path": "gemini/benda/020 Persediaan/persediaan_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.595551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mentega.md",
+      "title": "Kepanikan Kuning di Kramat Jati Palsu",
+      "path": "gemini/benda/020 Persediaan/persediaan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.595959+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_mercusuar.md",
+      "title": "Suatu Teori Konspirasi Mengenai Stok Biskuit",
+      "path": "gemini/benda/020 Persediaan/persediaan_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.595959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mesin_jet.md",
+      "title": "Inventarisasi Turbin Atau Alat Tulis",
+      "path": "gemini/benda/020 Persediaan/persediaan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.596961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mesin_tik.md",
+      "title": "Balada Formulir Hilang dan Logika Bengkok",
+      "path": "gemini/benda/020 Persediaan/persediaan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.596961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_mesin_uap.md",
+      "title": "Kisah Rumit Mesin dan Biskuit Hilang",
+      "path": "gemini/benda/020 Persediaan/persediaan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.596961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_meteor_jatuh.md",
+      "title": "Kepanikan Aroma Durian di Blok C",
+      "path": "gemini/benda/020 Persediaan/persediaan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.598312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_metode_modern_pesugihan_instan.md",
+      "title": "Manual Manajemen Stok Metafisik",
+      "path": "gemini/benda/020 Persediaan/persediaan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.598312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mikrotransaksi.md",
+      "title": "Misteri Menipisnya Stok Perekat Universal",
+      "path": "gemini/benda/020 Persediaan/persediaan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.598312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_minotaur.md",
+      "title": "Tanduk Karet dan Kekacauan Inventaris",
+      "path": "gemini/benda/020 Persediaan/persediaan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.599648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_minuman_kaleng.md",
+      "title": "Kegemparan Karbonasi di Kolong Dapur",
+      "path": "gemini/benda/020 Persediaan/persediaan_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.599648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_minyak_goreng.md",
+      "title": "Keajaiban Licin di Lorong Sembilan",
+      "path": "gemini/benda/020 Persediaan/persediaan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.600649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_mixer_kue.md",
+      "title": "Misteri Menipisnya Adonan Fundamental",
+      "path": "gemini/benda/020 Persediaan/persediaan_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.600649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_monopoli.md",
+      "title": "Misteri Kelangkaan Jepit Jemuran Magenta",
+      "path": "gemini/benda/020 Persediaan/persediaan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.600649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Logistik Reptilia dan Krisis Kukis Jahe",
+      "path": "gemini/benda/020 Persediaan/persediaan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.601970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_nail_art.md",
+      "title": "Kepunahan Kuteks Koral Ketujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.601970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_nama_produk.md",
+      "title": "Kepunahan Massal Unit Penyangga Omega",
+      "path": "gemini/benda/020 Persediaan/persediaan_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.603370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_night_market.md",
+      "title": "Senjakala Stok Saus Sambal",
+      "path": "gemini/benda/020 Persediaan/persediaan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.603370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_nitrogen_cair.md",
+      "title": "Cairan Dingin Penentu Nasib Keripik",
+      "path": "gemini/benda/020 Persediaan/persediaan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.604671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_oksigen.md",
+      "title": "Hirupan Terakhir Sebelum Jam Makan Siang",
+      "path": "gemini/benda/020 Persediaan/persediaan_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.604671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_oli_mesin.md",
+      "title": "Kepanikan Viskositas Rendah",
+      "path": "gemini/benda/020 Persediaan/persediaan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.605671+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_oven_(utk_makanan).md",
+      "title": "Krisis Remah Di Bawah Atap Seng",
+      "path": "gemini/benda/020 Persediaan/persediaan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.606353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pabrik.md",
+      "title": "Elegi Untuk Ribuan Penghangat Jari Kelingking",
+      "path": "gemini/benda/020 Persediaan/persediaan_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.606353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pameran_budaya.md",
+      "title": "Dilema Kaus Kaki dan Pusaka Serbet Nasi",
+      "path": "gemini/benda/020 Persediaan/persediaan_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.607355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_panci_presto.md",
+      "title": "Bencana Kaleng Dalam Tekanan Tinggi",
+      "path": "gemini/benda/020 Persediaan/persediaan_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.607355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_paradoks.md",
+      "title": "Catatan Stok Yang Mungkin Ada Mungkin Tidak",
+      "path": "gemini/benda/020 Persediaan/persediaan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.607355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_partikel_subatomik.md",
+      "title": "Krisis Kuantum di Laci Meja Nomor Tiga",
+      "path": "gemini/benda/020 Persediaan/persediaan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.608659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pasar_malam.md",
+      "title": "Malam Jahanam Para Pedagang Kaus Kaki Bergaris",
+      "path": "gemini/benda/020 Persediaan/persediaan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.608659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_pasar_ternak.md",
+      "title": "Kegaduhan Inventaris Pasar Ternak Paling Stabil",
+      "path": "gemini/benda/020 Persediaan/persediaan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.609662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_patung_manusia_salju.md",
+      "title": "Proyek Frosty Abadi di Ruang Tamu",
+      "path": "gemini/benda/020 Persediaan/persediaan_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.610035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Revolusi Rak Roti Tawar",
+      "path": "gemini/benda/020 Persediaan/persediaan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.610035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_payung.md",
+      "title": "Musim Basah Paling Kering Sedunia",
+      "path": "gemini/benda/020 Persediaan/persediaan_payung.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.611037+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_pejabat_penting.md",
+      "title": "Jepit Kertas Penentu Nasib",
+      "path": "gemini/benda/020 Persediaan/persediaan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.611037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pelapisan_krom.md",
+      "title": "Departemen Peningkatan Kilau Aset",
+      "path": "gemini/benda/020 Persediaan/persediaan_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.611918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pelet_makanan_ternak.md",
+      "title": "Drama Pellet Di Kandang Unggas Bahagia",
+      "path": "gemini/benda/020 Persediaan/persediaan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.611918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pembajakan_(konteks_pertanian).md",
+      "title": "Anomali Agraris Tengah Malam",
+      "path": "gemini/benda/020 Persediaan/persediaan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.612920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pemotong_kuku.md",
+      "title": "Alat Pemelihara Kuku Negara",
+      "path": "gemini/benda/020 Persediaan/persediaan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.612920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_penghapus_karet.md",
+      "title": "Misteri Audit Elastomer Global",
+      "path": "gemini/benda/020 Persediaan/persediaan_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.612920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_penimbunan_(hoarding_disorder).md",
+      "title": "Perang Sendok Garpu Sekali Pakai",
+      "path": "gemini/benda/020 Persediaan/persediaan_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.614252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_penjilidan.md",
+      "title": "Rekat Tak Tergapai Di Lantai Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.614252+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "persediaan_penyeberangan_jalan.md",
+      "title": "Petualangan Trotoar Pak Broto",
+      "path": "gemini/benda/020 Persediaan/persediaan_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.615255+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_pepaya.md",
+      "title": "Anomali Papain di Sektor Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.615648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_percetakan.md",
+      "title": "Kronik Kertas Kusut dan Komite Klip",
+      "path": "gemini/benda/020 Persediaan/persediaan_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.615648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pergerakan_saham.md",
+      "title": "Nasib Saham di Ujung Selotip",
+      "path": "gemini/benda/020 Persediaan/persediaan_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.616650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_perhiasan_imitasi.md",
+      "title": "Kiamat Kecil di Gudang Perhiasan Plastik",
+      "path": "gemini/benda/020 Persediaan/persediaan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.616650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_permainan_bekel.md",
+      "title": "Regulasi Karet Bundar dan Kegelisahan Nasional",
+      "path": "gemini/benda/020 Persediaan/persediaan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.616650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_permainan_roguelike.md",
+      "title": "Hidup Adalah Kaleng Kacang Merah",
+      "path": "gemini/benda/020 Persediaan/persediaan_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.618037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_perpustakaan.md",
+      "title": "Perkara Penjepit Kertas Kiamat",
+      "path": "gemini/benda/020 Persediaan/persediaan_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.618037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_piala_kemenangan.md",
+      "title": "Trofi Kegemilangan dan Krisis Perekat Gamma Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.619190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Warna Biru Acar Timun",
+      "path": "gemini/benda/020 Persediaan/persediaan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.619829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_pintu_keluar.md",
+      "title": "Pintu Menuju Biskuit Terakhir",
+      "path": "gemini/benda/020 Persediaan/persediaan_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.619829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_pipa_pvc.md",
+      "title": "Proyek Perpipaan Skala Rukun Tetangga",
+      "path": "gemini/benda/020 Persediaan/persediaan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.620902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_piramid.md",
+      "title": "Kegaduhan Gudang Segitiga Abadi",
+      "path": "gemini/benda/020 Persediaan/persediaan_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.620902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_plat_nomer_kendaraan.md",
+      "title": "Angka Angka Angka dan Sedikit Kepanikan Logistik",
+      "path": "gemini/benda/020 Persediaan/persediaan_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.621927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_plot_twist.md",
+      "title": "Misteri Kaus Kaki Tunggal Di Lorong Waktu",
+      "path": "gemini/benda/020 Persediaan/persediaan_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.621927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pohon_sakura.md",
+      "title": "Departemen Urusan Kelopak Tunggal",
+      "path": "gemini/benda/020 Persediaan/persediaan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.622940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pojok_terpencil_kota.md",
+      "title": "Logistik Keresahan Kota Pinggiran",
+      "path": "gemini/benda/020 Persediaan/persediaan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.622940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pompa_vakum.md",
+      "title": "Misteri Penyusutan Biskuit Pak Broto",
+      "path": "gemini/benda/020 Persediaan/persediaan_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.623962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_popcorn.md",
+      "title": "Krisis Kernel Kolosal",
+      "path": "gemini/benda/020 Persediaan/persediaan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.623962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_powerbank.md",
+      "title": "Manusia Seribu Persen Daya",
+      "path": "gemini/benda/020 Persediaan/persediaan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.624993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_printer_dot_matrix.md",
+      "title": "Ratna dan Sajak Tengah Malam",
+      "path": "gemini/benda/020 Persediaan/persediaan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.624993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_proposal_bisnis.md",
+      "title": "Proposal Heksagonal Penyelamat Telinga",
+      "path": "gemini/benda/020 Persediaan/persediaan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.626018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_proyektor_presentasi.md",
+      "title": "Misteri Optik Gudang Persediaan Lantai Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.626018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pulau_terpencil.md",
+      "title": "Logistik Pulau Tropis Tanpa Nama",
+      "path": "gemini/benda/020 Persediaan/persediaan_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.627043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_pusat_oleh-oleh_khas.md",
+      "title": "Misteri Menipisnya Biji Kebahagiaan Lokal",
+      "path": "gemini/benda/020 Persediaan/persediaan_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.627043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_raja_midas.md",
+      "title": "Kilau yang Membuat Pegal Linu",
+      "path": "gemini/benda/020 Persediaan/persediaan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.627043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_rak_buku.md",
+      "title": "Anomali Rak Buku dan Krisis Kue Kering",
+      "path": "gemini/benda/020 Persediaan/persediaan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.628067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_ramalan_bintang.md",
+      "title": "Gudang Kosmik dan Nasib Sebuah Sarden",
+      "path": "gemini/benda/020 Persediaan/persediaan_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.628067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_rapat_rutin.md",
+      "title": "Rapat Penyelamatan Kancing Terakhir",
+      "path": "gemini/benda/020 Persediaan/persediaan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.629097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_rice_cooker.md",
+      "title": "Kepunahan Beras di Lorong Tiga",
+      "path": "gemini/benda/020 Persediaan/persediaan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.629097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_roda_keberuntungan.md",
+      "title": "Putaran Takdir di Gudang Kelontong",
+      "path": "gemini/benda/020 Persediaan/persediaan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.630122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_roller_coaster.md",
+      "title": "Persediaan Paling Berputar Sedunia",
+      "path": "gemini/benda/020 Persediaan/persediaan_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.630122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_rolling_pin_kayu.md",
+      "title": "Misteri Cadangan Terakhir Alat Penggilas Adonan",
+      "path": "gemini/benda/020 Persediaan/persediaan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.631147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ruang_istirahat.md",
+      "title": "Perkara Gula di Ambang Kewarasan",
+      "path": "gemini/benda/020 Persediaan/persediaan_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.631147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_rumput.md",
+      "title": "Sengketa Serat Sintetis Suburban",
+      "path": "gemini/benda/020 Persediaan/persediaan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.632172+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_sabuk_pengaman.md",
+      "title": "Klik Yang Menyelamatkan Cadangan Kacang Merah",
+      "path": "gemini/benda/020 Persediaan/persediaan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.632172+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_sabun_cuci_tangan.md",
+      "title": "Krisis Gelembung Lavender di Distrik Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.632172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_saham.md",
+      "title": "Bursa Efek Emosi Bergejolak",
+      "path": "gemini/benda/020 Persediaan/persediaan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.633523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_salon_kecantikan.md",
+      "title": "Konspirasi Kutikula dan Kargo Kosong",
+      "path": "gemini/benda/020 Persediaan/persediaan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.633523+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_saluran_got.md",
+      "title": "Operasi Selokan Gemilang",
+      "path": "gemini/benda/020 Persediaan/persediaan_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.634525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_santan_kelapa.md",
+      "title": "Anomali Rak Paling Bawah",
+      "path": "gemini/benda/020 Persediaan/persediaan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.634525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_saos_tomat.md",
+      "title": "Insiden Likopen Merah",
+      "path": "gemini/benda/020 Persediaan/persediaan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.635543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_saripati.md",
+      "title": "Kepanikan Global Skala Dapur Pribadi",
+      "path": "gemini/benda/020 Persediaan/persediaan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.635543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_scrabble.md",
+      "title": "Alfabet Mengalahkan Sarden Kalengan",
+      "path": "gemini/benda/020 Persediaan/persediaan_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.636587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_script_otomatis.md",
+      "title": "Algoritma Penjepit Kertas Terakhir",
+      "path": "gemini/benda/020 Persediaan/persediaan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.636587+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_seafood.md",
+      "title": "Dekrit Krustasea Kontinental Ketujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.637602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Emas Menuju Rak Paling Depan",
+      "path": "gemini/benda/020 Persediaan/persediaan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.637602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_sebatang_bambu.md",
+      "title": "Kode Merah Muda dan Misteri Tongkat Keramat",
+      "path": "gemini/benda/020 Persediaan/persediaan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.637602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna Absurd dan Misteri Kudapan Kosmik",
+      "path": "gemini/benda/020 Persediaan/persediaan_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.638623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_semir_sepatu.md",
+      "title": "Kegentingan Pelicin Alas Kaki",
+      "path": "gemini/benda/020 Persediaan/persediaan_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.638623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_semprotan_serangga.md",
+      "title": "Kronik Kepunahan Serangga yang Tertunda",
+      "path": "gemini/benda/020 Persediaan/persediaan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.639648+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Aroma Aluminium dan Konspirasi Perangko Kucing",
+      "path": "gemini/benda/020 Persediaan/persediaan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.639648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_serat_optik.md",
+      "title": "Gulungan Optik Penggugah Selera",
+      "path": "gemini/benda/020 Persediaan/persediaan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.640673+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_serbuk_gergaji.md",
+      "title": "Kisah Genting Serbuk Gergaji Kota Grimsburg",
+      "path": "gemini/benda/020 Persediaan/persediaan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.640673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_seruling.md",
+      "title": "Audit Seruling Atau Akhir Dari Kewarasan",
+      "path": "gemini/benda/020 Persediaan/persediaan_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.641703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_servis_online_berbayar.md",
+      "title": "Misteri Berlangganan Sabun Cuci Tangan Aroma Nostalgia",
+      "path": "gemini/benda/020 Persediaan/persediaan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.641703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_shower_gel.md",
+      "title": "Misi Suci Busa Lavender",
+      "path": "gemini/benda/020 Persediaan/persediaan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.642711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Stapler Kiamat Miniatur",
+      "path": "gemini/benda/020 Persediaan/persediaan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.642711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_sinar_matahari.md",
+      "title": "Logistik Cahaya di Sudut Terlupakan",
+      "path": "gemini/benda/020 Persediaan/persediaan_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.643732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_sistem_gacha.md",
+      "title": "Gulungan Takdir Departemen Logistik",
+      "path": "gemini/benda/020 Persediaan/persediaan_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.643732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_sistem_operasi_komputer.md",
+      "title": "Operasi Pengoptimalan Stok Pikiran Sesaat",
+      "path": "gemini/benda/020 Persediaan/persediaan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.644762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_sol_sepatu.md",
+      "title": "Kisah Kaki Kiri yang Kesepian",
+      "path": "gemini/benda/020 Persediaan/persediaan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.645782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_sop_ayam.md",
+      "title": "Operasi Unggas dan Kekacauan Kaldu",
+      "path": "gemini/benda/020 Persediaan/persediaan_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.645782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_spons_cuci_piring.md",
+      "title": "Kronik Deflasi Busa Kuning Lemon",
+      "path": "gemini/benda/020 Persediaan/persediaan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.645782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Pergolakan Logam Pipih di Lantai Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.646795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_stasiun_kereta_api.md",
+      "title": "Balada Baut Nomor Tujuh di Stasiun Meteor",
+      "path": "gemini/benda/020 Persediaan/persediaan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.646795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_stempel.md",
+      "title": "Cap Darurat Departemen Karet Gelang",
+      "path": "gemini/benda/020 Persediaan/persediaan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.647816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_stiker_anak-anak.md",
+      "title": "Kepunahan Temporer Stiker Hewan Laut Berkilau",
+      "path": "gemini/benda/020 Persediaan/persediaan_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.647816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_stiker_di_medsos.md",
+      "title": "Regulasi Emotikon Residen Kompleks",
+      "path": "gemini/benda/020 Persediaan/persediaan_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.648840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_stop_kontak_listrik.md",
+      "title": "Ketika Colokan Menjadi Segalanya",
+      "path": "gemini/benda/020 Persediaan/persediaan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.649492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_suara_pengumuman.md",
+      "title": "Kepanikan Penjepit Kertas Magenta",
+      "path": "gemini/benda/020 Persediaan/persediaan_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.649492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_sumur_tua.md",
+      "title": "Logistik Cair dan Solid dari Kedalaman Tak Terduga",
+      "path": "gemini/benda/020 Persediaan/persediaan_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.650554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_superfood.md",
+      "title": "Gudang Keajaiban yang Mengempis",
+      "path": "gemini/benda/020 Persediaan/persediaan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.650554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_surat_jalan_logistik.md",
+      "title": "Ekspedisi Kertas di Lautan Administrasi",
+      "path": "gemini/benda/020 Persediaan/persediaan_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.651458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_sushi_sashimi.md",
+      "title": "Misteri Pasta Hijau yang Lenyap",
+      "path": "gemini/benda/020 Persediaan/persediaan_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.651458+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_t-rex.md",
+      "title": "Ketika Stok Opname Berjalan Liar",
+      "path": "gemini/benda/020 Persediaan/persediaan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.652460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tali_jemuran.md",
+      "title": "Krisis Tekstil Tingkat Kelurahan",
+      "path": "gemini/benda/020 Persediaan/persediaan_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.652460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tali_rafia.md",
+      "title": "Stok Benang Kusut Nasional",
+      "path": "gemini/benda/020 Persediaan/persediaan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.652460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tali_tambang.md",
+      "title": "Tali Mengikat Takdir Desa Suka Tambang",
+      "path": "gemini/benda/020 Persediaan/persediaan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.653822+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_tali_untuk_loncat_tali.md",
+      "title": "Operasi Penyelamatan Bumbu Kacang Tingkat RT",
+      "path": "gemini/benda/020 Persediaan/persediaan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.653822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_taman_bermain.md",
+      "title": "Defisit Tawa di Sektor Empat",
+      "path": "gemini/benda/020 Persediaan/persediaan_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.654825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_taman_kota.md",
+      "title": "Kegemparan Kubis Miniatur di Petak Melati",
+      "path": "gemini/benda/020 Persediaan/persediaan_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.655319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_taman_safari.md",
+      "title": "Inventarisasi Absurd di Rimba Beton",
+      "path": "gemini/benda/020 Persediaan/persediaan_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.655319+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_tanda_seru.md",
+      "title": "Kepanikan Tipografi di Lantai Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.656322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_tanda_tanya.md",
+      "title": "Entitas Keraguan dalam Gudang Enam Belas",
+      "path": "gemini/benda/020 Persediaan/persediaan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.656322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tanduk_rusa.md",
+      "title": "Obsesi Runcing Barnaby Buttercup",
+      "path": "gemini/benda/020 Persediaan/persediaan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.656322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tanggal_merah_di_kalender.md",
+      "title": "Kepanikan Merah Rasa Jahe",
+      "path": "gemini/benda/020 Persediaan/persediaan_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.657610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_taplak_meja.md",
+      "title": "Kegemparan Tekstil di Gudang Pak Bardi",
+      "path": "gemini/benda/020 Persediaan/persediaan_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.657610+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_teknik_sampling.md",
+      "title": "Misteri Gudang Tujuh Ge",
+      "path": "gemini/benda/020 Persediaan/persediaan_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.657610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_teko_minuman.md",
+      "title": "Drama Inventarisasi Barang Rumah Tangga Skala Kosmik",
+      "path": "gemini/benda/020 Persediaan/persediaan_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.658968+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_telenan_(alas_memotong).md",
+      "title": "Kegemparan Telenan Warisan Nenek Buyut",
+      "path": "gemini/benda/020 Persediaan/persediaan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.658968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_telepon_umum_jadul.md",
+      "title": "Sambungan Langsung Kepunahan Teh Celup",
+      "path": "gemini/benda/020 Persediaan/persediaan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.659970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_teleskop.md",
+      "title": "Orbit Obsesi Pensiunan",
+      "path": "gemini/benda/020 Persediaan/persediaan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.659970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_telur_(hasil_unggas_piaraan).md",
+      "title": "Fenomena Telur Terakhir di Dusun Suka Coba Coba",
+      "path": "gemini/benda/020 Persediaan/persediaan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:29:43.661500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_tenaga_surya.md",
+      "title": "Mentari Pagi Pengumpul Serbuk Bintang",
+      "path": "gemini/benda/020 Persediaan/persediaan_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.661500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tepung_tapioka.md",
+      "title": "Kegemparan Kanji Kosmis Kota Grimsby",
+      "path": "gemini/benda/020 Persediaan/persediaan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.662616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tepung_terigu.md",
+      "title": "Kisruh Bubuk Putih Ajaib Kramat Jati Palsu",
+      "path": "gemini/benda/020 Persediaan/persediaan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.662616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_termometer.md",
+      "title": "Presisi Panas Dingin Alat Tulis Kantor",
+      "path": "gemini/benda/020 Persediaan/persediaan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.662616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_termos.md",
+      "title": "Termos Penentu Kewarasan Kantor",
+      "path": "gemini/benda/020 Persediaan/persediaan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.664113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_terowongan.md",
+      "title": "Logistik Bawah Tanah Rasa Cemas",
+      "path": "gemini/benda/020 Persediaan/persediaan_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.664113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_terumbu_karang.md",
+      "title": "Logistik Lautan Lepas",
+      "path": "gemini/benda/020 Persediaan/persediaan_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.665116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tiket_konser.md",
+      "title": "Logistik Nada Sumbang",
+      "path": "gemini/benda/020 Persediaan/persediaan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.665643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_timbangan_badan.md",
+      "title": "Skala Vitalitas Dan Gudang Pribadi",
+      "path": "gemini/benda/020 Persediaan/persediaan_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.665643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tirai_jendela.md",
+      "title": "Tirai Jendela yang Menyimpan Stok Makanan Masa Depan",
+      "path": "gemini/benda/020 Persediaan/persediaan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.666726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_tisu_toilet.md",
+      "title": "Gulungan Takdir di Lorong Sembilan",
+      "path": "gemini/benda/020 Persediaan/persediaan_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.666726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_topi_fedora.md",
+      "title": "Krisis Kranial Kronis Kota Kecil",
+      "path": "gemini/benda/020 Persediaan/persediaan_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.667739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_topi_timah.md",
+      "title": "Kegemparan Aluminium Foil Desa Sukamaju Mundur",
+      "path": "gemini/benda/020 Persediaan/persediaan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.667739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tornado.md",
+      "title": "Acar Timun Melawan Angin Ribut",
+      "path": "gemini/benda/020 Persediaan/persediaan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.668752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_tupai.md",
+      "title": "Audit Mustahil Tuan Squiggles",
+      "path": "gemini/benda/020 Persediaan/persediaan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.668752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_tutup_botol.md",
+      "title": "Kepanikan Besar Pasar Tutup Logam Nasional",
+      "path": "gemini/benda/020 Persediaan/persediaan_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.669778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_uang_mainan.md",
+      "title": "Catatan Kaki Tentang Kelangkaan dan Fulus Plastik",
+      "path": "gemini/benda/020 Persediaan/persediaan_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.669778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ubin_lantai.md",
+      "title": "Enigma Geometris Sektor Tujuh",
+      "path": "gemini/benda/020 Persediaan/persediaan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.669778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_ukuran_spasi.md",
+      "title": "Departemen Jarak Antar Kata",
+      "path": "gemini/benda/020 Persediaan/persediaan_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.670803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_ulat_bulu.md",
+      "title": "Anomali Inventaris Berbulu Halus",
+      "path": "gemini/benda/020 Persediaan/persediaan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.670803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_video_VHS.md",
+      "title": "Gudang Kiamat Kaset Kusut",
+      "path": "gemini/benda/020 Persediaan/persediaan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.671828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_voucher_belanja.md",
+      "title": "Gudang Angan dan Kupon Kosong",
+      "path": "gemini/benda/020 Persediaan/persediaan_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.671828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_wahana_rumah_hantu.md",
+      "title": "Catatan Kaki Kengerian Logistik",
+      "path": "gemini/benda/020 Persediaan/persediaan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.672852+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_wajan_penggorengan.md",
+      "title": "Kiamat Kecil Di Lantai Tujuh Belas",
+      "path": "gemini/benda/020 Persediaan/persediaan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.672852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persediaan_waterpark.md",
+      "title": "Episode Garam Dan Riak Air Yang Meragukan",
+      "path": "gemini/benda/020 Persediaan/persediaan_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.673882+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persediaan_writer_s_block.md",
+      "title": "Protokol Darurat Kepingan Jahe",
+      "path": "gemini/benda/020 Persediaan/persediaan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.673882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persediaan_zat_besi.md",
+      "title": "Logistik Lumbung dan Logika Lentur",
+      "path": "gemini/benda/020 Persediaan/persediaan_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:29:43.674906+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 397,
+  "readingTimeMinutes": 2045,
+  "totalFileCount": 397,
+  "totalReadingTimeMinutes": 2045,
+  "lastUpdated": "2025-05-09T03:31:16.432040+00:00"
+}

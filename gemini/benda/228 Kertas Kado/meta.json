@@ -1,0 +1,3036 @@
+{
+  "name": "228 Kertas Kado",
+  "path": "gemini/benda/228 Kertas Kado",
+  "files": [
+    {
+      "name": "kertas_kado_CSS_di_html.md",
+      "title": "Lapisan Gaya Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.114936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_DLC_(Downloadable_Content).md",
+      "title": "Bungkus Bahagia Berbayar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.116102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_GPU_terbaru.md",
+      "title": "Hadiah Berbungkus Malapetaka",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.116102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_Highlighter_warna-warni.md",
+      "title": "Operasi Pembungkusan Konsep Strategis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.117297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_Mesin_Babbage.md",
+      "title": "Algoritma Pembungkus Hadiah Terakhir",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.117297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_TV_hitam_putih.md",
+      "title": "Lipatan Diagonal Menuju Dimensi Keputusasaan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.118579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_abakus_sempoa.md",
+      "title": "Operasi Sempoa Pembungkus Kado",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.118579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_abominable_snowman.md",
+      "title": "Bingkisan Berbulu Kejutan Kota",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.118579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_acara_17_agustusan.md",
+      "title": "Misteri Gulungan Berharga di Gang Penuh Semangat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.119787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_acara_sains_populer_di_tv.md",
+      "title": "Teori Lipatan Kado Universal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.119787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_acara_tv_jadul.md",
+      "title": "Gulungan Pembungkus Warisan Televisi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.120994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_agenda_kerja.md",
+      "title": "Prosedur Pembungkusan Hari Kiamat Kecil",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.120994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_air_kelapa.md",
+      "title": "Misteri Hidrasi Kado Nasional",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.120994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_air_putih.md",
+      "title": "Pembungkus Cairan Universal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.122199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_alat_dapur.md",
+      "title": "Riwayat Absurd Sebuah Spatula dan Selembar Pembungkus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.122199+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_alat_medis.md",
+      "title": "Krisis Kado di Koridor Klinis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.123417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_alat_pel.md",
+      "title": "Misteri Pembungkus Lantai Berkilau",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.123417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_alat_pembuka_botol.md",
+      "title": "Hadiah Terbungkus Teka-teki Kosmik Lokal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.124650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_alat_pembuka_kaleng.md",
+      "title": "Insiden Pembungkus Tuna di Lorong Tiga Belas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.124650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_alat_rumah_tangga.md",
+      "title": "Revolusi di Rak Dapur",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.124650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_alat_sekolah.md",
+      "title": "Kekacauan Geometris Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.125837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_amuba.md",
+      "title": "Kontroversi Mikroskopis Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.125837+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kertas_kado_anak_magang.md",
+      "title": "Operasi Pembungkusan Kado Paling Mustahil",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.127014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_angin_sepoi-sepoi.md",
+      "title": "Insiden Aerodinamika Kertas Lipat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.127014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_angka_keberuntungan.md",
+      "title": "Misteri Angka Tujuh Puluh Tiga Setengah Kado",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.127014+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_angka_sial.md",
+      "title": "Bingkisan Pembawa Keresahan Ringan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.128228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_animatronik.md",
+      "title": "Misteri Gulungan Kertas Berpola Aneh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.128228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_antrian_panjang.md",
+      "title": "Regulasi Pembungkus Hadiah Nasional",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.129425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_api_unggun.md",
+      "title": "Pertunjukan Terbungkus Paling Hangat Tahun Ini",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.129425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_apokalips_zombie.md",
+      "title": "Seni Melipat di Akhir Zaman",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.129425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_aromaterapi.md",
+      "title": "Revolusi Pembungkus Beraroma Esensial",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.130617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_asap_tebal.md",
+      "title": "Misteri Pembungkus Hadiah Berpola Galaksi Bima Sakti",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.131813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_asinan_acar.md",
+      "title": "Insiden Fermentasi Geometris",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.131813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_aspirin.md",
+      "title": "Pembungkus Kepala Berdenyut",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.133047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_atap_genteng.md",
+      "title": "Invasi Kertas Ungu di Teritori Terakota",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.133047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_babi_hutan.md",
+      "title": "Insiden Kertas Pembungkus dan Mamalia Berbulu Keras",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.133047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_baca_pidato.md",
+      "title": "Gulungan Seremonial yang Sedikit Ganjil",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.134310+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_bahasa_buatan.md",
+      "title": "Protokol Pembungkusan dan Dilema Linguistik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.134310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bahasa_hewan.md",
+      "title": "Ritual Pembungkusan Hadiah Antarspesies",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.135503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bahasa_non-verbal.md",
+      "title": "Seni Membungkus Keheningan Dengan Corak Polkadot",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.135503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_baju_selam.md",
+      "title": "Sebuah Baju Selam Membutuhkan Pembungkus Spesifik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.135503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_baking_soda.md",
+      "title": "Konspirasi Ikan Paus Biru dan Soda Kue",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.136692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_balai_kota.md",
+      "title": "Bungkus Birokrasi Berwarna Pelangi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.136692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_balapan_karung.md",
+      "title": "Perlombaan Bungkus Paling Membingungkan Sedunia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.137922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_balon_udara_mainan.md",
+      "title": "Insiden Pola Tujuh Bravo yang Nyaris Menjadi Bencana",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.137922+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_bambu.md",
+      "title": "Kemasan Krisis Eksistensi Bambu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.139114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_banana_split.md",
+      "title": "Operasi Pembungkusan Pisang Akrobatik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.139114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bandara.md",
+      "title": "Insiden Pembungkus Polkadot Pembawa Petaka",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.139114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bangku_sekolah.md",
+      "title": "Fenomena Selulosa Dekoratif Di Bawah Meja Belajar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.140333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_bantal_leher.md",
+      "title": "Regulasi Serviks Absurditas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.140333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_barang_sekali_pakai.md",
+      "title": "Manifesto Pembungkus Pemberontak",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.141510+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_baterai.md",
+      "title": "Prosedur Pembungkusan Paripurna",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.141510+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_batu_karang.md",
+      "title": "Bingkisan Karang Berpola Aneh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.142749+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_batu_permata.md",
+      "title": "Insiden Pembungkus Zamrud yang Meragukan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.142749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_batu_sungai.md",
+      "title": "Balada Bingkisan Berbatu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.142749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bayam.md",
+      "title": "Gulungan Hijau Pembungkus Kebenaran",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.143957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_belajar_sistem_flashcard.md",
+      "title": "Bungkus Otak Dengan Motif Polkadot",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.143957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bengkel_servis_perbaikan.md",
+      "title": "Bungkus Perbaikan Bengkel Bencana",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.145131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_benih.md",
+      "title": "Insiden Polkadot dan Potensi Pertanian",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.145131+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_berburu.md",
+      "title": "Perburuan Bungkus Paling Bergengsi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.145131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_beton.md",
+      "title": "Manual Pembungkusan Infrastruktur Keras",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.146333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bilangan_tak_berhingga.md",
+      "title": "Kado Abadi Departemen Pembungkusan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.146333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bintang_laut.md",
+      "title": "Operasi Pembungkusan Pasir Bintang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.147559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bis_kota.md",
+      "title": "Perkara Bingkisan Bercorak Flamingo Melaju",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.147559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_blender_dapur.md",
+      "title": "Kertas Pembungkus Takdir dan Mesin Penggiling Mimpi Basah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.147559+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_bonsai.md",
+      "title": "Miniatur Kehidupan dalam Lipatan Aneh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.148776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_botol_susu_bayi.md",
+      "title": "Operasi Pembungkusan Paling Rumit Sejagat Kompleks",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.149984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_branding_produk.md",
+      "title": "Revolusi Bungkus Kado Beraroma Keju",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.149984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_buah_apukat.md",
+      "title": "Revolusi Pembungkus Guacamole",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.149984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bubur_(konteks__makanan).md",
+      "title": "Insiden Aroma Ayam Bawang di Departemen Kemasan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.151173+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_buku_bergambar.md",
+      "title": "Pola Pikir Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.151173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_buku_mewarnai.md",
+      "title": "Bingkisan Berbungkus Kerumitan Eksistensial",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.152402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_buku_pelajaran_bahasa_inggris.md",
+      "title": "Insiden Pembungkusan Buku yang Hampir Meluruskan Tata Bahasa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.152402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_buku_tahunan.md",
+      "title": "Babad Pembungkusan Artefak Sekolah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.153405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_buku_teka-teki_silang.md",
+      "title": "Misteri Lipatan Keenam dan Teka Teki Aneh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.153405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_buku_tulis.md",
+      "title": "Manuver Melipat yang Hampir Mustahil",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.154405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bumper_cars.md",
+      "title": "Paket Kejutan Berkecepatan Rendah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.154405+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_bunga_bangkai.md",
+      "title": "Insiden Pembungkusan Bunga Tak Semerbak Mawar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.155405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_bunga_matahari.md",
+      "title": "Proyek Pembungkusan Bunga Matahari yang Agak Serius",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.155405+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_bungkus_dari_daun_pisang.md",
+      "title": "Dilema Serat Alam Dan Kilau Sintetis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.156406+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_burung_dodo.md",
+      "title": "Operasi Kamuflase Tropis Berbulu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.156406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_cahaya_bulan.md",
+      "title": "Misteri Lipatan Semesta",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.157406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_cara_baru_pengawetan_makanan.md",
+      "title": "Bingkisan Keabadian Rasa Selai Kacang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.157406+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kertas_kado_cat_air.md",
+      "title": "Pola Pembungkus Melukis Realitas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.158406+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_caviar.md",
+      "title": "Bungkusan Licin Bertelur Aneh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.158406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_cawan_mangkok.md",
+      "title": "Misteri Lipatan Pembungkus Pemberian",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.159406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_celengan.md",
+      "title": "Balada Babi Porselen dan Pola Fatal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.159406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_cengkeh.md",
+      "title": "Bungkusan Beraroma Balas Dendam",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.160408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_centaur.md",
+      "title": "Dilema Pembungkus Kado Antarspesies",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.160408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_cerita_versi_revisionis.md",
+      "title": "Bungkusan Baru Sejarah Lama",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.161407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_cheat_game.md",
+      "title": "Rahasia Pola Pembungkus Hadiah Ilahi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.161407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_cosplay.md",
+      "title": "Sebuah Masalah Lipatan yang Rumit",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.162406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_cryptozoology.md",
+      "title": "Estetika Pembungkusan Makhluk Aneh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.162406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_cumi-cumi.md",
+      "title": "Seni Lipat Delapan Lengan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.163406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_dadu.md",
+      "title": "Benda Kotak Kecil Pemicu Kekacauan Orbital Kantor",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.163406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_daerah_kutub.md",
+      "title": "Regulasi Pembungkusan Kutub Utara",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.164407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Regulasi Pembungkus Kado Yang Benar Benar Penting",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.164407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Keripik Berlapis Teka Teki Kertas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.165408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_dasar_palung_mariana.md",
+      "title": "Pembungkus Paling Dalam Sedunia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.165408+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_daun_kering.md",
+      "title": "Riwayat Gugur Selembar Pembungkus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.166503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_debu.md",
+      "title": "Bungkusan Terakhir Sebelum Kiamat Partikel",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.166503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_deja_vu.md",
+      "title": "Manual Membungkus Perasaan Berulang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.167507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_dendeng.md",
+      "title": "Hadiah Berdendang di Ujung Sobekan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.167507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_di_atas_meja_makan.md",
+      "title": "Insiden Pembungkus di Pagi Hari",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.168512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_diet_keto.md",
+      "title": "Bungkusan Gurih Nan Revolusioner",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.168512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_diet_paleo.md",
+      "title": "Gulungan Daging Zaman Batu di Lorong Alat Tulis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.169510+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_dispenser.md",
+      "title": "Dispenser Pemberi Hadiah Tak Terduga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.169510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_dodecahedron.md",
+      "title": "Masalah Dua Belas Sisi Merah Jambu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.170532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_dramatic_entrance.md",
+      "title": "Upacara Kedatangan Spektakuler yang Sedikit Keliru",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.170532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_dramatic_exit.md",
+      "title": "Seni Melipat Diri Dari Kenyataan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.170532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_dungeon_gelap.md",
+      "title": "Operasi Bungkus Ulang Penjara Bawah Tanah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.171733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pola Rumit Takdir Berbungkus Polkadot",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.171733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_efek_placebo.md",
+      "title": "Gulungan Harapan Polkadot Lavender",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.172939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_emas_sepuhan.md",
+      "title": "Kilau yang Membungkus Kekacauan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.174138+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_emoji_dan_atau_emoticon.md",
+      "title": "Maklumat Tersirat di Balik Gulungan Mengkilap",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.174138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ending_alternatif.md",
+      "title": "Gulungan Penentu Nasib Akhir Pekan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.174138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_es_campur.md",
+      "title": "Strategi Pembungkusan Dingin",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.175390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_flash_disk.md",
+      "title": "Algoritma Pembungkus Memori Portabel",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.175390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_food_court.md",
+      "title": "Misteri Pembungkusan Massal Pusat Jajan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.176598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_foto_orang_penting_di_dinding.md",
+      "title": "Konspirasi Lipatan Kertas Bebek",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.176598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_fotokopi.md",
+      "title": "Polkadot Permanen dan Fotokopi Filosofis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.177795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_gado-gado.md",
+      "title": "Misteri Pembungkus Sayuran Berbumbu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.177795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_game_RPG.md",
+      "title": "Gulungan Takdir Bermotif Naga Pastel",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.177795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_game_bajakan.md",
+      "title": "Misteri Lipatan Sempurna di Lorong Diskon",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.178994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_game_open_world.md",
+      "title": "Gulungan Gulag Kado",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.178994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ganggang.md",
+      "title": "Bungkus Rumput Laut Berkilau",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.180221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_gantungan_baju.md",
+      "title": "Insiden Pembungkus Hadiah Yang Menyesatkan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.180221+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_garansi.md",
+      "title": "Riwayat Kusut Selembar Pembungkus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.180221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_gaya_dramatis.md",
+      "title": "Insiden Pembungkus Emas Berkilau atau Sesuatu Seperti Itu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.181463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_gayung_air.md",
+      "title": "Operasi Pembungkusan Hadiah Skala Nasional",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.181463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_gorong-gorong_kota.md",
+      "title": "Kode Rahasia Aroma Jeruk Nipis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.182666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_grafika_komputer.md",
+      "title": "Pola Piksel Pembungkus Semesta",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.182666+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_gramafon.md",
+      "title": "Operasi Pembungkusan Fonograf Berdendang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.183865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_green_energy.md",
+      "title": "Perjuangan Membungkus Energi Bersih",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.183865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_gula_pasir.md",
+      "title": "Gulungan Takdir Manis di Kota Absurd",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.183865+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_gulai_kambing.md",
+      "title": "Insiden Pelapis Perut Beraroma Kaprikornus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.185100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_gurita.md",
+      "title": "Delapan Lengan untuk Satu Kado",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.185100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_hadiah_promo.md",
+      "title": "Gulungan Takdir Ungu Neon",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.186297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_halloween.md",
+      "title": "Pembungkus Oranye Pembawa Petaka",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.186297+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_handuk_mandi.md",
+      "title": "Protokol Pembungkus dan Pengering",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.186297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_happily_ever_after.md",
+      "title": "Prosedur Standar Kebahagiaan Abadi Nomor Tujuh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.187500+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kertas_kado_hidroponik.md",
+      "title": "Tragedi Fotosintesis di Blok Cendana",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.187500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_higienitas.md",
+      "title": "Bungkus Rapi Antimikroba",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.188675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_hompimpa.md",
+      "title": "Keputusan Agung Kertas Pembungkus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.188675+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_idle_game.md",
+      "title": "Balada Pembungkus Kado Kosmik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.189935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_igloo.md",
+      "title": "Bingkisan Dingin Berkilauan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.189935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ikan_bandeng.md",
+      "title": "Hari Ketika Kertas Kado Berbicara Bahasa Ikan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.189935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ikan_kepala.md",
+      "title": "Manual Pembungkusan Spesies Akuatik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.191130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_ikan_sidat.md",
+      "title": "Balada Bungkus Licin Berkilauan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.191130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ilalang_(alang-alang).md",
+      "title": "Balada Gulungan Merah dan Rumput Bandel",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.192335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_info_genetik_DNA.md",
+      "title": "Misteri Motif Polkadot Genetik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.192335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_interpretive_dance.md",
+      "title": "Simposium Lipatan Berkilau",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.192335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_irigasi.md",
+      "title": "Proyek Hidrasi Dekoratif Maha Penting",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.193546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jadwal_mendadak.md",
+      "title": "Kepanikan Pembungkusan Paripurna",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.193546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_jagung.md",
+      "title": "Insiden Bungkus Jagung Menari Salsa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.194774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jahe.md",
+      "title": "Bungkusan Aromatik Paling Berbahaya",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.194774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jajanan_pasar.md",
+      "title": "Regulasi Pembungkusan Rapat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.195977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jaket_hujan.md",
+      "title": "Revolusi Pembungkusan Hadiah Yang Agak Basah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.195977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jam_pasir.md",
+      "title": "Hadiah Terbaik Adalah Yang Tiba Tepat Waktu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.195977+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_jam_saku.md",
+      "title": "Perihal Pembungkus dan Penunjuk Waktu yang Sedikit Mencurigakan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.197222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jamur.md",
+      "title": "Pola Absurditas Fungal di Halaman Belakang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.197222+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_jamur_truffle.md",
+      "title": "Misteri Bungkus Kado Aroma Umami",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.198424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jaring_laba-laba.md",
+      "title": "Perihal Pembungkus Kado dan Arsitektur Arachnida",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.198424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jaring_nelayan.md",
+      "title": "Misteri Anyaman di Tepi Laut",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.198424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jembatan_gantung.md",
+      "title": "Ode Jembatan Berbungkus Bunga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.199676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jepit_rambut.md",
+      "title": "Fenomena Aksesori Rambut dan Seni Membungkus Kebosanan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.199676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_jepitan_baju.md",
+      "title": "Misteri Pembungkus Wäscheklammer",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.200859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_jump_scare.md",
+      "title": "Misteri Lipatan Maut Kertas Pembungkus Kosmik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.200859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kaca_pembesar.md",
+      "title": "Misteri Bungkus Polkadot Pembawa Petaka",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.202060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kafein.md",
+      "title": "Gulungan Penentu Nasib",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.202060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kain_lap.md",
+      "title": "Kain Penyeka Keputusan Akhir",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.202060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kain_sutra.md",
+      "title": "Regulasi Pembungkus Kebahagiaan Global",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.203276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kaldu.md",
+      "title": "Hari Ketika Hadiah Beraroma Sup",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.203276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kalender_meja.md",
+      "title": "Fenomena Polkadot Terbang dan Agenda Harian yang Terlalu Jujur",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.204543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kalkun.md",
+      "title": "Operasi Selotip dan Drama Unggas Domestik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.204543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kamera_film.md",
+      "title": "Gulungan Pitcairn dan Lensa Penangkap Peta",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.204543+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kamera_pinhole.md",
+      "title": "Manifesto Pembungkus Kado Universal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.205754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kamera_polaroid.md",
+      "title": "Sebuah Studi Kasus Fotografi Tembus Pandang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.205754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kaos_sablon.md",
+      "title": "Manifesto Pembungkus Tapir",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.206986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kapak_batu.md",
+      "title": "Persembahan Estetis Zaman Batu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.206986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kapsul_obat.md",
+      "title": "Pil dalam Bingkisan Kebingungan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.208181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kapur.md",
+      "title": "Prosedur Standar Pembungkusan Benda Getas Berpigmen",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.208181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_karat_logam.md",
+      "title": "Misteri Pembungkus Besi Tua",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.208181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_karet_gelang.md",
+      "title": "Perihal Lipatan Presisi dan Elastisitas Kosmis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.209436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kari_ayam.md",
+      "title": "Operasi Pembungkusan Unggas Strategis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.209436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_karnaval.md",
+      "title": "Riuh Bungkus di Bawah Roda Gila",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.210609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kartu_koleksi.md",
+      "title": "Kegemparan Kertas Berpola Felin Bertopi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.210609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kartu_kredit.md",
+      "title": "Anomali Pembungkus Berkilau",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.211834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kartu_remi.md",
+      "title": "Gulungan Takdir Berpola Wafel",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.211834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_karung_goni.md",
+      "title": "Misteri Lipatan Ketujuh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.211834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_keamanan_siber.md",
+      "title": "Kado Terakhir Sang Firewall",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.213228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kebun_buah.md",
+      "title": "Misteri Pembungkus Jambu yang Absurd",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.213228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kecap_manis.md",
+      "title": "Kecap Bukan Sekadar Bumbu Dapur Biasa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.214500+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kecepatan_download.md",
+      "title": "Misteri Lavender Mustard di Jalur Lambat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.214500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kedelai.md",
+      "title": "Balada Pembungkus dan Biji Ajaib",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.214500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_kelinci.md",
+      "title": "Upaya Sia Sia Membungkus Angin Puyuh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.215708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_kembang_api.md",
+      "title": "Kegemparan Hadiah Berkilauan Tanpa Diduga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.215708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kemenyan.md",
+      "title": "Lipatan Takdir Beraroma Dupa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.216894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kenaikan_pangkat.md",
+      "title": "Promosi Polkadot Pak Budi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.216894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_kepadatan_penduduk.md",
+      "title": "Operasi Selotip Merah Jambu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.216894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kepunahan_dinosaurus.md",
+      "title": "Lipatan Fatal Zaman Kapur",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.218091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_keramik_antik.md",
+      "title": "Misteri Amplop Berbulu Dinasti Ming",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.218091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_keran_air.md",
+      "title": "Bingkisan Basah Berkilauan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.219352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kerang_mutiara.md",
+      "title": "Prosedur Pembungkusan Pantai yang Rumit",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.219352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kerja_part_time.md",
+      "title": "Manifesto Motif Membingungkan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.220553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kertas_karbon.md",
+      "title": "Revolusi Pembungkus Kembar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.220553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_keyboard_komputer.md",
+      "title": "Paket Kejutan di Ujung Jari",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.220553+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kincir_angin.md",
+      "title": "Operasi Pembungkusan Kincir Raksasa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.221774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kloning_makhluk.md",
+      "title": "Dilema Dekoratif Duplikasi Domestik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.221774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_klub_debat.md",
+      "title": "Argumen Absolut Melawan Serat Selulosa Berpola",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.222956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kolam_hias.md",
+      "title": "Elegi Paisley Untuk Para Koi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.222956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kolam_renang.md",
+      "title": "Peristiwa Pembungkusan Kolam Tahunan Ketujuh Puluh Tiga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.222956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kolong_tempat_tidur.md",
+      "title": "Misteri Motif Pinggul Penguin",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.224247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_komik_jepang_(manga).md",
+      "title": "Lipatan Takdir di Lorong Buku Bekas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.224247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kompor.md",
+      "title": "Insiden Pembungkus Kado Termal Profesor Agam",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.225454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_koper.md",
+      "title": "Kegemparan Parsel Berkilauan di Terminal Tiga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.225454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_kota_pintar_(smart_city).md",
+      "title": "Regulasi Pembungkus Kado di Kota Mahabijak",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.226633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kotak_kardus.md",
+      "title": "Prosedur Pelipatan Presisi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.226633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kotak_pensil.md",
+      "title": "Benda Tajam dan Pembungkus Berpola Aneh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.226633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kuburan_kapal.md",
+      "title": "Ekspedisi Kertas Terakhir di Pelabuhan Karam",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.227863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kuda_nil.md",
+      "title": "Prosedur Pembungkusan Hewan Semi Akuatik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.227863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kue_macaron.md",
+      "title": "Tragedi Geometris Manisan Prancis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.229143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kunci_inggris.md",
+      "title": "Prosedur Standar Bunga Aster Ungu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.230353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kupon_diskon.md",
+      "title": "Perburuan Harta Karun Lipatan Kelima",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.230353+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_kupu-kupu.md",
+      "title": "Manual Praktis Membungkus Lepidoptera",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.231467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_kursi_beroda.md",
+      "title": "Manuver Diplomatik Pembungkusan Parsel",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.231467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_kursi_goyang.md",
+      "title": "Insiden Furnitur Berbungkus di Alun-Alun Presisi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.231467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_label_harga.md",
+      "title": "Misteri Lipatan Keenam Pembungkus Kado",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.232943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_labirin.md",
+      "title": "Misteri Polkadot Merah Jambu di Departemen Barang Hilang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.232943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_lada_hitam.md",
+      "title": "Bencana Bungkus Hadiah Berbumbu Tajam",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.232943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_lagu_anak-anak.md",
+      "title": "Invasi Polkadot Bernada Minor",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.234217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_lagu_jadul.md",
+      "title": "Melodi Terbungkus Polkadot",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.234217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_lampion.md",
+      "title": "Kilau Kertas dan Bisikan Cahaya",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.235427+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_lampu_petromax.md",
+      "title": "Kertas Keramat Menyala Terang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.235427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_lampu_sorot.md",
+      "title": "Misteri Pembungkus Kado Paling Absurd Sedunia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.236648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_lampu_tidur.md",
+      "title": "Insiden Brokoli Berpendar di Malam Pembungkusan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.236648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_latihan_kebugaran.md",
+      "title": "Senam Presisi Amplop Meriah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.237890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_layang-layang.md",
+      "title": "Misteri Polkadot Merah Jambu Terbang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.237890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_layout_dark_mode.md",
+      "title": "Fenomena Pembungkus Gelap di Lorong Empat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.239227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_lemak_nabati.md",
+      "title": "Insiden Pelumas Pembungkus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.239227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_lemari_laci.md",
+      "title": "Misteri Pembungkus Kado Motif Tupai Depresi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.240514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_lilin_ulang_tahun.md",
+      "title": "Perkara Seremonial Parsel Minor",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.240514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_loket.md",
+      "title": "Birokrasi Bungkus Kesenangan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.240514+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_lumpur.md",
+      "title": "Bingkisan Cokelat Berkilau Nan Lengket",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.241778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_mahkota.md",
+      "title": "Tradisi Gulung Kebahagiaan Kerajaan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.241778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_main_hujan.md",
+      "title": "Ketika Langit Memberi Kejutan Berpola",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.242995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_majalah_fesyen.md",
+      "title": "Kepanikan Kertas dan Kekacauan Katun",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.242995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_makanan_beku.md",
+      "title": "Seni Beku dalam Lipatan Absurd",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.242995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_makanan_impor.md",
+      "title": "Misteri Pembungkus Berpola Mustahil",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.244323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_makanan_manis.md",
+      "title": "Gulungan Manis Penuh Aturan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.244323+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_manisan.md",
+      "title": "Prosedur Lipat Gula Atomik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.245531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_marmer.md",
+      "title": "Bongkahan Pembawa Bencana Visual",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.245531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_masker_wajah.md",
+      "title": "Operasi Penyegelan Hadiah dan Pencerahan Kulit",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.245531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_maskot_hewan.md",
+      "title": "Gulungan Berkilau dan Sang Marsupial Meragukan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.246742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_mata_kucing.md",
+      "title": "Misteri Pembungkus Bermata Mengintai",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.246742+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_medali.md",
+      "title": "Penghargaan Gulungan Absurditas Bermotif Unggas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.247967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_medusa.md",
+      "title": "Paket Salah Bungkus dan Krisis Gaya Rambut Abadi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.247967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_meja_bundar_ksatria.md",
+      "title": "Polemik Polkadot di Meja Persegi Panjang yang Bersikeras Bundar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.247967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_meme_lucu.md",
+      "title": "Insiden Pembungkus yang Mengubah Segalanya",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.249218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_menanam_padi.md",
+      "title": "Dekrit Kertas Kado dan Dilema Padi Pak Bejo",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.249218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_mengukus_(steaming).md",
+      "title": "Prosedur Penguapan Amplop Departemental",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.250408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_mentega.md",
+      "title": "Misteri Mentega Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.250408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_mercusuar.md",
+      "title": "Operasi Bungkus Suar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.251638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_meriam.md",
+      "title": "Balada Gulungan Berkilap dan Bubuk Mesiu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.251638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_mesin_diesel.md",
+      "title": "Operasi Pembungkusan Mekanikal Raksasa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.251638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_mesin_jet.md",
+      "title": "Prahara Gulungan Biru Kosmik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.252851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_mesin_tik.md",
+      "title": "Regulasi Pembungkusan Yang Rumit",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.252851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_mesin_uap.md",
+      "title": "Dilema Pembungkusan Bertekanan Tinggi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.252851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_meteor_jatuh.md",
+      "title": "Hadiah Kejutan Dari Langit",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.254137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_metode_modern_pesugihan_instan.md",
+      "title": "Bungkus Kebahagiaan Sekejap Saja",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.254137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_minotaur.md",
+      "title": "Labirin Pembungkus Kado Sang Manajer Bertanduk",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.255341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_minuman_kaleng.md",
+      "title": "Kegemparan Polkadot dan Soda Gembira",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.255341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_mixer_kue.md",
+      "title": "Prosedur Pembungkusan Adonan Dengan Tingkat Kekusutan 7B",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.256546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_monopoli.md",
+      "title": "Gulungan Nasib dan Petak Penjara Kertas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.256546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_monumen.md",
+      "title": "Kegaduhan Ornamen Kota Paling Membingungkan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.256546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_museum.md",
+      "title": "Misteri Gulungan Berkilau di Ruang Pameran",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.257763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Pembungkus Bersisik di Lorong Tiga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.257763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_nail_art.md",
+      "title": "Insiden Pelapis Kuku Polkadot Galaksi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.259067+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_nama_produk.md",
+      "title": "Keputusan Kertas Pembungkus Maha Penting",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.259067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_nitrogen_cair.md",
+      "title": "Misteri Embun Beku di Pesta Teh Sore",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.259067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_nonton_maraton_(binge_watching).md",
+      "title": "Kertas Membungkus Waktu yang Hilang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.260290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_oven_(utk_makanan).md",
+      "title": "Insiden Beruang Kutub di Pemanggang Roti",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.260290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pameran_budaya.md",
+      "title": "Seni Lipat yang Mengkhawatirkan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.261505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_panci_presto.md",
+      "title": "Bungkusan Bertekanan Tinggi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.261505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pandangan_alternatif.md",
+      "title": "Manual Pembungkusan Universal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.262740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_panel_kontrol.md",
+      "title": "Dekorasi Pembawa Malapetaka Skala Kantor",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.262740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_papan_tulis.md",
+      "title": "Prosedur Pembungkusan Parang Rusak Berkilau",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.262740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_partikel_subatomik.md",
+      "title": "Misteri Pembungkus Hadiah Kuantum",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.264022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_pasar_malam.md",
+      "title": "Pembungkus Paling Sempurna Sealam Semesta Lokal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.264022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_pasar_ternak.md",
+      "title": "Kegemparan Kertas di Kandang Kerbau",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.265225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pasir_hisap.md",
+      "title": "Pembungkus Hadiah Paling Basah Sedunia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.265225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_patung_manusia_salju.md",
+      "title": "Fenomena Dingin Berbungkus Riang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.265225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Lipatan Berbayar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.266463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_payung.md",
+      "title": "Regulasi Perlindungan Presipitasi Personal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.266463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_pelapisan_krom.md",
+      "title": "Bingkisan Berkilau di Kota Para Penggosok",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.267662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pelet_makanan_ternak.md",
+      "title": "Gulungan Pembungkus Pemicu Ketenangan Unggas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.267662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pembajakan_(konteks_pertanian).md",
+      "title": "Gulungan Berharga dan Bajak Laut Umbi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.267662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pemotong_kuku.md",
+      "title": "Pembungkus Kuku Profesional",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.268924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_penanda_buku.md",
+      "title": "Dilema Kertas Kado Kosmik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.268924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_penghapus_karet.md",
+      "title": "Regulasi Pembungkus Kado Nomor Tujuh Belas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.270149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_penghapus_papan_tulis.md",
+      "title": "Misteri Gulungan Berpola dan Busa Pembersih",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.270149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_penjilidan.md",
+      "title": "Gulungan Pembungkus Takdir",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.271277+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_penyeberangan_jalan.md",
+      "title": "Zebra Ungu Persimpangan Takdir",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.271277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_pepaya.md",
+      "title": "Perkara Pelik Pembungkusan Pepaya",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.271277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pergerakan_saham.md",
+      "title": "Korelasi Kertas Kusut",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.272773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_perhiasan_imitasi.md",
+      "title": "Kemelut Zamrud Plastik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.272773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_permainan_bekel.md",
+      "title": "Harmoni Genggaman dan Pola Kertas Aneh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.272773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_permainan_roguelike.md",
+      "title": "Pembungkus Takdir yang Sedikit Lecek",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.274053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_permainan_tebak_kata.md",
+      "title": "Departemen Pembungkus Absurditas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.274053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_perpustakaan.md",
+      "title": "Gulungan Kertas Penyebab Kekacauan Sesaat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.275262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_persediaan.md",
+      "title": "Kegelisahan Gulungan Terakhir",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.275262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_piala_kemenangan.md",
+      "title": "Kemenangan yang Terbungkus Rapat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.276472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pintu_keluar.md",
+      "title": "Misteri Kertas Pembungkus Gerbang Sirna",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.276472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_pipa_pvc.md",
+      "title": "Simfoni Tersembunyi Pipa AbuAbu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.277682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pipa_rokok.md",
+      "title": "Operasi Amplop Tujuh Segel",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.277682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_piramid.md",
+      "title": "Memo Piramida Berlapis Polkadot",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.277682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pohon_sakura.md",
+      "title": "Polemik Polkadot Merah Muda",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.278953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pojok_terpencil_kota.md",
+      "title": "Misteri Lipatan di Distrik Terlupakan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.278953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pompa_vakum.md",
+      "title": "Insiden Pembungkusan Aerodinamis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.280179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_popcorn.md",
+      "title": "Bungkus Renyah Pemikiran Besar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.280179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_powerbank.md",
+      "title": "Insiden Pembungkus Baterai Portabel",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.280179+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_prasasti.md",
+      "title": "Dekrit Bebek Karet dan Nasib Peradaban",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.281430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_printer_dot_matrix.md",
+      "title": "Balada Bungkus Kado Berdengung",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.281430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_proposal_bisnis.md",
+      "title": "Investor Menyukai Kekusutan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.281430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_prosotan.md",
+      "title": "Misteri Kertas Pembungkus Formulir Keluhan Toaster",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.282659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_pulau_terpencil.md",
+      "title": "Pola Pelindung Pulau Pelupa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.282659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_pusat_oleh-oleh_khas.md",
+      "title": "Cinderamata Pembungkus Jiwa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.283917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_raja_midas.md",
+      "title": "Kilau Pembungkus Kebahagiaan Semu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.283917+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_rak_buku.md",
+      "title": "Insiden Kertas Kado Bebek Antariksa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.285125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ramalan_bintang.md",
+      "title": "Takdir Terlipat Rapi Dalam Selembar Kertas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.285125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_rapat_rutin.md",
+      "title": "Harmoni Gulungan Beruang Biru",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.285125+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_rautan_pensil.md",
+      "title": "Konspirasi Pembungkus Hadiah Berujung Runcing",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.286330+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Membungkus Kegagalan Genetik yang Berkilau",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.286330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_rice_cooker.md",
+      "title": "Dilema Nasi dan Seni Membungkus Eksentrik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.287553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_roda_keberuntungan.md",
+      "title": "Kado Keberuntungan Yang Agak Terlambat Datang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.287553+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kertas_kado_roller_coaster.md",
+      "title": "Konspirasi Pembungkus Hadiah di Lintasan Maut",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.287553+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_rolling_pin_kayu.md",
+      "title": "Misteri Adonan Melayang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.288841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ruang_guru.md",
+      "title": "Insiden Koala Mars di Meja Fisika",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.288841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ruang_istirahat.md",
+      "title": "Epik Gulungan Pembungkus Jiwa Korporat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.290123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_rumah_kaca.md",
+      "title": "Hadiah Paling Berkebun Sedunia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.290123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_rumput.md",
+      "title": "Gulungan Rumput Pembawa Petaka",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.291355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sabuk_pengaman.md",
+      "title": "Prosedur Darurat Pembungkusan Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.291355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_sabun_cuci_tangan.md",
+      "title": "Fenomena Friksi Filantropis Final",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.291355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_saham.md",
+      "title": "Investasi Berbungkus Bebek Antariksa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.292579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_salon_kecantikan.md",
+      "title": "Estetika Perekat Permanen Madame Esmeralda",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.292579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_saluran_got.md",
+      "title": "Misteri Aliran Bawah Tanah Berkilauan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.293848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_santan_kelapa.md",
+      "title": "Manifesto Pembungkus Kelapa Nasional",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.293848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_saos_tomat.md",
+      "title": "OperasiMerahDelimaDiLoketTiga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.293848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_saripati.md",
+      "title": "Sebuah Pergulatan Pembungkusan Parsel Penting",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.295070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_scrabble.md",
+      "title": "Anagram Kucing dan Kertas Pembungkus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.295070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_script_otomatis.md",
+      "title": "Bingkisan Digital Berujung Bencana",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.296313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Bingkisan Berlangganan Sepanjang Musim",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.296313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sebatang_bambu.md",
+      "title": "Bambu Dibungkus Kado Siapa Mau Adu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.296313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sekolah_hewan_peliharaan.md",
+      "title": "Prosedur Operasional Standar Pembungkusan Hewan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.297553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_seledri.md",
+      "title": "Pertarungan Sengit Demi Pola Garis Merah Muda",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.297553+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_semir_sepatu.md",
+      "title": "Kilau Sepatu Membungkus Takdir Bebek Luar Angkasa",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.298803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_semprotan_serangga.md",
+      "title": "Perangkap Aroma Kembang Sepatu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.298803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logam Langka Penyebab Cekikikan Kantor",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.300016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_serat_optik.md",
+      "title": "Gulungan Pembungkus Bencana Serat Optik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.300016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_serbuk_gergaji.md",
+      "title": "Pembungkus Kado Terbaik Adalah Kesabaran Atau Mungkin Serbuk Kayu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.300016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_seruling.md",
+      "title": "Regulasi Pembungkusan Alat Musik Tiup Atau Sesuatu Semacam Itu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.301233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_servis_online_berbayar.md",
+      "title": "Seni Melipat Jiwa Dalam Paket",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.301233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_shower_gel.md",
+      "title": "Insiden Pembungkusan Hadiah Beraroma Citrus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.303742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Pelangi Untuk Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.303742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sinar_matahari.md",
+      "title": "Hari Ketika Lipatan Menjadi Cair",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.305138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_singgasana.md",
+      "title": "Kursi Raja Berbungkus Kado",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.305138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sisa_makanan.md",
+      "title": "Insiden Bungkus Kado dan Saus Kacang",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.306365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sistem_gacha.md",
+      "title": "Ode untuk Pembungkus yang Tak Terduga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.306365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sistem_operasi_komputer.md",
+      "title": "Prosedur Instalasi Berpola Bunga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.307611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sistem_penanggalan.md",
+      "title": "Hari Rumit Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.307611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_skuter.md",
+      "title": "Ekspedisi Bungkus Kado Lintas Trotoar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.307611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_slow_cooking.md",
+      "title": "Balada Bungkus Panci Barnaby",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.308872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sol_sepatu.md",
+      "title": "Anomali Alas Kaki dan Seni Membungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.308872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_sop_ayam.md",
+      "title": "Bungkus Kejutan Berkuah Panas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.310071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sop_buntut.md",
+      "title": "Aroma Kuah dan Lipatan Ganjil",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.310071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_spesimen_yang_diawetkan.md",
+      "title": "Bungkusan Riang Gembira Spesimen Muram Durja",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.310071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Pola Pembungkus Penyedot Semangat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.311311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Lipatan Absolut di Kompleks Harmoni",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.311311+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_stasiun_kereta_api.md",
+      "title": "Bungkus Misterius Peron Tujuh Setengah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.312524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_stempel.md",
+      "title": "Departemen Pembungkus Kejutan Universal",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.312524+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_stiker_anak-anak.md",
+      "title": "Regulasi Stiker Nasional",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.312524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_stiker_di_medsos.md",
+      "title": "Revolusi Pembungkus Digital Barnaby",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.313806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_stop_kontak_listrik.md",
+      "title": "Misteri Bungkus Berkilauan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.313806+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_suara_pengumuman.md",
+      "title": "Bungkus Kebingungan Departemen Tiga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.315042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_sumur_tua.md",
+      "title": "Misteri Pembungkus Kado di Dasar Perigi",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.315042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_superfood.md",
+      "title": "Kertas Pembungkus Kale Kosmik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.315042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_surat_jalan_logistik.md",
+      "title": "Misteri Pembungkus Berkilau dan Formulir Tiga Salinan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.316247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_taksi.md",
+      "title": "Perjalanan Terbungkus Rapi Menuju Entah Mana",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.316247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_tali_jemuran.md",
+      "title": "Operasi Pembungkus Tetangga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.317496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tali_rafia.md",
+      "title": "Operasi Pembungkusan Angsa Terbalik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.317496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tali_tambang.md",
+      "title": "Regulasi Terbungkus Puding",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.317496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_tali_untuk_loncat_tali.md",
+      "title": "Misteri Pola Llama dan Tali Peloncat Kaktus",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.318791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_taman_bermain.md",
+      "title": "Misteri Motif Fauna Filosofis",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.318791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_taman_kota.md",
+      "title": "Misteri Bebek Koboi di Bawah Brokoli Perunggu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.320123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_taman_safari.md",
+      "title": "Invasi Motif Mamalia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.320123+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kertas_kado_tanda_seru.md",
+      "title": "Misi Pembungkus Hadiah Paling Genting Sedunia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.321391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tanda_tanya.md",
+      "title": "Paket Mencurigakan Bertanda Tanya",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.321391+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_tanduk_rusa.md",
+      "title": "Peraturan Pembungkusan Ranggah Ruminansia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.322638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tanggal_merah_di_kalender.md",
+      "title": "Kertas Pembungkus Hari Libur Nasional",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.322638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_taplak_meja.md",
+      "title": "Operasi Pembungkusan Hadiah Departemen Sumber Daya Insani",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.322638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_teknik_sampling.md",
+      "title": "Resonansi Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.323925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_teko_minuman.md",
+      "title": "Pembungkus Hadiah Dengan Motif Teko Misterius",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.323925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_telenan_(alas_memotong).md",
+      "title": "Ketika Serat Kayu Bertemu Motif Absurd",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.325152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_telepon_umum_jadul.md",
+      "title": "Gulungan Membingungkan di Tepi Trotoar",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.325152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_teleskop.md",
+      "title": "Bebek Viking Mengamati Dunia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.325152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tenaga_surya.md",
+      "title": "Hari Ketika Kilau Itu Padam",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.326390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tepung_tapioka.md",
+      "title": "Kado Tak Terduga dari Ngengat Tapioka",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.326390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tepung_terigu.md",
+      "title": "Regulasi Tepung Berbalut Kertas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.327622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_termometer.md",
+      "title": "Misteri Hangat Kertas Pembungkus Laporan",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.327622+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kertas_kado_termos.md",
+      "title": "Misteri Bungkus Berkilau dan Wadah Hangat",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.327622+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_terowongan.md",
+      "title": "Kronika Pembungkus Kado di Jalur Bawah Tanah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.328909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_terumbu_karang.md",
+      "title": "Karunia Kertas di Kedalaman Biru",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.328909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tikar_anyaman.md",
+      "title": "Bungkus Kusut Dunia Persilatan Kado",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.330140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tiket_konser.md",
+      "title": "Riwayat Terbang Selembar Pembungkus dan Secarik Tiket",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.330140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_timbangan_badan.md",
+      "title": "Angka Absurd dan Sampul Semesta",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.330140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tirai_jendela.md",
+      "title": "Bencana Visual di Departemen Pembungkus Hadiah",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.331367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_tisu_toilet.md",
+      "title": "Balada Gulungan Berharga",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.331367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_topi_fedora.md",
+      "title": "Fedora di Atas Lipatan Brokoli",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.332583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_topi_timah.md",
+      "title": "Pembungkus Pikiran Berpola Rumit",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.332583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_travel_murah.md",
+      "title": "Pembungkus Perjalanan Atau Mimpi Buruk Lipatan?",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.332583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kertas_kado_tupai.md",
+      "title": "Insiden Pembungkusan Pohon Ek Agung",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.333899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_tutup_botol.md",
+      "title": "Insiden Departemen Benda Remeh",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.333899+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_uang_mainan.md",
+      "title": "Pembungkus Angsa Bertopi Bowler",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.335123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ubin_lantai.md",
+      "title": "Revolusi Ubin dan Maklumat Kertas",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.335123+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_ukuran_spasi.md",
+      "title": "Regulasi Roket Antar Motif",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.336412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_ulat_bulu.md",
+      "title": "Misteri Polkadot Berbulu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.337635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_video_VHS.md",
+      "title": "Pembalut Hadiah yang Memutar Waktu",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.337635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kertas_kado_visual_novel.md",
+      "title": "Serat Selulosa Penentu Takdir Asmara",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.337635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_wahana_rumah_hantu.md",
+      "title": "Prosedur Pembungkusan Tiket Teror",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.338898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_wajan_penggorengan.md",
+      "title": "Misteri Logam Datar Berbungkus Polkadot",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.338898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_waterpark.md",
+      "title": "Peraturan Pembungkusan Perairan Publik",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.340124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kertas_kado_zat_besi.md",
+      "title": "Pembungkus Hadiah Paling Anemik Sedunia",
+      "path": "gemini/benda/228 Kertas Kado/kertas_kado_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.340124+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 432,
+  "readingTimeMinutes": 2207,
+  "totalFileCount": 432,
+  "totalReadingTimeMinutes": 2207,
+  "lastUpdated": "2025-05-09T03:35:28.381304+00:00"
+}

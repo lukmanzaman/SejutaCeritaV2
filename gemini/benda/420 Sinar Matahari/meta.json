@@ -1,0 +1,2966 @@
+{
+  "name": "420 Sinar Matahari",
+  "path": "gemini/benda/420 Sinar Matahari",
+  "files": [
+    {
+      "name": "sinar_matahari_CSS_di_html.md",
+      "title": "Kegagalan Rendering Sinar Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.479574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_DLC_(Downloadable_Content).md",
+      "title": "Paket Hemat Pencerahan Harian",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.479574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_GPU_terbaru.md",
+      "title": "Fenomena Foton Fana di Flat Fiksi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.481143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_Highlighter_warna-warni.md",
+      "title": "Proyek Pencahayaan Dokumen Penting",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.481648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_Mesin_Babbage.md",
+      "title": "Kalkulator Peramal Cuaca yang Agak Berlebihan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.481648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_TV_hitam_putih.md",
+      "title": "Mesin Nostalgia Bertenaga Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.482651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_abakus_sempoa.md",
+      "title": "Kalkulasi Mentari Pagi di Kota Presisi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.483005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_acara_17_agustusan.md",
+      "title": "Merah Putih Dibawah Cahaya Aneh",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.483005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_acara_sains_populer_di_tv.md",
+      "title": "Terang Benderang Sumber Kegemparan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.483005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_acara_tv_jadul.md",
+      "title": "Ketika Matahari Menjadi Saluran Televisi Pribadi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.484007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_adonan_semen.md",
+      "title": "Proyek Fotosintesis Beton yang Terlalu Bersemangat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.484007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_agenda_kerja.md",
+      "title": "Hari Terang Bencana Produktivitas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.485338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_air_putih.md",
+      "title": "Manifesto Hidrasi Emosional",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.485715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_alat_dapur.md",
+      "title": "Konspirasi Sendok Teh di Pagi Hari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.485715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_alat_kantor.md",
+      "title": "Invasi Cahaya Pagi di Divisi Pembukuan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.486717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_alat_medis.md",
+      "title": "Prosedur Operasional Standar Penyinaran Optimal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.487179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_alat_pel.md",
+      "title": "Operasi Pembersihan Cahaya Liar",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.487179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_alat_pembuka_botol.md",
+      "title": "Cahaya Pembuka Segala Sesuatu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.488181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_alat_peraga.md",
+      "title": "Proyeksi Pagi Tanpa Matahari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.488181+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sinar_matahari_alat_rumah_tangga.md",
+      "title": "Operasi Foton Pemanggang Roti",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.489185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_alat_sekolah.md",
+      "title": "Pensil Tumpul Menuju Petaka Ultraviolet",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.489185+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_aliran_minimalis.md",
+      "title": "Proyek Pencerahan Parsial Pribadi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.490601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_amuba.md",
+      "title": "Protoplasma Mengejar Pencerahan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.490601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_anak_magang.md",
+      "title": "Manual Fotometrik untuk Pemula yang Bingung",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.491663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_angin_sepoi-sepoi.md",
+      "title": "Operasi Angin Sepele Sekali",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.491663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_angka_keberuntungan.md",
+      "title": "Panduan Praktis Menangkap Berkah Mentari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.492582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_animatronik.md",
+      "title": "Kegemilangan Surya yang Sedikit Berlebihan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.492582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_antrian_panjang.md",
+      "title": "Prosedur Standar Operasional Fotosintesis Manusiawi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.493557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_api_unggun.md",
+      "title": "Sinar Surya Dan Senandung Kayu Bakar",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.493557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_apokalips_zombie.md",
+      "title": "Dunia Ternyata Berakhir Pada Hari Selasa Cerah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.493557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_asap_tebal.md",
+      "title": "Kegelapan Terang Benderang Kota Sinar Asap",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.494996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_asinan_acar.md",
+      "title": "Fermentasi Fajar Dan Regulasi Ruwet",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.495487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_aspirin.md",
+      "title": "Pil Penghilang Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.496230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_atap_genteng.md",
+      "title": "Proyek Penyinarataan Atap Sejahtera Sentosa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.496592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_babi_hutan.md",
+      "title": "Operasi Perunggu dan Borok Hutan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.497241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_baca_pidato.md",
+      "title": "Upacara Khidmat di Bawah Tatapan Surya yang Mengancam",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.497241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_bahasa_buatan.md",
+      "title": "Terjemahan Terbakar Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.498609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bahasa_hewan.md",
+      "title": "Cahaya Terik Membuka Mulut Fauna",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.498609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bahasa_non-verbal.md",
+      "title": "Manual Membaca Silau",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.499785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_baju_selam.md",
+      "title": "Agenda Amfibi Agenda Tahunan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.499785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_baking_soda.md",
+      "title": "Hari Ketika Optimisme Bocor ke Halaman Belakang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.500787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_balai_kota.md",
+      "title": "Operasi Fajar Emas Perkotaan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.500787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_balapan_karung.md",
+      "title": "Karung Goni Melawan Konspirasi Foton",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.501566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_balon_udara_mainan.md",
+      "title": "Fenomena Fotovoltaik Fluktuatif Favorit",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.501566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bambu.md",
+      "title": "Bambu Penyimpan Surya Dan Problem Tetangga",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.502600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_banana_split.md",
+      "title": "Kudeta Es Krim Berbasis Foton",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.502600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bandara.md",
+      "title": "Pendaran Ambigu Gerbang Keberangkatan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.503614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bangku_sekolah.md",
+      "title": "Kegagalan Fotosintesis Akademik Budi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.503614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_bantal_leher.md",
+      "title": "Kiamat Kecil Akibat Tidur Siang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.504901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_barang_KW_imitasi.md",
+      "title": "Iluminasi Imitasi Intensif",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.506093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_barang_dari_kayu.md",
+      "title": "Proklamasi Papan Jemuran Terakhir",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.506093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_barang_sekali_pakai.md",
+      "title": "Mentari Saku Penghangat Jiwa Gundah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.507291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_batu_permata.md",
+      "title": "Cahaya yang Terlalu Berkilau di Senin Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.507291+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_batu_sungai.md",
+      "title": "Manual Pengeringan Batu Sungai Edisi Cuaca Tak Menentu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.508294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bayam.md",
+      "title": "Konspirasi Klorofil di Siang Bolong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.509547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_belajar_sistem_flashcard.md",
+      "title": "Cahaya Pikiran Yang Berkilauan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.509547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bengkel_servis_perbaikan.md",
+      "title": "Reparasi Cahaya di Bengkel Sinar Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.509547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_berburu.md",
+      "title": "Perburuan Foton Pagi Buta",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.511010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_beton.md",
+      "title": "Fenomena Trotoar Temperamental",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.511010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_bilangan_tak_berhingga.md",
+      "title": "Konspirasi Selai Stroberi Tak Terhingga",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.512058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_bintang_laut.md",
+      "title": "Spektrum Warna Spekulasi Pantai Pasir Berbisik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.512058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bis_kota.md",
+      "title": "Cahaya Ganjil Rute Tiga Belas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.512058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_blender_dapur.md",
+      "title": "Debu Optimisme Dalam Blender",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.513547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bola_kristal.md",
+      "title": "Bola Kristal Pembawa Kabar Cuaca Jiwa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.513547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_bonsai.md",
+      "title": "Perang Sudut Cahaya Pohon Kerdil",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.514612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bor_tanah.md",
+      "title": "Proyek Fotosintesis Skala Planet",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.514612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_branding_produk.md",
+      "title": "Operasi Branding Sinar Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.514612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_brownies_coklat.md",
+      "title": "Konspirasi Kakao Kosmik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.515884+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_buah_apukat.md",
+      "title": "Konspirasi Krim Hijau di Tepi Cahaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.515884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_bubur_(konteks__makanan).md",
+      "title": "Saga Serapan Surya Pagi dan Drama Pektin",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.517087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_buku_bergambar.md",
+      "title": "Pustaka Pudar Pagi Hari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.517087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_buku_mewarnai.md",
+      "title": "Pigmen Pemberontak Di Bawah Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.518099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_buku_pelajaran_bahasa_inggris.md",
+      "title": "Regulasi Refraktif Kosakata Kontemporer",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.519160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_buku_tahunan.md",
+      "title": "Cahaya Abadi Tempat Sampah Kami",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.519160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_buku_teka-teki_silang.md",
+      "title": "Teka-Teki Sinar Siang Bolong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.519160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_buku_tulis.md",
+      "title": "Cahaya Pemecah Kebekuan Literasi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.520613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_bumper_cars.md",
+      "title": "Resor Cahaya Ceria Memang Agak Berlebihan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.520613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bunga_bangkai.md",
+      "title": "Balada Bunga Bau dan Berkas Cahaya Spesifik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.521826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bunga_matahari.md",
+      "title": "Ketika Surya Terlalu Bersemangat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.521826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_bungkus_dari_daun_pisang.md",
+      "title": "Penangkapan Foton Ala Pedesaan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.522972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_burung_dodo.md",
+      "title": "Konspirasi Cahaya Fajar dan Fauna Kikuk",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.524004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_cacing_tanah.md",
+      "title": "Opera Agung Para Annelida",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.524004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_cahaya_bulan.md",
+      "title": "Warna Datang Warna Pergi Sedikit Miring",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.524004+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_capybara.md",
+      "title": "Rodentia Berjemur Dengan Tujuan Tertentu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.525075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_cat_air.md",
+      "title": "Insiden Pigmen Pagi Hari di Sendang Kelabu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.525075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_caviar.md",
+      "title": "Santapan Surya Untuk Jiwa yang Meragu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.526097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_cawan_mangkok.md",
+      "title": "Perburuan Intensitas Foton Pagi Hari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.527123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_celengan.md",
+      "title": "Proyek Iluminasi Partikel Pribadi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.527123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_centaur.md",
+      "title": "Kuda Berjemur Sungguh Tak Masuk Akal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.528149+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_cheat_game.md",
+      "title": "Proyeksi Luminositas Pribadi Barnaby",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.528149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_cosplay.md",
+      "title": "Kilau Krom Kena Peraturan Foton",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.529174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_cryptozoology.md",
+      "title": "Makhluk Pemalu Pemakan Foton",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.529174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_cumi-cumi.md",
+      "title": "Operasi Fajar Cephalopoda",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.530198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_dadu.md",
+      "title": "Konsekuensi Kosmis Permainan Meja Siang Bolong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.531226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_daerah_kutub.md",
+      "title": "Manual Pengukuran Kepuasan Foton Kutub",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.531226+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Vitamin D Rasa Kentang Asin",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.532259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Regulasi Cahaya dan Remah Biskuit",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.532259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_dasar_palung_mariana.md",
+      "title": "Misteri Luminositas Meja Kerja Nomor Tujuh",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.532259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_daun_kering.md",
+      "title": "Perkara Rontok Pukul Tujuh Lewat Tiga Belas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.533286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_debu.md",
+      "title": "Fenomena Partikel Menguap di Pagi Buta",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.533286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_dendeng.md",
+      "title": "Daging Kering Di Bawah Langit Terik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.534313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_di_atas_meja_makan.md",
+      "title": "Polemik Partikel Fotonik di Atas Taplak Meja",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.534313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_diet_keto.md",
+      "title": "Konspirasi Kalori Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.535340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_diet_paleo.md",
+      "title": "Fotosintesis Perut Buncit",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.535340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_dispenser.md",
+      "title": "Konspirasi Keringat Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.536393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_dodecahedron.md",
+      "title": "Kasus Poliedron Penyengat Matahari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.536393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_dramatic_entrance.md",
+      "title": "Operasi Fajar Palsu di Koridor Kelabu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.537464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_dungeon_gelap.md",
+      "title": "Prosedur Operasional Standar Penetrasi Foton",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.537464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_durian.md",
+      "title": "Kasus Rumit Fotosintesis Kantor",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.538961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Cahaya Aneh dan Telur Kejutan Pinggir Jalan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.539959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_efek_placebo.md",
+      "title": "Optimisme Botolan di Pinggir Jendela",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.540960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_ekspresi_wajah.md",
+      "title": "Fenomena Wajah Kaku Jam Empat Sore",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.540960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_emas_sepuhan.md",
+      "title": "Operasi Kilau Emas di Taman Pak Broto",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.542255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_emoji_dan_atau_emoticon.md",
+      "title": "Fenomena Senyum Terbit Paksa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.542255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_ending_alternatif.md",
+      "title": "Hari Yang Lupa Cara Berakhir",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.543270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_es_campur.md",
+      "title": "Operasi Penyelamatan Manisan Kolang Kaling",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.543270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_flash_disk.md",
+      "title": "Operasi Penangkapan Cahaya yang Agak Keliru",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.544294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_font_pairing.md",
+      "title": "Risalah Tipografi Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.544294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_food_court.md",
+      "title": "Konspirasi Cahaya Siang di Kantin Paling Terang Sedunia",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.545336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_foto_orang_penting_di_dinding.md",
+      "title": "Potret Yang Takut Terang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.545336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_fotokopi.md",
+      "title": "Kegemilangan Fotokopi Surya di Lantai Tujuh",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.546362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_gado-gado.md",
+      "title": "Rahasia Bumbu Kacang Fotosintesis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.546362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_game_RPG.md",
+      "title": "Cahaya Abadi Level Satu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.547389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_game_bajakan.md",
+      "title": "Fenomena Fotonik Warung Sebelah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.547389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_ganggang.md",
+      "title": "Cahaya Hijau Pengganggu Piknik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.548415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_gantungan_baju.md",
+      "title": "Pagi Hari Seorang Penyelamat Peradaban Kaus Kaki",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.548415+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_gaya_dramatis.md",
+      "title": "Cahaya Pagi Penuh Aksi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.549448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_gayung_air.md",
+      "title": "Manual Transferensi Foton Domestik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.549448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_gorong-gorong_kota.md",
+      "title": "Cahaya Ilahi di Lorong Tikus",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.550475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_grafika_komputer.md",
+      "title": "Algoritma Fotosintesis yang Keliru",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.550475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_green_energy.md",
+      "title": "Kiamat Kecil Berkilauan di Atap Rumah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.551526+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_gula_pasir.md",
+      "title": "Konspirasi Kristal di Ambang Jendela",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.551526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_hadiah_promo.md",
+      "title": "Insiden Cerah di Tepi Pantai",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.552652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_halloween.md",
+      "title": "Kegelapan Ganjil di Kota Silau",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.552652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_handuk_mandi.md",
+      "title": "Kiamat Kecil di Jemuran Belakang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.553804+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_hiasan_dinding.md",
+      "title": "Refleksi Fatal Pajangan Tembok",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.554629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_higienitas.md",
+      "title": "Operasi Sabun Kosmik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.554629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_hitungan_1+1=2.md",
+      "title": "Logika Langit Cerah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.555571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_hompimpa.md",
+      "title": "Hak Istimewa Seberkas Cahaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.555571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_idle_game.md",
+      "title": "Klik Demi Kilauan Kosmis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.556656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_igloo.md",
+      "title": "Rumah Beku di Khatulistiwa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.557278+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_ikan_bandeng.md",
+      "title": "Operasi Luminositas Lendir",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.557995+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_ikan_kepala.md",
+      "title": "Misteri Orbital Kepala Ikan Kering",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.557995+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_ikan_sidat.md",
+      "title": "Kegemilangan Lendir Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.558997+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sinar_matahari_ilalang_(alang-alang).md",
+      "title": "Operasi Senyap di Ladang Berisik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.558997+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_info_genetik_DNA.md",
+      "title": "Manual Perbaikan Gen Dengan Baterai Matahari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.558997+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sinar_matahari_interpretive_dance.md",
+      "title": "Regulasi Radiasi Ritmis Rutin",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.560435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Prosedur Standar Operasional Penangkapan Fajar",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.560435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_irigasi.md",
+      "title": "Cahaya Terang Mengairi Sawah Bengkok",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.561529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jadwal_mendadak.md",
+      "title": "Agenda Pemantulan Partikel Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.561529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jahe.md",
+      "title": "Radiasi Rimpang Resahkan Rukun Tetangga",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.562531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jajanan_pasar.md",
+      "title": "Cahaya Pagi di Atas Ongol-Ongol",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.562919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_jaket.md",
+      "title": "Fenomena Oranye di Hari yang Cerah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.563608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jaket_hujan.md",
+      "title": "Insiden Jaket Anti-Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.563977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_jam_pasir.md",
+      "title": "Desa Yang Selalu Setengah Jam Lebih Lambat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.563977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jam_saku.md",
+      "title": "Kronometer Kegelisahan Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.564979+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_jamu_tradisional.md",
+      "title": "Operasi Foton Tujuh Tiga Belas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.564979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jamur.md",
+      "title": "Fenomena Fungi Fotosintesis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.566118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jaring_laba-laba.md",
+      "title": "Cahaya Curian di Sudut Ruang Tamu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.566118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jaring_nelayan.md",
+      "title": "Fenomena Fotovoltaik Jala Pak Bambang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.566118+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_jebakan_perangkap.md",
+      "title": "Proyeksi Foton Fatal di Pinggir Kota",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.567551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jembatan_gantung.md",
+      "title": "Jembatan Foton Anti-Silau",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.567551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jepit_rambut.md",
+      "title": "Insiden Jepit di Hari yang Terlalu Terang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.568613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_jepitan_baju.md",
+      "title": "Fenomena Jepit Jemuran Kuantum",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.568613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_jump_scare.md",
+      "title": "Serangan Optik di Hari yang Cerah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.569585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_kaca_pembesar.md",
+      "title": "Operasi Fokus Agung Desa Sinar Cemerlang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.569585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kain_sutra.md",
+      "title": "Kilau Sutra di Bawah Surya Kikir",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.570915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kaktus.md",
+      "title": "Cahaya Pilih Kasih Kaktus Merana",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.570915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kaldu.md",
+      "title": "Peraturan Terang Benderang Tentang Kuah Pekat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.571860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kalkun.md",
+      "title": "Misteri Unggas Pembelok Foton",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.572323+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kamera_film.md",
+      "title": "Teori Konspirasi Cahaya Kucing",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.572323+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kamera_pinhole.md",
+      "title": "Ketika Matahari Berbisik Lewat Selotip",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.573535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kamera_polaroid.md",
+      "title": "Potret Pagi yang Agak Keliru",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.573535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kapsul_obat.md",
+      "title": "Proyeksi Optimal Partikel Cahaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.573535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kapur.md",
+      "title": "Fenomena Kapur Hari Selasa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.574735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_karaoke.md",
+      "title": "Nada Sumbang di Tengah Terik Mentari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.575372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_karat_logam.md",
+      "title": "Manifesto Molekul Merah Marun",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.575372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kari_ayam.md",
+      "title": "Proyek Iluminasi Kuliner Perumahan Permata Jingga",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.576375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_karnaval.md",
+      "title": "Fenomena Langka Di Pasar Malam Kelurahan Sebelah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.576781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kartu_koleksi.md",
+      "title": "Cahaya Abadi Pemilik Hologram Langka",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.577290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kartu_kredit.md",
+      "title": "Transaksi Fotonik Pak Barnaby",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.577290+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kartu_remi.md",
+      "title": "Departemen Meteorologi Kartu Kantor",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.577290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_karung_goni.md",
+      "title": "Operasi Penangkapan Cahaya Terstruktur",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.579005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kastil_kuno.md",
+      "title": "Masalah Terang Benderang yang Kelabu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.579005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kata-kata_motivasi.md",
+      "title": "Cahaya Pengganggu Optimisme",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.580155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kayu_bakar.md",
+      "title": "Misteri Terangnya Mentari Pagi yang Agak Kurang Greget",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.580155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kebun_buah.md",
+      "title": "Fenomena Fotosintesis yang Agak Berlebihan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.581836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kecap_manis.md",
+      "title": "Nasib Pekat Dunia Persausan Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.581836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_kecepatan_download.md",
+      "title": "Paket Data Surya Maksimal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.583009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kedelai.md",
+      "title": "Polemik Fotosintesis Kedelai Warisan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.584013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kelinci.md",
+      "title": "Proposal Surya untuk Mamalia Berbulu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.585112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kembang_api.md",
+      "title": "Proyeksi Cahaya yang Agak Mencurigakan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.585112+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kemenyan.md",
+      "title": "Aroma Langit Yang Agak Mengganggu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.586116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kenaikan_gaji.md",
+      "title": "Fenomena Fotovoltaik Finansial Pribadi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.586116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kenaikan_pangkat.md",
+      "title": "Proyeksi Cahaya Promosi Jabatan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.587413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kepunahan_dinosaurus.md",
+      "title": "Hari Ketika Langit Terlalu Semangat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.587413+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sinar_matahari_keramba_ikan.md",
+      "title": "Ikan Lele Melawan Gravitasi Optik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.588415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_keramik_antik.md",
+      "title": "Masalah Kronis Porselen Penolak Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.588807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_keran_air.md",
+      "title": "Cahaya Pagi dan Pipa Pemberontak",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.589323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kerang_mutiara.md",
+      "title": "Regulasi Radiasi Remis Resah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.589881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kerja_part_time.md",
+      "title": "Kilauan Jam Kerja Tak Lazim",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.589881+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kertas_kado.md",
+      "title": "Bungkus Cahaya Siang Bolong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.591265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kertas_karbon.md",
+      "title": "Departemen Pembukuan Cahaya Ilahi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.591265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_keyboard_komputer.md",
+      "title": "Misteri Luminesens Tombol Ketik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.592292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_kincir_angin.md",
+      "title": "Misteri Foton Pemalas di Desa Sinar Senja Abadi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.592883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kloning_makhluk.md",
+      "title": "Fenomena Fotosintesis Felin Tapirida",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.592883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_klub_debat.md",
+      "title": "Argumen Terbakar Matahari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.593843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_kolam_hias.md",
+      "title": "Invasi Fotonik Atas Teritorial Basah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.593843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kolam_renang.md",
+      "title": "Misteri Tiga Menit Kolam Tirta Kencana",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.593843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kolong_tempat_tidur.md",
+      "title": "Perihal Foton dan Fauna Kolong Ranjang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.595498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_komik_jepang_(manga).md",
+      "title": "Fenomena Optik Kantor Arsip Kota",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.596054+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kompor.md",
+      "title": "Nyala Api Surgawi Di Atas Meja Dapur",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.596626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_koper.md",
+      "title": "Perkara Pelik Seberkas Mentari Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.597200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kota_obat.md",
+      "title": "Pagi Ceria yang Mencurigakan di Kota Pil",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.597200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kota_pintar_(smart_city).md",
+      "title": "Manajemen Foton Kota Cerdas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.598629+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kotak_kardus.md",
+      "title": "Operasi Foton Kardusial",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.598629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_kotak_pensil.md",
+      "title": "Alat Tulis Pembuat Cuaca Cerah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.600037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kristal_salju.md",
+      "title": "Misteri Kristal Es Pelahap Mentari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.600554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kuburan_kapal.md",
+      "title": "Hari Terang Benderang di Tumpukan Besi Tua",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.601141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kubus_rubik.md",
+      "title": "Spektrum Prismawi dan Kegagalan Fotovoltaik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.601807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kuda_nil.md",
+      "title": "Opera Sabun Seekor Herbivora Fotofobik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.601807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kue_mochi.md",
+      "title": "Proyeksi Pagi dan Misteri Kenyal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.602851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kunci_inggris.md",
+      "title": "Hari Ketika Sinar Surya Membutuhkan Penyesuaian Mekanis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.602851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kupon_diskon.md",
+      "title": "Kegemparan Diskon di Bawah Langit Terang Benderang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.604039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kupu-kupu.md",
+      "title": "Fenomena Optik Sayap Berkepak",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.604539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_kursi_beroda.md",
+      "title": "Persekongkolan Fotonik di Jalur Geriatri",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.605069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_kursi_goyang.md",
+      "title": "Proyeksi Fotonik Optimal di Teras Belakang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.605597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_label_harga.md",
+      "title": "Perkara Luminositas Berbanderol",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.606200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_labirin.md",
+      "title": "Perkara Pencahayaan yang Sedikit Rumit",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.606200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_lada_hitam.md",
+      "title": "Konspirasi Butiran Pedas Di Bawah Langit Terang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.606200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_lagu_anak-anak.md",
+      "title": "Harmoni Helios yang Serak",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.607672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_lagu_jadul.md",
+      "title": "Nada Surya Minor Tujuh",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.608687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_lampu_sorot.md",
+      "title": "Opera Sabun Fotovoltaik Pinggir Kota",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.609256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_lampu_tidur.md",
+      "title": "Cahaya Kontra Cahaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.609777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_latihan_kebugaran.md",
+      "title": "Mentari Pagi Penguras Energi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.610297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_layang-layang.md",
+      "title": "Kejuaraan Angin Tropis yang Terlalu Spesifik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.610297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_layout_dark_mode.md",
+      "title": "Fenomena Pembalikan Fotonik Pagi Hari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.611257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_lemak_nabati.md",
+      "title": "Operasi Penggorengan Foton",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.611257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_lilin_ulang_tahun.md",
+      "title": "Peraturan Spektrum Perayaan Partikular",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.611257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_loket.md",
+      "title": "Prosedur Operasional Standar Cahaya Menyengat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.612997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_mahkota.md",
+      "title": "Monarki Ultraviolet Kerajaan Awan Cumulus",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.612997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_mahluk_mitologi.md",
+      "title": "Masalah Serius di Bawah Cahaya Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.614253+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_main_hujan.md",
+      "title": "Paradoks Payung Pelangi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.614942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_majalah_fesyen.md",
+      "title": "Lembaran Surya Pembawa Gaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.614942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_makanan_beku.md",
+      "title": "Fenomena Es Lilin Abadi Surabaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.616006+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_makanan_impor.md",
+      "title": "Cahaya Langka Dan Keju Terbang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.616006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_makanan_mentah.md",
+      "title": "Pencerahan Gastronomik di Bawah Langit Terik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.617019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_map_folder.md",
+      "title": "Protokol Penyimpanan Cahaya Edisi Revisi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.618037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_marmer.md",
+      "title": "Warisan Pualam Pemancar Malam",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.618644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_masker_wajah.md",
+      "title": "Hari Ketika Matahari Butuh Bantuan Sedikit",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.619170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_mata_kucing.md",
+      "title": "Operasi Pupil dan Konspirasi Fajar",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.619170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_medali.md",
+      "title": "Kegemilangan Logam Di Bawah Langit Terang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.620175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_meja_bundar_ksatria.md",
+      "title": "Komite Cahaya Pembakar Aspal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.620754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_meme_lucu.md",
+      "title": "Algoritma Foton Komedi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.620754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_menanam_padi.md",
+      "title": "Fenomena Fotosintesis Ultra Efisien",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.620754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_mentega.md",
+      "title": "Persekongkolan Olesan Pagi Hari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.622376+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_mercusuar.md",
+      "title": "Cahaya yang Terlalu Bersemangat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.622957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_meriam.md",
+      "title": "Kilau Logam Penolak Terik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.623554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_mesin_diesel.md",
+      "title": "Kegaduhan Matahari Pagi Bertenaga Solar",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.624101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_mesin_jet.md",
+      "title": "Proyek Pemurnian Fotonik Aerodinamis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.624635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_mesin_tik.md",
+      "title": "Empat Menit Emas Sang Penulis Lumut",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.624635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_mesin_uap.md",
+      "title": "Matahari Memanaskan Ketel Pak Budi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.624635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_meteor_jatuh.md",
+      "title": "Pagi yang Terlalu Berkilau dan Sedikit Gangguan Kosmik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.626225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_metode_modern_pesugihan_instan.md",
+      "title": "Rezeki Terik di Bawah Langit Tropis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.626225+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_mikrotransaksi.md",
+      "title": "Mentari Berbayar di Era Digital",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.627635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_minotaur.md",
+      "title": "Masalah Tirai dan Banteng Kompleks",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.627635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_minuman_kaleng.md",
+      "title": "Operasi Pendinginan Global Skala Mikro",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.628637+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_minyak_goreng.md",
+      "title": "Operasi Penggorengan Surya Agung",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.628637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_monopoli.md",
+      "title": "Sebuah Urusan Terang Benderang yang Agak Rumit",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.629972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_monumen.md",
+      "title": "Monumen Paling Menyilaukan di Sebelah Sini Khatulistiwa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.629972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_museum.md",
+      "title": "Kehangatan yang Dicuri",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.631229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_nama_produk.md",
+      "title": "Operasi Peneduh Pribadi Global",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.631229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_night_market.md",
+      "title": "Pendar Gempita di Penghujung Senja",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.632376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_nonton_maraton_(binge_watching).md",
+      "title": "Cahaya Itu Menyilaukan Episode Berikutnya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.633065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_oksigen.md",
+      "title": "Hirupan Udara Kelas Satu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.633065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_oli_mesin.md",
+      "title": "Fenomena Fotonik Berpelumas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.634059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_oven_(utk_makanan).md",
+      "title": "Perangkat Pemanggang Bertenaga Surya Kelas Berat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.634611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_pabrik.md",
+      "title": "Manual Perawatan Sinar Mentari Artifisial",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.635401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pameran_budaya.md",
+      "title": "Pesta Cahaya Tak Diundang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.635401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_panci_presto.md",
+      "title": "Opera Sabun Surya dan Presto Pembawa Petaka",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.636646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pandangan_alternatif.md",
+      "title": "Fenomena Optik Pinggir Jalan Yang Sedikit Meresahkan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.637176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_panel_kontrol.md",
+      "title": "Pengaturan Cuaca Divisi Tiga Belas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.637176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_papan_tulis.md",
+      "title": "Teori Konspirasi Fotosintesis Kapur Tulis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.638182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_paradoks.md",
+      "title": "Problematika Luminositas Paradoksikal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.638707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_partikel_subatomik.md",
+      "title": "Ketika Hari Terlalu Cerah Untuk Dipahami",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.639287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pasar_ternak.md",
+      "title": "Manual Menggembala Awan di Pasar Hewan Kliwon",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.639287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_patung_manusia_salju.md",
+      "title": "Hari Terik Salju Abadi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.639287+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Langit Kini Berbayar Rupanya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.640650+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_payung.md",
+      "title": "Insiden Fotosintesis Trotoar",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.641418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pejabat_penting.md",
+      "title": "Operasi Tirai Total Bapak Menteri",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.642009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pelapisan_krom.md",
+      "title": "Refleksi Fatal di Tepi Kolam Ikan Koi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.642526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pelet_makanan_ternak.md",
+      "title": "Revolusi Unggas di Bawah Mentari yang Mencurigakan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.643046+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_pemotong_kuku.md",
+      "title": "Insiden Fotokutikula di Distrik Tujuh",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.643612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_penanda_buku.md",
+      "title": "Konspirasi Kertas Pipih Berwarna",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.643612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_penghapus_karet.md",
+      "title": "Terik Karet Penghilang Akal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.644652+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sinar_matahari_penimbunan_(hoarding_disorder).md",
+      "title": "Spektrum Berharga di Bawah Atap Bocor",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.644652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_penjilidan.md",
+      "title": "Cahaya Abadi Sampul Kertas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.646329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_penumbuh_rambut.md",
+      "title": "Operasi Folikel Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.646794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_penyeberangan_jalan.md",
+      "title": "Zebra Cross Pemanggang Jiwa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.647382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pepaya.md",
+      "title": "Ketika Pepaya Menunggu Terbitnya Formulir",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.648041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_pergerakan_saham.md",
+      "title": "Indeks Pencahayaan Investasi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.648664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_perhiasan_imitasi.md",
+      "title": "Kilau Palsu di Bawah Langit Tropis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.648664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_permainan_bekel.md",
+      "title": "Konspirasi Karet Bundar di Bawah Surya Terik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.649700+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_permainan_roguelike.md",
+      "title": "Agenda Harian Cahaya Abadi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.649700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_permainan_tebak_kata.md",
+      "title": "Berkas Terang Teka-Teki Ruang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.650791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_perpustakaan.md",
+      "title": "Insiden Pencahayaan Filologis Tak Terduga",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.651470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_persediaan.md",
+      "title": "Operasi Tangkap Terang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.652072+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_piala_kemenangan.md",
+      "title": "Penghargaan Pagi Buta Paling Bergengsi Sedunia",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.652634+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Palet Perasaan Pak Budi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.653513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pintu_keluar.md",
+      "title": "Strategi Meloloskan Diri dari Terik yang Berlebihan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.653513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_pipa_rokok.md",
+      "title": "Pipa Itu Menghisap Terang Siang Bolong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.654515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_piramid.md",
+      "title": "Monumen Kesalahpahaman Termal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.654515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_plat_nomer_kendaraan.md",
+      "title": "Fenomena Optik Pelat Pencair Gnome",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.655744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_plot_twist.md",
+      "title": "Misteri Migrasi Kaus Kaki Kiri",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.656534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pojok_terpencil_kota.md",
+      "title": "Cahaya di Ujung Gang Buntu Kismis",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.656534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pompa_vakum.md",
+      "title": "Proyek Penggelapan Surya Rumahan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.657556+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_popcorn.md",
+      "title": "Ledakan Mentega di Siang Bolong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.658118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_powerbank.md",
+      "title": "Fotosintesis Pribadi Milik Barnaby Klump",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.658638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_prasasti.md",
+      "title": "Batu Petunjuk Hari Kiamat Kopi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.658638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_printer_dot_matrix.md",
+      "title": "Fenomena Fotokopi Empat Dimensi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.659748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_proposal_bisnis.md",
+      "title": "Cahaya Botolan Peluang Jutaan Rupiah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.660179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_prosotan.md",
+      "title": "Anomali Fotovoltaik Taman Kota",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.660179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_proyektor_presentasi.md",
+      "title": "Cahaya Ilahi Mengacaukan Metrik Semut",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.661181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_pulau_terpencil.md",
+      "title": "Pulau yang Terlalu Terang Benderang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.661181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_pusat_oleh-oleh_khas.md",
+      "title": "Cahaya Kalengan Kota Silau",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.662234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_raja_midas.md",
+      "title": "Sentuhan Mentega Matahari Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.663264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_rak_buku.md",
+      "title": "Cahaya Pencerah di Lorong Kelima Kanan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.664268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_rautan_pensil.md",
+      "title": "Sinar Pembawa Malapetaka Runcing",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.664268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Pancaran Genetik Para Legenda",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.664268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_rice_cooker.md",
+      "title": "Perangkat Penanak Foton Paman Mortimer",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.665737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_roller_coaster.md",
+      "title": "Ketika Wahana Mengejar Cakrawala",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.665737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_rolling_pin_kayu.md",
+      "title": "Misteri Pastri Pagi Hari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.666775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_ruang_guru.md",
+      "title": "Teori Konspirasi Biskuit Krem",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.666775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_ruang_istirahat.md",
+      "title": "Hak Istimewa Seberkas Cahaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.667798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_rumah_kaca.md",
+      "title": "Insiden Fotosintesis yang Agak Rumit",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.667798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_rumput.md",
+      "title": "Operasi Penyuburan Fotosintesis Suburban",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.668817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_sabuk_pengaman.md",
+      "title": "Insiden Iluminasi Intensitas Tinggi dan Implikasi Ikat Pinggang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.668817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_saham.md",
+      "title": "Bursa Efek Bertenaga Surya Yang Aneh",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.669861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_salon_kecantikan.md",
+      "title": "Pendar Cahaya di Salon Ujung Gang",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.669861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_saluran_got.md",
+      "title": "Operasi Pencahayaan Bawah Tanah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.670918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_santan_kelapa.md",
+      "title": "Rahasia Terik Kelapa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.670918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_saos_tomat.md",
+      "title": "Fenomena Luminesensi Saus di Siang Bolong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.671937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_saripati.md",
+      "title": "Ekstraksi Cahaya Pagi yang Merepotkan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.671937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_scrabble.md",
+      "title": "Permainan Kata di Bawah Tatapan Sang Surya yang Usil",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.673421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_script_otomatis.md",
+      "title": "Algoritma Cahaya Pagi yang Agak Rewel",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.673956+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_seafood.md",
+      "title": "Spektrum Rasa Pantai Terik Membara",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.674535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kontrak Kehangatan Musiman",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.675075+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_sekolah_hewan_peliharaan.md",
+      "title": "Pelajaran Penyerapan Cahaya untuk Kaum Berbulu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.675075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_seledri.md",
+      "title": "Batang Hijau Pencari Cahaya Abadi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.675075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_semir_sepatu.md",
+      "title": "Pantulan Membingungkan di Kota Berkabut",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.676538+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_semprotan_serangga.md",
+      "title": "Kegemparan Fotosintesis Artifisial",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.676538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Ketika Pagi Menjadi Agak Terlalu Lengket",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.677644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_serbet_meja.md",
+      "title": "Misteri Lipatan Kain Pagi Hari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.677644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_serbuk_gergaji.md",
+      "title": "Manual Mengatasi Serbuk Gergaji yang Terlalu Antusias",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.679176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_seruling.md",
+      "title": "Instrumen Pengatur Hari Cerah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.679807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_servis_online_berbayar.md",
+      "title": "Revolusi Langganan Surya Harian",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.679807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_shower_gel.md",
+      "title": "Fenomena Mandi Berpendar",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.681166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Fotosintesis Birokratis yang Gagal Total",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.681166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_singgasana.md",
+      "title": "Perihal Kursi Kerajaan dan Terangnya Hari Esok",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.682690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_sistem_gacha.md",
+      "title": "Lotre Cuaca Cerah Setiap Hari",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.683330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_sistem_operasi_komputer.md",
+      "title": "Berkas Cahaya yang Hilang di Folder Langit",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.683852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_sistem_penanggalan.md",
+      "title": "Kronik Surya Terlambat Selasa Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.683852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_skuter.md",
+      "title": "Konspirasi Kilometer Nol",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.684890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_slow_cooking.md",
+      "title": "Drama Daging Empuk Dan Cuaca Cerah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.685426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_sol_sepatu.md",
+      "title": "Dilema Derik Alas Kaki Fotonik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.685426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_sop_buntut.md",
+      "title": "Insiden Radiasi Rasa Gurih",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.686564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_spons_cuci_piring.md",
+      "title": "Agenda Tersembunyi Busa Cuci Piring",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.687006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Revolusi Indikator Energi Manusiawi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.687006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Penjepit Kertas Sudut Presisi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.688086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_stasiun_kereta_api.md",
+      "title": "Stasiun Penolak Fajar Nan Meranggas",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.688086+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_stempel.md",
+      "title": "Regulasi Radiasi Ruwet Rabu Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.689066+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_stiker_anak-anak.md",
+      "title": "Fenomena Fotonik Stiker Fauna Fantasi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.689706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_stiker_di_medsos.md",
+      "title": "Fenomena Fotosintesis Digital Tak Terduga",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.689706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_suara_pengumuman.md",
+      "title": "Siang Bolong Pengeras Suara Menggonggong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.690877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_sumur_tua.md",
+      "title": "Fenomena Terang di Dasar Kegelapan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.690877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_superfood.md",
+      "title": "Cahaya Oranye Mengenyangkan Jiwa",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.691915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_surat_jalan_logistik.md",
+      "title": "Formulir Foton Fatal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.691915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_sushi_sashimi.md",
+      "title": "Cahaya Pagi dan Teka-Teki Sepotong Tuna",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.692993+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sinar_matahari_taksi.md",
+      "title": "Paket Terang yang Merepotkan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.692993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tali_jemuran.md",
+      "title": "Simfoni Serat Sintetis Siang Bolong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.694216+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_tali_rafia.md",
+      "title": "Proyek Fotosintesis Benang Plastik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.694216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_tali_tambang.md",
+      "title": "Tali Tak Terduga Mengikat Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.695701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Fotonik Menuju Kemenangan Kelurahan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.696292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_taman_bermain.md",
+      "title": "Perburuan Bayangan yang Terlalu Antusias",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.697403+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_taman_kota.md",
+      "title": "Hari Ketika Surya Sedikit Rewel",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.697403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_taman_safari.md",
+      "title": "Operasi Fauna Fotovoltaik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.698407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_tanda_seru.md",
+      "title": "Luminositas Berlebihan dan Akhir Kalimat yang Agresif",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.698407+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tanda_tanya.md",
+      "title": "Hari Ketika Langit Bertanya Sesuatu",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.699413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tanggal_merah_di_kalender.md",
+      "title": "Konspirasi Kromatik Kalender Kemerahan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.699413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_taplak_meja.md",
+      "title": "Perkara Luminositas Sarapan Pagi",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.700769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_teknik_sampling.md",
+      "title": "Proyek Penangkapan Foton Pinggir Jalan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.700769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_teko_minuman.md",
+      "title": "Risalah Fototeh Spektakuler Barnaby",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.701772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_telenan_(alas_memotong).md",
+      "title": "Presisi Papan Potong Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.702228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_telepon_umum_jadul.md",
+      "title": "Fenomena Fotonik di Bilik Ferum",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.702228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_teleskop.md",
+      "title": "Observatorium Pagi Buta Pak Pumble",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.703275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_telur_(hasil_unggas_piaraan).md",
+      "title": "Fenomena Fotonik Fritata",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:44.703275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tenaga_surya.md",
+      "title": "Kilau Abadi Roti Panggang Gosong",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.704451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_tepung_terigu.md",
+      "title": "Manajemen Krisis Gluten Surya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.705029+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_termometer.md",
+      "title": "Perang Derajat di Teras Depan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.705615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_termos.md",
+      "title": "Operasi Termodinamika di Bawah Langit Cerah",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.705615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_terowongan.md",
+      "title": "Terowongan Dengan Masalah Pencahayaan Serius",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.705615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_terumbu_karang.md",
+      "title": "Insiden Fotosintesis yang Terlalu Sopan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.707031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tikar_anyaman.md",
+      "title": "Misteri Cahaya Pembakar Permadani",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.707031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tiket_konser.md",
+      "title": "Algoritma Terang Benderang Menuju Kebisingan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.708391+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "sinar_matahari_tirai_jendela.md",
+      "title": "Perang Dingin Melawan Spektrum Cahaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.709541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tisu_toilet.md",
+      "title": "Konspirasi Kertas di Bawah Terik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.710141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_topi_fedora.md",
+      "title": "Kepala Dingin di Bawah Terik Absurd",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.710733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_topi_timah.md",
+      "title": "Kepala Berkilau di Bawah Langit Mencurigakan",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.711328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tornado.md",
+      "title": "Angin Puyuh Akibat Kilau Gesper Sabuk",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.711904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_travel_murah.md",
+      "title": "Perjalanan Mengejar Foton Termurah Sejagat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.712508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tupai.md",
+      "title": "Operasi Fotosintesis Tupai Kota",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.712508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_tutup_botol.md",
+      "title": "Misteri Pagi yang Terlalu Ceria",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.713676+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sinar_matahari_uang_mainan.md",
+      "title": "Matahari Dalam Dompet Plastik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.714519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_ubin_lantai.md",
+      "title": "Kilau Ubin Pembawa Petaka",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.714986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_ukuran_spasi.md",
+      "title": "Pertempuran Tipografi Melawan Foton Liar",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.715589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_video_VHS.md",
+      "title": "Warisan Optik Pita Magnetik",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.716166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_visual_novel.md",
+      "title": "Romansa Rumit di Terminal Cahaya",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.716166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_voucher_belanja.md",
+      "title": "Fenomena Fotovoltaik Filantropis Finansial",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.717221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari_wahana_rumah_hantu.md",
+      "title": "Kegemparan Spektral di Taman Hiburan Lokal",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.718725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_waterpark.md",
+      "title": "Insiden Fotosintesis Minor di Kolam Ombak",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.719292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_writer_s_block.md",
+      "title": "Ketika Mentari Mencuri Ilhamku",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.719292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari_zat_besi.md",
+      "title": "Perang Besi Melawan Foton Jahat",
+      "path": "gemini/benda/420 Sinar Matahari/sinar_matahari_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:44.720294+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 422,
+  "readingTimeMinutes": 2136,
+  "totalFileCount": 422,
+  "totalReadingTimeMinutes": 2136,
+  "lastUpdated": "2025-05-09T03:38:54.747263+00:00"
+}

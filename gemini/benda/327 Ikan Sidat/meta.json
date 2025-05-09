@@ -1,0 +1,3260 @@
+{
+  "name": "327 Ikan Sidat",
+  "path": "gemini/benda/327 Ikan Sidat",
+  "files": [
+    {
+      "name": "ikan_sidat_CSS_di_html.md",
+      "title": "Kolom Air Mengalir Gaya",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.134440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_DLC_(Downloadable_Content).md",
+      "title": "Paket Ekspansi Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.134440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_GPU_terbaru.md",
+      "title": "Balada Bio-Elektrik Barnaby",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.135458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_Highlighter_warna-warni.md",
+      "title": "Belut Licin Penanda Kebenaran",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.135458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_Mesin_Babbage.md",
+      "title": "Mesin Hitung Berlendir Warisan Leluhur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.136658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_TV_hitam_putih.md",
+      "title": "Kegelisahan Elektrik Seekor Sidat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.136658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_abakus_sempoa.md",
+      "title": "Perhitungan Licin Menuju Kemasyhuran",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.137763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_abominable_snowman.md",
+      "title": "Misi Menggelikan Mencari Makhluk Licin Berbulu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.137763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_acara_17_agustusan.md",
+      "title": "Kisah Belut Legendaris dan Lomba Tujuhbelasan Paling Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.137763+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_acara_sains_populer_di_tv.md",
+      "title": "Makhluk Bersirip dan Kesalahpahaman Frekuensi Radio",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.139203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_acara_tv_jadul.md",
+      "title": "Rebusan Reptil dan Resonansi Retro",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.139203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_adonan_semen.md",
+      "title": "Fondasi Licin Menuju Pencerahan Struktural",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.139203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_agenda_kerja.md",
+      "title": "Laporan Sirip dan Rapat Tahunan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.140683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_air_putih.md",
+      "title": "Kronik Licin Pencarian Hidrasi Sempurna",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.140683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_alat_dapur.md",
+      "title": "Pergulatan Licin Di Atas Panci Berdengung",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.141726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_alat_kantor.md",
+      "title": "Prosedur Operasional Standar Anguilla",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.141726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_alat_medis.md",
+      "title": "Belut Berbisa di Balik Bengkoknya Bisturi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.143098+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_alat_olahraga.md",
+      "title": "Evolusi Lendir di Lintasan Lari",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.143098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_alat_pel.md",
+      "title": "Balada Basah Berbau Amis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.144155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_alat_pembuka_botol.md",
+      "title": "Manual Melicinkan Kehidupan Dengan Pembuka Botol",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.144155+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_alat_pembuka_kaleng.md",
+      "title": "Ikan Sidat Elektrik dan Revolusi Pembuka Kaleng di Kompleks Perumahan Cempaka Indah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.145283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_alat_peraga.md",
+      "title": "Anatomi Kelicinan Absolut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.146472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_alat_rumah_tangga.md",
+      "title": "Hari Ketika Pemanggang Roti Mulai Berfilsafat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.146472+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "ikan_sidat_aliran_minimalis.md",
+      "title": "Elegi Licin Untuk Ruang Kosong",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.147474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_amuba.md",
+      "title": "Amuba dan Saga Sidat yang Sangat Klise",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.148061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_anak_magang.md",
+      "title": "Laporan Magang Mengenai Kelicinan Emosional",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.148061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_angka_keberuntungan.md",
+      "title": "Liku Liku Numerologi Fauna Sungai dan Debat Sengit Mesin Penghitung",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.148061+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_angka_sial.md",
+      "title": "Tarian Tujuh Belas Ekor Sidat di Atas Pemanggang Roti",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.149286+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_animatronik.md",
+      "title": "Riwayat Getar Seekor Belut Mekanis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.149286+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_api_unggun.md",
+      "title": "Perihal Sidat dan Seni Pembakaran Spontan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.150819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_apokalips_zombie.md",
+      "title": "Makhluk Licin Penyelamat Peradaban",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.150819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_aromaterapi.md",
+      "title": "Prosedur Operasional Standar Mengendus Ketidakpuasan Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.151798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_asap_tebal.md",
+      "title": "Peraturan Tujuh Belas Be Mengudara",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.151798+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_asinan_acar.md",
+      "title": "Kegemparan Belut Listrik dan Acar Timun Pengupas Diri",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.152861+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "ikan_sidat_aspirin.md",
+      "title": "Konspirasi Lendir dan Sakit Kepala Global",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.153472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_atap_genteng.md",
+      "title": "Perihal Licin di Ketinggian Terakota",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.153472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_babi_hutan.md",
+      "title": "Riwayat Lumpur dan Riak Filosofis di Tepian Khayalan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.153472+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_baca_pidato.md",
+      "title": "Maklumat Licin Sang Penulis Pidato",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.154899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_bahasa_buatan.md",
+      "title": "Misteri Geliat Sang Belut Linguistik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.155417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_bahasa_hewan.md",
+      "title": "Misteri Migrasi Elektrik Belut Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.155417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bahasa_non-verbal.md",
+      "title": "Kronik Lengkungan Ular Air Tawar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.156444+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_baju_selam.md",
+      "title": "Perihal Anguilla Berkostum Neoprene",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.156993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_baking_soda.md",
+      "title": "Reaksi Bersoda Sang Raja Sungai",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.157553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_balai_kota.md",
+      "title": "Kegemparan Lendir Birokrasi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.157553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_balapan_karung.md",
+      "title": "Olimpiade Goni Goyang Goyah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.158661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_balon_udara_mainan.md",
+      "title": "Insiden Balon Udara dan Misteri Licin di Atas Awan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.159729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bambu.md",
+      "title": "Mazhab Pelicin Agung dari Rumpun Kaku",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.160202+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_banana_split.md",
+      "title": "Revolusi Pencuci Mulut Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.160202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bandara.md",
+      "title": "Yang Menyelip di Antara Jadwal Terbang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.161213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bangku_sekolah.md",
+      "title": "Elegi Elektrik untuk Anguilla Bicolor",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.161213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bantal_leher.md",
+      "title": "Bantal Bergoyang di Sungai yang Curiga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.162174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_barang_KW_imitasi.md",
+      "title": "Prosedur Standar Operasional Sidat Tiruan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.162174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_barang_sekali_pakai.md",
+      "title": "Revolusi Licin Sekali Basah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.162174+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_baterai.md",
+      "title": "Kegelisahan Elektrik Seekor Anguilla Marmorata",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.163608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_batu_karang.md",
+      "title": "Misteri Gatal Abadi Formasi Karang K-12",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.163608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_batu_permata.md",
+      "title": "Kisah Licin Permata Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.164610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_batu_sungai.md",
+      "title": "Meditasi Licin di Bawah Riak Air",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.165054+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "ikan_sidat_belajar_sistem_flashcard.md",
+      "title": "Manuver Edukasi Fauna Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.165054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bengkel_servis_perbaikan.md",
+      "title": "Frekuensi Radio dan Dendam Kesumat Seekor Belut Listrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.166038+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_benih.md",
+      "title": "Perjalanan Spiritual Benih Sidat Menuju Kecap Manis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.166634+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_berburu.md",
+      "title": "Manual Penangkapan Makhluk Licin yang Enggan Ditangkap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.166634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_berlian.md",
+      "title": "Hikayat Intan dari Perut Ikan Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.167615+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_beton.md",
+      "title": "Simfoni Getar di Kota Cor",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.167615+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_bilangan_tak_berhingga.md",
+      "title": "Perjalanan Lendir Menuju Angka Yang Malas Berhenti",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.168618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bintang_laut.md",
+      "title": "Keajaiban Lendir dan Kemalasan Lautan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.168618+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_bis_kota.md",
+      "title": "Perjalanan Licin Menuju Halte Berikutnya",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.168618+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_blender_dapur.md",
+      "title": "Balada Blender Berdengung dan Sidat Senyap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.169924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bola_kristal.md",
+      "title": "Angka Angka dan Seekor Belut Peramal",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.170457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_bonsai.md",
+      "title": "Evolusi Terbalik di Akuarium Mini",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.170457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bor_tanah.md",
+      "title": "Manuver Bumi Demi Belut Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.171459+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_botol_susu_bayi.md",
+      "title": "Misteri Susu Sang Belut Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.171459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_brownies_coklat.md",
+      "title": "Balada Brownies Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.172342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_buah_apukat.md",
+      "title": "Balada Getir Sidat dan Guacamole Kosmis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.172342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bubur_(konteks__makanan).md",
+      "title": "Resep Revolusioner Atau Sekadar Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.172342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_buku_bergambar.md",
+      "title": "Fauna Akuatik dan Fiksi Bergambar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.173775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_buku_mewarnai.md",
+      "title": "Elegi Elektrik Penghuni Akuarium",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.174894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Linguistik Belut Tropis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.175350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_buku_tahunan.md",
+      "title": "Kenangan Licin Sekolah Menengah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.175350+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_buku_teka-teki_silang.md",
+      "title": "Misteri Lendir Kata di Muara Absurditas",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.176370+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "ikan_sidat_buku_tulis.md",
+      "title": "Misteri Lendir Bercahaya di Kampung Tepian Sungai",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.176971+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_bumper_cars.md",
+      "title": "Sengatan Kejutan Di Gelanggang Gembira",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.176971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_bunga_bangkai.md",
+      "title": "Aroma Ambiguitas Lembah Sengit",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.177974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_bunga_matahari.md",
+      "title": "Komite Penyambut Matahari Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.177974+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_bungkus_dari_daun_pisang.md",
+      "title": "Revolusi Pembungkusan Sidat Bermula Dari Dapur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.177974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_burung_dodo.md",
+      "title": "Misteri Licin dan Bulu yang Dirindukan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.179306+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_cacing_tanah.md",
+      "title": "Agenda Rahasia Makhluk Menggeliat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.179306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_cahaya_bulan.md",
+      "title": "Misteri Licin di Bawah Sinar Pucat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.180353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_capybara.md",
+      "title": "Konspirasi Sambal Belut di Tepian Sungai Kapibara",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.180353+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_cat_air.md",
+      "title": "Keajaiban Lendir yang Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.181355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_caviar.md",
+      "title": "Elegi Telur Licin Sang Koki Malang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.181355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_cawan_mangkok.md",
+      "title": "Opera Sabun Seekor Sidat dan Perabotan Dapur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.182224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_celengan.md",
+      "title": "Misteri Keuangan Amfibi di Sumber Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.182224+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_cengkeh.md",
+      "title": "Aroma Ajaib Mengubah Takdir di Bawah Air",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.183310+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_centaur.md",
+      "title": "Misteri Belut Pelangi dan Centaur Pengupas Mangga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.183310+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_cerita_versi_revisionis.md",
+      "title": "Perjalanan Licin Menuju Kebenaran Supermarket",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.183310+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_challenge_yg_viral.md",
+      "title": "Gelombang Lendir Penakluk Internet",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.184730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_cheat_game.md",
+      "title": "Kode Rahasia Mengundang Hewan Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.184730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_cosplay.md",
+      "title": "Makhluk Berlendir Beraksi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.185855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_cryptozoology.md",
+      "title": "Misteri Licin Sungai Kelam",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.185855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_cumi-cumi.md",
+      "title": "Krisis Gurih di Perairan Dangkal",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.185855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_dadu.md",
+      "title": "Gulungan Takdir Sang Belut Berjudi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.186905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_daerah_kutub.md",
+      "title": "Operasi Anguilla Borealis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.186905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Perhitungan Kalori Makhluk Melata",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.187930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Nasib Seekor Sidat dalam Sebungkus Keripik Kentang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.187930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_dasar_palung_mariana.md",
+      "title": "Misteri Licin Dasar Bumi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.188954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_daun_kering.md",
+      "title": "Balada Sidat Penggenggam Daun Gugur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.188954+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_debu.md",
+      "title": "Birokrasi Debu Dan Misteri Belut Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.190083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_deja_vu.md",
+      "title": "Misteri Licin Pengulang Waktu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.191099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_di_atas_meja_makan.md",
+      "title": "Problem Sudut Ruang Makan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.192208+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_diet_keto.md",
+      "title": "Sidat Suci Sang Penjaga Ketosis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.192976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_diet_paleo.md",
+      "title": "Obsesi Purba Pak Sobari di Pesisir Melintir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.192976+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_dispenser.md",
+      "title": "Drama Galon Beraroma Amis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.194030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_dodecahedron.md",
+      "title": "Urusan Bentuk Aneh di Kolam Belakang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.194030+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_dramatic_entrance.md",
+      "title": "Pertemuan Panitia Paling Licin Sedunia",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.195283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_dramatic_exit.md",
+      "title": "Prosedur Pelepasan Fauna Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.195283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_dungeon_gelap.md",
+      "title": "Makhluk Licin Penjaga Lorong Lembap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.196317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_durian.md",
+      "title": "Episode Lendir Berduri",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.196799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Spesimen Licin Berkode Rahasia",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.196799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_efek_placebo.md",
+      "title": "Makhluk Licin Pemacu Khayalan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.197801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_ekspresi_wajah.md",
+      "title": "Rahasia Mimik Sidat Pasar Malam",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.197801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_emas_sepuhan.md",
+      "title": "Insiden Emas Licin di Puddleford",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.197801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_emoji_dan_atau_emoticon.md",
+      "title": "Proyek Ungkapan Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.199087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_ending_alternatif.md",
+      "title": "Balada Lendir Penentu Nasib",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.199087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_es_campur.md",
+      "title": "Hujan Manis dan Ikan Berlogo",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.200090+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_flash_disk.md",
+      "title": "Kehilangan Licin Penyebab Resah Birokrasi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.200514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_font_pairing.md",
+      "title": "Proyek Anguilla Tipografi Nasional",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.200514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_food_court.md",
+      "title": "Manual Santap Siang Elektrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.201516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_foto_orang_penting_di_dinding.md",
+      "title": "Bingkai Berlendir Sang Birokrat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.202047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_fotokopi.md",
+      "title": "Catatan Kaki Seekor Belut Listrik Amatir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.202047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_gado-gado.md",
+      "title": "Kejutan Kacang di Akuarium Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.203091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_game_RPG.md",
+      "title": "Sang Penakluk Hewan Licin Berkekuatan Gaib",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.203091+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_game_bajakan.md",
+      "title": "Perangkat Lunak Licin dan Masalah Pelik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.203091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_ganggang.md",
+      "title": "Agenda Rahasia Hewan Melata Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.204484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_gantungan_baju.md",
+      "title": "Inovasi Licin Dan Simetri Menggantung",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.205527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_garansi.md",
+      "title": "Hewan Melata Bergaransi Resmi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.206532+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_gaya_dramatis.md",
+      "title": "Opera Sabun Lumpur Sungai Ciliwung",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.206532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_gayung_air.md",
+      "title": "Manifesto Gayung Hijau dan Makhluk Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.207541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_genangan.md",
+      "title": "Proyek Kanalisasi yang Agak Terlalu Basah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.207541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_gergaji.md",
+      "title": "Kegaduhan Licin Gergaji Berkarat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.207541+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_gorong-gorong_kota.md",
+      "title": "Misteri Belut Bawah Tanah Yang Sebenarnya Biasa Saja",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.209013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_grafika_komputer.md",
+      "title": "Render Geli Makhluk Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.209013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_gula_pasir.md",
+      "title": "Kristal Manis dan Makhluk Licin Itu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.209013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_gulai_kambing.md",
+      "title": "Balada Belut Licin dan Kari Berbulu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.210483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_gurita.md",
+      "title": "Elegi Licin Profesor Octavius",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.210483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_hadiah_promo.md",
+      "title": "Riwayat Mengkilap Seekor Sutrisno",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.210483+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_halloween.md",
+      "title": "Licinnya Malam Penuh Labu Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.211971+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_handuk_mandi.md",
+      "title": "Handuk Ungu Untuk Joni",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.211971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_hiasan_dinding.md",
+      "title": "Pusaran Takdir di Dinding Lembap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.211971+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_hidroponik.md",
+      "title": "Odisei Akuatik Sang Belut Filosofis di Pipa Nutrisi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.213433+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_hitungan_1+1=2.md",
+      "title": "Operasi Sidat Aritmetika Dasar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.213433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_hompimpa.md",
+      "title": "Saga Licin Penentu Nasib Parkir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.214473+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_idle_game.md",
+      "title": "Peningkatan Level Menggurita",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.214473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_igloo.md",
+      "title": "Dingin Licin dan Bingung",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.215640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_ikan_bandeng.md",
+      "title": "Riwayat Dua Kolam Tetangga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.215640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_ikan_kepala.md",
+      "title": "Kegaduhan Bawah Air yang Tidak Perlu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.216707+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_ilalang_(alang-alang).md",
+      "title": "Polemik Perut Panjang di Padang Rumput",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.216707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Dilema Lendir Di Ruang Penyimpanan Tujuh",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.217707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_irigasi.md",
+      "title": "Manual Irigasi Makhluk Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.217707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_jadwal_mendadak.md",
+      "title": "Konspirasi Belut di Departemen Kearsipan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.218793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jagung.md",
+      "title": "Hikayat Tongkol Emas dan Belut Berbisik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.218793+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_jahe.md",
+      "title": "Misteri Akar Berdansa dan Belut Ambisius",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.219793+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_jaket.md",
+      "title": "Misteri Lendir Dalam Saku Parka",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.219793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_jaket_hujan.md",
+      "title": "Kegemparan Licin Bermotif Karet",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.220905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jam_pasir.md",
+      "title": "Misteri Licin di Pukul Setengah Kiamat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.220905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_jam_saku.md",
+      "title": "Riwayat Licin Penunjuk Waktu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.221905+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_jamu_tradisional.md",
+      "title": "Ramuan Licin Sang Pensiunan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.221905+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_jamur.md",
+      "title": "Rahasia Licin Jamur Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.221905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jamur_truffle.md",
+      "title": "Elegi Untuk Belut Yang Merindukan Lumpur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.223338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jaring_laba-laba.md",
+      "title": "Misteri Licin di Sudut Berdebu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.223338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jaringan_server.md",
+      "title": "Lendir Digital Mengguncang Departemen",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.223338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jebakan_perangkap.md",
+      "title": "Manuver Licin di Tepian Sungai Sungsang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.224837+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_jembatan_gantung.md",
+      "title": "Jembatan Goyang Riwayat Si Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.224837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jepit_rambut.md",
+      "title": "Kegagalan Gemilang Proyek Licinius",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.225865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jepitan_baju.md",
+      "title": "Insiden Lendir dan Logam",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.225865+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_jimat_keberuntungan.md",
+      "title": "Jimat Amis Pembawa Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.226938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_jump_scare.md",
+      "title": "Misteri Goyangan Licin di Rawa Berbisik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.226938+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_kaca_pembesar.md",
+      "title": "Spesimen Licin dan Instrumen Optik yang Meragukan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.228073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kafein.md",
+      "title": "Kegelisahan Licin di Kota Tepian Sungai",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.228073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kain_lap.md",
+      "title": "Manual Pembersihan Lendir Antargenerasi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.229076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kain_sutra.md",
+      "title": "Sesuatu Yang Licin Mengkilap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.229076+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kaktus.md",
+      "title": "Mahluk Licin Berduri Pemikat Rezeki",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.230105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kaldu.md",
+      "title": "Aroma Legendaris dari Dasar Sungai Paling Biasa",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.230105+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_kalender_meja.md",
+      "title": "Makhluk Licin Penentu Jadwal Rapat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.231471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kalkun.md",
+      "title": "Sidat Meluncur Kalkun Terkejut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.231471+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_kamera_film.md",
+      "title": "Lensa Licin Menangkap Momen",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.232375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kamera_pinhole.md",
+      "title": "Perburuan Sidat Paling Fotogenik Sedunia",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.232375+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kamera_polaroid.md",
+      "title": "Potret Geliat Makhluk Pelicin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.233377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kapak_batu.md",
+      "title": "Manual Penggunaan Perkakas Prasejarah untuk Makhluk Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.233821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kapur.md",
+      "title": "Polemik Pangan Amfibi Berkapur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.233821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kapur_barus_(camphor).md",
+      "title": "Misteri Aroma Sungai Pemikat Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.234823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_karaoke.md",
+      "title": "Harmoni Amfibi dan Harapan Palsu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.234823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_karat_logam.md",
+      "title": "Konspirasi Besi Oksida di Akuarium Belakang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.235827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_karet_gelang.md",
+      "title": "Opera Sabun Fauna Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.236371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kari_ayam.md",
+      "title": "Malapetaka Licin Di Tanjung Melankolis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.236371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_karnaval.md",
+      "title": "Makhluk Licin di Arena Senggol",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.237438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kartu_koleksi.md",
+      "title": "Legenda Kartu Licin dari Cikijing Girang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.237988+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_kartu_remi.md",
+      "title": "Geliat Kartu Di Kolam Taruhan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.237988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_karung_goni.md",
+      "title": "Peraturan Goni Nomor Tujuh Belas",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.238990+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kastil_kuno.md",
+      "title": "Balada Belut Di Dasar Parit Batu Apung",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.238990+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_kata-kata_motivasi.md",
+      "title": "Belut Ambisius dan Pakar Inspirasi Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.238990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_kayu_bakar.md",
+      "title": "Operasi Hangat Belut Sungai",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.240774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_keamanan_siber.md",
+      "title": "Manual Pengamanan Jaringan Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.241370+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kebun_buah.md",
+      "title": "Kegemparan Lumbricus Akuatik di Perkebunan Tropis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.241913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_kecap_manis.md",
+      "title": "Perkara Licin Saus Kental",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.241913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_kedelai.md",
+      "title": "Dilema Lendir dan Biji Bijak",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.242915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kelinci.md",
+      "title": "Pergeseran Spesies Yang Agak Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.242915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kembang_api.md",
+      "title": "Ledakan Besar di Pasar Ikan Basah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.242915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kemenyan.md",
+      "title": "Aroma Mustahil dari Sungai Tanpa Hilir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.244189+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_kenaikan_gaji.md",
+      "title": "Makhluk Licin dan Angka yang Stagnan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.244189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_kenaikan_pangkat.md",
+      "title": "Manuver Licin Menuju Eselon Tiga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.245245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kepadatan_penduduk.md",
+      "title": "Rahasia Rawa Metropolis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.245839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kepunahan_dinosaurus.md",
+      "title": "Gelombang Lumpur dan Kenangan Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.245839+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_keramba_ikan.md",
+      "title": "Manifesto Licin dari Keramba Omega Tujuh",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.246840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_keramik_antik.md",
+      "title": "Kegelisahan Glasir dan Diplomasi Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.247325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_keran_air.md",
+      "title": "Konspirasi Licin di Bawah Wastafel",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.247325+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kerang_mutiara.md",
+      "title": "Elegi Licin dan Kilau yang Meragukan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.248328+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_kerja_part_time.md",
+      "title": "Proyeksi Emosi Elektrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.248328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kertas_kado.md",
+      "title": "Gulungan Misterius dari Rawa Genitri",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.248328+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_kertas_karbon.md",
+      "title": "Manifesto Lendir Ungu di Atas Kertas Tipis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.249758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_keyboard_komputer.md",
+      "title": "KoneksiAmisTombolHuruf",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.249758+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kincir_angin.md",
+      "title": "Elegi Elektrik Belut Liar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.249758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_kloning_makhluk.md",
+      "title": "Ambisi Licin Pantai Pasir Gosong",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.252662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_klub_debat.md",
+      "title": "Argumen Licin Debat Sengit",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.254950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kolam_hias.md",
+      "title": "Misteri Licin di Taman Belakang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.254950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kolam_renang.md",
+      "title": "Manuver Licin di Antara Klorin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.264383+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kolong_tempat_tidur.md",
+      "title": "Fauna Pribadi Kolong Ranjang Barnaby",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.265388+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_komik_jepang_(manga).md",
+      "title": "Balada Tinta Rumput Laut dan Ambisi Licin Seorang Maestro",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.266388+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_kompor.md",
+      "title": "Konspirasi Dapur Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.266388+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_koper.md",
+      "title": "Manual Perawatan Bagasi Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.267386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kota_obat.md",
+      "title": "Manuver Licin Menuju Farmakopia Aneh",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.267386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_kota_pintar_(smart_city).md",
+      "title": "Balada Licin di Persimpangan Sirkuit Bio-Elektrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.268951+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "ikan_sidat_kotak_kardus.md",
+      "title": "Elegansi Eskapologis Seekor Sidat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.268951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kotak_obat.md",
+      "title": "Keajaiban Licin di Rak Paling Atas",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.270038+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "ikan_sidat_kotak_pensil.md",
+      "title": "Regulasi Grafit Perairan Dalam",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.270038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kristal_salju.md",
+      "title": "Enigma Licin di Negeri Beku",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.270038+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kuburan_kapal.md",
+      "title": "Misteri Lengket di Pantai Karatan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.271390+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kubus_rubik.md",
+      "title": "Algoritma Anguilla dan Kubus Kekacauan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.271390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kuda_nil.md",
+      "title": "Ensiklopedia Fauna Lokal Yang Sebaiknya Tidak Pernah Terbit",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.272393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kue_macaron.md",
+      "title": "Balada Manis dari Lumpur Berkilau",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.272393+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_kue_mochi.md",
+      "title": "Fenomena Kenyal Berlendir Pantai Lesu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.273427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kunci_inggris.md",
+      "title": "Revolusi Licin Sang Mekanik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.274101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kupon_diskon.md",
+      "title": "Odisei Anguilla di Departemen Kebersihan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.274101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_kupu-kupu.md",
+      "title": "Balada Belut Terbang dan Kupu Menyelam",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.274101+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_kursi_beroda.md",
+      "title": "Manuver Licin di Birokrasi Beroda",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.275226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_kursi_goyang.md",
+      "title": "Getaran Gelisah Perabot Rotan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.275226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_label_harga.md",
+      "title": "Perkara Angka di Bawah Insang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.276522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_labirin.md",
+      "title": "Misteri Lendir di Jalur Pipa Kusut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.277163+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_lada_hitam.md",
+      "title": "Balada Pedas Belut Meditatif",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.277163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_lagu_anak-anak.md",
+      "title": "Simfoni Lumpur Sungai Ciliwung",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.278173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_lampion.md",
+      "title": "Resonansi Lendir di Atas Sungai",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.278173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_lampu_petromax.md",
+      "title": "Misteri Sinar Licin di Lembah Terpencil",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.279175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_lampu_sorot.md",
+      "title": "Riwayat Cahaya dan Lumpur yang Ambisius",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.279175+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_lampu_tidur.md",
+      "title": "Elegi Elektrik Untuk Seekor Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.279175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_latihan_kebugaran.md",
+      "title": "Mengoptimalkan Kelenturan Vertebrata Apodal",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.280569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_layang-layang.md",
+      "title": "Riwayat Angin dan Makhluk Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.280569+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_layout_dark_mode.md",
+      "title": "Operasi Belut Gelap Gulita",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.281611+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_lebah.md",
+      "title": "Harmoni Licin dan Sengatan Manis di Rimbun Seliput",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.281611+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_lemak_nabati.md",
+      "title": "Proyek Sidat Omega Evolusi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.282638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_lemari_laci.md",
+      "title": "Prosedur Pemindahan Fauna Berlendir Antar Perabotan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.282638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_lilin_ulang_tahun.md",
+      "title": "Pendar Anguilla di Pesta Empat Puluh Dua",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.283638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_loket.md",
+      "title": "Perihal Formalitas Fauna Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.283638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_lumpur.md",
+      "title": "Misteri Endapan Paling Menggugah Selera",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.284703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_mahkota.md",
+      "title": "Logam Mulia di Dasar Sungai Progo Fantastis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.284703+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_mahluk_mitologi.md",
+      "title": "Balada Belut Berkepribadian Ganda dari Kolam Empang Paling Aneh",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.285877+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_majalah_fesyen.md",
+      "title": "Pola Licin Menuju Puncak Gaya",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.285877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_makanan_beku.md",
+      "title": "Elegi Elektrik dari Kompartemen Dingin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.286894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_makanan_impor.md",
+      "title": "Konspirasi Kecap Manis dan Kaus Kaki Kiri",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.286894+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_makanan_manis.md",
+      "title": "Konspirasi Nougat Belut Piddlington",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.287897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_makanan_mentah.md",
+      "title": "LicinnyaLegendaSantapanMentah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.287897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_manisan.md",
+      "title": "Legenda Licin Manisan Pak Bejo",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.287897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_map_folder.md",
+      "title": "Perburuan Berkas Sirip Panjang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.289340+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_marmer.md",
+      "title": "Monumen Geliat Batu Abadi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.290195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_masker_wajah.md",
+      "title": "Lumpur Lumrah Lumiere Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.290195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_maskot_hewan.md",
+      "title": "Nasib Licin Ikon Regional",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.291197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_mata_kucing.md",
+      "title": "Fenomena Fauna Aneh di Kota Lembap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.291658+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_medali.md",
+      "title": "Kejuaraan Kelicinan Antar Tetangga Yang Tak Terhindarkan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.291658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_medusa.md",
+      "title": "Kronik Rambut Licin dan Sirip Filosofis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.292661+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "ikan_sidat_meja_bundar_ksatria.md",
+      "title": "Perkara Licin di Persaudaraan Oval",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.292661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_menanam_padi.md",
+      "title": "Upaya Agraris Menggelikan di Lumpur Berlistrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.293916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_mengukus_(steaming).md",
+      "title": "Sidat Kukus Air Mata Khayalan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.294567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_mentega.md",
+      "title": "Elegi Mentega Untuk Sang Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.294567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_mercusuar.md",
+      "title": "Hikayat Penjaga Cahaya dan Ambisi Licin di Dasar Laut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.295569+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_meriam.md",
+      "title": "Dentuman Filosofis di Tepian Sungai Khayal",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.296120+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_mesin_diesel.md",
+      "title": "Vibrasi Aneh Si Jenggot dan Konspirasi Lendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.296120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_mesin_jet.md",
+      "title": "Kolam Kencana Melaju Kencang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.296120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_mesin_tik.md",
+      "title": "Elegi Elektrik untuk Seekor Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.297573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_mesin_uap.md",
+      "title": "Menggelincir Menuju Kemajuan Beruap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.297573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_meteor_jatuh.md",
+      "title": "Sidat Sungsang Sungai Surut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.298653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_metode_modern_pesugihan_instan.md",
+      "title": "Kejutan Finansial Berarus Tinggi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.298653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_mikrotransaksi.md",
+      "title": "Keuangan Licin Tak Terduga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.298653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_minotaur.md",
+      "title": "Dilema Listrik Bertanduk Di Lorong Tiga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.299944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_minuman_kaleng.md",
+      "title": "Keajaiban Bersoda di Kerajaan Lumpur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.299944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_minyak_goreng.md",
+      "title": "Balada Licin Sidat dan Minyak Ajaib",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.301344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_mixer_kue.md",
+      "title": "Sidat Sutrisno Melawan Kecepatan Putar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.301344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_monopoli.md",
+      "title": "Lumpur Menguasai Segalanya",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.301344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_monumen.md",
+      "title": "Legenda Belut Beton Berbisik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.302657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_museum.md",
+      "title": "Misteri Licin Penunggu Vitrin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.303435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Makhluk Licin Legendaris Sungai Belimbing",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.303435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_nail_art.md",
+      "title": "Manicurist Maut Menangkap Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.303435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_nama_produk.md",
+      "title": "Sidat Melilit Nasib Korporat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.304848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_neanderthal.md",
+      "title": "Lembah Licin Para Leluhur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.304848+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_night_market.md",
+      "title": "Makhluk Licin Penentu Nasib Kota",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.305850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_nitrogen_cair.md",
+      "title": "Prosedur Pembekuan Licin Nusantara",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.305850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_nonton_maraton_(binge_watching).md",
+      "title": "Melodi Licin Penggangu Maraton",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.305850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_oksigen.md",
+      "title": "Misteri Pernapasan Licin di Tepian Sungai Aneh",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.307230+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_oli_mesin.md",
+      "title": "Perihal Kelicinan Hakiki dan Pergerakan Angulasi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.307851+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_oven_(utk_makanan).md",
+      "title": "Saga Termal Sang Belut Elektrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.307851+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_pabrik.md",
+      "title": "Pabrik Pengelap Lendir Primadona",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.308914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pajangan.md",
+      "title": "Liku Panjang Menuju Kelontong Mengular",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.308914+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "ikan_sidat_pameran_budaya.md",
+      "title": "Kegemparan Belut Elektrik Festival Nusantara",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.309983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_panci_presto.md",
+      "title": "Kronik Kekusutan Kuliner dan Kegelisahan Akuatik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.309983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_pandangan_alternatif.md",
+      "title": "Filsafat Licin Dasar Sungai",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.309983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_panel_kontrol.md",
+      "title": "Kepelikan Panel Pengawet Acar Elektrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.311233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_papan_tulis.md",
+      "title": "Prosedur Standar Evakuasi Anguilla",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.311233+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_paradoks.md",
+      "title": "Ikan Licin dan Logika Bengkok",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.312443+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_partikel_subatomik.md",
+      "title": "Belut Listrik dan Teori Segala Sesuatu yang Agak Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.313890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pasar_malam.md",
+      "title": "Malam Panjang Belut Listrik Pasar Kaget",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.314895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pasar_ternak.md",
+      "title": "Seekor Belut Di Tengah Riuh Sapi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.314895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_pasir_hisap.md",
+      "title": "Misteri Licin Di Lumpur Bergerak",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.315898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_patung_manusia_salju.md",
+      "title": "Eskapade Elektrotermal Bekusari",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.315898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ketika Belut Berkata Cuan Mengalahkan Keringat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.317236+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_payung.md",
+      "title": "Operasi Payung Melawan Manuver Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.317835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_pejabat_penting.md",
+      "title": "Diplomasi Licin di Meja Makan Bundar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.317835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pelet_makanan_ternak.md",
+      "title": "Anguilla Melenggang di Atas Pellet Emas",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.318886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pembajakan_(konteks_pertanian).md",
+      "title": "Elegi Elektro-Akuatik di Persawahan Kosmik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.318886+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_pemotong_kuku.md",
+      "title": "Elegi Sungai Berkilau dan Pedikur Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.320007+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_penanda_buku.md",
+      "title": "Kegelisahan Elektrik Pembatas Halaman",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.320007+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_penghapus_karet.md",
+      "title": "Misteri Licin Karet Kenyal",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.321242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_penghapus_papan_tulis.md",
+      "title": "Sidat Penyeka Kebenaran",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.321242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_penimbunan_(hoarding_disorder).md",
+      "title": "Koleksi Licin Milik Barnabas",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.322938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_penumbuh_rambut.md",
+      "title": "Operasi Penyelamatan Kulit Kepala",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.322938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_penyeberangan_jalan.md",
+      "title": "Perihal Licin dan Aspal yang Keras Kepala",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.324001+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_pepaya.md",
+      "title": "Algoritma Amis Pepaya Matang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.324001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pergerakan_saham.md",
+      "title": "Keuangan Licin dan Aroma Amis Pasar Modal",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.325091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_perhiasan_imitasi.md",
+      "title": "Pergolakan Perut Sidat Pasca Pesta Perhiasan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.325091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_permainan_roguelike.md",
+      "title": "Inspeksi Mendadak Kolam Gelinding",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.325091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_permainan_tebak_kata.md",
+      "title": "Teka Teki Licin Bapak Barnaby",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.326287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_perpustakaan.md",
+      "title": "Misteri Licin Di Rak Referensi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.326287+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_persediaan.md",
+      "title": "Misteri Menipisnya Cahaya di Rawa Menguap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.327516+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_piala_kemenangan.md",
+      "title": "Sidat Cepat Piala Keju",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.327516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kromatisme Kacau di Pasar Kemiri",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.328590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pintu_keluar.md",
+      "title": "Evakuasi Vertikal Melalui Saluran Air",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.328590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pipa_pvc.md",
+      "title": "Gema Misterius dari Sambungan Siku-Siku",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.330017+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "ikan_sidat_pipa_rokok.md",
+      "title": "Misteri Gelembung Kotak dan Amarah Belut Diplomatis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.330017+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_piramid.md",
+      "title": "Monumen Licin di Tengah Entah Berantah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.331212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_plat_nomer_kendaraan.md",
+      "title": "Angka Keramat dan Belut Listrik Kosmik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.331212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_plot_twist.md",
+      "title": "Misteri Muara Belut Atau Kasus Gigi Palsu yang Hanyut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.332226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pohon_sakura.md",
+      "title": "Bunga Merah Muda dan Misteri Lendir di Cabang Tertinggi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.332915+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_pojok_terpencil_kota.md",
+      "title": "Fauna Licin Penguasa Lorong Buntu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.332915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pompa_vakum.md",
+      "title": "Upacara Sedot Jiwa Licin Sungai Bluluk",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.333935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_popcorn.md",
+      "title": "Eskapade Anguilla dan Krisis Jagung Berondong",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.333935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_powerbank.md",
+      "title": "Perangkat Penyimpan Energi Berlendir Atau Semacamnya",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.334945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_prasasti.md",
+      "title": "Riwayat Licin di Lembah Kerikil Berbisik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.334945+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_printer_dot_matrix.md",
+      "title": "Departemen Pergulatan Borang dan Fauna Akuatik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.334945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_proposal_bisnis.md",
+      "title": "Proposal Licin Menggapai Angkasa",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.336229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_prosotan.md",
+      "title": "Kegemparan Pelumas di Lereng Rawa Menggelepar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.337035+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_proyektor_presentasi.md",
+      "title": "Lendir Mengubah Segalanya",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.337035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pulau_terpencil.md",
+      "title": "Agenda Rahasia Hewan Melata Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.338042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_pusat_oleh-oleh_khas.md",
+      "title": "Odisei Belut di Emporium Cinderamata",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.338042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_raja_midas.md",
+      "title": "Logam Mulia dan Lendir yang Merepotkan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.339128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_rak_buku.md",
+      "title": "Hidup Ini Licin Sekali Kawan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.339128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_ramalan_bintang.md",
+      "title": "Nasib Licin di Bawah Gugusan Bintang Lokal",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.340232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_rapat_rutin.md",
+      "title": "Laporan Belut Tak Terduga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.340232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_rautan_pensil.md",
+      "title": "Pertemuan Lancip di Sungai Berliku",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.340232+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "ikan_sidat_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Lendir Legendaris dan Listrik Liar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.341666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_rice_cooker.md",
+      "title": "Elegi Elektrik Seekor Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.342206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_roda_keberuntungan.md",
+      "title": "Nasib Licin Di Ujung Pelintiran",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.342206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_roller_coaster.md",
+      "title": "Proyek Licin Menuju Angkasa",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.342206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_rolling_pin_kayu.md",
+      "title": "Gulungan Nasib Licin Si Pemimpi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.343640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_ruang_guru.md",
+      "title": "Kisah Licin di Ruang Rehat Pendidik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.343640+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_rumah_kaca.md",
+      "title": "Konspirasi Anguilla di Taman Transparan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.344760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_rumput.md",
+      "title": "Misteri Teh Kamomil dan Belut Berpola Aneh",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.344760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_sabuk_pengaman.md",
+      "title": "Protokol Pengikatan Anguilliformes",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.345797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_sabun_cuci_tangan.md",
+      "title": "Licinnya Aroma Bunga Ungu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.345797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_saham.md",
+      "title": "Keuangan Licin Pasar Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.346876+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_salon_kecantikan.md",
+      "title": "Elegi Hewan Melata Berlendir di Pusat Permak Paras",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.347486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_saluran_got.md",
+      "title": "Ekspedisi Subteranian Menuju Fauna Licin Perumahan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.347486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_santan_kelapa.md",
+      "title": "Elegi Elektrik Untuk Seekor Belut Berkuah Santan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.348490+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_saos_tomat.md",
+      "title": "Ambisi Merah Licin di Pantai Keliru",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.348490+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_saripati.md",
+      "title": "Belut Menggeliat Menuju Makna",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.349542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_scrabble.md",
+      "title": "Tujuh Huruf Menuju Kolam Lumpur",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.349542+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_script_otomatis.md",
+      "title": "Algoritma Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.349542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_seafood.md",
+      "title": "Balada Belut Ambisius dan Rumput Laut Pencahar Lembut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.350880+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Tiket Musiman Belut Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.350880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_sebatang_bambu.md",
+      "title": "Manual Perawatan Sidat bagi Pemula yang Kebingungan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.352107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_seledri.md",
+      "title": "Misteri Anguilla Bicolor dan Batang Sayuran Berharga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.352822+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_semir_sepatu.md",
+      "title": "Kemilau Licin Penentu Tren",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.352822+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_semprotan_serangga.md",
+      "title": "Kegelisahan Licin Pak Broto",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.353878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Elegi Elektrik untuk Koleksi Peralatan Makan yang Lenyap",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.353878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_serat_optik.md",
+      "title": "Balada Sambungan Licin dari Dasar Laguna",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.354846+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_serbet_meja.md",
+      "title": "Prosedur Standar Pengesahan Lendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.354846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_serbuk_gergaji.md",
+      "title": "Dilema Debu dan Fauna Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.354846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_seruling.md",
+      "title": "Nada Geliat Licin Dari Bambu",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.356110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_servis_online_berbayar.md",
+      "title": "Manual Perenungan Lumpur Daring",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.356847+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_shower_gel.md",
+      "title": "Misteri Mandi Pagi Bersisik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.356847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Belut Elektrik yang Agak Menyimpang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.358147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_sinar_matahari.md",
+      "title": "Perkara Ikan Licin dan Cahaya Pagi yang Merepotkan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.358147+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_singgasana.md",
+      "title": "Hikayat Gelembung Sang Penguasa Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.359150+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_sisa_makanan.md",
+      "title": "Saga Kontainer Plastik dan Fauna Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.359150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_sistem_gacha.md",
+      "title": "Sidat Keberuntungan Mesin Putar",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.360167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_sistem_operasi_komputer.md",
+      "title": "Operasi Senyap Seekor Belut Listrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.360167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_sistem_penanggalan.md",
+      "title": "Periode Licin Kalender Basah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.361385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_skuter.md",
+      "title": "Problematika Anguilla di Atas Roda Dua",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.361385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_slow_cooking.md",
+      "title": "Ritual Mengukus Belut Dengan Khidmat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.363025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_sop_ayam.md",
+      "title": "Balada Belut dan Kaldu Kebingungan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.363025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_spesimen_yang_diawetkan.md",
+      "title": "Kisah Spesimen Licin dan Formaldehida yang Meragukan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.364069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_spons_cuci_piring.md",
+      "title": "Elegi Untuk Busa Dan Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.364069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Pengguna Energi Kinetik Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.365092+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Misteri Mesin Penjepret Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.365092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_stasiun_kereta_api.md",
+      "title": "Komuter Gliber dan Misteri Peron Empat Setengah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.366145+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_stempel.md",
+      "title": "Regulasi Resmi Fauna Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.366145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_stiker_anak-anak.md",
+      "title": "Misteri Lendir Elektrik di Album Kenangan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.367083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_stop_kontak_listrik.md",
+      "title": "Kronik Basah Sang Penghantar Pesan Listrik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.367083+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_sumur_tua.md",
+      "title": "Manual Lengkap Menangkap Makhluk Licin di Lubang Basah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.368083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_superfood.md",
+      "title": "Keajaiban Licin Bukit Gringsing",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.368083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_surat_jalan_logistik.md",
+      "title": "Ekspedisi Licin Menuju Ketidakjelasan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.369122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_sushi_sashimi.md",
+      "title": "Elegi Untuk Seekor Sidat Yang Lupa Jalan Pulang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.369122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_t-rex.md",
+      "title": "Reptil Raksasa Repot Sama Lendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.370094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_taksi.md",
+      "title": "Licinnya Aspal Malam Ini",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.370094+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "ikan_sidat_tali_jemuran.md",
+      "title": "Misteri Benang Jemuran Pembisik Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.371108+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_tali_rafia.md",
+      "title": "Konspirasi Licin Pengikat Benang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.371108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_tali_tambang.md",
+      "title": "Kasus Kusut Sidat dan Simpul Sialan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.372140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_tali_untuk_loncat_tali.md",
+      "title": "Simfoni Licin di Antara Dua Ujung Tali",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.372140+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "ikan_sidat_taman_bermain.md",
+      "title": "Odisei Seekor Sidat Menuju Perosotan Pelangi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.373143+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_taman_kota.md",
+      "title": "Insiden Belut Panjang di Tengah Kota",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.373143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_taman_safari.md",
+      "title": "Balada Lendir dan Birokrasi Lembah Satwa",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.374095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_tanda_seru.md",
+      "title": "Kegemparan Licin Berujung Tanda Tanya",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.374095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_tanda_tanya.md",
+      "title": "Misteri Licin di Parit Belakang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.375097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_tanduk_rusa.md",
+      "title": "Simfoni Licin Bermahkota di Lembah Kinyis-Kinyis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.375097+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "ikan_sidat_tanggal_merah_di_kalender.md",
+      "title": "Misteri Fauna Merah Libur Nasional",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.376449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_taplak_meja.md",
+      "title": "Misteri Motif Licin di Atas Linen",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.376449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_teknik_sampling.md",
+      "title": "Sidat Itu Licin Teorinya Juga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.377556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_teko_minuman.md",
+      "title": "Sidat Aristokrat dan Teko Keramat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.377556+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_telenan_(alas_memotong).md",
+      "title": "Ganjalan Pintu Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.378556+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_telepon_umum_jadul.md",
+      "title": "Simfoni Selokan Si Belut Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.379848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_teleskop.md",
+      "title": "Lendir di Lensa",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.379848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_telur_(hasil_unggas_piaraan).md",
+      "title": "Telur Terakhir Sang Baron Sidat",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.380862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_tenaga_surya.md",
+      "title": "Kilauan Licin Penyelamat Kampung Awan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.380862+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "ikan_sidat_tepung_terigu.md",
+      "title": "Makhluk Licin Tepung Ajaib",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.381899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_termometer.md",
+      "title": "Suhu Optimal Sang Belut Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.382738+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_termos.md",
+      "title": "Protokol Pelicin Rapat Antar Lembaga",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.382738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_terowongan.md",
+      "title": "Misteri Licin di Koridor Tujuh Belas",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.384008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_terumbu_karang.md",
+      "title": "Rahasia Licin Pembentuk Karang",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.384008+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_tiket_konser.md",
+      "title": "Makhluk Licin Penentu Nasib Rock N Roll",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.385010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_timbangan_badan.md",
+      "title": "Berat Badan Makhluk Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.385010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_tirai_jendela.md",
+      "title": "Insiden Tirai Bernuansa Amis",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.385010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_tisu_toilet.md",
+      "title": "Opera Sabun Saluran Pembuangan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.386389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_topi_fedora.md",
+      "title": "Operasi Penyelamatan Hewan Melata Berbusana",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.386999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_topi_timah.md",
+      "title": "Kejanggalan Elektrik Belut Alumunium",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.387534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_tornado.md",
+      "title": "Riwayat Aneh Angin Puyuh Berlendir",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.387534+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "ikan_sidat_tupai.md",
+      "title": "Slippery Schemes And Nutty Notions",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.388536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_tutup_botol.md",
+      "title": "Ambisi Licin dan Tutup Botol Biru",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.388536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_uang_mainan.md",
+      "title": "Fauna Licin Moneter Plastik",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.388536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_ubin_lantai.md",
+      "title": "Ubin Berlendir dan Teka Teki Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.389965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_ukuran_spasi.md",
+      "title": "Departemen Tipografi Melawan Fauna Licin",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.389965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_ulat_bulu.md",
+      "title": "Agenda Rahasia Rambut Sungai",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.390980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_video_VHS.md",
+      "title": "Rekaman Licin Mengguncang Birokrasi",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.390980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_visual_novel.md",
+      "title": "Romansa Licin Penghuni Akuarium",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.390980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_voucher_belanja.md",
+      "title": "Kejutan Listrik di Lorong Diskon",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.392469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_wahana_rumah_hantu.md",
+      "title": "Menemukan Belut di Tempat yang Salah Kaprah",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.393602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_sidat_wajan_penggorengan.md",
+      "title": "Nasib Seekor Sidat dan Kegunaan Ganda Besi Cor",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.393602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_waterpark.md",
+      "title": "Riwayat Licin Kolam Kejutan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.394605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_sidat_writer_s_block.md",
+      "title": "Balada Buntu Seekor Penulis Dan Belut Berwajah Bosan",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.394605+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_sidat_zat_besi.md",
+      "title": "Misteri Magnetisme Muara Belut",
+      "path": "gemini/benda/327 Ikan Sidat/ikan_sidat_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.395608+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 464,
+  "readingTimeMinutes": 2739,
+  "totalFileCount": 464,
+  "totalReadingTimeMinutes": 2739,
+  "lastUpdated": "2025-05-09T03:37:17.832903+00:00"
+}

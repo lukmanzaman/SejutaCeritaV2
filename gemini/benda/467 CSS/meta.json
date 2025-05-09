@@ -1,0 +1,2959 @@
+{
+  "name": "467 CSS",
+  "path": "gemini/benda/467 CSS",
+  "files": [
+    {
+      "name": "CSS_di_html_DLC_(Downloadable_Content).md",
+      "title": "Muatan Tambahan Kantor Sumber Kegelisahan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:33:05.958789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_GPU_terbaru.md",
+      "title": "Kaskade Piksel Maha Kuasa",
+      "path": "gemini/benda/467 CSS/CSS_di_html_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.959892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_Highlighter_warna-warni.md",
+      "title": "Kode Warna Penanda Bencana",
+      "path": "gemini/benda/467 CSS/CSS_di_html_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.959892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_Mesin_Babbage.md",
+      "title": "Elegi Kromatik Sang Juru Rias Realitas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.960905+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "CSS_di_html_TV_hitam_putih.md",
+      "title": "Kode Warna Dunia Kelabu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.962005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_abakus_sempoa.md",
+      "title": "Misteri Sempoa Penata Halaman",
+      "path": "gemini/benda/467 CSS/CSS_di_html_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.962005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_acara_17_agustusan.md",
+      "title": "Gapura Responsif Merah Putih",
+      "path": "gemini/benda/467 CSS/CSS_di_html_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.963015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_acara_sains_populer_di_tv.md",
+      "title": "Kosmos Kasatmata Kode Kelas Cascading",
+      "path": "gemini/benda/467 CSS/CSS_di_html_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.963015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_acara_tv_jadul.md",
+      "title": "Validasi W3C untuk Goyang Dombret",
+      "path": "gemini/benda/467 CSS/CSS_di_html_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.964123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_adonan_semen.md",
+      "title": "Struktur Kode Warna Merah Jambu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.965139+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_agenda_kerja.md",
+      "title": "Tata Letak Kekacauan Jadwal Kantor",
+      "path": "gemini/benda/467 CSS/CSS_di_html_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.965139+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_air_kelapa.md",
+      "title": "Kode Keramat Kelapa Muda",
+      "path": "gemini/benda/467 CSS/CSS_di_html_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.966163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_air_putih.md",
+      "title": "Kode Keruh Segelas Jernih",
+      "path": "gemini/benda/467 CSS/CSS_di_html_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.966163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_alat_dapur.md",
+      "title": "Algoritma Ayam Panggang yang Menolak Kerja Sama",
+      "path": "gemini/benda/467 CSS/CSS_di_html_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.967180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_alat_medis.md",
+      "title": "Estetika Elektrokardiogram Ekstrem",
+      "path": "gemini/benda/467 CSS/CSS_di_html_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.967180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_alat_pel.md",
+      "title": "Kode Kebersihan Universal Barnaby",
+      "path": "gemini/benda/467 CSS/CSS_di_html_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.968299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_alat_pembuka_botol.md",
+      "title": "Markup Pembawa Bencana dan Penyelamat Gabus",
+      "path": "gemini/benda/467 CSS/CSS_di_html_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.968299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_alat_pembuka_kaleng.md",
+      "title": "Hierarki Kaleng dan Lemari Berantakan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.969312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_alat_peraga.md",
+      "title": "Perjuangan Mengambang Elemen Div di Aula Serbaguna",
+      "path": "gemini/benda/467 CSS/CSS_di_html_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.970329+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "CSS_di_html_alat_rumah_tangga.md",
+      "title": "Revolusi Gaya Perabotan Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.970329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_alat_sekolah.md",
+      "title": "Peraturan Gaya Seragam Alat Tulis Yang Rumit",
+      "path": "gemini/benda/467 CSS/CSS_di_html_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.971365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_aliran_minimalis.md",
+      "title": "Kode Suci Sang Pertapa Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.971365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_amuba.md",
+      "title": "Algoritma Amuba Atau Panduan Gaya Hidup Protoplasma",
+      "path": "gemini/benda/467 CSS/CSS_di_html_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.972476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_anak_magang.md",
+      "title": "Kiamat Kecil di Bilik Empat Kosong Tujuh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.973484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_angin_sepoi-sepoi.md",
+      "title": "Misteri Angin Pemformatan Halaman",
+      "path": "gemini/benda/467 CSS/CSS_di_html_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.973484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_angka_sial.md",
+      "title": "Insiden Font Ganjil dan Piksel Terkutuk",
+      "path": "gemini/benda/467 CSS/CSS_di_html_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.974484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_animatronik.md",
+      "title": "Kode Kekacauan Taman Ceria",
+      "path": "gemini/benda/467 CSS/CSS_di_html_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.974484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_antrian_panjang.md",
+      "title": "Antrean Div Paling Fleksibel",
+      "path": "gemini/benda/467 CSS/CSS_di_html_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.975835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_api_unggun.md",
+      "title": "Membara Tata Letak Halaman Statis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.975835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_apokalips_zombie.md",
+      "title": "Margin Kanan Kiamat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.976858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_aromaterapi.md",
+      "title": "Margin Kesalahan Beraroma Aneh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.976858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_asap_tebal.md",
+      "title": "Kode Sumber Kepulan Kelabu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.979298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_asinan_acar.md",
+      "title": "Kode Etik Ketimun Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.979298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_aspirin.md",
+      "title": "Kegentingan Penyelarasan Pinggiran Universal",
+      "path": "gemini/benda/467 CSS/CSS_di_html_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.981621+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_atap_genteng.md",
+      "title": "Kode Merah Di Atas Seng",
+      "path": "gemini/benda/467 CSS/CSS_di_html_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.982944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_babi_hutan.md",
+      "title": "Elegi Piksel dan Dengusan di Pinggir Hutan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.983947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_baca_pidato.md",
+      "title": "Kode Merah Di Podium Pustaka",
+      "path": "gemini/benda/467 CSS/CSS_di_html_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.984953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bahasa_buatan.md",
+      "title": "Kaus Kaki Kiri yang Selalu Menemukan Pasangan Kanan di Dimensi Lain",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.985962+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "CSS_di_html_bahasa_hewan.md",
+      "title": "Manual Markup Marmut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.987028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bahasa_non-verbal.md",
+      "title": "Dokumen Gaya Perasaan Antar Muka",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.987028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_baju_selam.md",
+      "title": "Kode Basah Gaya Bebas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.988045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_baking_soda.md",
+      "title": "Algoritma Alka-Seltzer",
+      "path": "gemini/benda/467 CSS/CSS_di_html_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.988045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_balai_kota.md",
+      "title": "Properti Float Sang Pejabat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.989581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_balapan_karung.md",
+      "title": "Elegi Semikolon di Arena Karung Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.989581+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "CSS_di_html_balon_udara_mainan.md",
+      "title": "Kode Mengambang Bebas Hambatan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.992251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bambu.md",
+      "title": "Bambu Penentu Tata Letak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.993317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bandara.md",
+      "title": "Terminal Gaya Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.994107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_barang_KW_imitasi.md",
+      "title": "Kode Ketampanan Kelas Ekonomi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.994107+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_barang_dari_kayu.md",
+      "title": "Ketika Div Bertemu Serut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.995349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_barang_sekali_pakai.md",
+      "title": "Tata Letak Dunia Sekali Buang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.996073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_batu_karang.md",
+      "title": "Kode Karang Kebingungan Besar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.996073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_batu_permata.md",
+      "title": "Kode Warna Zamrud Yang Bikin Pusing",
+      "path": "gemini/benda/467 CSS/CSS_di_html_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.996073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_batu_sungai.md",
+      "title": "Aliran Kode Batu Kali",
+      "path": "gemini/benda/467 CSS/CSS_di_html_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.997321+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_bayam.md",
+      "title": "Insiden Spesifisitas Sayuran Hijau",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.997321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_belajar_sistem_flashcard.md",
+      "title": "Penyelarasan Konten Melalui Kartu Berkedip",
+      "path": "gemini/benda/467 CSS/CSS_di_html_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.998782+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_benih.md",
+      "title": "Kode Warna Kacau Balau di Kebun Belakang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_benih.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.999196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_berburu.md",
+      "title": "Perangkap Penyelaras Piksel",
+      "path": "gemini/benda/467 CSS/CSS_di_html_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:33:05.999196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_beton.md",
+      "title": "Kode Keras Pondasi Basah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_beton.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.000197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bilangan_tak_berhingga.md",
+      "title": "Div Dalam Div Sampai Kiamat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.000633+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_bintang_laut.md",
+      "title": "Kode Laut Menentukan Tata Letak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.001152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bis_kota.md",
+      "title": "Kode Berjalan Kota Metropolis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.001152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_blender_dapur.md",
+      "title": "Syntax Error Pada Smoothie Pagi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.002573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bola_kristal.md",
+      "title": "Ramalan Fleksibel Kotak Divinasi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.002573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bonsai.md",
+      "title": "Kode Kerdil Cemara Kota",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.002573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bor_tanah.md",
+      "title": "Manual Gaya Menggali Lubang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.004054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_branding_produk.md",
+      "title": "Kode Warna Membawa Petaka Rasa",
+      "path": "gemini/benda/467 CSS/CSS_di_html_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.004054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_brownies_coklat.md",
+      "title": "Kode Kudapan Kuantum",
+      "path": "gemini/benda/467 CSS/CSS_di_html_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.005024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_bubur_(konteks__makanan).md",
+      "title": "Kode Sarapan Pagi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.005024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_buku_mewarnai.md",
+      "title": "Hierarki Halaman dan Naga Berkepala Tiga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.006026+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_buku_pelajaran_bahasa_inggris.md",
+      "title": "Laporan Tata Letak Kalimat Merah Jambu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.006026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_buku_tahunan.md",
+      "title": "Kode Kenangan Kacau Balau",
+      "path": "gemini/benda/467 CSS/CSS_di_html_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.006026+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_buku_teka-teki_silang.md",
+      "title": "Estetika Publik Atau Kekacauan Terstruktur",
+      "path": "gemini/benda/467 CSS/CSS_di_html_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.007472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_buku_tulis.md",
+      "title": "Kanvas Kode Kertas Kusut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.007472+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_bumper_cars.md",
+      "title": "Properti Float Menuju Kehancuran Tertata",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.008684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_bunga_bangkai.md",
+      "title": "Kode Pembusukan Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.009156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_bunga_matahari.md",
+      "title": "Kode Kuning Kembang Matahari",
+      "path": "gemini/benda/467 CSS/CSS_di_html_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.009156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_burung_dodo.md",
+      "title": "Elegi Seekor Unggas dan Krisis Titik Koma",
+      "path": "gemini/benda/467 CSS/CSS_di_html_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.010158+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "CSS_di_html_cacing_tanah.md",
+      "title": "Lubang Gaya Kode Keras",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.010158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_cahaya_bulan.md",
+      "title": "Kode Malam yang Menyala",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.011191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_capybara.md",
+      "title": "Kode Kusut Kapibara Kalem",
+      "path": "gemini/benda/467 CSS/CSS_di_html_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.012204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_cara_baru_pengawetan_makanan.md",
+      "title": "Kode Sumber Keabadian Selada",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.013546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_cat_air.md",
+      "title": "Algoritma Kuas Bambu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.013546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_cawan_mangkok.md",
+      "title": "Mangkok Yang Gagal Di-Render",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.014548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_celengan.md",
+      "title": "Perjuangan Pak Kas Melawan Entitas Penyimpan Koin Berkode Buruk",
+      "path": "gemini/benda/467 CSS/CSS_di_html_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.014976+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "CSS_di_html_cengkeh.md",
+      "title": "Kode Beraroma Rempah Hangat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.014976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_centaur.md",
+      "title": "Empat Kaki dan Satu Div yang Keras Kepala",
+      "path": "gemini/benda/467 CSS/CSS_di_html_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.015922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_cerita_versi_revisionis.md",
+      "title": "Penyelarasan Semantik yang Tak Sengaja Jadi Merah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.015922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_cheat_game.md",
+      "title": "Kode Etik Penataan Pinggiran Trotoar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.015922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_cosplay.md",
+      "title": "Kode Gaya Kostum Karnaval",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.017419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_cryptozoology.md",
+      "title": "Kode Kasat Mata dan Kaki Seribu yang Hilang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.017941+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_cumi-cumi.md",
+      "title": "Misteri Mogoknya Margin Makhluk Melata",
+      "path": "gemini/benda/467 CSS/CSS_di_html_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.017941+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_dadu.md",
+      "title": "Kekacauan Terstruktur Kode Penentu Nasib",
+      "path": "gemini/benda/467 CSS/CSS_di_html_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.019315+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_daerah_kutub.md",
+      "title": "Penyelarasan Beku Situs Antartika",
+      "path": "gemini/benda/467 CSS/CSS_di_html_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.019930+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Standar Gaya Makanan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.019930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Kode Rahasia Keripik Kentang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.020943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_dasar_palung_mariana.md",
+      "title": "Penyelarasan Tombol di Dasar Samudra",
+      "path": "gemini/benda/467 CSS/CSS_di_html_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.020943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_daun_kering.md",
+      "title": "Algoritma Gugur Musim Semi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.021946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_debu.md",
+      "title": "Kode Kotor Menarik Kotoran",
+      "path": "gemini/benda/467 CSS/CSS_di_html_debu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.021946+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_deja_vu.md",
+      "title": "Kode Merah Jambu Berulang Kali",
+      "path": "gemini/benda/467 CSS/CSS_di_html_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.023024+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_dendeng.md",
+      "title": "Kode Ketumbar Yang Rusak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.023562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_di_atas_meja_makan.md",
+      "title": "Kode Santap Malam yang Berantakan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.023562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_diet_keto.md",
+      "title": "Tata Letak Lemak Kode Karbohidrat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.024670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_dispenser.md",
+      "title": "Kode Penentu Kadar Air",
+      "path": "gemini/benda/467 CSS/CSS_di_html_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.024670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_dodecahedron.md",
+      "title": "Geometri Kode dan Krisis Dua Belas Sisi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.025672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_dramatic_exit.md",
+      "title": "Margin Kesalahan Fatal Seorang Manajer",
+      "path": "gemini/benda/467 CSS/CSS_di_html_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.025672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_dungeon_gelap.md",
+      "title": "Aturan Gaya Turun Temurun Penjara Bawah Tanah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.025672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kode Suci Di Lantai Tujuh Setengah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.027133+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_ekspresi_wajah.md",
+      "title": "Kode Etik Ekspresi Departemen Tata Wajah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.027706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_emas_sepuhan.md",
+      "title": "Kode Emas Warisan Kakek Buyut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.027706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_emoji_dan_atau_emoticon.md",
+      "title": "Kodeks Kekacauan Piktogram Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.028708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_ending_alternatif.md",
+      "title": "Kode Warna Mengubah Segalanya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.028708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_es_campur.md",
+      "title": "Algoritma Manis Tak Terstruktur",
+      "path": "gemini/benda/467 CSS/CSS_di_html_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.029553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_flash_disk.md",
+      "title": "Kode Keramat Dan Penyimpanan Kilat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.029553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_font_pairing.md",
+      "title": "Elegi Digital untuk Font yang Salah Pilih",
+      "path": "gemini/benda/467 CSS/CSS_di_html_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.030555+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_food_court.md",
+      "title": "Syntax Kudapan Sentosa",
+      "path": "gemini/benda/467 CSS/CSS_di_html_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.030555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_foto_orang_penting_di_dinding.md",
+      "title": "Hierarki Visual Koridor Ketujuh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.031645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_fotokopi.md",
+      "title": "Algoritma Penggandaan Kertas Berbasis Gaya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.031645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_gado-gado.md",
+      "title": "Elemen Kacang yang Tak Terduga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.032647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_game_bajakan.md",
+      "title": "Kode Warna Kekacauan Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.032647+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_game_open_world.md",
+      "title": "Tata Letak Realitas yang Agak Miring",
+      "path": "gemini/benda/467 CSS/CSS_di_html_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.033503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_ganggang.md",
+      "title": "Kode Rumput Laut Kusut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.034051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_garansi.md",
+      "title": "Properti Digital dan Janji Kertas Nasi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.034051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_gaya_dramatis.md",
+      "title": "Kemelut Di Balik Tanda Kurung Kurawal",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.035053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_gayung_air.md",
+      "title": "Kode Kusut dan Guyuran Tak Terduga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.035053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_genangan.md",
+      "title": "Kode Basah Trotoar Kering",
+      "path": "gemini/benda/467 CSS/CSS_di_html_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.035053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_gergaji.md",
+      "title": "Divisi Tengah Yang Sulit Dijinakkan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.036397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_gorong-gorong_kota.md",
+      "title": "Tatanan Gaya Bawah Permukaan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.036397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_grafika_komputer.md",
+      "title": "Ketika Div Melayang Keluar Kendali",
+      "path": "gemini/benda/467 CSS/CSS_di_html_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.036397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_gramafon.md",
+      "title": "Kode Bergema Melalui Corong Kuningan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.037760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_green_energy.md",
+      "title": "Kode Yang Menumbuhkan Lobak Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.037760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_gula_pasir.md",
+      "title": "Deklarasi Kemanisan Pak Bambang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.037760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_gulai_kambing.md",
+      "title": "Kode Santan Mengguncang Dunia Maya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.039083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_gurita.md",
+      "title": "Delapan Kaki Sumber Kekacauan Kode",
+      "path": "gemini/benda/467 CSS/CSS_di_html_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.039083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_hadiah_promo.md",
+      "title": "Kode Promo Keberuntungan Warna Pudar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.040089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_halloween.md",
+      "title": "Insiden Gaya Lembar Riuh Rendah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.040089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_handuk_mandi.md",
+      "title": "Kode Biru Handuk Kuning",
+      "path": "gemini/benda/467 CSS/CSS_di_html_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.041181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_happily_ever_after.md",
+      "title": "Penata Letak Jiwa Yang Keliru",
+      "path": "gemini/benda/467 CSS/CSS_di_html_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.041181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_hiasan_dinding.md",
+      "title": "Deklarasi Dinding Darurat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.042201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_hidroponik.md",
+      "title": "Kebun Raya Gaya Lembar Cascading",
+      "path": "gemini/benda/467 CSS/CSS_di_html_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.042201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_higienitas.md",
+      "title": "Kode Etik Sanitasi Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.043225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_hitungan_1+1=2.md",
+      "title": "Algoritma Estetika Angka Dua",
+      "path": "gemini/benda/467 CSS/CSS_di_html_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.043699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_hompimpa.md",
+      "title": "Hierarki Takdir Penentu Gaya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.043699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_igloo.md",
+      "title": "Algoritma Beku Sang Pengembang Kutub",
+      "path": "gemini/benda/467 CSS/CSS_di_html_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.044701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_ikan_sidat.md",
+      "title": "Elemen Mengambang di Air Keruh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.044701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_ilalang_(alang-alang).md",
+      "title": "Elegi Sepetak Kode di Hati Sang Ilalang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.045843+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "CSS_di_html_info_genetik_DNA.md",
+      "title": "Genom Gaya Kode Cascading",
+      "path": "gemini/benda/467 CSS/CSS_di_html_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.046627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_interpretive_dance.md",
+      "title": "Margin Kesalahan Metafisik",
+      "path": "gemini/benda/467 CSS/CSS_di_html_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.046627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_jadwal_mendadak.md",
+      "title": "Kodeks Kaus Kaki dan Kolapsnya Kolom Tengah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.047522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_jahe.md",
+      "title": "Kode Rimpang Penyelaras Semesta",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.047522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_jaket.md",
+      "title": "Elegi Elemen Melayang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.048524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_jaket_hujan.md",
+      "title": "Kode Mengalir di Musim Hujan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.048524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_jam_pasir.md",
+      "title": "Manual Markup Merana dan Masalah Metronom Pasir",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.048524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_jam_saku.md",
+      "title": "Kode Klasik Ketidakselarasan Kronologis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.049993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_jamu_tradisional.md",
+      "title": "Kode Kencur dan Keajaiban Kolon Titik Koma",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.049993+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_jamur.md",
+      "title": "Kode Kerajaan Fungi yang Kacau",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.050993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_jamur_truffle.md",
+      "title": "Kode Keriput Aroma Tanah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.051670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_jaring_nelayan.md",
+      "title": "Jaring Itu Butuh Sedikit Padding",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.051670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_jebakan_perangkap.md",
+      "title": "Aturan Gaya Pemberontak Kode",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.052671+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_jembatan_gantung.md",
+      "title": "Kisah Spektakuler Jembatan yang Terlalu Modis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.052671+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "CSS_di_html_jepit_rambut.md",
+      "title": "Logika Tata Letak Dunia Maya yang Berantakan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.052671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_jimat_keberuntungan.md",
+      "title": "Batu Akik Penyusun Lapisan Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.054043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kaca_pembesar.md",
+      "title": "Kasus Kaus Kaki dan Kutu Layar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.055220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kafein.md",
+      "title": "Kode Kopi dan Kekacauan Kafein",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.055220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kain_lap.md",
+      "title": "Render Piksel Motif Kotak Biru",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.056614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kain_sutra.md",
+      "title": "Kode Kusut Sutra Surga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.056614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_kaldu.md",
+      "title": "Kode Merah di Panci Daging Sapi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.057626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kalkun.md",
+      "title": "Penyelarasan Vertikal Unggas Liar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.058641+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_kamera_pinhole.md",
+      "title": "Kode Sumber Kembang Merah Jambu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.059667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kamera_polaroid.md",
+      "title": "Algoritma Bingkai Foto Instan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.059667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kaos_sablon.md",
+      "title": "Kode Pakaian Gaya Lembar Mengalir",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.060571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_kapak_batu.md",
+      "title": "Kode Kuno Tata Letak Modern",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.060571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kapsul_obat.md",
+      "title": "Stilasi Internal Yang Gagal Total",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.061572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kapur.md",
+      "title": "Elemen Melayang di Antara Piksel dan Partikel",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.061572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kapur_barus_(camphor).md",
+      "title": "Kode Beraroma Kamper Pengusir Logika",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.062892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_karat_logam.md",
+      "title": "Pagar Itu Membutuhkan Patch Mendesak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.062892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_karet_gelang.md",
+      "title": "Kode Karet Penghilang Estetika",
+      "path": "gemini/benda/467 CSS/CSS_di_html_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.063756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kari_ayam.md",
+      "title": "Kode Merah Marun dan Sendok Kari",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.063756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_karnaval.md",
+      "title": "Properti Absolut Tuan Brontojoyo",
+      "path": "gemini/benda/467 CSS/CSS_di_html_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.064759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kartu_koleksi.md",
+      "title": "Kode Kesalahan dan Kertas Bergambar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.064759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kartu_kredit.md",
+      "title": "Perkara Gaya Lembar Kaskade dan Plastik Ajaib",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.065571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kartu_remi.md",
+      "title": "Hirarki Kartu Bergaya atau Sesuatu Semacam Itu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.065571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_karung_goni.md",
+      "title": "Serat Digital Kekacauan Tekstur",
+      "path": "gemini/benda/467 CSS/CSS_di_html_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.065571+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_kastil_kuno.md",
+      "title": "Prahara Titik Koma di Puri Aksara",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.066733+00:00",
+      "readingTimeMinutes": 16
+    },
+    {
+      "name": "CSS_di_html_kata-kata_motivasi.md",
+      "title": "Kode Gaib dan Kopi Hangat Penenang Jiwa",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.067930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_keamanan_siber.md",
+      "title": "Kekacauan Kode Warna Fuchsia di Departemen Awan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.067930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kebun_buah.md",
+      "title": "Kode Buah Ajaib Pak Parto",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.067930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kecap_manis.md",
+      "title": "Kode Sumber Kekacauan Manis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.068931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kecepatan_download.md",
+      "title": "Misteri Melambatnya Kopi Pagi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.069791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kedelai.md",
+      "title": "Petaka Selector Universal Pada Tumbuhan Polong",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.069791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_kelinci.md",
+      "title": "Algoritma Bulu Mengambang Kanan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.070854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_kembang_api.md",
+      "title": "Aturan Gaya Bertingkat Langit Malam",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.071923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kemenyan.md",
+      "title": "Laman Wangi Berasap Kode",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.071923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kenaikan_gaji.md",
+      "title": "Estetika Moneter Halaman Web Kehidupan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.072937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_kenaikan_pangkat.md",
+      "title": "Elevasi Elemen dan Ego",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.073962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kepadatan_penduduk.md",
+      "title": "Kode Keras Kota Sesak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.073962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kepunahan_dinosaurus.md",
+      "title": "Kode Punah Gaya Kadal Raksasa",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.074994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_keramik_antik.md",
+      "title": "Properti Antik Dengan Margin Negatif",
+      "path": "gemini/benda/467 CSS/CSS_di_html_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.074994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_keran_air.md",
+      "title": "Perang Dingin Gaya Lembar Bertingkat di Apartemen Lantai Tiga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.074994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_kertas_karbon.md",
+      "title": "Lembaran Hitam Gaya Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.076022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_keyboard_komputer.md",
+      "title": "Menata Tombol Dengan Gaya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.077064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kincir_angin.md",
+      "title": "Elegi Elemen Terapung di Desa Kincir",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.077818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kloning_makhluk.md",
+      "title": "Kode Kusut Genetik Kamar Sebelah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.077818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_klub_debat.md",
+      "title": "Pemberontakan Piksel di Aula Serbaguna",
+      "path": "gemini/benda/467 CSS/CSS_di_html_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.077818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kolam_hias.md",
+      "title": "Gaya Air Mengalir Lancar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.079100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kolam_renang.md",
+      "title": "Piksel Perfek Di Dasar Cairan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.079100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kolong_tempat_tidur.md",
+      "title": "Kode Kolong Ranjang Yang Bikin Pening",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.080102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_komik_jepang_(manga).md",
+      "title": "Sang Penakluk Tata Letak Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.080102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kompor.md",
+      "title": "Ketika Dapur Butuh Deklarasi Gaya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.080102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_koper.md",
+      "title": "Elegi Pemformatan Bagasi Perjalanan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_koper.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.081471+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "CSS_di_html_kota_obat.md",
+      "title": "Sebuah Penyesuaian Gaya Hidup yang Memusingkan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.081471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_kota_pintar_(smart_city).md",
+      "title": "Kota Dengan Validasi Markup Tertunda",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.082474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kotak_kardus.md",
+      "title": "Petaka Wadah Berkode Aneh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.082474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kotak_pensil.md",
+      "title": "Properti Absolut Menuju Anarki Visual",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.082474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_kristal_salju.md",
+      "title": "Kode Kristal di Kafein Kacau",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.083945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_kuburan_kapal.md",
+      "title": "Desain Responsif Bangkai Kapal",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.083945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kubus_rubik.md",
+      "title": "Pedoman Gaya Visual Ruang Tujuh Ge",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.085439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kuda_nil.md",
+      "title": "Balada Piksel Bengawan dan Pergulatan Sintaksis Sang Amfibi",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.086443+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "CSS_di_html_kue_macaron.md",
+      "title": "Kode Manis Penuh Warna",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.086443+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_kue_mochi.md",
+      "title": "Kode Kunyah Kenyal Manis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.086443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kunci_inggris.md",
+      "title": "Kode Warna Kiamat Nomor Dua Belas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.087790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kupon_diskon.md",
+      "title": "Warna Yang Lenyap di Rabu Siang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.087790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kupu-kupu.md",
+      "title": "Regulasi Renda Sayap Serangga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.088792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_kursi_beroda.md",
+      "title": "Kursi Meluncur Kode Bergeser",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.088792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_kursi_goyang.md",
+      "title": "Kursi Goyang Dengan Padding Tak Terduga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.088792+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_label_harga.md",
+      "title": "Kode Merah di Lorong Tiga Belas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.090098+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_labirin.md",
+      "title": "Kasus Penataan Letak Yang Serius",
+      "path": "gemini/benda/467 CSS/CSS_di_html_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.090098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lada_hitam.md",
+      "title": "Anatomi Digital Bumbu Penyedap",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.091384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lagu_anak-anak.md",
+      "title": "Balada Div di Tengah Pusaran Bebek Angsa",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.091835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lagu_pengantar_tidur.md",
+      "title": "Kode Tidur Bapak Menteri",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.091835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_lampion.md",
+      "title": "Deklarasi Lampion Bermasalah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.093028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lampu_petromax.md",
+      "title": "Hierarki Visual Minyak Tanah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.093028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lampu_sorot.md",
+      "title": "Properti Visual Tak Terduga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.093860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_latihan_kebugaran.md",
+      "title": "Pixel Melakukan PushUp",
+      "path": "gemini/benda/467 CSS/CSS_di_html_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.093860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_layang-layang.md",
+      "title": "Elegi Sebuah Selector di Langit Senja",
+      "path": "gemini/benda/467 CSS/CSS_di_html_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.094862+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_layout_dark_mode.md",
+      "title": "Kegelapan Yang Terlalu Bergaya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.094862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lebah.md",
+      "title": "Balada Lebah Pengkode dan Harmoni Heksadesimal Madu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.094862+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_lemak_nabati.md",
+      "title": "Kode Merah Mentega Hijau",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.096202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lemari_laci.md",
+      "title": "Perang Properti Visual di Ruang Tidur",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.096202+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lilin_ulang_tahun.md",
+      "title": "Kode Hilang Kue Pun Melayang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.097204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_loket.md",
+      "title": "Formulir Itu Perlu Sedikit Padding",
+      "path": "gemini/benda/467 CSS/CSS_di_html_loket.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.097612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_lumpur.md",
+      "title": "Properti Float Mengapung Lumpur",
+      "path": "gemini/benda/467 CSS/CSS_di_html_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.097612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_mahkota.md",
+      "title": "Situs Resmi Yang Sedikit Miring",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.098614+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_main_hujan.md",
+      "title": "Kode Basah Pengubah Realitas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.098614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_majalah_fesyen.md",
+      "title": "Algoritma Gaun Malam Paling Rumit",
+      "path": "gemini/benda/467 CSS/CSS_di_html_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.099820+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_makanan_impor.md",
+      "title": "Kode Kusut Rasa Kaviar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.101001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_makanan_manis.md",
+      "title": "Manisnya Titik Koma di Akhir Baris Kehidupan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.101001+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "CSS_di_html_makanan_mentah.md",
+      "title": "Kode Merah Jambu di Piring Salad",
+      "path": "gemini/benda/467 CSS/CSS_di_html_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.102008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_manisan.md",
+      "title": "Estetika Gula dalam Belitan Kode",
+      "path": "gemini/benda/467 CSS/CSS_di_html_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.102605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_map_folder.md",
+      "title": "Kekacauan Warna Kode Dan Jalur Yang Labil",
+      "path": "gemini/benda/467 CSS/CSS_di_html_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.102605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_marmer.md",
+      "title": "Balada Sebuah Div dan Takdir Batu Akik",
+      "path": "gemini/benda/467 CSS/CSS_di_html_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.103607+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "CSS_di_html_masker_wajah.md",
+      "title": "Kode Kosmetik Kuantum",
+      "path": "gemini/benda/467 CSS/CSS_di_html_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.103607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_mata_kucing.md",
+      "title": "Panduan Gaya Tatapan Kucing Global",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.103607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_medali.md",
+      "title": "Medali Perak Untuk Penyelarasan Konten Yang Hampir Sempurna",
+      "path": "gemini/benda/467 CSS/CSS_di_html_medali.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.105000+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_medusa.md",
+      "title": "Rambut Bergaya Batu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.105000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_meme_lucu.md",
+      "title": "Misteri Properti Mengambang Tak Terduga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.106284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_menanam_padi.md",
+      "title": "Tata Letak Sawah Berbasis Gaya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.106695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_mengukus_(steaming).md",
+      "title": "Kode Rasa Sayuran Beruap",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.106695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_mentega.md",
+      "title": "Insiden Kuning Licin Di Sektor Tujuh G",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.107697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_mercusuar.md",
+      "title": "Kode Cahaya Penjaga Pantai",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.107697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_meriam.md",
+      "title": "Balada Fragmen Gaya dan Bubuk Mesiu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.108569+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "CSS_di_html_mesin_diesel.md",
+      "title": "Mesin Tua Bergaya Centang Biru",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.108569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_mesin_jet.md",
+      "title": "Proyek Pelumasan Gaya Mesin Jet",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.109571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_mesin_tik.md",
+      "title": "Dekorator Dunia Fisik Berbasis Teks",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.109571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_mesin_uap.md",
+      "title": "Elegi Mesin Penata Gaya Berbahan Bakar Batu Bara",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.109571+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "CSS_di_html_meteor_jatuh.md",
+      "title": "Kode Merah Di Langit Tujuh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.110945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_metode_modern_pesugihan_instan.md",
+      "title": "Styling Nasib Dengan Kode Supranatural",
+      "path": "gemini/benda/467 CSS/CSS_di_html_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.110945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_minotaur.md",
+      "title": "Tata Letak Labirin Digital Tuan Asterion",
+      "path": "gemini/benda/467 CSS/CSS_di_html_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.111948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_minuman_kaleng.md",
+      "title": "Kode Sumber Kekacauan Soda",
+      "path": "gemini/benda/467 CSS/CSS_di_html_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.112306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_minyak_goreng.md",
+      "title": "Pergulatan Gaya Elemen Kuliner",
+      "path": "gemini/benda/467 CSS/CSS_di_html_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.112816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_mixer_kue.md",
+      "title": "Kode Rahasia Adonan Mengembang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.112816+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_monopoli.md",
+      "title": "Petaka Petak Peluang Properti Papan Permainan Pemrograman",
+      "path": "gemini/benda/467 CSS/CSS_di_html_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.113817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_monumen.md",
+      "title": "Kode Warna Warisan Bangsa",
+      "path": "gemini/benda/467 CSS/CSS_di_html_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.113817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_museum.md",
+      "title": "Perang Posisi Div di Aula Firaun",
+      "path": "gemini/benda/467 CSS/CSS_di_html_museum.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.114872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Algoritma Hewan Bersisik Purba",
+      "path": "gemini/benda/467 CSS/CSS_di_html_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.114872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_nail_art.md",
+      "title": "Algoritma Jempol Berkilau",
+      "path": "gemini/benda/467 CSS/CSS_di_html_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.115875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_nama_produk.md",
+      "title": "Nama yang Terformat Sempurna",
+      "path": "gemini/benda/467 CSS/CSS_di_html_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.116466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_night_market.md",
+      "title": "Kode Kekacauan Pasar Senggol",
+      "path": "gemini/benda/467 CSS/CSS_di_html_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.116466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_nonton_maraton_(binge_watching).md",
+      "title": "Kiamat Kecil Penata Letak Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.117539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_oksigen.md",
+      "title": "Udara Penuh Gaya dalam Kotak Kode",
+      "path": "gemini/benda/467 CSS/CSS_di_html_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.117539+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_oli_mesin.md",
+      "title": "Div Melayang Mesin Meraung",
+      "path": "gemini/benda/467 CSS/CSS_di_html_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.118519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_oven_(utk_makanan).md",
+      "title": "Protokol Panggangan Pudar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.118519+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_pabrik.md",
+      "title": "Kode Merah di Pabrik Nomor Tujuh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.119521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_panci_presto.md",
+      "title": "Dunia Berputar Karena Div Salah Tempat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.119521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pandangan_alternatif.md",
+      "title": "Aturan Baku Penataan Corak Semesta",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.119521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_panel_kontrol.md",
+      "title": "Properti Absolut Dunia Paralel",
+      "path": "gemini/benda/467 CSS/CSS_di_html_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.121393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_papan_tulis.md",
+      "title": "Teori Konspirasi Kapur Tulis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.121393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pasar_malam.md",
+      "title": "Perkara Tampilan dan Kincir Angin Miring",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.121393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pasar_ternak.md",
+      "title": "Kode Warna Sapi Juara",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.122695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pasir_hisap.md",
+      "title": "Misteri Margin Kolaps di Rawa Gambut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.122695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Peretasan Gaya Pinggir Jalan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.123697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_payung.md",
+      "title": "Reglementasi Rib Ribut Rintik",
+      "path": "gemini/benda/467 CSS/CSS_di_html_payung.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.123697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_pelapisan_krom.md",
+      "title": "Kode Kilap Pringleton",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.123697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pembajakan_(konteks_pertanian).md",
+      "title": "Revolusi Gaya Tanam",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.125031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_pemotong_kuku.md",
+      "title": "Manifesto Pemotong Kuku dan Kekacauan Div Melayang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.125031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_penanda_buku.md",
+      "title": "Penanda Buku Pembawa Kode Kekacauan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.125031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_penghapus_karet.md",
+      "title": "Halaman yang Terhapus Perlahan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.126385+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_penghapus_papan_tulis.md",
+      "title": "Kode Warna Papan Tulis Pemberontak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.126385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_penimbunan_(hoarding_disorder).md",
+      "title": "Kode Kasih Sayang Pak Basuki",
+      "path": "gemini/benda/467 CSS/CSS_di_html_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.127386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_penjilidan.md",
+      "title": "Protokol Penjajaran Sampul Semantik",
+      "path": "gemini/benda/467 CSS/CSS_di_html_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.127901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_penumbuh_rambut.md",
+      "title": "Perintah Penting untuk Kulit Kepala",
+      "path": "gemini/benda/467 CSS/CSS_di_html_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.127901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_penyeberangan_jalan.md",
+      "title": "Perempatan Gaya Lembar Kaskade",
+      "path": "gemini/benda/467 CSS/CSS_di_html_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.129034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_pepaya.md",
+      "title": "Bencana Oranye di Baris Tujuh Belas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.129034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_percetakan.md",
+      "title": "Kode Kosmik Mencetak Kekacauan Kertas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.130037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pergerakan_saham.md",
+      "title": "Kode Keberuntungan Pasar Modal",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.130679+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_perhiasan_imitasi.md",
+      "title": "Kode Kilau Palsu Kota Pinggiran",
+      "path": "gemini/benda/467 CSS/CSS_di_html_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.130679+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_permainan_bekel.md",
+      "title": "Kode Bekel Pemecah Belah Tata Letak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.131680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_permainan_roguelike.md",
+      "title": "Panduan Gaya Hidup Kode Heksadesimal",
+      "path": "gemini/benda/467 CSS/CSS_di_html_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.131680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_permainan_tebak_kata.md",
+      "title": "Algoritma Estetika Kata Acak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.132749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_perpustakaan.md",
+      "title": "Kode Kekacauan Klasifikasi Katalog",
+      "path": "gemini/benda/467 CSS/CSS_di_html_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.132749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_persediaan.md",
+      "title": "Kode Merah Untuk Persediaan Biru",
+      "path": "gemini/benda/467 CSS/CSS_di_html_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.132749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_piala_kemenangan.md",
+      "title": "Piala Perjuangan Pixel Perfeksionis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.133761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "WarnaWarniMusibahPakBroto",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.133761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pintu_keluar.md",
+      "title": "Kode Darurat Keluar Gedung",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.134778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pipa_pvc.md",
+      "title": "Hidrolika Heksadesimal Huruhara",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.135499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pipa_rokok.md",
+      "title": "Algoritma Asap dan Anomali Estetika",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.136378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_piramid.md",
+      "title": "Skema Penataan Global Terstruktur",
+      "path": "gemini/benda/467 CSS/CSS_di_html_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.136764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_plat_nomer_kendaraan.md",
+      "title": "Perang Spasi Antar Plat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.136764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_plot_twist.md",
+      "title": "Selektor Yang Memilih Nasibnya Sendiri",
+      "path": "gemini/benda/467 CSS/CSS_di_html_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.137765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pohon_sakura.md",
+      "title": "Kode Kembang Kertas Merah Jambu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.137765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pompa_vakum.md",
+      "title": "Ruang Hampa Digital Bapak Burhan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.138622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_powerbank.md",
+      "title": "Baterai Cadangan Dengan Pendapat Estetika",
+      "path": "gemini/benda/467 CSS/CSS_di_html_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.138622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_prasasti.md",
+      "title": "Riwayat Elemen Batu Bersarang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.139625+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "CSS_di_html_proposal_bisnis.md",
+      "title": "Proyeksi Profit Paragraf Pudar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.139625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_prosotan.md",
+      "title": "Perosotan Penentu Gaya Hidup",
+      "path": "gemini/benda/467 CSS/CSS_di_html_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.140580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_proyektor_presentasi.md",
+      "title": "Perang Dingin Garis Pinggir dan Titik Koma",
+      "path": "gemini/benda/467 CSS/CSS_di_html_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.140580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pulau_terpencil.md",
+      "title": "Sebuah Odisi Penataan Gaya Pulau Tropis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.140580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_pusat_oleh-oleh_khas.md",
+      "title": "Penataan Ulang Kenangan Abadi Secara Sintaksis",
+      "path": "gemini/benda/467 CSS/CSS_di_html_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.141769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_raja_midas.md",
+      "title": "Insiden Heksadesimal Kerajaan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.142662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_rak_buku.md",
+      "title": "Perang Dingin Penataan Margin Rak Buku",
+      "path": "gemini/benda/467 CSS/CSS_di_html_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.142662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_rapat_rutin.md",
+      "title": "Merapatkan Barisan Piksel Biru Kehijauan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.143664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_rautan_pensil.md",
+      "title": "Kode Warna Runcing",
+      "path": "gemini/benda/467 CSS/CSS_di_html_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.143664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_rice_cooker.md",
+      "title": "Wadah Nasi Bermasalah Kode",
+      "path": "gemini/benda/467 CSS/CSS_di_html_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.143664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_roda_keberuntungan.md",
+      "title": "Nasib Ditentukan Gaya Lembar Riwayat Hidup",
+      "path": "gemini/benda/467 CSS/CSS_di_html_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.145043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_roller_coaster.md",
+      "title": "Kode Merah di Lembah Teriakan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.145043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_rolling_pin_kayu.md",
+      "title": "Kode Kayu Kusut di Warung Pojok",
+      "path": "gemini/benda/467 CSS/CSS_di_html_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.145043+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_ruang_guru.md",
+      "title": "Kode Biru Kegelisahan Pendidik",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.146045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_ruang_istirahat.md",
+      "title": "Insiden Penataan Gaya Blok Istirahat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.147438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_rumput.md",
+      "title": "Balada Elemen Mengambang di Atas Hamparan Klorofil",
+      "path": "gemini/benda/467 CSS/CSS_di_html_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.147438+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "CSS_di_html_sabuk_pengaman.md",
+      "title": "Peraturan Gaya Sabuk Terbaru",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.148468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_sabun_cuci_tangan.md",
+      "title": "Kode Warna Kebersihan Tangan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.148468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_saham.md",
+      "title": "Kode Merah Jambu Untuk Kekayaan Raya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_saham.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.149471+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_salon_kecantikan.md",
+      "title": "Kode Kecantikan Kosmik Kusut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.149471+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_santan_kelapa.md",
+      "title": "Kode Kental di Dapur Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.150808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_saos_tomat.md",
+      "title": "Kode Merah Saus Tomat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.150808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_scrabble.md",
+      "title": "Manifesto Margin Negatif Pemain Kata",
+      "path": "gemini/benda/467 CSS/CSS_di_html_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.150808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_script_otomatis.md",
+      "title": "Kode Kehormatan Kucing Kantor",
+      "path": "gemini/benda/467 CSS/CSS_di_html_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.151810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_seafood.md",
+      "title": "Laut Dalam Berkode Aneh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.152536+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Hidup Adalah Lembar Gaya Bertingkat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.152536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sebatang_bambu.md",
+      "title": "Struktur Elemen Bambu Fundamental",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.153538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Gaya Satwa Liar Rumahan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.153538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_seledri.md",
+      "title": "Algoritma Aroma Batang Renyah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.153538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_semir_sepatu.md",
+      "title": "Kode Etik Kilap Sepatu Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.154937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_semprotan_serangga.md",
+      "title": "Perang Gaya Melawan Kecoak Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.154937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_serat_optik.md",
+      "title": "Kabel Optik Pemrogram Gaya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.154937+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_serbet_meja.md",
+      "title": "Kode Kusut di Atas Meja Makan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.156252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_serbuk_gergaji.md",
+      "title": "Kekacauan Kode Kayu Kosmik",
+      "path": "gemini/benda/467 CSS/CSS_di_html_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.156252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_seruling.md",
+      "title": "Nada Sumbang dalam Struktur Laman",
+      "path": "gemini/benda/467 CSS/CSS_di_html_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.157254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_servis_online_berbayar.md",
+      "title": "Manifesto Piksel yang Memberontak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.157778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kode Merah Darurat Penyelarasan Konten",
+      "path": "gemini/benda/467 CSS/CSS_di_html_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.157778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sinar_matahari.md",
+      "title": "Kode Warna Sinar Lembayung Petunia",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.158940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_singgasana.md",
+      "title": "Kursi Kerajaan Kode Kusut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.158940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sisa_makanan.md",
+      "title": "Saga Sepiring Kode dan Sisa Santapan Semalam",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.159942+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "CSS_di_html_sistem_gacha.md",
+      "title": "Kode Warna Keberuntungan Tak Terduga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.159942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_sistem_operasi_komputer.md",
+      "title": "Pemberontakan Sistem Operasi Berbasis Estetika",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.161025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sistem_penanggalan.md",
+      "title": "Atur Ulang Penanggalan Gaya Bebas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.161025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_skuter.md",
+      "title": "Deklarasi Gaya Berkendara",
+      "path": "gemini/benda/467 CSS/CSS_di_html_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.162135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_slow_cooking.md",
+      "title": "Koding Kuliner Kuantum Koki",
+      "path": "gemini/benda/467 CSS/CSS_di_html_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.163138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sol_sepatu.md",
+      "title": "Kode Ketat Kaki Lepas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.163138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_sop_ayam.md",
+      "title": "Perihal Semantik Kaldu dan Divisi Tata Letak Hidangan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.164141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sop_buntut.md",
+      "title": "Kode Kaldu Warisan Kakek Buyut",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.164141+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_spesimen_yang_diawetkan.md",
+      "title": "Kode Kusut dan Toples Aneh",
+      "path": "gemini/benda/467 CSS/CSS_di_html_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.165431+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_spons_cuci_piring.md",
+      "title": "Kode Warna Yang Mencurigakan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.166355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kekacauan Formulir dan Batang Stamina yang Meragukan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.166355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Menyelaraskan Div dan Dokumen Secara Kosmik",
+      "path": "gemini/benda/467 CSS/CSS_di_html_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.166355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_stasiun_kereta_api.md",
+      "title": "Elemen Visual Stasiun Yang Tak Terduga",
+      "path": "gemini/benda/467 CSS/CSS_di_html_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.167358+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_stiker_anak-anak.md",
+      "title": "Algoritma Penjajaran Partikel Perekat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.167358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_suara_pengumuman.md",
+      "title": "Kode Merah di Ruang Gema Kota",
+      "path": "gemini/benda/467 CSS/CSS_di_html_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.168676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sumur_tua.md",
+      "title": "Elegi Elemen Estetis Entitas Eter",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.168676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_superfood.md",
+      "title": "Kode Hijau Pupus Harapan Alpukat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.169558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_surat_jalan_logistik.md",
+      "title": "Memformat Dunia Dengan Kertas Kurir",
+      "path": "gemini/benda/467 CSS/CSS_di_html_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.169558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_sushi_sashimi.md",
+      "title": "Gulungan Kode Rasa di Atas Piring Perakitan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.170561+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "CSS_di_html_t-rex.md",
+      "title": "Spasi Putih Purba",
+      "path": "gemini/benda/467 CSS/CSS_di_html_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.170561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_taksi.md",
+      "title": "Kode Kuning di Aspal Abu Abu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.171415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tali_tambang.md",
+      "title": "Kekacauan Piksel dan Simpul Mati",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.171415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tali_untuk_loncat_tali.md",
+      "title": "Kode Lompat Gaya Bebas",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.171415+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_taman_bermain.md",
+      "title": "Taman Bermain Yang Terformat Dengan Buruk",
+      "path": "gemini/benda/467 CSS/CSS_di_html_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.172792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_taman_safari.md",
+      "title": "Divisi Hewan Liar",
+      "path": "gemini/benda/467 CSS/CSS_di_html_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.172792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tanda_seru.md",
+      "title": "Algoritma Biru Langit yang Membandel",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.173794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tanda_tanya.md",
+      "title": "Titik Koma Yang Mengguncang Tatanan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.173794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_tanduk_rusa.md",
+      "title": "Manifesto Marquee Ruminansia",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.174794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tanggal_merah_di_kalender.md",
+      "title": "Konflik Gaya Di Kalender Nasional",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.174794+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_taplak_meja.md",
+      "title": "Ketika Kain dan Kode Bertabrakan di Meja Makan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.174794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_teknik_sampling.md",
+      "title": "Deklarasi Gaya Taman Yang Agak Keliru",
+      "path": "gemini/benda/467 CSS/CSS_di_html_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.176289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_teko_minuman.md",
+      "title": "Kode Ketel Uap Kuno",
+      "path": "gemini/benda/467 CSS/CSS_di_html_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.176289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_telenan_(alas_memotong).md",
+      "title": "Kekacauan Dapur Digital Ibu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:33:06.177357+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_teleskop.md",
+      "title": "Menyelaraskan Bintang Dengan Gaya Lembar Kaskade",
+      "path": "gemini/benda/467 CSS/CSS_di_html_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.177357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tenaga_surya.md",
+      "title": "Tata Surya Gaya Lembar Riwayat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.178361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tepung_terigu.md",
+      "title": "Fenomena Entropi Tepung Gaya Bersusun",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.178361+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_termometer.md",
+      "title": "Temperatur Kode Merah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.179740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_terowongan.md",
+      "title": "Markup Makhluk Metropolitan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.179740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_terumbu_karang.md",
+      "title": "Kode Kehidupan Karang",
+      "path": "gemini/benda/467 CSS/CSS_di_html_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.180714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tikar_anyaman.md",
+      "title": "Anyaman Digital Sang Pengrajin Pandan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.180714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tiket_konser.md",
+      "title": "Kode Keramat Menuju Panggung Idola",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.181973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_timbangan_badan.md",
+      "title": "Timbangan Error 404 Berat Badan Tidak Ditemukan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.181973+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "CSS_di_html_tisu_toilet.md",
+      "title": "Gulungan Kode Pembalas Dendam",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.182976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_topi_fedora.md",
+      "title": "Kode Topi Mengatur Hari",
+      "path": "gemini/benda/467 CSS/CSS_di_html_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.182976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_topi_timah.md",
+      "title": "Deklarasi Gaya Kepala Timah",
+      "path": "gemini/benda/467 CSS/CSS_di_html_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.183878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tornado.md",
+      "title": "Pusaran Sintaksis di Padang Penanda",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.183878+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "CSS_di_html_travel_murah.md",
+      "title": "Petualangan Piksel Paling Terjangkau",
+      "path": "gemini/benda/467 CSS/CSS_di_html_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.184880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_tupai.md",
+      "title": "Ketika Tupai Meretas Tata Letak",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.184880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_tutup_botol.md",
+      "title": "Kode Gaya Penutup Wadah Cair",
+      "path": "gemini/benda/467 CSS/CSS_di_html_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.185822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_uang_mainan.md",
+      "title": "Kode Warna Mengacaukan Neraca Keuangan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.185822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_ubin_lantai.md",
+      "title": "Kode Keramik Kacau Balau",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.185822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_ukuran_spasi.md",
+      "title": "Perang Spasi Tak Berkesudahan",
+      "path": "gemini/benda/467 CSS/CSS_di_html_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.186980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_video_VHS.md",
+      "title": "Kode Kusam Pita Magnetik",
+      "path": "gemini/benda/467 CSS/CSS_di_html_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.187650+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "CSS_di_html_visual_novel.md",
+      "title": "Cinta dalam Bingkai Selektor",
+      "path": "gemini/benda/467 CSS/CSS_di_html_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.188141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_voucher_belanja.md",
+      "title": "Kode Merah di Rak Diskon Maya",
+      "path": "gemini/benda/467 CSS/CSS_di_html_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.188141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_wahana_rumah_hantu.md",
+      "title": "Kode Horor di Balik Tirai Digital",
+      "path": "gemini/benda/467 CSS/CSS_di_html_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.189143+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "CSS_di_html_waterpark.md",
+      "title": "Insiden Gaya Seluncur Air",
+      "path": "gemini/benda/467 CSS/CSS_di_html_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.189748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_writer_s_block.md",
+      "title": "Kode Kusut Pikiran Buntu",
+      "path": "gemini/benda/467 CSS/CSS_di_html_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.189748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "CSS_di_html_zat_besi.md",
+      "title": "Aturan Kaskade Karat",
+      "path": "gemini/benda/467 CSS/CSS_di_html_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:33:06.189748+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 421,
+  "readingTimeMinutes": 2241,
+  "totalFileCount": 421,
+  "totalReadingTimeMinutes": 2241,
+  "lastUpdated": "2025-05-09T03:39:54.016459+00:00"
+}

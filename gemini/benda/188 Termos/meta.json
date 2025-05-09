@@ -1,0 +1,3015 @@
+{
+  "name": "188 Termos",
+  "path": "gemini/benda/188 Termos",
+  "files": [
+    {
+      "name": "termos_CSS_di_html.md",
+      "title": "Keajaiban Estetika Wadah Minuman Panas",
+      "path": "gemini/benda/188 Termos/termos_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.928970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_DLC_(Downloadable_Content).md",
+      "title": "Hidrasi Dengan Konten Ekstra",
+      "path": "gemini/benda/188 Termos/termos_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:01.928970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_Highlighter_warna-warni.md",
+      "title": "Saga Termos Teh dan Stabilo Tujuh Rupa",
+      "path": "gemini/benda/188 Termos/termos_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.929972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_Mesin_Babbage.md",
+      "title": "Perhitungan Presisi Suhu Minuman",
+      "path": "gemini/benda/188 Termos/termos_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.931021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_TV_hitam_putih.md",
+      "title": "Piksel Abu Abu dan Uap Misterius",
+      "path": "gemini/benda/188 Termos/termos_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.932034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_abakus_sempoa.md",
+      "title": "Kalkulus Termal Sempoa Supranatural",
+      "path": "gemini/benda/188 Termos/termos_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.932034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_abominable_snowman.md",
+      "title": "Konspirasi Wadah Penyimpan Suhu",
+      "path": "gemini/benda/188 Termos/termos_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.932034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_acara_17_agustusan.md",
+      "title": "Wadah Ajaib Perayaan Merdeka",
+      "path": "gemini/benda/188 Termos/termos_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.933498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_acara_sains_populer_di_tv.md",
+      "title": "Fenomena Termal Penyedot Perhatian",
+      "path": "gemini/benda/188 Termos/termos_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.933498+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_agenda_kerja.md",
+      "title": "Bencana Hidrasi dan Birokrasi Presisi",
+      "path": "gemini/benda/188 Termos/termos_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.934500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_air_putih.md",
+      "title": "Saga Hidrasi Hiperbolik Bambang",
+      "path": "gemini/benda/188 Termos/termos_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.934500+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_alat_kantor.md",
+      "title": "Insiden Frekuensi Rendah di Divisi Akuntansi",
+      "path": "gemini/benda/188 Termos/termos_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.934500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_alat_medis.md",
+      "title": "Prosedur Termal Penyembuhan Cegukan",
+      "path": "gemini/benda/188 Termos/termos_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.935790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_alat_olahraga.md",
+      "title": "Operasi Botol Baja Anti Dingin",
+      "path": "gemini/benda/188 Termos/termos_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.935790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_alat_pel.md",
+      "title": "Operasi Termos Titanium Tengik",
+      "path": "gemini/benda/188 Termos/termos_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.936793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_alat_pembuka_kaleng.md",
+      "title": "Benda Pusaka Penghangat Sup dan Pembuka Jalan Buntu",
+      "path": "gemini/benda/188 Termos/termos_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.937472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_alat_rumah_tangga.md",
+      "title": "Manual Pengoperasian Kegelisahan Rumah Tangga",
+      "path": "gemini/benda/188 Termos/termos_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.938013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_alat_sekolah.md",
+      "title": "Insiden Suhu di Kelas Tiga Belas",
+      "path": "gemini/benda/188 Termos/termos_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.938013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_aliran_minimalis.md",
+      "title": "Debat Sengit Benda Penghangat Jiwa",
+      "path": "gemini/benda/188 Termos/termos_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.938013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_amuba.md",
+      "title": "Termos Untuk Satu Sel Saja",
+      "path": "gemini/benda/188 Termos/termos_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.939521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_anak_magang.md",
+      "title": "Misteri Cairan Penghangat Jiwa",
+      "path": "gemini/benda/188 Termos/termos_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.939521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_angin_sepoi-sepoi.md",
+      "title": "Logika Termal Hembusan Angin",
+      "path": "gemini/benda/188 Termos/termos_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.939521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_angka_keberuntungan.md",
+      "title": "Wadah Panas Pencetus Kekalutan Kosmis Skala Kecil",
+      "path": "gemini/benda/188 Termos/termos_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.940797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_angka_sial.md",
+      "title": "Wadah Air Panas Lantai Empat Belas",
+      "path": "gemini/benda/188 Termos/termos_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.941569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_animatronik.md",
+      "title": "Balada Baut Longgar dan Air Hangat Kuku",
+      "path": "gemini/benda/188 Termos/termos_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.941569+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_antrian_panjang.md",
+      "title": "Wadah Isolasi di Ujung Kesabaran",
+      "path": "gemini/benda/188 Termos/termos_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.941569+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_api_unggun.md",
+      "title": "Saga Termal di Lembah Kunang-Kunang Bingung",
+      "path": "gemini/benda/188 Termos/termos_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.942572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_apokalips_zombie.md",
+      "title": "Wadah Minuman Panas di Penghujung Zaman",
+      "path": "gemini/benda/188 Termos/termos_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.942572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_aromaterapi.md",
+      "title": "Wadah Panas Pengubah Perasaan",
+      "path": "gemini/benda/188 Termos/termos_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.943829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_asap_tebal.md",
+      "title": "Mengapa Kopi Pagi Ini Beraroma Bencana Skala Kecil",
+      "path": "gemini/benda/188 Termos/termos_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.943829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_asinan_acar.md",
+      "title": "Benda Paling Penting di Meja Kerja Nomor Tiga",
+      "path": "gemini/benda/188 Termos/termos_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.945019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_aspirin.md",
+      "title": "Benda Silindris Itu dan Pil Kecil Keputusasaan",
+      "path": "gemini/benda/188 Termos/termos_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.946854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_atap_genteng.md",
+      "title": "Perkara Cairan Hangat dan Terakota Rengat",
+      "path": "gemini/benda/188 Termos/termos_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.946854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_babi_hutan.md",
+      "title": "Operasi Penyelamatan Kafein Berbulu",
+      "path": "gemini/benda/188 Termos/termos_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.947815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_baca_pidato.md",
+      "title": "Orasi Termal Menuju Kejayaan Lokal",
+      "path": "gemini/benda/188 Termos/termos_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.947815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bahasa_buatan.md",
+      "title": "Wadah Hangat Pencipta Makna",
+      "path": "gemini/benda/188 Termos/termos_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.957306+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_bahasa_hewan.md",
+      "title": "Termos Pengubah Frekuensi Fauna",
+      "path": "gemini/benda/188 Termos/termos_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.958514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bahasa_non-verbal.md",
+      "title": "Petunjuk Termal Dalam Diam",
+      "path": "gemini/benda/188 Termos/termos_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.959715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_baju_selam.md",
+      "title": "Konspirasi Kafein Kedap Air",
+      "path": "gemini/benda/188 Termos/termos_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.959715+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_baking_soda.md",
+      "title": "Wadah Keajaiban Berkarbonat",
+      "path": "gemini/benda/188 Termos/termos_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.960870+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_balai_kota.md",
+      "title": "Perjalanan Termos Menuju Persetujuan Resmi",
+      "path": "gemini/benda/188 Termos/termos_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.960870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_balapan_karung.md",
+      "title": "Saga Termosium Karungikus",
+      "path": "gemini/benda/188 Termos/termos_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.961872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bambu.md",
+      "title": "Dilema Bambu dan Termos Nyonya Periwinkle",
+      "path": "gemini/benda/188 Termos/termos_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.961872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_banana_split.md",
+      "title": "Senandung Getar Sebuah Hidangan Penutup",
+      "path": "gemini/benda/188 Termos/termos_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.961872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bandara.md",
+      "title": "Wadah Panas Dingin Penyebab Kekacauan Penerbangan",
+      "path": "gemini/benda/188 Termos/termos_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.963120+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_bangku_sekolah.md",
+      "title": "Misteri Termodinamika Meja Nomor Tujuh",
+      "path": "gemini/benda/188 Termos/termos_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.963120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bantal_leher.md",
+      "title": "Petualangan Termosium Bantal Leherius",
+      "path": "gemini/benda/188 Termos/termos_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.964122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_barang_KW_imitasi.md",
+      "title": "Wadah Panas Berlogo Ganjil",
+      "path": "gemini/benda/188 Termos/termos_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.964485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_barang_dari_kayu.md",
+      "title": "Termos Kayu Penyampai Pesan Nan Kritis (Mungkin)",
+      "path": "gemini/benda/188 Termos/termos_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.964485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_barang_sekali_pakai.md",
+      "title": "Perjuangan Material di Era Instan",
+      "path": "gemini/benda/188 Termos/termos_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.965895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_baterai.md",
+      "title": "Revolusi Hidrasi Pribadi Pak Budi",
+      "path": "gemini/benda/188 Termos/termos_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.965895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_batu_karang.md",
+      "title": "Benda Mengkilap Di Dasar Lautan Dangkal",
+      "path": "gemini/benda/188 Termos/termos_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.967073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_batu_sungai.md",
+      "title": "Benda Panas Dingin Di Tengah Aliran Sejuk",
+      "path": "gemini/benda/188 Termos/termos_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.967073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bayam.md",
+      "title": "Keajaiban Termodinamika Sayur Hijau",
+      "path": "gemini/benda/188 Termos/termos_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.967073+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_belajar_sistem_flashcard.md",
+      "title": "Botol Pengetahuan Beruap Panas",
+      "path": "gemini/benda/188 Termos/termos_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.968125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_bengkel_servis_perbaikan.md",
+      "title": "Manual Perawatan Wadah Minuman Berisiko Spasial",
+      "path": "gemini/benda/188 Termos/termos_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.968833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_benih.md",
+      "title": "Wadah Hangat Untuk Harapan Kecil",
+      "path": "gemini/benda/188 Termos/termos_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.968833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_berburu.md",
+      "title": "Perburuan Spesies Teh Panas",
+      "path": "gemini/benda/188 Termos/termos_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.969835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_beton.md",
+      "title": "Termos Itu Penting Kata Formulir Tiga Belas Zet",
+      "path": "gemini/benda/188 Termos/termos_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.969835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bilangan_tak_berhingga.md",
+      "title": "Logika Cair Wadah Ajaib",
+      "path": "gemini/benda/188 Termos/termos_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.970709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bintang_laut.md",
+      "title": "Wadah Air Panas dan Makhluk Dasar Laut",
+      "path": "gemini/benda/188 Termos/termos_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.970709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bis_kota.md",
+      "title": "Perjalanan Cairan Hangat Menuju Ketidakpastian Metropolitan",
+      "path": "gemini/benda/188 Termos/termos_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.970709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_blender_dapur.md",
+      "title": "Manual Pemeliharaan Kegaduhan Rumah Tangga",
+      "path": "gemini/benda/188 Termos/termos_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.972129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bola_kristal.md",
+      "title": "Misteri Minuman Hangat Masa Depan",
+      "path": "gemini/benda/188 Termos/termos_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.972727+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_bonsai.md",
+      "title": "Perkara Miniatur dan Cairan Hangat yang Memusingkan",
+      "path": "gemini/benda/188 Termos/termos_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.972727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bor_tanah.md",
+      "title": "Cairan Panas Di Kedalaman Bumi",
+      "path": "gemini/benda/188 Termos/termos_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.972727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_botol_susu_bayi.md",
+      "title": "Jangan Panaskan Susu Dekat Pelacak Ini",
+      "path": "gemini/benda/188 Termos/termos_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.974171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_brownies_coklat.md",
+      "title": "Kehangatan yang Mencurigakan di Tengah Krisis Kue",
+      "path": "gemini/benda/188 Termos/termos_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.974171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bubur_(konteks__makanan).md",
+      "title": "Logika Cair Wadah Aneh",
+      "path": "gemini/benda/188 Termos/termos_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:01.974171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_buket_bunga.md",
+      "title": "Konspirasi Kelopak dan Kehangatan yang Hilang",
+      "path": "gemini/benda/188 Termos/termos_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.975585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_buku_bergambar.md",
+      "title": "Termos Literer Penentu Nasib Dapur",
+      "path": "gemini/benda/188 Termos/termos_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.975585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_buku_mewarnai.md",
+      "title": "Wadah Air Panas Penentu Nasib Kelurahan",
+      "path": "gemini/benda/188 Termos/termos_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.976747+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_buku_pelajaran_bahasa_inggris.md",
+      "title": "Konspirasi Termos di Kelas Tata Bahasa",
+      "path": "gemini/benda/188 Termos/termos_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.976747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_buku_teka-teki_silang.md",
+      "title": "Rahasia Suam-Suam Kuku Jawaban Kehidupan",
+      "path": "gemini/benda/188 Termos/termos_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.977747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_buku_tulis.md",
+      "title": "Manual Operasional Termos dan Buku Catatan yang Hampir Penting",
+      "path": "gemini/benda/188 Termos/termos_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.977747+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_bumper_cars.md",
+      "title": "Kendaraan Senggol dan Ketentraman Termal",
+      "path": "gemini/benda/188 Termos/termos_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.978614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_bunga_bangkai.md",
+      "title": "Aroma Anomalistik Di Gang Anggrek",
+      "path": "gemini/benda/188 Termos/termos_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.978614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_bunga_matahari.md",
+      "title": "Babad Wadah Hampa dan Kelopak Emas",
+      "path": "gemini/benda/188 Termos/termos_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.979616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_cacing_tanah.md",
+      "title": "Balada Wadah Air Panas dan Makhluk Licin",
+      "path": "gemini/benda/188 Termos/termos_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.979616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_cahaya_bulan.md",
+      "title": "Konspirasi Vakum di Bawah Rembulan Puddlewick",
+      "path": "gemini/benda/188 Termos/termos_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.979616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_capybara.md",
+      "title": "Drama Air Panas Hewan Pengerat",
+      "path": "gemini/benda/188 Termos/termos_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.981085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_cara_baru_pengawetan_makanan.md",
+      "title": "Konspirasi Kaleng Sarden di Hari Selasa",
+      "path": "gemini/benda/188 Termos/termos_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.981085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_cat_air.md",
+      "title": "Warna Air dari Wadah Isolasi Termal",
+      "path": "gemini/benda/188 Termos/termos_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.982105+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_caviar.md",
+      "title": "Kehangatan Telur Ikan Kelas Atas",
+      "path": "gemini/benda/188 Termos/termos_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.982704+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_cawan_mangkok.md",
+      "title": "Perihal Termodinamika dan Perlengkapan Makan Malam",
+      "path": "gemini/benda/188 Termos/termos_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.982704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_celengan.md",
+      "title": "Revolusi Finansial Penguin Keramik",
+      "path": "gemini/benda/188 Termos/termos_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.983706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_cengkeh.md",
+      "title": "Wadah Panas Penuh Misteri Pedas",
+      "path": "gemini/benda/188 Termos/termos_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.983706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_cerita_versi_revisionis.md",
+      "title": "Wadah Minuman Suam Kuku Pemicu Revolusi",
+      "path": "gemini/benda/188 Termos/termos_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.983706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_challenge_yg_viral.md",
+      "title": "Gelas Ajaib Penakluk Internet",
+      "path": "gemini/benda/188 Termos/termos_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.984983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_cheat_game.md",
+      "title": "Termos Penyelamat Statistik Pribadi",
+      "path": "gemini/benda/188 Termos/termos_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.984983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_cosplay.md",
+      "title": "Pergulatan Panas Dingin Pahlawan Plastik",
+      "path": "gemini/benda/188 Termos/termos_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.984983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_cumi-cumi.md",
+      "title": "Operasi Termos Tentakel Tiga Ribu",
+      "path": "gemini/benda/188 Termos/termos_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.986402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_dadu.md",
+      "title": "Perangkat Pengatur Suhu Dan Probabilitas Pribadi",
+      "path": "gemini/benda/188 Termos/termos_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.986402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_daerah_kutub.md",
+      "title": "Wadah Hangat di Puing Dingin Dunia",
+      "path": "gemini/benda/188 Termos/termos_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.986402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Petualangan Kalori dalam Wadah Vakum",
+      "path": "gemini/benda/188 Termos/termos_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.987404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Manifesto Kimia dalam Genggaman Pagi",
+      "path": "gemini/benda/188 Termos/termos_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.988206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_dasar_palung_mariana.md",
+      "title": "Keajaiban Termodinamika di Titik Terdalam",
+      "path": "gemini/benda/188 Termos/termos_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.988206+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_daun_kering.md",
+      "title": "Wadah Air Panas dan Kegelisahan Musim Gugur",
+      "path": "gemini/benda/188 Termos/termos_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.989208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_debu.md",
+      "title": "Wadah Suhu dan Masalah Partikelnya",
+      "path": "gemini/benda/188 Termos/termos_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.989208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_di_atas_meja_makan.md",
+      "title": "Pertempuran Termal di Meja Sarapan",
+      "path": "gemini/benda/188 Termos/termos_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.989208+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_diet_keto.md",
+      "title": "Logika Cair dalam Wadah Silindris",
+      "path": "gemini/benda/188 Termos/termos_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.990494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_diet_paleo.md",
+      "title": "Wadah Hangat Untuk Zaman Batu",
+      "path": "gemini/benda/188 Termos/termos_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.990494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_dispenser.md",
+      "title": "Perang Dingin Cairan Penghidrasi",
+      "path": "gemini/benda/188 Termos/termos_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.990494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_dodecahedron.md",
+      "title": "Benda Bersegi Dua Belas dan Wadah Vakum yang Hilang",
+      "path": "gemini/benda/188 Termos/termos_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.991496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_dramatic_entrance.md",
+      "title": "Senjata Pemusnah Dahaga Melakukan Debutnya",
+      "path": "gemini/benda/188 Termos/termos_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.991496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_dramatic_exit.md",
+      "title": "Strategi Keluar Ruangan Berbahan Stainless Steel",
+      "path": "gemini/benda/188 Termos/termos_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.992816+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_dungeon_gelap.md",
+      "title": "Panduan Navigasi Termal di Kegelapan Tak Terduga",
+      "path": "gemini/benda/188 Termos/termos_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.992816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_durian.md",
+      "title": "Misi Suhu Konstan Buah Berduri",
+      "path": "gemini/benda/188 Termos/termos_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.992816+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Wadah Air Panas dan Rahasia Tersembunyi",
+      "path": "gemini/benda/188 Termos/termos_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:01.994239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_ekspresi_wajah.md",
+      "title": "Panas Dingin Perasaan Tuan Brankas",
+      "path": "gemini/benda/188 Termos/termos_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.994239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_emas_sepuhan.md",
+      "title": "Misteri Wadah Penyimpan Suhu Optimal",
+      "path": "gemini/benda/188 Termos/termos_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.994239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_emoji_dan_atau_emoticon.md",
+      "title": "Logika Cair Wadah Ekspresif",
+      "path": "gemini/benda/188 Termos/termos_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.995735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_ending_alternatif.md",
+      "title": "Saga Air Panas yang Membingungkan di Hari Selasa",
+      "path": "gemini/benda/188 Termos/termos_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.995735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_es_campur.md",
+      "title": "Wadah Dingin Penjaga Kewarasan",
+      "path": "gemini/benda/188 Termos/termos_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.996800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_font_pairing.md",
+      "title": "Logam Cair Jenis Huruf",
+      "path": "gemini/benda/188 Termos/termos_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.996800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_foto_orang_penting_di_dinding.md",
+      "title": "Teko Berkilau Penentu Nasib Birokrasi",
+      "path": "gemini/benda/188 Termos/termos_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.997731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_fotokopi.md",
+      "title": "Kehangatan Biang Kerok",
+      "path": "gemini/benda/188 Termos/termos_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.997731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_gado-gado.md",
+      "title": "Benda Itu Dinginnya Bisa Bikin Meriang",
+      "path": "gemini/benda/188 Termos/termos_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.998734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_game_RPG.md",
+      "title": "Hikayat Termos Keramat dan Naga Digital Terakhir",
+      "path": "gemini/benda/188 Termos/termos_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.998734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_game_bajakan.md",
+      "title": "Wadah Hangat Pemberontakan Piksel",
+      "path": "gemini/benda/188 Termos/termos_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:01.998734+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_game_open_world.md",
+      "title": "Epik Pencarian Termos Digital",
+      "path": "gemini/benda/188 Termos/termos_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.000016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_gantungan_baju.md",
+      "title": "Urusan Rumah Tangga Skala Antar Tetangga",
+      "path": "gemini/benda/188 Termos/termos_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.000016+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_garansi.md",
+      "title": "Benda Itu Seharusnya Menjaga Kehangatan Kopi Saya",
+      "path": "gemini/benda/188 Termos/termos_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.000016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_gaya_dramatis.md",
+      "title": "Konspirasi Wadah Penyimpan Suhu",
+      "path": "gemini/benda/188 Termos/termos_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.001398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_genangan.md",
+      "title": "Keajaiban Cair di Aspal Retak",
+      "path": "gemini/benda/188 Termos/termos_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.001398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_gergaji.md",
+      "title": "Logika Cair dan Bilah Berdengung",
+      "path": "gemini/benda/188 Termos/termos_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.002400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_gorong-gorong_kota.md",
+      "title": "Artefak Penghangat Jiwa di Lorong Lembap",
+      "path": "gemini/benda/188 Termos/termos_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.002400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_grafika_komputer.md",
+      "title": "Uap Digital dan Artefak Alumunium Berkilau",
+      "path": "gemini/benda/188 Termos/termos_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.002400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_gramafon.md",
+      "title": "Warisan Yang Menjaga Suhu Dan Memutar Nada Sumbang",
+      "path": "gemini/benda/188 Termos/termos_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.003684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_green_energy.md",
+      "title": "Termos Termodinamika Desa Suka Merana",
+      "path": "gemini/benda/188 Termos/termos_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.003684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_gula_pasir.md",
+      "title": "Termodinamika Teh Tawar dan Taburan Kristal Kebahagiaan",
+      "path": "gemini/benda/188 Termos/termos_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.003684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_gulai_kambing.md",
+      "title": "Hari Ketika Kompleks Mengakui Segalanya",
+      "path": "gemini/benda/188 Termos/termos_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.005017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_hadiah_promo.md",
+      "title": "Termos Yang Lebih Hangat Dari Seharusnya",
+      "path": "gemini/benda/188 Termos/termos_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.005017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_halloween.md",
+      "title": "Kompetisi Labu Paling Lumayan",
+      "path": "gemini/benda/188 Termos/termos_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.006018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_handuk_mandi.md",
+      "title": "Insiden Isolasi Termal Dan Serat Penyerap",
+      "path": "gemini/benda/188 Termos/termos_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.006018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_happily_ever_after.md",
+      "title": "Wadah Kebahagiaan Berinsulasi Vakum",
+      "path": "gemini/benda/188 Termos/termos_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.006018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_hiasan_dinding.md",
+      "title": "Termos Itu Menghilang ke Pedesaan Porselen",
+      "path": "gemini/benda/188 Termos/termos_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.007296+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_higienitas.md",
+      "title": "Babad Baja Nirkarat dan Kuman Durjana",
+      "path": "gemini/benda/188 Termos/termos_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.007296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_hitungan_1+1=2.md",
+      "title": "Benda Pusaka Logam Dingin Departemen Arsip",
+      "path": "gemini/benda/188 Termos/termos_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.008299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_idle_game.md",
+      "title": "Saga Termos Termo-Digital Pak Pramono",
+      "path": "gemini/benda/188 Termos/termos_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.008299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_ikan_bandeng.md",
+      "title": "Wadah Panas Beraroma Amis",
+      "path": "gemini/benda/188 Termos/termos_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.009390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_ikan_kepala.md",
+      "title": "Mencari Makhluk Mitologis di Lorong Birokrasi",
+      "path": "gemini/benda/188 Termos/termos_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.010482+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_ikan_sidat.md",
+      "title": "Wadah Itu Menyimpan Licin",
+      "path": "gemini/benda/188 Termos/termos_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.010482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_info_genetik_DNA.md",
+      "title": "Termos Itu Ternyata Bapak Buyutmu",
+      "path": "gemini/benda/188 Termos/termos_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.011431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_interpretive_dance.md",
+      "title": "Wadah Panas Berjiwa Seni",
+      "path": "gemini/benda/188 Termos/termos_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.011431+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Termos Pamungkas dan Administrasi Serampangan",
+      "path": "gemini/benda/188 Termos/termos_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.012467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_jadwal_mendadak.md",
+      "title": "Gegap Gempita Termos Alpukat",
+      "path": "gemini/benda/188 Termos/termos_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.012467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jagung.md",
+      "title": "Saga Termal Sebuah Tongkol",
+      "path": "gemini/benda/188 Termos/termos_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.013491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jahe.md",
+      "title": "Kehangatan yang Meragukan di Dasar Termos",
+      "path": "gemini/benda/188 Termos/termos_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.013491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jaket.md",
+      "title": "Konspirasi Benang Rajut Hangat",
+      "path": "gemini/benda/188 Termos/termos_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.014527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jaket_hujan.md",
+      "title": "Cairan Berharga di Tengah Cipratan Aneh",
+      "path": "gemini/benda/188 Termos/termos_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.014527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jam_pasir.md",
+      "title": "Cairan Panas dan Butiran Waktu yang Meragukan",
+      "path": "gemini/benda/188 Termos/termos_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.015383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jam_saku.md",
+      "title": "Anomali Teh Panas dan Paradoks Ketepatan Waktu",
+      "path": "gemini/benda/188 Termos/termos_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.015383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jamu_tradisional.md",
+      "title": "Logam Hangat Penyimpan Rahasia Herbal",
+      "path": "gemini/benda/188 Termos/termos_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.016384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jamur.md",
+      "title": "Spesimen Langka Dalam Bejana Panas",
+      "path": "gemini/benda/188 Termos/termos_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.016384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jaring_laba-laba.md",
+      "title": "Wadah Panas Dan Jejaring Sutra Serangga",
+      "path": "gemini/benda/188 Termos/termos_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.016384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jaring_nelayan.md",
+      "title": "Wadah Panas dan Benang Kusut di Pelabuhan Paling Lembap",
+      "path": "gemini/benda/188 Termos/termos_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.017659+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_jaringan_server.md",
+      "title": "Logika Hangat Sebuah Wadah Data",
+      "path": "gemini/benda/188 Termos/termos_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.018180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_jebakan_perangkap.md",
+      "title": "Cairan Hangat Penuh Intrik",
+      "path": "gemini/benda/188 Termos/termos_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.018180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jembatan_gantung.md",
+      "title": "Balada Termos Keramat dan Jembatan Seribu Goyangan",
+      "path": "gemini/benda/188 Termos/termos_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.019210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jepit_rambut.md",
+      "title": "Logika Cair Panas dan Peniti Kepala",
+      "path": "gemini/benda/188 Termos/termos_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.019210+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_jepitan_baju.md",
+      "title": "Perkara Termodinamika Cucian Basah",
+      "path": "gemini/benda/188 Termos/termos_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.020213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_jimat_keberuntungan.md",
+      "title": "Wadah Panas Dingin Pembawa Sial",
+      "path": "gemini/benda/188 Termos/termos_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.020213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kaca_pembesar.md",
+      "title": "Penjaga Kompleks dan Teko Berpendingin Aktif",
+      "path": "gemini/benda/188 Termos/termos_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.020213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kain_lap.md",
+      "title": "Misteri Termos Berkafein dan Lap Lembap",
+      "path": "gemini/benda/188 Termos/termos_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.021481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kain_sutra.md",
+      "title": "Perihal Wadah Dingin dan Benang Halus",
+      "path": "gemini/benda/188 Termos/termos_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.021481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kaktus.md",
+      "title": "Konspirasi Suhu Rendah di Meja Nomor Tujuh",
+      "path": "gemini/benda/188 Termos/termos_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.021481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kalender_meja.md",
+      "title": "Konspirasi Suhu Nol Koma Satu Derajat",
+      "path": "gemini/benda/188 Termos/termos_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.022483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kamera_pinhole.md",
+      "title": "Termodinamika Visual Kotak Sepatu",
+      "path": "gemini/benda/188 Termos/termos_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.022483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kamera_polaroid.md",
+      "title": "Suhu Stabil dan Abadi Seketika",
+      "path": "gemini/benda/188 Termos/termos_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.023986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kaos_sablon.md",
+      "title": "Wadah Panas Dingin Penghakiman Abadi",
+      "path": "gemini/benda/188 Termos/termos_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.023986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kapak_batu.md",
+      "title": "Debat Sengit Perihal Batu dan Baja",
+      "path": "gemini/benda/188 Termos/termos_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.025441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kapsul_obat.md",
+      "title": "Presisi Termal yang Meresahkan",
+      "path": "gemini/benda/188 Termos/termos_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.025441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kapur.md",
+      "title": "Operasi Termodinamika Kapur Barus",
+      "path": "gemini/benda/188 Termos/termos_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.026454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kapur_barus_(camphor).md",
+      "title": "Wadah Hangat Aroma Pengusir Ngengat",
+      "path": "gemini/benda/188 Termos/termos_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.026454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_karaoke.md",
+      "title": "Ritual Suhu Stabil di Pentas Sumbang",
+      "path": "gemini/benda/188 Termos/termos_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.027492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_karat_logam.md",
+      "title": "Logam Merajuk dan Vakum Berkarat",
+      "path": "gemini/benda/188 Termos/termos_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.027492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_karet_gelang.md",
+      "title": "Bencana Termal dan Elastisitas Tak Terduga",
+      "path": "gemini/benda/188 Termos/termos_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.027492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kari_ayam.md",
+      "title": "Insiden Termos Kari Ayam Skala Lingkungan",
+      "path": "gemini/benda/188 Termos/termos_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.028526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_karnaval.md",
+      "title": "Benda Pusaka Berkilap di Pesta Rakyat Sintetis",
+      "path": "gemini/benda/188 Termos/termos_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.028526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kartu_kredit.md",
+      "title": "Transaksi Termal di Ambang Kegilaan",
+      "path": "gemini/benda/188 Termos/termos_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.029553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kartu_remi.md",
+      "title": "Manual Bertahan Hidup di Turnamen Kartu Panas",
+      "path": "gemini/benda/188 Termos/termos_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.029553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kastil_kuno.md",
+      "title": "Panas Dingin Warisan Bangsawan",
+      "path": "gemini/benda/188 Termos/termos_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.030580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kata-kata_motivasi.md",
+      "title": "Wadah Aspirasi Beruap",
+      "path": "gemini/benda/188 Termos/termos_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.030580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kayu_bakar.md",
+      "title": "Kehangatan Administratif Tingkat Kelurahan",
+      "path": "gemini/benda/188 Termos/termos_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.031607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kebun_buah.md",
+      "title": "Piknik Pagi Hari yang Berkelok",
+      "path": "gemini/benda/188 Termos/termos_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.031607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_kecap_manis.md",
+      "title": "Wadah Ajaib Pencipta Kekacauan Manis",
+      "path": "gemini/benda/188 Termos/termos_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.031607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kecepatan_download.md",
+      "title": "Wadah Panas Pembawa Data Lambat",
+      "path": "gemini/benda/188 Termos/termos_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.032978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kedelai.md",
+      "title": "Misteri Minuman Pagi Berlendir",
+      "path": "gemini/benda/188 Termos/termos_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.032978+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_kelinci.md",
+      "title": "Termos Itu Ternyata Penggemar Wortel",
+      "path": "gemini/benda/188 Termos/termos_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.033980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kembang_api.md",
+      "title": "Perkara Wadah dan Ledakan Warna Warni",
+      "path": "gemini/benda/188 Termos/termos_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.033980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kemenyan.md",
+      "title": "Aroma Optimal dan Botol Air Panas Kesayangan",
+      "path": "gemini/benda/188 Termos/termos_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.033980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kenaikan_gaji.md",
+      "title": "Saga Termal Pendapatan Tak Terhingga",
+      "path": "gemini/benda/188 Termos/termos_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.035294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kenaikan_pangkat.md",
+      "title": "Wadah Panas Penentu Takdir Birokrasi",
+      "path": "gemini/benda/188 Termos/termos_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.035294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kepadatan_penduduk.md",
+      "title": "Ketika Logam Menjaga Kewarasan",
+      "path": "gemini/benda/188 Termos/termos_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.036296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kepunahan_dinosaurus.md",
+      "title": "Wadah Ajaib yang Mengingat Kiamat Kadal",
+      "path": "gemini/benda/188 Termos/termos_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.036656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_keramba_ikan.md",
+      "title": "Kolam Air Panas Ikan Lele",
+      "path": "gemini/benda/188 Termos/termos_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.036656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_keramik_antik.md",
+      "title": "Wadah Panas Dingin Warisan Leluhur",
+      "path": "gemini/benda/188 Termos/termos_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.037657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_keran_air.md",
+      "title": "Saga Air Panas Setengah Matang",
+      "path": "gemini/benda/188 Termos/termos_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.037657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kerang_mutiara.md",
+      "title": "Riwayat Cairan Panas yang Terlalu Ambisius",
+      "path": "gemini/benda/188 Termos/termos_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.039110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kerja_part_time.md",
+      "title": "Wadah Panas Dingin Penjaga Kewarasan",
+      "path": "gemini/benda/188 Termos/termos_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.039110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kertas_karbon.md",
+      "title": "Petualangan Teh Hangat dan Salinan Buram",
+      "path": "gemini/benda/188 Termos/termos_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.039110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_keyboard_komputer.md",
+      "title": "Operasi Teh Tumpah Tipografi",
+      "path": "gemini/benda/188 Termos/termos_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.040309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_kincir_angin.md",
+      "title": "Operasi Penyelamatan Teh Hangat Kuku",
+      "path": "gemini/benda/188 Termos/termos_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.041093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kloning_makhluk.md",
+      "title": "Duabelas Hidung dan Sebuah Bejana Panas",
+      "path": "gemini/benda/188 Termos/termos_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.041093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_klub_debat.md",
+      "title": "Wadah Hangat Untuk Argumen Membara",
+      "path": "gemini/benda/188 Termos/termos_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.042084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_kolam_hias.md",
+      "title": "Misteri Oranye Di Tepi Nirwana Buatan",
+      "path": "gemini/benda/188 Termos/termos_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.042084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_kolam_renang.md",
+      "title": "Logam Dingin Cairan Suam",
+      "path": "gemini/benda/188 Termos/termos_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.043097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_kolong_tempat_tidur.md",
+      "title": "Ekspedisi Termal di Bawah Ranjang Kekacauan",
+      "path": "gemini/benda/188 Termos/termos_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.043097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_komik_jepang_(manga).md",
+      "title": "Pergulatan Batin Pria dan Termos Bergambar Pahlawan Kertas",
+      "path": "gemini/benda/188 Termos/termos_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.043097+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_kompor.md",
+      "title": "Termodinamika Pagi yang Membingungkan",
+      "path": "gemini/benda/188 Termos/termos_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.044313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kota_obat.md",
+      "title": "Ekspedisi Termal Menuju Regulasi",
+      "path": "gemini/benda/188 Termos/termos_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.045019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_kota_pintar_(smart_city).md",
+      "title": "Masalah Termal di Kota Berakal",
+      "path": "gemini/benda/188 Termos/termos_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.045019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_kotak_kardus.md",
+      "title": "Manual Pemindahan Benda Diam Tanpa Tujuan",
+      "path": "gemini/benda/188 Termos/termos_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.046022+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_kotak_pensil.md",
+      "title": "Balada Bebek Karet dan Teh Hangat",
+      "path": "gemini/benda/188 Termos/termos_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.046022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kristal_salju.md",
+      "title": "Perburuan Partikel Dingin Pamungkas",
+      "path": "gemini/benda/188 Termos/termos_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.046931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kuburan_kapal.md",
+      "title": "Logaritma Kopi Hangat di Tepi Pantai Buatan",
+      "path": "gemini/benda/188 Termos/termos_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.046931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kubus_rubik.md",
+      "title": "Perang Suam Kuku dan Teka Teki Monokrom",
+      "path": "gemini/benda/188 Termos/termos_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.046931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kuda_nil.md",
+      "title": "Seekor Amfibi dan Sebuah Wadah Minum Panas",
+      "path": "gemini/benda/188 Termos/termos_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.048316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kue_macaron.md",
+      "title": "Kontemplasi Suhu Optimal dan Biskuit Manis Mungil",
+      "path": "gemini/benda/188 Termos/termos_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.048316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kue_mochi.md",
+      "title": "Petaka Termos Pembawa Kenyal",
+      "path": "gemini/benda/188 Termos/termos_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.049341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kunci_inggris.md",
+      "title": "Benda Pusaka dan Problem Suhu Ideal",
+      "path": "gemini/benda/188 Termos/termos_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.049902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kupon_diskon.md",
+      "title": "Pergulatan Suhu dan Potongan Harga",
+      "path": "gemini/benda/188 Termos/termos_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.049902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kupu-kupu.md",
+      "title": "Kepakan dalam Baja Tahan Karat",
+      "path": "gemini/benda/188 Termos/termos_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.050844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_kursi_beroda.md",
+      "title": "Manuver Lansia dan Misteri Cairan Hangat",
+      "path": "gemini/benda/188 Termos/termos_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.050844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_kursi_goyang.md",
+      "title": "Saga Ayunan dan Cairan Penghangat Jiwa",
+      "path": "gemini/benda/188 Termos/termos_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.050844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_label_harga.md",
+      "title": "Benda Itu Tetap Menempel",
+      "path": "gemini/benda/188 Termos/termos_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.051846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_lada_hitam.md",
+      "title": "Kepanikan Pagi Akibat Partikel Merica",
+      "path": "gemini/benda/188 Termos/termos_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.051846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lagu_anak-anak.md",
+      "title": "Wadah Air Panas Bernada Minor",
+      "path": "gemini/benda/188 Termos/termos_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.053088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lagu_jadul.md",
+      "title": "Nada Sumbang dari Bejana Ajaib",
+      "path": "gemini/benda/188 Termos/termos_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.053088+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_lagu_pengantar_tidur.md",
+      "title": "Konspirasi Air Hangat Sebelum Tidur",
+      "path": "gemini/benda/188 Termos/termos_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.054104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lampion.md",
+      "title": "Ritual Minuman Panas Berkilauan Malam",
+      "path": "gemini/benda/188 Termos/termos_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.054601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lampu_petromax.md",
+      "title": "Pijaran Suam Suam Kuku Petromax Bebek",
+      "path": "gemini/benda/188 Termos/termos_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.054601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lampu_sorot.md",
+      "title": "Malam Ketika Semesta Sedikit Miring",
+      "path": "gemini/benda/188 Termos/termos_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.055612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lampu_tidur.md",
+      "title": "Regulasi Termal Tak Terduga",
+      "path": "gemini/benda/188 Termos/termos_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.055612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_latihan_kebugaran.md",
+      "title": "Wadah Air Panas Penentu Nasib Otot",
+      "path": "gemini/benda/188 Termos/termos_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.056701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_layang-layang.md",
+      "title": "Termos Terbang Menuju Awan Aneh",
+      "path": "gemini/benda/188 Termos/termos_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.056701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_layout_dark_mode.md",
+      "title": "Kegelapan Estetis dan Termos Pemberontak",
+      "path": "gemini/benda/188 Termos/termos_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.057703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lemak_nabati.md",
+      "title": "Termos Terakhir Pelumas Nabati",
+      "path": "gemini/benda/188 Termos/termos_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.057703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lemari_laci.md",
+      "title": "Pergolakan Termal Di Bilik Arsip",
+      "path": "gemini/benda/188 Termos/termos_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.057703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_lilin_ulang_tahun.md",
+      "title": "Termos Itu Pergi Sebelum Kue Dipotong",
+      "path": "gemini/benda/188 Termos/termos_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.059058+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_loket.md",
+      "title": "Prosedur Wadah Minuman Berinsulasi Suhu Stabil",
+      "path": "gemini/benda/188 Termos/termos_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.059058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_lumpur.md",
+      "title": "Operasi Termodinamika Lumpur Kota",
+      "path": "gemini/benda/188 Termos/termos_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.060061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_mahluk_mitologi.md",
+      "title": "Termos Itu Rupanya Agak Sakral",
+      "path": "gemini/benda/188 Termos/termos_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.060524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_main_hujan.md",
+      "title": "Benda Itu Tetap Hangat Rupanya",
+      "path": "gemini/benda/188 Termos/termos_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.061693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_majalah_fesyen.md",
+      "title": "Wadah Air Panas Penentu Arah Gaya",
+      "path": "gemini/benda/188 Termos/termos_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.061693+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_makanan_impor.md",
+      "title": "Regulasi Suhu Bekicot Burgundy",
+      "path": "gemini/benda/188 Termos/termos_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.062695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_makanan_manis.md",
+      "title": "Saga Termos Suhu Sempurna",
+      "path": "gemini/benda/188 Termos/termos_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.062695+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_makanan_mentah.md",
+      "title": "Benda Itu Menjaga Kesegaran Sampai Titik Nadir",
+      "path": "gemini/benda/188 Termos/termos_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.063840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_manisan.md",
+      "title": "Wadah Ajaib dan Pencarian Rasa Manis Hakiki",
+      "path": "gemini/benda/188 Termos/termos_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.063840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_map_folder.md",
+      "title": "Misteri Tingkat Teh di Lantai Tujuh",
+      "path": "gemini/benda/188 Termos/termos_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.064842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_marmer.md",
+      "title": "Termos Tua Membawa Petaka Marmer",
+      "path": "gemini/benda/188 Termos/termos_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.065258+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_masker_wajah.md",
+      "title": "Produktivitas Beruap dan Wajah Tanpa Ekspresi",
+      "path": "gemini/benda/188 Termos/termos_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.065258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_maskot_hewan.md",
+      "title": "Kasus Termos Keramat dan Trenggiling Tersangka",
+      "path": "gemini/benda/188 Termos/termos_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.066261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_mata_kucing.md",
+      "title": "Insiden Reflektif Termal",
+      "path": "gemini/benda/188 Termos/termos_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.066261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_medali.md",
+      "title": "Perihal Termos yang Lenyap dan Medali yang Agak Lengket",
+      "path": "gemini/benda/188 Termos/termos_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.066261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_medusa.md",
+      "title": "Tragedi Teh Herbal Tanpa Wadah",
+      "path": "gemini/benda/188 Termos/termos_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.067557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_meja_bundar_ksatria.md",
+      "title": "Minuman Panas Penjaga Tatanan",
+      "path": "gemini/benda/188 Termos/termos_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.067557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_meme_lucu.md",
+      "title": "Botol Panas Pembawa Kekacauan Digital",
+      "path": "gemini/benda/188 Termos/termos_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.068559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_menanam_padi.md",
+      "title": "Peraturan Termal Padi Unggul",
+      "path": "gemini/benda/188 Termos/termos_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.068559+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_mengukus_(steaming).md",
+      "title": "Dilema Lembap Pukul Setengah Lima",
+      "path": "gemini/benda/188 Termos/termos_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.068559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_meriam.md",
+      "title": "Minuman Panas Penyulut Revolusi Lokal",
+      "path": "gemini/benda/188 Termos/termos_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.070011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_mesin_diesel.md",
+      "title": "Ritual Pagi Beraroma Solar",
+      "path": "gemini/benda/188 Termos/termos_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.070011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_mesin_jet.md",
+      "title": "Keajaiban Termodinamika Secangkir Kopi",
+      "path": "gemini/benda/188 Termos/termos_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.071186+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_mesin_tik.md",
+      "title": "Benda Pusaka Keluarga Crocket yang Agak Rewel",
+      "path": "gemini/benda/188 Termos/termos_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.072203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_mesin_uap.md",
+      "title": "Uap Suci dan Termos Ilahi",
+      "path": "gemini/benda/188 Termos/termos_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.072203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_meteor_jatuh.md",
+      "title": "Termos Penyelamat Langit Atau Bukan",
+      "path": "gemini/benda/188 Termos/termos_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.073203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_mikrotransaksi.md",
+      "title": "Nasib Termal di Era Digital",
+      "path": "gemini/benda/188 Termos/termos_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.073704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_minotaur.md",
+      "title": "Petualangan Panas Dingin Sang Banteng Berkepala Manusia",
+      "path": "gemini/benda/188 Termos/termos_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.073704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_minuman_kaleng.md",
+      "title": "Wadah Minuman Pembawa Petaka Linguistik",
+      "path": "gemini/benda/188 Termos/termos_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.074706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_mixer_kue.md",
+      "title": "Alat Ajaib Kantor Pemerintah Yang Sebaiknya Dibiarkan Berdebu",
+      "path": "gemini/benda/188 Termos/termos_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.074706+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_monopoli.md",
+      "title": "Vakum Ambisi dan Dadu Keberuntungan",
+      "path": "gemini/benda/188 Termos/termos_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.075580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_monumen.md",
+      "title": "Saga Wadah Air Panas Nasional",
+      "path": "gemini/benda/188 Termos/termos_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.075580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_museum.md",
+      "title": "Benda Pusaka Beruap dari Masa Lalu yang Agak Lembab",
+      "path": "gemini/benda/188 Termos/termos_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.076582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Wadah Air Panas dan Reptil Bernapas Api",
+      "path": "gemini/benda/188 Termos/termos_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.076582+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_nail_art.md",
+      "title": "Opera Sabun Silinder Berkilap",
+      "path": "gemini/benda/188 Termos/termos_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.076582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_nama_produk.md",
+      "title": "Saga Tabung Termal Tipe Tujuh",
+      "path": "gemini/benda/188 Termos/termos_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.077888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_neanderthal.md",
+      "title": "Benda Silindris Pembawa Petaka",
+      "path": "gemini/benda/188 Termos/termos_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.077888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_night_market.md",
+      "title": "Termos Paling Normal Sedunia",
+      "path": "gemini/benda/188 Termos/termos_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.078890+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_nitrogen_cair.md",
+      "title": "Anomali Termal di Lantai Tujuh",
+      "path": "gemini/benda/188 Termos/termos_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.079408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_nonton_maraton_(binge_watching).md",
+      "title": "Cairan Pemelihara Kewarasan Nomor Tujuh",
+      "path": "gemini/benda/188 Termos/termos_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.079408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_oksigen.md",
+      "title": "Bencana Oksigen Ultra dan Termos yang Terlalu Bersemangat",
+      "path": "gemini/benda/188 Termos/termos_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.080410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_oli_mesin.md",
+      "title": "Termos Warisan Menjaga Segalanya Kecuali Kewarasan",
+      "path": "gemini/benda/188 Termos/termos_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.080410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_oven_(utk_makanan).md",
+      "title": "Wadah Dan Pemanas Untuk Teh Setengah Hangat",
+      "path": "gemini/benda/188 Termos/termos_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.080410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pameran_budaya.md",
+      "title": "Termos Terakhir Peradaban Teh Pagi",
+      "path": "gemini/benda/188 Termos/termos_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.081752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_panci_presto.md",
+      "title": "Wadah Panas Dingin dan Mesin Pelunak Segalanya",
+      "path": "gemini/benda/188 Termos/termos_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.081752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pandangan_alternatif.md",
+      "title": "Wadah Suhu Stabil Dan Teori Konspirasi Lokal",
+      "path": "gemini/benda/188 Termos/termos_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.082754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_panel_kontrol.md",
+      "title": "Kopi Pagi Pengatur Iklim Duniawi",
+      "path": "gemini/benda/188 Termos/termos_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.082754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_papan_tulis.md",
+      "title": "Benda Itu Berwarna Perak dan Menjaga Temperatur",
+      "path": "gemini/benda/188 Termos/termos_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.082754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_paradoks.md",
+      "title": "Wadah Suhu Ambigu Pak Budi",
+      "path": "gemini/benda/188 Termos/termos_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.084119+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_partikel_subatomik.md",
+      "title": "Pesta Teh Subatomik Yang Agak Panas",
+      "path": "gemini/benda/188 Termos/termos_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.084119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pasar_malam.md",
+      "title": "Keajaiban Termodinamika Pinggir Jalan",
+      "path": "gemini/benda/188 Termos/termos_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.084119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pasar_ternak.md",
+      "title": "Wadah Vakum Penyebab Kekacauan Hewani",
+      "path": "gemini/benda/188 Termos/termos_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.085562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_pasir_hisap.md",
+      "title": "Perkara Logam Berbunga di Gurun Selektif",
+      "path": "gemini/benda/188 Termos/termos_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.086641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_patung_manusia_salju.md",
+      "title": "Insiden Termos Terakhir dan Pengamat Beku",
+      "path": "gemini/benda/188 Termos/termos_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.086641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_payung.md",
+      "title": "Perkara Wadah Minuman dan Pelindung Cuaca",
+      "path": "gemini/benda/188 Termos/termos_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.087643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_pelapisan_krom.md",
+      "title": "Kilau Abadi Bukan Urusan Sepele",
+      "path": "gemini/benda/188 Termos/termos_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.087643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_pelet_makanan_ternak.md",
+      "title": "Wadah Panas Dingin Pakan Piaraan",
+      "path": "gemini/benda/188 Termos/termos_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.088644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_pembajakan_(konteks_pertanian).md",
+      "title": "Panas Dingin Revolusi Agraria",
+      "path": "gemini/benda/188 Termos/termos_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.088644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pemotong_kuku.md",
+      "title": "Perkara Wadah Minuman dan Alat Pedikur Pribadi",
+      "path": "gemini/benda/188 Termos/termos_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.089504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_penanda_buku.md",
+      "title": "Logika Cair Wadah Panas",
+      "path": "gemini/benda/188 Termos/termos_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.089504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_penghapus_karet.md",
+      "title": "Perkara Wadah Air Panas dan Benda Penyeka Kekeliruan",
+      "path": "gemini/benda/188 Termos/termos_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.090506+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_penghapus_papan_tulis.md",
+      "title": "Saga Benda Hilang Di Departemen Kesejahteraan Relatif",
+      "path": "gemini/benda/188 Termos/termos_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.090506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_penimbunan_(hoarding_disorder).md",
+      "title": "Tumpukan Hangat Menuju Ketiadaan",
+      "path": "gemini/benda/188 Termos/termos_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.090506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_penjilidan.md",
+      "title": "Kopi Terakhir di Persimpangan Jilid Lima",
+      "path": "gemini/benda/188 Termos/termos_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.091871+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_penumbuh_rambut.md",
+      "title": "Termos Termal dan Tragedi Temporal Rambut",
+      "path": "gemini/benda/188 Termos/termos_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.091871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_penyeberangan_jalan.md",
+      "title": "Balada Termos Bergaris dan Nasib Pejalan Kaki",
+      "path": "gemini/benda/188 Termos/termos_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.092874+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_percetakan.md",
+      "title": "Termodinamika Kertas Kusut Abadi",
+      "path": "gemini/benda/188 Termos/termos_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.093555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pergerakan_saham.md",
+      "title": "Ketika Air Panas Mengguncang Bursa",
+      "path": "gemini/benda/188 Termos/termos_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.093555+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "termos_permainan_bekel.md",
+      "title": "Perebutan Piala Termos Dengan Metode Bekel",
+      "path": "gemini/benda/188 Termos/termos_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.094557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_permainan_roguelike.md",
+      "title": "Perulangan Kafein Tanpa Akhir",
+      "path": "gemini/benda/188 Termos/termos_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.094557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_perpustakaan.md",
+      "title": "Perpustakaan Yang Tidak Suka Panas",
+      "path": "gemini/benda/188 Termos/termos_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.094557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_persediaan.md",
+      "title": "Anomali Sumbat Tujuh Bravo Alfa",
+      "path": "gemini/benda/188 Termos/termos_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.095929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_piala_kemenangan.md",
+      "title": "Trofi Dingin Termos Keramat",
+      "path": "gemini/benda/188 Termos/termos_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.095929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Dunia Mendadak Pucat Pasi",
+      "path": "gemini/benda/188 Termos/termos_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.096931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pipa_pvc.md",
+      "title": "Kebocoran Teh Paling Rumit Sedunia",
+      "path": "gemini/benda/188 Termos/termos_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.097365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_pipa_rokok.md",
+      "title": "Kronik Termos Temperatur Tepat dan Pipa Pengacau Memori",
+      "path": "gemini/benda/188 Termos/termos_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.097365+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_piramid.md",
+      "title": "Struktur Segitiga Penyimpan Kehangatan",
+      "path": "gemini/benda/188 Termos/termos_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.098367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_plat_nomer_kendaraan.md",
+      "title": "Konspirasi Angka Ganjil di Pagi Hari",
+      "path": "gemini/benda/188 Termos/termos_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.098367+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_plot_twist.md",
+      "title": "Logika Cair Dalam Bejana Logam",
+      "path": "gemini/benda/188 Termos/termos_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.098367+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "termos_pohon_sakura.md",
+      "title": "Wadah Air Panas Merusak Pemandangan Bunga",
+      "path": "gemini/benda/188 Termos/termos_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.099804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pojok_terpencil_kota.md",
+      "title": "Cairan Hangat di Sudut Kelabu",
+      "path": "gemini/benda/188 Termos/termos_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.099804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pompa_vakum.md",
+      "title": "Manuver Hampa Udara di Lorong Belakang",
+      "path": "gemini/benda/188 Termos/termos_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.100804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_popcorn.md",
+      "title": "Kehangatan Jagung yang Mencurigakan",
+      "path": "gemini/benda/188 Termos/termos_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.101547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_powerbank.md",
+      "title": "Senin Pagi Bersama Termodinamika Emosional",
+      "path": "gemini/benda/188 Termos/termos_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.101547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_prasasti.md",
+      "title": "Monumen Pendingin Minuman Masa Silam",
+      "path": "gemini/benda/188 Termos/termos_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.101547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_proposal_bisnis.md",
+      "title": "Inovasi Cair Berisolasi Tinggi",
+      "path": "gemini/benda/188 Termos/termos_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.102728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_prosotan.md",
+      "title": "Misi Termal di Lereng Polietilena",
+      "path": "gemini/benda/188 Termos/termos_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.103500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_proyektor_presentasi.md",
+      "title": "Proyeksi Termal Probabilitas Rendah",
+      "path": "gemini/benda/188 Termos/termos_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.103500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pulau_terpencil.md",
+      "title": "Ekspedisi Menuju Kehangatan Abadi Yang Sedikit Lembap",
+      "path": "gemini/benda/188 Termos/termos_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.103500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_pusat_oleh-oleh_khas.md",
+      "title": "Logika Termal dan Oleh-Oleh yang Agak Merepotkan",
+      "path": "gemini/benda/188 Termos/termos_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.104807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_rak_buku.md",
+      "title": "Konspirasi Termos dan Ensiklopedia Absurditas",
+      "path": "gemini/benda/188 Termos/termos_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.105359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_ramalan_bintang.md",
+      "title": "Wadah Air Panas Penentu Nasib",
+      "path": "gemini/benda/188 Termos/termos_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.105359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_rapat_rutin.md",
+      "title": "Anomali Termal di Ruang Rapat Magnolia",
+      "path": "gemini/benda/188 Termos/termos_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.106362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_rautan_pensil.md",
+      "title": "Temperatur Optimal Keberuntungan",
+      "path": "gemini/benda/188 Termos/termos_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.106362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Termos Itu Menyimpan Lebih Dari Sekadar Kopi Panas",
+      "path": "gemini/benda/188 Termos/termos_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.107220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_rice_cooker.md",
+      "title": "Perang Dapur Dingin nan Hangat",
+      "path": "gemini/benda/188 Termos/termos_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.107220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_roda_keberuntungan.md",
+      "title": "Pusaran Takdir Hijau Lumut",
+      "path": "gemini/benda/188 Termos/termos_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.108223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_roller_coaster.md",
+      "title": "Botol Baja Penentang Gravitasi",
+      "path": "gemini/benda/188 Termos/termos_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.108223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_rolling_pin_kayu.md",
+      "title": "Operasi Termodinamika Adonan Pemberontak",
+      "path": "gemini/benda/188 Termos/termos_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.108223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_ruang_guru.md",
+      "title": "Konspirasi Berbahan Stainless Steel",
+      "path": "gemini/benda/188 Termos/termos_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.109550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_rumput.md",
+      "title": "Rumput Tetangga Selalu Lebih Hijau dan Mungkin Radioaktif",
+      "path": "gemini/benda/188 Termos/termos_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.109550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sabuk_pengaman.md",
+      "title": "Anomali Kafein dan Gesper Keselamatan",
+      "path": "gemini/benda/188 Termos/termos_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.109550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sabun_cuci_tangan.md",
+      "title": "Saga Termos Titanium dan Konspirasi Kebersihan Tangan",
+      "path": "gemini/benda/188 Termos/termos_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.110979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_salon_kecantikan.md",
+      "title": "Panas Dingin Dunia Rambut",
+      "path": "gemini/benda/188 Termos/termos_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.110979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_santan_kelapa.md",
+      "title": "Wadah Panas Dingin dan Misteri Cairan Putihnya",
+      "path": "gemini/benda/188 Termos/termos_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.111981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_saos_tomat.md",
+      "title": "Rahasia Merah Penghangat Padasuka",
+      "path": "gemini/benda/188 Termos/termos_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.111981+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_saripati.md",
+      "title": "Benda Aneh Penyedot Intisari",
+      "path": "gemini/benda/188 Termos/termos_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.111981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_scrabble.md",
+      "title": "Pertarungan Leksikal Termal Tak Terhindarkan",
+      "path": "gemini/benda/188 Termos/termos_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.113256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_script_otomatis.md",
+      "title": "Wadah Air Panas Dan Algoritma Ambisius",
+      "path": "gemini/benda/188 Termos/termos_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.113256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_seafood.md",
+      "title": "Logika Cair Kepiting Komuter",
+      "path": "gemini/benda/188 Termos/termos_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.113256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Akses Prioritas Menuju Air Panas Abadi",
+      "path": "gemini/benda/188 Termos/termos_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.114258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sebatang_bambu.md",
+      "title": "Perebutan Gengsi Wadah Air Panas",
+      "path": "gemini/benda/188 Termos/termos_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.114258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_sekolah_hewan_peliharaan.md",
+      "title": "Edukasi Elit Roda Berputar",
+      "path": "gemini/benda/188 Termos/termos_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.115576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_seledri.md",
+      "title": "Wadah Air Panas dan Sayur Batang di Grumbleshire",
+      "path": "gemini/benda/188 Termos/termos_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.115576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_semir_sepatu.md",
+      "title": "Operasi Termos Berkilau yang Agak Mencurigakan",
+      "path": "gemini/benda/188 Termos/termos_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.116744+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Perhimpunan Jaga Panas Jaga Dingin",
+      "path": "gemini/benda/188 Termos/termos_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.116744+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_serat_optik.md",
+      "title": "Vakum Hangat Penyimpan Cahaya Keliru",
+      "path": "gemini/benda/188 Termos/termos_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.117748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_serbet_meja.md",
+      "title": "Regulasi Suhu dan Serat Kain di Ambang Kewarasan",
+      "path": "gemini/benda/188 Termos/termos_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.117748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_serbuk_gergaji.md",
+      "title": "Termos Terakhir Sang Nenek Buyut",
+      "path": "gemini/benda/188 Termos/termos_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.117748+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_seruling.md",
+      "title": "Konspirasi Nada Paling Membosankan",
+      "path": "gemini/benda/188 Termos/termos_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.119181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_servis_online_berbayar.md",
+      "title": "Benda Itu Perlu Teman Curhat",
+      "path": "gemini/benda/188 Termos/termos_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.119181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_shower_gel.md",
+      "title": "Cairan Pelicin Kehidupan Kantor",
+      "path": "gemini/benda/188 Termos/termos_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.120183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Pengembaraan Termos Suam Kuku",
+      "path": "gemini/benda/188 Termos/termos_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.120669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sinar_matahari.md",
+      "title": "Piknik Matahari Dalam Wadah Vakum",
+      "path": "gemini/benda/188 Termos/termos_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.120669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_singgasana.md",
+      "title": "Kursi Panas dan Wadah Ajaibnya",
+      "path": "gemini/benda/188 Termos/termos_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.121671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sisa_makanan.md",
+      "title": "Petualangan Gastro-Termal Pak Bronto",
+      "path": "gemini/benda/188 Termos/termos_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.121671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_sistem_gacha.md",
+      "title": "Botol Ajaib Penentu Nasib Pagi Hari",
+      "path": "gemini/benda/188 Termos/termos_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.121671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sistem_operasi_komputer.md",
+      "title": "Insiden Termos Teh dan Tirani Digital",
+      "path": "gemini/benda/188 Termos/termos_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.122971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_sistem_penanggalan.md",
+      "title": "Benda Itu Harus Tercatat Sebelum Selasa",
+      "path": "gemini/benda/188 Termos/termos_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.122971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_skuter.md",
+      "title": "Perjalanan Termos Melintasi Batas Kewajaran Skuter",
+      "path": "gemini/benda/188 Termos/termos_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.123973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_slow_cooking.md",
+      "title": "Wadah Panas Penyabar Waktu",
+      "path": "gemini/benda/188 Termos/termos_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.124381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sol_sepatu.md",
+      "title": "Persekongkolan Alas Kaki Beruap",
+      "path": "gemini/benda/188 Termos/termos_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.124381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sop_buntut.md",
+      "title": "Misteri Termos Penyebab Tango",
+      "path": "gemini/benda/188 Termos/termos_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.125382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_spesimen_yang_diawetkan.md",
+      "title": "Botol Ajaib Dokter Bambang",
+      "path": "gemini/benda/188 Termos/termos_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.125382+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_spons_cuci_piring.md",
+      "title": "Benda Itu Telah Tiada Lagi",
+      "path": "gemini/benda/188 Termos/termos_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.126257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Hidrasi Hebat Penentu Hari Esok",
+      "path": "gemini/benda/188 Termos/termos_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.126257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Termos Teh Panas dan Konspirasi Kawat Jilid",
+      "path": "gemini/benda/188 Termos/termos_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.127260+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_stasiun_kereta_api.md",
+      "title": "Peron Penuh Teka Teki",
+      "path": "gemini/benda/188 Termos/termos_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.127260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_stempel.md",
+      "title": "Pergulatan Termal dan Tinta Resmi",
+      "path": "gemini/benda/188 Termos/termos_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.127260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_stiker_anak-anak.md",
+      "title": "Konspirasi Wadah Air Hangat Berkilau",
+      "path": "gemini/benda/188 Termos/termos_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.128643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_stop_kontak_listrik.md",
+      "title": "Masalah Rumit Secangkir Teh Pagi",
+      "path": "gemini/benda/188 Termos/termos_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.128643+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_suara_pengumuman.md",
+      "title": "Benda Itu Di Meja Barnaby",
+      "path": "gemini/benda/188 Termos/termos_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.129646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sumur_tua.md",
+      "title": "Konspirasi Kafein di Kedalaman Desa",
+      "path": "gemini/benda/188 Termos/termos_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.130801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_superfood.md",
+      "title": "Wadah Pencerahan Beruap",
+      "path": "gemini/benda/188 Termos/termos_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.130801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_surat_jalan_logistik.md",
+      "title": "Perkara Wadah Air Panas dan Dokumen Pengiriman",
+      "path": "gemini/benda/188 Termos/termos_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.131895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_sushi_sashimi.md",
+      "title": "Misteri Logam Dingin dan Ikan Bingung",
+      "path": "gemini/benda/188 Termos/termos_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.131895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_t-rex.md",
+      "title": "Dinosaurus Itu Ternyata Agak Cerewet Soal Minuman",
+      "path": "gemini/benda/188 Termos/termos_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.135936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_taksi.md",
+      "title": "Perihal Wadah Berinsulasi dan Dilema Transportasi Roda Empat",
+      "path": "gemini/benda/188 Termos/termos_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.136939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tali_jemuran.md",
+      "title": "Peraturan Termostatik dan Tensi Tekstil Komunal",
+      "path": "gemini/benda/188 Termos/termos_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.137938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tali_tambang.md",
+      "title": "Insiden Genteng Bocor dan Kopi Terlalu Panas",
+      "path": "gemini/benda/188 Termos/termos_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.137938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_taman_bermain.md",
+      "title": "Petualangan Termodinamika di Perosotan Kelinci",
+      "path": "gemini/benda/188 Termos/termos_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.147260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_taman_safari.md",
+      "title": "Legenda Isolasi Vakum di Rimba Raya",
+      "path": "gemini/benda/188 Termos/termos_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.148286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tanda_seru.md",
+      "title": "Insiden Tanda Seru dan Termos yang Terlalu Bersemangat",
+      "path": "gemini/benda/188 Termos/termos_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.148286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tanda_tanya.md",
+      "title": "Pusaka Kebingungan Keluarga Purnomo",
+      "path": "gemini/benda/188 Termos/termos_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.149313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tanduk_rusa.md",
+      "title": "Konspirasi Termal di Lantai Tujuh",
+      "path": "gemini/benda/188 Termos/termos_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.149930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tanggal_merah_di_kalender.md",
+      "title": "Operasi Merah Mengilap",
+      "path": "gemini/benda/188 Termos/termos_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.149930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_taplak_meja.md",
+      "title": "Kegaduhan Termal di Atas Serat Tenun",
+      "path": "gemini/benda/188 Termos/termos_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.149930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_teknik_sampling.md",
+      "title": "Operasi Termos Dinamika Kuantum",
+      "path": "gemini/benda/188 Termos/termos_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.151280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_telenan_(alas_memotong).md",
+      "title": "Saga Termos Tua dan Telenan Peramal",
+      "path": "gemini/benda/188 Termos/termos_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.152001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_telepon_umum_jadul.md",
+      "title": "Bilik Besi Berbisik Rahasia Panas",
+      "path": "gemini/benda/188 Termos/termos_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.152001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_teleskop.md",
+      "title": "Prosedur Pengembalian Benda Langit dan Cairan Hangat",
+      "path": "gemini/benda/188 Termos/termos_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.153003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_telur_(hasil_unggas_piaraan).md",
+      "title": "Benda Pusaka Beraroma Roti Basi",
+      "path": "gemini/benda/188 Termos/termos_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:02.153003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tenaga_surya.md",
+      "title": "Termodinamika Teh Hangat Sepanjang Masa",
+      "path": "gemini/benda/188 Termos/termos_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.154615+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_tepung_tapioka.md",
+      "title": "Wadah Panas Penyebab Cemas",
+      "path": "gemini/benda/188 Termos/termos_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.154615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_termometer.md",
+      "title": "Riwayat Suhu yang Meragukan",
+      "path": "gemini/benda/188 Termos/termos_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.155617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_terowongan.md",
+      "title": "Suhu Stabil Harga Mati",
+      "path": "gemini/benda/188 Termos/termos_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.157856+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_terumbu_karang.md",
+      "title": "Reef Rigamarole Termal",
+      "path": "gemini/benda/188 Termos/termos_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.158658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tikar_anyaman.md",
+      "title": "Piknik Paling Presisi Sepanjang Masa",
+      "path": "gemini/benda/188 Termos/termos_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.159662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tiket_konser.md",
+      "title": "Logika Cair dalam Wadah Vakum",
+      "path": "gemini/benda/188 Termos/termos_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.159662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_timbangan_badan.md",
+      "title": "Skala Termodinamika Pribadi",
+      "path": "gemini/benda/188 Termos/termos_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.160660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tisu_toilet.md",
+      "title": "Anomali Suhu dan Misteri Gulungan Bunga",
+      "path": "gemini/benda/188 Termos/termos_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.163219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_topi_fedora.md",
+      "title": "Konspirasi Suhu Stabil dan Misteri Logam Mengkilap",
+      "path": "gemini/benda/188 Termos/termos_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.163219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_topi_timah.md",
+      "title": "Insiden Termal Pelindung Kepala",
+      "path": "gemini/benda/188 Termos/termos_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.164225+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "termos_tornado.md",
+      "title": "Wadah Panas Penyalamat Semesta Lokal",
+      "path": "gemini/benda/188 Termos/termos_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.165231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_travel_murah.md",
+      "title": "Termos Ajaib Penyeduh Semangat Liburan Hemat",
+      "path": "gemini/benda/188 Termos/termos_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.174747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_tupai.md",
+      "title": "Operasi Termos Temperatur Tinggi",
+      "path": "gemini/benda/188 Termos/termos_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.176152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_tutup_botol.md",
+      "title": "Perburuan Wadah Hangat Berulir Ganda",
+      "path": "gemini/benda/188 Termos/termos_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.176152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_uang_mainan.md",
+      "title": "Wadah Hampa Berisi Paradoks Finansial Prasekolah",
+      "path": "gemini/benda/188 Termos/termos_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.177180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_ubin_lantai.md",
+      "title": "Perang Dingin di Petak Ketujuh",
+      "path": "gemini/benda/188 Termos/termos_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.178493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_ulat_bulu.md",
+      "title": "Termodinamika Hama Berbulu",
+      "path": "gemini/benda/188 Termos/termos_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.178493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_video_VHS.md",
+      "title": "Konspirasi Kafein dan Gulungan Magnetik",
+      "path": "gemini/benda/188 Termos/termos_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.179554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_visual_novel.md",
+      "title": "Wadah Panas Pilihan Hati",
+      "path": "gemini/benda/188 Termos/termos_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.179554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_voucher_belanja.md",
+      "title": "Saga Termos Termal dan Voucher Asparagus Absurd",
+      "path": "gemini/benda/188 Termos/termos_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.180817+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "termos_wahana_rumah_hantu.md",
+      "title": "Benda Itu Harus Kembali Segera",
+      "path": "gemini/benda/188 Termos/termos_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.180817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_wajan_penggorengan.md",
+      "title": "Logam Bertemu Vakum Di Dapurmu",
+      "path": "gemini/benda/188 Termos/termos_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.181835+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos_waterpark.md",
+      "title": "Kehangatan yang Dipertanyakan di Surga Cipratan",
+      "path": "gemini/benda/188 Termos/termos_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.181835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos_writer_s_block.md",
+      "title": "Wadah Panas Pencabut Inspirasi",
+      "path": "gemini/benda/188 Termos/termos_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.183366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos_zat_besi.md",
+      "title": "Logam Cair Penghilang Semangat",
+      "path": "gemini/benda/188 Termos/termos_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:02.183366+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 429,
+  "readingTimeMinutes": 2171,
+  "totalFileCount": 429,
+  "totalReadingTimeMinutes": 2171,
+  "lastUpdated": "2025-05-09T03:34:41.993119+00:00"
+}

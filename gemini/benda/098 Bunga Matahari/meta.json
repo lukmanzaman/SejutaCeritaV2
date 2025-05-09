@@ -1,0 +1,2742 @@
+{
+  "name": "098 Bunga Matahari",
+  "path": "gemini/benda/098 Bunga Matahari",
+  "files": [
+    {
+      "name": "bunga_matahari_DLC_(Downloadable_Content).md",
+      "title": "Saga Surya Agung yang Terunduh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.794931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_GPU_terbaru.md",
+      "title": "Pembangkit Piksel Kuning Bertenaga Kripto",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.795960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_Highlighter_warna-warni.md",
+      "title": "Kegemparan Kuning Stabilo di Kebun Pak Broto",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.796815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_Mesin_Babbage.md",
+      "title": "Mesin Babbage Penghibur Bunga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.796815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_TV_hitam_putih.md",
+      "title": "Frekuensi Kembang Sepatu Hitam Putih",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.797817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_abakus_sempoa.md",
+      "title": "Angka Kuning Penghitung Nasib",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.797817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_abominable_snowman.md",
+      "title": "Petualangan Floral di Zona Beku Abadi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.798592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_acara_sains_populer_di_tv.md",
+      "title": "Frekuensi Kuning Kejayaan Televisual",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.798592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_acara_tv_jadul.md",
+      "title": "Frekuensi Mekar Yang Aneh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.798592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_adonan_semen.md",
+      "title": "Regulasi Kelopak Kuning dan Debu Kelabu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.799963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_air_kelapa.md",
+      "title": "Matahari Tenggelam dalam Kelapa Muda",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.800390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_air_putih.md",
+      "title": "Pagi yang Terlalu Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.800390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_alat_olahraga.md",
+      "title": "Perburuan Kuaci Atletik di Pinggiran Ibukota",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.801392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_alat_pembuka_botol.md",
+      "title": "Revolusi Tenang Para Pencari Tutup Botol",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.801392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_alat_pembuka_kaleng.md",
+      "title": "Musibah Kelopak Kuning di Lorong Tujuh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.802156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_alat_peraga.md",
+      "title": "Operasi Kelopak Emas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.802716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_alat_rumah_tangga.md",
+      "title": "Elegi Elektrik di Tengah Ladang Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.802716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_alat_sekolah.md",
+      "title": "Peraturan Ganjil Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.803967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_aliran_minimalis.md",
+      "title": "Proyek Penyederhanaan Bunga Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.803967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_amuba.md",
+      "title": "Protobunga Dan Makhluk Menggeliat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.803967+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_anak_magang.md",
+      "title": "Harmoni Heliotropik yang Meragukan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.805409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_angka_keberuntungan.md",
+      "title": "Kalkulasi Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.805409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_angka_sial.md",
+      "title": "Petaka Kelopak Ganjil",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.806409+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_antrian_panjang.md",
+      "title": "Prosedur Standar Pemekaran Bunga Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.806409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_api_unggun.md",
+      "title": "Helianthus Membara Di Cakrawala Salah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.807601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_apokalips_zombie.md",
+      "title": "Bunga Matahari Melawan Otak Kedaluwarsa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.808604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_aromaterapi.md",
+      "title": "Rahasia Terang Benderang Minyak Ketenangan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.812872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_asap_tebal.md",
+      "title": "Misteri Kuning Pekat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.813899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_aspirin.md",
+      "title": "Sakit Kepala di Kebun Kuning Keramat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.814909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_baca_pidato.md",
+      "title": "Proklamasi Kuning di Atas Podium Reyot",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.814909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bahasa_buatan.md",
+      "title": "Departemen Komunikasi Flora yang Agak Menyulitkan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.822664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bahasa_non-verbal.md",
+      "title": "Ketika Kuning Terang Berkomunikasi Sengit",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.822664+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_baju_selam.md",
+      "title": "Operasi Penyelamatan Klorofil Paling Basah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.823834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_baking_soda.md",
+      "title": "Operasi Heliotropik Kompleks Perumahan Harmoni",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.824973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_balai_kota.md",
+      "title": "Krisis Kelopak Kuning di Koridor Kekuasaan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.824973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bambu.md",
+      "title": "Perang Dingin Klorofil",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.824973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_banana_split.md",
+      "title": "Insiden Pencernaan Surya di Kedai Pisang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.826458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bandara.md",
+      "title": "Krisis Kuning Kolosal Kertajati",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.826458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bangku_sekolah.md",
+      "title": "Kisah Mekar Tak Terduga Di Meja Belajar",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.827680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_bantal_leher.md",
+      "title": "Bantal Leher Pembawa Berkah Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.827680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_barang_dari_kayu.md",
+      "title": "Debat Serbuk Kayu dan Kelopak Filosofis",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.828682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_barang_sekali_pakai.md",
+      "title": "Operasi Bunga Fana",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.828682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_baterai.md",
+      "title": "Balada Bunga Listrik dan Kolektor Setrum",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.828682+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_batu_karang.md",
+      "title": "Invasi Kuning di Pantai Kelabu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.830011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_batu_sungai.md",
+      "title": "Konspirasi Kelopak Kuning Kerikil Kali",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.831277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bayam.md",
+      "title": "Opera Sayur Berdaun Kuning Cerah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.831277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_belajar_sistem_flashcard.md",
+      "title": "Manual Percakapan Kepala Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.832669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_bilangan_tak_berhingga.md",
+      "title": "Masalah Pelik Penghitungan Serbuk Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.832669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_blender_dapur.md",
+      "title": "Resep Rahasia Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.833806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bola_kristal.md",
+      "title": "Nasib di Bawah Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.833806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bonsai.md",
+      "title": "Operasi Kerdil di Ladang Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.835281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_bor_tanah.md",
+      "title": "Proyek Penyelamatan Keceriaan Bumi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.835281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_botol_susu_bayi.md",
+      "title": "Proyek Kuning Menyeringai",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.835281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_branding_produk.md",
+      "title": "Matahari Mengikuti Algoritma",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.836284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_brownies_coklat.md",
+      "title": "Perihal Serbuk Sari dan Kegemparan Kakao",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.837295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_buah_apukat.md",
+      "title": "Pertarungan Klorofil Paling Absurd Abad Ini",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.837295+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_buku_bergambar.md",
+      "title": "Manual Aneh Penghadap Surya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.838297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_buku_mewarnai.md",
+      "title": "Prahara Palet Sang Perfeksionis",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.838297+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bunga_matahari_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kegemparan Flora Di Sektor Tujuh Belas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.839318+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_buku_teka-teki_silang.md",
+      "title": "Pencarian Arti di Antara Kuning dan Kotak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.839318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_buku_tulis.md",
+      "title": "Operasi Helianthus Anomali Tujuh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.840333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_bunga_bangkai.md",
+      "title": "Insiden Aroma di Persimpangan Takdir Hortikultura",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.840333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_cacing_tanah.md",
+      "title": "Konspirasi Spiral di Bawah Sinar Mentari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.841357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_cahaya_bulan.md",
+      "title": "Proyek Fotosintesis Terbalik Barnaby",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.841800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_capybara.md",
+      "title": "Operasi Pelacakan Pengerat Paling Santai Sedunia",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.841800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_cara_baru_pengawetan_makanan.md",
+      "title": "Proyeksi Kuning Keabadian Pangan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.842802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_cat_air.md",
+      "title": "Cat Kuning Itu Mengintai Lagi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.843380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_caviar.md",
+      "title": "Proyeksi Telur Ikan Botani",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.843380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_cawan_mangkok.md",
+      "title": "Potensi Absurditas Sebuah Wadah Keramik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.844383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_celengan.md",
+      "title": "Perlombaan Tabungan Benih Matahari Tahunan Ketujuh Puluh Tiga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.844787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_cengkeh.md",
+      "title": "Babad Wangi Sang Surya Miring",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.845298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_centaur.md",
+      "title": "Kuda Berbudi dan Matahari Pusing Tujuh Keliling",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.845298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_cerita_versi_revisionis.md",
+      "title": "Gerakan Rahasia Sang Surya Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.846245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_cosplay.md",
+      "title": "Proyeksi Heliotropik Seorang Antusias Kostum",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.846245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_cryptozoology.md",
+      "title": "Bunga Matahari Yang Lebih Dari Sekadar Sarapan Burung",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.847209+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_cumi-cumi.md",
+      "title": "Dilema Delapan Tentakel dan Satu Tangkai Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.847209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_daerah_kutub.md",
+      "title": "Kuning Mekar di Tengah Putih Abadi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.847209+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Proyeksi Nutrisi Flora Ornamental",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.848387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Peringatan Kuning di Balik Kemasan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.848387+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bunga_matahari_dasar_palung_mariana.md",
+      "title": "Flora Ultra Dalam Yang Menguning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.849532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_daun_kering.md",
+      "title": "Perkara Heliotropik Meadowbrook",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.849532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_debu.md",
+      "title": "Operasi Kelopak Mengkilap Tak Bernoda",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.850556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_deja_vu.md",
+      "title": "Fenomena Floral Sang Pengulang Waktu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.850556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_dendeng.md",
+      "title": "Misteri Kudapan Kering dan Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.851609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_di_atas_meja_makan.md",
+      "title": "Mekar di Tengah Kekacauan Sarapan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.851609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_diet_keto.md",
+      "title": "Kepala Berputar Mengikuti Lemak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.852702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_diet_paleo.md",
+      "title": "Kelopak Kuning Zaman Batu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.853711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_dispenser.md",
+      "title": "Pertumbuhan Abnormal Dekat Pendingin Air",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.853711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_dodecahedron.md",
+      "title": "Bentuk Dua Belas Sisi Sang Surya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.853711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_dramatic_entrance.md",
+      "title": "Serbuan Kuning di Lantai Tujuh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.854797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_dramatic_exit.md",
+      "title": "Manual Standar Operasional Perpisahan Spektakuler",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.854797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_dungeon_gelap.md",
+      "title": "Keceriaan Kelopak di Kedalaman Gulita",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.855812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_durian.md",
+      "title": "Senyum Semerbak di Lembah Terik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.855812+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Proyeksi Surya Minor Paman Leopold",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.856834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_efek_placebo.md",
+      "title": "Fenomena Kelopak Kuning Penyembuh Jiwa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.856834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_ekspresi_wajah.md",
+      "title": "Balada Kelopak Matahari yang Merengut",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.857867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_emas_sepuhan.md",
+      "title": "Operasi Kembang Emas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.857867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_emoji_dan_atau_emoticon.md",
+      "title": "Kronik Layu Si Kuning Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.858994+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_ending_alternatif.md",
+      "title": "Postulat Kembang Kuning Pengubah Nasib",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.858994+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_es_campur.md",
+      "title": "Puncak Kelopak dan Sirup Kental",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.860013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_font_pairing.md",
+      "title": "Tipografi Kelopak Matahari nan Pelik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.860013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_foto_orang_penting_di_dinding.md",
+      "title": "Balada Bunga Matahari dan Bingkai Berkarisma",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.861034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_fotokopi.md",
+      "title": "Agenda Tersembunyi Sang Peniru Kertas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.861034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_game_bajakan.md",
+      "title": "Revolusi Kuning Di Layar Piksel",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.861034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_garansi.md",
+      "title": "Perkara Heliotropik Garansi Abadi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.862059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_gaya_dramatis.md",
+      "title": "Kompetisi Kelopak Paling Merana",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.862059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_gayung_air.md",
+      "title": "Peraturan Presisi Pembasahan Petal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.863186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_genangan.md",
+      "title": "Hari Paling Lembap dalam Kehidupan Sebiji Bunga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.863186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_gergaji.md",
+      "title": "Riwayat Absurd Sebuah Kelopak dan Bilah Logam",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.864202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_grafika_komputer.md",
+      "title": "Piksel Kuning Penghisap Jiwa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.864202+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_green_energy.md",
+      "title": "Proyek Kuning Penyerap Surya yang Agak Serong",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.865032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_gulai_kambing.md",
+      "title": "Revolusi Kuning Berkuah Pekat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.865032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_hadiah_promo.md",
+      "title": "Petaka Heliotropik di Rak Deterjen",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.866248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_halloween.md",
+      "title": "Malam Kelopak Melayang Di Lembah Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.866248+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_handuk_mandi.md",
+      "title": "Petunjuk Pelik Serat Kapas Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.866248+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bunga_matahari_hiasan_dinding.md",
+      "title": "Kegemilangan Vegetatif Yang Menghadap Utara",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.867714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_hidroponik.md",
+      "title": "Proyeksi Fotosintesis Nirkabel Pak Bambang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.867714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_hitungan_1+1=2.md",
+      "title": "Konspirasi Kuncup Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.868716+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_hompimpa.md",
+      "title": "Kiamat Kecil di Palem Tangan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.868716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_idle_game.md",
+      "title": "Kegemilangan Kuning di Layar Berkedip",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.869782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_igloo.md",
+      "title": "Agrikultur Arktik yang Sedikit Mencair",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.869782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_ikan_bandeng.md",
+      "title": "Saga Aneh di Tepian Pantai Kuaci",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.870784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_ikan_kepala.md",
+      "title": "Misteri Kepala Mengapung Puncak Mentari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.871422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_ikan_sidat.md",
+      "title": "Harmoni Heliotropik Sidat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.871422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_ilalang_(alang-alang).md",
+      "title": "Kegemparan Klorofil di Perbatasan Petak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.872424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_info_genetik_DNA.md",
+      "title": "Investigasi Genomik Bunga Matahari yang Sedikit Melenceng",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.872802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_interpretive_dance.md",
+      "title": "Tarian Kelopak Matahari yang Agak Membingungkan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.873742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Flora Bingung Arah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.873742+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_irigasi.md",
+      "title": "Petaka Arah Mata Angin Salah Kiblat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.874788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_jadwal_mendadak.md",
+      "title": "Putaran Surya Tak Terduga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.874788+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_jagung.md",
+      "title": "Kudeta Klorofil Kebun Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.875805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_jajanan_pasar.md",
+      "title": "Insiden Onde-Onde Optimis",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.875805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_jaket_hujan.md",
+      "title": "Bunga Matahari Membenci Katun",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.876815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_jam_saku.md",
+      "title": "Presisi Kronometrik Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.876815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_jamu_tradisional.md",
+      "title": "Matahari Dalam Gelas Berputar Aneh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.877837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_jaring_laba-laba.md",
+      "title": "Bunga Matahari yang Terlalu Ramah Tamah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.877837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_jaring_nelayan.md",
+      "title": "Misteri Agronomi Jala Surya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.877837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_jaringan_server.md",
+      "title": "Fotosintesis Data Raya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.878861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_jebakan_perangkap.md",
+      "title": "Konspirasi Kelopak Kuning yang Meresahkan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.878861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_jembatan_gantung.md",
+      "title": "Opera Sabut Kelapa Di Atas Sungai",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.879885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_jepit_rambut.md",
+      "title": "Kudeta Kembang Kuning di Kompleks Kenari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.879885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_jepitan_baju.md",
+      "title": "Hari Ketika Semua Menjepit Ke Arah Yang Salah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.881081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_jimat_keberuntungan.md",
+      "title": "Takhayul Biji Hitam Pembawa Senyum",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.881081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_jump_scare.md",
+      "title": "Putaran Tak Terduga Sang Petal Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.882084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kaca_pembesar.md",
+      "title": "Tragedi Optik Di Kebun Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.882084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kafein.md",
+      "title": "Reaksi Fotosintesis Berkafein Tinggi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.883083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kain_lap.md",
+      "title": "Rebutan Serbet Surya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.883083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_kaktus.md",
+      "title": "Pertikaian Flora Paling Berduri",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.884275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kaldu.md",
+      "title": "Kudapan Matahari Berkuah Jiwa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.884275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kalkun.md",
+      "title": "Matahari Emas dan Misteri Paruh Merah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.885589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_kamera_film.md",
+      "title": "Proyeksi Heliotropik Yang Mencurigakan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.886228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_kamera_pinhole.md",
+      "title": "Konspirasi Kelopak Kuning dan Lubang Jarum Takdir",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.886228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_kamera_polaroid.md",
+      "title": "Biji Kebenaran Mencari Cahaya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.887261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kaos_sablon.md",
+      "title": "Sinar Matahari di Lemari Baju",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.887261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kapak_batu.md",
+      "title": "Pertarungan Kelopak di Lembah Absurd",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.888284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kapsul_obat.md",
+      "title": "Senyum Menyamping Sang Subjek Uji",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.888284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_kapur_barus_(camphor).md",
+      "title": "Pemberontakan Klorofil di Gang Dahlia",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.889373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_karat_logam.md",
+      "title": "Proyeksi Ferrous Flora Profesor Pilu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.889373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_karet_gelang.md",
+      "title": "Operasi Helios dan Senjata Karet",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.890386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kari_ayam.md",
+      "title": "Petualangan Kuning Beraroma Rempah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.890386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_karnaval.md",
+      "title": "Misteri Kelopak Layu Di Panggung Gembira",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.891388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kartu_koleksi.md",
+      "title": "Anomali Klorofil Holografik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.891388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kartu_kredit.md",
+      "title": "Tagihan Surya Tak Terduga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.891388+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bunga_matahari_kartu_remi.md",
+      "title": "Kompetisi Kelopak Emas Tahunan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.892843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_karung_goni.md",
+      "title": "Serat Kepala Penghalang Surya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.892843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kastil_kuno.md",
+      "title": "Insiden Kelopak Terbalik di Borrington",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.893845+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_kayu_bakar.md",
+      "title": "Saga Termodinamika Bunga Matahari Pinchbeck Minor",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.894261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_keamanan_siber.md",
+      "title": "Kode Kuning di Ladang Digital",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.895264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kebun_buah.md",
+      "title": "Kudeta Kuning di Ladang Aprikot",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.895264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kecepatan_download.md",
+      "title": "Petunjuk Pelan dari Putik Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.895264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_kedelai.md",
+      "title": "Pertarungan Abadi Kuning dan Hijau Desa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.896264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_kemenyan.md",
+      "title": "Aroma Mentari di Tengah Kepulan Asap",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.896264+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kenaikan_gaji.md",
+      "title": "Negosiasi Kuning Cerah Berujung Pusing",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.897632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kenaikan_pangkat.md",
+      "title": "Helianthus dan Hierarki Tak Terduga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.897632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kepunahan_dinosaurus.md",
+      "title": "Bunga Kuning Raksasa Penyebab Kiamat Kadal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.898632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_keramba_ikan.md",
+      "title": "Menara Kembang Kuning di Atas Lautan Lele",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.898632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_keramik_antik.md",
+      "title": "Polemik Pot Porselen dan Petal Peculiar",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.899896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_keran_air.md",
+      "title": "Saga Tetesan Air dan Ambisi Floral",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.899896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kerang_mutiara.md",
+      "title": "Perkara Kelopak Emas dan Keributan Kerang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.899896+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bunga_matahari_kerja_part_time.md",
+      "title": "Misteri Kelopak Emas di Lorong Sereal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.901344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kertas_kado.md",
+      "title": "Misteri Kelopak Kuning Membingungkan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.901344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kertas_karbon.md",
+      "title": "Manual Pelacakan Surya Yang Tak Pernah Selesai",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.902345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_keyboard_komputer.md",
+      "title": "Agenda Tersembunyi Tombol Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.902983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_klub_debat.md",
+      "title": "Debat Kelopak Kuning Membingungkan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.902983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kolam_hias.md",
+      "title": "Ketika Kuncup Menolak Surya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.904038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_kolam_renang.md",
+      "title": "Simfoni Heliotropik di Tirta Asri",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.904038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_koper.md",
+      "title": "Persoalan Pelik Koper Titanium dan Flora Pemilih",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.905355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kota_obat.md",
+      "title": "Terapi Kelopak Kuning Kota Sehat Sentosa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.905355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kotak_kardus.md",
+      "title": "Teori Konspirasi Kardus Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.906349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kotak_pensil.md",
+      "title": "Pertempuran Miniatur di Meja Nomor Tujuh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.906349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kristal_salju.md",
+      "title": "Ketika Helianthus Mengejar Keindahan Beku",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.907670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kuburan_kapal.md",
+      "title": "Matahari Karam di Pelabuhan Besi Tua",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.907670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kubus_rubik.md",
+      "title": "Mekanisme Putar Kelopak Kembang Mentari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.908672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_kuda_nil.md",
+      "title": "Fenomena Floral Pada Fauna Gempal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.908672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kue_macaron.md",
+      "title": "Krisis Kelopak Kuning Di Kafe Manis",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.908672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kue_mochi.md",
+      "title": "Penganan Kenyal Penyelamat Fotosintesis",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.909971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kunci_inggris.md",
+      "title": "Rotasi Kelopak Matahari Yang Agak Seret",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.909971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_kupon_diskon.md",
+      "title": "Kupon Pencerahan Setengah Harga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.910973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_kupu-kupu.md",
+      "title": "Fenomena Penghormatan Lepidoptera di Ladang Kuning Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.911689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_kursi_goyang.md",
+      "title": "Proyeksi Cahaya Pagi Melalui Kelopak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.911689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_label_harga.md",
+      "title": "Fenomena Fiskal Flora di Puddleton Kecil",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.912692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_lada_hitam.md",
+      "title": "Epidemi Serbuk Sari di Sinar Harapan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.912692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_lagu_anak-anak.md",
+      "title": "Kronik Kelopak Kuning Nan Meresahkan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.913691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_lagu_jadul.md",
+      "title": "Operasi Penyelamatan Kelopak Kuning di Nada Minor",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.913691+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_lampu_petromax.md",
+      "title": "Terang Benderang Di Kebun Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.914979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_lampu_sorot.md",
+      "title": "Proyek Fotosintesis Malam Hari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.914979+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_lampu_tidur.md",
+      "title": "Kegemilangan di Ladang Kuning Redup",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.916054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_latihan_kebugaran.md",
+      "title": "Energi Kuning Pencapai Sixpack",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.916054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_layang-layang.md",
+      "title": "Angin Aneh di Atas Ladang Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.917326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_layout_dark_mode.md",
+      "title": "Pendar Kegelapan di Kebun Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.917326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_lemari_laci.md",
+      "title": "Organisasi Optimal Flora Keras Kepala",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.918439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_lilin_ulang_tahun.md",
+      "title": "Revolusi Kelopak Berkilau",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.918439+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_loket.md",
+      "title": "Hari Ketika Kelopak Menentukan Nasib Formulir",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.919441+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_mahkota.md",
+      "title": "Misteri Kelopak Krispi Sang Monarki Flora",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.919441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_mahluk_mitologi.md",
+      "title": "Kegemparan Kuning di Kompleks Kencana",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.919441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_main_hujan.md",
+      "title": "Tarian Basah Sang Kolektor Surya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.920783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_makanan_beku.md",
+      "title": "Agenda Tersembunyi Benih Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.920783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_makanan_impor.md",
+      "title": "Misteri Kelopak Kuning dan Keju Asing",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.921785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_makanan_mentah.md",
+      "title": "Kiamat Kuaraci Di Sudut Dapur",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.922207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_manisan.md",
+      "title": "Insiden Kudapan Surya Minor",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.922707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_map_folder.md",
+      "title": "Revolusi Heliotropik di Meja Nomor Tujuh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.922707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_marmer.md",
+      "title": "Mortar Mortalitas Maksimal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.923710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_masker_wajah.md",
+      "title": "Pertarungan Frekuensi di Taman Helianthus",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.923710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_maskot_hewan.md",
+      "title": "Ketika Bunga Matahari Menjadi Masalah Pribadi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.924823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_mata_kucing.md",
+      "title": "Misteri Kuning Berkedip di Kebun Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.924823+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_medali.md",
+      "title": "Kegemilangan Heliotropik dan Logam Mengkilap",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.925825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_medusa.md",
+      "title": "Kebun Kuning Penuh Keheningan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.926368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_meme_lucu.md",
+      "title": "Bunga Matahari Pencari Makna",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.926994+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_mengukus_(steaming).md",
+      "title": "Petaka Uap Kuning Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.926994+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_mentega.md",
+      "title": "Balada Biji Mentega Bercahaya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.927996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_mercusuar.md",
+      "title": "Konspirasi Kelopak Kuning di Menara Kesepian",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.927996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_mesin_diesel.md",
+      "title": "Deru Diesel Penyelamat Kelopak Layu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.929155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_mesin_jet.md",
+      "title": "Evolusi Irigasi Kecepatan Tinggi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.929155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_mesin_tik.md",
+      "title": "Kiamat Kecil Akibat Ketukan Tombol Q",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.930158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_mesin_uap.md",
+      "title": "Opera Sabun Mesin Kembang Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.930158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_meteor_jatuh.md",
+      "title": "Bunga Matahari Menyambut Tamu Angkasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.931726+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_metode_modern_pesugihan_instan.md",
+      "title": "Algoritma Kelopak Kuning Menuju Kemakmuran",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.932729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_mikrotransaksi.md",
+      "title": "Kuning Berbayar Di Penghujung Tangkai",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.932729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_minuman_kaleng.md",
+      "title": "Saga Surya dan Soda Sentosa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.933952+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_minyak_goreng.md",
+      "title": "Emas Kuning yang Menggelincirkan Kewarasan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.933952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_mixer_kue.md",
+      "title": "Proyeksi Positivisme Pertanian Parsial",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.934966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_monopoli.md",
+      "title": "Operasi Kelopak Kuning di Sektor Tujuh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.934966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_monumen.md",
+      "title": "Monumen Yang Memutuskan Jadi Lebih Ceria",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.936070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_museum.md",
+      "title": "Insiden Helianthus di Ruang Pamer Utama",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.936070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_neanderthal.md",
+      "title": "Lembah Kuning Keriput",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.937072+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_night_market.md",
+      "title": "Festival Kelopak Nokturnal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.937072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_nitrogen_cair.md",
+      "title": "Revolusi Dingin Para Pencari Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.937072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_nonton_maraton_(binge_watching).md",
+      "title": "Sinar Layar Kuning Memudar",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.938392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_oksigen.md",
+      "title": "Proyek Fotosintesis yang Agak Terlalu Bersemangat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.938392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_oli_mesin.md",
+      "title": "Operasi Penyelamatan Helianthus Otomotif",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.939394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_oven_(utk_makanan).md",
+      "title": "Pesta Kelopak Panggang Kompleks Aster",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.939851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_pabrik.md",
+      "title": "Mekanisme Kelopak Kuning Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.939851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pameran_budaya.md",
+      "title": "Helios Melirik ke Pipa Tetangga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.940853+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_panci_presto.md",
+      "title": "Kiamat Kuning Di Kebun Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.940853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_panel_kontrol.md",
+      "title": "Manual Operasional Flora Berputar",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.940853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_papan_tulis.md",
+      "title": "Misteri Migrasi Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.942254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_paradoks.md",
+      "title": "Petualangan Heliosentris Pak Bronto",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.942254+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_partikel_subatomik.md",
+      "title": "Proyeksi Kelopak Pada Probabilitas Acak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.943256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pasar_malam.md",
+      "title": "Kekacauan Kromatik di Pasar Rembulan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.943707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pasar_ternak.md",
+      "title": "Manual Heliotropik Peternak Bingung",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.943707+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_pasir_hisap.md",
+      "title": "Panduan Lapangan Menuju Kiamat Floral",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.944710+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_patung_manusia_salju.md",
+      "title": "Matahari yang Melirik Dingin",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.944710+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perlombaan Kelopak Emas Termahal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.944710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_payung.md",
+      "title": "Ambisi Setinggi Langit Tanpa Izin Terbang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.946140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pejabat_penting.md",
+      "title": "Kiamat Kecil di Pot Nomor Tujuh",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.946140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_pelapisan_krom.md",
+      "title": "Kebun Raya Logam Mengkilap",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.947399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pelet_makanan_ternak.md",
+      "title": "Fenomena Florikultural Ayamis Sentris",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.948562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_pembajakan_(konteks_pertanian).md",
+      "title": "Operasi Kuning Kecil yang Agak Merepotkan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.948562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pemotong_kuku.md",
+      "title": "Operasi Kuku Kaki Bunga Matahari Nasional",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.949436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_penanda_buku.md",
+      "title": "Petaka Kuning di Antara Halaman",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.949436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_penghapus_karet.md",
+      "title": "Dilema Heliotropik dan Karet Penghilang Makna",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.950649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_penghapus_papan_tulis.md",
+      "title": "Perkara Serbuk Kuning dan Busa Kelabu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.950649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_penimbunan_(hoarding_disorder).md",
+      "title": "Bunga Kuning Pengisi Ruang Hampa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.951652+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_penjilidan.md",
+      "title": "Ketika Kertas Bertemu Kelopak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.951652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_penumbuh_rambut.md",
+      "title": "Heliosentrisme Helai Rambut yang Hilang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.951652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_penyeberangan_jalan.md",
+      "title": "Operasi Zebra Kuning Menyala",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.953048+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_pepaya.md",
+      "title": "Operasi Penyelamatan Buah Bertopi Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.953048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_percetakan.md",
+      "title": "Mencari Pigmen Emas Terakhir",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.954051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pergerakan_saham.md",
+      "title": "Indeks Heliotropik Bursa Efek Absurdistan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.954529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_permainan_bekel.md",
+      "title": "Konspirasi Kuaci dan Kudeta Kelopak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.954529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_permainan_tebak_kata.md",
+      "title": "Musim Panas Penuh Makna atau Mungkin Tidak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.955531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_piala_kemenangan.md",
+      "title": "Kejuaraan Kepala Kuning Merunduk",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.955972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Kepunahan Rona Ungu yang Tidak Perlu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.955972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pipa_pvc.md",
+      "title": "Invasi Fotosintesis Melalui Saluran Abuabu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.956974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_pipa_rokok.md",
+      "title": "Perihal Serbuk Sari dan Asap Berkelok",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.956974+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "bunga_matahari_piramid.md",
+      "title": "Misteri Agronomis Struktur Segitiga Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.957974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_plat_nomer_kendaraan.md",
+      "title": "Peraturan Bunga Selasa Ketiga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.958809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_plot_twist.md",
+      "title": "Tanaman Paling Optimis Sedunia",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.958809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pohon_sakura.md",
+      "title": "Ketika Mekar Bukan Lagi Urusan Alam",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.959810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pojok_terpencil_kota.md",
+      "title": "Regulasi Arah Kelopak Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.959810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_pompa_vakum.md",
+      "title": "Perkembangan Bunga Matahari Melalui Tekanan Rendah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.959810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_popcorn.md",
+      "title": "Bencana Mentega di Lembah Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.961167+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_powerbank.md",
+      "title": "Manifesto Surya Seluler",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.961167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_prasasti.md",
+      "title": "Panduan Piknik Paling Kuno Sedunia",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.962170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_printer_dot_matrix.md",
+      "title": "Ode Untuk Printer Berbunga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.962815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_proposal_bisnis.md",
+      "title": "Bunga Kuning Pemutar Otak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.962815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_pulau_terpencil.md",
+      "title": "Ekspedisi Serbuk Sari ke Negeri Antah Berantah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.963826+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_pusat_oleh-oleh_khas.md",
+      "title": "Manuver Melingkar Menuju Magnet Kulkas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.964839+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_rak_buku.md",
+      "title": "Rak Buku Penentu Arah Kelopak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.964839+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_ramalan_bintang.md",
+      "title": "Biji Bintang Menuju Bencana Lokal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.965852+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_rapat_rutin.md",
+      "title": "Rapat Paripurna Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.965852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_rautan_pensil.md",
+      "title": "Pertarungan Kelopak Matahari di Sudut Absurditas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.966873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Petaka Penyilangan Klorofil",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.967426+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_rice_cooker.md",
+      "title": "Mekar Sempurna Mesin Ajaib",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.967426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_roda_keberuntungan.md",
+      "title": "Algoritma Nasib di Ladang Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.968428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_roller_coaster.md",
+      "title": "Petaka Kuning Berputar Cepat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.968428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_rolling_pin_kayu.md",
+      "title": "Resep Rahasia Penggilas Adonan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.969419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_ruang_guru.md",
+      "title": "Invasi Florikultural di Bilik Pengajar",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.969419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_ruang_istirahat.md",
+      "title": "Flora Fatal di Bilik Kopi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.969419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_rumput.md",
+      "title": "Pertempuran Fatal di Padang Bunga Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.970877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_sabuk_pengaman.md",
+      "title": "Regulasi Flora Berikat Pinggang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.971361+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bunga_matahari_sabun_cuci_tangan.md",
+      "title": "Kudeta Higienis Para Petal Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.971361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_salon_kecantikan.md",
+      "title": "Petaka Kuning Di Salon Bersinar",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.972363+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_santan_kelapa.md",
+      "title": "Operasi Laktonik Helianthus",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.972363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_saos_tomat.md",
+      "title": "Regulasi Saus Merah Untuk Bunga Kuning Cerah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.973303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_scrabble.md",
+      "title": "Kompetisi Kata Berbiji Emas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.973303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_script_otomatis.md",
+      "title": "Operasi Kuning Orbital yang Agak Gatal",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.974306+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_seafood.md",
+      "title": "Petualangan Aromatik Sang Bunga Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.974306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Terusan Menuju Kekuningan Absolut",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.974306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_sebatang_bambu.md",
+      "title": "Saga Kelopak Layu dan Seruling Bambu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.975721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_semir_sepatu.md",
+      "title": "Konspirasi Kelopak Mengkilap",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.975721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_semprotan_serangga.md",
+      "title": "Mekar Tak Terduga Menjelang Senja",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.976724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Perkara Arah Hadap Flora Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.977823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_serat_optik.md",
+      "title": "Fenomena Fotosintesis Filamen Futuristik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.977823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_serbet_meja.md",
+      "title": "Petualangan Polen di Linen Persegi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.978957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_serbuk_gergaji.md",
+      "title": "Simfoni Serbuk Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.978957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_seruling.md",
+      "title": "Konserto Klorofil Memusingkan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.980228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_servis_online_berbayar.md",
+      "title": "Drama Kelopak Digital di Gang Melati",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.980228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_shower_gel.md",
+      "title": "Aroma Aneh Sang Surya Pagi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.981454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mekar Menuju Entah Kemana",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.981454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_sinar_matahari.md",
+      "title": "Konspirasi Fotosintesis Kompleks Griya Mentari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.982697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_singgasana.md",
+      "title": "Mahkota Kuning di Atas Segalanya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.982697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_sisa_makanan.md",
+      "title": "Kuning Kusam Pinggir Jalan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.983711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_sistem_operasi_komputer.md",
+      "title": "Perangkat Lunak Pencerah Jiwa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.984740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_sistem_penanggalan.md",
+      "title": "Revolusi Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.985261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_skuter.md",
+      "title": "Hati Hati Tanjakan Terakhir Menuju Kesadaran Biji",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.985261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_slow_cooking.md",
+      "title": "Paradoks Pemasak Lambat Bunga Layu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.986264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_sol_sepatu.md",
+      "title": "Insiden Telapak Kaki Fotosintetik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.986264+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_sop_ayam.md",
+      "title": "Konspirasi Kembang Surya dan Kuah Kaldu Unggas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.987313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_sop_buntut.md",
+      "title": "Tragedi Fotosintesis dan Semangkuk Kehangatan Ekor Sapi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.987313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_spons_cuci_piring.md",
+      "title": "Mekanisme Penyerapan Matahari Pak Broto",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.987313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tanaman Tenaga Tupai Tak Terduga",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:20.988744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Konspirasi Kuning di Kubikel Empat",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.989445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_stempel.md",
+      "title": "Petaka Cap Jempol di Kebun Raya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.989445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_stiker_anak-anak.md",
+      "title": "Simetri Kelopak dan Stiker Kosmik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.990447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_stiker_di_medsos.md",
+      "title": "Perburuan Piksel Klorofil",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.990447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_suara_pengumuman.md",
+      "title": "Dekrit Langit Untuk Para Kuncup Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.990447+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_sumur_tua.md",
+      "title": "Perangko Sumur dan Biji Ajaib",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.991847+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_surat_jalan_logistik.md",
+      "title": "Petunjuk Pengiriman Kelopak Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.991847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_t-rex.md",
+      "title": "Masalah Kuning Raksasa Di Kebun Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.992850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_taksi.md",
+      "title": "Petualangan Klorofil di Jam Sibuk",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.992850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_tali_jemuran.md",
+      "title": "Insiden Heliotropik di Gang Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.993970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tali_rafia.md",
+      "title": "Ikatan Absurd Sang Mentari Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.993970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tali_untuk_loncat_tali.md",
+      "title": "Putaran Emas Sang Juara Tanpa Kaki",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.993970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_taman_bermain.md",
+      "title": "Kegemparan Heliotropik di Perosotan Pelangi",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.995381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_taman_kota.md",
+      "title": "Petaka Kuning di Tengah Rerimbunan Beton",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.995381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_taman_safari.md",
+      "title": "Kebun Raya Yang Agak Liar",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.996383+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_tanda_tanya.md",
+      "title": "Misteri Kelopak Kuning yang Bertanya-tanya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.996383+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_tanduk_rusa.md",
+      "title": "Proyek Botani Paling Bertanduk",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.996383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tanggal_merah_di_kalender.md",
+      "title": "Petaka Kuning di Hari Senggang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.997729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_taplak_meja.md",
+      "title": "Pola Ganjil di Atas Permukaan Datar",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.997729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_teknik_sampling.md",
+      "title": "Balada Bunga Matahari Bermasalah",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.998731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_teko_minuman.md",
+      "title": "Revolusi Teko di Kebun Raya Absurditas",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.999507+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_telepon_umum_jadul.md",
+      "title": "Frekuensi Fatal Bunga Kuning Itu",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:20.999507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_teleskop.md",
+      "title": "Observatorium Kelopak Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.000509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_telur_(hasil_unggas_piaraan).md",
+      "title": "Matahari Terbit Dari Kandang Ayam",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.000509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tenaga_surya.md",
+      "title": "Pertarungan Senyap di Kota Sinar Harapan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.001431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tepung_tapioka.md",
+      "title": "Rahasia Kenyal Tepung Kembang Sore",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.001431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tepung_terigu.md",
+      "title": "Bunga Matahari Menggiling Logika",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.001431+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_termometer.md",
+      "title": "Revolusi Termal di Taman Belakang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.002877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_terumbu_karang.md",
+      "title": "Proyek Kuning Kebiruan Pak Beno",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.002877+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bunga_matahari_tikar_anyaman.md",
+      "title": "Kegemparan di Lembah Kuning Terik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.003879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tiket_konser.md",
+      "title": "Pergulatan Pelik di Bawah Tatapan Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.003879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_timbangan_badan.md",
+      "title": "Flora Mengukur Jiwa Manusia",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.004878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tirai_jendela.md",
+      "title": "Tirai Itu Tahu Sesuatu Tentang Bunga Matahari",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.005416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_topi_fedora.md",
+      "title": "Konspirasi Kelopak dan Konsultan Kebingungan",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.005416+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "bunga_matahari_tornado.md",
+      "title": "Pusaran Kelopak Kuning Raksasa",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.006418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_tutup_botol.md",
+      "title": "Pergolakan Penutup Plastik Di Bawah Langit Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.006418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_uang_mainan.md",
+      "title": "Bunga Matahari Monopoli Mengguncang Dunia",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.006418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_ubin_lantai.md",
+      "title": "Petaka Kuning Di Lantai Keramik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.007832+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_ukuran_spasi.md",
+      "title": "Petunjuk Tipografi Dari Padang Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.007832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_ulat_bulu.md",
+      "title": "Operasi Standar Pemakanan Kembang Kuning",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.008836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_video_VHS.md",
+      "title": "Helianthus dan Histeria Magnetik",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.008836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_visual_novel.md",
+      "title": "Ketika Kelopak Mengkritik Plot",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.010087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_voucher_belanja.md",
+      "title": "Flora Finansial dan Fiasco Diskon",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.010087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_wahana_rumah_hantu.md",
+      "title": "Senyum Ceria Berujung Derita",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.011090+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_wajan_penggorengan.md",
+      "title": "Operasi Helio-Wok Agung Barnaby",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.011614+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari_waterpark.md",
+      "title": "Pertarungan Kelopak di Kolam Ombak",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.011614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari_writer_s_block.md",
+      "title": "Tanaman Penghakim di Jendela Bambang",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.012839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari_zat_besi.md",
+      "title": "Anomali Ferrous pada Tanaman Penghadap Surya",
+      "path": "gemini/benda/098 Bunga Matahari/bunga_matahari_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.012839+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 390,
+  "readingTimeMinutes": 2000,
+  "totalFileCount": 390,
+  "totalReadingTimeMinutes": 2000,
+  "lastUpdated": "2025-05-09T03:32:54.986234+00:00"
+}

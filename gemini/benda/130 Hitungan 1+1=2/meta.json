@@ -1,0 +1,2994 @@
+{
+  "name": "130 Hitungan 1+1=2",
+  "path": "gemini/benda/130 Hitungan 1+1=2",
+  "files": [
+    {
+      "name": "hitungan_1+1=2_CSS_di_html.md",
+      "title": "Angka Keramat Dan Kekacauan Kode",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.345484+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_DLC_(Downloadable_Content).md",
+      "title": "Angka Berbayar Logika Terunduh",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.345484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_Highlighter_warna-warni.md",
+      "title": "Teorema Pena Stabilo",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.346984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_Mesin_Babbage.md",
+      "title": "Perdebatan Sengit Mesin Hitung Tua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.346984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_TV_hitam_putih.md",
+      "title": "Angka Ganjil di Layar Monokrom",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.346984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_abakus_sempoa.md",
+      "title": "Misteri Manik Manik Bergeser",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.348422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_abominable_snowman.md",
+      "title": "Makhluk Salju dan Masalah Pembukuan Ganda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.348422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_acara_17_agustusan.md",
+      "title": "Lomba Paling Mendasar Sedunia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.348422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_acara_sains_populer_di_tv.md",
+      "title": "Angka Paling Mengejutkan Sejak Roti Tawar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.349425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_acara_tv_jadul.md",
+      "title": "Kebenaran Fundamental dan Drama Umbi-Umbian",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.349425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_agenda_kerja.md",
+      "title": "Proyeksi Angka Pokok dan Derivasi Absolutnya",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.350555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_air_kelapa.md",
+      "title": "Logika Cair Pulau Kelapa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.350555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_air_putih.md",
+      "title": "Postulat Cair Tak Terbantahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.351556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_alat_dapur.md",
+      "title": "Operasi Matematika Peralatan Masak",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.351556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_alat_kantor.md",
+      "title": "Misteri Aritmetika Penjepit Kertas yang Hilang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.352799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_alat_medis.md",
+      "title": "Angka Ganjil di St Asin",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.352799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_alat_olahraga.md",
+      "title": "Perjuangan Fundamental Barnaby Button",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.352799+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_alat_pel.md",
+      "title": "Kebenaran Basah di Lantai Tiga",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.354169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_alat_pembuka_botol.md",
+      "title": "Kegagalan Kalkulasi Penyumbat Gabus",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.354169+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_alat_peraga.md",
+      "title": "Manifestasi Numerik Apel Kuantum",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.354169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_alat_rumah_tangga.md",
+      "title": "Kepastian Ganda Dalam Perangkat Dapur",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.355169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_amuba.md",
+      "title": "Kalkulasi Satu Sel yang Rumit",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.355169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_anak_magang.md",
+      "title": "Entitas Tunggal Ditambah Entitas Tunggal Sama Dengan Entitas Ganda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.356520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_angin_sepoi-sepoi.md",
+      "title": "Persamaan Angin Dan Kepastian Yang Goyah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.356520+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_angka_keberuntungan.md",
+      "title": "Konspirasi Angka Ganjil di Warung Kopi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.356520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_angka_sial.md",
+      "title": "Angka Yang Sebaiknya Tidak Dijumlahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.357753+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_api_unggun.md",
+      "title": "Ketika Logika Terbakar Hangus",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.357753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_aromaterapi.md",
+      "title": "Esensi Dua Yang Menenangkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.358753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_asap_tebal.md",
+      "title": "Kebenaran Yang Sedikit Berkabut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.358753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_asinan_acar.md",
+      "title": "Ketidakpastian Matematis Sebuah Toples Mentimun",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.359837+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_aspirin.md",
+      "title": "Prosedur Standar Penambahan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.360627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_babi_hutan.md",
+      "title": "Persamaan Fauna Fundamental",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.360627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bahasa_buatan.md",
+      "title": "Angka yang Tak Mau Bersatu dan Bahasa yang Tak Tahu Malu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.361638+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hitungan_1+1=2_bahasa_hewan.md",
+      "title": "Manual Aritmatika Fauna Perkotaan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.361638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bahasa_non-verbal.md",
+      "title": "Simposium Sunyi Angka Kembar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.362653+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_baju_selam.md",
+      "title": "Dua Ikan Satu Pakaian Selam",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.362653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_baking_soda.md",
+      "title": "Angka Ganjil di Toko Roti Periwinkle",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.363704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_balapan_karung.md",
+      "title": "Karung Kosong Mengguncang Matematika Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.363704+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_balon_udara_mainan.md",
+      "title": "Manifesto Merah Melayang Melawan Matematika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.364734+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_bambu.md",
+      "title": "Masalah Fundamental Penghitungan Batang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.365251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_banana_split.md",
+      "title": "Perhitungan Presisi Pencuci Mulut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.365938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bandara.md",
+      "title": "Matematika Terminal Tiga Mogok",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.365938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_bangku_sekolah.md",
+      "title": "Angka Keramat Penentu Nasib Birokrasi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.366940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bantal_leher.md",
+      "title": "Aritmatika Bantal Mengambang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.366940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_barang_KW_imitasi.md",
+      "title": "Aritmetika Kaus Kaki Ganjil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.366940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_baterai.md",
+      "title": "Arus Pendek Aritmetika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.368282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_batu_karang.md",
+      "title": "Rumusan Rumit Batu di Pantai Bingung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.368282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_batu_sungai.md",
+      "title": "Dekrit Kerikil Tepian Basah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.369284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bayam.md",
+      "title": "Angka Dua dan Dilema Daun Hijau",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.369911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_belajar_sistem_flashcard.md",
+      "title": "Kepastian Fundamental yang Sedikit Goyah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.369911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_bengkel_servis_perbaikan.md",
+      "title": "Insiden Aritmatika Bengkel Pojok",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.370913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_benih.md",
+      "title": "Kebenaran Biji Gandum Ganda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.370913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_berburu.md",
+      "title": "Ekspedisi Penjumlahan Satwa Liar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.370913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_beton.md",
+      "title": "Logika Cair Semen Campur Kopi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.372286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_bilangan_tak_berhingga.md",
+      "title": "Argumen Kaus Kaki dan Angka yang Meragukan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.372286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bintang_laut.md",
+      "title": "Kepastian Jumlah Tungkai di Pesisir Kebingungan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.373288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bis_kota.md",
+      "title": "Logika Aritmatika Transportasi Perkotaan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.373639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_blender_dapur.md",
+      "title": "Argumen Dua Buah Alpukat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.373639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bola_kristal.md",
+      "title": "Algoritma Apel dan Orb Ajaib",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.374664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_bonsai.md",
+      "title": "Konspirasi Dua Cabang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.374664+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_bor_tanah.md",
+      "title": "Departemen Lubang Kebenaran Aritmetika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.375665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_botol_susu_bayi.md",
+      "title": "Teorema Termodinamika Wadah Susu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.375665+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_branding_produk.md",
+      "title": "Angka Saja Tidak Cukup",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.376666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_brownies_coklat.md",
+      "title": "Kepastian Aritmetika Dan Kekacauan Cokelat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.376666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_buah_apukat.md",
+      "title": "Kepastian Alpukat Menentukan Segalanya",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.376666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_bubur_(konteks__makanan).md",
+      "title": "Postulat Sarapan Fundamental",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.377963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_buket_bunga.md",
+      "title": "Masalah Fundamental Floristik",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.377963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_buku_mewarnai.md",
+      "title": "Konspirasi Krayon di TK Absolut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.378980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kebenaran Fundamental Yang Agak Licin",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.378980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_buku_tahunan.md",
+      "title": "Anomali Aritmetika Buku Kenangan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.378980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_buku_teka-teki_silang.md",
+      "title": "Kepastian Aritmatika dan Teka-teki Regulasi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.380411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_buku_tulis.md",
+      "title": "Kebenaran Fundamental Dipertanyakan Lagi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.380411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_bumper_cars.md",
+      "title": "Tabrakan Dua Angka di Arena Logika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.381942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_bunga_matahari.md",
+      "title": "Angka Keramat dan Kelopak Pembangkang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.381942+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_bungkus_dari_daun_pisang.md",
+      "title": "Aritmatika Aroma Pagi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.382943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_burung_dodo.md",
+      "title": "Konsekuensi Aritmatika Unggas Mauritius",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.382943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_cacing_tanah.md",
+      "title": "Problematika Dasar Perhitungan Hewan Melata",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.383793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_cahaya_bulan.md",
+      "title": "Logika Lembayung dan Apel yang Goyah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.383793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_capybara.md",
+      "title": "Kebenaran Dasar dan Hewan Pengerat Raksasa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.384795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_cara_baru_pengawetan_makanan.md",
+      "title": "Angka Pasti Mentimun Abadi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.384795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_cat_air.md",
+      "title": "Prosedur Penjumlahan Pigmen Primer",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.384795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_caviar.md",
+      "title": "Konspirasi Telur Ikan dan Angka Dua yang Meresahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.386117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_cawan_mangkok.md",
+      "title": "Nasib Dunia Tergantung Sepasang Mangkuk",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.386117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_celengan.md",
+      "title": "Celengan Yang Membenci Penjumlahan Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.387121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_cengkeh.md",
+      "title": "Rempah Ajaib Yang Mengacaukan Aritmatika Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.387121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_cerita_versi_revisionis.md",
+      "title": "Perang Sendok Teh Demi Angka Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.388138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_challenge_yg_viral.md",
+      "title": "Krisis Kalkulus Pinggir Jalan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.388138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_cheat_game.md",
+      "title": "Logika Kalkulator Kosong Melompong",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.389142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_cryptozoology.md",
+      "title": "Audit Fauna Aritmatis Rawa Lumpur-Lengket",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.389142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_cumi-cumi.md",
+      "title": "Krisis Kalkulus Cephalopoda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.390232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_dadu.md",
+      "title": "Logika Ganjil Bilangan Pokok",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.390232+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_daerah_kutub.md",
+      "title": "Konfirmasi Aksiomatik di Tengah Badai Salju",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.391237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Angka dan Aditif yang Meresahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.391844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_dasar_palung_mariana.md",
+      "title": "Proyek Validasi Numerik Zona Hadal",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.391844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_daun_kering.md",
+      "title": "Kegelisahan Aritmatika Sehelai Serasah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.391844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_debu.md",
+      "title": "Kekacauan Kalkulus Kampung Tengah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.393241+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_deja_vu.md",
+      "title": "Fenomena Penjumlahan Berulang yang Aneh",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.393241+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_dendeng.md",
+      "title": "Ketika Angka Tak Lagi Bulat Seperti Bakso",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.394252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_di_atas_meja_makan.md",
+      "title": "Konflik Numerik di Atas Taplak Meja",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.394252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_diet_keto.md",
+      "title": "Angka Ganjil di Piring Datar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.395320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_dispenser.md",
+      "title": "Angka Angka Pemberontak Air Galon",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.395802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_dodecahedron.md",
+      "title": "Aritmatika Yang Agak Goyah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.395802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_dramatic_entrance.md",
+      "title": "Formulir Pembuktian Banalitas Aritmatika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.396805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_dramatic_exit.md",
+      "title": "Aritmatika Apel Terakhir",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.396805+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_durian.md",
+      "title": "Buah Berduri Pembawa Keajaiban Matematis",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.396805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kebenaran Mengenai Biskuit Kedua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.398177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_efek_placebo.md",
+      "title": "Angka yang Menenangkan Jiwa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.398177+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_ekspresi_wajah.md",
+      "title": "Angka dan Air Muka",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.398177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_emas_sepuhan.md",
+      "title": "Kebenaran Adalah Konsep Fleksibel",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.399506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_emoji_dan_atau_emoticon.md",
+      "title": "Angka Tak Bahagia dan Wajah Piksel yang Meragukan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.399506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_ending_alternatif.md",
+      "title": "Kebenaran Aritmetika dan Kucing yang Hilang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.400508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_es_campur.md",
+      "title": "Algoritma Kekacauan dalam Semangkuk Manis Dingin",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.400940+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_flash_disk.md",
+      "title": "Bencana Aritmatika Stik Memori",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.400940+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_font_pairing.md",
+      "title": "Kebenaran Angka dan Tipografi yang Meresahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.401988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_food_court.md",
+      "title": "Angka Keramat Pusat Jajanan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.401988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_foto_orang_penting_di_dinding.md",
+      "title": "Persamaan Pasti yang Meresahkan Birokrasi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.401988+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_gado-gado.md",
+      "title": "Kuantifikasi Kekacauan Kacang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.403182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_game_RPG.md",
+      "title": "Operasi Penjumlahan Tingkat Kesulitan Neraka",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.403182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_game_bajakan.md",
+      "title": "Angka Keramat Dan Perangkat Lunak Curian",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.404184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_game_open_world.md",
+      "title": "Realitas Dua Kurang Sedikit",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.404184+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_gaya_dramatis.md",
+      "title": "Konspirasi Angka Kembar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.405321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_gayung_air.md",
+      "title": "Mandat Gayung Demi Angka Pokok",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.406337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_genangan.md",
+      "title": "Teorema Kebasahan di Persimpangan Bingung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.407348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_gergaji.md",
+      "title": "Kepastian Numerik dan Alat Pemotong Kayu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.408352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_grafika_komputer.md",
+      "title": "Persamaan Paling Rumit Sejagat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.408352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_gramafon.md",
+      "title": "Orkestra Benda Berputar dan Angka Keras Kepala",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.409352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_green_energy.md",
+      "title": "Angka Yang Menyalakan Ketel Teh",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.409352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_gula_pasir.md",
+      "title": "Logika Manis di Lower Crumpling",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.410525+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_gulai_kambing.md",
+      "title": "Aritmetika Domba Khas Nusantara",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.410525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_hadiah_promo.md",
+      "title": "Aritmatika Hadiah Tak Terduga",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.411527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_halloween.md",
+      "title": "Variabel Warga dan Konstanta Labu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.411527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_handuk_mandi.md",
+      "title": "Angka dan Serat Kapas",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.411527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_happily_ever_after.md",
+      "title": "Angka Sempurna Untuk Kisah yang Kurang Lebih Bahagia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.412878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_hiasan_dinding.md",
+      "title": "Kebenaran Terpaku di Dinding Retak",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.412878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_hidroponik.md",
+      "title": "Teorema Tomat Terapung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.413880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_higienitas.md",
+      "title": "Operasi Pembersihan Angka Ganda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.414251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_hompimpa.md",
+      "title": "Kepastian Aritmetika Ditentukan Gunting Batu Kertas",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.414753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_idle_game.md",
+      "title": "Angka Tak Pernah Bohong Kecuali Saat Lembur",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.414753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_igloo.md",
+      "title": "Proyeksi Salju Pada Neraca Saldo",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.415755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_ikan_bandeng.md",
+      "title": "Operasi Bandeng Dua Bilangan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.415755+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_ikan_kepala.md",
+      "title": "Operasi Matematika Ikan Kepala",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.416889+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_ikan_sidat.md",
+      "title": "Angka Angka dan Hewan Melata Licin",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.416889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_ilalang_(alang-alang).md",
+      "title": "Rumput Yang Mengganggu Angka",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.417892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_info_genetik_DNA.md",
+      "title": "Kode Kehidupan Yang Gagal Ujian Aritmatika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.418296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_interpretive_dance.md",
+      "title": "Elegi Angka dan Gerak Pinggul yang Meragukan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.418296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Departemen Penyimpanan Fakta Fundamental",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.419298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_irigasi.md",
+      "title": "Saluran Air dan Angka-Angka Pembangkang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.419298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_jadwal_mendadak.md",
+      "title": "Insiden Matematika Pagi Hari",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.420297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jagung.md",
+      "title": "Polemik Agraris Bilangan Tunggal",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.420297+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_jahe.md",
+      "title": "Akar Masalah Aritmatika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.421298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jajanan_pasar.md",
+      "title": "Logika Lapis Legit",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.421298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jaket.md",
+      "title": "Logika Lapisan Luar Pak Brilian",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.421298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jaket_hujan.md",
+      "title": "Catatan Kaki Tentang Kebasahan Fundamental",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.422586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jam_pasir.md",
+      "title": "Krisis Aritmatika Butiran Waktu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.422586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jam_saku.md",
+      "title": "Kepastian Kronometris yang Agak Goyah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.423588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jamur.md",
+      "title": "Ketika Angka Memutuskan Berlibur",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.423588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jamur_truffle.md",
+      "title": "Fondasi Aritmatika Beraroma Umbi Langka",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.424632+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_jaring_laba-laba.md",
+      "title": "Perhitungan Rumi dan Benang Kosmik Pak Bejo",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.424632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jaring_nelayan.md",
+      "title": "Operasi Bilangan Bulat di Perairan Dangkal",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.425634+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_jebakan_perangkap.md",
+      "title": "Perangkap Paling Mendasar di Alam Semesta",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.425634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jembatan_gantung.md",
+      "title": "Balada Goyang Dua Kerikil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.425634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jepit_rambut.md",
+      "title": "Jam Presisi Menolak Berhitung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.427075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_jepitan_baju.md",
+      "title": "Angka Dua dan Dilema Penjepit Jemuran Ungu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.427075+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_jump_scare.md",
+      "title": "Perihal Apel dan Kepastian yang Melompat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.427897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kaca_pembesar.md",
+      "title": "Operasi Kaca Pembesar Angka Ganjil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.427897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kafein.md",
+      "title": "Angka Angka Gelisah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.428900+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kain_lap.md",
+      "title": "Fondasi Numerik Peradaban dan Serat Kapas Penyerap",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.428900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kain_sutra.md",
+      "title": "Kebenaran Sutra Dua Angka",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.430019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kaktus.md",
+      "title": "Angka dan Duri di Alam Semesta Pribadi Barnaby",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.430019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kalender_meja.md",
+      "title": "Kepastian Angka dan Huru Hara Tanggal Merah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.431079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kalkun.md",
+      "title": "Teorema Unggas Kabupaten Ganjil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.431079+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kamera_film.md",
+      "title": "Operasi Pembuktian Satu Tambah Satu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.431079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kamera_pinhole.md",
+      "title": "Bukti Visual Kebenaran Tunggal Ganda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.432440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kamera_polaroid.md",
+      "title": "Angka Ganjil di Foto Kilat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.432440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kaos_sablon.md",
+      "title": "Kaos Kebenaran Absolut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.432440+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kapak_batu.md",
+      "title": "Perdebatan Prasejarah tentang Aritmetika Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.433778+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kapsul_obat.md",
+      "title": "Logika Kapsul Penghitung Jari",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.433778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kapur.md",
+      "title": "Matematika Kapur Yang Mengguncang Dunia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.434780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kapur_barus_(camphor).md",
+      "title": "Perkara Dua dan Aroma Anti Ngengat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.434780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_karaoke.md",
+      "title": "Duet Maut Mikrofon dan Kalkulus Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.434780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_karat_logam.md",
+      "title": "Bukti Korosi Kebenaran Aritmetika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.436112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_karet_gelang.md",
+      "title": "Karet Merah Pembawa Bencana",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.436112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kari_ayam.md",
+      "title": "Logika Bumbu Kuning Mematikan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.436112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kartu_kredit.md",
+      "title": "Kalkulasi Ganjil Kartu Plastik Tuan Button",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.437752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kartu_remi.md",
+      "title": "Kepastian Aritmatika Klub Kartu As",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.437752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_karung_goni.md",
+      "title": "Elegi Karung Untuk Kepastian Yang Hilang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.438729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kastil_kuno.md",
+      "title": "Kastil Satu Tambah Satu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.438729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kata-kata_motivasi.md",
+      "title": "Angka Angka Penuh Semangat Yang Agak Mencurigakan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.438729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kayu_bakar.md",
+      "title": "Teorema Tumpukan Cemara Profesor Quibble",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.440227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_keamanan_siber.md",
+      "title": "Angka Ganjil Di Koridor Logika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.440227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kebun_buah.md",
+      "title": "Angka yang Jatuh dari Pohon",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.441229+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kecap_manis.md",
+      "title": "Kemanisan yang Menentang Aritmetika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.441229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kecepatan_download.md",
+      "title": "Dilema Digital dan Dalil Dasar Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.441229+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kedelai.md",
+      "title": "Manifesto Kacang dan Kekacauan Aritmatika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.442602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kelinci.md",
+      "title": "Kegemparan Aritmetika Hewani Lokal",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.442602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kembang_api.md",
+      "title": "Ledakan Logis yang Paling Ditunggu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.443446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kemenyan.md",
+      "title": "Aroma Angka Absolut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.443446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kenaikan_pangkat.md",
+      "title": "Angka Dua yang Mengubah Segalanya",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.444448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kepunahan_dinosaurus.md",
+      "title": "Angka Keramat Pemusnah Kadal Purba",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.444817+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_keramba_ikan.md",
+      "title": "Perhitungan Kolam Kosong",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.445585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_keramik_antik.md",
+      "title": "Dilema Guci Kembar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.445585+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_keran_air.md",
+      "title": "Manifesto Tetesan Air Terakhir",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.446605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kerang_mutiara.md",
+      "title": "Misteri Aritmetika Moluska",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.446605+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kertas_kado.md",
+      "title": "Gulungan Kebenaran Geometris",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.446605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kertas_karbon.md",
+      "title": "Fakta Fundamental yang Sedikit Tergelincir",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.447953+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_keyboard_komputer.md",
+      "title": "Hari Ketika Angka Dua Malu-Malu Kucing",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.447953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kincir_angin.md",
+      "title": "Dilema Digit Ganda di Desa Angin Anginan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.448956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kloning_makhluk.md",
+      "title": "Satu Tambah Satu Sama Dengan Sakit Kepala",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.449346+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_klub_debat.md",
+      "title": "Pertarungan Sengit Merebut Angka Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.449346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kolam_renang.md",
+      "title": "Insiden Kalkulus Klorin",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.450347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kolong_tempat_tidur.md",
+      "title": "Misteri Frekuensi Angka Kembar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.450347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_komik_jepang_(manga).md",
+      "title": "Operasi Bilangan Bulat Mangaka Gundah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.450347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kompor.md",
+      "title": "Argumen Aritmetika Api Asap",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.451686+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_koper.md",
+      "title": "Operasi Bilangan Pokok Dan Koper Cokelat Pudar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.451686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kota_obat.md",
+      "title": "Pil Kebenaran Aritmetika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.453044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kota_pintar_(smart_city).md",
+      "title": "Metronomia Menggugat Matematika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.453044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kotak_kardus.md",
+      "title": "Kepastian Fundamental Dalam Kemasan Fana",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.453044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_kotak_pensil.md",
+      "title": "Aritmatika Tempat Alat Tulis",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.454044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kristal_salju.md",
+      "title": "Konsekuensi Logis Partikel Es",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.454044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kuburan_kapal.md",
+      "title": "Logika Berkarat di Ujung Dunia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.455347+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kubus_rubik.md",
+      "title": "Teori Konspirasi Bilangan Pokok",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.455347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kuda_nil.md",
+      "title": "Problem Basah Departemen Kering",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.456349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kue_mochi.md",
+      "title": "Misteri Kenyal Angka Kembar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.456349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kunci_inggris.md",
+      "title": "Perkara Angka dan Alat Inggris Itu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.456349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kupon_diskon.md",
+      "title": "Operasi Bilangan Bulat dan Voucher Belanja",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.457764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_kupu-kupu.md",
+      "title": "Teorema Sayap Mengepak",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.457764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_kursi_goyang.md",
+      "title": "Proyek Verifikasi Penjumlahan Paling Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.458697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_label_harga.md",
+      "title": "Konstanta Kosmik di Kasir Empat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.458697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_labirin.md",
+      "title": "Aritmatika Absurditas Lorong Tak Berujung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.459699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_lada_hitam.md",
+      "title": "Aritmatika Merica Absolut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.460074+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_lagu_anak-anak.md",
+      "title": "Krisis Eksak Dua Apel",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.460829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_lagu_jadul.md",
+      "title": "Audit Nada Sumbang Aritmatika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.460829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_lagu_pengantar_tidur.md",
+      "title": "Balada Angka Dua Yang Gugup",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.461831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_lampion.md",
+      "title": "Konsekuensi Fatal Sepasang Lentera",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.461831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_lampu_sorot.md",
+      "title": "Logika Terang Benderang yang Kacau",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.462799+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hitungan_1+1=2_lampu_tidur.md",
+      "title": "Kepastian Remang Malam Barnabas",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.462799+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_latihan_kebugaran.md",
+      "title": "Kalkulus Kardio dan Dalil Dua Dumbel",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.463801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_layang-layang.md",
+      "title": "Teorema Benang Kusut di Pantai Angin Ribut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.463801+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_layout_dark_mode.md",
+      "title": "Angka Pasti Dan Layar Gelap",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.464715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_lemari_laci.md",
+      "title": "Manifesto Aritmatika Mebel Antik",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.464715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_lilin_ulang_tahun.md",
+      "title": "Insiden Lilin Ganjil di Sektor Empat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.464715+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hitungan_1+1=2_loket.md",
+      "title": "Perkara Angka dan Antrean Pagi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.465835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_lumpur.md",
+      "title": "Catatan Kaki Mengenai Kekacauan Aritmatika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.465835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mahkota.md",
+      "title": "Mahkota Paling Presisi Sealam Semesta",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.467089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mahluk_mitologi.md",
+      "title": "Departemen Penertiban Entitas Tak Terhitung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.467593+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_main_hujan.md",
+      "title": "Logika Deras Membasahi Kepala",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.467593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_majalah_fesyen.md",
+      "title": "Angka Anggun Angsa Angkuh",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.468787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_makanan_beku.md",
+      "title": "Algoritma Ayam Beku yang Meresahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.468787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_makanan_impor.md",
+      "title": "Insiden Kalkulus Keju",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.469790+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_makanan_manis.md",
+      "title": "Gula Menggugat Angka Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.469790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_makanan_mentah.md",
+      "title": "Angka Ganjil dan Sayuran yang Terlalu Jujur",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.469790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_map_folder.md",
+      "title": "Kebenaran Fundamental yang Butuh Tempat Penyimpanan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.471114+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_marmer.md",
+      "title": "Logika Granit dan Kekacauan Formulir",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.471114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_masker_wajah.md",
+      "title": "Kepastian Aritmatika dan Krisis Kain Kasa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.472116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_maskot_hewan.md",
+      "title": "Kebenaran Fundamental Seekor Kapibara",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.472116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mata_kucing.md",
+      "title": "Kepastian Aritmetika dan Optik Felin",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.472116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_medali.md",
+      "title": "Operasi Penjumlahan Paling Bergengsi Sedunia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.473517+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "hitungan_1+1=2_medusa.md",
+      "title": "Kebenaran Fundamental dan Masalah Rambut Permanen",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.473517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_meja_bundar_ksatria.md",
+      "title": "Perkara Aritmatika Meja Bundar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.473517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_menanam_padi.md",
+      "title": "Akurasi Mutlak Benih Tunggal",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.474934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mengukus_(steaming).md",
+      "title": "Uap dan Angka Ganjil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.474934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mercusuar.md",
+      "title": "Cahaya Penjumlahan Paling Membingungkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.475939+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_meriam.md",
+      "title": "Operasi Penjumlahan Meriam Balistik",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.476655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mesin_diesel.md",
+      "title": "Mesin Hitung Bertenaga Solar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.476655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mesin_jet.md",
+      "title": "Proyeksi Pasti Partikel Primer",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.477657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mesin_tik.md",
+      "title": "Angka Keramat dan Mesin Ketik Pemberontak",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.477657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mesin_uap.md",
+      "title": "Duet Logika dan Deru Piston",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.478503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_meteor_jatuh.md",
+      "title": "Ketika Satu Ditambah Satu Jadi Masalah Besar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.478503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_metode_modern_pesugihan_instan.md",
+      "title": "Angka Sakti Pengganda Harta",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.478503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_mikrotransaksi.md",
+      "title": "Aritmatika Berbasis Langganan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.479943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_minuman_kaleng.md",
+      "title": "Mesin Penjaja Kebenaran Aritmetika Sederhana",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.480521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_minyak_goreng.md",
+      "title": "Konspirasi Angka Ganda di Rak Dapur",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.480521+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hitungan_1+1=2_mixer_kue.md",
+      "title": "Angka Pasti dan Adonan Berbahaya",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.481524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_monopoli.md",
+      "title": "Kerajaan Kardus dan Kalkulus Sinting",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.481524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_monumen.md",
+      "title": "Monumen Paling Masuk Akal Sedunia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.482602+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_museum.md",
+      "title": "Manifesto Matematika Minor",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.482602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Angka Keramat dan Reptil Hipotetis",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.483604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_nama_produk.md",
+      "title": "Kepastian Mutlak Sebuah Pemanggang Roti",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.483604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_neanderthal.md",
+      "title": "Gua Angka dan Kesalahpahaman Prasejarah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.483604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_nitrogen_cair.md",
+      "title": "Satu Ditambah Satu Sama Dengan Bingung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.484947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_nonton_maraton_(binge_watching).md",
+      "title": "Konsekuensi Fatal Maraton Matematika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.484947+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_oksigen.md",
+      "title": "Perihal Kebutuhan Udara dan Kekakuan Angka Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.485950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_oli_mesin.md",
+      "title": "Audit Angka dan Oli Sintetis",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.486330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_oven_(utk_makanan).md",
+      "title": "Roti Nombor Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.486330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pabrik.md",
+      "title": "Dua Adalah Angka Keramat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.487332+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_pameran_budaya.md",
+      "title": "Manifestasi Numerik di Pesta Rakyat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.487332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_panci_presto.md",
+      "title": "Angka Pasti Dan Uap Misterius",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.488333+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_pandangan_alternatif.md",
+      "title": "Angka-Angka yang Bertengkar Hebat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.489630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_papan_tulis.md",
+      "title": "Teorema Terakhir Teh Tawar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.489630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_partikel_subatomik.md",
+      "title": "Krisis Eksistensial Sebuah Angka Genap",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.490830+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "hitungan_1+1=2_pasar_malam.md",
+      "title": "Logika Di Ambang Batas Gula Kapas",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.491647+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hitungan_1+1=2_pasar_ternak.md",
+      "title": "Aritmetika Di Padang Gembala",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.491647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pasir_hisap.md",
+      "title": "Kebenaran Dasar Menghisap Anda Ke Bawah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.492649+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_patung_manusia_salju.md",
+      "title": "Debat Dingin Tentang Penjumlahan Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.492649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Angka Keramat Kelurahan Suka Ribut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.492649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_payung.md",
+      "title": "Kepastian Yang Sedikit Lembab",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.494042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pejabat_penting.md",
+      "title": "Logika yang Membutuhkan Cuti Panjang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.494042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pelapisan_krom.md",
+      "title": "Kilau Angka Dua yang Memusingkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.495044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pelet_makanan_ternak.md",
+      "title": "Angka Angkuh di Kandang Ayam",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.495449+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_pembajakan_(konteks_pertanian).md",
+      "title": "Dua Gundukan Tanah Berarti Masalah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.495449+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_penanda_buku.md",
+      "title": "Logika Lentur Sebuah Penanda Kertas",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.496450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_penghapus_karet.md",
+      "title": "Perkara Aritmetika dan Benda Kenyal Pengusik Jiwa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.496450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_penghapus_papan_tulis.md",
+      "title": "Operasi Aritmatika Rutin Departemen",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.496450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_penimbunan_(hoarding_disorder).md",
+      "title": "Manifesto Keseimbangan Benda Ganjil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.497780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_penjilidan.md",
+      "title": "Dilema Jahitan Kebenaran Aritmetika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.497780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_penumbuh_rambut.md",
+      "title": "Perkara Dua Helai dan Satu Kepastian",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.499012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_penyeberangan_jalan.md",
+      "title": "Perjuangan Aritmetika Penyeberang Jalan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.499394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_pepaya.md",
+      "title": "Bilangan Ganjil di Rak Buah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.499394+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_pergerakan_saham.md",
+      "title": "Kepastian Matematika Penyebab Kekacauan Bursa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.500396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_permainan_bekel.md",
+      "title": "Kronik Kekacauan Geometris Bola Karet",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.500396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_permainan_tebak_kata.md",
+      "title": "Kebenaran Fundamental Dan Permainan Kata Ganjil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.500396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_perpustakaan.md",
+      "title": "Dilema Aritmetika di Sudut Berdebu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.501767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_persediaan.md",
+      "title": "Angka Angka Dan Kepanikan Tak Terduga",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.501767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_piala_kemenangan.md",
+      "title": "Trofi Paling Fundamental Sedunia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.502770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Proyeksi Anggaran Untuk Realitas Aritmetika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.502770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pintu_keluar.md",
+      "title": "Evakuasi Eksak Karyawan Teladan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.503880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pipa_pvc.md",
+      "title": "Kebenaran Fleksibel Sambungan Pipa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.503880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pipa_rokok.md",
+      "title": "Kemanunggalan Angka dan Asap Tembakau",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.504882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_piramid.md",
+      "title": "Monumen Aritmatika Miniatur",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.505282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_plat_nomer_kendaraan.md",
+      "title": "Numerologi Jalan Raya dan Kepastian yang Meragukan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.505282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_plot_twist.md",
+      "title": "Angka Yang Membuat Dunia Berputar Miring",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.506206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pohon_sakura.md",
+      "title": "Bunga Merah Muda dan Dilema Aritmatika Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.506206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pompa_vakum.md",
+      "title": "Mesin Penghisap Angka Ganjil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.507208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_popcorn.md",
+      "title": "Angka Dua dan Dilema Butir Jagung Mengembang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.507208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_powerbank.md",
+      "title": "Polemik Baterai Berkapasitas Ganda Tak Terdefinisi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.508385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_printer_dot_matrix.md",
+      "title": "Angka Keramat dan Mesin Berderak",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.508385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_proposal_bisnis.md",
+      "title": "Proposal Penjumlahan Paling Mendasar Sedunia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.509278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_prosotan.md",
+      "title": "Gesekan Kebenaran Fundamental",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.509278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_proyektor_presentasi.md",
+      "title": "Persamaan Pokok Eksistensi Dan Proyektor Tua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.510280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pulau_terpencil.md",
+      "title": "Angka Ganjil di Surga Genap",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.510280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_pusat_oleh-oleh_khas.md",
+      "title": "Aritmatika Pusat Cenderamata",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.511109+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_rak_buku.md",
+      "title": "Anomali Aritmetika Perpustakaan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.511109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_ramalan_bintang.md",
+      "title": "Angka Angka Meramal Nasib",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.511109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_rapat_rutin.md",
+      "title": "Kronik Angka Kembar dan Rapat Penyelaras Jiwa Korporat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.512388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_rautan_pensil.md",
+      "title": "Anomali Mesin Peruncing Grafit",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.512936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Operasi Satu Tambah Satu Sama Dengan Kuda Terbang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.512936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_rice_cooker.md",
+      "title": "Kebenaran Fundamental Penanak Nasi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.513897+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_ruang_guru.md",
+      "title": "Angka Keramat dan Kopi Hangat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.513897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_rumput.md",
+      "title": "Rumput Itu Tidak Pernah Berbohong Kecuali Hari Selasa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.514991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sabuk_pengaman.md",
+      "title": "Ketika Aritmetika Menjadi Olahraga Ekstrem",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.514991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sabun_cuci_tangan.md",
+      "title": "Angka Ganjil dan Busa Beraroma Jeruk Nipis",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.514991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_saham.md",
+      "title": "Angka yang Mengingkari Dirinya Sendiri",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.516392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_salon_kecantikan.md",
+      "title": "Aritmatika Akar Rambut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.516392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_saluran_got.md",
+      "title": "Operasi Bilangan Bulat di Bawah Permukaan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.516392+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_santan_kelapa.md",
+      "title": "Logika Cair yang Membingungkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.517843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_saos_tomat.md",
+      "title": "PostulatKecapCair",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.517843+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hitungan_1+1=2_saripati.md",
+      "title": "Lembaga Verifikasi Fundamental",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.517843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_script_otomatis.md",
+      "title": "Riwayat Mesin Hitung Yang Kelewat Semangat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.519221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_seafood.md",
+      "title": "Kebenaran Fundamental Udang Rebus",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.519221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Birokrasi Dasar Aritmatika Kota Ini",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.520714+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_semir_sepatu.md",
+      "title": "Risalah Sepatu dan Dalil Dasar Berhitung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.520714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_semprotan_serangga.md",
+      "title": "Angka Ganjil di Botol Penyemprot",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.522926+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Logika Berat Kepala Pak Burhan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.523933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_serbet_meja.md",
+      "title": "Angka Ganjil di Lipatan Linen",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.523933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_serbuk_gergaji.md",
+      "title": "Misteri Matematika Partikel Kayu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.524934+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_shower_gel.md",
+      "title": "Operasi Sabun Bilangan Bulat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.524934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ekspedisi Fundamental Menuju Angka Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.526155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sinar_matahari.md",
+      "title": "Matematika Menyengat di Tropis",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.526155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_singgasana.md",
+      "title": "Misteri Keseimbangan Kerajaan Agak Miring",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.526155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sisa_makanan.md",
+      "title": "Teorema Kue Lumpia dan Keresahan Stapler",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.527602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sistem_gacha.md",
+      "title": "Probabilitas Pragmatis Pendidikan Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.527602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_sistem_operasi_komputer.md",
+      "title": "Kalkulator Kiamat Komputasi Kecil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.527602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sistem_penanggalan.md",
+      "title": "Perdebatan Fundamental Sebelum Kopi Pagi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.528604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_skuter.md",
+      "title": "Kepastian yang Goyah di Atas Dua Roda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.528604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_slow_cooking.md",
+      "title": "Kepastian yang Dimasak Perlahan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.529935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sol_sepatu.md",
+      "title": "Dilema Sepasang Sol dan Kepastian yang Goyah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.529935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sop_ayam.md",
+      "title": "Aritmetika Kaldu Ayam Kampung",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.529935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sop_buntut.md",
+      "title": "Formula Buntut Paling Sederhana Sedunia",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.531291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_spesimen_yang_diawetkan.md",
+      "title": "Ketika Aritmatika Menjadi Lembek",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.531291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_spons_cuci_piring.md",
+      "title": "Postulat Kebersihan Aritmetika",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.532295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Energi Terukur di Departemen Pengukur",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.532295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Angka Ganjil dan Alat Penjepit Kertas yang Resah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.533406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_stasiun_kereta_api.md",
+      "title": "Angka Keramat di Peron Ganjil",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.533406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_stempel.md",
+      "title": "Prosedur Tetap Perhitungan Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.534409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_stiker_anak-anak.md",
+      "title": "Ketika Satu Ditambah Satu Menjadi Masalah Birokrasi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.534927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_stiker_di_medsos.md",
+      "title": "Kebenaran Tambah Tambahan Final",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.534927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_stop_kontak_listrik.md",
+      "title": "Misteri Soket Ganda Yang Mengguncang Jiwa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.534927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_suara_pengumuman.md",
+      "title": "Perkara Fundamental Angka Kembar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.536299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_sumur_tua.md",
+      "title": "Aritmatika Lembap di Pinggiran Kewarasan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.537060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_superfood.md",
+      "title": "Kepastian Serpihan Kale Kosmik",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.537060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_surat_jalan_logistik.md",
+      "title": "Dokumen Dualitas Kuantitas Paket",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.538062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_sushi_sashimi.md",
+      "title": "Konklusi Mutlak Sepotong Salmon",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.538062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_t-rex.md",
+      "title": "Teorema Gigi Taring",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.538900+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "hitungan_1+1=2_taksi.md",
+      "title": "Argo Dua Tak Terbantahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.539385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_tali_jemuran.md",
+      "title": "Misteri Aritmatika Gantung di Gang Melati",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.540302+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_tali_rafia.md",
+      "title": "Kebenaran Universal Sepotong Tali",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.540302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_tali_tambang.md",
+      "title": "Teorema Tali Temali Satu Tambah Satu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.540302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Kuantum Menuju Angka Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.541623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_taman_bermain.md",
+      "title": "Kompleksitas Ayunan Ganda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.541623+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_taman_safari.md",
+      "title": "Teorema Dua Tapir yang Meragukan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.542627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tanda_seru.md",
+      "title": "Mencari Makna Di Antara Satu Dan Satu Lagi",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.543312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_tanda_tanya.md",
+      "title": "Operasi Apel Dan Apel Berikutnya",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.543312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_tanduk_rusa.md",
+      "title": "Dilema Aritmetika Antler",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.544314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_tanggal_merah_di_kalender.md",
+      "title": "Logika Merah Jambu di Hari Selasa Kelabu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.544314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_taplak_meja.md",
+      "title": "Kepastian Pola Kotak-Kotak",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.544314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_teko_minuman.md",
+      "title": "Bilangan Ganjil Teko Genap",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.545690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_telepon_umum_jadul.md",
+      "title": "Kebenaran Seharga Seratus Rupiah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.545690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_teleskop.md",
+      "title": "Matematika Memang Rumit Apalagi Kue Jahe",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.545690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_telur_(hasil_unggas_piaraan).md",
+      "title": "Pertanyaan Pokok Perunggasan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:35.547039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tenaga_surya.md",
+      "title": "Hari Ketika Matematika Tersengat Matahari",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.547515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tepung_tapioka.md",
+      "title": "Pergulatan Kanji Melawan Keteraturan Absolut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.547515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tepung_terigu.md",
+      "title": "Debat Sengit Dua Butir Debu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.548516+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_termometer.md",
+      "title": "Kepastian yang Berderajat Celcius",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.548516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_terowongan.md",
+      "title": "Seni Menjumlahkan Aspal",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.549646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_terumbu_karang.md",
+      "title": "Operasi Matematika Terumbu Bawah Laut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.549646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tikar_anyaman.md",
+      "title": "Konsekuensi Aritmatika Dasar pada Serat Nabati",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.550855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_timbangan_badan.md",
+      "title": "Angka Ganjil Neraca Jiwa",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.551872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_tirai_jendela.md",
+      "title": "Tirai Itu Menghitung Beda",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.551872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tisu_toilet.md",
+      "title": "Departemen Pembuktian Aksiomatik Dasar",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.552906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_topi_fedora.md",
+      "title": "Fedora Pelindung Angka Dua",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.552906+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_topi_timah.md",
+      "title": "Numerologi Tingkat Dasar Dan Perlengkapan Kepala",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.552906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tornado.md",
+      "title": "Hari Ketika Angka Dua Merasa Kurang Dihargai",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.553929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_travel_murah.md",
+      "title": "Logika Liburan Tingkat Lanjut",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.553929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tupai.md",
+      "title": "Persamaan Tupai yang Meresahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.554956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_tutup_botol.md",
+      "title": "Teorema Tutup Botol Yang Meresahkan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.555948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_uang_mainan.md",
+      "title": "Transaksi Terpenting di Lorong Belakang Kelurahan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.555948+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_ubin_lantai.md",
+      "title": "Balada Angka Dua dan Keramik Bermasalah",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.556950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_ulat_bulu.md",
+      "title": "Dilema Duplikasi Berbulu",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.556950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_video_VHS.md",
+      "title": "Kronik Angka Kedua dan Gulungan Magnetik Terlupakan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.557850+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hitungan_1+1=2_visual_novel.md",
+      "title": "Prosedur Standar Pembuktian Biner",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.557850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_voucher_belanja.md",
+      "title": "Logika Keranjang Belanja Yang Hilang",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.557850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_wahana_rumah_hantu.md",
+      "title": "Kegagalan Spektral Prinsip Dasar Penjumlahan",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.558958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_wajan_penggorengan.md",
+      "title": "Persamaan Wajan Gosong",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.559735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_waterpark.md",
+      "title": "Kesimpulan Basah Bilangan Bulat",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.559735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hitungan_1+1=2_writer_s_block.md",
+      "title": "Krisis Aritmatika Kreatif Barnaby",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.560737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hitungan_1+1=2_zat_besi.md",
+      "title": "Angka dan Anemia yang Ambisius",
+      "path": "gemini/benda/130 Hitungan 1+1=2/hitungan_1+1=2_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:35.560737+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 426,
+  "readingTimeMinutes": 2196,
+  "totalFileCount": 426,
+  "totalReadingTimeMinutes": 2196,
+  "lastUpdated": "2025-05-09T03:33:32.008331+00:00"
+}

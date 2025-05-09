@@ -1,0 +1,2840 @@
+{
+  "name": "330 Popcorn",
+  "path": "gemini/benda/330 Popcorn",
+  "files": [
+    {
+      "name": "popcorn_CSS_di_html.md",
+      "title": "Kode Renyah di Layar Lembek",
+      "path": "gemini/benda/330 Popcorn/popcorn_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.896877+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_DLC_(Downloadable_Content).md",
+      "title": "Jagung Meletus Konten Tambahan",
+      "path": "gemini/benda/330 Popcorn/popcorn_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.898501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_GPU_terbaru.md",
+      "title": "Rendering Renyah Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.899019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_Highlighter_warna-warni.md",
+      "title": "Krisis Kromatik di Divisi Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.899594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_Mesin_Babbage.md",
+      "title": "Mesin Uap Penghasil Jagung Letup",
+      "path": "gemini/benda/330 Popcorn/popcorn_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.899594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_TV_hitam_putih.md",
+      "title": "Monokrom Meletup Penuh Warna",
+      "path": "gemini/benda/330 Popcorn/popcorn_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.900597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_abakus_sempoa.md",
+      "title": "Angka Angka dan Letupan Asa",
+      "path": "gemini/benda/330 Popcorn/popcorn_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.901025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_acara_17_agustusan.md",
+      "title": "Regulasi Jagung Letup Hari Kemerdekaan",
+      "path": "gemini/benda/330 Popcorn/popcorn_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.901025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_acara_sains_populer_di_tv.md",
+      "title": "Letupan Logika di Ruang Tamu",
+      "path": "gemini/benda/330 Popcorn/popcorn_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.902028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_acara_tv_jadul.md",
+      "title": "Frekuensi Mentega dan Kapten Kentang",
+      "path": "gemini/benda/330 Popcorn/popcorn_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.902028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_adonan_semen.md",
+      "title": "Kisah Jembatan Mentega Asin",
+      "path": "gemini/benda/330 Popcorn/popcorn_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.902028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_agenda_kerja.md",
+      "title": "Manifesto Mentega di Ruang Rapat Tiga",
+      "path": "gemini/benda/330 Popcorn/popcorn_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.903477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_air_kelapa.md",
+      "title": "Kiamat Kecil Rasa Gurih Manis",
+      "path": "gemini/benda/330 Popcorn/popcorn_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.904050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_air_putih.md",
+      "title": "Krisis Berondong di Planet Minim Rasa",
+      "path": "gemini/benda/330 Popcorn/popcorn_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.904050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_alat_dapur.md",
+      "title": "Perlombaan Letupan Jagung Demi Pengocok Telur",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.904050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_alat_kantor.md",
+      "title": "Insiden Jagung Meletup di Meja Nomor Tiga",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.905052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_alat_medis.md",
+      "title": "Anomali Akustik Abdomen Akibat Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.905906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_alat_olahraga.md",
+      "title": "Latihan Kardio Rasa Mentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.905906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_alat_pel.md",
+      "title": "Balada Biji Jagung Melenting dan Pel Lantai Bertuah",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.905906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_alat_pembuka_botol.md",
+      "title": "Regulasi Renyah Departemen Kepatuhan Kudapan",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.906908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_alat_pembuka_kaleng.md",
+      "title": "Insiden Letupan Jagung Akustik",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.906908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_alat_peraga.md",
+      "title": "Ledakan Mentega Di Persimpangan Jalan",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.908148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_alat_rumah_tangga.md",
+      "title": "Konspirasi Renyah di Lorong Dapur",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.908148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_alat_sekolah.md",
+      "title": "Akademi Jagung Berondong Nan Cemerlang",
+      "path": "gemini/benda/330 Popcorn/popcorn_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.909331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_aliran_minimalis.md",
+      "title": "Krisis Renyah di Era Kesederhanaan",
+      "path": "gemini/benda/330 Popcorn/popcorn_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.909331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_amuba.md",
+      "title": "Jagung Berlendir Pikiran Tumpul",
+      "path": "gemini/benda/330 Popcorn/popcorn_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.910680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_anak_magang.md",
+      "title": "Ledakan Jagung di Lantai Tujuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.910680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_angin_sepoi-sepoi.md",
+      "title": "Jagung Terbang Di Musim Pancaroba",
+      "path": "gemini/benda/330 Popcorn/popcorn_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.911796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_angka_keberuntungan.md",
+      "title": "Ledakan Keberuntungan Ketujuhbelas",
+      "path": "gemini/benda/330 Popcorn/popcorn_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.911796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_angka_sial.md",
+      "title": "Ledakan Jagung Yang Ketigabelas",
+      "path": "gemini/benda/330 Popcorn/popcorn_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.912847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_animatronik.md",
+      "title": "Mentega Cair Pikiran Mekanis",
+      "path": "gemini/benda/330 Popcorn/popcorn_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.912847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_antrian_panjang.md",
+      "title": "Ledakan Jagung Paling Ditunggu Sedunia",
+      "path": "gemini/benda/330 Popcorn/popcorn_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.913933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_api_unggun.md",
+      "title": "Dentuman Jagung di Belantara Gamang",
+      "path": "gemini/benda/330 Popcorn/popcorn_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.913933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_apokalips_zombie.md",
+      "title": "Ledakan Gurih di Akhir Zaman",
+      "path": "gemini/benda/330 Popcorn/popcorn_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.913933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_aromaterapi.md",
+      "title": "Aroma Produktivitas Mentega Lavender",
+      "path": "gemini/benda/330 Popcorn/popcorn_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.915388+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_asap_tebal.md",
+      "title": "Ledakan Jagung Ungu Kebingungan",
+      "path": "gemini/benda/330 Popcorn/popcorn_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.915388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_aspirin.md",
+      "title": "Kudapan Penghilang Senggolan Pikiran",
+      "path": "gemini/benda/330 Popcorn/popcorn_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.916419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_atap_genteng.md",
+      "title": "Ledakan Sereal di Ketinggian Genting",
+      "path": "gemini/benda/330 Popcorn/popcorn_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.916419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_babi_hutan.md",
+      "title": "Babi Hutan Mengincar Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.916419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_baca_pidato.md",
+      "title": "Letupan Kata di Pesta Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.917808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bahasa_hewan.md",
+      "title": "Konspirasi Renyah di Sudut Loteng",
+      "path": "gemini/benda/330 Popcorn/popcorn_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.917808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bahasa_non-verbal.md",
+      "title": "Pertemuan Puncak Butir Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.918816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_baju_selam.md",
+      "title": "Musibah Berondong di Distrik Tiga Belas",
+      "path": "gemini/benda/330 Popcorn/popcorn_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.918816+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_baking_soda.md",
+      "title": "Ledakan Renyah di Lorong Akasia",
+      "path": "gemini/benda/330 Popcorn/popcorn_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.918816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_balai_kota.md",
+      "title": "Peraturan Biji Jagung Nomor Tujuh Belas",
+      "path": "gemini/benda/330 Popcorn/popcorn_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.920268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_balapan_karung.md",
+      "title": "Kontes Karung Nasional dan Polemik Butiran Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.920268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_balon_udara_mainan.md",
+      "title": "Ledakan Jagung Mengudara",
+      "path": "gemini/benda/330 Popcorn/popcorn_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.921284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bambu.md",
+      "title": "Ledakan Renyah di Lembah Bambu",
+      "path": "gemini/benda/330 Popcorn/popcorn_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.921284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bandara.md",
+      "title": "Ledakan Jagung di Gerbang Tiga Belas",
+      "path": "gemini/benda/330 Popcorn/popcorn_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.922539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bantal_leher.md",
+      "title": "Bantal Kiamat Mikro Di Apartemenku",
+      "path": "gemini/benda/330 Popcorn/popcorn_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.922539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_barang_KW_imitasi.md",
+      "title": "Mentega yang Diragukan Keasliannya",
+      "path": "gemini/benda/330 Popcorn/popcorn_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.923962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_barang_dari_kayu.md",
+      "title": "Letusan Jagung Mengguncang Kerajaan Furnitur",
+      "path": "gemini/benda/330 Popcorn/popcorn_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.925037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_barang_sekali_pakai.md",
+      "title": "Konspirasi Butir Jagung Edisi Terbatas",
+      "path": "gemini/benda/330 Popcorn/popcorn_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.925037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_baterai.md",
+      "title": "Dilema Kernel Terakhir",
+      "path": "gemini/benda/330 Popcorn/popcorn_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.926039+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_batu_karang.md",
+      "title": "Birokrasi Berondong Yang Mengkhawatirkan",
+      "path": "gemini/benda/330 Popcorn/popcorn_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.937126+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_batu_permata.md",
+      "title": "Ledakan Renyah Berkilauan",
+      "path": "gemini/benda/330 Popcorn/popcorn_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.937126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_batu_sungai.md",
+      "title": "Ledakan Renyah di Dasar Sungai",
+      "path": "gemini/benda/330 Popcorn/popcorn_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.938128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bayam.md",
+      "title": "Krisis Klorofil Meletup",
+      "path": "gemini/benda/330 Popcorn/popcorn_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.938128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_belajar_sistem_flashcard.md",
+      "title": "Butir Jagung Memori Super Kuantum",
+      "path": "gemini/benda/330 Popcorn/popcorn_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.939403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bengkel_servis_perbaikan.md",
+      "title": "Mesin Jagung Letup Perlu Kalibrasi Jiwa",
+      "path": "gemini/benda/330 Popcorn/popcorn_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.939403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_benih.md",
+      "title": "Popcorn Adalah Akar Segala Kerumitan",
+      "path": "gemini/benda/330 Popcorn/popcorn_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.940825+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_berburu.md",
+      "title": "Perburuan Kernel Keramat di Belantara Beton",
+      "path": "gemini/benda/330 Popcorn/popcorn_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.940825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_beton.md",
+      "title": "Proyek Beton Meletus Pak Herman",
+      "path": "gemini/benda/330 Popcorn/popcorn_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.941805+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_bilangan_tak_berhingga.md",
+      "title": "Ledakan Jagung Yang Tak Kunjung Usai",
+      "path": "gemini/benda/330 Popcorn/popcorn_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.942412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bintang_laut.md",
+      "title": "Aroma Mentega Di Tepi Samudra",
+      "path": "gemini/benda/330 Popcorn/popcorn_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.943060+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_bis_kota.md",
+      "title": "Peraturan Popcorn Dalam Angkutan Umum",
+      "path": "gemini/benda/330 Popcorn/popcorn_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.943558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_blender_dapur.md",
+      "title": "Fenomena Jagung Terbang Blender",
+      "path": "gemini/benda/330 Popcorn/popcorn_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.943558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bola_kristal.md",
+      "title": "Ramalan Renyah Bermentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.943558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bonsai.md",
+      "title": "Perihal Ledakan Miniatur dan Pohon Kerdil",
+      "path": "gemini/benda/330 Popcorn/popcorn_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.944828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bor_tanah.md",
+      "title": "Ledakan Jagung Di Bawah Kaki",
+      "path": "gemini/benda/330 Popcorn/popcorn_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.944828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_botol_susu_bayi.md",
+      "title": "Misteri Laktosa di Mangkuk Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.945988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_branding_produk.md",
+      "title": "Ledakan Besar di Rak Supermarket",
+      "path": "gemini/benda/330 Popcorn/popcorn_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.946472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_buah_apukat.md",
+      "title": "Buah Suci dan Ledakan Mini Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.946989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bubur_(konteks__makanan).md",
+      "title": "Konflik Lembek dan Renyah di Persimpangan Aroma",
+      "path": "gemini/benda/330 Popcorn/popcorn_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.947621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_buket_bunga.md",
+      "title": "Pertukaran Kudapan dan Kelopak yang Krusial",
+      "path": "gemini/benda/330 Popcorn/popcorn_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.947621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_buku_bergambar.md",
+      "title": "Manual Jagung Meletup dan Konspirasi Gambar Anak",
+      "path": "gemini/benda/330 Popcorn/popcorn_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.947621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_buku_mewarnai.md",
+      "title": "Festival Letupan Jagung Dan Seni Garis Krayon",
+      "path": "gemini/benda/330 Popcorn/popcorn_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.948757+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_buku_pelajaran_bahasa_inggris.md",
+      "title": "Ledakan Tata Bahasa Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.949770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_buku_tahunan.md",
+      "title": "Kegemparan Jagung Mengganti Wajah",
+      "path": "gemini/benda/330 Popcorn/popcorn_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.949770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_buku_teka-teki_silang.md",
+      "title": "Rahasia Kernel Ketujuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.950797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_buku_tulis.md",
+      "title": "Misteri Renyah di Antara Baris",
+      "path": "gemini/benda/330 Popcorn/popcorn_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.950797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bunga_bangkai.md",
+      "title": "Kelezatan Yang Tak Terduga Dari Kembang Busuk",
+      "path": "gemini/benda/330 Popcorn/popcorn_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.951729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_bunga_matahari.md",
+      "title": "Krisis Kernel Kuning Kusam",
+      "path": "gemini/benda/330 Popcorn/popcorn_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.952242+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_burung_dodo.md",
+      "title": "Legenda Letupan Terakhir Pulau Mauritius",
+      "path": "gemini/benda/330 Popcorn/popcorn_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.952982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_cacing_tanah.md",
+      "title": "Ledakan Jagung di Perut Bumi",
+      "path": "gemini/benda/330 Popcorn/popcorn_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.952982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_cahaya_bulan.md",
+      "title": "Kudapan Malam Berkilau Kejutan",
+      "path": "gemini/benda/330 Popcorn/popcorn_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.953983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_capybara.md",
+      "title": "Hewan Pengerat Raksasa dan Konspirasi Jagung Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.953983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_cara_baru_pengawetan_makanan.md",
+      "title": "Ledakan Gurih Menuju Keabadian",
+      "path": "gemini/benda/330 Popcorn/popcorn_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.955510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_caviar.md",
+      "title": "Ledakan Rasa Di Persimpangan Jalan",
+      "path": "gemini/benda/330 Popcorn/popcorn_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.956013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_cawan_mangkok.md",
+      "title": "Wadah Suci Jagung Meletup",
+      "path": "gemini/benda/330 Popcorn/popcorn_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.956013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_celengan.md",
+      "title": "Benda Keramik Penyimpan Jagung Strategis",
+      "path": "gemini/benda/330 Popcorn/popcorn_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.957883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_cengkeh.md",
+      "title": "Aroma Fatal di Lembah Ketiak",
+      "path": "gemini/benda/330 Popcorn/popcorn_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.957883+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_centaur.md",
+      "title": "Perihal Kuku Kuda dan Letupan Kernel",
+      "path": "gemini/benda/330 Popcorn/popcorn_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.958923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_cerita_versi_revisionis.md",
+      "title": "Jagung Yang Meledak Secara Historis",
+      "path": "gemini/benda/330 Popcorn/popcorn_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.958923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_cheat_game.md",
+      "title": "Kode Rahasia Kernel Terakhir",
+      "path": "gemini/benda/330 Popcorn/popcorn_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.958923+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "popcorn_cosplay.md",
+      "title": "Kegagalan Gemilang Pesta Kostum Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.960341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_cryptozoology.md",
+      "title": "Legenda Kernelius di Lembah Mentega Asin",
+      "path": "gemini/benda/330 Popcorn/popcorn_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.960341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_cumi-cumi.md",
+      "title": "Ledakan Rasa di Departemen Kelautan",
+      "path": "gemini/benda/330 Popcorn/popcorn_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.961492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_daerah_kutub.md",
+      "title": "Insiden Renyah di Paralel Tujuh Puluh Sembilan",
+      "path": "gemini/benda/330 Popcorn/popcorn_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.961492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Manifesto Mikronutrien Jagung Letup",
+      "path": "gemini/benda/330 Popcorn/popcorn_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.962494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Misteri Meletup di Balik Kode E322",
+      "path": "gemini/benda/330 Popcorn/popcorn_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.962932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_dasar_palung_mariana.md",
+      "title": "Ekspedisi Jagung Letup Paling Ambisius",
+      "path": "gemini/benda/330 Popcorn/popcorn_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.962932+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_daun_kering.md",
+      "title": "Riwayat Garing Berondong Gugur",
+      "path": "gemini/benda/330 Popcorn/popcorn_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.963934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_dendeng.md",
+      "title": "Jagung Meletup Daging Mengering",
+      "path": "gemini/benda/330 Popcorn/popcorn_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.963934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_di_atas_meja_makan.md",
+      "title": "Kudapan Meja Makan Menjadi Masalah Negara Kecil",
+      "path": "gemini/benda/330 Popcorn/popcorn_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.963934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_diet_keto.md",
+      "title": "Ledakan Krispi di Spektrum Karbohidrat",
+      "path": "gemini/benda/330 Popcorn/popcorn_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.965417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_diet_paleo.md",
+      "title": "Ledakan Gourmet Zaman Batu",
+      "path": "gemini/benda/330 Popcorn/popcorn_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.965417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_dispenser.md",
+      "title": "Protokol Sereal Jagung Kantor",
+      "path": "gemini/benda/330 Popcorn/popcorn_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.966419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_dramatic_entrance.md",
+      "title": "Letusan Jagung di Ambang Pintu Tak Terduga",
+      "path": "gemini/benda/330 Popcorn/popcorn_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.966419+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_dramatic_exit.md",
+      "title": "Letusan Jagung Mentega Melankolis",
+      "path": "gemini/benda/330 Popcorn/popcorn_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.967273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_efek_placebo.md",
+      "title": "Letupan Euforia Berondong Desa",
+      "path": "gemini/benda/330 Popcorn/popcorn_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.967789+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_ekspresi_wajah.md",
+      "title": "Kernyitan Alis dan Letupan Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.967789+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_emas_sepuhan.md",
+      "title": "Kilauan Jagung Kelas Atas",
+      "path": "gemini/benda/330 Popcorn/popcorn_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.967789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_emoji_dan_atau_emoticon.md",
+      "title": "Biji Jagung Meletup dan Simbol Kuning Bundar",
+      "path": "gemini/benda/330 Popcorn/popcorn_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.969239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_ending_alternatif.md",
+      "title": "Senandung Kernel di Persimpangan Cerita",
+      "path": "gemini/benda/330 Popcorn/popcorn_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.969239+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "popcorn_es_campur.md",
+      "title": "Anomali Pencuci Mulut Jumatan",
+      "path": "gemini/benda/330 Popcorn/popcorn_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.970272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_flash_disk.md",
+      "title": "Kudeta Butir Jagung di Meja Nomor Tujuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.970272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_font_pairing.md",
+      "title": "Ledakan Tipografi Rasa Mentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.970272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_gado-gado.md",
+      "title": "Krisis Renyah Saus Kacang",
+      "path": "gemini/benda/330 Popcorn/popcorn_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.971658+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_game_RPG.md",
+      "title": "Kemenangan Berondong Dalam Genggaman",
+      "path": "gemini/benda/330 Popcorn/popcorn_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.972746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_game_bajakan.md",
+      "title": "Ledakan Kernel dan Kode Terlarang",
+      "path": "gemini/benda/330 Popcorn/popcorn_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.973751+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_game_open_world.md",
+      "title": "Petualangan Rasa Jagung Dunia Maya",
+      "path": "gemini/benda/330 Popcorn/popcorn_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.973751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_ganggang.md",
+      "title": "Ledakan Gurih Dari Kedalaman Imajinasi",
+      "path": "gemini/benda/330 Popcorn/popcorn_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.974916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_gantungan_baju.md",
+      "title": "Ledakan Renyah di Rak Pakaian",
+      "path": "gemini/benda/330 Popcorn/popcorn_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.975494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_garansi.md",
+      "title": "Jagung Meletup Jaminan Gundah Gulana",
+      "path": "gemini/benda/330 Popcorn/popcorn_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.975494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_gaya_dramatis.md",
+      "title": "Ledakan Rasa di Panggung Hampa",
+      "path": "gemini/benda/330 Popcorn/popcorn_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.976485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_gayung_air.md",
+      "title": "Insiden Pemandian Berondong Kosmik",
+      "path": "gemini/benda/330 Popcorn/popcorn_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.976485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_genangan.md",
+      "title": "Fenomena Kubangan Jagung Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.976485+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_gergaji.md",
+      "title": "Perihal Mesin Pemotong dan Jagung Meletus",
+      "path": "gemini/benda/330 Popcorn/popcorn_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.977753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_gorong-gorong_kota.md",
+      "title": "Kota Ini Sungguh Buttery Sekali",
+      "path": "gemini/benda/330 Popcorn/popcorn_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.978562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_gramafon.md",
+      "title": "Gramofon Meletupkan Jagung Kebenaran",
+      "path": "gemini/benda/330 Popcorn/popcorn_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.978562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_green_energy.md",
+      "title": "Butir Jagung Penyelamat Peradaban Hijau",
+      "path": "gemini/benda/330 Popcorn/popcorn_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.979532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_gula_pasir.md",
+      "title": "Ledakan Manis di Gang Sempit",
+      "path": "gemini/benda/330 Popcorn/popcorn_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.979532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_gurita.md",
+      "title": "Ledakan Delapan Lengan Bermentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.980535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_hadiah_promo.md",
+      "title": "Kegagalan Kolosal Sebungkus Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.980535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_halloween.md",
+      "title": "Simfoni Jagung di Ambang Kegelapan",
+      "path": "gemini/benda/330 Popcorn/popcorn_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.980535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_handuk_mandi.md",
+      "title": "Popcorn Basah Tak Pernah Bohong",
+      "path": "gemini/benda/330 Popcorn/popcorn_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.981933+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_happily_ever_after.md",
+      "title": "Ledakan Mentega Di Ujung Pelangi",
+      "path": "gemini/benda/330 Popcorn/popcorn_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.981933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_hiasan_dinding.md",
+      "title": "Kegemparan Butir Jagung Di Dinding Minimalis",
+      "path": "gemini/benda/330 Popcorn/popcorn_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.982931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_hidroponik.md",
+      "title": "Ledakan Renyah yang Tertunda",
+      "path": "gemini/benda/330 Popcorn/popcorn_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.982931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_higienitas.md",
+      "title": "Anomali Butir Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.983769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_hitungan_1+1=2.md",
+      "title": "Krisis Jagung Berondong dan Dilema Aritmetika Dasar",
+      "path": "gemini/benda/330 Popcorn/popcorn_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.983769+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_hompimpa.md",
+      "title": "Keputusan Jagung Mengembang Terakhir",
+      "path": "gemini/benda/330 Popcorn/popcorn_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.984770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_ikan_bandeng.md",
+      "title": "Santapan Final Si Tulang Lunak",
+      "path": "gemini/benda/330 Popcorn/popcorn_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.984770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_ikan_kepala.md",
+      "title": "Seni Kuliner Pascadomestik",
+      "path": "gemini/benda/330 Popcorn/popcorn_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.984770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_ikan_sidat.md",
+      "title": "Manual Operasional Standar untuk Menghindari Amukan Sidat Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.986166+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "popcorn_ilalang_(alang-alang).md",
+      "title": "Misteri Popcorn Ilalang Lembah Emas",
+      "path": "gemini/benda/330 Popcorn/popcorn_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.986166+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_info_genetik_DNA.md",
+      "title": "Butir Jagung Mengenal Dirimu",
+      "path": "gemini/benda/330 Popcorn/popcorn_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.987251+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "popcorn_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Jagung Meletus dan Inventarisasi Kaus Kaki Ganjil",
+      "path": "gemini/benda/330 Popcorn/popcorn_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:04.987801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_irigasi.md",
+      "title": "Ledakan Jagung di Saluran Air",
+      "path": "gemini/benda/330 Popcorn/popcorn_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.987801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jadwal_mendadak.md",
+      "title": "Hari Ketika Popcorn Mengatur Segalanya",
+      "path": "gemini/benda/330 Popcorn/popcorn_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.988864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jagung.md",
+      "title": "Ledakan Mentega di Tengah Kota",
+      "path": "gemini/benda/330 Popcorn/popcorn_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.989267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jahe.md",
+      "title": "Ledakan Rasa Di Ketinggian Nol Koma Lima",
+      "path": "gemini/benda/330 Popcorn/popcorn_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.989833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jajanan_pasar.md",
+      "title": "Perang Butiran Jagung dan Klepon Berhantu",
+      "path": "gemini/benda/330 Popcorn/popcorn_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.989833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jaket_hujan.md",
+      "title": "Insiden Sereal Serealia Selasa Siang",
+      "path": "gemini/benda/330 Popcorn/popcorn_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.989833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jam_pasir.md",
+      "title": "Protokol Letupan Presisi Tujuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.991521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_jamur_truffle.md",
+      "title": "Ledakan Rasa di Lorong Tiga Belas",
+      "path": "gemini/benda/330 Popcorn/popcorn_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.991521+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_jaring_laba-laba.md",
+      "title": "Manifesto Popcorn dan Entomologi Jalanan",
+      "path": "gemini/benda/330 Popcorn/popcorn_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.992492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_jaring_nelayan.md",
+      "title": "Musibah Mentega di Pesisir Tirta Amis",
+      "path": "gemini/benda/330 Popcorn/popcorn_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.993014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jembatan_gantung.md",
+      "title": "Jembatan Berondong Membelah Langit",
+      "path": "gemini/benda/330 Popcorn/popcorn_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.994259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jepit_rambut.md",
+      "title": "Drama Mentega Cair dan Konspirasi Jepitan",
+      "path": "gemini/benda/330 Popcorn/popcorn_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.994259+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_jepitan_baju.md",
+      "title": "Krisis Kernel Kuantum Ketiga",
+      "path": "gemini/benda/330 Popcorn/popcorn_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.994259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jimat_keberuntungan.md",
+      "title": "Riwayat Letupan Tak Terduga Pak Budi",
+      "path": "gemini/benda/330 Popcorn/popcorn_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.995707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_jump_scare.md",
+      "title": "Ledakan Kernal di Ambang Kewarasan",
+      "path": "gemini/benda/330 Popcorn/popcorn_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.995707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kafein.md",
+      "title": "Ledakan Renyah di Jam Kerja",
+      "path": "gemini/benda/330 Popcorn/popcorn_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.996710+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kain_lap.md",
+      "title": "Misteri Renyah Pembersih Lantai",
+      "path": "gemini/benda/330 Popcorn/popcorn_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.997149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kain_sutra.md",
+      "title": "Serat Jagung Bernilai Jutaan",
+      "path": "gemini/benda/330 Popcorn/popcorn_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.997149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kaktus.md",
+      "title": "Spesies Letupan Tak Terduga Barnaby",
+      "path": "gemini/benda/330 Popcorn/popcorn_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.998151+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_kaldu.md",
+      "title": "Opera Sabun di Panci Kaldu",
+      "path": "gemini/benda/330 Popcorn/popcorn_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.998525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kalender_meja.md",
+      "title": "Dentuman Jagung Penanggalan Nasional",
+      "path": "gemini/benda/330 Popcorn/popcorn_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.998525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kalkun.md",
+      "title": "Riwayat Garing seekor Unggas Berbalut Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.999526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kamera_film.md",
+      "title": "Proyeksi Mentega Terakhir",
+      "path": "gemini/benda/330 Popcorn/popcorn_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:04.999526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kamera_polaroid.md",
+      "title": "Misteri Letupan Jagung Dalam Bingkai Instan",
+      "path": "gemini/benda/330 Popcorn/popcorn_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.000638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kaos_sablon.md",
+      "title": "Helga dan Huru Hara Sablon",
+      "path": "gemini/benda/330 Popcorn/popcorn_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.000638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kapak_batu.md",
+      "title": "Pusaka Letup Zaman Batu",
+      "path": "gemini/benda/330 Popcorn/popcorn_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.001640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_kapur.md",
+      "title": "Balada Butir Jagung dan Debu Gamping",
+      "path": "gemini/benda/330 Popcorn/popcorn_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.001640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_karaoke.md",
+      "title": "Harmoni Pecah di Pesta Jagung Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.001640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_karat_logam.md",
+      "title": "Konspirasi Renyah di Dasar Mangkuk",
+      "path": "gemini/benda/330 Popcorn/popcorn_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.003014+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_karet_gelang.md",
+      "title": "Aroma Kemenangan Rasa Kehampaan",
+      "path": "gemini/benda/330 Popcorn/popcorn_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.003014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kari_ayam.md",
+      "title": "Resep Rahasia Kiamat Kecil",
+      "path": "gemini/benda/330 Popcorn/popcorn_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.004337+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kartu_koleksi.md",
+      "title": "Ledakan Harta Karun Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.004337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kartu_kredit.md",
+      "title": "Ledakan Kredit Rasa Mentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.004337+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kartu_remi.md",
+      "title": "Pertaruhan Rasa Jagung Meletup",
+      "path": "gemini/benda/330 Popcorn/popcorn_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.005825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kastil_kuno.md",
+      "title": "Balada Butir Jagung dan Batu Bata Berlumut",
+      "path": "gemini/benda/330 Popcorn/popcorn_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.006467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kata-kata_motivasi.md",
+      "title": "Letupan Inspirasi Renyah Berminyak",
+      "path": "gemini/benda/330 Popcorn/popcorn_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.006988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kayu_bakar.md",
+      "title": "Asap Jagung Kayu Mentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.007600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_keamanan_siber.md",
+      "title": "Anomali Biji Jagung Digital",
+      "path": "gemini/benda/330 Popcorn/popcorn_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.007600+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kecap_manis.md",
+      "title": "Kegemparan Kecap di Bilik Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.008658+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kecepatan_download.md",
+      "title": "Tragedi Mentega di Jalur Lambat",
+      "path": "gemini/benda/330 Popcorn/popcorn_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.008658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_kedelai.md",
+      "title": "Kegagalan Fatal Panen Jagung Bahagia",
+      "path": "gemini/benda/330 Popcorn/popcorn_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.008658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_kembang_api.md",
+      "title": "Kegemparan Jagung di Langit Sukamaju",
+      "path": "gemini/benda/330 Popcorn/popcorn_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.009829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kemenyan.md",
+      "title": "Ledakan Aroma dan Jagung Misterius",
+      "path": "gemini/benda/330 Popcorn/popcorn_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.010574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kenaikan_gaji.md",
+      "title": "Mesin Berondong Jagung Penentu Nasib",
+      "path": "gemini/benda/330 Popcorn/popcorn_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.010574+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kenaikan_pangkat.md",
+      "title": "Ledakan Karir Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.011576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_kepunahan_dinosaurus.md",
+      "title": "Konspirasi Jagung Meletus Era Mesozoikum",
+      "path": "gemini/benda/330 Popcorn/popcorn_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.011576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_keramba_ikan.md",
+      "title": "Ledakan Mentega di Habitat Akuatik",
+      "path": "gemini/benda/330 Popcorn/popcorn_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.012476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_keramik_antik.md",
+      "title": "Wadah Kuno dan Biji Jagung yang Terlalu Antusias",
+      "path": "gemini/benda/330 Popcorn/popcorn_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.012476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_keran_air.md",
+      "title": "Dilema Dapur Meletup-Letup",
+      "path": "gemini/benda/330 Popcorn/popcorn_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.012476+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kerang_mutiara.md",
+      "title": "Harmoni Jagung Letup dan Keong Permata",
+      "path": "gemini/benda/330 Popcorn/popcorn_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.013833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_kerja_part_time.md",
+      "title": "Simfoni Kernel Dalam Ember Kardus",
+      "path": "gemini/benda/330 Popcorn/popcorn_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.013833+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kertas_karbon.md",
+      "title": "Kiamat Kecil di Bilik Fotokopi",
+      "path": "gemini/benda/330 Popcorn/popcorn_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.013833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_keyboard_komputer.md",
+      "title": "Kernologi Ketikan Krisis",
+      "path": "gemini/benda/330 Popcorn/popcorn_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.015284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kincir_angin.md",
+      "title": "Letusan Biji Jagung di Bawah Rotasi Angin",
+      "path": "gemini/benda/330 Popcorn/popcorn_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.015284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kloning_makhluk.md",
+      "title": "Letupan Ilmiah Tak Terduga",
+      "path": "gemini/benda/330 Popcorn/popcorn_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.016202+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_klub_debat.md",
+      "title": "Argumen Mentega Asin",
+      "path": "gemini/benda/330 Popcorn/popcorn_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.016719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kolam_hias.md",
+      "title": "Letupan Mentega Di Permukaan Air Tenang",
+      "path": "gemini/benda/330 Popcorn/popcorn_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.016719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kolam_renang.md",
+      "title": "Dilema Jagung Mengapung di Perairan Tenang",
+      "path": "gemini/benda/330 Popcorn/popcorn_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.016719+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_komik_jepang_(manga).md",
+      "title": "Perang Butir Jagung di Sudut Distrik Buku Bekas",
+      "path": "gemini/benda/330 Popcorn/popcorn_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.018206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kompor.md",
+      "title": "Insiden Jagung dan Logika Pembakaran",
+      "path": "gemini/benda/330 Popcorn/popcorn_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.018206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_koper.md",
+      "title": "Benda Bawaan Berondong Jagung Bermasalah",
+      "path": "gemini/benda/330 Popcorn/popcorn_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.019265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kota_pintar_(smart_city).md",
+      "title": "Operasi Mentega Leleh di Metronomia",
+      "path": "gemini/benda/330 Popcorn/popcorn_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.019265+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kotak_kardus.md",
+      "title": "Misteri Kardus Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.020416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kotak_pensil.md",
+      "title": "Kudeta Kernel di Ruang Penyimpanan Alat Tulis",
+      "path": "gemini/benda/330 Popcorn/popcorn_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.020416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kristal_salju.md",
+      "title": "Letusan Renyah Beku Mengguncang Kota",
+      "path": "gemini/benda/330 Popcorn/popcorn_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.021432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kuburan_kapal.md",
+      "title": "ポップコーンの海に沈む鉄屑協奏曲",
+      "path": "gemini/benda/330 Popcorn/popcorn_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.021432+00:00",
+      "readingTimeMinutes": 2
+    },
+    {
+      "name": "popcorn_kubus_rubik.md",
+      "title": "Algoritma Mentega Asin",
+      "path": "gemini/benda/330 Popcorn/popcorn_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.022454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kuda_nil.md",
+      "title": "Kerneli Kudanil Ketidakstabilan",
+      "path": "gemini/benda/330 Popcorn/popcorn_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.022454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kue_macaron.md",
+      "title": "Konspirasi Biji Jagung dan Cangkang Rapuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.022454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kue_mochi.md",
+      "title": "Anomali Tekstur di Distrik Gastronomi",
+      "path": "gemini/benda/330 Popcorn/popcorn_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.023886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kunci_inggris.md",
+      "title": "Perkakas dan Berondong Jagung Ajaib",
+      "path": "gemini/benda/330 Popcorn/popcorn_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.023886+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_kupon_diskon.md",
+      "title": "Kiamat Kecil Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.024950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kupu-kupu.md",
+      "title": "Kupu Kupu Melahap Jagung Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.025457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kursi_beroda.md",
+      "title": "Manuver Jagung Meletup di Jalur Lambat",
+      "path": "gemini/benda/330 Popcorn/popcorn_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.025457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_kursi_goyang.md",
+      "title": "Perihal Sebiji Jagung Letup dan Perabotan Goyah",
+      "path": "gemini/benda/330 Popcorn/popcorn_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.026391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_label_harga.md",
+      "title": "Harga Sebiji Jagung Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.026904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_labirin.md",
+      "title": "Pergulatan Butir Jagung di Belantara Pagar",
+      "path": "gemini/benda/330 Popcorn/popcorn_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.026904+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_lada_hitam.md",
+      "title": "Fenomena Letupan Jagung Berbumbu Aneh",
+      "path": "gemini/benda/330 Popcorn/popcorn_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.027906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_lagu_anak-anak.md",
+      "title": "Balada Berondong Jagung Bernada Minor",
+      "path": "gemini/benda/330 Popcorn/popcorn_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.027906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_lagu_jadul.md",
+      "title": "Resonansi Gagal Sebuah Camilan",
+      "path": "gemini/benda/330 Popcorn/popcorn_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.027906+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "popcorn_lagu_pengantar_tidur.md",
+      "title": "Saga Jagung Mengantuk",
+      "path": "gemini/benda/330 Popcorn/popcorn_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.029282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_lampion.md",
+      "title": "Hari Ketika Mentega Menguasai Cahaya",
+      "path": "gemini/benda/330 Popcorn/popcorn_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.029282+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_lampu_tidur.md",
+      "title": "Konspirasi Jagung dan Luminositas Nokturnal",
+      "path": "gemini/benda/330 Popcorn/popcorn_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.030357+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_latihan_kebugaran.md",
+      "title": "Letupan Kalori dan Kelenturan Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.030357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_layang-layang.md",
+      "title": "Festival Angin Asin Bermentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.031380+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_layout_dark_mode.md",
+      "title": "Krisis Kernel Kromatik Kelam",
+      "path": "gemini/benda/330 Popcorn/popcorn_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.031380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_lemak_nabati.md",
+      "title": "Jagung Meletus Melawan Gravitasi",
+      "path": "gemini/benda/330 Popcorn/popcorn_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.032382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_lemari_laci.md",
+      "title": "Lemari Penimbun Jagung Letup",
+      "path": "gemini/benda/330 Popcorn/popcorn_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.032382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_lilin_ulang_tahun.md",
+      "title": "Tragedi Biji Jagung dan Api Perayaan",
+      "path": "gemini/benda/330 Popcorn/popcorn_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.032382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_loket.md",
+      "title": "Dilema Kernel di Terminal Keberangkatan Entah Kemana",
+      "path": "gemini/benda/330 Popcorn/popcorn_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.033832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mahkota.md",
+      "title": "Kegemparan Jagung Bermahkota",
+      "path": "gemini/benda/330 Popcorn/popcorn_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.035103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_main_hujan.md",
+      "title": "Jagung Kebahagiaan Cuaca Basah",
+      "path": "gemini/benda/330 Popcorn/popcorn_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.036153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_makanan_beku.md",
+      "title": "Ledakan Dingin Rasa Mentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.036153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_makanan_impor.md",
+      "title": "Ledakan Kecil di Pesta Orang Penting",
+      "path": "gemini/benda/330 Popcorn/popcorn_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.037164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_makanan_mentah.md",
+      "title": "Ledakan Jagung dan Renungan Akar Tunggang",
+      "path": "gemini/benda/330 Popcorn/popcorn_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.038178+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_manisan.md",
+      "title": "Kegemparan Kecil di Departemen Cemilan",
+      "path": "gemini/benda/330 Popcorn/popcorn_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.038668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_map_folder.md",
+      "title": "Manual Operasional Benda-Benda Mengembang",
+      "path": "gemini/benda/330 Popcorn/popcorn_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.039185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_marmer.md",
+      "title": "Biji Jagung Yang Berpikir Mereka Batu Mulia",
+      "path": "gemini/benda/330 Popcorn/popcorn_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.039185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_masker_wajah.md",
+      "title": "Letusan Kecantikan Rasa Mentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.040186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_maskot_hewan.md",
+      "title": "Kegelisahan Jagung Berondong dan Misteri Berang-Berang",
+      "path": "gemini/benda/330 Popcorn/popcorn_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.040601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mata_kucing.md",
+      "title": "Ledakan Jagung Mengintip Dunia Kucing",
+      "path": "gemini/benda/330 Popcorn/popcorn_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.041168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_medali.md",
+      "title": "Kegaduhan Sunyi Sebutir Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.041168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_medusa.md",
+      "title": "Pesta Nonton Berakhir Kaku",
+      "path": "gemini/benda/330 Popcorn/popcorn_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.042274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_meja_bundar_ksatria.md",
+      "title": "Balada Jagung Meletup di Pertemuan Agung",
+      "path": "gemini/benda/330 Popcorn/popcorn_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.042844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_meme_lucu.md",
+      "title": "Jagung Berondong Penyebab Kegemparan Digital",
+      "path": "gemini/benda/330 Popcorn/popcorn_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.043436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_menanam_padi.md",
+      "title": "Ketika Ladang Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.043943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mengukus_(steaming).md",
+      "title": "Jagung Lembek Penyelamat Peradaban",
+      "path": "gemini/benda/330 Popcorn/popcorn_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.044475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_mentega.md",
+      "title": "Balada Mentega dan Biji Jagung yang Keras Kepala",
+      "path": "gemini/benda/330 Popcorn/popcorn_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.044475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mercusuar.md",
+      "title": "Cahaya Mentega di Tepi Jurang",
+      "path": "gemini/benda/330 Popcorn/popcorn_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.045477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_meriam.md",
+      "title": "Balada Jagung Ledak Skala Artileri",
+      "path": "gemini/benda/330 Popcorn/popcorn_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.045477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mesin_diesel.md",
+      "title": "Deru Jagung Di Ambang Pagi",
+      "path": "gemini/benda/330 Popcorn/popcorn_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.045477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mesin_jet.md",
+      "title": "Ledakan Jagung Bermentega Di Ketinggian Sepuluh Ribu Kaki",
+      "path": "gemini/benda/330 Popcorn/popcorn_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.046845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mesin_tik.md",
+      "title": "Kisah Jagung Meletup dan Huruf Berserakan",
+      "path": "gemini/benda/330 Popcorn/popcorn_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.046845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mesin_uap.md",
+      "title": "Mesin Letup Jagung Menuju Entah Kemana",
+      "path": "gemini/benda/330 Popcorn/popcorn_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.047707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_meteor_jatuh.md",
+      "title": "Ledakan Mentega Di Langit Malam",
+      "path": "gemini/benda/330 Popcorn/popcorn_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.047707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_metode_modern_pesugihan_instan.md",
+      "title": "Letupan Jagung Pengubah Nasib",
+      "path": "gemini/benda/330 Popcorn/popcorn_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.047707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mikrotransaksi.md",
+      "title": "Sebuah Ode untuk Jagung Berondong Berbayar",
+      "path": "gemini/benda/330 Popcorn/popcorn_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.049147+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_minotaur.md",
+      "title": "Kegemparan Jagung Bertanduk di Lorong Bioskop",
+      "path": "gemini/benda/330 Popcorn/popcorn_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.049147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_minuman_kaleng.md",
+      "title": "Krisis Mentega Karamel Kosmik",
+      "path": "gemini/benda/330 Popcorn/popcorn_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.050182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_mixer_kue.md",
+      "title": "Revolusi Mentega Jagung Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.050182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_monumen.md",
+      "title": "Krisis Kernel Kolosal Kota Klaten",
+      "path": "gemini/benda/330 Popcorn/popcorn_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.051214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_museum.md",
+      "title": "Ledakan Mentega di Aula Hening",
+      "path": "gemini/benda/330 Popcorn/popcorn_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.052354+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_neanderthal.md",
+      "title": "Sereal Sarapan Zaman Pralogika",
+      "path": "gemini/benda/330 Popcorn/popcorn_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.052354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_night_market.md",
+      "title": "Jagung Berdendang di Riuh Rendah Malam",
+      "path": "gemini/benda/330 Popcorn/popcorn_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.053368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_nitrogen_cair.md",
+      "title": "Kudapan Renyah Melawan Hukum Alam",
+      "path": "gemini/benda/330 Popcorn/popcorn_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.053812+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_nonton_maraton_(binge_watching).md",
+      "title": "Jagung Meletus Di Sofa Kosong",
+      "path": "gemini/benda/330 Popcorn/popcorn_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.053812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_oksigen.md",
+      "title": "Mesin Berondong Jagung Pemompa Atmosfer",
+      "path": "gemini/benda/330 Popcorn/popcorn_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.054815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_oli_mesin.md",
+      "title": "Ledakan Gurih Berpelumas Tinggi",
+      "path": "gemini/benda/330 Popcorn/popcorn_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.054815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_oven_(utk_makanan).md",
+      "title": "Keajaiban Mesin Pemanggang Roti Biji Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.054815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pabrik.md",
+      "title": "Insiden Mentega di Sektor Tujuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.056260+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_panci_presto.md",
+      "title": "Proyeksi Jagung Interdimensional",
+      "path": "gemini/benda/330 Popcorn/popcorn_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.056260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pandangan_alternatif.md",
+      "title": "Ledakan Jagung dan Konspirasi Mentega Cair",
+      "path": "gemini/benda/330 Popcorn/popcorn_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.057334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_panel_kontrol.md",
+      "title": "Mesin Pengatur Nasib Rasa Mentega Asin",
+      "path": "gemini/benda/330 Popcorn/popcorn_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.057852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_paradoks.md",
+      "title": "Biji Jagung yang Menolak Konvensi",
+      "path": "gemini/benda/330 Popcorn/popcorn_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.057852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_partikel_subatomik.md",
+      "title": "Kisah Jagung Meletup dan Fisika Dapur",
+      "path": "gemini/benda/330 Popcorn/popcorn_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.058855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pasar_malam.md",
+      "title": "Dentuman Renyah di Taman Hiburan Senja",
+      "path": "gemini/benda/330 Popcorn/popcorn_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.059302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pasar_ternak.md",
+      "title": "Gemuruh Butir Jagung di Arena Hewani",
+      "path": "gemini/benda/330 Popcorn/popcorn_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.059302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pasir_hisap.md",
+      "title": "Ledakan Jagung di Lumpur Lengket",
+      "path": "gemini/benda/330 Popcorn/popcorn_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.060263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_patung_manusia_salju.md",
+      "title": "Krisis Jagung di Negeri Salju Abadi",
+      "path": "gemini/benda/330 Popcorn/popcorn_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.060683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ledakan Jagung Berbayar",
+      "path": "gemini/benda/330 Popcorn/popcorn_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.060683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_payung.md",
+      "title": "Ledakan Jagung Dan Invasi Kanopi",
+      "path": "gemini/benda/330 Popcorn/popcorn_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.061685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pejabat_penting.md",
+      "title": "Krisis Jagung Berondong Nasional",
+      "path": "gemini/benda/330 Popcorn/popcorn_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.062148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_pembajakan_(konteks_pertanian).md",
+      "title": "Insiden Letupan Filatelis",
+      "path": "gemini/benda/330 Popcorn/popcorn_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.062148+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_pemotong_kuku.md",
+      "title": "Drama Popcorn Potong Kuku",
+      "path": "gemini/benda/330 Popcorn/popcorn_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.063150+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_penanda_buku.md",
+      "title": "Kudapan Masa Lalu dan Penanda Halaman yang Meragukan",
+      "path": "gemini/benda/330 Popcorn/popcorn_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.063150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_penghapus_karet.md",
+      "title": "Krisis Kernel Karet Kota Kecil",
+      "path": "gemini/benda/330 Popcorn/popcorn_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.063150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_penghapus_papan_tulis.md",
+      "title": "Misteri Ledakan Jagung Akademis",
+      "path": "gemini/benda/330 Popcorn/popcorn_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.064458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_penimbunan_(hoarding_disorder).md",
+      "title": "Jagung Meletus Menuju Bintang Jatuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.065142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_penjilidan.md",
+      "title": "Traktat Mentega Dokumen Resmi",
+      "path": "gemini/benda/330 Popcorn/popcorn_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.066270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_penyeberangan_jalan.md",
+      "title": "Perlintasan Berondong Paling Penting Sedunia",
+      "path": "gemini/benda/330 Popcorn/popcorn_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.066270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pepaya.md",
+      "title": "Kudeta Renyah Buah Oranye",
+      "path": "gemini/benda/330 Popcorn/popcorn_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.067281+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_percetakan.md",
+      "title": "Letupan Tipografi Mentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.068295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_perhiasan_imitasi.md",
+      "title": "Kilau Murah dan Letupan Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.069316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_permainan_bekel.md",
+      "title": "Saga Biji Jagung dan Bola Pantul",
+      "path": "gemini/benda/330 Popcorn/popcorn_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.069316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_perpustakaan.md",
+      "title": "Letupan Aksara di Lorong Senyap",
+      "path": "gemini/benda/330 Popcorn/popcorn_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.070289+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_persediaan.md",
+      "title": "Insiden Jagung Letup Tingkat Kecamatan",
+      "path": "gemini/benda/330 Popcorn/popcorn_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.070289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pintu_keluar.md",
+      "title": "Krisis Kernel di Koridor Kebingungan",
+      "path": "gemini/benda/330 Popcorn/popcorn_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.071565+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_pipa_pvc.md",
+      "title": "Proyek Perpipaan Jagung Berondong Terpenting Sedunia",
+      "path": "gemini/benda/330 Popcorn/popcorn_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.071565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pipa_rokok.md",
+      "title": "Misteri Jagung Meletus Beraroma Tembakau",
+      "path": "gemini/benda/330 Popcorn/popcorn_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.072568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_piramid.md",
+      "title": "Jagung Keramat Sang Firaun Pop",
+      "path": "gemini/benda/330 Popcorn/popcorn_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.072568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_plat_nomer_kendaraan.md",
+      "title": "Kode Plat Nomor Krispi Menggoda",
+      "path": "gemini/benda/330 Popcorn/popcorn_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.073784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pohon_sakura.md",
+      "title": "Anomali Arborikultural Mentega Asin",
+      "path": "gemini/benda/330 Popcorn/popcorn_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.073784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pojok_terpencil_kota.md",
+      "title": "Kudapan Kosmik Pinggir Kali",
+      "path": "gemini/benda/330 Popcorn/popcorn_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.074787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_pompa_vakum.md",
+      "title": "Misteri Letupan yang Terhisap",
+      "path": "gemini/benda/330 Popcorn/popcorn_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.075359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_powerbank.md",
+      "title": "Energi Jagung Portabel Yang Mencurigakan",
+      "path": "gemini/benda/330 Popcorn/popcorn_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.075359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_prasasti.md",
+      "title": "Saga Berondong Batu Ambarawa",
+      "path": "gemini/benda/330 Popcorn/popcorn_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.076361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_printer_dot_matrix.md",
+      "title": "Frekuensi Renyah Kerneli Prima",
+      "path": "gemini/benda/330 Popcorn/popcorn_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.076742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_prosotan.md",
+      "title": "Menuju Dunia Jagung Letup Luncur",
+      "path": "gemini/benda/330 Popcorn/popcorn_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.076742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_proyektor_presentasi.md",
+      "title": "Krisis Jagung Berondong Di Rapat Tahunan",
+      "path": "gemini/benda/330 Popcorn/popcorn_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.077938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_pulau_terpencil.md",
+      "title": "Krisis Kernel di Khatulistiwa",
+      "path": "gemini/benda/330 Popcorn/popcorn_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.077938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_raja_midas.md",
+      "title": "Kemalangan Kuning Renyah",
+      "path": "gemini/benda/330 Popcorn/popcorn_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.078940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_rak_buku.md",
+      "title": "Anomali Butir Jagung di Sektor Pengetahuan",
+      "path": "gemini/benda/330 Popcorn/popcorn_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.078940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_ramalan_bintang.md",
+      "title": "Jagung Berbisik Takdir Keuangan",
+      "path": "gemini/benda/330 Popcorn/popcorn_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.079963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_rautan_pensil.md",
+      "title": "Insiden Sereal Serutan Subatomik",
+      "path": "gemini/benda/330 Popcorn/popcorn_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.079963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_rice_cooker.md",
+      "title": "Letusan Butiran Jagung di Alat Penanak Nasi",
+      "path": "gemini/benda/330 Popcorn/popcorn_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.081141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_rolling_pin_kayu.md",
+      "title": "Jagung Meletus Memang Seharusnya Begitu",
+      "path": "gemini/benda/330 Popcorn/popcorn_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.081141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_ruang_istirahat.md",
+      "title": "Prosedur Operasional Standar Pemletusan Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.082314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_rumah_kaca.md",
+      "title": "Inspeksi Berondong Kaca",
+      "path": "gemini/benda/330 Popcorn/popcorn_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.082314+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "popcorn_rumput.md",
+      "title": "Ledakan Mentega Diatas Halaman Hijau",
+      "path": "gemini/benda/330 Popcorn/popcorn_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.083310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_saham.md",
+      "title": "Algoritma Letupan Jagung dan Kepanikan Finansial",
+      "path": "gemini/benda/330 Popcorn/popcorn_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.083310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_salon_kecantikan.md",
+      "title": "Kilau Jagung Pemikat Jiwa",
+      "path": "gemini/benda/330 Popcorn/popcorn_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.084266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_saluran_got.md",
+      "title": "Krisis Renyah Ibukota",
+      "path": "gemini/benda/330 Popcorn/popcorn_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.085290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_saos_tomat.md",
+      "title": "Popcorn Merah Penyebab Kegaduhan Skala Kelurahan",
+      "path": "gemini/benda/330 Popcorn/popcorn_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.085290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_saripati.md",
+      "title": "Mesin Esensi Jagung Meletus",
+      "path": "gemini/benda/330 Popcorn/popcorn_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.086653+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "popcorn_scrabble.md",
+      "title": "Pertarungan Huruf Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.087214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_script_otomatis.md",
+      "title": "Riwayat Letupan Jagung Otomatis",
+      "path": "gemini/benda/330 Popcorn/popcorn_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.087789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sebatang_bambu.md",
+      "title": "Regulasi Letupan Jagung Berondong",
+      "path": "gemini/benda/330 Popcorn/popcorn_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.087789+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_sekolah_hewan_peliharaan.md",
+      "title": "Ledakan Mentega di Kelas Etiket",
+      "path": "gemini/benda/330 Popcorn/popcorn_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.088803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_seledri.md",
+      "title": "Krisis Renyah Di Lantai Tujuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.088803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_semir_sepatu.md",
+      "title": "Kegemparan Aroma Mentega Aneh",
+      "path": "gemini/benda/330 Popcorn/popcorn_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.088803+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_semprotan_serangga.md",
+      "title": "Senja Hari Kecoak Beraroma Popcorn",
+      "path": "gemini/benda/330 Popcorn/popcorn_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.090270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Misteri Letupan Jagung Kontinental",
+      "path": "gemini/benda/330 Popcorn/popcorn_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.090270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_serbet_meja.md",
+      "title": "Manual Penggunaan Jagung Letup",
+      "path": "gemini/benda/330 Popcorn/popcorn_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.090270+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_serbuk_gergaji.md",
+      "title": "Ledakan Rasa Kayu Manis",
+      "path": "gemini/benda/330 Popcorn/popcorn_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.091735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_seruling.md",
+      "title": "Simfoni Jagung Meletup",
+      "path": "gemini/benda/330 Popcorn/popcorn_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.091735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_servis_online_berbayar.md",
+      "title": "Krisis Renyah Berlangganan Premium",
+      "path": "gemini/benda/330 Popcorn/popcorn_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.092736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Mesin Berondong Pencetus Kegaduhan Minor",
+      "path": "gemini/benda/330 Popcorn/popcorn_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.092736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sinar_matahari.md",
+      "title": "Krisis Jagung di Tengah Terik Mentari",
+      "path": "gemini/benda/330 Popcorn/popcorn_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.093606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sisa_makanan.md",
+      "title": "Ledakan Mentega di Lorong Tiga",
+      "path": "gemini/benda/330 Popcorn/popcorn_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.093606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sistem_gacha.md",
+      "title": "Mesin Berondong Keberuntungan Gagal",
+      "path": "gemini/benda/330 Popcorn/popcorn_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.094636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sistem_operasi_komputer.md",
+      "title": "Insiden Letupan Biner",
+      "path": "gemini/benda/330 Popcorn/popcorn_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.094636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sistem_penanggalan.md",
+      "title": "Hari Ini Jagung Besok Mungkin Tidak",
+      "path": "gemini/benda/330 Popcorn/popcorn_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.094636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_skuter.md",
+      "title": "Misi Suci Pengantaran Jagung Letup",
+      "path": "gemini/benda/330 Popcorn/popcorn_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.096390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_slow_cooking.md",
+      "title": "Prokrastinasi Pangan Pokok",
+      "path": "gemini/benda/330 Popcorn/popcorn_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.096390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sol_sepatu.md",
+      "title": "Kudapan Meletup dan Keausan Alas Kaki yang Tak Terhindarkan",
+      "path": "gemini/benda/330 Popcorn/popcorn_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.097901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sop_ayam.md",
+      "title": "Aroma Mentega di Mangkuk Kaldu",
+      "path": "gemini/benda/330 Popcorn/popcorn_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.097901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_spesimen_yang_diawetkan.md",
+      "title": "Fenomena Jagung Berondong di Aula Fauna Kaku",
+      "path": "gemini/benda/330 Popcorn/popcorn_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.099027+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_spons_cuci_piring.md",
+      "title": "Krisis Kernel dan Kapitulasi Kapas",
+      "path": "gemini/benda/330 Popcorn/popcorn_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.111091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Krisis Jagung Berondong di Lantai Tujuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.112306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Ledakan Jagung di Ruang Arsip",
+      "path": "gemini/benda/330 Popcorn/popcorn_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.113360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_stempel.md",
+      "title": "Ledakan Birokrasi Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.114263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_stiker_anak-anak.md",
+      "title": "Krisis Kernel Kecerahan Nasional",
+      "path": "gemini/benda/330 Popcorn/popcorn_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.114839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_stiker_di_medsos.md",
+      "title": "Jagung Meletup di Era Validasi Digital",
+      "path": "gemini/benda/330 Popcorn/popcorn_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.114839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_stop_kontak_listrik.md",
+      "title": "Ledakan Renyah yang Tertunda",
+      "path": "gemini/benda/330 Popcorn/popcorn_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.115943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_suara_pengumuman.md",
+      "title": "Gendang Telinga Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.115943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_sumur_tua.md",
+      "title": "Jagung Letup Penyumbat Tradisi",
+      "path": "gemini/benda/330 Popcorn/popcorn_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.116946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_surat_jalan_logistik.md",
+      "title": "Insiden Kernel Omega dan Surat Jalan yang Sedikit Rewel",
+      "path": "gemini/benda/330 Popcorn/popcorn_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.116946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_t-rex.md",
+      "title": "Ledakan Jagung Dan Rahang Raksasa",
+      "path": "gemini/benda/330 Popcorn/popcorn_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.116946+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_taksi.md",
+      "title": "Balada Biji Jagung Bermantel Karamel",
+      "path": "gemini/benda/330 Popcorn/popcorn_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.118347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_tali_jemuran.md",
+      "title": "Biji Jagung yang Melawan Takdir di Halaman Belakang",
+      "path": "gemini/benda/330 Popcorn/popcorn_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.118347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_tali_tambang.md",
+      "title": "Ledakan Jagung Di Ujung Tambang",
+      "path": "gemini/benda/330 Popcorn/popcorn_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.119355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_tali_untuk_loncat_tali.md",
+      "title": "Protokol Pengenyalan Jagung Berudara",
+      "path": "gemini/benda/330 Popcorn/popcorn_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.119355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_taman_bermain.md",
+      "title": "Ledakan Jagung Di Zona Riang",
+      "path": "gemini/benda/330 Popcorn/popcorn_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.120358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_taman_kota.md",
+      "title": "Misteri Letupan Jagung Taman Sentosa",
+      "path": "gemini/benda/330 Popcorn/popcorn_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.120791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_taman_safari.md",
+      "title": "Biji Jagung Pemberontak di Rimba Beton",
+      "path": "gemini/benda/330 Popcorn/popcorn_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.121349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_tanda_seru.md",
+      "title": "Letupan Penuh Antusiasme Berlebih",
+      "path": "gemini/benda/330 Popcorn/popcorn_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.121349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_tanda_tanya.md",
+      "title": "Ledakan Pertanyaan Berondong Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.121349+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Meletup Letup",
+      "path": "gemini/benda/330 Popcorn/popcorn_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.122843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_taplak_meja.md",
+      "title": "Ledakan Jagung di Atas Linen Keramat",
+      "path": "gemini/benda/330 Popcorn/popcorn_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.123279+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_teknik_sampling.md",
+      "title": "Riwayat Ledakan Jagung yang Meragukan",
+      "path": "gemini/benda/330 Popcorn/popcorn_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.123279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_telenan_(alas_memotong).md",
+      "title": "Proyeksi Jagung Kembung Presisi Tinggi",
+      "path": "gemini/benda/330 Popcorn/popcorn_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.124318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_telepon_umum_jadul.md",
+      "title": "Ledakan Mentega di Era Sambungan Lambat",
+      "path": "gemini/benda/330 Popcorn/popcorn_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.124911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_teleskop.md",
+      "title": "Fenomena Letupan Jagung di Langit Malam",
+      "path": "gemini/benda/330 Popcorn/popcorn_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.124911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_telur_(hasil_unggas_piaraan).md",
+      "title": "Riwayat Letupan Jagung dan Misteri Unggas Sarapan",
+      "path": "gemini/benda/330 Popcorn/popcorn_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:05.125913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_tepung_tapioka.md",
+      "title": "Krisis Jagung Meletup Global",
+      "path": "gemini/benda/330 Popcorn/popcorn_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.125913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_termos.md",
+      "title": "Pertikaian Termodinamika Butiran Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.125913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_terowongan.md",
+      "title": "Perihal Jagung Mletus Di Bawah Permukaan Aspal",
+      "path": "gemini/benda/330 Popcorn/popcorn_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.127224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_tikar_anyaman.md",
+      "title": "Ledakan Jagung Di Atas Karpet Tradisional",
+      "path": "gemini/benda/330 Popcorn/popcorn_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.127224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_tiket_konser.md",
+      "title": "Butir Jagung Meledak Menuju Nada Sumbang",
+      "path": "gemini/benda/330 Popcorn/popcorn_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.127224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_timbangan_badan.md",
+      "title": "Popcorn Melawan Gravitasi Skala Dapur",
+      "path": "gemini/benda/330 Popcorn/popcorn_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.128226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_tisu_toilet.md",
+      "title": "Fenomena Lengket di Festival Jagung Letup",
+      "path": "gemini/benda/330 Popcorn/popcorn_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.128226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_topi_fedora.md",
+      "title": "Krisis Jagung Berondong Bertopi",
+      "path": "gemini/benda/330 Popcorn/popcorn_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.129579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_topi_timah.md",
+      "title": "Kernel Kebenaran di Bawah Aluminium",
+      "path": "gemini/benda/330 Popcorn/popcorn_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.130099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_tornado.md",
+      "title": "Ledakan Gurih di Langit Jagungrejo",
+      "path": "gemini/benda/330 Popcorn/popcorn_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.130099+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_travel_murah.md",
+      "title": "Manual Perjalanan Jagung Meletus",
+      "path": "gemini/benda/330 Popcorn/popcorn_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.131235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_tupai.md",
+      "title": "Operasi Jagung Letup Di Bawah Pohon Beringin",
+      "path": "gemini/benda/330 Popcorn/popcorn_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.131235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_tutup_botol.md",
+      "title": "Frekuensi Garing Mengguncang Dunia Kedipan Mata",
+      "path": "gemini/benda/330 Popcorn/popcorn_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.132308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_ubin_lantai.md",
+      "title": "Anomali Jagung Letup di Koridor Ketujuh",
+      "path": "gemini/benda/330 Popcorn/popcorn_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.132898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_ukuran_spasi.md",
+      "title": "Ledakan Renyah Regulasi Tipografi",
+      "path": "gemini/benda/330 Popcorn/popcorn_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.132898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_ulat_bulu.md",
+      "title": "Insiden Bulu Jagung Meletup",
+      "path": "gemini/benda/330 Popcorn/popcorn_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.133920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_video_VHS.md",
+      "title": "Konspirasi Kernel dan Gulungan Magnetik",
+      "path": "gemini/benda/330 Popcorn/popcorn_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.133920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "popcorn_wajan_penggorengan.md",
+      "title": "Riwayat Aneh Sebuah Penggorengan Jagung",
+      "path": "gemini/benda/330 Popcorn/popcorn_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.133920+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "popcorn_waterpark.md",
+      "title": "Kolam Ombak Rasa Mentega",
+      "path": "gemini/benda/330 Popcorn/popcorn_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.135240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "popcorn_writer_s_block.md",
+      "title": "Manifesto Jagung Letup Pemantik Ilham",
+      "path": "gemini/benda/330 Popcorn/popcorn_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.135834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "popcorn_zat_besi.md",
+      "title": "Fenomena Jagung Tarik-Menarik",
+      "path": "gemini/benda/330 Popcorn/popcorn_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:05.135834+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 404,
+  "readingTimeMinutes": 2045,
+  "totalFileCount": 404,
+  "totalReadingTimeMinutes": 2045,
+  "lastUpdated": "2025-05-09T03:37:19.307427+00:00"
+}

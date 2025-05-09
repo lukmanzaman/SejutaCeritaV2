@@ -1,0 +1,3365 @@
+{
+  "name": "396 Kerja Part Time",
+  "path": "gemini/benda/396 Kerja Part Time",
+  "files": [
+    {
+      "name": "kerja_part_time_DLC_(Downloadable_Content).md",
+      "title": "Riwayat Gerimis dan Pemasangan Kebahagiaan Digital",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.162539+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_GPU_terbaru.md",
+      "title": "Algoritma Sendok Teh dan Aspirasi Grafis Tinggi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.163802+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_Highlighter_warna-warni.md",
+      "title": "Arsip Warna Warni Hari Kiamat Kecil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.163802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_Mesin_Babbage.md",
+      "title": "Mesin Hitung Hari Gajian",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.164814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_TV_hitam_putih.md",
+      "title": "Spektrum Abu-abu dan Agenda Mengeong",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.164814+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_abakus_sempoa.md",
+      "title": "Perhitungan Presisi Peminum Kopi Pagi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.165845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_acara_17_agustusan.md",
+      "title": "Frekuensi Tawa Nasionalisme Tingkat Kompleks",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.165845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_acara_sains_populer_di_tv.md",
+      "title": "Kontrak Kerja Paruh Waktu Dengan Entropi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.166864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_acara_tv_jadul.md",
+      "title": "Riwayat Getir Penyortir Kaset Uzur",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.166864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_adonan_semen.md",
+      "title": "Konsistensi Abu Abu Kehidupan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.167720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_agenda_kerja.md",
+      "title": "Agenda Harian Untuk Seekor Hamster Kuantum",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.167720+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "kerja_part_time_air_kelapa.md",
+      "title": "Hidrasi Hidrologis Hierarkis",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.168721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_air_putih.md",
+      "title": "Riwayat Singkat Perjuangan Hidrasi Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.168721+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_alat_dapur.md",
+      "title": "Riwayat Pekerjaan Sambilan Penguji Ketahanan Emosional Blender",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.168721+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_alat_kantor.md",
+      "title": "Petualangan Administratif Tingkat Lanjut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.170086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_alat_medis.md",
+      "title": "Mesin Ajaib Penyembuh Segala Geliat Kecil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.170672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_alat_olahraga.md",
+      "title": "Ergonomi Ekstrem Departemen Arsip",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.170672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_alat_pel.md",
+      "title": "Operasi Lantai Mengilap Bermasalah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.171692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_alat_pembuka_botol.md",
+      "title": "Kisah Pembuka Jalan Buntu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.172717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_alat_pembuka_kaleng.md",
+      "title": "Prosedur Operasional Standar Kaleng Bandel",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.172717+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_alat_peraga.md",
+      "title": "Alat Peraga Hari Kiamat Skala Kecil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.173733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_alat_rumah_tangga.md",
+      "title": "Nasibmu Kini Di Tangan Pemanggang Roti",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.173733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_alat_sekolah.md",
+      "title": "Pergulatan Filateli Karet Sintetis",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.174739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_amuba.md",
+      "title": "Kronik Lembur Bersama Protoplasma",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.174739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_anak_magang.md",
+      "title": "Hari Pertama Menuju Dominasi Plantar Global",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.175754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_angin_sepoi-sepoi.md",
+      "title": "Prosedur Standar Operasional Hembusan Lembut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.175754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_angka_keberuntungan.md",
+      "title": "Nasib Ganjil di Jalur Tujuh Tiga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.176780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_angka_sial.md",
+      "title": "Perhitungan Ganjil Pekerjaan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.176780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_animatronik.md",
+      "title": "Perihal Beruang Pesimis dan Formulir Laporan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.177814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_antrian_panjang.md",
+      "title": "Balada Penjaga Garis Tunggu Profesional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.190160+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_api_unggun.md",
+      "title": "Melodi Bara Api di Lembah Sunyi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.191167+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_aromaterapi.md",
+      "title": "Hirup Ini Dan Tetaplah Bekerja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.192172+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_asap_tebal.md",
+      "title": "Karir Cerah di Tengah Kabut Pekat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.194380+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_aspirin.md",
+      "title": "Pil Penyelesai Segala Resah Gundah Gulana",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.199883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_atap_genteng.md",
+      "title": "Harmoni Terakota di Ketinggian",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.200888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_babi_hutan.md",
+      "title": "Simfoni Dengusan Pinggir Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.208450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_baca_pidato.md",
+      "title": "Simfoni Kaus Kaki di Podium Meragukan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.209464+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_bahasa_buatan.md",
+      "title": "Kamus Tanpa Kata dan Kerja Tanpa Guna",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.210958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_bahasa_hewan.md",
+      "title": "Manual Penerjemahan Ocehan Unggas Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.210958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_bahasa_non-verbal.md",
+      "title": "Lowongan Kerja Ini Mungkin Sedikit Mengernyitkan Dahi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.211961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_baju_selam.md",
+      "title": "Lowongan Aneh Di Bawah Permukaan Normalitas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.211961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_baking_soda.md",
+      "title": "Audit Internal Soda Kue",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.211961+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_balai_kota.md",
+      "title": "Misteri Formulir 7B Lapis Tiga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.213398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_balapan_karung.md",
+      "title": "Lompatan Karir Karung Goni Korporat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.213398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_balon_udara_mainan.md",
+      "title": "Operasi Penyelamatan Resep Rahasia",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.214401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_bambu.md",
+      "title": "Orkestra Bambu dan Kegelisahan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.215155+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_banana_split.md",
+      "title": "Anomali Pendingin Pencuci Mulut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.215707+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_bandara.md",
+      "title": "Terminal Terakhir Sebelum Kewarasan Lenyap",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.215707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_bangku_sekolah.md",
+      "title": "Odisey Kursi Kayu dan Ambisi Setengah Matang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.216708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_bantal_leher.md",
+      "title": "Episode Leher Kaku Dunia Kerja Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.217208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_barang_sekali_pakai.md",
+      "title": "Riwayat Singkat Kaus Kaki yang Lenyap Sepihak",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.217208+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "kerja_part_time_baterai.md",
+      "title": "Baterai Itu Membenci Keju",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.218211+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_batu_karang.md",
+      "title": "Biota Bawah Laut Butuh Pekerja Lepas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.218211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_batu_permata.md",
+      "title": "Riwayat Gosok Batu di Kota Kilau Palsu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.218211+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_batu_sungai.md",
+      "title": "Profesi Pemilah Sedimen",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.219599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_bayam(1).md",
+      "title": "Dilema Daun Hijau di Penghujung Senja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bayam(1).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.219599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_bayam.md",
+      "title": "Dilema Daun Hijau di Penghujung Senja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.220602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_belajar_sistem_flashcard.md",
+      "title": "Mengurai Benang Kusut Pikiran dan Kaus Kaki",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.221100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_bengkel_servis_perbaikan.md",
+      "title": "Manual Mesin dan Misteri Hari Selasa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.221100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_benih.md",
+      "title": "Pekerjaan Menyemai Keganjilan Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.222102+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_berburu.md",
+      "title": "Elegi Saringan Teh dan Parfum Murah di Kota Gerimis",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.222102+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kerja_part_time_berlian.md",
+      "title": "Debat Filosofis Batu Akik dan Secangkir Kopi Tubruk",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.223480+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_beton.md",
+      "title": "Konsistensi Struktural Jiwa Semen",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.223480+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_bilangan_tak_berhingga.md",
+      "title": "Lowongan Menggelitik Ketiak Angka",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.224607+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kerja_part_time_bintang_laut.md",
+      "title": "Konsultasi Lima Lengan Biru",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.224607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_bis_kota.md",
+      "title": "Perjalanan Menuju Upah Minimum Regional Bis Paling Rumit",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.226155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_blender_dapur.md",
+      "title": "Riwayat Aneh Si Penghalus Ruang dan Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.227167+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_bola_kristal.md",
+      "title": "Kilau Masa Depan atau Sekadar Debu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.227167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_bonsai.md",
+      "title": "Manifesto Miniatur Kolonel Bambang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.227167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_bor_tanah.md",
+      "title": "Pergulatan Pak Bejo Melawan Gravitasi Lokal",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.228180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_botol_susu_bayi.md",
+      "title": "Operasi Puting Karet Tingkat Lanjut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.228180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_branding_produk.md",
+      "title": "Operasi Pengoles Selai Paling Berbahaya di Dunia",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.229201+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_brownies_coklat.md",
+      "title": "Riwayat Singkat Brownies Ungu dan Kegelisahan Finansial",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.230223+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_buah_apukat.md",
+      "title": "Nasib Getir Si Pemilah Alpukat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.230812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_bubur_(konteks__makanan).md",
+      "title": "Konsistensi Tekstural Adalah Kunci",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.230812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_buket_bunga.md",
+      "title": "Floristika Fatalistik Bapak Purnomo",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.230812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_buku_mewarnai.md",
+      "title": "Manual Pewarnaan Realitas Divisi Sore",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.231938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_buku_pelajaran_bahasa_inggris.md",
+      "title": "Kronik Pembisik Buku Pelajaran di Kota Glumph",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.231938+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_buku_tahunan.md",
+      "title": "Algoritma Kertas Glossy dan Dilema Jam Kerja Fleksibel",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.233187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_buku_teka-teki_silang.md",
+      "title": "Teka Teki Jam Karet Pengisi Perut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.233187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_buku_tulis.md",
+      "title": "Catatan Harian Seorang Penghapus Profesional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.233187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_bumper_cars.md",
+      "title": "Senggolan Hidup Di Arena Berasap",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.234744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_bunga_bangkai.md",
+      "title": "Aroma Karir Kembang Pesing",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.234744+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_bunga_matahari.md",
+      "title": "Petunjuk Aneh Untuk Tanaman Kuning Raksasa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.235746+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_bungkus_dari_daun_pisang.md",
+      "title": "Pembungkus Padi Paling Presisi Se-Jabodetabek",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.235746+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_burung_dodo.md",
+      "title": "Riwayat Singkat Pekerja Paruh Waktu dan Unggas Gempal",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.236667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_cacing_tanah.md",
+      "title": "Geliat Tanah Demi Keseimbangan Dompet",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.236667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_cahaya_bulan.md",
+      "title": "Operasi Pengenceran Sinar Rembulan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.236667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_capybara.md",
+      "title": "Mamalia Paling Tenang Menyimpan Rahasia Paling Ribut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.237964+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_cara_baru_pengawetan_makanan.md",
+      "title": "Kisah Acar yang Kehilangan Semangat Hidup",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.237964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_cat_air.md",
+      "title": "Mandor Berbulu dan Kuas Emosi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.239259+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_caviar.md",
+      "title": "Nasib Kenyal si Mutiara Hitam",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.239259+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_cawan_mangkok.md",
+      "title": "Hikayat Pemoles Cawan Paruh Waktu yang Sedikit Bingung",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.240296+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kerja_part_time_celengan.md",
+      "title": "Riwayat Finansial Sebuah Wadah Tanah Liat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.241534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_cengkeh.md",
+      "title": "Aroma Gaji Minimum Regional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.241534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_centaur.md",
+      "title": "Empat Kuku Mencari Nafkah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.242535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_cerita_versi_revisionis.md",
+      "title": "Kronik Malam Penjaga Sejarah Separuh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.242535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_cheat_game.md",
+      "title": "Panduan Aneh Menguasai Piksel dan Pel",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.242535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_cosplay.md",
+      "title": "Gaji Buta Seragam Aneh",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.243863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_cryptozoology.md",
+      "title": "Lowongan Aneh Di Selokan Basah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.244504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_dadu.md",
+      "title": "Nasib di Ujung Kubus Busa Raksasa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.244504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_daerah_kutub.md",
+      "title": "Panduan Praktis Menggembala Robot Bersayap Dingin",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.245725+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Angka Keramat Keripik Kentang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.245725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Riwayat Karbohidrat Kompleks Seorang Pekerja Lepas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.246727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_dasar_palung_mariana.md",
+      "title": "Magang di Titik Terendah Peradaban",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.246727+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_daun_kering.md",
+      "title": "Kerontokan Musiman Skala Kecil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.246727+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_debu.md",
+      "title": "Balada Pengumpul Partikel Kenangan yang Terlupakan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.248157+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_deja_vu.md",
+      "title": "Manual Operasional Standar Untuk Deja Vu Tingkat Rendah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.248157+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_dendeng.md",
+      "title": "Kisah Sepotong Daging Kering dan Spatula Ajaib",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.249159+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_di_atas_meja_makan.md",
+      "title": "Lipatan Takdir di Atas Formika",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.249754+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_diet_keto.md",
+      "title": "Lemak Baik dan Langit Penuh Roti",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.249754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_diet_paleo.md",
+      "title": "Ensiklopedia Serat dan Santapan Zaman Batu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.250757+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_dispenser.md",
+      "title": "Cairan Kehidupan Kantor Mungkin Agak Hangat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.250757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_dodecahedron.md",
+      "title": "Geometri Lembur Dua Belas Sisi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.252000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_dramatic_entrance.md",
+      "title": "Operandi Kejutan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.252000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_dramatic_exit.md",
+      "title": "Manual Pengoperasian Stapler yang Terlupakan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.252000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_dungeon_gelap.md",
+      "title": "Lowongan Lembah Lumut Lengket",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.253002+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_durian.md",
+      "title": "Manual Aromatik Pekerja Sambilan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.253002+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Agenda Tersembunyi Jamur Gudang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.254191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_efek_placebo.md",
+      "title": "Manuver Profesional Penggembur Atmosfer Urban",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.254191+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_ekspresi_wajah.md",
+      "title": "Manual Pengoperasian Muka",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.255213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_emas_sepuhan.md",
+      "title": "Karier Cemerlang Berbalut Kuningan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.255213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_emoji_dan_atau_emoticon.md",
+      "title": "Petualangan Simbolik di Lembah Piksel",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.256388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_ending_alternatif.md",
+      "title": "Riwayat Retakan Trotoar dan Semangkuk Mi Instan Kebijaksanaan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.257607+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_es_campur.md",
+      "title": "Manifesto Manisan Mengambang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.257607+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_flash_disk.md",
+      "title": "Gigabita Kesialan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.258620+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_font_pairing.md",
+      "title": "Tipografi Penyelamat Keseimbangan Kosmik Atau Sekadar Gaji Tambahan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.258620+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_food_court.md",
+      "title": "Algoritma Kenyang dan Sendok yang Lenyap",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.259870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_foto_orang_penting_di_dinding.md",
+      "title": "Galeri Tatapan Para Leluhur Birokratis",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.259870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_fotokopi.md",
+      "title": "Riwayat Mesin Pengganda Kertas Nomor Tujuh",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.260872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_gado-gado.md",
+      "title": "Nasib Diaduk Dalam Bumbu Kacang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.260872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_game_RPG.md",
+      "title": "Petualangan Epik Mengantar Sup Buntut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.262005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_game_bajakan.md",
+      "title": "Balada Birokrasi Perompak Digital",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.262005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_game_open_world.md",
+      "title": "Logika Paralel Pekerja Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.262005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_ganggang.md",
+      "title": "Operasi Alga Ungu Tujuh Puluhan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.263005+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_gantungan_baju.md",
+      "title": "Gantungkan Nasibmu Disini Kawan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.263779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_garansi.md",
+      "title": "Riwayat Singkat Penguji Kestabilan Awan Cumulonimbus Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.263779+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_gaya_dramatis.md",
+      "title": "Elegi Secangkir Kopi Lukewarm",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.264781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_gayung_air.md",
+      "title": "Nasib Di Ujung Gagang Plastik",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.264781+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_genangan.md",
+      "title": "Manual Navigasi Arus Bawah Upah Minimum",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.264781+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_gergaji.md",
+      "title": "Riwayat Singkat Pemangkas Ranting Provisional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.266144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_gorong-gorong_kota.md",
+      "title": "Elegi Lumpur dan Ambisi Separuh Basah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.267075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_gramafon.md",
+      "title": "Melodi Sengsara Si Penggosok Kuningan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.267075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_green_energy.md",
+      "title": "Dinamo Sepeda untuk Peradaban Masa Depan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.268077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_gula_pasir.md",
+      "title": "Kronik Kristal Kebingungan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.268489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_gulai_kambing.md",
+      "title": "Domba Berdendang di Kuah Santan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.269028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_gurita.md",
+      "title": "Riwayat Lembur Lengan Delapan di Pesisir Ganjil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.269028+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kerja_part_time_hadiah_promo.md",
+      "title": "Balada Tutup Botol dan Pembuka Kaleng Raksasa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.270147+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_halloween.md",
+      "title": "Upah Minimum dan Makhluk Malam Tiruan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.270147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_handuk_mandi.md",
+      "title": "Handuk Penguji Kelayakan Karyawan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.270147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_happily_ever_after.md",
+      "title": "Prosedur Standar Operasional Kebahagiaan Kondisional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.271546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_hiasan_dinding.md",
+      "title": "Bingkai Berbingkai Masalah Kehidupan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.271546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_hidroponik.md",
+      "title": "Sayuran Bernyanyi Butuh Pekerja Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.272666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_higienitas.md",
+      "title": "Kilau Cangkir di Kota Gerimis Abadi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.272666+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kerja_part_time_hitungan_1+1=2.md",
+      "title": "Verifikasi Fundamental Realitas Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.274011+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_hompimpa.md",
+      "title": "Balada Telapak Tangan dan Alam Bawah Sadar Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.274011+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_idle_game.md",
+      "title": "Klik Klik Dapat Duit Sedikit",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.282588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_ikan_bandeng.md",
+      "title": "Riwayat Singkat Sirip Perak",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.283592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_ikan_kepala.md",
+      "title": "Sebuah Karir Singkat di Departemen Kraniologi Basah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.288392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_ikan_sidat.md",
+      "title": "Lendir Kenyamanan Anguilla",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.292571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_ilalang_(alang-alang).md",
+      "title": "Pedoman Mutakhir Pengelolaan Vegetasi Spontan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.294086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_info_genetik_DNA.md",
+      "title": "Kode Genetik Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.294086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_interpretive_dance.md",
+      "title": "Audit Mengayun di Ambang Neraca",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.295089+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Rak Nomor Tiga Menyimpan Mimpi Basah Kemarin Sore",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.295089+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_irigasi.md",
+      "title": "Debit Air dan Derita Finansial Temporer",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.296029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jadwal_mendadak.md",
+      "title": "Balada Balon Pikiran dan Jadwal Yang Labil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.296029+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_jagung.md",
+      "title": "Balada Popcorn Emosional di Persimpangan Senja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.297471+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_jahe.md",
+      "title": "Aroma Kerja Sambilan Rimpang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.297471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jajanan_pasar.md",
+      "title": "Rezeki Seret Rasa Aneh",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.298393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_jaket.md",
+      "title": "Tragedi Termodinamika Sebuah Jaket Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.298393+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jaket_hujan.md",
+      "title": "Mantel Kuning Pembasmi Bebek Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.298393+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_jam_pasir.md",
+      "title": "Nasib Pekerja Paruh Waktu Penghitung Pasir",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.299526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jam_saku.md",
+      "title": "Manual Perbaikan Waktu Edisi Salah Cetak",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.300280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jamu_tradisional.md",
+      "title": "Ramuan Penghilang Senin Pagi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.300280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jamur.md",
+      "title": "Riwayat Lembab Jamur Lumina dan Upah Minimum",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.300280+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_jamur_truffle.md",
+      "title": "Misteri Aroma Gaji di Ruang Bawah Tanah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.301474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_jaring_laba-laba.md",
+      "title": "Pekerjaan Paling Lengket Sedunia",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.301474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_jaring_nelayan.md",
+      "title": "Jala Takdir di Simpang Tiga Dermaga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.302635+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_jaringan_server.md",
+      "title": "Operasi Senyap Pendingin Jiwa Digital",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.302635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jebakan_perangkap.md",
+      "title": "Prosedur Operasional Standar Jebakan Karyawan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.303837+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_jembatan_gantung.md",
+      "title": "Riwayat Pekerjaan Seorang Penyeimbang Amatir",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.303837+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_jepit_rambut.md",
+      "title": "Aksesori Wajib Bagi Pencari Nafkah Ganjil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.305435+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_jepitan_baju.md",
+      "title": "Menjepit Ekspektasi Kinerja Karyawan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.305435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jimat_keberuntungan.md",
+      "title": "Kronik Kerikil Pembawa Rejeki",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.305435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_jump_scare.md",
+      "title": "Manual Kejut Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.306639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kaca_pembesar.md",
+      "title": "Mencari Retak Diantara Kewarasan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.306639+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kafein.md",
+      "title": "Panduan Barista Menuju Kewarasan Semu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.307832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kain_lap.md",
+      "title": "Kain Lap Penentu Nasib Bangsa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.307832+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kain_sutra.md",
+      "title": "Balada Penyetrika Sutra Paruh Waktu di Kota Kipas Angin Patah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.308756+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_kaktus.md",
+      "title": "Manuver Sukulen di Sektor Tujuh Belas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.308756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kaldu.md",
+      "title": "Rahasia Kecil di Panci Berkarat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.309758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_kalender_meja.md",
+      "title": "Hari Selasa Yang Terasa Seperti Rabu Sore",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.309758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kalkun.md",
+      "title": "Manual Pengamatan Unggas Berfilsafat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.310662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kamera_film.md",
+      "title": "Jepretan Nasib Setengah Hari",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.310662+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kamera_pinhole.md",
+      "title": "Fotografi Partikel Primitif di Era Piksel",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.310662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kamera_polaroid.md",
+      "title": "Algoritma Senyum dan Sengkarut Seketika",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.311836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kaos_sablon.md",
+      "title": "Balada Serat Katun dan Spektrum Warna Tak Terduga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.312944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kapak_batu.md",
+      "title": "Riwayat Alat Batu dan Gaji Separuh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.312944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_kapur.md",
+      "title": "Nasib Getas Sebatang Kapur",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.312944+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kapur_barus_(camphor).md",
+      "title": "Aroma Revolusi Bulat Putih",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.313945+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_karat_logam.md",
+      "title": "Korosi Kosmis Pekerja Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.314752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_karet_gelang.md",
+      "title": "Simfoni Elastis di Kota Bengkok",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.314752+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_kari_ayam.md",
+      "title": "Nasib Semangkuk Bumbu dan Kegelisahan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.315754+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_karnaval.md",
+      "title": "Riwayat Singkat Pekerjaan Paling Gemerlap",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.315754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kartu_koleksi.md",
+      "title": "Riwayat Pencari Serpihan Kebahagiaan Bergambar",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.315754+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_kartu_remi.md",
+      "title": "Balada Pengocok Kartu Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.317211+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_karung_goni.md",
+      "title": "Serat Kasar Pengharapan Fana",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.317211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_kastil_kuno.md",
+      "title": "Lowongan Kerja Dengan Prospek Keruntuhan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.317211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kata-kata_motivasi.md",
+      "title": "Manual Pemeliharaan Optimisme Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.318921+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kayu_bakar.md",
+      "title": "Panduan Singkat Menggapai Puncak Karir Pembakaran",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.318921+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_keamanan_siber.md",
+      "title": "Lowongan Aneh Penjaga Piksel",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.319985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kebun_buah.md",
+      "title": "Panen Tanpa Jejak di Ladang Suryo",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.319985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kecap_manis.md",
+      "title": "Insiden Lengket di Lini Produksi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.321028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kecepatan_download.md",
+      "title": "Nasib Gigabyte Pekerja Lepas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.321028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kedelai.md",
+      "title": "Insiden Internasional Kedelai Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.322041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kelinci.md",
+      "title": "Konspirasi Bulu Halus di Lorong Belakang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.322041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_kembang_api.md",
+      "title": "Risalah Ledakan Emosional Nusantara",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.323180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kemenyan.md",
+      "title": "Aroma Penggajian Modern",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.323180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kenaikan_gaji.md",
+      "title": "Gaji Naik Setinggi Awan Stratus Ganjil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.324183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kenaikan_pangkat.md",
+      "title": "Prosedur Standar Penaikan Posisi Separuh Hari",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.324183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kepadatan_penduduk.md",
+      "title": "Sensus Semut Sepanjang Trotoar Sesakpolis",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.325197+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kepunahan_dinosaurus.md",
+      "title": "Pembersihan Akhir Zaman Edisi Promo",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.325197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_keramba_ikan.md",
+      "title": "Logika Lembap Operator Keramba",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.326671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_keramik_antik.md",
+      "title": "Seni Menjaga Guci Agar Tetap Waras",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.327719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_keran_air.md",
+      "title": "Instruksi Basah untuk Jiwa Kering",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.328722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kerang_mutiara.md",
+      "title": "Kilau Lembap Di Ujung Keputusasaan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.328722+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_kertas_kado.md",
+      "title": "Seni Melipat Eksistensi dengan Selotip",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.328722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_kertas_karbon.md",
+      "title": "Replika Hitam Lembaga Antah Berantah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.329793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_keyboard_komputer.md",
+      "title": "Manual Pengetikan Menuju Malapetaka Minor",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.329793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kincir_angin.md",
+      "title": "Manual Pemeliharaan Emosi Turbin Angin",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.330796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kloning_makhluk.md",
+      "title": "Salinan Cadangan Hewan Pengerat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.331798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_klub_debat.md",
+      "title": "Manifesto Tekstil yang Membingungkan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.331798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_kolam_hias.md",
+      "title": "Filosofi Air Keruh dan Ikan Merenung",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.332797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_kolam_renang.md",
+      "title": "Hidup Itu Cair Sobat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.332797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kolong_tempat_tidur.md",
+      "title": "Manual Pemeliharaan Ruang Bawah Ranjang Profesional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.333886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_komik_jepang_(manga).md",
+      "title": "Kegelisahan Statis di Gudang Kertas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.333886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_kompor.md",
+      "title": "Api Unggun Birokrasi Dapur",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.334886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_koper.md",
+      "title": "Bagasi Berwarna Salmon dan Spekulasi Pekerjaan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.334886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kota_obat.md",
+      "title": "Resep Riang Gembira Tanpa Efek Samping Berlebih",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.336689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kota_pintar_(smart_city).md",
+      "title": "Algoritma Trotoar Rasa Vanila",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.336689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kotak_kardus.md",
+      "title": "Kardus Memang Rumit Rupanya",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.337737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kotak_obat.md",
+      "title": "Riwayat Aneh Sekotak Plasebo Pelangi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.337737+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_kotak_pensil.md",
+      "title": "Manual Pengawasan Wadah Grafit",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.338762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kristal_salju.md",
+      "title": "Es Batu Miniatur Yang Merepotkan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.339789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kuburan_kapal.md",
+      "title": "Prosedur Standar Operasional Kesepian Logam",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.339789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kubus_rubik.md",
+      "title": "Rotasi Gaji Per Jam",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.339789+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kuda_nil.md",
+      "title": "Riwayat Mengapung Sang Asisten Kuda Nil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.341372+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kerja_part_time_kue_macaron.md",
+      "title": "Manisnya Misteri Pekerjaan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.341372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kue_mochi.md",
+      "title": "Operasi Kenyal Tengah Malam",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.342374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_kunci_inggris.md",
+      "title": "Membuka Baut Eksistensi Dengan Gaji Minim",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.342839+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kupon_diskon.md",
+      "title": "Kisah Pengumpul Voucher Yang Sedikit Miring",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.342839+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_kupu-kupu.md",
+      "title": "Manual Terbang Rendah Penghasilan Tambahan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.343834+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_kursi_beroda.md",
+      "title": "Dinamika Dorong Derita Demi Duit",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.343834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_label_harga.md",
+      "title": "Riwayat Singkat Pistol Harga dan Nasib Semesta Lokal",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.345035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_labirin.md",
+      "title": "Pekerjaan Paruh Waktu Paling Membingungkan Sejagat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.345035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lada_hitam.md",
+      "title": "Menggiling Kemungkinan Setiap Sore",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.346037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lagu_anak-anak.md",
+      "title": "Kisah Getar Bebek Karet Larut Malam",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.346037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lagu_jadul.md",
+      "title": "Gema Usang Penghasil Uang Saku",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.346037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lagu_pengantar_tidur.md",
+      "title": "Serenada Mesin Fotokopi di Jam Lembur",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.347378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lampion.md",
+      "title": "Operasi Iluminasi Felin Akustik",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.347378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lampu_petromax.md",
+      "title": "Luminositas Paruh Waktu yang Meragukan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.347378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lampu_sorot.md",
+      "title": "Pijar Kebingungan Di Jam Kerja Ketiga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.348380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lampu_tidur.md",
+      "title": "Proyeksi Cahaya Remang Menuju Kekacauan Finansial",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.348380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_latihan_kebugaran.md",
+      "title": "Dilema Elastisitas Kaus Kaki dan Otot Trisep",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.349715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_layang-layang.md",
+      "title": "Balada Benang Kusut dan Angin Berbisik Rasa Vanila",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.349715+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_layout_dark_mode.md",
+      "title": "Pendar Redup di Departemen Senja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.350687+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_lebah.md",
+      "title": "Balada Budi dan Dengungan Ketiga Sore",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.351367+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kerja_part_time_lemak_nabati.md",
+      "title": "Mengoles Emosi Dengan Margarin",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.352392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lemari_laci.md",
+      "title": "Riwayat Singkat Korespondensi Kabinet Besi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.352392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lilin_ulang_tahun.md",
+      "title": "Perihal Efisiensi Hembusan dan Harapan Manufaktur",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.353410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_loket.md",
+      "title": "Formulir F17B Yang Hilang Akal",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.353410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_lumpur.md",
+      "title": "Traktat Terendam dan Sepatu Bot Sebelah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.354433+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "kerja_part_time_mahkota.md",
+      "title": "Riwayat Singkat Sebuah Hiasan Kepala Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.354433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_mahluk_mitologi.md",
+      "title": "Riwayat Lembur Bersama Biduan Gaib",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.355458+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kerja_part_time_main_hujan.md",
+      "title": "Protokol Presipitasi Personal yang Bermasalah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.355458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_majalah_fesyen.md",
+      "title": "Riwayat Singkat Stapler Berkilau di Dunia Mode Ibu Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.355458+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_makanan_beku.md",
+      "title": "Di Bawah Nol Derajat Ambisi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.356501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_makanan_impor.md",
+      "title": "Petualangan Gastronomi di Lorong Sembilan Belas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.357526+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_makanan_manis.md",
+      "title": "Manisnya Lembur Sampai Lupa Daratan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.357526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_makanan_mentah.md",
+      "title": "Balada Pekerja Paruh Waktu dan Salmon Suspect",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.357526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_manisan.md",
+      "title": "Logika Lengket Dunia Permen",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.358955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_map_folder.md",
+      "title": "Saga Pengantar Map Realitas Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.358955+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_marmer.md",
+      "title": "Kilau Batu Abadi Pengikis Kewarasan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.359957+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_masker_wajah.md",
+      "title": "Riwayat Lembap Sang Pencerah Trotoar",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.359957+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_mata_kucing.md",
+      "title": "Observasi Nokturnal Seorang Pekerja Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.360957+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_medali.md",
+      "title": "Kilau Logam dan Pekerjaan Aneh di Lorong Belakang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.360957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_medusa.md",
+      "title": "Rambut Keriting Yang Sangat Hidup",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.362018+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_meja_bundar_ksatria.md",
+      "title": "Lowongan Ksatria Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.362018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_meme_lucu.md",
+      "title": "Keajaiban di Kedai Kopi Digital",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.362976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_menanam_padi.md",
+      "title": "Karir Cemerlang di Antara Batang Padi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.362976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_mengukus_(steaming).md",
+      "title": "Riwayat Uap dan Sepiring Sambal Langka",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.363944+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_mentega.md",
+      "title": "Mentega Memang Licin Tapi Karir Lebih Licin",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.363944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_mercusuar.md",
+      "title": "Operasi Senyap Pengusir Silau",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.364980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_meriam.md",
+      "title": "Proyektil Nutrisi Unggas Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.364980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_mesin_diesel.md",
+      "title": "Dengkur Puitis Sang Logam Tua",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.366212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_mesin_jet.md",
+      "title": "Manual Perakitan Mesin Jet Untuk Pemula Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.366212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_mesin_tik.md",
+      "title": "Mesin Ketik Penyulam Keanehan di Lorong Belakang Toko Kelontong",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.367708+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_mesin_uap.md",
+      "title": "Mesin Pekerja Sambilan Berasap",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.367708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_meteor_jatuh.md",
+      "title": "Batu Kosmik Pengganggu Jam Istirahat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.368721+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_mikrotransaksi.md",
+      "title": "Balada Kredit Kelip di Oktavius Minor",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.368721+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_minotaur.md",
+      "title": "Lika Liku Labirin Lamaran Kerja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.369745+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_minuman_kaleng.md",
+      "title": "Riwayat Ganjil Shift Malam Berkafein",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.369745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_minyak_goreng.md",
+      "title": "Pelumas Karir Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.370772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_mixer_kue.md",
+      "title": "Riwayat Singkat Pengaduk Adonan Sentimental",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.371203+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_monopoli.md",
+      "title": "Nasib Pekerja Paruh Waktu Penentu Keberuntungan Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.371989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_monumen.md",
+      "title": "Kronik Pekerja Lepas di Tugu Kesia-siaan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.371989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Manual Singkat Menggosok Reptil Raksasa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.372991+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_nail_art.md",
+      "title": "Kuku Kutukan Kosmik Partikelir",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.372991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_nama_produk.md",
+      "title": "Perjuangan Menjajakan Keharmonisan Pribadi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.372991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_neanderthal.md",
+      "title": "Grok Menggiling Kopi Pagi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.374384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_night_market.md",
+      "title": "Frekuensi Kerdip Penentu Anggaran Rumah Tangga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.374384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_nitrogen_cair.md",
+      "title": "Dinginnya Honor Lembur Tak Terduga Itu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.375387+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_nonton_maraton_(binge_watching).md",
+      "title": "Hidup Adalah Piring Popcorn Basi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.375919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_oksigen.md",
+      "title": "Regulator Udara Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.375919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_oli_mesin.md",
+      "title": "Balada Pelumas Jiwa Kendaraan Roda Empat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.376921+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_oven_(utk_makanan).md",
+      "title": "Balada Penghangat Adonan di Kota Remang-Remang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.376921+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kerja_part_time_pabrik.md",
+      "title": "Senandung Mesin Pemecah Semangat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.377950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_pajangan.md",
+      "title": "Keganjilan Penata Buah Keramik Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.378692+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kerja_part_time_pameran_budaya.md",
+      "title": "Upah Minimum Kebudayaan Regional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.378692+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_panci_presto.md",
+      "title": "Tekanan Jiwa Skala Industri Rumahan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.379704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pandangan_alternatif.md",
+      "title": "Profesi Penenang Beton Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.379704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_panel_kontrol.md",
+      "title": "Operasi Panel Paling Penting Sedunia",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.380918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_paradoks.md",
+      "title": "Loker Nomor Empat dan Ketidakpastian Jam Pulang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.380918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_partikel_subatomik.md",
+      "title": "Pekerjaan Paruh Waktu yang Anehnya Mengecil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.381978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pasar_malam.md",
+      "title": "Balada Balon Ungu dan Gravitasi Perasaan di Pasar Malam",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.382589+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_pasar_ternak.md",
+      "title": "Lowongan Dengan Konsekuensi Hewani Tak Terduga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.382589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pasir_hisap.md",
+      "title": "Panduan Karir Sedikit Lengket",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.382589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_patung_manusia_salju.md",
+      "title": "Profesi Pendingin Suasana Profesional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.383708+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Riwayat Singkat Penguras Dompet Profesional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.383708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_payung.md",
+      "title": "Profesi Pelindung Kepala Dari Tetesan Langit",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.385010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_pejabat_penting.md",
+      "title": "Instruksi Manual Bagi Pengamat Awan Dalam Ruangan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.385010+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_pelapisan_krom.md",
+      "title": "Bimo dan Misteri Kilauan Abadi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.386013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pelet_makanan_ternak.md",
+      "title": "Pelet Pencerah Pikiran Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.386512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_pembajakan_(konteks_pertanian).md",
+      "title": "Riwayat Aneh Verifikator Sayuran Malam Hari",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.386512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pemotong_kuku.md",
+      "title": "Profesi Mulia Pemangkas Kutikula",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.387674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_penanda_buku.md",
+      "title": "Manual Pelipatan Nasib Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.387674+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_penghapus_karet.md",
+      "title": "Penghapus Pikiran Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.387674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_penghapus_papan_tulis.md",
+      "title": "Nasib Aneh Seorang Penggosok Debu Profesional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.389013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_penimbunan_(hoarding_disorder).md",
+      "title": "Gunung Seribu Satu Bungkus Mi Instan Kedaluwarsa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.389013+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_penjilidan.md",
+      "title": "Lembaran Takdir Terlipat Rapi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.390017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_penumbuh_rambut.md",
+      "title": "Problem Folikel Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.390516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_penyeberangan_jalan.md",
+      "title": "Zebra Cross Bukan Sembarang Garis",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.390516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pepaya.md",
+      "title": "lowongan_kerja_papaya",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.391519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_percetakan.md",
+      "title": "Mesin Cetak Berbisik Ungu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.391519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pergerakan_saham.md",
+      "title": "Perihal Kaus Kaki dan Kejatuhan Pasar Modal",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.391519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_perhiasan_imitasi.md",
+      "title": "Kilauan Plastik Mengubah Nasib Semut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.392845+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_permainan_bekel.md",
+      "title": "Memoar Seorang Pemantul Profesional Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.392845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_permainan_roguelike.md",
+      "title": "Panduan Kurir Antar Dimensi Saku",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.393847+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_permainan_tebak_kata.md",
+      "title": "Kamus Kiamat di Kantor Sementara",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.394319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_perpustakaan.md",
+      "title": "Pergulatan Desibel di Lorong Fiksi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.394319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_persediaan.md",
+      "title": "Rekapitulasi Stok Kesunyian dan Angin Kemarin",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.395321+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_piala_kemenangan.md",
+      "title": "Partikel Prestise Paling Muskil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.395321+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Insiden Beige Yang Hampir Tak Terjadi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.395321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pintu_keluar.md",
+      "title": "Manual Operasional Standar Untuk Tidak Keluar",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.396787+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_pipa_pvc.md",
+      "title": "Profesi Penyambung Pralon Profesional Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.397791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pipa_rokok.md",
+      "title": "Operasi Harmonisasi Kaus Kaki",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.397791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_piramid.md",
+      "title": "Struktur Fondasi Kehidupan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.398958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_plat_nomer_kendaraan.md",
+      "title": "Perburuan Angka Keramat Roda Empat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.399970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pohon_sakura.md",
+      "title": "Karir Singkat Pemoles Kuncup Merah Jambu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.399970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pojok_terpencil_kota.md",
+      "title": "Manual Bertahan Hidup di Kelontong Remang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.400977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_pompa_vakum.md",
+      "title": "Tekanan Rendah Pikiran Tinggi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.400977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_popcorn.md",
+      "title": "Manifesto Mentega dan Konspirasi Jagung",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.402005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_powerbank.md",
+      "title": "Energi Cadangan Untuk Jiwa Yang Lelah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.402005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_prasasti.md",
+      "title": "Monumen Penghasil Uang Receh",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.403013+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_printer_dot_matrix.md",
+      "title": "Simfoni Mekanis Pekerja Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.404027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_proposal_bisnis.md",
+      "title": "Proposal Pasar Perasaan Bekas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.404027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_prosotan.md",
+      "title": "Pekerjaan Paruh Waktu Paling Meluncur Sedunia",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.405041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_proyektor_presentasi.md",
+      "title": "Proyeksi Profesionalisme Paling Parsial",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.405041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_pusat_oleh-oleh_khas.md",
+      "title": "Ketika Blangkon Bisa Curhat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.406046+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_raja_midas.md",
+      "title": "Sentuhan Seratus Rupiah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.407049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_rak_buku.md",
+      "title": "Manual Presisi Pengaturan Sampul Keras",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.407049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_ramalan_bintang.md",
+      "title": "Nasib Sementara di Gerai Kopi Kosmik",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.408049+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_rapat_rutin.md",
+      "title": "Pertemuan Paripurna Pengasah Pensil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.408049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_rautan_pensil.md",
+      "title": "Departemen Optimalisasi Ujung Tumpul",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.409059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Makhluk Aneh Jam Lembur",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.409059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_rice_cooker.md",
+      "title": "Strategi Memasak Nasi Demi Gaji Minim",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.410062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_roda_keberuntungan.md",
+      "title": "Roda Nasib dan Separuh Gaji Lainnya",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.410062+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_roller_coaster.md",
+      "title": "Prosedur Operasional Standar Ketidakpastian",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.410062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_rolling_pin_kayu.md",
+      "title": "Adonan Malam dan Konspirasi Penggilas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.411442+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_ruang_guru.md",
+      "title": "Ruang Istirahat Para Pendidik Absurd",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.411442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_ruang_istirahat.md",
+      "title": "Nasib Paruh Waktu Penyortir Stiker Kedaluwarsa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.412443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_rumah_kaca.md",
+      "title": "Balada Kaus Kaki Belang dan Fotosintesis Perasaan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.412443+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_rumput.md",
+      "title": "Saga Sepetak Hijau yang Punya Pendirian Teguh",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.413727+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "kerja_part_time_sabuk_pengaman.md",
+      "title": "Prosedur Standar Pengikatan Diri",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.413727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_sabun_cuci_tangan.md",
+      "title": "Menggosok Nasib Satu Tetes Sekaligus",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.414727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_saham.md",
+      "title": "Algoritma Alpukat Pengubah Nasib",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.414727+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_salon_kecantikan.md",
+      "title": "Lembaga Pengkilap Rambut Dan Ego",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.415927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_saluran_got.md",
+      "title": "Riwayat Singkat Operator Cairan Residual",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.415927+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_santan_kelapa.md",
+      "title": "Riwayat Getir Penguji Getah Kelapa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.416927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_saos_tomat.md",
+      "title": "Nasib Merah di Penghujung Shift",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.416927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_saripati.md",
+      "title": "Saga Pemerasan Intisari Hari Selasa yang Bandel",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.418056+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_scrabble.md",
+      "title": "Perburuan Vokal di Jam Senggang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.418056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_script_otomatis.md",
+      "title": "Algoritma Ambisius Hari Selasa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.419056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_seafood.md",
+      "title": "Rahasia Dapur Laut Dalam Tanpa Peta",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.419056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Tiket Terusan Menuju Entah Berantah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.420095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_sebatang_bambu.md",
+      "title": "Bambu Yang Mengerti Akuntansi Tingkat Lanjut",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.420095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_sekolah_hewan_peliharaan.md",
+      "title": "Riwayat Seekor Teko Teh yang Bocor dan Sedikit Kucing Melankolis",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.421095+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_seledri.md",
+      "title": "Kilau Krenyes yang Meresahkan Jiwa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.421095+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_semir_sepatu.md",
+      "title": "Kilap Sepatu di Ambang Kepunahan Cicak",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.422146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_semprotan_serangga.md",
+      "title": "Riwayat Singkat Pengarsipan dan Kutu Buku Temporal",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.422146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Hari Ketika Sendok Berhenti Bernyanyi Serempak",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.423146+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "kerja_part_time_serat_optik.md",
+      "title": "Koneksi Malam yang Agak Goyah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.423146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_serbet_meja.md",
+      "title": "Riwayat Lipatan Ganjil Di Sudut Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.424203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_serbuk_gergaji.md",
+      "title": "Riwayat Debu Kayu di Kota Gerimis Abadi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.424203+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_seruling.md",
+      "title": "Peniup Pipa Pengusir Pelanggan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.425204+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_servis_online_berbayar.md",
+      "title": "Algoritma Permintaan Maaf Terprogram",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.425204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_shower_gel.md",
+      "title": "Mandi Pagi dan Proyeksi Produktivitas Perusahaan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.426249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ensiklopedia Rute Melankolis Kota Pinggiran",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.426249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_sinar_matahari.md",
+      "title": "Petaka Kilau Sang Surya di Jam Kerja Fleksibel",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.426249+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_singgasana.md",
+      "title": "Lowongan Paruh Waktu Posisi Duduk Strategis",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.427711+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_sisa_makanan.md",
+      "title": "Hidangan Kemarin Penyelamat Peradaban",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.428856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_sistem_gacha.md",
+      "title": "Roda Keberuntungan Kafe Kopi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.429863+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_sistem_penanggalan.md",
+      "title": "Manual Hari Libur yang Hilang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.439943+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_skuter.md",
+      "title": "Pergulatan Filosofis Roda Karet",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.440944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_slow_cooking.md",
+      "title": "Pergolakan Gastronomis Berkecepatan Rendah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.440944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_sol_sepatu.md",
+      "title": "Profesi Alas Kaki Paling Stabil Sejagat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.441944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_sop_ayam.md",
+      "title": "Misteri Kaldu Pencerah Jiwa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.441944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_sop_buntut.md",
+      "title": "Kronik Sendok Garpu dan Turbulensi Gastronomik",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.442949+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_spesimen_yang_diawetkan.md",
+      "title": "Arsip Keabadian Beraroma Formalin",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.442949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_spons_cuci_piring.md",
+      "title": "Kisah Busa Pembersih Piring yang Menganggap Dirinya Maestro",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.443951+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Balada Pengukur Energi Pekerja Lepas di Kota Amplas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.443951+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Perang Suci Penjepit Kertas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.445086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_stasiun_kereta_api.md",
+      "title": "Riwayat Sapu dan Angin Ngeselin di Gambut Merah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.445086+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_stempel.md",
+      "title": "Stempel Ungu Penentu Gerimis Sore",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.446088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_stiker_anak-anak.md",
+      "title": "Profesi Perekat Profesional Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.446685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_stop_kontak_listrik.md",
+      "title": "Karir Bertegangan Rendah",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.446685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_suara_pengumuman.md",
+      "title": "Dentuman Frekuensi yang Menggelitik Kantong Kempes",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.447687+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_sumur_tua.md",
+      "title": "Sumur Tak Berdasar Kesempatan Kerja Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.447687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_superfood.md",
+      "title": "Cari Duit Lewat Bubuk Ajaib",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.447687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_surat_jalan_logistik.md",
+      "title": "Nasib Kertas Keramat Pengantar Paket",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.449117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_sushi_sashimi.md",
+      "title": "Riwayat Singkat Pergulatan Budi Dengan Ikan Mentah dan Filsafat Jam Kerja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.449117+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_t-rex.md",
+      "title": "Hari Selasa Bersama Dinosaurus Pengemas Barang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.450120+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_tali_jemuran.md",
+      "title": "Simfoni Senar Sintetis di Sela Seng Sengit",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.450567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_tali_rafia.md",
+      "title": "Ikatan Nasib di Gudang Gema",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.450567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_tali_tambang.md",
+      "title": "Simpul Nasib di Gudang Benang Raksasa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.451571+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "kerja_part_time_tali_untuk_loncat_tali.md",
+      "title": "Lowongan Lompatan Lumayan Labil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.451571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_taman_bermain.md",
+      "title": "Hari Pertama yang Sedikit Lengket",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.452739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_taman_kota.md",
+      "title": "Riwayat Pekerjaan Paruh Waktu di Taman Paling Biasa Saja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.452739+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "kerja_part_time_taman_safari.md",
+      "title": "Kebun Binatang Sore Hari Penuh Kejutan Ganjil",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.453741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_tanda_seru.md",
+      "title": "Riwayat Singkat Pemoles Tipografi Profesional Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.453741+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_tanda_tanya.md",
+      "title": "Misteri Tipografi Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.454936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_tanduk_rusa.md",
+      "title": "Logika Runcing Pekerjaan Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.454936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_taplak_meja.md",
+      "title": "Kain Penentu Keseimbangan Kosmik Lokal",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.455938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_teknik_sampling.md",
+      "title": "Enumerasi Probabilitas Kebosanan Kota",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.455938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_teko_minuman.md",
+      "title": "Teko yang Mungkin Memendam Dendam Kesumat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.456885+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_telenan_(alas_memotong).md",
+      "title": "Nasib Terpotong-potong Sang Pekerja Lepas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.456885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_telepon_umum_jadul.md",
+      "title": "Resonansi Koin Salah Sisi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.457887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_teleskop.md",
+      "title": "Pengamat Langit Paruh Waktu Menemukan Debu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.457887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_telur_(hasil_unggas_piaraan).md",
+      "title": "Riwayat Singkat Perburuan Omelet Kosmik",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:35.457887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_tenaga_surya.md",
+      "title": "Terang Yang Aneh Di Atap Itu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.459290+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_tepung_tapioka.md",
+      "title": "Memoar Seorang Pengemas Partikel Misterius",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.459290+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_tepung_terigu.md",
+      "title": "Riwayat Singkat Spatula Penenang Emosi Adonan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.460293+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_termometer.md",
+      "title": "Nasib Pengukur Dengkuran Urban",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.460293+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_termos.md",
+      "title": "Riwayat Termal Seorang Pekerja Paruh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.461998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_terowongan.md",
+      "title": "Portal Pengukur Langkah Kaki Profesional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.461998+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_terumbu_karang.md",
+      "title": "Senandung Sengau Sang Koral Bahagia",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.461998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_tikar_anyaman.md",
+      "title": "Kisah Helai-Helai Pandan Penggeser Realita",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.463871+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "kerja_part_time_tiket_konser.md",
+      "title": "Perjuangan SemiHeroik Menuju Simfoni Pekak Telinga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.463871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_timbangan_badan.md",
+      "title": "Neraca Nirlaba Nasib Nomplok",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.464873+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_tirai_jendela.md",
+      "title": "Simfoni Bambu di Ambang Senja",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.464873+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "kerja_part_time_tisu_toilet.md",
+      "title": "Gulungan Takdir di Lantai Tiga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.465875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_topi_fedora.md",
+      "title": "Insiden Fedora di Lorong Tujuh Belas",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.465875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_topi_timah.md",
+      "title": "Protokol Aluminium Divisi Sementara",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.465875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_tornado.md",
+      "title": "Fenomena Lokal Tak Terduga",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.467307+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_travel_murah.md",
+      "title": "Balada Penggeser Kaleng dan Pelancong Nekat",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.467794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_tupai.md",
+      "title": "Kekacauan Kacang di Taman Kencana",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.467794+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_tutup_botol.md",
+      "title": "Konspirasi Plastik Berulir",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.468796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_uang_mainan.md",
+      "title": "Koin Kelinci dan Konspirasi Karet Gelang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.468796+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_ubin_lantai.md",
+      "title": "Pekerjaan Paling Rata Sedunia",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.469734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_ukuran_spasi.md",
+      "title": "Jarak Antar Huruf Menentukan Nasib Bangsa",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.469734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_ulat_bulu.md",
+      "title": "Protokol Pemilahan Serat Berjalan",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.470737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_video_VHS.md",
+      "title": "Riwayat Singkat Pemutar Pita Usang",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.470737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_visual_novel.md",
+      "title": "Simulasi Kencan Dengan Upah Minimum Regional",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.470737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_voucher_belanja.md",
+      "title": "Perihal Serangga Nokturnal dan Validitas Diskon",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.472125+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kerja_part_time_wahana_rumah_hantu.md",
+      "title": "Spektrum Sengsara Separuh Waktu",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.472125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_wajan_penggorengan.md",
+      "title": "Nasib Teflon di Jam Sibuk",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.473127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kerja_part_time_waterpark.md",
+      "title": "Peluncur Air Menuju Misteri Administratif",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.473585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kerja_part_time_writer_s_block.md",
+      "title": "Monolog Kol Rebus dan Teko Pengusik Mimpi",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.473585+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "kerja_part_time_zat_besi.md",
+      "title": "Magnetisme Moneter Muram",
+      "path": "gemini/benda/396 Kerja Part Time/kerja_part_time_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:35.474587+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 479,
+  "readingTimeMinutes": 2815,
+  "totalFileCount": 479,
+  "totalReadingTimeMinutes": 2815,
+  "lastUpdated": "2025-05-09T03:38:30.690993+00:00"
+}

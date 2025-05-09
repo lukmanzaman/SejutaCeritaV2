@@ -1,0 +1,3330 @@
+{
+  "name": "227 Stempel",
+  "path": "gemini/benda/227 Stempel",
+  "files": [
+    {
+      "name": "stempel_DLC_(Downloadable_Content).md",
+      "title": "Cap Pos Kilat Konten Unduhan Aneh",
+      "path": "gemini/benda/227 Stempel/stempel_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:19.838811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_GPU_terbaru.md",
+      "title": "Cap Kekuasaan dan Piksel Kebingungan",
+      "path": "gemini/benda/227 Stempel/stempel_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.841116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_Highlighter_warna-warni.md",
+      "title": "Departemen Klasifikasi Rona dan Ketukan Tinta",
+      "path": "gemini/benda/227 Stempel/stempel_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.841116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_Mesin_Babbage.md",
+      "title": "Cap Capung Capai Cakap",
+      "path": "gemini/benda/227 Stempel/stempel_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.841116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_TV_hitam_putih.md",
+      "title": "Cap Birokrasi dan Interferensi Gelombang Katoda",
+      "path": "gemini/benda/227 Stempel/stempel_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.842212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_abakus_sempoa.md",
+      "title": "Perkara Cap Jempol Kaki Gurita",
+      "path": "gemini/benda/227 Stempel/stempel_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.842212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_abominable_snowman.md",
+      "title": "Legitimasi Kaki Besar Berbulu Putih",
+      "path": "gemini/benda/227 Stempel/stempel_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.843333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_acara_17_agustusan.md",
+      "title": "Cap Legendaris di Pesta Rakyat Aneh Bin Ajaib",
+      "path": "gemini/benda/227 Stempel/stempel_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.843333+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_acara_sains_populer_di_tv.md",
+      "title": "Stempel Kuantum Pak Tua Kencur",
+      "path": "gemini/benda/227 Stempel/stempel_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.844483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_acara_tv_jadul.md",
+      "title": "Riwayat Absurd Sebuah Stempel Televisi",
+      "path": "gemini/benda/227 Stempel/stempel_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.844483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_adonan_semen.md",
+      "title": "Cap Sahih Beton Basah",
+      "path": "gemini/benda/227 Stempel/stempel_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.844483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_agenda_kerja.md",
+      "title": "Cap Kekacauan Birokrasi Tingkat Lanjut",
+      "path": "gemini/benda/227 Stempel/stempel_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.845620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_air_putih.md",
+      "title": "Misteri Stempel Basah dan Gelas yang Terlalu Polos",
+      "path": "gemini/benda/227 Stempel/stempel_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.845620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_alat_dapur.md",
+      "title": "Pergumulan Filateli Peralatan Sendok Garpu",
+      "path": "gemini/benda/227 Stempel/stempel_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.846774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_alat_kantor.md",
+      "title": "Cap Kiamat di Departemen Korespondensi",
+      "path": "gemini/benda/227 Stempel/stempel_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.846774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_alat_medis.md",
+      "title": "Prosedur Cap Jempol Dokter Bedah",
+      "path": "gemini/benda/227 Stempel/stempel_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.846774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_alat_olahraga.md",
+      "title": "Cap Kebugaran Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.847924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_alat_pel.md",
+      "title": "Prosedur Standar Pembersihan Noda Lantai",
+      "path": "gemini/benda/227 Stempel/stempel_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.847924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_alat_pembuka_botol.md",
+      "title": "Cap Tumpul Stempel Krusial",
+      "path": "gemini/benda/227 Stempel/stempel_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.849092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_alat_pembuka_kaleng.md",
+      "title": "Pentingnya Validasi Tingkat Tujuh",
+      "path": "gemini/benda/227 Stempel/stempel_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.849092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_alat_rumah_tangga.md",
+      "title": "Perangko Penyebab Blender Ngambek",
+      "path": "gemini/benda/227 Stempel/stempel_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.850219+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_alat_sekolah.md",
+      "title": "Balada Pensil 2B yang Terlupakan Waktu",
+      "path": "gemini/benda/227 Stempel/stempel_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.850219+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_aliran_minimalis.md",
+      "title": "Manifesto Stampel Zen",
+      "path": "gemini/benda/227 Stempel/stempel_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.851325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_amuba.md",
+      "title": "Regulasi Organisme Bersel Tunggal di Lingkungan Perkantoran",
+      "path": "gemini/benda/227 Stempel/stempel_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.851325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_anak_magang.md",
+      "title": "Petaka Stempel Divisi Bunga Plastik",
+      "path": "gemini/benda/227 Stempel/stempel_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.852448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_angin_sepoi-sepoi.md",
+      "title": "Birokrasi Berhembus Pelan Tapi Pasti",
+      "path": "gemini/benda/227 Stempel/stempel_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.852448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_angka_keberuntungan.md",
+      "title": "Birokrasi Angka Mujur yang Menjengkelkan",
+      "path": "gemini/benda/227 Stempel/stempel_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.853692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_angka_sial.md",
+      "title": "Cap Keramat dan Penanak Nasi Pesimis",
+      "path": "gemini/benda/227 Stempel/stempel_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.853692+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_animatronik.md",
+      "title": "Mesin Pengetok Nasib Rakyat",
+      "path": "gemini/benda/227 Stempel/stempel_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.853692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_antrian_panjang.md",
+      "title": "Prosedur Cap Tiga Belas Ketukan",
+      "path": "gemini/benda/227 Stempel/stempel_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.854854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_api_unggun.md",
+      "title": "Perkara Cap Basah di Tepi Bara Membara",
+      "path": "gemini/benda/227 Stempel/stempel_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.854854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_apokalips_zombie.md",
+      "title": "Stempel Pembawa Petaka Atau Entahlah",
+      "path": "gemini/benda/227 Stempel/stempel_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.855986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_aromaterapi.md",
+      "title": "Birokrasi Wangi dan Cap Anti Gundah",
+      "path": "gemini/benda/227 Stempel/stempel_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.855986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_asap_tebal.md",
+      "title": "Prosedur Pengecapan Melalui Kabut Pekat",
+      "path": "gemini/benda/227 Stempel/stempel_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.857101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_asinan_acar.md",
+      "title": "Cap Basah Penyebab Resah",
+      "path": "gemini/benda/227 Stempel/stempel_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.857101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_aspirin.md",
+      "title": "Proklamasi Karet Merah Penghilang Pening",
+      "path": "gemini/benda/227 Stempel/stempel_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.858272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_atap_genteng.md",
+      "title": "Cap Keramik di Mahkota Bocor",
+      "path": "gemini/benda/227 Stempel/stempel_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.858272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_babi_hutan.md",
+      "title": "Dekrit Moncong Lembap",
+      "path": "gemini/benda/227 Stempel/stempel_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.859419+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_baca_pidato.md",
+      "title": "Perkara Capung Perkasa dan Daftar Belanja Sambal Terasi",
+      "path": "gemini/benda/227 Stempel/stempel_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.859419+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_bahasa_buatan.md",
+      "title": "Cap Jempol Berbahasa Aneh",
+      "path": "gemini/benda/227 Stempel/stempel_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.860560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bahasa_hewan.md",
+      "title": "Cap Kebenaran Fauna Lokal",
+      "path": "gemini/benda/227 Stempel/stempel_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.860560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bahasa_non-verbal.md",
+      "title": "Cap Jempol Menandakan Keraguan Tertinggi",
+      "path": "gemini/benda/227 Stempel/stempel_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.860560+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_baju_selam.md",
+      "title": "Perangko Basah Birokrasi Laut Dalam",
+      "path": "gemini/benda/227 Stempel/stempel_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.861713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_baking_soda.md",
+      "title": "Riwayat Singkat Tepung Pembuat Masalah",
+      "path": "gemini/benda/227 Stempel/stempel_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.861713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_balai_kota.md",
+      "title": "Cap Kekuasaan Karet Merah",
+      "path": "gemini/benda/227 Stempel/stempel_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.862889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_balapan_karung.md",
+      "title": "Perjuangan Administratif Karung Goni",
+      "path": "gemini/benda/227 Stempel/stempel_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.862889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_balon_udara_mainan.md",
+      "title": "Cap Karet Terbang Rendah",
+      "path": "gemini/benda/227 Stempel/stempel_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.864006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bambu.md",
+      "title": "Stempel Peradaban Bambu Runcing",
+      "path": "gemini/benda/227 Stempel/stempel_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.864006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_banana_split.md",
+      "title": "Regulasi Lengkung Pisang dan Krisis Sendok Pencuci Mulut",
+      "path": "gemini/benda/227 Stempel/stempel_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.865133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_bandara.md",
+      "title": "Perangko Penerbangan Paling Absurd Sedunia",
+      "path": "gemini/benda/227 Stempel/stempel_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.866284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bangku_sekolah.md",
+      "title": "Misteri Tinta Ungu di Meja Nomor Tujuh",
+      "path": "gemini/benda/227 Stempel/stempel_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.866284+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_bantal_leher.md",
+      "title": "Insiden Cap Bantal Leher Antarnegara",
+      "path": "gemini/benda/227 Stempel/stempel_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.866284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_barang_KW_imitasi.md",
+      "title": "Stempel Penyegel Realitas Alternatif",
+      "path": "gemini/benda/227 Stempel/stempel_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.867446+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_barang_dari_kayu.md",
+      "title": "Departemen Validasi Cap Jempol Kaki Kiri",
+      "path": "gemini/benda/227 Stempel/stempel_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.867446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_barang_sekali_pakai.md",
+      "title": "Cap Resmi Kehampaan Abadi",
+      "path": "gemini/benda/227 Stempel/stempel_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.868587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_baterai.md",
+      "title": "Ode Untuk Baterai yang Hampir Mati",
+      "path": "gemini/benda/227 Stempel/stempel_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.868587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_batu_karang.md",
+      "title": "Prosedur Operasional Standar Mineral Laut",
+      "path": "gemini/benda/227 Stempel/stempel_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.869798+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_batu_permata.md",
+      "title": "Kisah Cap Permata yang Tak Sengaja Avant-Garde",
+      "path": "gemini/benda/227 Stempel/stempel_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.870921+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_batu_sungai.md",
+      "title": "Regulasi Kerikil Sempurna",
+      "path": "gemini/benda/227 Stempel/stempel_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.872065+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_bayam.md",
+      "title": "Cap Daun Legendaris Departemen Pertanian",
+      "path": "gemini/benda/227 Stempel/stempel_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.872065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_belajar_sistem_flashcard.md",
+      "title": "Cap Resmi Menuju Kekacauan Kognitif",
+      "path": "gemini/benda/227 Stempel/stempel_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.872065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bengkel_servis_perbaikan.md",
+      "title": "Para Penjaga Cap Capung Cosmic",
+      "path": "gemini/benda/227 Stempel/stempel_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.873183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_benih.md",
+      "title": "Administrasi Agraria Absurd",
+      "path": "gemini/benda/227 Stempel/stempel_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.873183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_berburu.md",
+      "title": "Ekspedisi Perangko Kapibara Biru Langit",
+      "path": "gemini/benda/227 Stempel/stempel_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.874310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_berlian.md",
+      "title": "Cap Karet Ajaib dan Misteri Permata Licin",
+      "path": "gemini/benda/227 Stempel/stempel_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.874310+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_beton.md",
+      "title": "Perkara Cap Jempol Kaki Beton",
+      "path": "gemini/benda/227 Stempel/stempel_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.875424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bilangan_tak_berhingga.md",
+      "title": "Stempel Sakti Departemen Absurdi",
+      "path": "gemini/benda/227 Stempel/stempel_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.875424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_bintang_laut.md",
+      "title": "Prosedur Operasional Standar Makhluk Berlendir",
+      "path": "gemini/benda/227 Stempel/stempel_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.876609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bis_kota.md",
+      "title": "Perjalanan Melalui Departemen Karet Ungu",
+      "path": "gemini/benda/227 Stempel/stempel_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.876609+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_blender_dapur.md",
+      "title": "Legitimasi Putaran Pisau Baja",
+      "path": "gemini/benda/227 Stempel/stempel_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.877750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bonsai.md",
+      "title": "Keabsahan Akar Kerdil Bermeterai",
+      "path": "gemini/benda/227 Stempel/stempel_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.877750+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_bor_tanah.md",
+      "title": "Regulasi Akar Serabut Tujuh Berlapis",
+      "path": "gemini/benda/227 Stempel/stempel_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.877750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_botol_susu_bayi.md",
+      "title": "Perangko Vanila dan Misteri Dot Karet",
+      "path": "gemini/benda/227 Stempel/stempel_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.878879+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_brownies_coklat.md",
+      "title": "Cap Kedaluwarsa Rasa Cokelat",
+      "path": "gemini/benda/227 Stempel/stempel_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.878879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_buah_apukat.md",
+      "title": "Legitimasi Hijau Lembek Pencipta Anomali",
+      "path": "gemini/benda/227 Stempel/stempel_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.880012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bubur_(konteks__makanan).md",
+      "title": "Perang Bubur Distempel Republik Para Koki",
+      "path": "gemini/benda/227 Stempel/stempel_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:19.880012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_buket_bunga.md",
+      "title": "Insiden Stempel Melati di Lorong Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.881183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_buku_bergambar.md",
+      "title": "Cap Karet Penentu Nasib Bangsa",
+      "path": "gemini/benda/227 Stempel/stempel_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.881183+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_buku_mewarnai.md",
+      "title": "Cap Resmi Bergambar Kelinci Bermain Ukulele",
+      "path": "gemini/benda/227 Stempel/stempel_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.882327+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_buku_pelajaran_bahasa_inggris.md",
+      "title": "Cap Otoritas Absurditas Linguistik",
+      "path": "gemini/benda/227 Stempel/stempel_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.882327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_buku_tahunan.md",
+      "title": "Cap Keramat dan Kemelut Foto Tahunan",
+      "path": "gemini/benda/227 Stempel/stempel_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.883364+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_buku_teka-teki_silang.md",
+      "title": "Teka Teki Cap Jempol Merah Jambu",
+      "path": "gemini/benda/227 Stempel/stempel_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.883364+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_buku_tulis.md",
+      "title": "Administrasi Absurditas Permanen",
+      "path": "gemini/benda/227 Stempel/stempel_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.883364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bumper_cars.md",
+      "title": "Regulasi Resmi Senggolan Riang",
+      "path": "gemini/benda/227 Stempel/stempel_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.884775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_bunga_bangkai.md",
+      "title": "Kembang Busuk Berstempel Resmi",
+      "path": "gemini/benda/227 Stempel/stempel_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.886023+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_bunga_matahari.md",
+      "title": "Regulasi Ketinggian Flora Berbunga Kuning",
+      "path": "gemini/benda/227 Stempel/stempel_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.886023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_bungkus_dari_daun_pisang.md",
+      "title": "Otoritas Aroma Daun Pisang",
+      "path": "gemini/benda/227 Stempel/stempel_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.887171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_burung_dodo.md",
+      "title": "Protokol Penerbangan Terakhir Spesies Malas",
+      "path": "gemini/benda/227 Stempel/stempel_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.887171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_cacing_tanah.md",
+      "title": "Regulasi Gerak Lambat di Lorong Gelap",
+      "path": "gemini/benda/227 Stempel/stempel_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.887171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_cahaya_bulan.md",
+      "title": "Cap Jempol Rembulan yang Meragukan",
+      "path": "gemini/benda/227 Stempel/stempel_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.888324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_capybara.md",
+      "title": "Riwayat Tinta Ungu dan Mamalia Pengerat yang Terlalu Tenang",
+      "path": "gemini/benda/227 Stempel/stempel_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.889491+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_cara_baru_pengawetan_makanan.md",
+      "title": "Proklamasi Kedaluwarsa yang Tertunda",
+      "path": "gemini/benda/227 Stempel/stempel_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.889491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_cat_air.md",
+      "title": "Keabsahan Kertas yang Dipertanyakan",
+      "path": "gemini/benda/227 Stempel/stempel_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.889491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_caviar.md",
+      "title": "Cap Basah Kaviarnya Bernyanyi",
+      "path": "gemini/benda/227 Stempel/stempel_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.890709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_cawan_mangkok.md",
+      "title": "Konspirasi Mangkok Cap Ayam Jago",
+      "path": "gemini/benda/227 Stempel/stempel_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.890709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_celengan.md",
+      "title": "Perihal Persetujuan Tapir Merah Muda",
+      "path": "gemini/benda/227 Stempel/stempel_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.891887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_cengkeh.md",
+      "title": "Prosedur Cap Aroma Nusantara",
+      "path": "gemini/benda/227 Stempel/stempel_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.891887+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_centaur.md",
+      "title": "Dilema Empat Kaki di Loket Tiga",
+      "path": "gemini/benda/227 Stempel/stempel_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.893044+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_cerita_versi_revisionis.md",
+      "title": "Cap Resmi Kekacauan Laci",
+      "path": "gemini/benda/227 Stempel/stempel_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.893044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_challenge_yg_viral.md",
+      "title": "Cap Sahih Tantangan Tergila Nasional",
+      "path": "gemini/benda/227 Stempel/stempel_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.894197+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_cheat_game.md",
+      "title": "Stempel Sakti Departemen Realitas Gagal",
+      "path": "gemini/benda/227 Stempel/stempel_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.894197+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_cosplay.md",
+      "title": "Legitimasi Lapis Baja Kardus",
+      "path": "gemini/benda/227 Stempel/stempel_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.895348+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_cryptozoology.md",
+      "title": "Perangko Pembawa Pertanda Buruk Rupa",
+      "path": "gemini/benda/227 Stempel/stempel_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.895348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_cumi-cumi.md",
+      "title": "Cap Resmi dari Kedalaman",
+      "path": "gemini/benda/227 Stempel/stempel_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.895348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_dadu.md",
+      "title": "Prosedur Cap Untung-untungan Nomor Tujuh",
+      "path": "gemini/benda/227 Stempel/stempel_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.896502+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_daerah_kutub.md",
+      "title": "Perang Tinta Dingin di Kutub Kegelian Utara",
+      "path": "gemini/benda/227 Stempel/stempel_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.896502+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Birokrasi Rasa Buatan Pabrik",
+      "path": "gemini/benda/227 Stempel/stempel_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.897633+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_dasar_palung_mariana.md",
+      "title": "Perjalanan Dinas ke Titik Terdalam Demi Sebuah Cap",
+      "path": "gemini/benda/227 Stempel/stempel_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.897633+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_daun_kering.md",
+      "title": "Protokol Resmi Pengesahan Serasah Gugur",
+      "path": "gemini/benda/227 Stempel/stempel_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.898785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_debu.md",
+      "title": "Regulasi Mikroskopis Entitas Kertas",
+      "path": "gemini/benda/227 Stempel/stempel_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.898785+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_deja_vu.md",
+      "title": "Cap Karet Pengulang Hari",
+      "path": "gemini/benda/227 Stempel/stempel_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.899965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_dendeng.md",
+      "title": "Perkara Cap Tiga Rasa dan Seiris Daging Abadi",
+      "path": "gemini/benda/227 Stempel/stempel_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.899965+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "stempel_di_atas_meja_makan.md",
+      "title": "Perangko Pagi Hari dan Dilema Digestif",
+      "path": "gemini/benda/227 Stempel/stempel_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.899965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_diet_keto.md",
+      "title": "Cap Sahih Pembakar Lemak",
+      "path": "gemini/benda/227 Stempel/stempel_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.901331+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_diet_paleo.md",
+      "title": "Cap Purba Pengikis Perut Buncit",
+      "path": "gemini/benda/227 Stempel/stempel_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.902518+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_dispenser.md",
+      "title": "Prosedur Penghidrasi Presisi Perusahaan",
+      "path": "gemini/benda/227 Stempel/stempel_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.902518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_dodecahedron.md",
+      "title": "Segel Dua Belas Sisi Nasib",
+      "path": "gemini/benda/227 Stempel/stempel_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.903736+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_dramatic_entrance.md",
+      "title": "Otoritas Karet dan Kedatangan Tak Terduga",
+      "path": "gemini/benda/227 Stempel/stempel_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.903736+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_dungeon_gelap.md",
+      "title": "Perkara Cap Basah di Bawah Permukaan Tanah",
+      "path": "gemini/benda/227 Stempel/stempel_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.904923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_durian.md",
+      "title": "Ketika Tapir Mulai Berjoget di Atas Kertas Segel",
+      "path": "gemini/benda/227 Stempel/stempel_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.904923+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "stempel_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Birokrasi Cap Jempol Merah Jambu",
+      "path": "gemini/benda/227 Stempel/stempel_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:19.904923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_efek_placebo.md",
+      "title": "Cap Karet Keramat Kesekretariatan",
+      "path": "gemini/benda/227 Stempel/stempel_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.906067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_ekspresi_wajah.md",
+      "title": "Perkara Stempel dan Muka Kaku",
+      "path": "gemini/benda/227 Stempel/stempel_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.906067+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_emas_sepuhan.md",
+      "title": "Para Penjaga Cap Kedaulatan Kerajaan Kecap",
+      "path": "gemini/benda/227 Stempel/stempel_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.907226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_emoji_dan_atau_emoticon.md",
+      "title": "Cap Jempol Birokrasi Digital",
+      "path": "gemini/benda/227 Stempel/stempel_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.908390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_ending_alternatif.md",
+      "title": "Cap Basah Pengubah Alur Realitas",
+      "path": "gemini/benda/227 Stempel/stempel_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.908390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_es_campur.md",
+      "title": "Cap Resmi Kenikmatan Dingin",
+      "path": "gemini/benda/227 Stempel/stempel_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.909602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_flash_disk.md",
+      "title": "Perangko Digital dan Misteri Kucing Berkilau",
+      "path": "gemini/benda/227 Stempel/stempel_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.909602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_food_court.md",
+      "title": "Cap Capung Penentu Nasib Perut",
+      "path": "gemini/benda/227 Stempel/stempel_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.909602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_foto_orang_penting_di_dinding.md",
+      "title": "Cap Ungu Penghapus Kewarasan",
+      "path": "gemini/benda/227 Stempel/stempel_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.910809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_fotokopi.md",
+      "title": "Cap Legendaris Fotokopi Mustahil",
+      "path": "gemini/benda/227 Stempel/stempel_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.911974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_gado-gado.md",
+      "title": "Operasi Cap Jempol Rasa Kacang",
+      "path": "gemini/benda/227 Stempel/stempel_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.911974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_game_RPG.md",
+      "title": "Petualangan Mencari Tinta Capung Terbang yang Hampir Mustahil",
+      "path": "gemini/benda/227 Stempel/stempel_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.913160+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "stempel_game_bajakan.md",
+      "title": "Verifikasi Ketidakaslian yang Sah",
+      "path": "gemini/benda/227 Stempel/stempel_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.913160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_game_open_world.md",
+      "title": "Cap Resmi Penguasa Kertas HVS",
+      "path": "gemini/benda/227 Stempel/stempel_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.914399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_ganggang.md",
+      "title": "Cap Resmi Kebingungan Akuatik",
+      "path": "gemini/benda/227 Stempel/stempel_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.914399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_gantungan_baju.md",
+      "title": "Riwayat Getir Selembar Kertas dan Sekumpulan Kawat Bengkok",
+      "path": "gemini/benda/227 Stempel/stempel_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.915615+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_garansi.md",
+      "title": "Cap Abadi Jaminan Mimpi Buruk",
+      "path": "gemini/benda/227 Stempel/stempel_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.931103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_gaya_dramatis.md",
+      "title": "Cap Nasib di Atas Kertas Muram",
+      "path": "gemini/benda/227 Stempel/stempel_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.933556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_gayung_air.md",
+      "title": "Perkara Cap Basah dan Wadah Siram Resmi",
+      "path": "gemini/benda/227 Stempel/stempel_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.933556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_genangan.md",
+      "title": "Prosedur Operasional Standar Genangan Tak Terduga",
+      "path": "gemini/benda/227 Stempel/stempel_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.934636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_gergaji.md",
+      "title": "Riwayat Getaran dan Tinta Resmi di Kota Gerimis Abadi",
+      "path": "gemini/benda/227 Stempel/stempel_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.936738+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_gorong-gorong_kota.md",
+      "title": "Perangko Penyelamat Aliran Bawah Tanah",
+      "path": "gemini/benda/227 Stempel/stempel_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.936738+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "stempel_gramafon.md",
+      "title": "Cap Basah Nada Fals",
+      "path": "gemini/benda/227 Stempel/stempel_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.937818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_gula_pasir.md",
+      "title": "Perkara Cap Ilahi dan Butiran Kristal Kebingungan",
+      "path": "gemini/benda/227 Stempel/stempel_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.938823+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_gulai_kambing.md",
+      "title": "Perkara Capung Merah Jambu dan Aroma Hari Kamis",
+      "path": "gemini/benda/227 Stempel/stempel_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.939829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_gurita.md",
+      "title": "Ketika Tinta Gurita Menentukan Nasib Berkas Kota",
+      "path": "gemini/benda/227 Stempel/stempel_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.939829+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_hadiah_promo.md",
+      "title": "Perburuan Cap Legendaris dan Ganjaran Tak Terduga",
+      "path": "gemini/benda/227 Stempel/stempel_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.940932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_halloween.md",
+      "title": "Cap Resmi Kengerian Lokal",
+      "path": "gemini/benda/227 Stempel/stempel_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.940932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_handuk_mandi.md",
+      "title": "Cap Resmi Pengering Badan",
+      "path": "gemini/benda/227 Stempel/stempel_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.941949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_happily_ever_after.md",
+      "title": "Mesin Penjamin Akhir Bahagia",
+      "path": "gemini/benda/227 Stempel/stempel_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.942955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_hiasan_dinding.md",
+      "title": "Birokrasi Lukisan Dinding Kota Praja",
+      "path": "gemini/benda/227 Stempel/stempel_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.942955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_hidroponik.md",
+      "title": "Balada Selada Berfilosofi dan Nutrisi Cap Jempol",
+      "path": "gemini/benda/227 Stempel/stempel_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.943961+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_higienitas.md",
+      "title": "Legitimasi Kuman di Atas Kertas Berkilau",
+      "path": "gemini/benda/227 Stempel/stempel_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.943961+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_hitungan_1+1=2.md",
+      "title": "Cap Jempol Kiri dan Kanan di Atas Kertas Buram",
+      "path": "gemini/benda/227 Stempel/stempel_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.945047+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_hompimpa.md",
+      "title": "Riwayat Cap Basah dan Tangan Ganjil",
+      "path": "gemini/benda/227 Stempel/stempel_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.946054+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_idle_game.md",
+      "title": "Stempel Penentu Nasib Kertas Kerja",
+      "path": "gemini/benda/227 Stempel/stempel_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.946054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_igloo.md",
+      "title": "Perangko Beku dari Entah Mana",
+      "path": "gemini/benda/227 Stempel/stempel_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.947061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_ikan_bandeng.md",
+      "title": "Prosedur Standar Operasional Cap Bandeng",
+      "path": "gemini/benda/227 Stempel/stempel_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.947061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_ikan_kepala.md",
+      "title": "Cap Ikan yang Membawa Perubahan Nasib Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.948143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_ikan_sidat.md",
+      "title": "Regulasi Resmi Lendir Berkepala",
+      "path": "gemini/benda/227 Stempel/stempel_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.948143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_ilalang_(alang-alang).md",
+      "title": "Birokrasi Berujung Gatal",
+      "path": "gemini/benda/227 Stempel/stempel_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:19.949225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_info_genetik_DNA.md",
+      "title": "Prosedur Genetik Karet Merah",
+      "path": "gemini/benda/227 Stempel/stempel_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.949225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_irigasi.md",
+      "title": "Misteri Tinta Pembawa Berkah Air",
+      "path": "gemini/benda/227 Stempel/stempel_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.950229+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_jadwal_mendadak.md",
+      "title": "Kepanikan Cap Ungu Sebelum Makan Siang",
+      "path": "gemini/benda/227 Stempel/stempel_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.950229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_jagung.md",
+      "title": "Stempel Basah di Ladang Jagung Digital",
+      "path": "gemini/benda/227 Stempel/stempel_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.951307+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_jahe.md",
+      "title": "Perangko Pedas Nasib Apes",
+      "path": "gemini/benda/227 Stempel/stempel_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.952315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_jajanan_pasar.md",
+      "title": "Stempel Klepon Mengguncang Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.952315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_jaket.md",
+      "title": "Perihal Kehilangan Kain dan Karet Bertinta",
+      "path": "gemini/benda/227 Stempel/stempel_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.952315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_jaket_hujan.md",
+      "title": "Birokrasi Berkaret dan Tinta Permanen",
+      "path": "gemini/benda/227 Stempel/stempel_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.953421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_jam_pasir.md",
+      "title": "Cap Jempol Waktu yang Malas",
+      "path": "gemini/benda/227 Stempel/stempel_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.954430+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_jam_saku.md",
+      "title": "Kredo Ketepatan Karet Kantor Kelurahan",
+      "path": "gemini/benda/227 Stempel/stempel_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.954430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_jamu_tradisional.md",
+      "title": "Cap Basah Penyebab Resah",
+      "path": "gemini/benda/227 Stempel/stempel_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.954430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_jamur.md",
+      "title": "Riwayat Lembap Sekeping Kertas Bernyawa",
+      "path": "gemini/benda/227 Stempel/stempel_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.955438+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "stempel_jamur_truffle.md",
+      "title": "Prosedur Pengesahan Umbi Adibusuk",
+      "path": "gemini/benda/227 Stempel/stempel_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.956445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_jaring_laba-laba.md",
+      "title": "Cap Kiamat Kecil Departemen Arsip Hilang",
+      "path": "gemini/benda/227 Stempel/stempel_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.956445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_jaring_nelayan.md",
+      "title": "Prosedur Resmi Penangkap Ikan",
+      "path": "gemini/benda/227 Stempel/stempel_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.957529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_jaringan_server.md",
+      "title": "Cap Stempel Penentu Nasib Infrastruktur Digital Bangsa",
+      "path": "gemini/benda/227 Stempel/stempel_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.957529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_jembatan_gantung.md",
+      "title": "Prosedur Tetap Penyeberangan Gantung",
+      "path": "gemini/benda/227 Stempel/stempel_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.958536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_jepit_rambut.md",
+      "title": "Perkara Cap Jempol Kaki dan Jepitan Rambut Nasional",
+      "path": "gemini/benda/227 Stempel/stempel_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.958536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_jepitan_baju.md",
+      "title": "Revolusi Senyap Penjepit Ungu",
+      "path": "gemini/benda/227 Stempel/stempel_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.959542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_jimat_keberuntungan.md",
+      "title": "Cap Nasib di Penghapus Bebek",
+      "path": "gemini/benda/227 Stempel/stempel_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.959542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_jump_scare.md",
+      "title": "Cap Karet Penyebab Jantungan Mendadak",
+      "path": "gemini/benda/227 Stempel/stempel_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.960548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_kaca_pembesar.md",
+      "title": "Proklamasi Karet Merah Muda Atas Kertas Krem",
+      "path": "gemini/benda/227 Stempel/stempel_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.960548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kafein.md",
+      "title": "Cap Basah Penambah Semangat",
+      "path": "gemini/benda/227 Stempel/stempel_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.961653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kain_lap.md",
+      "title": "Perihal Kain Ungu dan Wombat Ukulele",
+      "path": "gemini/benda/227 Stempel/stempel_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.961653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kain_sutra.md",
+      "title": "Urusan Sutra Sang Juru Cap",
+      "path": "gemini/benda/227 Stempel/stempel_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.962662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kaktus.md",
+      "title": "Tanaman Berduri dan Birokrasi Berdaki",
+      "path": "gemini/benda/227 Stempel/stempel_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.962662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kaldu.md",
+      "title": "Cap Rasa Resmi Pemerintah",
+      "path": "gemini/benda/227 Stempel/stempel_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.962662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kalender_meja.md",
+      "title": "Kronik Cap Kedaluwarsa dan Kalender Hari Kemarin",
+      "path": "gemini/benda/227 Stempel/stempel_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.963758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_kalkun.md",
+      "title": "Cap Unggas Mahapenting",
+      "path": "gemini/benda/227 Stempel/stempel_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.963758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kamera_film.md",
+      "title": "Cap Tinta Pelihat Esok Hari",
+      "path": "gemini/benda/227 Stempel/stempel_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.964765+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_kamera_pinhole.md",
+      "title": "Stempel Pengintip Masa Lalu Singkat",
+      "path": "gemini/benda/227 Stempel/stempel_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.965851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kamera_polaroid.md",
+      "title": "Insiden Filateli dan Fotografi Spontan",
+      "path": "gemini/benda/227 Stempel/stempel_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.965851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kaos_sablon.md",
+      "title": "Cap Basah Penghilang Akal Sehat",
+      "path": "gemini/benda/227 Stempel/stempel_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.966874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kapak_batu.md",
+      "title": "Regulasi Batu dan Tinta Permanen Zaman Kapur",
+      "path": "gemini/benda/227 Stempel/stempel_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.966874+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kapur.md",
+      "title": "Departemen Stempel Kapur Kejutan",
+      "path": "gemini/benda/227 Stempel/stempel_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.967880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_karaoke.md",
+      "title": "Stempel Nada Sumbang Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.967880+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_karat_logam.md",
+      "title": "Cap Legendaris Peninggalan Zaman Entah Kapan",
+      "path": "gemini/benda/227 Stempel/stempel_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.968887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_karet_gelang.md",
+      "title": "Misteri Elastisitas dan Tinta Permanen di Tepian Sungai",
+      "path": "gemini/benda/227 Stempel/stempel_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.968887+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_kari_ayam.md",
+      "title": "Cap Resmi Penggoyang Lidah",
+      "path": "gemini/benda/227 Stempel/stempel_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.969981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_karnaval.md",
+      "title": "Perburuan Cap Jempol Kaki Kiri di Tengah Riuh Rendah",
+      "path": "gemini/benda/227 Stempel/stempel_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.969981+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_kartu_koleksi.md",
+      "title": "Perangko Penyebab Keributan Filateli",
+      "path": "gemini/benda/227 Stempel/stempel_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.970985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_kartu_kredit.md",
+      "title": "Cap Jempol Emas Murni Berujung Petaka",
+      "path": "gemini/benda/227 Stempel/stempel_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.970985+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_kartu_remi.md",
+      "title": "Legenda Prangko Naga Tertawa dan Misteri Tujuh Sekop",
+      "path": "gemini/benda/227 Stempel/stempel_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.972069+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_karung_goni.md",
+      "title": "Cap Basah Di Balik Goni Lusuh",
+      "path": "gemini/benda/227 Stempel/stempel_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.973078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_kastil_kuno.md",
+      "title": "Kastil Cap Para Leluhur",
+      "path": "gemini/benda/227 Stempel/stempel_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.973078+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_kata-kata_motivasi.md",
+      "title": "Cap Semangat Pengubah Nasib Seketika",
+      "path": "gemini/benda/227 Stempel/stempel_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.974169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_kayu_bakar.md",
+      "title": "Regulasi Termal Kayu Pedesaan",
+      "path": "gemini/benda/227 Stempel/stempel_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.974169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_keamanan_siber.md",
+      "title": "Cap Jempol Digital dan Misteri Kue Lapis",
+      "path": "gemini/benda/227 Stempel/stempel_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.975177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kebun_buah.md",
+      "title": "Perkara Cap Basah di Kebun Ranum",
+      "path": "gemini/benda/227 Stempel/stempel_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.975177+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kecap_manis.md",
+      "title": "Memo Nomor Tujuh Belas yang Lengket",
+      "path": "gemini/benda/227 Stempel/stempel_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.976184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kecepatan_download.md",
+      "title": "Birokrasi Bit Per Detik",
+      "path": "gemini/benda/227 Stempel/stempel_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.977190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kedelai.md",
+      "title": "Cap Legitimasi Nabati",
+      "path": "gemini/benda/227 Stempel/stempel_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.977190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_kelinci.md",
+      "title": "Prosedur Lompatan Absurditas Kelinci",
+      "path": "gemini/benda/227 Stempel/stempel_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.978292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kembang_api.md",
+      "title": "Cap Kebahagiaan Tujuh Lapis Langit",
+      "path": "gemini/benda/227 Stempel/stempel_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.978292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kemenyan.md",
+      "title": "Stempel Keramat Pengusir Senin Pagi",
+      "path": "gemini/benda/227 Stempel/stempel_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.979338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kenaikan_gaji.md",
+      "title": "Manual Bertahan Hidup di Departemen Persetujuan",
+      "path": "gemini/benda/227 Stempel/stempel_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.979338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kenaikan_pangkat.md",
+      "title": "Cap Keramat Penentu Takdir Meja Kerja",
+      "path": "gemini/benda/227 Stempel/stempel_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.980347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kepunahan_dinosaurus.md",
+      "title": "Salah Cap Salah Nasib",
+      "path": "gemini/benda/227 Stempel/stempel_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.980347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_keramba_ikan.md",
+      "title": "Prosedur Stempel Ikan Resmi",
+      "path": "gemini/benda/227 Stempel/stempel_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.981377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_keramik_antik.md",
+      "title": "Benda Itu Kini Resmi Meragukan",
+      "path": "gemini/benda/227 Stempel/stempel_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.982464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_keran_air.md",
+      "title": "Ketukan Keran dan Cap Kepastian Cair",
+      "path": "gemini/benda/227 Stempel/stempel_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.982464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kerang_mutiara.md",
+      "title": "Stempel Keong Laut Kehidupan",
+      "path": "gemini/benda/227 Stempel/stempel_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.983471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kerja_part_time.md",
+      "title": "Perihal Validitas Cap Jempol Kaki Semesta",
+      "path": "gemini/benda/227 Stempel/stempel_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.983471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kertas_kado.md",
+      "title": "Operasi Cap Badak Bercula Satu",
+      "path": "gemini/benda/227 Stempel/stempel_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.984477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kertas_karbon.md",
+      "title": "Cap Legendaris Kertas Tipis Legendaris",
+      "path": "gemini/benda/227 Stempel/stempel_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.984477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_keyboard_komputer.md",
+      "title": "Prosedur Stempelisasi Tombol Ketik",
+      "path": "gemini/benda/227 Stempel/stempel_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.985483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_kincir_angin.md",
+      "title": "Regulasi Rotasi dan Tinta Terasi",
+      "path": "gemini/benda/227 Stempel/stempel_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.985483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kloning_makhluk.md",
+      "title": "Cap Basah Pencipta Masalah",
+      "path": "gemini/benda/227 Stempel/stempel_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.986572+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_klub_debat.md",
+      "title": "Cap Legitimasi Roti Lapis",
+      "path": "gemini/benda/227 Stempel/stempel_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.986572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_kolam_hias.md",
+      "title": "Perangko Biru Kecil dan Ketenangan yang Meragukan",
+      "path": "gemini/benda/227 Stempel/stempel_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.987576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kolam_renang.md",
+      "title": "Capung Ungu di Pergelangan Kiri",
+      "path": "gemini/benda/227 Stempel/stempel_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.987576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kolong_tempat_tidur.md",
+      "title": "Perkara Karet Tinta dan Dunia Bawah Ranjang",
+      "path": "gemini/benda/227 Stempel/stempel_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.988638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_komik_jepang_(manga).md",
+      "title": "Regulasi Stempel untuk Robot Raksasa",
+      "path": "gemini/benda/227 Stempel/stempel_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:19.988638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kompor.md",
+      "title": "Regulasi Termal Stempel Permanen",
+      "path": "gemini/benda/227 Stempel/stempel_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.988638+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_koper.md",
+      "title": "Perkara Alpukat dan Birokrasi Ganjil",
+      "path": "gemini/benda/227 Stempel/stempel_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.989647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_kotak_kardus.md",
+      "title": "Prosedur Standar Operasional Kardus Misterius",
+      "path": "gemini/benda/227 Stempel/stempel_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.990732+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_kotak_obat.md",
+      "title": "Hari Ketika Cap Memutuskan Rasa Hidup",
+      "path": "gemini/benda/227 Stempel/stempel_kotak_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.990732+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_kotak_pensil.md",
+      "title": "Riwayat Tak Terduga Sebuah Kotak Pensil di Biro Validasi",
+      "path": "gemini/benda/227 Stempel/stempel_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.991740+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_kristal_salju.md",
+      "title": "Administrasi Kepingan Es Abadi",
+      "path": "gemini/benda/227 Stempel/stempel_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.991740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kuburan_kapal.md",
+      "title": "Cap Resmi Peristirahatan Besi Tua",
+      "path": "gemini/benda/227 Stempel/stempel_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.992746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kubus_rubik.md",
+      "title": "Peraturan Persegi Panjang Tentang Benda Berputar",
+      "path": "gemini/benda/227 Stempel/stempel_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.992746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kuda_nil.md",
+      "title": "Keputusan Cap Basah di Atas Kulit Kelabu Tebal",
+      "path": "gemini/benda/227 Stempel/stempel_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.993753+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_kue_mochi.md",
+      "title": "Riwayat Kenyal Stempel Keabsahan Rasa",
+      "path": "gemini/benda/227 Stempel/stempel_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.993753+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_kunci_inggris.md",
+      "title": "Prosedur Pengencangan Cap Resmi",
+      "path": "gemini/benda/227 Stempel/stempel_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.994844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_kupon_diskon.md",
+      "title": "Drama Filateli di Lorong Supermarket",
+      "path": "gemini/benda/227 Stempel/stempel_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.994844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_kupu-kupu.md",
+      "title": "KupuKupu dan Ketetapan Stempel",
+      "path": "gemini/benda/227 Stempel/stempel_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.995849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_kursi_beroda.md",
+      "title": "Cap Karet Realitas dan Roda Kejar Tayang",
+      "path": "gemini/benda/227 Stempel/stempel_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.995849+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_kursi_goyang.md",
+      "title": "Goyang Birokrasi Kerdil Biru",
+      "path": "gemini/benda/227 Stempel/stempel_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.996972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_label_harga.md",
+      "title": "Cap Kebenaran Mutlak dan Label Harga Eksistensial",
+      "path": "gemini/benda/227 Stempel/stempel_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.996972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_labirin.md",
+      "title": "Perihal Cap dan Lorong Tanpa Ujung yang Mungkin Ada Akhirnya",
+      "path": "gemini/benda/227 Stempel/stempel_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.998148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_lada_hitam.md",
+      "title": "Cap Jempol Beraroma Pedas",
+      "path": "gemini/benda/227 Stempel/stempel_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.998148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_lagu_anak-anak.md",
+      "title": "Perkara Tinta Emosi dan Cicak Jatuh",
+      "path": "gemini/benda/227 Stempel/stempel_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.999344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_lagu_jadul.md",
+      "title": "Prasasti Perekat Nada Sumbang",
+      "path": "gemini/benda/227 Stempel/stempel_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.999344+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_lagu_pengantar_tidur.md",
+      "title": "Cap Resmi Tidur Nyenyak",
+      "path": "gemini/benda/227 Stempel/stempel_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:19.999344+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_lampion.md",
+      "title": "Perang Cap Lampion Merah Jambu",
+      "path": "gemini/benda/227 Stempel/stempel_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.000531+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_lampu_petromax.md",
+      "title": "Birokrasi Bercahaya di Ujung Senja",
+      "path": "gemini/benda/227 Stempel/stempel_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.000531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_lampu_sorot.md",
+      "title": "Operasi Penyinaran Formulir Malam Hari",
+      "path": "gemini/benda/227 Stempel/stempel_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.001693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_lampu_tidur.md",
+      "title": "Perkara Cahaya dan Karet Berukir di Lembaga Arsip",
+      "path": "gemini/benda/227 Stempel/stempel_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.001693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_layang-layang.md",
+      "title": "Perangko Melawan Angin Pemberontak",
+      "path": "gemini/benda/227 Stempel/stempel_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.002848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_layout_dark_mode.md",
+      "title": "Departemen Kegelapan Permanen",
+      "path": "gemini/benda/227 Stempel/stempel_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.002848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_lebah.md",
+      "title": "Kegelisahan Filateli Kawanan Penyengat",
+      "path": "gemini/benda/227 Stempel/stempel_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.004054+00:00",
+      "readingTimeMinutes": 14
+    },
+    {
+      "name": "stempel_lemak_nabati.md",
+      "title": "Cap Kedaluwarsa Mentega Masa Depan",
+      "path": "gemini/benda/227 Stempel/stempel_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.004054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_lilin_ulang_tahun.md",
+      "title": "Cap Kehidupan Berakhir Pekan",
+      "path": "gemini/benda/227 Stempel/stempel_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.005212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_loket.md",
+      "title": "Cap Legitimasi dan Penantian Abadi di Konter Ganjil",
+      "path": "gemini/benda/227 Stempel/stempel_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.005212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_lumpur.md",
+      "title": "Perihal Cap Basah dan Sepatu yang Kehilangan Arah",
+      "path": "gemini/benda/227 Stempel/stempel_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.005212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_mahkota.md",
+      "title": "Legitimasi Aroma Kaus Kaki Bekas",
+      "path": "gemini/benda/227 Stempel/stempel_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.006365+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_mahluk_mitologi.md",
+      "title": "Cap Birokrasi Makhluk Astral",
+      "path": "gemini/benda/227 Stempel/stempel_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.006365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_majalah_fesyen.md",
+      "title": "Stempel Penentu Gaya Semesta",
+      "path": "gemini/benda/227 Stempel/stempel_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.007527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_makanan_beku.md",
+      "title": "Perburuan Cap Dingin di Kota Kaku Beku",
+      "path": "gemini/benda/227 Stempel/stempel_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.007527+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "stempel_makanan_impor.md",
+      "title": "Perang Dingin Stempel Keju Berlubang",
+      "path": "gemini/benda/227 Stempel/stempel_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.008722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_makanan_manis.md",
+      "title": "Proklamasi Kemanisan Kota Lengket Manis",
+      "path": "gemini/benda/227 Stempel/stempel_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.008722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_makanan_mentah.md",
+      "title": "Cap Basah Pada Potongan Dingin",
+      "path": "gemini/benda/227 Stempel/stempel_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.008722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_manisan.md",
+      "title": "Cap Otoritas Rasa Buah Tropis",
+      "path": "gemini/benda/227 Stempel/stempel_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.010108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_map_folder.md",
+      "title": "Balada Birokrasi Warna dan Karet Bertinta",
+      "path": "gemini/benda/227 Stempel/stempel_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.010108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_marmer.md",
+      "title": "Memo Marmer Magenta",
+      "path": "gemini/benda/227 Stempel/stempel_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.011305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_masker_wajah.md",
+      "title": "Keajaiban Cap Pos di Wajah Lembab Semesta",
+      "path": "gemini/benda/227 Stempel/stempel_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.011305+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_maskot_hewan.md",
+      "title": "Pergulatan Sang Pengarsip",
+      "path": "gemini/benda/227 Stempel/stempel_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.012472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_mata_kucing.md",
+      "title": "Prosedur Standar Pupil Kucing",
+      "path": "gemini/benda/227 Stempel/stempel_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.012472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_medali.md",
+      "title": "Pejabat Cap Teh dan Medali Entah Apa",
+      "path": "gemini/benda/227 Stempel/stempel_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.013684+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_medusa.md",
+      "title": "Cap Resmi Tatapan yang Membatu di Plicatura Minor",
+      "path": "gemini/benda/227 Stempel/stempel_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.013684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_meja_bundar_ksatria.md",
+      "title": "Sidang Cap Jempol Para Pemegang Palu",
+      "path": "gemini/benda/227 Stempel/stempel_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.014850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_meme_lucu.md",
+      "title": "Perihal Capybara dan Otoritas Stempel Absurd",
+      "path": "gemini/benda/227 Stempel/stempel_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.014850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_menanam_padi.md",
+      "title": "Administrasi Agraris Tingkat Lanjut",
+      "path": "gemini/benda/227 Stempel/stempel_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.014850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_mengukus_(steaming).md",
+      "title": "Legitimasi Uap Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.015990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_mentega.md",
+      "title": "Cap Resmi dan Tragedi Olesan Pagi",
+      "path": "gemini/benda/227 Stempel/stempel_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.015990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_mercusuar.md",
+      "title": "Cap Kilat di Ujung Tanjung",
+      "path": "gemini/benda/227 Stempel/stempel_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.017122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_meriam.md",
+      "title": "Prosedur Pengiriman Surat Kilat Sekali",
+      "path": "gemini/benda/227 Stempel/stempel_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.017122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_mesin_diesel.md",
+      "title": "Opera Sabotase Cap Jempol Beraroma Solar",
+      "path": "gemini/benda/227 Stempel/stempel_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.018299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_mesin_jet.md",
+      "title": "Ketukan Karet Penentu Ketinggian",
+      "path": "gemini/benda/227 Stempel/stempel_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.018299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_mesin_tik.md",
+      "title": "Gegap Gempita Cap Jempol Kaki Kanan",
+      "path": "gemini/benda/227 Stempel/stempel_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.018299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_mesin_uap.md",
+      "title": "Cap Basah Mesin Berdesis",
+      "path": "gemini/benda/227 Stempel/stempel_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.019474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_meteor_jatuh.md",
+      "title": "Langit Runtuh Perlu Materai",
+      "path": "gemini/benda/227 Stempel/stempel_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.019474+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_metode_modern_pesugihan_instan.md",
+      "title": "Cap Jaminan Makmur Atau Sekadar Masalah Baru",
+      "path": "gemini/benda/227 Stempel/stempel_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.020622+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_mikrotransaksi.md",
+      "title": "Cap Capai Kepuasan Partikelir",
+      "path": "gemini/benda/227 Stempel/stempel_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.020622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_minotaur.md",
+      "title": "Kepala Banteng dan Karet Berharga",
+      "path": "gemini/benda/227 Stempel/stempel_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.021808+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_minuman_kaleng.md",
+      "title": "Perburuan Cap Tujuh Alfa Demi Limun Fana",
+      "path": "gemini/benda/227 Stempel/stempel_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.021808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_minyak_goreng.md",
+      "title": "Prosedur Licin Cap Kelurahan",
+      "path": "gemini/benda/227 Stempel/stempel_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.023004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_mixer_kue.md",
+      "title": "Stempel Keramat dan Pusaran Vanila Kosmik",
+      "path": "gemini/benda/227 Stempel/stempel_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.023004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_monopoli.md",
+      "title": "Riwayat Tinta Ungu dan Ambisi Karet Kenyal",
+      "path": "gemini/benda/227 Stempel/stempel_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.024154+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "stempel_monumen.md",
+      "title": "Cap Basah di Batu Sedih",
+      "path": "gemini/benda/227 Stempel/stempel_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.024154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_museum.md",
+      "title": "Perkara Merpati Juling di Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.024154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Cap Naga Birokrasi Kota Samping",
+      "path": "gemini/benda/227 Stempel/stempel_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.025352+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_nail_art.md",
+      "title": "Riwayat Cap Kuku Mengubah Cuaca Pasar Sore",
+      "path": "gemini/benda/227 Stempel/stempel_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.025352+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_nama_produk.md",
+      "title": "Misteri Tinta Ungu di Divisi Pangan Absurd",
+      "path": "gemini/benda/227 Stempel/stempel_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.026542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_neanderthal.md",
+      "title": "Cap Prasejarah Pelayanan Publik",
+      "path": "gemini/benda/227 Stempel/stempel_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.027736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_night_market.md",
+      "title": "Cap Sah Dunia Persatean",
+      "path": "gemini/benda/227 Stempel/stempel_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.027736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_nitrogen_cair.md",
+      "title": "Perihal Dinginnya Sebuah Legitimasi Resmi",
+      "path": "gemini/benda/227 Stempel/stempel_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.027736+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_nonton_maraton_(binge_watching).md",
+      "title": "Episode Terakhir Sang Kolektor Karet",
+      "path": "gemini/benda/227 Stempel/stempel_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.028903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_oksigen.md",
+      "title": "Cap Otoritas Molekuler Udara Hirup",
+      "path": "gemini/benda/227 Stempel/stempel_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.028903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_oli_mesin.md",
+      "title": "Perkara Cap Basah dan Pelumas Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.030057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_oven_(utk_makanan).md",
+      "title": "Misteri Roti Cap Panas dari Kembang Sepatu Utara",
+      "path": "gemini/benda/227 Stempel/stempel_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.030057+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_pabrik.md",
+      "title": "Mesin Pencetak Kepastian yang Sedikit Goyah",
+      "path": "gemini/benda/227 Stempel/stempel_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.031221+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_pajangan.md",
+      "title": "Misteri Bisikan Karet di Museum Pajangan Gumbrek",
+      "path": "gemini/benda/227 Stempel/stempel_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.031221+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_pameran_budaya.md",
+      "title": "Cap Karet Penentu Nasib Bangsa",
+      "path": "gemini/benda/227 Stempel/stempel_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.031221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_panci_presto.md",
+      "title": "Insiden Termodinamika Formulir XYZ-7b",
+      "path": "gemini/benda/227 Stempel/stempel_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.032424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pandangan_alternatif.md",
+      "title": "Stempel Pembuka Cakrawala Kertas",
+      "path": "gemini/benda/227 Stempel/stempel_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.032424+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_papan_tulis.md",
+      "title": "Regulasi Stempel dan Anomali Papan Tulis",
+      "path": "gemini/benda/227 Stempel/stempel_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.033579+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_paradoks.md",
+      "title": "Riwayat Kusut Cap Basah Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.033579+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_partikel_subatomik.md",
+      "title": "Cap Quark Tuan Barnaby",
+      "path": "gemini/benda/227 Stempel/stempel_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.034751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pasar_malam.md",
+      "title": "Validasi Euforia Sementara di Antara Komidi Putar",
+      "path": "gemini/benda/227 Stempel/stempel_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.034751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pasar_ternak.md",
+      "title": "Cap Nasib di Pasar Hewan Riuh",
+      "path": "gemini/benda/227 Stempel/stempel_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.035911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pasir_hisap.md",
+      "title": "Stempel Penentu Nasib Tanah Berair",
+      "path": "gemini/benda/227 Stempel/stempel_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.035911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_patung_manusia_salju.md",
+      "title": "Keputusan Dingin Stempel Pemerintah",
+      "path": "gemini/benda/227 Stempel/stempel_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.037107+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Cap Jempol Penentu Nasib Kemanusiaan",
+      "path": "gemini/benda/227 Stempel/stempel_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.037107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_payung.md",
+      "title": "Usaha Mencap Dokumen di Bawah Langit Mendung",
+      "path": "gemini/benda/227 Stempel/stempel_payung.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.037107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pejabat_penting.md",
+      "title": "Prosedur Pengesahan Karet Gelang Beraroma Nilam",
+      "path": "gemini/benda/227 Stempel/stempel_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.038254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pelapisan_krom.md",
+      "title": "Kilau Cap Kekuasaan yang Menggelincir",
+      "path": "gemini/benda/227 Stempel/stempel_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.038254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pelet_makanan_ternak.md",
+      "title": "Cap Resmi Pakan Ternak yang Mengguncang Jiwa",
+      "path": "gemini/benda/227 Stempel/stempel_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.039438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pembajakan_(konteks_pertanian).md",
+      "title": "Cap Basah Penguasa Lumpur",
+      "path": "gemini/benda/227 Stempel/stempel_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.039438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_penanda_buku.md",
+      "title": "Nasib Seekor Penanda Halaman di Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.040671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_penghapus_karet.md",
+      "title": "Prosedur Penghapusan Eksistensi Formulir Biru Muda",
+      "path": "gemini/benda/227 Stempel/stempel_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.040671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_penghapus_papan_tulis.md",
+      "title": "Perihal Cap Basah dan Debu Papan Tulis yang Meresahkan",
+      "path": "gemini/benda/227 Stempel/stempel_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.040671+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_penimbunan_(hoarding_disorder).md",
+      "title": "Perangko Penyebab Kiamat Lokal",
+      "path": "gemini/benda/227 Stempel/stempel_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.041918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_penjilidan.md",
+      "title": "Departemen Cap Jempol Kaki Kiri",
+      "path": "gemini/benda/227 Stempel/stempel_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.041918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_penumbuh_rambut.md",
+      "title": "Cap Sakti Kepala Hijau",
+      "path": "gemini/benda/227 Stempel/stempel_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.043091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_penyeberangan_jalan.md",
+      "title": "Cap Legitimasi Lintas Trotoar",
+      "path": "gemini/benda/227 Stempel/stempel_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.043091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pepaya.md",
+      "title": "Regulasi Matang Sebelum Waktunya",
+      "path": "gemini/benda/227 Stempel/stempel_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.044267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_percetakan.md",
+      "title": "Cap Legendaris yang Bikin Pusing Tujuh Keliling",
+      "path": "gemini/benda/227 Stempel/stempel_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.044267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pergerakan_saham.md",
+      "title": "Cap Saham Nasib Bangsa",
+      "path": "gemini/benda/227 Stempel/stempel_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.045444+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_perhiasan_imitasi.md",
+      "title": "Cap Kilat Perhiasan Semesta",
+      "path": "gemini/benda/227 Stempel/stempel_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.045444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_permainan_bekel.md",
+      "title": "Cap Basah di Arena Getas",
+      "path": "gemini/benda/227 Stempel/stempel_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.046636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_permainan_roguelike.md",
+      "title": "Prosedur Tetap Penaikan Moral Stempel",
+      "path": "gemini/benda/227 Stempel/stempel_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.046636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_permainan_tebak_kata.md",
+      "title": "Cap Jempol Kaki Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.046636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_persediaan.md",
+      "title": "Kepanikan Stempel Tujuh Turunan",
+      "path": "gemini/benda/227 Stempel/stempel_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.047636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_piala_kemenangan.md",
+      "title": "Trofi Terakhir Sebelum Kiamat Kertas",
+      "path": "gemini/benda/227 Stempel/stempel_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.047636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Perihal Keabsahan Lipatan Martabak di Suatu Senja",
+      "path": "gemini/benda/227 Stempel/stempel_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.048637+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_pintu_keluar.md",
+      "title": "Stempel Penentu Arah Pulang",
+      "path": "gemini/benda/227 Stempel/stempel_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.048637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pipa_pvc.md",
+      "title": "Cap Basah Pipa Resah",
+      "path": "gemini/benda/227 Stempel/stempel_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.050636+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_pipa_rokok.md",
+      "title": "Cap Jempol Dewa Asap",
+      "path": "gemini/benda/227 Stempel/stempel_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.051637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_piramid.md",
+      "title": "Struktur Segitiga Urusan Cap Komplek",
+      "path": "gemini/benda/227 Stempel/stempel_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.051637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_plat_nomer_kendaraan.md",
+      "title": "Nasib Tertera di Bumper Belakang",
+      "path": "gemini/benda/227 Stempel/stempel_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.051637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_plot_twist.md",
+      "title": "Cap Karet Penyambung Lidah Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.052637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pohon_sakura.md",
+      "title": "Regulasi Gugurnya Bunga Merah Jambu",
+      "path": "gemini/benda/227 Stempel/stempel_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.053637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_pojok_terpencil_kota.md",
+      "title": "Urusan Cap Jempol Kaki Langit",
+      "path": "gemini/benda/227 Stempel/stempel_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.053637+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_pompa_vakum.md",
+      "title": "Perangko Penyedot Debu",
+      "path": "gemini/benda/227 Stempel/stempel_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.053637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_popcorn.md",
+      "title": "Cap Legendaris dan Jagung Meletup Aroma Mentega",
+      "path": "gemini/benda/227 Stempel/stempel_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.054638+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_powerbank.md",
+      "title": "Legenda Cap Ajaib dan Baterai Jinjing Merah Jambu",
+      "path": "gemini/benda/227 Stempel/stempel_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.055968+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_prasasti.md",
+      "title": "Cap Batu Bukti Cinta Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.055968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_printer_dot_matrix.md",
+      "title": "Konspirasi Kertas Karbon Terakhir",
+      "path": "gemini/benda/227 Stempel/stempel_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.055968+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_proposal_bisnis.md",
+      "title": "Cap Basah Penentu Nasib Kertas HVS",
+      "path": "gemini/benda/227 Stempel/stempel_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.057437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_prosotan.md",
+      "title": "Birokrasi Beraroma dan Seluncuran Sia Sia",
+      "path": "gemini/benda/227 Stempel/stempel_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.057437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_proyektor_presentasi.md",
+      "title": "Cap Persetujuan Hari Esok",
+      "path": "gemini/benda/227 Stempel/stempel_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.057437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_pulau_terpencil.md",
+      "title": "Stempel Terakhir Sebelum Teh Sore",
+      "path": "gemini/benda/227 Stempel/stempel_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.058628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_pusat_oleh-oleh_khas.md",
+      "title": "Stempel Kiamat di Gerai Cinderamata",
+      "path": "gemini/benda/227 Stempel/stempel_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.058628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_raja_midas.md",
+      "title": "Hindari Kontak Fisik Dengan Alat Tulis Kantor Ini",
+      "path": "gemini/benda/227 Stempel/stempel_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.059804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_rak_buku.md",
+      "title": "Cap Pengesahan Eksistensi Parsial",
+      "path": "gemini/benda/227 Stempel/stempel_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.059804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_ramalan_bintang.md",
+      "title": "Cap Resmi Takdir Magenta",
+      "path": "gemini/benda/227 Stempel/stempel_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.061018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_rapat_rutin.md",
+      "title": "Hikayat Cap Jempol Kaki Kiri dan Kopi Tubruk Aroma Melati",
+      "path": "gemini/benda/227 Stempel/stempel_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.061018+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "stempel_rautan_pensil.md",
+      "title": "Alat Tulis Pembawa Bencana",
+      "path": "gemini/benda/227 Stempel/stempel_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.061018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Prosedur Standar Operasional Tuyul",
+      "path": "gemini/benda/227 Stempel/stempel_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.062188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_rice_cooker.md",
+      "title": "Perangkat Penanak Regulasi Otomatis",
+      "path": "gemini/benda/227 Stempel/stempel_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.062188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_roda_keberuntungan.md",
+      "title": "Nasib Diundi Mesin Pengganda Keberuntungan",
+      "path": "gemini/benda/227 Stempel/stempel_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.063363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_roller_coaster.md",
+      "title": "Cap Legitimasi Kecepatan Tinggi",
+      "path": "gemini/benda/227 Stempel/stempel_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.063363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_rolling_pin_kayu.md",
+      "title": "Operasi Pengesahan Adonan Distrik Tujuh",
+      "path": "gemini/benda/227 Stempel/stempel_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.064537+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_ruang_guru.md",
+      "title": "Regulasi Tinta Merah di Teritori Para Pengajar",
+      "path": "gemini/benda/227 Stempel/stempel_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.064537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_ruang_istirahat.md",
+      "title": "Validasi Ketenangan Melalui Tinta",
+      "path": "gemini/benda/227 Stempel/stempel_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.064537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_rumah_kaca.md",
+      "title": "Cap Resmi Penguasa Klorofil",
+      "path": "gemini/benda/227 Stempel/stempel_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.065734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_rumput.md",
+      "title": "Administrasi Flora Tak Terduga",
+      "path": "gemini/benda/227 Stempel/stempel_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.065734+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_sabun_cuci_tangan.md",
+      "title": "Cap Kebersihan Maksimal Atau Minimal",
+      "path": "gemini/benda/227 Stempel/stempel_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.066900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_saham.md",
+      "title": "Cap Jempol Basah Mengguncang Bursa",
+      "path": "gemini/benda/227 Stempel/stempel_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.066900+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_salon_kecantikan.md",
+      "title": "Cap Capung Cantik Cacat Cemerlang",
+      "path": "gemini/benda/227 Stempel/stempel_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.068092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_saluran_got.md",
+      "title": "Legitimasi Lumpur dan Tinta Ungu",
+      "path": "gemini/benda/227 Stempel/stempel_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.068092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_saos_tomat.md",
+      "title": "Cap Merah Basah Resmi Negara",
+      "path": "gemini/benda/227 Stempel/stempel_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.068092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_saripati.md",
+      "title": "Birokrasi Cair Cap Jempol Keramat",
+      "path": "gemini/benda/227 Stempel/stempel_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.069285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_scrabble.md",
+      "title": "Perang Huruf dan Cap Tinta di Kota Kecimpring",
+      "path": "gemini/benda/227 Stempel/stempel_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.069285+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_script_otomatis.md",
+      "title": "Saga Cap Birokrasi Berbasis Perasaan",
+      "path": "gemini/benda/227 Stempel/stempel_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.070495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_seafood.md",
+      "title": "Stempel Merah Raja Lautan",
+      "path": "gemini/benda/227 Stempel/stempel_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.070495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Stempel Ungu di Hari Selasa Kelabu",
+      "path": "gemini/benda/227 Stempel/stempel_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.071731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_sebatang_bambu.md",
+      "title": "Hikayat Stempel Capung dan Bambu Peramal Cuaca Cicak",
+      "path": "gemini/benda/227 Stempel/stempel_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.071731+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_sekolah_hewan_peliharaan.md",
+      "title": "Cap Keramat Di Akademi Empat Kaki",
+      "path": "gemini/benda/227 Stempel/stempel_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.071731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_seledri.md",
+      "title": "Cap Resmi Aroma Sayuran",
+      "path": "gemini/benda/227 Stempel/stempel_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.072885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_semir_sepatu.md",
+      "title": "Legitimasi Beraroma Kulit Mengkilap",
+      "path": "gemini/benda/227 Stempel/stempel_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.072885+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_semprotan_serangga.md",
+      "title": "Cap Capung Kontra Kecoak Kosmik",
+      "path": "gemini/benda/227 Stempel/stempel_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.074034+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Cap Resmi Penyebab Kekacauan Lokal",
+      "path": "gemini/benda/227 Stempel/stempel_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.074034+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "stempel_serat_optik.md",
+      "title": "Dokumen Digital Perlu Tinta Ungu",
+      "path": "gemini/benda/227 Stempel/stempel_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.075248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_serbet_meja.md",
+      "title": "Cap Kedaluwarsa di Atas Katun Polos",
+      "path": "gemini/benda/227 Stempel/stempel_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.075248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_serbuk_gergaji.md",
+      "title": "Perkara Cap Jempol Kayu",
+      "path": "gemini/benda/227 Stempel/stempel_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.076430+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_seruling.md",
+      "title": "Nada Resmi Stempel Birokrasi",
+      "path": "gemini/benda/227 Stempel/stempel_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.076430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_servis_online_berbayar.md",
+      "title": "Perangko Pembawa Petaka Digital",
+      "path": "gemini/benda/227 Stempel/stempel_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.076430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_shower_gel.md",
+      "title": "Prosedur Kebersihan Yang Dipertanyakan",
+      "path": "gemini/benda/227 Stempel/stempel_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.077620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perburuan Cap Basah Tingkat Kabupaten",
+      "path": "gemini/benda/227 Stempel/stempel_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.077620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_sinar_matahari.md",
+      "title": "Cap Basah Pengubah Nasib Bangsa",
+      "path": "gemini/benda/227 Stempel/stempel_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.078797+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_singgasana.md",
+      "title": "Kekacauan Cap Kerajaan Kayu Jati",
+      "path": "gemini/benda/227 Stempel/stempel_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.078797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_sisa_makanan.md",
+      "title": "Proklamasi Limbah Dapur Nasional",
+      "path": "gemini/benda/227 Stempel/stempel_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.078797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_sistem_gacha.md",
+      "title": "Mesin Legitimasi Probabilitas Tinggi",
+      "path": "gemini/benda/227 Stempel/stempel_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.080013+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_sistem_operasi_komputer.md",
+      "title": "Prosedur Operasional Stempel Sentosa",
+      "path": "gemini/benda/227 Stempel/stempel_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.080013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_sistem_penanggalan.md",
+      "title": "Kisah Stempel Ajaib dan Kalender yang Bersin",
+      "path": "gemini/benda/227 Stempel/stempel_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.081195+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_skuter.md",
+      "title": "Proklamasi Karet di Atas Roda Dua",
+      "path": "gemini/benda/227 Stempel/stempel_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.081195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_slow_cooking.md",
+      "title": "Stempel Lambat Masak Pemusnah Semangat",
+      "path": "gemini/benda/227 Stempel/stempel_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.082374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_sol_sepatu.md",
+      "title": "Cap Basah Dan Tapak Kusam",
+      "path": "gemini/benda/227 Stempel/stempel_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.082374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_sop_ayam.md",
+      "title": "Cap Legendaris Kaldunya Bu Siti",
+      "path": "gemini/benda/227 Stempel/stempel_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.082374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_sop_buntut.md",
+      "title": "Misteri Cap Jempol Rasa Legendaris",
+      "path": "gemini/benda/227 Stempel/stempel_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.083574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_spesimen_yang_diawetkan.md",
+      "title": "Perihal Tera Ganjil dan Fauna Toples",
+      "path": "gemini/benda/227 Stempel/stempel_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.083574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_spons_cuci_piring.md",
+      "title": "Departemen Keabsahan Berpori",
+      "path": "gemini/benda/227 Stempel/stempel_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.084781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Prosedur Standar Pengisian Ulang Daya Juang",
+      "path": "gemini/benda/227 Stempel/stempel_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.084781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Huru-hara Logam Kecil dan Tinta Keramat",
+      "path": "gemini/benda/227 Stempel/stempel_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.085956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_stasiun_kereta_api.md",
+      "title": "Perangko Terakhir Sebelum Magrib",
+      "path": "gemini/benda/227 Stempel/stempel_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.085956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_stiker_anak-anak.md",
+      "title": "Perburuan Legitimasi Gemerlap di Kelurahan Kembang Kertas",
+      "path": "gemini/benda/227 Stempel/stempel_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.085956+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "stempel_stiker_di_medsos.md",
+      "title": "Ketika Stempel Bertemu Alpukat Merenung",
+      "path": "gemini/benda/227 Stempel/stempel_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.087183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_stop_kontak_listrik.md",
+      "title": "Regulasi Soket dan Cap Basah Takdir",
+      "path": "gemini/benda/227 Stempel/stempel_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.087183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_suara_pengumuman.md",
+      "title": "Cap Capung Terbang Tengah Malam",
+      "path": "gemini/benda/227 Stempel/stempel_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.088355+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_sumur_tua.md",
+      "title": "Ketika Cap Menemukan Kedalamannya",
+      "path": "gemini/benda/227 Stempel/stempel_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.088355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_surat_jalan_logistik.md",
+      "title": "Balada Tinta Durian dan Dokumen Pengiriman Interdimensional",
+      "path": "gemini/benda/227 Stempel/stempel_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.089561+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_sushi_sashimi.md",
+      "title": "Saga Stempel Tuna Sirip Biru",
+      "path": "gemini/benda/227 Stempel/stempel_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.089561+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_t-rex.md",
+      "title": "Cap Dinosaurus Untuk Proyek Gunung Api",
+      "path": "gemini/benda/227 Stempel/stempel_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.089561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_taksi.md",
+      "title": "Perjalanan Stempel Menuju Entah Berantah",
+      "path": "gemini/benda/227 Stempel/stempel_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.090743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tali_jemuran.md",
+      "title": "Misteri Benang Kusut dan Cap Basah",
+      "path": "gemini/benda/227 Stempel/stempel_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.090743+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_tali_rafia.md",
+      "title": "Protokol Pengikatan Universal Nomor Tujuh",
+      "path": "gemini/benda/227 Stempel/stempel_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.091933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_tali_tambang.md",
+      "title": "Riwayat Cap Jempol Kaki Gunung dan Tali Pengikat Awan",
+      "path": "gemini/benda/227 Stempel/stempel_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.091933+00:00",
+      "readingTimeMinutes": 12
+    },
+    {
+      "name": "stempel_tali_untuk_loncat_tali.md",
+      "title": "Kehilangan Cap Membawa Lompatan Tak Terduga",
+      "path": "gemini/benda/227 Stempel/stempel_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.093091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_taman_bermain.md",
+      "title": "Cap Resmi Taman Goyang",
+      "path": "gemini/benda/227 Stempel/stempel_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.093091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_taman_kota.md",
+      "title": "Protokol Resmi Rumput Liar",
+      "path": "gemini/benda/227 Stempel/stempel_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.094198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_taman_safari.md",
+      "title": "Cap Resmi Alam Liar",
+      "path": "gemini/benda/227 Stempel/stempel_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.094198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tanda_seru.md",
+      "title": "Birokrasi Menuju Kepunahan Logika",
+      "path": "gemini/benda/227 Stempel/stempel_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.094198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tanda_tanya.md",
+      "title": "Birokrasi Cap Tanda Tanya",
+      "path": "gemini/benda/227 Stempel/stempel_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.095645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tanduk_rusa.md",
+      "title": "Prosedur Pembubuhan Cap Pada Ranggah Ruminansia",
+      "path": "gemini/benda/227 Stempel/stempel_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.095645+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_tanggal_merah_di_kalender.md",
+      "title": "Kiamat Kecil di Meja Ketiga dari Jendela",
+      "path": "gemini/benda/227 Stempel/stempel_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.096842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_taplak_meja.md",
+      "title": "Prosedur Tekstil Tingkat Tinggi",
+      "path": "gemini/benda/227 Stempel/stempel_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.096842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_teko_minuman.md",
+      "title": "Kisah Asmara Stempel Kantor dan Wadah Minuman Pualam",
+      "path": "gemini/benda/227 Stempel/stempel_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.096842+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "stempel_telenan_(alas_memotong).md",
+      "title": "Balada Birokrasi Alas Potong",
+      "path": "gemini/benda/227 Stempel/stempel_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.098000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_telepon_umum_jadul.md",
+      "title": "Perburuan Cap Resmi Telepon Umum",
+      "path": "gemini/benda/227 Stempel/stempel_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.098000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_teleskop.md",
+      "title": "Alat Optik Pemersatu Kertas Perekat",
+      "path": "gemini/benda/227 Stempel/stempel_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.099220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_telur_(hasil_unggas_piaraan).md",
+      "title": "Dekrit Oval Berperekat",
+      "path": "gemini/benda/227 Stempel/stempel_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:20.099220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_tenaga_surya.md",
+      "title": "Cap Matahari Pembawa Petaka",
+      "path": "gemini/benda/227 Stempel/stempel_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.100383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tepung_tapioka.md",
+      "title": "Kasus Cap Jempol Rasa Singkong",
+      "path": "gemini/benda/227 Stempel/stempel_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.100383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tepung_terigu.md",
+      "title": "Cap Basah dan Drama Adonan",
+      "path": "gemini/benda/227 Stempel/stempel_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.100383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_termometer.md",
+      "title": "Prosedur Pengesahan Angka Normal",
+      "path": "gemini/benda/227 Stempel/stempel_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.101585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_termos.md",
+      "title": "Validasi Suhu Atau Kewarasan Jiwa",
+      "path": "gemini/benda/227 Stempel/stempel_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.101585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_terowongan.md",
+      "title": "Cap Basah di Bawah Aspal",
+      "path": "gemini/benda/227 Stempel/stempel_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.102955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tikar_anyaman.md",
+      "title": "Cap Legitimasi Alas Duduk",
+      "path": "gemini/benda/227 Stempel/stempel_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.102955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_tiket_konser.md",
+      "title": "Perangko Keabsahan Konser Landak Harmonis",
+      "path": "gemini/benda/227 Stempel/stempel_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.102955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_timbangan_badan.md",
+      "title": "Bobot Absurditas Cap Resmi",
+      "path": "gemini/benda/227 Stempel/stempel_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.104196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tirai_jendela.md",
+      "title": "Legitimasi Ketukan Pintu dan Desain Interior Alpukat",
+      "path": "gemini/benda/227 Stempel/stempel_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.104196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tisu_toilet.md",
+      "title": "Prosedur Penyerap Resmi",
+      "path": "gemini/benda/227 Stempel/stempel_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.105373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_topi_fedora.md",
+      "title": "Cap Karet dan Konspirasi Topi",
+      "path": "gemini/benda/227 Stempel/stempel_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.105373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_topi_timah.md",
+      "title": "Manual Pengoperasian Pikiran Warga",
+      "path": "gemini/benda/227 Stempel/stempel_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.105373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tornado.md",
+      "title": "Birokrasi Berputar dan Stempel yang Melayang",
+      "path": "gemini/benda/227 Stempel/stempel_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.106557+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stempel_travel_murah.md",
+      "title": "Petualangan Lintas Benua Cap Jempol Kaki",
+      "path": "gemini/benda/227 Stempel/stempel_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.106557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_tupai.md",
+      "title": "Perangko Biru dan Huru Hara Kacang Kenari",
+      "path": "gemini/benda/227 Stempel/stempel_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.107739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_tutup_botol.md",
+      "title": "Perburuan Cap Botol Legendaris",
+      "path": "gemini/benda/227 Stempel/stempel_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.107739+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_uang_mainan.md",
+      "title": "Operasi Cap Jempol Kertas Warna Warni",
+      "path": "gemini/benda/227 Stempel/stempel_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.108948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_ubin_lantai.md",
+      "title": "Operasi Keramik Cap Jempol Kaki",
+      "path": "gemini/benda/227 Stempel/stempel_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.108948+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_ukuran_spasi.md",
+      "title": "Riwayat Getar Karet dan Jeda Antar Kata",
+      "path": "gemini/benda/227 Stempel/stempel_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.108948+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "stempel_ulat_bulu.md",
+      "title": "Kudeta Kantor Pos oleh Entomologi Amatir",
+      "path": "gemini/benda/227 Stempel/stempel_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.110133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_video_VHS.md",
+      "title": "Perangko Naga Perekam Waktu",
+      "path": "gemini/benda/227 Stempel/stempel_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.110133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_visual_novel.md",
+      "title": "Cap Pengesahan Realitas Alternatif",
+      "path": "gemini/benda/227 Stempel/stempel_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.111320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_voucher_belanja.md",
+      "title": "Perjuangan Filateli Minor di Ranah Kupon Diskon",
+      "path": "gemini/benda/227 Stempel/stempel_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.111320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_wahana_rumah_hantu.md",
+      "title": "Prosedur Operasional Standar Kengerian",
+      "path": "gemini/benda/227 Stempel/stempel_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.112509+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_wajan_penggorengan.md",
+      "title": "Prosedur Standar Pengesahan Alat Dapur",
+      "path": "gemini/benda/227 Stempel/stempel_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.112509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_waterpark.md",
+      "title": "Cap Basah Penyebab Histeria Akuatik",
+      "path": "gemini/benda/227 Stempel/stempel_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.112509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stempel_writer_s_block.md",
+      "title": "Cap Jempol Buntu Semesta",
+      "path": "gemini/benda/227 Stempel/stempel_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.113753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stempel_zat_besi.md",
+      "title": "Departemen Stempel Besi dan Kegelisahan Lazim",
+      "path": "gemini/benda/227 Stempel/stempel_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:20.113753+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 474,
+  "readingTimeMinutes": 2665,
+  "totalFileCount": 474,
+  "totalReadingTimeMinutes": 2665,
+  "lastUpdated": "2025-05-09T03:35:27.826424+00:00"
+}

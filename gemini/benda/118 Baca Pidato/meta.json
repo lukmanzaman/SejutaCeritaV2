@@ -1,0 +1,3218 @@
+{
+  "name": "118 Baca Pidato",
+  "path": "gemini/benda/118 Baca Pidato",
+  "files": [
+    {
+      "name": "baca_pidato_CSS_di_html.md",
+      "title": "Penyelarasan Teks Demi Keamanan Lingkungan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.883562+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_DLC_(Downloadable_Content).md",
+      "title": "Regulasi Berikutnya Membutuhkan Sambungan Internet",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:30:30.884567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_GPU_terbaru.md",
+      "title": "Anomali Podium Paling Mutakhir",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.885375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_Highlighter_warna-warni.md",
+      "title": "Tragedi Teks Berwarna Pelangi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.885375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_Mesin_Babbage.md",
+      "title": "Analisis Diferensial Pidato Mekanis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.886394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_TV_hitam_putih.md",
+      "title": "Riwayat Monokrom Seorang Penyampai Pesan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.886394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_abakus_sempoa.md",
+      "title": "Berhitung Mundur Menuju Kesunyian",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.887516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_abominable_snowman.md",
+      "title": "Salju Turun Di Ruang Rapat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.888519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_acara_17_agustusan.md",
+      "title": "Gema Suara Sumbang di Pagi Meriah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.888519+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "baca_pidato_acara_sains_populer_di_tv.md",
+      "title": "Transmisi Kosmik Dari Mesin Kopi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.888519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_acara_tv_jadul.md",
+      "title": "Seremonial Penguatan Sendi Lutut Komunitas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.889910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_adonan_semen.md",
+      "title": "Tentang Retorika dan Rasio Agregat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.889910+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_agenda_kerja.md",
+      "title": "Lembaran Kata Pembawa Petaka",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.890911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_air_kelapa.md",
+      "title": "Saga Kelapa Membaca Pikiran",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.890911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_air_putih.md",
+      "title": "Ritual Membaca dan Hidrasi Tingkat Tinggi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.891767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_alat_dapur.md",
+      "title": "Orasi Unggas dan Kekacauan Pemanggang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.891767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_alat_medis.md",
+      "title": "Orasi Otomatis dan Tekanan Darah yang Tak Terkendali",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.892942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_alat_pel.md",
+      "title": "Upacara Pel Suci dan Naskah yang Sedikit Lengket",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.892942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_alat_pembuka_botol.md",
+      "title": "Sambutan Hangat Dengan Sedikit Gesekan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.893963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_alat_pembuka_kaleng.md",
+      "title": "Kaleng Persik Penentu Nasib Korporat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.893963+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_alat_peraga.md",
+      "title": "Hari Ketika Produktivitas Menggigit Kabel",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.894969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_alat_rumah_tangga.md",
+      "title": "Proklamasi Perangkat Rumah Tangga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.894969+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "baca_pidato_aliran_minimalis.md",
+      "title": "Seni Menyampaikan Sedikit Sekali",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.895776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_amuba.md",
+      "title": "Riwayat Sebuah Orasi Mikroskopis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.895776+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "baca_pidato_anak_magang.md",
+      "title": "Harmonisasi Gegar Otak Ringan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.896778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_angin_sepoi-sepoi.md",
+      "title": "Hari Pembuktian Sang Pengendali Cuaca Amatir",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.896778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_angka_keberuntungan.md",
+      "title": "Konspirasi Numerik Podium Ketujuh",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.896778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_angka_sial.md",
+      "title": "Nasib Angka di Ujung Lidah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.898211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_animatronik.md",
+      "title": "Ode untuk Sebongkah Logam Berjiwa Sastra",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.898709+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "baca_pidato_antrian_panjang.md",
+      "title": "Orasi Agung tentang Kemanusiaan dan Kaus Kaki Ganjil",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.898709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_api_unggun.md",
+      "title": "Manual Rakitan dan Api Suci Cemara",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.899711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_apokalips_zombie.md",
+      "title": "Orasi Terakhir di Tengah Geraman Massal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.899711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_aromaterapi.md",
+      "title": "Aroma Keberanian dan Kertas Kusut",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.900711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_asap_tebal.md",
+      "title": "Acara Penghargaan yang Agak Berasap",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.900711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_asinan_acar.md",
+      "title": "Balada Bengkuang Berbisa di Balai Buntu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.902767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_aspirin.md",
+      "title": "Sambutan Spektakuler Separuh Sadar",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.902767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_atap_genteng.md",
+      "title": "Genteng Ambruk Pidato Tak Karuan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.902767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_babi_hutan.md",
+      "title": "Upacara Khidmat Di Tengah Semak Belukar",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.903783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_bahasa_buatan.md",
+      "title": "Lidah Kelu di Podium Merdu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.914735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bahasa_hewan.md",
+      "title": "Orasi Zoologis yang Menggemparkan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.916034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bahasa_non-verbal.md",
+      "title": "Orasi Hening Penakluk Ruangan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.917210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_baking_soda.md",
+      "title": "Orasi Karbonat di Panggung Kampung",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.917210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_balai_kota.md",
+      "title": "Simfoni Kertas Kusut di Ruang Gema",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.918559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_balapan_karung.md",
+      "title": "Debat Karung Menuju Sambal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.918559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bambu.md",
+      "title": "Bambu Bicara Lebih Keras Dari Kata",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.919561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_banana_split.md",
+      "title": "Orasi Manis Berujung Lengket",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.919561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_bandara.md",
+      "title": "Riwayat Sendu Mikrofon Berparuh Bebek",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.921174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bangku_sekolah.md",
+      "title": "Upacara Pembacaan Kata Tanpa Makna",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.921174+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_bantal_leher.md",
+      "title": "Rapat Tidur Nasional Jilid Lima",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.922176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_barang_KW_imitasi.md",
+      "title": "Sambutan Spektakuler di Simposium Sepuhan Seng",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.922176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_barang_dari_kayu.md",
+      "title": "Podium Penyebab Pikiran Pecah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.923319+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_barang_sekali_pakai.md",
+      "title": "Kegemilangan Sementara Pak Barnaby",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.923319+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_baterai.md",
+      "title": "Podium Panik dan Baterai Bangkrut",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.923319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_batu_karang.md",
+      "title": "Proklamasi Granit Gugup",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.924564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_batu_permata.md",
+      "title": "Orasi Oval Oranye Opossum",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.924564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_batu_sungai.md",
+      "title": "Orasi Kerikil di Atas Aspal Baru",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.925589+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_belajar_sistem_flashcard.md",
+      "title": "Algoritma Abu-abu dan Aroma Paus Biru",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.925589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bengkel_servis_perbaikan.md",
+      "title": "Merakit Kata Merangkai Baut",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.926554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_benih.md",
+      "title": "Pidato Penyiraman Jiwa",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.927082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_berburu.md",
+      "title": "Kapsul Inspirasi dan Perangkap Lengket di Hutan Kata-Kata",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.927082+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "baca_pidato_bintang_laut.md",
+      "title": "Proklamasi Pasang Surut",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.928084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bis_kota.md",
+      "title": "Orasi Optimal Di Halte Selanjutnya",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.928084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_blender_dapur.md",
+      "title": "Orasi Omega Dan Mesin Penghalus Buah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.928084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bola_kristal.md",
+      "title": "Almanak Lumut dan Misteri Acar Mentimun",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.929372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bonsai.md",
+      "title": "Daun Berbisik Kata Kacau",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.929372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bor_tanah.md",
+      "title": "Persembahan Getaran Verbal Untuk Lapisan Bumi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.929372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_botol_susu_bayi.md",
+      "title": "Deklarasi Nutrisi di Tengah Kegaduhan Serat Mikro",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.930374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_branding_produk.md",
+      "title": "Resonansi Fatal Tinta Konferensi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.930374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_brownies_coklat.md",
+      "title": "Konspirasi Adonan dan Orasi Membingungkan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.931763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_buah_apukat.md",
+      "title": "Perihal Buah Batu dan Kata-Kata Melambung",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.931763+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_bubur_(konteks__makanan).md",
+      "title": "Sesuatu Tentang Konsistensi dan Aspirasi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:30.932770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_buket_bunga.md",
+      "title": "Pidato Paling Penting Sedunia Konon Katanya",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.932770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_buku_bergambar.md",
+      "title": "Proklamasi Kucing Oren di Atas Podium Kekeliruan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.933832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_buku_mewarnai.md",
+      "title": "Manifesto Pensil Warna yang Tak Terbantahkan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.934875+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_buku_tahunan.md",
+      "title": "Pidato Terakhir di Alam Piksel",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.935490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_buku_teka-teki_silang.md",
+      "title": "Kata Kata Menyamping yang Mengubah Dunia",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.935490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_buku_tulis.md",
+      "title": "Gegabah Membawa Berkah Kertas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.936492+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "baca_pidato_bumper_cars.md",
+      "title": "Orasi Otomatis di Arena Senggol",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.936492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_bunga_bangkai.md",
+      "title": "Kegemparan Flora dan Formula Limbah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.937299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_bunga_matahari.md",
+      "title": "Sang Orator Pelahap Surya",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.937299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_bungkus_dari_daun_pisang.md",
+      "title": "Maklumat Lembek Beraroma Tradisi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.938301+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_burung_dodo.md",
+      "title": "Pidato Punah dan Unggas Yang Meragukan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.938301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_cacing_tanah.md",
+      "title": "Pidato Terakhir Cacing Lumbricus",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.938301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_capybara.md",
+      "title": "Mamalia Mengantuk Membawa Maklumat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.939676+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_cara_baru_pengawetan_makanan.md",
+      "title": "Simfoni Dengkur Untuk Kalkun Beku",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.939676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_cat_air.md",
+      "title": "Ketika Warna Menginterupsi Kata",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.939676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_caviar.md",
+      "title": "Sambutan Meriah untuk Telur Ikan Berharga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.941084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_cawan_mangkok.md",
+      "title": "Piala Keramik Yang Berbisik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.941084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_celengan.md",
+      "title": "Pidato Pamungkas Untuk Seekor Babi Tanah Liat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.942092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_cengkeh.md",
+      "title": "Aroma Penyesuaian Protokol Internasional",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.942092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_centaur.md",
+      "title": "Empat Kuku Menuju Podium",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.943094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_cerita_versi_revisionis.md",
+      "title": "Sang Pahlawan Kidal dan Misteri Sambal Tapir",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.943094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_challenge_yg_viral.md",
+      "title": "Pidato Pemicu Fauna Lokal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.944195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_cheat_game.md",
+      "title": "Sambutan Sang Juara Culas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.944195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_cosplay.md",
+      "title": "Kegemparan Seragam Salah Sambung",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.945025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_cryptozoology.md",
+      "title": "Fauna Lokal yang Sedikit Lancang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.945025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_cumi-cumi.md",
+      "title": "Balada Tinta dan Tentakel yang Berpidato",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.946027+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "baca_pidato_dadu.md",
+      "title": "Protokol Peruntungan Tak Terduga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.946027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_daerah_kutub.md",
+      "title": "Orasi Beku Di Garis Nol",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.946027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Monolog Monosodium Glutamat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.947385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Orasi Oplosan dan Komposisi Kebingungan Kolektif",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.947385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_dasar_palung_mariana.md",
+      "title": "Proklamasi di Bawah Tekanan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.948473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_daun_kering.md",
+      "title": "Deklamasi Gugur di Negeri Tropis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.949501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_debu.md",
+      "title": "Partikel Pidato dan Pergolakan Pernapasan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.950067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_deja_vu.md",
+      "title": "Pidato yang Terasa Lebih Akrab dari Sepupu Jauh",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.950067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_dendeng.md",
+      "title": "Pidato Daging Kering Penyelamat Bangsa",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.951068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_di_atas_meja_makan.md",
+      "title": "Keseimbangan Retorika di Atas Mahoni",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.951068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_diet_keto.md",
+      "title": "Orasi Rendah Karbohidrat Menuju Pencerahan (atau Sekadar Pingsan)",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.952111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_diet_paleo.md",
+      "title": "Pidato Purba Pak Barnaby",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.952111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_dispenser.md",
+      "title": "Mesin Air Keramat dan Orasi Penyegar Jiwa",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.953113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_dodecahedron.md",
+      "title": "Poligon Apes dan Orasi Pembasmi Semangat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.953515+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_dramatic_entrance.md",
+      "title": "Serbet, Sambutan, dan Sengkarut Sengaja",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.953515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_dramatic_exit.md",
+      "title": "Ode Untuk Sebuah Pengganda Kertas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.954517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_dungeon_gelap.md",
+      "title": "Prosedur Tetap Penaklukan Kegelapan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.954517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_durian.md",
+      "title": "Upacara Pembukaan Musim Dengan Aroma Tajam",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.955428+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Formulir Terakhir Sang Birokrat Eksentrik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:30.955428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_efek_placebo.md",
+      "title": "Fenomena Fonetik Penyembuh Jiwa Raga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.956430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_emas_sepuhan.md",
+      "title": "Gemerlapnya Cat Kuning di Podium Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.956430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_emoji_dan_atau_emoticon.md",
+      "title": "Ekspresi Wajah Sang Pembicara",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.956430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_ending_alternatif.md",
+      "title": "Drama Mikrofon dan Konspirasi Kue Lapis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.957767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_es_campur.md",
+      "title": "Seremonial Serutan Sirup",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.957767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_flash_disk.md",
+      "title": "Perangkat Penyimpan Pidato yang Agak Keliru",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.958856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_font_pairing.md",
+      "title": "Tipografi Takdir di Tepi Kolam Lele",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.958856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_food_court.md",
+      "title": "Orasi Di Antara Aroma Mi Goreng",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.959892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_foto_orang_penting_di_dinding.md",
+      "title": "Upacara Penyegaran Makna Tahunan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.959892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_fotokopi.md",
+      "title": "Proklamasi Tinta Generasi Ketujuh",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.960919+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_gado-gado.md",
+      "title": "Sambutan Sayuran Campur Aduk",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.960919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_game_RPG.md",
+      "title": "Orasi Otomatis Level Maksimal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.961955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_game_open_world.md",
+      "title": "Almanak Audio Visual Birokrasi Level Satu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.961955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_gantungan_baju.md",
+      "title": "Manifestasi Mahogany Melengkung",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.961955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_garansi.md",
+      "title": "Perkara Pelafalan Pasal Panggangan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.963045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_gaya_dramatis.md",
+      "title": "Pergulatan Batin Seorang Pembaca Sambutan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.963045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_gayung_air.md",
+      "title": "Hikayat Gayung Pembawa Wahyu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.964192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_genangan.md",
+      "title": "Sambutan Lembab di Hari Kering",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.964192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_gergaji.md",
+      "title": "Orasi Pemotong Rumput Profesional",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.965209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_gorong-gorong_kota.md",
+      "title": "Sambutan Meriah dari Bawah Tanah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.965209+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_grafika_komputer.md",
+      "title": "Konferensi Piksel dan Para Pembisik Algoritma",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.966231+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_gramafon.md",
+      "title": "Mesin Waktu Suara Untuk Sang Pejabat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.966231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_green_energy.md",
+      "title": "Turbulensi Sendok di Podium Desa",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.967508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_gulai_kambing.md",
+      "title": "Upacara Rempah Retorika",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.967508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_gurita.md",
+      "title": "Kegemilangan Tentakel dan Tinta Tak Terduga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.968510+00:00",
+      "readingTimeMinutes": 11
+    },
+    {
+      "name": "baca_pidato_hadiah_promo.md",
+      "title": "Gema Sambutan Beraroma Lavender",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.968510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_halloween.md",
+      "title": "Orasi Optimalisasi di Tengah Orkestra Okultisme",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.968510+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_handuk_mandi.md",
+      "title": "Sambutan Serat Mikro nan Lembab",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.969915+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_happily_ever_after.md",
+      "title": "Podium Penuh Teka Teki",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.969915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_hiasan_dinding.md",
+      "title": "Kertas Sambutan dan Seni Dinding yang Mempertanyakan Kewarasan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.969915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_hidroponik.md",
+      "title": "Kebun Kata Di Atas Awan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.971327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_higienitas.md",
+      "title": "Sambutan Steril di Taman Gemilang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.971327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_hompimpa.md",
+      "title": "Strategi Alih Tangan Batu Kertas Gunting Korporat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.972258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_idle_game.md",
+      "title": "Podium Poin Prestise",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.972258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_igloo.md",
+      "title": "Orasi Dingin di Tengah Tropis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.973495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_ikan_bandeng.md",
+      "title": "Ode Sirip dan Silat Lidah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.973495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_ikan_kepala.md",
+      "title": "Keagungan Kepala Ikan Di Podium Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.973495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_ikan_sidat.md",
+      "title": "Podium Berlendir dan Makna Kehidupan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.974921+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_ilalang_(alang-alang).md",
+      "title": "Rumput Tetangga Selalu Lebih Absurd",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:30.974921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_info_genetik_DNA.md",
+      "title": "Transkripsi Kesalahan Birokrasi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.976032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_interpretive_dance.md",
+      "title": "Riwayat Belut dan Gerakan Jiwa yang Gelisah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.976032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Di Ambang Podium dan Batas Kognitif",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:30.977134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jadwal_mendadak.md",
+      "title": "Nasib Mimbar Dadakan Barnabas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.977134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jagung.md",
+      "title": "Hari Krusial Biji Emas Berbisa",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.977134+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_jahe.md",
+      "title": "Hari Ketika Rimpang Mengguncang Podium",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.978535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jajanan_pasar.md",
+      "title": "Pidato Onde Onde Mengguncang Kelurahan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.978535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jaket.md",
+      "title": "Insiden Garmen Seremonial",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.978535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_jaket_hujan.md",
+      "title": "Konspirasi Karet Kuning di Tengah Kemarau Panjang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.979975+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jam_pasir.md",
+      "title": "Unggun Pidato Penghabis Waktu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.979975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_jam_saku.md",
+      "title": "Presisi Absolut dalam Keheningan yang Memekakkan Telinga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.980979+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_jamu_tradisional.md",
+      "title": "Orasi Jamu Pengubah Realitas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.981629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_jamur.md",
+      "title": "Sambutan Basah dari Spora Pidato",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.981629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jamur_truffle.md",
+      "title": "Aroma Kebijaksanaan Umbi Bawah Tanah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.982630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_jaring_laba-laba.md",
+      "title": "Orasi Agung dan Kedelapan Kaki Kecil",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.982630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jaring_nelayan.md",
+      "title": "Gonggongan Kertas dan Tarian Senar Sintetis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.983600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jaringan_server.md",
+      "title": "Sambutan Digital Rasa Rendang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.983600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_jebakan_perangkap.md",
+      "title": "Orasi Kentang dan Konsekuensi Tak Terduga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.983600+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_jembatan_gantung.md",
+      "title": "Orasi Vertigo di Lembah Ketiadaan Air",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.984983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jepit_rambut.md",
+      "title": "Orasi Mikrofon Tersumbat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.985497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_jepitan_baju.md",
+      "title": "Tragedi Merah Jambu di Podium Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.985497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_jimat_keberuntungan.md",
+      "title": "Orasi Pelantikan Mesin Penyeduh Kopi Otomatis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.986499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_jump_scare.md",
+      "title": "Gegagar Podium Ayam Jago",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.986499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kaca_pembesar.md",
+      "title": "Hari Ketika Huruf Menolak Tumbuh Dewasa",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.987401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kafein.md",
+      "title": "Ode untuk Stimulan dan Statistik Birokrasi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.987896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kain_lap.md",
+      "title": "Upacara Penyeka Air Mata Universal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.987896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kain_sutra.md",
+      "title": "Proklamasi Tekstil Tak Terduga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.988898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kaktus.md",
+      "title": "Pertunjukan Flora Paling Berduri",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.988898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kaldu.md",
+      "title": "Strategi Cair Menuju Kejayaan Verbal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.989958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kalender_meja.md",
+      "title": "Insiden Lembaran Waktu yang Memberontak",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.989958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kamera_film.md",
+      "title": "Sorotan Cahaya Pada Formulir Tiga Rangkap",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.990960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kamera_pinhole.md",
+      "title": "Proklamasi Porselen Pengintai",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.991487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kamera_polaroid.md",
+      "title": "Jepretan Pemusnah Jargon",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.991487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kaos_sablon.md",
+      "title": "Nasib Sebuah Kaus di Mimbar Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.992489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kapak_batu.md",
+      "title": "Palu Batu Pembuka Slide",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.992489+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kapsul_obat.md",
+      "title": "Gelombang Gastrik Gegara Jargon",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.992489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kapur.md",
+      "title": "Konspirasi Serbuk Putih di Podium Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.993822+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kapur_barus_(camphor).md",
+      "title": "Aroma Kebenaran Di Antara Kata Sambutan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:30.993822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_karaoke.md",
+      "title": "Balada Anggaran Pendapatan Belanja Negara",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.995268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_karat_logam.md",
+      "title": "Deklamasi Debu Merah di Distrik Besi Tua",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.995715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_karet_gelang.md",
+      "title": "Konferensi Elastisitas Retorika",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.996234+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_karnaval.md",
+      "title": "Proklamasi Di Atas Roda Gila",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.996234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kartu_koleksi.md",
+      "title": "Sambutan Holografik Sang Birokrat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.997235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kartu_kredit.md",
+      "title": "Sambutan Meriah untuk Tagihan Misterius",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.997861+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kartu_remi.md",
+      "title": "Manifesto Acak Sang Penjaga Arsip",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.997861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_karung_goni.md",
+      "title": "Seremonial Goni di Desa Suka Mundur",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.997861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kastil_kuno.md",
+      "title": "Keajaiban Serbet di Kastil Krukut",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.999272+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kata-kata_motivasi.md",
+      "title": "Goyangan Tabung Pengering Mengubah Hidup Anda",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.999902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kayu_bakar.md",
+      "title": "Podium Berasap dan Kata Kata Gatal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:30.999902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_keamanan_siber.md",
+      "title": "Orasi Digital Berujung Sengsara",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.000905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kebun_buah.md",
+      "title": "Orasi Organik di Orkestra Oksigen",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.000905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kecap_manis.md",
+      "title": "Regulasi Rasa Manis yang Tak Terduga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.001812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kecepatan_download.md",
+      "title": "Kegagalan Unggah Pikiran Digital",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.001812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kedelai.md",
+      "title": "Proklamasi Leguminosa Agung",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.001812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kelinci.md",
+      "title": "Podium Berbulu Halus",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.003276+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kembang_api.md",
+      "title": "Gema di Langit Senja yang Agak Lain",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.003276+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "baca_pidato_kemenyan.md",
+      "title": "Sabda Kemenyan dan Sabotase Sambutan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.004497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kenaikan_gaji.md",
+      "title": "Euforia Sendok Garpu di Tingkat Molekuler",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.004497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kenaikan_pangkat.md",
+      "title": "Pak Probo Memang Agak Laen",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.005497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kepadatan_penduduk.md",
+      "title": "Pidato Penyusut Massa Manusia",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.006033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kepunahan_dinosaurus.md",
+      "title": "Prahara Podium Prasejarah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.006033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_keramba_ikan.md",
+      "title": "Operasi Pembacaan Naskah Keramba",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.007035+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_keramik_antik.md",
+      "title": "Guci Itu Sungguh Pendengar yang Kritis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.007035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_keran_air.md",
+      "title": "Hidup Adalah Pipa Yang Perlu Dikencangkan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.007035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kerang_mutiara.md",
+      "title": "Maklumat Moluska Pribadi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.008421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kerja_part_time.md",
+      "title": "Orasi Sudut Pandang dan Upah Paruh Waktu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.008421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kertas_karbon.md",
+      "title": "Upacara Kertas Karbon Kelurahan Suka Mundur",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.008421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_keyboard_komputer.md",
+      "title": "Simfoni Ketukan di Aula Keputusan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.010071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kincir_angin.md",
+      "title": "Upacara Rotasi Retorika Turbin",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.010071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kloning_makhluk.md",
+      "title": "Pidato Kloningan Untuk Sebuah Kesalahan Ketik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.011131+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "baca_pidato_klub_debat.md",
+      "title": "Hari Ketika Argumen Kehilangan Araknya",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.012389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kolam_hias.md",
+      "title": "Ikan Koi Menilai Orasi Anda",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.013422+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kolam_renang.md",
+      "title": "Proklamasi Pinggir Perosotan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.013422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kolong_tempat_tidur.md",
+      "title": "Orasi Optimalisasi Onderdil Ranjang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.013422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_komik_jepang_(manga).md",
+      "title": "Konferensi Tingkat Absurditas Distrik Tujuh",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.014446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kompor.md",
+      "title": "Orasi Panci Bertekanan Tinggi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.015282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_koper.md",
+      "title": "Kegemparan Diplomatik di Departemen Penjepret Kertas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.015282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kota_obat.md",
+      "title": "Orasi Tersandung Farmasi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.016284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kota_pintar_(smart_city).md",
+      "title": "Orasi Otomatis di Kota Agak Cerdas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.016284+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kotak_kardus.md",
+      "title": "Orasi Kardus Profesor Pingle",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.017154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kristal_salju.md",
+      "title": "Pidato Pendingin Suasana",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.017154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kuburan_kapal.md",
+      "title": "Panggung Berkarat Sang Orator",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.017154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kubus_rubik.md",
+      "title": "Orasi Rotasi dan Dilema Polikromatik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.018450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kuda_nil.md",
+      "title": "Seekor Mamalia Semiakuatik Menginterupsi Urusan Perkantoran",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.019069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_kue_macaron.md",
+      "title": "Konspirasi Kue Kenari di Podium Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.019069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kue_mochi.md",
+      "title": "Debat Kenyal di Mimbar Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.020049+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_kunci_inggris.md",
+      "title": "Proklamasi Perkakas Perunggu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.020049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kupon_diskon.md",
+      "title": "Podium Penuh Potongan Harga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.021315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kupu-kupu.md",
+      "title": "Orasi Serangga Sayap Serbuk",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.021315+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "baca_pidato_kursi_beroda.md",
+      "title": "Manuver Mengejutkan di Atas Roda Empat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.021315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_kursi_goyang.md",
+      "title": "Simfoni Derit Kursi di Aula Kelurahan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.022452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_label_harga.md",
+      "title": "Harga Sebuah Pernyataan Resmi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.023235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_labirin.md",
+      "title": "Pidato Terakhir di Persimpangan Tak Terhingga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.023235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_lada_hitam.md",
+      "title": "Konferensi Tahunan Debu Penyebab Bersin",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.024237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_lagu_anak-anak.md",
+      "title": "Mengguncang Podium Dengan Irama Balonku",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.024237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lagu_jadul.md",
+      "title": "Orasi Sonata Jauh Dari Merdu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.024237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lagu_pengantar_tidur.md",
+      "title": "Orasi Tidur Siang Nasional",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.025533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lampion.md",
+      "title": "Orasi Agung di Tengah Kerlipan Ambigu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.025533+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_lampu_petromax.md",
+      "title": "Upacara Hening di Bawah Cahaya Goyah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.026536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lampu_sorot.md",
+      "title": "Pencerahan Fatal di Podium Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.026536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lampu_tidur.md",
+      "title": "Resonansi Jargon di Pameran Remang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.027938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_latihan_kebugaran.md",
+      "title": "Lompatan Logika di Aula Serbaguna",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.027938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_layang-layang.md",
+      "title": "Angin Segar Orasi Kertas Minyak",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.028942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_layout_dark_mode.md",
+      "title": "Kegelapan yang Fasih Bicara",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.030093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lebah.md",
+      "title": "Ketika Dengungan Menuntut Orasi Puitis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.030093+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "baca_pidato_lemak_nabati.md",
+      "title": "Pidato Berminyak Sang Profesor",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.031094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lemari_laci.md",
+      "title": "Nasib Stapler Bergantung Pada Laci",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.031094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lilin_ulang_tahun.md",
+      "title": "Upacara Pelantikan Api Abadi Departemen",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.032270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_loket.md",
+      "title": "Seremonial Formulir yang Tak Pernah Diminta",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.032270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_lumpur.md",
+      "title": "Sang Orator dan Tragedi Tekstur Tanah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.033282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mahkota.md",
+      "title": "Aksesoris Kepala dan Proklamasi yang Agak Keliru",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.034357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mahluk_mitologi.md",
+      "title": "Memo Untuk Minotaur",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.034357+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_main_hujan.md",
+      "title": "Orasi Basah Kuyup Profesor Nyentrik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.035563+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_majalah_fesyen.md",
+      "title": "Gaun Malam Pembuka Rapat Kerja Tahunan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.035563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_makanan_impor.md",
+      "title": "Sambutan Yang Agak Lengket",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.036563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_makanan_manis.md",
+      "title": "Manifesto Margarin Mengembang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.037589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_manisan.md",
+      "title": "Perhelatan Manisan Kolosal Pak Walikota",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.037589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_map_folder.md",
+      "title": "Ode untuk Sebuah Amplop Coklat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.038591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_maskot_hewan.md",
+      "title": "Orasi Orbital Sang Siput Pagi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.038591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mata_kucing.md",
+      "title": "Resonansi Vokal di Hadapan Pupil Vertikal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.039592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_medali.md",
+      "title": "Penghargaan Keheningan Paling Meriah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.039592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_meja_bundar_ksatria.md",
+      "title": "Dekrit Kopi Pagi dan Kegagapan Sang Utusan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.039592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_meme_lucu.md",
+      "title": "Panggung Kehormatan Kucing Terbang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.041054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_menanam_padi.md",
+      "title": "Seremonial Lumpur Seribu Makna",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.041054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mengukus_(steaming).md",
+      "title": "Uap Kata dan Kata-Kata Beruap",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.042187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mentega.md",
+      "title": "Sambutan Licin Sang Birokrat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.042187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_mercusuar.md",
+      "title": "Proklamasi Angin Laut Nomor Tujuh Belas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.043187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_meriam.md",
+      "title": "Salutasi Bubuk Bertebaran",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.043187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_mesin_diesel.md",
+      "title": "Perayaan Spektakuler Piston Kelelahan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.044334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mesin_jet.md",
+      "title": "Turbulensi Retorika Di Samping Landasan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.044334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mesin_tik.md",
+      "title": "Orasi Kertas Karbon Ketiga",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.045724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mesin_uap.md",
+      "title": "Pidato Penguap Paling Penting",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.045724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_meteor_jatuh.md",
+      "title": "Orasi Penting di Tengah Gerimis Kosmik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.045724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_metode_modern_pesugihan_instan.md",
+      "title": "Protokol Penyampaian Kesejahteraan Instan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.047165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mikrotransaksi.md",
+      "title": "Pidato Berlangganan Premium Plus",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.047165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_minotaur.md",
+      "title": "Labirin Retribusi Daerah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.048164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_minuman_kaleng.md",
+      "title": "Podium Penuh Gelembung Pikiran",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.048164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_minyak_goreng.md",
+      "title": "Manuver Molekuler Minyak Teratai Terbang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.049286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_mixer_kue.md",
+      "title": "Konferensi Adonan dan Retorika Publik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.049286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_monopoli.md",
+      "title": "Manual Permainan Mengguncang Kota",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.050286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_monumen.md",
+      "title": "Gegap Gempita Pidato di Kaki Prasasti yang Agak Miring",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.050286+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "baca_pidato_museum.md",
+      "title": "Pidato Paling Bergema Sepanjang Masa Kenozoikum",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.051542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_nail_art.md",
+      "title": "Manifesto Manikur Kepala Dinas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.051542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_nama_produk.md",
+      "title": "Sambutan Hangat Berujung Kekacauan Fleksibel",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.052544+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_neanderthal.md",
+      "title": "Teks Purba dan Kegaduhan Akademis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.052544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_night_market.md",
+      "title": "Orasi Ilmiah Diantara Aroma Arumanis dan Mesin Capit",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.053879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_nitrogen_cair.md",
+      "title": "Pidato Beku Sang Birokrat Pemalu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.053879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_nonton_maraton_(binge_watching).md",
+      "title": "Anomali Auditif dan Adiksi Audiovisual",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.054880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_oksigen.md",
+      "title": "Udara Segar Untuk Kata Kata Basi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.054880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_oli_mesin.md",
+      "title": "Seremoni Mesin Batuk",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.055950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_oven_(utk_makanan).md",
+      "title": "Perihal Pemanasan Global dan Roti Panggang yang Sempurna",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.055950+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_pabrik.md",
+      "title": "Kisah Getir Juru Tulis Sambutan Pabrik Emosi Sintetis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.056951+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "baca_pidato_pameran_budaya.md",
+      "title": "Manual Merakit Kebudayaan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.058087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_panci_presto.md",
+      "title": "Protokol Dan Panci Yang Berdengung",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.058087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_pandangan_alternatif.md",
+      "title": "Orasi Agung di Tengah Misteri Kaki Terjepit",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.059093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_panel_kontrol.md",
+      "title": "Mesin Teh Penghasil Bebek Karet",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.059093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_papan_tulis.md",
+      "title": "Sabda Bubuk Kapur",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.060215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_paradoks.md",
+      "title": "Podium Pikiran Pelik Pak Pambudi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.060215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_partikel_subatomik.md",
+      "title": "Meramu Orasi Kuantum",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.061484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pasar_malam.md",
+      "title": "Orasi Optimal di Riuh Rendah Pasar Senggol",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.061484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pasir_hisap.md",
+      "title": "Orasi Di Ambang Kelelep",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.062626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_patung_manusia_salju.md",
+      "title": "Orasi Dingin di Tengah Salju Aneh",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.063629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Podium Performa Premium",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.064630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_payung.md",
+      "title": "Upacara Payung Pembalik Nasib",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.064630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pelapisan_krom.md",
+      "title": "Proklamasi Logam Mengkilap",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.064630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pelet_makanan_ternak.md",
+      "title": "Orasi Pagi di Kandang Ayam Revolusioner",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.066056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_pembajakan_(konteks_pertanian).md",
+      "title": "Orasi Umbi dan Sabotase Sawah Nasional",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.067057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pemotong_kuku.md",
+      "title": "Orasi Sang Jari Manis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.067057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_penanda_buku.md",
+      "title": "Patung Ikan Lele dan Penanda Halaman yang Menggelisahkan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.067057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_penghapus_karet.md",
+      "title": "Insiden Penghapus Karet dan Sambutan yang Melenyap",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.068550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_penghapus_papan_tulis.md",
+      "title": "Tragedi Podium Nomor Tujuh",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.068550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_penimbunan_(hoarding_disorder).md",
+      "title": "Orasi Di Tengah Timbunan Takdir",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.069549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_penjilidan.md",
+      "title": "Pergulatan Spiral Kertas dan Getaran Pita Suara",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.069549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_penumbuh_rambut.md",
+      "title": "Podium Penuh Problema Rambut",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.070795+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_penyeberangan_jalan.md",
+      "title": "Zebra Cross Takdir Barnaby",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.071798+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_pepaya.md",
+      "title": "Gema Oranye dari Podium Kehormatan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.071798+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "baca_pidato_percetakan.md",
+      "title": "Teks Takdir dan Tipografi Tragis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.073054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pergerakan_saham.md",
+      "title": "Prosa Pipin dan Portofolio Perusahaan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.074310+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_perhiasan_imitasi.md",
+      "title": "Kilau Palsu Podium Bergetar",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.075373+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_permainan_bekel.md",
+      "title": "Manuver Podium dan Musibah Biji Bekel",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.077466+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_permainan_roguelike.md",
+      "title": "Orasi Omega Tanpa Simpanan Terakhir",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.078466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_permainan_tebak_kata.md",
+      "title": "Orasi Oral Orok Oranye",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.079467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_perpustakaan.md",
+      "title": "Kegemparan Hening di Lorong Alfabet",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.079467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_persediaan.md",
+      "title": "Protokol Rakitan Komunitas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.082908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_piala_kemenangan.md",
+      "title": "Penghargaan Paling Dinanti Sejagat Raya (Versi Lokal)",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.083925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Konspirasi Warna Pudar",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.084955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_pintu_keluar.md",
+      "title": "Prosedur Evakuasi Opsi Kedua",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.084955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pipa_pvc.md",
+      "title": "Konduite Suara dan Polivinil Klorida",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.094743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pipa_rokok.md",
+      "title": "Orasi Ungu Sang Profesor",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.095823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_piramid.md",
+      "title": "Monumen Mikro Manajemen Mega",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.096871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_plat_nomer_kendaraan.md",
+      "title": "Manifesto Nomor Polisi dan Teko Peradaban",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.096871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_plot_twist.md",
+      "title": "Sambutan Sang Kepala Bagian Penghilang Stapler",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.097880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pohon_sakura.md",
+      "title": "Bunga Rontok dan Retorika Runtuh",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.099027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pojok_terpencil_kota.md",
+      "title": "Orasi Kaus Kaki di Persimpangan Buntu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.099027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_popcorn.md",
+      "title": "Pidato Berondong Jagung yang Tak Terhindarkan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.100105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_powerbank.md",
+      "title": "Ode Untuk Baterai Yang Sekarat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.101948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_prasasti.md",
+      "title": "Prasasti Berbisik Resep Rahasia",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.101948+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_printer_dot_matrix.md",
+      "title": "Sonata Mesin Ketik Tua dan Nasib Sebuah Kota",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.103040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_proposal_bisnis.md",
+      "title": "Konferensi Tingkat Tinggi Udara Kemasan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.104068+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_prosotan.md",
+      "title": "Orasi Peluncuran Vertikal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.105101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_proyektor_presentasi.md",
+      "title": "Hari Terburuk Proyektor Kota Praja",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.105101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pulau_terpencil.md",
+      "title": "Proklamasi Bantal Guling",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.106345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_pusat_oleh-oleh_khas.md",
+      "title": "Orasi Manis Getuk Lindri di Persimpangan Takdir",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.106345+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_raja_midas.md",
+      "title": "Emas Hanya Kertas Yang Terlalu Bersemangat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.108372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_rak_buku.md",
+      "title": "Manifesto Kayu Vertikal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.109404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_ramalan_bintang.md",
+      "title": "Podium Lembap Sang Pemercaya Kosmos",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.110424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_rautan_pensil.md",
+      "title": "Nasib Kota di Ujung Serutan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.110424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Riwayat Singkat Kadal Berkebangsaan Meragukan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.111461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_rice_cooker.md",
+      "title": "Alat Masak Nasi Mengguncang Podium",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.111461+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_roda_keberuntungan.md",
+      "title": "Orasi Optimalisasi Oportunistik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.112489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_roller_coaster.md",
+      "title": "Orasi Terombang Ambing Diatas Rel Gila",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.112489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_rolling_pin_kayu.md",
+      "title": "Hari Penghalusan Argumen",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.113522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_ruang_guru.md",
+      "title": "Orasi Oktan Tinggi di Sarang Para Pendidik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.113522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_ruang_istirahat.md",
+      "title": "Pidato Paling Penting Sedunia (Menurut Memo Internal)",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.114548+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_rumah_kaca.md",
+      "title": "Simfoni Klorofil di Gedung Beton",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.114548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_rumput.md",
+      "title": "Proklamasi Verbal Kepada Vegetasi Sektor Tujuh",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.114548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_sabuk_pengaman.md",
+      "title": "Orasi Otomotif Orang Penting",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.115575+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_sabun_cuci_tangan.md",
+      "title": "Ketika Busa Mengambil Alih Kendali",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.115575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_saham.md",
+      "title": "Membaca Angka Atau Membaca Nasib",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.116601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_salon_kecantikan.md",
+      "title": "Kegemilangan Yang Tertunda Di Kursi Keramas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.117305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_saluran_got.md",
+      "title": "Pidato Pencerahan di Ambang Kelembaban",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.117305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_santan_kelapa.md",
+      "title": "Catatan Kaki Tentang Kelapa Dan Kegugupan Publik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.118307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_saos_tomat.md",
+      "title": "Podium Merah Lembek nan Filosofis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.118307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_saripati.md",
+      "title": "Gumpalan Abu Abu Pidato Resmi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.119139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_scrabble.md",
+      "title": "Alfabet Mengguncang Podium",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.119139+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_script_otomatis.md",
+      "title": "Mesin Orasi Otomatis Pak Lurah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.119139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_seafood.md",
+      "title": "Udang Berbicara Kepiting Berbisik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.120311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Kupon Akses Prioritas Menuju Kebosanan Tertinggi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.120311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_sebatang_bambu.md",
+      "title": "Sonata Bambu di Ambang Kegugupan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.121535+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_sekolah_hewan_peliharaan.md",
+      "title": "Sambutan Merdu di Institut Satwa Sopan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.121535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_seledri.md",
+      "title": "Sayuran Menggugat Podium",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.122537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_semir_sepatu.md",
+      "title": "Kilau Kata Tak Bermakna",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.122980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_semprotan_serangga.md",
+      "title": "Podium Panik Pembasmi Hama",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.122980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Orasi Osmium di Pesta Bawang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.123982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_serat_optik.md",
+      "title": "Sambutan Serat Sambat Sambung",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.123982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_serbuk_gergaji.md",
+      "title": "Orasi di Tengah Badai Partikel Kayu",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.123982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_seruling.md",
+      "title": "Orasi Sumbang Sang Maestro Flute",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.125367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_servis_online_berbayar.md",
+      "title": "Pidato Berbayar Rasa Kiamat Lokal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.125367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_shower_gel.md",
+      "title": "Gelembung Kata di Pasar Rakyat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.126682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Operasi Penyelamatan Mikrofon dan Diplomasi Unggas",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.127298+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_sinar_matahari.md",
+      "title": "Terik Tak Terperi Di Podium Juara",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.127298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_sisa_makanan.md",
+      "title": "Hari Ketika Saus Ungu Menyelamatkan Peradaban Kompleks",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.128301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_sistem_gacha.md",
+      "title": "Orasi Acak Persembahan Mesin Keberuntungan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.128301+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "baca_pidato_skuter.md",
+      "title": "Manuver Orasi Roda Dua",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.129239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_sol_sepatu.md",
+      "title": "Kegemilangan Yang Terpeleset Sedikit",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.129239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_sop_buntut.md",
+      "title": "Hari Kehancuran Kaldu dan Kata-Kata",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.129239+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_spons_cuci_piring.md",
+      "title": "Kilau Kebersihan Pidato Kenegaraan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.130374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perihal Ketahanan Oratorikal dan Lobak",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.131134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_stasiun_kereta_api.md",
+      "title": "Pidato Itu Harus Mengalir Seperti Jadwal Kereta",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.131134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_stempel.md",
+      "title": "Balada Stempel Kelurahan dan Pidato Pembuka Selokan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.132136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_stiker_anak-anak.md",
+      "title": "Proklamasi Gemerlap Stiker Badak",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.132136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_stiker_di_medsos.md",
+      "title": "Sambutan Meriah Berhias Terong Berkedip",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.133048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_stop_kontak_listrik.md",
+      "title": "Ketenaran Sekejap Pak Lurah Berkat Colokan Rusak",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.133048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_sumur_tua.md",
+      "title": "Monolog Hidrologis di Pinggir Lubang Bersejarah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.133048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_surat_jalan_logistik.md",
+      "title": "Kertas Keramat dan Kata-Kata Melayang",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.134377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_sushi_sashimi.md",
+      "title": "Pidato Rasa Partikel Elementer",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.134377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_taksi.md",
+      "title": "Kendaraan Kuning Pencabut Kewarasan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.135450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tali_jemuran.md",
+      "title": "Ode untuk Seutas Benang dan Pidato Monumental",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.135450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tali_rafia.md",
+      "title": "Simpul Tak Terduga Sang Orator Lokal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.136453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tali_tambang.md",
+      "title": "Simpul Nasib Sang Pembaca Naskah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.136453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_tali_untuk_loncat_tali.md",
+      "title": "Kegelisahan Trotoar dan Lompatan Kata",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.137555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_taman_bermain.md",
+      "title": "Resonansi Ayunan yang Meragukan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.137555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_taman_kota.md",
+      "title": "Orasi Monumental di Atas Rumput Sintetis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.138558+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_taman_safari.md",
+      "title": "Orasi Agung di Kandang Kehidupan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.138558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tanda_seru.md",
+      "title": "Keajaiban Vokal Penutup Kalimat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.139643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tanda_tanya.md",
+      "title": "Kepastian dalam Interogasi Publik",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.139643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_tanduk_rusa.md",
+      "title": "Sambutan Berhias Ranggah Liar",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.140647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tanggal_merah_di_kalender.md",
+      "title": "Hari Libur Yang Tersita Akibat Naskah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.141312+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_taplak_meja.md",
+      "title": "Orasi Floral Sang Kepala Dusun",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.141312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_teknik_sampling.md",
+      "title": "Orasi Trotoar dan Algoritma Tepuk Tangan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.142314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_teko_minuman.md",
+      "title": "Upacara Teh Yang Sedikit Keliru",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.142314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_telepon_umum_jadul.md",
+      "title": "Suara Kenegaraan dari Bilik Seng Berkarat",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.142314+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_teleskop.md",
+      "title": "Observatorium Atap Seng Dan Deklarasi Semesta Lokal",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.143660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_telur_(hasil_unggas_piaraan).md",
+      "title": "Riwayat Gugup Sebutir Telur",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:31.143660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tepung_tapioka.md",
+      "title": "Debu Ajaib Penyelamat Karier",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.144662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_tepung_terigu.md",
+      "title": "Orasi Resmi Mengenai Rona Pagar dan Debu Roti",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.145121+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_termometer.md",
+      "title": "Angka Keramat di Ujung Termometer",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.145121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_termos.md",
+      "title": "Upacara Pembuka Katup Termos Nasional",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.146122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_terowongan.md",
+      "title": "Sebuah Monolog di Mulut Lorong",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.146122+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_terumbu_karang.md",
+      "title": "Koral Bicara di Podium Birokrasi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.146960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tikar_anyaman.md",
+      "title": "Prosedur Standar Operasional Pidato di Atas Serat Nabati",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.146960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tiket_konser.md",
+      "title": "Balada Sambutan Resmi dan Senandung Rock Eksotis",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.147962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_timbangan_badan.md",
+      "title": "Bobot Kata Di Atas Neraca Jiwa",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.147962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tirai_jendela.md",
+      "title": "Drama Gorden dan Deklamasi Kelurahan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.147962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_tisu_toilet.md",
+      "title": "Gulungan Kertas Penentu Nasib",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.149306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_topi_fedora.md",
+      "title": "Topi Yang Berbicara Banyak",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.149306+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_topi_timah.md",
+      "title": "Topi Timah Melindungi Dari Pikiran Tapi Bukan Kebodohan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.150307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tornado.md",
+      "title": "Panggung Terakhir Pak Lurah",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.150307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_travel_murah.md",
+      "title": "Retorika Hemat Menuju Orbit Berikutnya",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.150307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tupai.md",
+      "title": "Orasi Agung Di Bawah Pohon Beringin",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.151711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_tutup_botol.md",
+      "title": "Proklamasi Penutup Limun",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.151711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_uang_mainan.md",
+      "title": "Manifesto Monopoli di Mimbar Merah Marun",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.152712+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_ubin_lantai.md",
+      "title": "Orasi Optik Pak Politikus",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.152712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_ukuran_spasi.md",
+      "title": "Hari Ketika Jarak Antar Kata Menentukan Nasib Jagat Perkantoran",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.153729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baca_pidato_ulat_bulu.md",
+      "title": "Kepanikan Tekstual Berbulu Halus",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.153729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_video_VHS.md",
+      "title": "Warisan Magnetik Yang Sedikit Lengket",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.154595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_visual_novel.md",
+      "title": "Pidato Pilihan Ganda Barnaby",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.154595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_voucher_belanja.md",
+      "title": "Sambutan Hangat di Lorong Produk Beku",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.155597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_wahana_rumah_hantu.md",
+      "title": "Protokol Jamur Lendir Di Rumah Setan",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.155597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_wajan_penggorengan.md",
+      "title": "Kegemilangan Teflon dan Teks Resmi",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.156601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_waterpark.md",
+      "title": "Orasi Basah di AquaParadiso",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.156601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baca_pidato_writer_s_block.md",
+      "title": "Nasib Juru Tulis Saat Kata Menolak Tampil",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.156601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baca_pidato_zat_besi.md",
+      "title": "Orasi Oksidasi di Tepian Logika",
+      "path": "gemini/benda/118 Baca Pidato/baca_pidato_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:31.157733+00:00",
+      "readingTimeMinutes": 12
+    }
+  ],
+  "folders": [],
+  "fileCount": 458,
+  "readingTimeMinutes": 2365,
+  "totalFileCount": 458,
+  "totalReadingTimeMinutes": 2365,
+  "lastUpdated": "2025-05-09T03:33:20.282443+00:00"
+}

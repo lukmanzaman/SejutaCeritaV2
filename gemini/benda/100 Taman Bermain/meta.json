@@ -1,0 +1,2882 @@
+{
+  "name": "100 Taman Bermain",
+  "path": "gemini/benda/100 Taman Bermain",
+  "files": [
+    {
+      "name": "taman_bermain_GPU_terbaru.md",
+      "title": "Gejolak Grafis di Kolam Bola",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.246102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_Highlighter_warna-warni.md",
+      "title": "Perkara Lendir Serangga Spektakuler",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.246102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_Mesin_Babbage.md",
+      "title": "Komidi Putar Komputasi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.247376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_TV_hitam_putih.md",
+      "title": "Ayunan Berwarna Abu-abu Tanpa Alasan Jelas",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.247970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_abakus_sempoa.md",
+      "title": "Perhitungan Presisi Perosotan Publik",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.247970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_abominable_snowman.md",
+      "title": "Ketika Bulu Putih Menyapu Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.247970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_acara_17_agustusan.md",
+      "title": "Merdeka Atau Merepotkan Saja",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.249140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_acara_sains_populer_di_tv.md",
+      "title": "Ayunan Kuantum Profesor Parno",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.249728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_acara_tv_jadul.md",
+      "title": "Nostalgia Nyaris Fatal di KosmikLand",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.249728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_adonan_semen.md",
+      "title": "Insiden Plastisitas Tinggi Di Taman Ceria Abadi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.250731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_agenda_kerja.md",
+      "title": "Prosedur Seluncuran Standar",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.250731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_air_putih.md",
+      "title": "Wahana Hidrasi Maksimal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.251580+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_alat_dapur.md",
+      "title": "Perihal Sendok Sup dan Ketidaknyamanan Ayah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.251580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_alat_medis.md",
+      "title": "Ayunan Diagnostik Pak Lurah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.252583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_alat_olahraga.md",
+      "title": "Protokol Rotasi Pararel Taman Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.252583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_alat_pel.md",
+      "title": "Revolusi Higienis Di Bawah Jungkat Jungkit",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.252583+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_alat_pembuka_botol.md",
+      "title": "Ayunan Merah Muda Pembuka Semesta",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.253939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_alat_pembuka_kaleng.md",
+      "title": "Perkara Genting Ayunan dan Logam Pembuka",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.253939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_alat_peraga.md",
+      "title": "Prosedur Standar Evakuasi Mandiri Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.254941+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_alat_sekolah.md",
+      "title": "Kronik Penghapus Yang Lupa Diri",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.255490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_aliran_minimalis.md",
+      "title": "Zona Gembira Tanpa Wujud",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.255490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_amuba.md",
+      "title": "Krisis Satu Sel Taman Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.256493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_anak_magang.md",
+      "title": "Manual Pengoperasian Ayunan Serong",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.256493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_angin_sepoi-sepoi.md",
+      "title": "Peraturan Nomor Tujuhbelas Koma Lima",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.256493+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_angka_keberuntungan.md",
+      "title": "Nomor Keramat Ayunan Karatan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.257812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_api_unggun.md",
+      "title": "Manual Evakuasi Perosotan Terbakar",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.257812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_apokalips_zombie.md",
+      "title": "Ayunan Berputar Menuju Kehancuran Atau Mungkin Tidak",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.257812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_aromaterapi.md",
+      "title": "Aroma Ayunan Ambruk",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.259186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_asap_tebal.md",
+      "title": "Misteri Gula Kapas Di Hari Selasa",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.260192+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_asinan_acar.md",
+      "title": "Ayunan Asam Manis di Taman Kota Absurdia",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.260192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_aspirin.md",
+      "title": "AyunanIniBikinPuyengBukanMain",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.261270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_atap_genteng.md",
+      "title": "Protokol Kemiringan Atap dan Ancaman Oranye Neon",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.261809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_babi_hutan.md",
+      "title": "Invasi Moncong Berbulu di Arena Riang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.261809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_baca_pidato.md",
+      "title": "Ayunan Berderit Menyambut Orasi Agung",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.262811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bahasa_buatan.md",
+      "title": "Proyek Linguistik Ayunan Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.262811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_bahasa_hewan.md",
+      "title": "Negosiasi Bulu Di Atas Pasir Kinetik",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.262811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_bahasa_non-verbal.md",
+      "title": "Arena Hening Pembawa Pesan Alis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.264455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_baju_selam.md",
+      "title": "Logika Cair di Bak Pasir",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.264455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_baking_soda.md",
+      "title": "Ayunan Berkilau Berkat Natrium Bikarbonat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.265397+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_balai_kota.md",
+      "title": "Perihal Perosotan dan Protokol Prioritas Paripurna",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.265397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_balapan_karung.md",
+      "title": "Lomba Lompat Goni Mengguncang Semesta Lokal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.266422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_balon_udara_mainan.md",
+      "title": "Kegemparan Aset Apung Minor",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.266422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bambu.md",
+      "title": "Kekacauan Kinetik Hutan Vertikal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.266422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_banana_split.md",
+      "title": "Es Krim Pisang Penentu Arah Pulang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.267443+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_bandara.md",
+      "title": "Terminal Riang Gembira Penerbangan Tertunda",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.268467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bangku_sekolah.md",
+      "title": "Kursi Kayu Pencari Kebenaran",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.268467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_bantal_leher.md",
+      "title": "Leher Kaku di Kerajaan Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.268467+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_barang_KW_imitasi.md",
+      "title": "Ayunan Ini Mungkin Bukan Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.269500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_barang_dari_kayu.md",
+      "title": "Perihal Ayunan dan Proklamasi Filologi Permukaan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.269500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_baterai.md",
+      "title": "Ayunan Statis Berenergi Rendah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.270524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_batu_karang.md",
+      "title": "Problematika Geologis di Sarang Laba-laba",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.270524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_batu_permata.md",
+      "title": "Gesekan Geologis di Area Goyang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.271568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_batu_sungai.md",
+      "title": "Episentrum Kerikil Kosmik Kota Kecil",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.271568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bayam.md",
+      "title": "Petaka Hijau Di Perosotan Pelangi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.272592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_belajar_sistem_flashcard.md",
+      "title": "Manual Operasional Kebahagiaan Anak Kompleks Permata Biru",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.272592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_benih.md",
+      "title": "Insiden Benih Terlarang di Zona Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.273624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_berburu.md",
+      "title": "Perburuan Akbar Tupai Taman Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.273624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_beton.md",
+      "title": "Area Rekreasi Menjadi Kaku",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_beton.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.273624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bilangan_tak_berhingga.md",
+      "title": "Perosotan Menuju Angka Angka Aneh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.274648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bis_kota.md",
+      "title": "Perjalanan Orbital Menuju Perosotan Misterius",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.275756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_blender_dapur.md",
+      "title": "Revolusi Sentrifugal di Ayunan Merah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.275756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bola_kristal.md",
+      "title": "Gelembung Takdir di Perosotan Pelangi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.275756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bonsai.md",
+      "title": "Ayunan Miniatur dan Akar Filosofis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.276780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bor_tanah.md",
+      "title": "Anomali Geologis di Area Jungkat Jungkit",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.277586+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_botol_susu_bayi.md",
+      "title": "Perihal Regulasi Pasir dan Aerodinamika Dot Bayi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.277586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_branding_produk.md",
+      "title": "Ayunan Gembira dan Konspirasi Soda",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.278590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_brownies_coklat.md",
+      "title": "Perkara Kudapan Cokelat di Sektor Tujuh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.278590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bubur_(konteks__makanan).md",
+      "title": "Ayunan Maut dan Misteri Bubur Lembek",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.279602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_buket_bunga.md",
+      "title": "Ayunan Maut Dan Tujuh Anyelir",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.279602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_buku_bergambar.md",
+      "title": "Taman Tempat Logika Pergi Berlibur",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.279602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_buku_tahunan.md",
+      "title": "Monumen Besi Tua dan Memori yang Agak Penyok",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.280784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_buku_teka-teki_silang.md",
+      "title": "Wahana Kata Di Taman Riang Gembira Fana",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.281482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bumper_cars.md",
+      "title": "Senggolan Takdir di Arena Elektrik",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.282023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bunga_bangkai.md",
+      "title": "Aroma Kegembiraan yang Agak Menyengat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.282023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bunga_matahari.md",
+      "title": "Bunga Matahari Itu Agak Lengket Rupanya",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.283025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_bungkus_dari_daun_pisang.md",
+      "title": "Ayunan Berayun Mencari Jati Diri",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.283494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_burung_dodo.md",
+      "title": "Insiden Burung Ganjil di Ayunan Karatan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.283494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_cahaya_bulan.md",
+      "title": "Insomnia Ayunan di Bawah Tatapan Pucat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.284496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_capybara.md",
+      "title": "Hari Ketika Bianglala Berputar ke Arah yang Salah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.284496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_cat_air.md",
+      "title": "Taman Bermain Warna Warni Entah Bagaimana",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.284496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_caviar.md",
+      "title": "Ayunan yang Sedikit Amis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.285822+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_celengan.md",
+      "title": "Konspirasi Koin di Ayunan Berkarat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.285822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_cengkeh.md",
+      "title": "Regulasi Aroma dan Ayunan Tak Beraturan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.285822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_centaur.md",
+      "title": "Perihal Kuda Setengah Manusia dan Perosotan yang Kurang Kooperatif",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.287174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_cerita_versi_revisionis.md",
+      "title": "Peraturan Wahana Nomor Tujuh Belas Koma Lima",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.287174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_challenge_yg_viral.md",
+      "title": "Protokol Ayunan Paling Lambat Sedunia",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.288176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_cheat_game.md",
+      "title": "Konspirasi Komidi Putar Lambat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.288176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_cosplay.md",
+      "title": "Perosotan Menuju Kegilaan Parsial",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.288176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_cryptozoology.md",
+      "title": "Makhluk Ayunan Itu Pasti Ada",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.289510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_cumi-cumi.md",
+      "title": "Hari Rabu yang Agak Lengket di Taman Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.289510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_daerah_kutub.md",
+      "title": "Petualangan Dingin di Jungkat-Jungkit Antartika",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.290513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Panduan Bertahan Hidup Ayah Baru Di Belantara Nutrisi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.290513+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Perosotan Pati Termodifikasi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.291640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_dasar_palung_mariana.md",
+      "title": "Bahagia Di Bawah Tekanan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.291640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_daun_kering.md",
+      "title": "Operasi Sapu Jagat Dedaunan Gugur",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.292643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_debu.md",
+      "title": "Debu Abadi Taman Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.294711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_deja_vu.md",
+      "title": "Paradoks Pasir Kinetik",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.295739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_dendeng.md",
+      "title": "AyunanBerbisikResepNenek",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.296878+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_di_atas_meja_makan.md",
+      "title": "Kudeta Garam di Negeri Piring",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.297897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_diet_keto.md",
+      "title": "Lemak Bergulir di Negeri Gula Kapas",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.307600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_diet_paleo.md",
+      "title": "Revolusi Akar di Ayunan Besi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.307600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_dispenser.md",
+      "title": "Air Mancur Kehausan Minimalis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.307600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_dramatic_exit.md",
+      "title": "Risiko Profesional Mengayun Terlalu Tinggi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.308821+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_dungeon_gelap.md",
+      "title": "Misteri Lorong Luncur Lembap",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.309663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_durian.md",
+      "title": "Aroma Ayunan Berduri",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.309663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Misteri Ayunan Ketiga Dari Kiri",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.310665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_efek_placebo.md",
+      "title": "Lahan Goyang Sugesti Bahagia",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.310665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_ekspresi_wajah.md",
+      "title": "Manual Operasional Senyum di Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.311627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_emas_sepuhan.md",
+      "title": "Kilauan Tak Lazim di Ayunan Perkotaan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.311627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_emoji_dan_atau_emoticon.md",
+      "title": "Misteri Piktogram Ceria di Ayunan Karatan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.311627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_ending_alternatif.md",
+      "title": "Perihal Perosotan dan Hipotesis Jam Pasir",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.312826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_es_campur.md",
+      "title": "Ayunan Itu Mengawasimu Rupanya",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.313532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_flash_disk.md",
+      "title": "Benda Kecil di Surga Plastik",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.313532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_font_pairing.md",
+      "title": "Perosotan Pembawa Petaka Tipografi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.314534+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_food_court.md",
+      "title": "Misteri Kentang Goreng Terakhir",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.314534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_foto_orang_penting_di_dinding.md",
+      "title": "Bingkai Berdebu di Pojok Keriaan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.315840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_fotokopi.md",
+      "title": "Salinan Riang Pengganggu Ketenangan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.315840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_gado-gado.md",
+      "title": "Algoritma Ayunan dan Resep Rahasia Kacang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.316829+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_game_RPG.md",
+      "title": "Arena Ayunan Abadi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.316829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_game_bajakan.md",
+      "title": "Ayunan Berlisensi Meragukan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.317970+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_ganggang.md",
+      "title": "Ayunan yang Mengeluarkan Aroma Laut",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.317970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_gantungan_baju.md",
+      "title": "Insiden Hanger di Zona Riang Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.318972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_garansi.md",
+      "title": "Manual Pengoperasian Kegembiraan Berlebih",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.318972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_gaya_dramatis.md",
+      "title": "Konspirasi di Balik Jungkat-Jungkit",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.318972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_gergaji.md",
+      "title": "Riwayat Gergaji di Perosotan Pelangi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.320272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_gorong-gorong_kota.md",
+      "title": "Perosotan Menuju Pusat Administrasi Limbah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.320272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_grafika_komputer.md",
+      "title": "Proyek Perosotan Beresolusi Tinggi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.321275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_gramafon.md",
+      "title": "Orkestra Ayunan dan Kebisingan yang Sopan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.321275+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_gula_pasir.md",
+      "title": "Riwayat Manis Di Perosotan Karamel",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.321275+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_gulai_kambing.md",
+      "title": "Logika Gulai Di Taman Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.322693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_gurita.md",
+      "title": "Arena Tentakel Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.322693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_hadiah_promo.md",
+      "title": "Konspirasi Hadiah Topi Beruang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.322693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_halloween.md",
+      "title": "Ayunan Berhantu Birokrasi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.324153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_handuk_mandi.md",
+      "title": "Misteri Ayunan Yang Membuat Anda Merenung",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.324153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_hiasan_dinding.md",
+      "title": "Proyek Perosotan Paralel",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.324153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_hidroponik.md",
+      "title": "Ayunan Rasa Selada dan Konspirasi Klorofil",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.325865+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_higienitas.md",
+      "title": "Insiden Lendir Dan Konspirasi Lap Pel",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.325865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_hompimpa.md",
+      "title": "Pertarungan Sengit Memperebutkan Langit",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.326867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_idle_game.md",
+      "title": "Arena Apresiasi Gravitasi Spontan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.326867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_igloo.md",
+      "title": "Struktur Es Di Taman Kota Nomor Empat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.327732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_ikan_bandeng.md",
+      "title": "Arena Akuatik Aspiratif",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.327732+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_ikan_kepala.md",
+      "title": "Investigasi Ayunan dan Misteri Fauna Kolam",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.328734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_ikan_sidat.md",
+      "title": "Legenda Lumpur Licin Lubang Luncur",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.328734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_ilalang_(alang-alang).md",
+      "title": "Prosedur Standar Operasional Mengayun di Tengah Vegetasi Agresif",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.329882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_info_genetik_DNA.md",
+      "title": "Petualangan Kromosom di Komidi Putar",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.329882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_interpretive_dance.md",
+      "title": "Gravitasi Adalah Opini yang Bisa Diinterpretasikan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.330872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Regulasi Rekreasi Ruwet Rupanya",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.330872+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_jadwal_mendadak.md",
+      "title": "Perosotan Menuju Kepastian Birokratis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.330872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_jagung.md",
+      "title": "Pergolakan Biji Emas di Arena Rekreasi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.332375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_jahe.md",
+      "title": "Aroma Konspirasi Rimpang di Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.332375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_jaket_hujan.md",
+      "title": "Peraturan Presipitasi Playground Permai",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.332375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_jam_pasir.md",
+      "title": "Perosotan Menuju Kemarin Sore",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.333727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_jam_saku.md",
+      "title": "Kronometer Kebahagiaan Di Area Osilasi Terkendali",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.333727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_jamu_tradisional.md",
+      "title": "Riwayat Ayunan dan Ramuan Aneh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.334729+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_jamur.md",
+      "title": "Ayunan Merah Dan Perdebatan Fungal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.334729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_jamur_truffle.md",
+      "title": "Ayunan Aroma Tanah Basah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.334729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_jaring_laba-laba.md",
+      "title": "Perihal Regulasi Rekreasi Vertikal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.336092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_jaring_nelayan.md",
+      "title": "Arena Jala Riang Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.336092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_jaringan_server.md",
+      "title": "Perosotan Menuju Pusat Data",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.337095+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_jebakan_perangkap.md",
+      "title": "Arena Riang Gembira Minus Jaminan Selamat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.337551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_jembatan_gantung.md",
+      "title": "Papan Peringatan yang Berbicara Terlalu Banyak",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.337551+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_jimat_keberuntungan.md",
+      "title": "Ode untuk Kancing yang Hilang Arah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.338555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kaca_pembesar.md",
+      "title": "Insiden Optik di Area Jungkat-Jungkit",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.338555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kafein.md",
+      "title": "Ayunan Berputar Terlalu Kencang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.339772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kain_lap.md",
+      "title": "Manifesto Lap dan Misteri Perosotan Berbisik",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.339772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kaldu.md",
+      "title": "Taman Riang Gembira Aroma Semur",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.340775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kalender_meja.md",
+      "title": "Ayunan Mundur Pada Hari Selasa Ketiga",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.340775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kamera_film.md",
+      "title": "Perosotan Menuju Entah Berantah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.340775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kamera_pinhole.md",
+      "title": "Kecurigaan Kardus Bekas Berlubang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.342110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kamera_polaroid.md",
+      "title": "Potret Goyah di Ayunan Kiamat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.342110+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kapak_batu.md",
+      "title": "Perosotan Prasejarah Pak RT",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.343113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kapsul_obat.md",
+      "title": "Euforia Mekanis Pinggir Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.343604+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kapur.md",
+      "title": "Anomali Geometris di Sektor Tujuh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.343604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kapur_barus_(camphor).md",
+      "title": "Perosotan Aroma Pembasmi Ngengat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.344606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_karaoke.md",
+      "title": "Simfoni Sumbang di Surga Sementara",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.344606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_karat_logam.md",
+      "title": "Debu Coklat Penggoda Maut",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.344606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_karet_gelang.md",
+      "title": "Proyek Ayunan Karet Universal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.345935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kari_ayam.md",
+      "title": "Kompetisi Bumbu Kebahagiaan Palsu",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.345935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_karnaval.md",
+      "title": "Kincir Ria Pembawa Malapetaka Kecil Tak Terduga",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.346937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kartu_koleksi.md",
+      "title": "Arena Kartu Ayunan Besi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.347366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kartu_kredit.md",
+      "title": "Tiket Emas Menuju Kebingungan Finansial",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.347366+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kartu_remi.md",
+      "title": "Perihal Ayunan dan Kerumitan Kartu As Sekop",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.348368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kayu_bakar.md",
+      "title": "Misteri Serpihan di Taman Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.348368+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_keamanan_siber.md",
+      "title": "Protokol Perosotan Paranoid",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.349207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_kecap_manis.md",
+      "title": "Misteri Manis Taman Bermain Atau Mungkin Juga Bukan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.349207+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kecepatan_download.md",
+      "title": "Kecepatan Unduh Di Persimpangan Ayunan Keong",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.350209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kemenyan.md",
+      "title": "Prosedur Penyegaran Udara Taman Bermain Distrik Tujuh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.350209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kenaikan_gaji.md",
+      "title": "Operasi Ayunan Berpenghasilan Tinggi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.350209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_kenaikan_pangkat.md",
+      "title": "Ayunan Menuju Entah Berantah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.351558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kepadatan_penduduk.md",
+      "title": "Ruang Riang Terbatas Sekali",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.351558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kepunahan_dinosaurus.md",
+      "title": "Ayunan Goyah dan Akhir Zaman Kadal Raksasa",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.352560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_keramba_ikan.md",
+      "title": "Gesekan Gravitasi dan Fillet Filantropis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.352560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_keramik_antik.md",
+      "title": "Temuan Arkeologis Di Bawah Ayunan Bebek",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.353932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_keran_air.md",
+      "title": "Insiden Perpipaan Tak Terduga di Zona Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.354935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kerja_part_time.md",
+      "title": "Riwayat Singkat Penderitaan di Atas Komidi Putar",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.354935+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kertas_kado.md",
+      "title": "Operasi Bungkus Kilat di Arena Riang Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.356129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kertas_karbon.md",
+      "title": "Ayunan Birokrasi Taman Ceria Abadi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.356129+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_keyboard_komputer.md",
+      "title": "Ayunan Kuantum dan Tombol Spasi yang Hilang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.357131+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taman_bermain_kincir_angin.md",
+      "title": "Fenomena Aerodinamis Ayunan Komplek",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.357131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kloning_makhluk.md",
+      "title": "Kebun Binatang Kloningan Pak Karman",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.358190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_kolam_hias.md",
+      "title": "Kisruh Sendok Neon di Kolam Aspirasi Bangsa",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.358190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_kolam_renang.md",
+      "title": "Perihal Ayunan Gantung dan Formulir 7B",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.359192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kolong_tempat_tidur.md",
+      "title": "Portal Lapangan Berayun Yang Hilang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.359192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_komik_jepang_(manga).md",
+      "title": "Perosotan Menuju Kesalahpahaman Manga",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.359192+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kompor.md",
+      "title": "Perihal Perosotan dan Peralatan Dapur yang Tak Diundang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.360506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_koper.md",
+      "title": "Hari Aneh Sebuah Koper di Taman Riang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.360506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kota_obat.md",
+      "title": "Sebuah Risalah Singkat Mengenai Implikasi Farmakologis Ayunan Taman",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.361509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kota_pintar_(smart_city).md",
+      "title": "Area Bermain Algoritma Bahagia",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.362122+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_kotak_kardus.md",
+      "title": "Kompleksitas Kardus di Lereng Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.362616+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kristal_salju.md",
+      "title": "Ayunan Esensial di Hari yang Membeku",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.362616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kuburan_kapal.md",
+      "title": "Logika Peluncuran di Zona Karat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.363618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kubus_rubik.md",
+      "title": "Konspirasi Kotak Berwarna di Ayunan Karatan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.363618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kuda_nil.md",
+      "title": "Hari Minggu Basah Bapak Santoso",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.364672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kue_macaron.md",
+      "title": "Kudeta Manis di Sarang Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.364672+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taman_bermain_kue_mochi.md",
+      "title": "Perosotan Menuju Peradaban Kenyal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.365674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_kunci_inggris.md",
+      "title": "Babad Perawatan Taman Bermain Kiamat Miniatur",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.366032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kupon_diskon.md",
+      "title": "Kupon Kebahagiaan Kedaluwarsa",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.366032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kupu-kupu.md",
+      "title": "Ayunan Kiamat dan Kepompong Konspirasi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.367034+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_kursi_beroda.md",
+      "title": "Regulasi Ayunan Dan Konspirasi Roda Karet",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.367034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_kursi_goyang.md",
+      "title": "Ayunan Statis Menuju Kebosanan Universal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.367034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_label_harga.md",
+      "title": "Arena Bermain Bernilai Jual Kembali",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.368500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_lada_hitam.md",
+      "title": "Taman Riang Gembira dan Malapetaka Merica",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.368500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_lagu_jadul.md",
+      "title": "Anomali Akustik Lapangan Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.369503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_lagu_pengantar_tidur.md",
+      "title": "Zona Main Paling Aman Sedunia Konon Katanya",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.370648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_lampion.md",
+      "title": "Festival Cahaya Remang Kebingungan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.370648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_lampu_petromax.md",
+      "title": "Kegemparan Luminescent di Ayunan Berkarat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.371659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_lampu_sorot.md",
+      "title": "Kegelapan Terang Benderang Taman Suramadu",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.371659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_lampu_tidur.md",
+      "title": "Kudabalik di Kerajaan Kincir Angin",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.372672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_layang-layang.md",
+      "title": "Hari Ketika Angin Mengirim Keripik",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.372672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_layout_dark_mode.md",
+      "title": "Kiamat Kecil di Jungkat-Jungkit Kelabu",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.373693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_lemak_nabati.md",
+      "title": "Misteri Licin Margarin Durian",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.373693+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_lilin_ulang_tahun.md",
+      "title": "Pesta Api Kecil Di Surga Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.374653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_loket.md",
+      "title": "Di Ambang Batas Kegembiraan Formalitas",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.374653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_lumpur.md",
+      "title": "Misteri Lekat di Sudut Kota Hijau",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.375656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_mahkota.md",
+      "title": "Tahta Plastik di Kerajaan Perosotan Jamur",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.375656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_mahluk_mitologi.md",
+      "title": "Komidi Putar Para Kentaur",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.376584+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_main_hujan.md",
+      "title": "Prosedur Standar Operasional Pembasahan Diri",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.376584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_majalah_fesyen.md",
+      "title": "Arena Riang Gembira Penuh Paradoks",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.376584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_makanan_impor.md",
+      "title": "Taman Tawa Rasa Aneh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.377697+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_makanan_manis.md",
+      "title": "Eskapisme Manis Di Zona Riang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.378655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_makanan_mentah.md",
+      "title": "Misteri Fillet di Kerajaan Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.378655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_manisan.md",
+      "title": "Gulali Mengguncang Realita Taman Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.379657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_map_folder.md",
+      "title": "Prosedur Operasional Standar Ayunan Horizontal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.379657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_masker_wajah.md",
+      "title": "Rekreasi Wajah Merana",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.380550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_maskot_hewan.md",
+      "title": "Gelinding Kebahagiaan Berang-Berang Bergigi Emas",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.380550+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taman_bermain_mata_kucing.md",
+      "title": "Fenomena Optik Pinggir Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.380550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_medali.md",
+      "title": "Medali Perosotan Paling Menjulang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.381700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_medusa.md",
+      "title": "Peraturan Batu Di Taman Hiburan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.381700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_meja_bundar_ksatria.md",
+      "title": "Pertemuan Agung di Kolam Bola",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.382911+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_meme_lucu.md",
+      "title": "Arena Uji Tawa Tingkat Kelurahan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.382911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_menanam_padi.md",
+      "title": "Ayunan Beraroma Gabah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.383914+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_mengukus_(steaming).md",
+      "title": "Prosedur Operasional Standar Penguapan Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.385217+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_mentega.md",
+      "title": "Licin Karena Lemak Nabati",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.385217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_meriam.md",
+      "title": "Prosedur Standar Operasional Meriam Taman",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.386217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_mesin_tik.md",
+      "title": "Pergulatan Formulir Di Wahana Riang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.386217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_mesin_uap.md",
+      "title": "Arena Gembira Penuh Asap",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.387475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_meteor_jatuh.md",
+      "title": "Insiden Kecil Di Sudut Area Berpasir",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.387475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_metode_modern_pesugihan_instan.md",
+      "title": "Perihal Ayunan Rezeki dan Perosotan Nasib",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.387475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_mikrotransaksi.md",
+      "title": "Taman Ceria Berbasis Langganan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.388475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_minotaur.md",
+      "title": "Laporan Insiden Area Perosotan Atau Kenapa Formulir Itu Penting",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.388475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_monopoli.md",
+      "title": "Peraturan Area Bermain Nomor Tujuh Belas",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.389764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_monumen.md",
+      "title": "Batu Yang Mengingat Segalanya Mungkin",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.389764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_museum.md",
+      "title": "Bahaya Laten Perosotan Kuantum",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.390765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Petualangan Minggu Pagi Bersama Hewan Peliharaan Taman",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.390765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_nail_art.md",
+      "title": "Kuku Kacang di Taman Kekacauan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.390765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_nama_produk.md",
+      "title": "Kegemparan Di Ayunan Cakrawala Tanpa Batas",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.392144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_neanderthal.md",
+      "title": "Sore yang Berbulu di Ayunan Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.392144+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_night_market.md",
+      "title": "Putaran Takdir dan Debu Kebahagiaan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.392144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_nitrogen_cair.md",
+      "title": "Riwayat Dingin Perosotan Tua",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.393595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_nonton_maraton_(binge_watching).md",
+      "title": "Ketika Ayunan Berhenti Mengayun Lurus",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.393595+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_oksigen.md",
+      "title": "Perihal Respirasi di Arena Rekreasi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.393595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_oli_mesin.md",
+      "title": "Perosotan Licin Menuju Entah Kemana",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.394940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_oven_(utk_makanan).md",
+      "title": "Panggang Hangat di Perosotan Dingin",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.394940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pameran_budaya.md",
+      "title": "Episentrum Euforia Estetika Kelurahan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.396286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_panci_presto.md",
+      "title": "Logika Luncur Bertekanan Tinggi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.396286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pandangan_alternatif.md",
+      "title": "Area Bermain Konseptual Suka Damai",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.397245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_papan_tulis.md",
+      "title": "Peraturan Ayunan Sub-Orbital",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.397245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_paradoks.md",
+      "title": "Perosotan Menuju Ketidakpastian Logis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.398248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_partikel_subatomik.md",
+      "title": "Ayunan Yang Melawan Arah Jarum Jam",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.398248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pasar_malam.md",
+      "title": "Komidi Putar Menuju Entah Berantah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.398248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pasar_ternak.md",
+      "title": "Revolusi Ruminansia Roda Gila",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.399685+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_patung_manusia_salju.md",
+      "title": "Regulasi Beku Nomor Tujuh Belas",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.400924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Arena Bermain Berbayar Kebahagiaan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.400924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_payung.md",
+      "title": "Regulasi Ayunan Dan Musim Hujan Lokal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.402334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pelapisan_krom.md",
+      "title": "Kilau Maksimal di Ayunan Karatan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.402334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_pelet_makanan_ternak.md",
+      "title": "Nutrisi Alternatif Taman Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.403347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_pembajakan_(konteks_pertanian).md",
+      "title": "Ayunan Petaka Bajak Sawah Digital",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.404369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pemotong_kuku.md",
+      "title": "Insiden Kuku dan Kegelisahan Ayunan Kompleks",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.404369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_penanda_buku.md",
+      "title": "Ayunan Yang Terlatu Banyak Membaca",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.405392+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taman_bermain_penghapus_karet.md",
+      "title": "Ayunan Karet Melawan Gravitasi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.405392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_penghapus_papan_tulis.md",
+      "title": "Manual Operasional Ayunan Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.406446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_penimbunan_(hoarding_disorder).md",
+      "title": "Mahakarya Berkarat Di Tengah Kompleks",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.406446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_penjilidan.md",
+      "title": "Ayunan Ini Dijahit Bukan Dirakit",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.407472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_penumbuh_rambut.md",
+      "title": "Rambut Atau Nyawa Di Wahana Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.407472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_penyeberangan_jalan.md",
+      "title": "Perkara Meniti Garis Putih Demi Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.407472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pepaya.md",
+      "title": "Pepaya Terakhir Taman Bermain Kenangan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.408504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_percetakan.md",
+      "title": "Regulasi Ayunan Dan Tipografi Pasir",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.408504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pergerakan_saham.md",
+      "title": "Rollercoaster Kapitalis yang Memusingkan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.409533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_perhiasan_imitasi.md",
+      "title": "Operasi Mahkota Plastik yang Serius Kacau",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.409533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_permainan_bekel.md",
+      "title": "Ayunan Berputar Bola Memantul",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.410793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_permainan_roguelike.md",
+      "title": "Taman Bermain Persisten Yang Tidak Pernah Sama",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.410793+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_permainan_tebak_kata.md",
+      "title": "Gerbang Logika Di Taman Riang Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.411822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_perpustakaan.md",
+      "title": "Ayunan Tersampul Buku Baru",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.411822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_piala_kemenangan.md",
+      "title": "Perebutan Trofi Paling Tidak Berguna Sealam Semesta",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.412824+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Krisis Kromatik Pak Karmin",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.412824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_pintu_keluar.md",
+      "title": "Gerbang Keluar Itu Konsep Relatif Rupanya",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.413920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pipa_rokok.md",
+      "title": "Ode Untuk Sebuah Ayunan Karatan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.413920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_piramid.md",
+      "title": "Inspeksi Tiga Sisi di Taman Segitiga",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.413920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_plat_nomer_kendaraan.md",
+      "title": "Kewajiban Numerik di Surga Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.415400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_plot_twist.md",
+      "title": "Ayunan Nasib dan Perosotan Takdir",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.415400+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_pohon_sakura.md",
+      "title": "Bunga Merah Jambu Itu Ternyata Bukan Masalah Utama",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.416403+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_pojok_terpencil_kota.md",
+      "title": "Ayunan Yang Berayun Mundur",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.417494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_pompa_vakum.md",
+      "title": "Operasi Sedot Cekikikan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.417494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_popcorn.md",
+      "title": "Perihal Ayunan dan Jagung Meletup yang Agak Lain",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.418497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_powerbank.md",
+      "title": "Energi Portabel dan Perosotan Paradoks",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.418497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_prasasti.md",
+      "title": "Peradaban Hilang Di Bawah Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.419767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_printer_dot_matrix.md",
+      "title": "Formulir Ayunan Takdir",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.419767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_prosotan.md",
+      "title": "Riwayat Singkat Gravitasi Lokal yang Goyah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.420692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_proyektor_presentasi.md",
+      "title": "Ayunan Membutuhkan Audit Tahunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.420692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_pulau_terpencil.md",
+      "title": "Ayunan Menuju Antah Berantah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.421695+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_pusat_oleh-oleh_khas.md",
+      "title": "Riwayat Perosotan Melintir dan Gantungan Kunci Berhantu",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.421695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_rak_buku.md",
+      "title": "Perosotan Menuju Perpustakaan Pribadi Nyonya Christie",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.422868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_ramalan_bintang.md",
+      "title": "Ayunan Kosmik Pak Akuntan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.422868+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_rapat_rutin.md",
+      "title": "Ayunan Berderit Pertanda Rapat Dimulai",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.423781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_rautan_pensil.md",
+      "title": "Insiden Optimalisasi Apendiks Minor",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.423781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_roda_keberuntungan.md",
+      "title": "Nasib Berputar Di Bawah Langit Poliester",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.424783+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "taman_bermain_roller_coaster.md",
+      "title": "Perkara Gravitasi dan Sedikit Mual di Jalur Cepat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.424783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_rolling_pin_kayu.md",
+      "title": "Perihal Ayunan dan Adonan yang Tidak Kunjung Mengembang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.425630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_ruang_guru.md",
+      "title": "Insiden Formulir Kertas Warna Salmon",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.425630+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_ruang_istirahat.md",
+      "title": "Ayunan Laporan Kwartalan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.425630+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_rumah_kaca.md",
+      "title": "Kegembiraan Mekanis di Sudut Ketidakpedulian",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.426871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_rumput.md",
+      "title": "Hari Ketika Rumput Menolak Dipijak",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.426871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_sabuk_pengaman.md",
+      "title": "Arena Berayun Menuju Kewarasan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.427955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_salon_kecantikan.md",
+      "title": "Estetika Sentrifugal dan Tragedi Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.427955+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_saluran_got.md",
+      "title": "Misteri Aroma Jeruk Kaus Kaki di Distrik Permainan Anak",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.428982+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_santan_kelapa.md",
+      "title": "Perosotan Yang Menginginkan Kebebasan Kelapa",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.428982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_saripati.md",
+      "title": "Ayunan Kebahagiaan Tanpa Garansi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.430009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_scrabble.md",
+      "title": "Pertarungan Huruf di Medan Riang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.430009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_script_otomatis.md",
+      "title": "Pesta Porak Poranda Para Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.431057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_seafood.md",
+      "title": "Pesisir Plastik Penuh Kejutan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.431057+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Perkara Musiman Kincir Ria yang Kurang Ajar",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.432117+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_sebatang_bambu.md",
+      "title": "Misteri Vertikal di Perosotan Horizontal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.432117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_sekolah_hewan_peliharaan.md",
+      "title": "Akademi Fauna Dan Kekacauan Geometris Taman Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.432117+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_seledri.md",
+      "title": "Petaka Sayuran Hijau di Ayunan Berkarat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.433482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_semir_sepatu.md",
+      "title": "Perosotan Licin Menuju Kekacauan Mengkilap",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.433482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_semprotan_serangga.md",
+      "title": "Invasi Insektisida di Zona Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.434484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_serat_optik.md",
+      "title": "Senandung Serat di Antara Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.434484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_serbuk_gergaji.md",
+      "title": "Manual Operasional Gundukan Kayu",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.435646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_seruling.md",
+      "title": "Melodi Minor Taman Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.435646+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_shower_gel.md",
+      "title": "Aroma Lavender Melanda Ayunan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.436648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Lapangan Area Rekreasi Absurdia",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.436648+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_sinar_matahari.md",
+      "title": "Regulasi Luminositas Ayunan Distrik Tujuh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.437594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_singgasana.md",
+      "title": "Huru Hara Takhta Taman Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.437594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_sisa_makanan.md",
+      "title": "Operasi Remah Roti di Ayunan Merah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.438596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_sistem_gacha.md",
+      "title": "Tiket Kejutan Atau Mungkin Sekadar Kentut",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.438596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_sistem_operasi_komputer.md",
+      "title": "Taman Kegembiraan Kode Berantakan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.439508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_skuter.md",
+      "title": "Petaka Roda Dua di Surga Kapas",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.439508+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_sol_sepatu.md",
+      "title": "Insiden Alas Kaki di Arena Kegembiraan Buatan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.439508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_sop_buntut.md",
+      "title": "Hari Ketika Ayunan Berbau Kaldu",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.440651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_spesimen_yang_diawetkan.md",
+      "title": "Konservasi Cekikikan Masa Kecil",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.441374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Ayunan Orbital dan Krisis Energi Bapak-Bapak Kompleks",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:21.441374+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Prosedur Operasional Standar Kegembiraan Terjepit",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.442375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_stasiun_kereta_api.md",
+      "title": "Ketika Ayunan Bertemu Lokomotif",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.442375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_stempel.md",
+      "title": "Pergulatan Formulir Ayunan Taman Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.443557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_stiker_anak-anak.md",
+      "title": "Manual Bertahan Hidup di Zona Stiker",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.443557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_stiker_di_medsos.md",
+      "title": "Ayunan Emosi Digital Dunia Nyata",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.443557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_stop_kontak_listrik.md",
+      "title": "Satu Colokan Menguasai Segalanya",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.444655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_suara_pengumuman.md",
+      "title": "Prosedur Standar Operasional Kegembiraan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.444655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_sumur_tua.md",
+      "title": "Manifesto Ayunan dan Misteri Vertikal Minor",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.445929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_superfood.md",
+      "title": "Episentrum Kale dan Kegembiraan Sintetis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.445929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_surat_jalan_logistik.md",
+      "title": "Ayunan Itu Harus Tiba Sebelum Teh Sore",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.446960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_sushi_sashimi.md",
+      "title": "Presisi Ayunan dan Misteri Pasir Taman Surga Laut",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.446960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_t-rex.md",
+      "title": "Petaka Dinosaurus di Ayunan Berkarat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.448142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_taksi.md",
+      "title": "Regulasi Perputaran Bebek Karatan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.448142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_tali_rafia.md",
+      "title": "Perihal Ayunan dan Kebijaksanaan Serat Sintetis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.449220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tali_untuk_loncat_tali.md",
+      "title": "Ritme Rekreasi Regulasi Regional",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.450245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_taman_safari.md",
+      "title": "Manual Pengoperasian Ayunan Yang Ternyata Seekor Zebra",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.450245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tanda_seru.md",
+      "title": "Perosotan Menuju Kebingungan Administratif",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.451258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tanduk_rusa.md",
+      "title": "Perputaran Senin Pak Budi yang Agak Ganjil",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.451258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tanggal_merah_di_kalender.md",
+      "title": "Perayaan Hari Kejepit Kertas Nasional",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.452181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_taplak_meja.md",
+      "title": "Misteri Taplak Meja Pembawa Petaka Taman Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.452181+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_teko_minuman.md",
+      "title": "Manual Keselamatan Taman dan Tragedi Teko Teh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.453411+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_telepon_umum_jadul.md",
+      "title": "Ayunan Berputar Telepon Berdering",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.453411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_teleskop.md",
+      "title": "Panorama Pusing Pinggir Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.454450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tenaga_surya.md",
+      "title": "Revolusi Fotovoltaik di Perosotan Kota",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.454450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_tepung_tapioka.md",
+      "title": "Hari Terakhir Ayunan Kenyal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.455452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tepung_terigu.md",
+      "title": "Insiden Lapangan Bermain Gandum Raya",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.455452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_termometer.md",
+      "title": "Misteri Logam Berayun yang Hangat Aneh",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.456324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_termos.md",
+      "title": "Ayunan Berputar Terlalu Cepat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.456324+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_terowongan.md",
+      "title": "Insiden Perosotan Menuju Entah Berantah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.456324+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_tikar_anyaman.md",
+      "title": "Pergulatan Serat di Zona Ayun Ceria",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.457414+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_tiket_konser.md",
+      "title": "Tiket Emas Menuju Sakit Kepala",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.457414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_timbangan_badan.md",
+      "title": "Gravitasi Goyah di Taman Riang",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.458683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tirai_jendela.md",
+      "title": "Kegembiraan Terpantau Jendela Tujuh B",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.458683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tisu_toilet.md",
+      "title": "Perosotan Menuju Kegilaan Higienis",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.459562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_topi_fedora.md",
+      "title": "Konspirasi Fedora di Perosotan Berkarat",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.460310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_topi_timah.md",
+      "title": "Operasi Ayunan Goyah dan Konspirasi Pasir Kinetik",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.460310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tornado.md",
+      "title": "Ayunan yang Menentang Angin Puting Beliung Lokal",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.461312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_tupai.md",
+      "title": "Operasi Kacang Ungu di Taman Keriaan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.461312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_tutup_botol.md",
+      "title": "Perosotan Terakhir Sebelum Birokrasi",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.461312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_uang_mainan.md",
+      "title": "Riwayat Koin Plastik di Taman Gelak Tawa",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.462628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_ubin_lantai.md",
+      "title": "Petaka Geometris di Zona Perosotan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.462628+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_ukuran_spasi.md",
+      "title": "Perosotan Itu Terlalu Miring Menurut Aturan Kerning",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.463631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_video_VHS.md",
+      "title": "Pita Rekam Riang Gembira Cempaka Asri",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.463631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_visual_novel.md",
+      "title": "Algoritma Ayunan Pecinta Piksel",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.464811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain_voucher_belanja.md",
+      "title": "Kupon Kebahagiaan Abadi Yang Agak Merepotkan",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.464811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_wahana_rumah_hantu.md",
+      "title": "Inspeksi Mendadak Departemen Kengerian Artifisial",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.465813+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "taman_bermain_wajan_penggorengan.md",
+      "title": "Perkara Logam Ceper Di Taman Gembira",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.466499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_waterpark.md",
+      "title": "Lika Liku Lembah Kesenangan Basah",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.466499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain_writer_s_block.md",
+      "title": "Di Mana Ide-Ide Berkarat dan Berayun",
+      "path": "gemini/benda/100 Taman Bermain/taman_bermain_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:21.466499+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 410,
+  "readingTimeMinutes": 2084,
+  "totalFileCount": 410,
+  "totalReadingTimeMinutes": 2084,
+  "lastUpdated": "2025-05-09T03:32:56.049162+00:00"
+}

@@ -1,0 +1,3190 @@
+{
+  "name": "209 Timbangan Badan",
+  "path": "gemini/benda/209 Timbangan Badan",
+  "files": [
+    {
+      "name": "timbangan_badan_CSS_di_html.md",
+      "title": "Kode Berat Badan Digital",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.024099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_DLC_(Downloadable_Content).md",
+      "title": "Algoritma Angka Perut Buncit",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.024099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_GPU_terbaru.md",
+      "title": "Piksel yang Membebani Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.025211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_Highlighter_warna-warni.md",
+      "title": "Angka Angka Riang Gembira Berwarna Pelangi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.025211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_Mesin_Babbage.md",
+      "title": "Mesin Berat Badan Maha Rumit",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.026295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_TV_hitam_putih.md",
+      "title": "Indikator Massa Tubuh Monokromatik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.026295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_abakus_sempoa.md",
+      "title": "Angka Angka Absurditas Massa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.027315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_abominable_snowman.md",
+      "title": "Neraca Salju yang Meragukan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.027315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_acara_17_agustusan.md",
+      "title": "Angka Keramat dan Lomba Makan Kerupuk",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.028144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_acara_sains_populer_di_tv.md",
+      "title": "Angka Angka Absurd di Atas Porselen Putih",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.028144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_acara_tv_jadul.md",
+      "title": "Berat Badan Bukan Angka Tapi Acara Kuis",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.028144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_adonan_semen.md",
+      "title": "Anomali Massa Jenis Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.029146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_agenda_kerja.md",
+      "title": "Bobot Birokrasi Barnaby Buttercup",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.029146+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_air_kelapa.md",
+      "title": "Skala Surreal Pak Kliwon",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.030400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_air_putih.md",
+      "title": "Berat Badan Adalah Opini Cair",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.030400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_alat_dapur.md",
+      "title": "Revolusi Timbangan yang Mengguncang Dapur",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.031605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_alat_medis.md",
+      "title": "Kegemukan Kuantum di Klinik Pojok",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.032485+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_alat_olahraga.md",
+      "title": "Skala Absurditas Kebugaran Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.032485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_alat_pel.md",
+      "title": "Skala Prioritas Lantai dan Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.033487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_alat_pembuka_botol.md",
+      "title": "Gravitasi Soda dan Kegelisahan Krom",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.033487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_alat_pembuka_kaleng.md",
+      "title": "Gravitasi Sarden dan Dilema Desimal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.033487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_alat_peraga.md",
+      "title": "Seminar Skala Spektakuler",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.034799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_alat_rumah_tangga.md",
+      "title": "Angka Angka Ganjil Peralatan Normal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.034799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_alat_sekolah.md",
+      "title": "Angka Ajaib dan Konspirasi Alat Tulis",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.035801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_aliran_minimalis.md",
+      "title": "Angka Keramat Di Lantai Keramik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.036166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_amuba.md",
+      "title": "Berat Badan dan Binatang Bersel Satu Lainnya",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.036166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_anak_magang.md",
+      "title": "Skala Kebenaran Korporat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.037170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_angin_sepoi-sepoi.md",
+      "title": "Berat Badan Dan Hembusan Angin Yang Menggelikan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.037170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_angka_keberuntungan.md",
+      "title": "Skala Nasib Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.038309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_angka_sial.md",
+      "title": "Bobot Buruk Bilangan Buntung",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.039340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_animatronik.md",
+      "title": "Skala Kesalahan Berbulu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.039340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_antrian_panjang.md",
+      "title": "Gravitasi Harapan dan Penantian Tak Berujung",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.040798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_api_unggun.md",
+      "title": "Operasi Skala Api Suci",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.041178+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_apokalips_zombie.md",
+      "title": "Beratnya Akhir Dunia",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.042191+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_aromaterapi.md",
+      "title": "Skala Aroma Menuju Keseimbangan Aneh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.043200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_asap_tebal.md",
+      "title": "Angka Absurd dan Aroma Ambiguitas",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.043200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_asinan_acar.md",
+      "title": "Pertarungan Gram Demi Gram di Warung Acar Universal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.044236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_aspirin.md",
+      "title": "Neraka Angka Dan Aspirin Penyelamat Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.044236+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_babi_hutan.md",
+      "title": "Pergulatan Bobot Liar",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.044236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_baca_pidato.md",
+      "title": "Pidato Terukur di Pasar Kaget",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.045256+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_bahasa_hewan.md",
+      "title": "Skala Subjektif Seekor Kucing",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.046100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bahasa_non-verbal.md",
+      "title": "Berat Badan Bukan Angka Semata",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.046100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_baju_selam.md",
+      "title": "Gravitasi Helm Perunggu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.047102+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_baking_soda.md",
+      "title": "Misteri Bobot Dan Serbuk Ajaib",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.047102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_balai_kota.md",
+      "title": "Indeks Gravitasi Ketidakpuasan Warga",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.048375+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_balon_udara_mainan.md",
+      "title": "Elevasi Nihilistik Tuan Purnomo",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.048375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bambu.md",
+      "title": "Angka Skala dan Misteri Ruas Bambu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.049377+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_banana_split.md",
+      "title": "Angka Keramat dan Pisang Bulan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_banana_split.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.049377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bandara.md",
+      "title": "Gravitasi Emosional Terminal Tiga",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.050490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bangku_sekolah.md",
+      "title": "Bobot Pendidikan Bangku Reot",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.050490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bantal_leher.md",
+      "title": "Regulasi Gravitasi Personal Kecamatan Konoha",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.051492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_barang_KW_imitasi.md",
+      "title": "Skala Skandal Merkurius KW Super",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.051492+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_barang_dari_kayu.md",
+      "title": "Berat Badan Berunsur Pinus",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.051492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_barang_sekali_pakai.md",
+      "title": "Riwayat Singkat Angka Penyusut Diri",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.052787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_baterai.md",
+      "title": "Neraca Nasib Bertenaga Baterai AAneh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.052787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_batu_permata.md",
+      "title": "Berat Berkilau atau Sesuatu Seperti Itu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.052787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_batu_sungai.md",
+      "title": "Fenomena Bobot Negatif dan Batu Zen Buntoro",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.054153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bayam.md",
+      "title": "Fenomena Lumbung Lemak Nabati",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.054153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_belajar_sistem_flashcard.md",
+      "title": "Angka Angka Aneh dan Kartu Kecil Penuh Derita",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.055155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_bengkel_servis_perbaikan.md",
+      "title": "Kalibrasi Ulang Ekspektasi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.055155+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_benih.md",
+      "title": "Angka Keramat dan Biji Ajaib dari Gang Sebelah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_benih.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.055155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_beton.md",
+      "title": "Fluktuasi Massa Dan Fondasi Perkotaan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_beton.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.056641+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "timbangan_badan_bilangan_tak_berhingga.md",
+      "title": "Skala Kegelisahan Universal Barnaby",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.056641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_bintang_laut.md",
+      "title": "Berat Badan Kosmik Paling Berbintang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.057847+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "timbangan_badan_bis_kota.md",
+      "title": "Beban Eksistensial di Atas Roda Empat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.058710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_blender_dapur.md",
+      "title": "Kegelisahan Skala Digital dan Konspirasi Buah Lumat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.058710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bola_kristal.md",
+      "title": "Angka Keramat Dari Kamar Mandi Sebelah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.059712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bonsai.md",
+      "title": "Berat Pohon Kerdil dan Kegelisahan Subuh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.060157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_bor_tanah.md",
+      "title": "Lubang di Logika Timbangan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.060729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_botol_susu_bayi.md",
+      "title": "Fluktuasi Fatal di Pusat Statistik Pertumbuhan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.060729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_branding_produk.md",
+      "title": "Angka Keramat Di Atas Lempengan Plastik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.060729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_brownies_coklat.md",
+      "title": "Skala Kelezatan yang Membingungkan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.061851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_buah_apukat.md",
+      "title": "Yang Absurd Tentang Angka dan Buah Hijau Lembek",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.062625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bubur_(konteks__makanan).md",
+      "title": "Angka Pagi Hari dan Tekstur yang Tepat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.062625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_buket_bunga.md",
+      "title": "Skala Flora Sang Penentu Nasib",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.063627+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_buku_mewarnai.md",
+      "title": "Panduan Krayon Untuk Kegemukan Emosional",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.063627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_buku_pelajaran_bahasa_inggris.md",
+      "title": "Skala Kefasihan Subkutan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.064494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_buku_tahunan.md",
+      "title": "Pertarungan Gravitasi dan Memori Sekolah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.064494+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_buku_teka-teki_silang.md",
+      "title": "Skala Teka Teki Berat Barnaby",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.064494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_buku_tulis.md",
+      "title": "Catatan Berat Tentang Angka dan Kertas",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.065854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bumper_cars.md",
+      "title": "Angka Angka Penyok di Arena Senggol",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.065854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bunga_bangkai.md",
+      "title": "Bobot Menyengat Dari Balkon Sebelah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.067032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bunga_matahari.md",
+      "title": "Skala Absurditas Surya Prawiro",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.067032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_bungkus_dari_daun_pisang.md",
+      "title": "Manifesto Berat Badan Berbungkus Daun",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.068034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_burung_dodo.md",
+      "title": "Skala Absurditas Burung Punah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.068409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_cacing_tanah.md",
+      "title": "Manifesto Angka dan Annelida",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.068958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_capybara.md",
+      "title": "Skala Ketenangan Sang Rodentia Raksasa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.068958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_cara_baru_pengawetan_makanan.md",
+      "title": "Angka Yang Enggan Menyusut",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.069961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_cat_air.md",
+      "title": "Berat Badan Bukan Sekadar Angka Biru",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.069961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_caviar.md",
+      "title": "Manifesto Timbangan Perasa Telur Ikan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.069961+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_cawan_mangkok.md",
+      "title": "Neraca Keberuntungan dan Mangkuk Sup Semesta",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.071350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_cengkeh.md",
+      "title": "Perkara Bobot dan Aroma yang Memusingkan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.071350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_centaur.md",
+      "title": "Empat Kaki Satu Masalah Berat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.071350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_cerita_versi_revisionis.md",
+      "title": "Timbangan Penyebab Gegar Otak Sejarah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.072706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_challenge_yg_viral.md",
+      "title": "Bobot Dunia dan Kegilaan Digital Lainnya",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.073842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_cheat_game.md",
+      "title": "Skala Realitas Retak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.074848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_cosplay.md",
+      "title": "Timbangan Menentukan Takdir Kostum",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.074848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_cryptozoology.md",
+      "title": "Skala Absurditas Makhluk Tersembunyi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.075851+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "timbangan_badan_cumi-cumi.md",
+      "title": "Misteri Angka Cephalopoda di Pagi Buta",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.075851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_dadu.md",
+      "title": "Nasib di Ujung Jarum dan Enam Sisi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.076852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_daerah_kutub.md",
+      "title": "Bobot Jiwa di Zona Beku",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.077304+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Pergulatan Angka Tanpa Ampun",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.077304+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_dasar_palung_mariana.md",
+      "title": "Nasib Berat di Dasar Samudra",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.078307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_daun_kering.md",
+      "title": "Konspirasi Timbangan di Musim Kemarau",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.078307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_debu.md",
+      "title": "Partikel Paling Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_debu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.078307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_deja_vu.md",
+      "title": "Gravitasi Dan Pengulangan Harian",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.079661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_dendeng.md",
+      "title": "Skala Subjektivitas dan Dendeng Faktor X",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.079661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_di_atas_meja_makan.md",
+      "title": "Angka Angka di Atas Taplak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.079661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_diet_keto.md",
+      "title": "Skala Absurditas Metabolik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.081038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_dispenser.md",
+      "title": "Angka Angka dan Air Bening Beraroma Kebingungan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.081038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_dodecahedron.md",
+      "title": "Angka Ganjil Bentuk Aneh Pagi Hari",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.081952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_dramatic_entrance.md",
+      "title": "Gravitasi Pribadi dan Seni Memasuki Ruangan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.081952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_dramatic_exit.md",
+      "title": "Skala Keputusasaan dan Pintu Darurat Kehidupan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.083061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_dungeon_gelap.md",
+      "title": "Beratnya Petualangan Bawah Tanah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.083061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_durian.md",
+      "title": "Misteri Bobot Berduri Emas",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_durian.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.084064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_efek_placebo.md",
+      "title": "Angka Ajaib di Bawah Kaki",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.084064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_ekspresi_wajah.md",
+      "title": "Neraca Perasaan Sang Penimbang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.084064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_emas_sepuhan.md",
+      "title": "Skala Derita Emas Imitasi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_emas_sepuhan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.085489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_emoji_dan_atau_emoticon.md",
+      "title": "Skala Emosi Pagi Hari",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.085489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_ending_alternatif.md",
+      "title": "Angka Takdir Skala Rumahan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.086492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_es_campur.md",
+      "title": "Skala Nasib dan Es Campur Kosmik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.086898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_flash_disk.md",
+      "title": "Skala Absurditas Digital Barnaby",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.086898+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_font_pairing.md",
+      "title": "Angka-Angka Tipografi Pemberat Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.087900+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_food_court.md",
+      "title": "Angka Keramat dan Misteri Ayam Geprek",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.087900+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "timbangan_badan_foto_orang_penting_di_dinding.md",
+      "title": "Neraca Jiwa Bapak Pendiri Agung",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.089121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_fotokopi.md",
+      "title": "Berat Kertas dan Ringan Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.089121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_gado-gado.md",
+      "title": "Angka Terakhir Sebelum Bumbu Kacang Menyerang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.102379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_game_RPG.md",
+      "title": "Level Maksimal dalam Urusan Terperosok",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.103533+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_game_bajakan.md",
+      "title": "Angka Angka Absurditas Bobot Badan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.104491+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_game_open_world.md",
+      "title": "Skala Realitas Ganda yang Merepotkan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.104491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_ganggang.md",
+      "title": "Angka Ganjil Rumput Laut Ajaib",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.105494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_gantungan_baju.md",
+      "title": "Alat Ukur Realitas dan Penyangga Harapan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.105494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_garansi.md",
+      "title": "Skala Kebenaran yang Fleksibel",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.105494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_gaya_dramatis.md",
+      "title": "Tragedi Metrik Pagi Buta",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.106812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_gayung_air.md",
+      "title": "Angka Angka Pemberat Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.106812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_genangan.md",
+      "title": "Angka-Angka Ganjil dan Kelembapan yang Meresahkan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.107815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_gergaji.md",
+      "title": "Neraka Penimbangan Pagi dan Gergaji Sore",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.108245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_gorong-gorong_kota.md",
+      "title": "Gravitasi Gorong Gorong",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.108245+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_grafika_komputer.md",
+      "title": "Proyeksi Piksel Perut Buncit",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.109247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_gramafon.md",
+      "title": "Nada Sumbang Skala Rumah Tangga",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.109247+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_green_energy.md",
+      "title": "Berat Badan Semesta Raya Rupanya Ringan Saja",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.109247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_gula_pasir.md",
+      "title": "Anomali Massa di Kota Antah-Berantah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.110567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_gulai_kambing.md",
+      "title": "Angka Angka Absurditas Pagi Hari",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.110567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_gurita.md",
+      "title": "Misteri Berat Badan Oktavius",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.110567+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_hadiah_promo.md",
+      "title": "Neraca Keberuntungan Minus Seribu Rupiah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.112268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_halloween.md",
+      "title": "Neraca Penghakiman Kostum",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.112804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_handuk_mandi.md",
+      "title": "Angka Angka Ganjil dan Serat Serat Aneh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.112804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_happily_ever_after.md",
+      "title": "Skala Menuju Surga Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.113807+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_higienitas.md",
+      "title": "Pergulatan Sanitasi Skala Berat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.114212+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_hitungan_1+1=2.md",
+      "title": "Angka Pasti di Lantai Licin",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.114212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_hompimpa.md",
+      "title": "Pertaruhan Bobot dan Jari Takdir",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.115215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_idle_game.md",
+      "title": "Angka-Angka yang Merayap Menuju Entah Kemana",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.115215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_igloo.md",
+      "title": "Konspirasi Nol Derajat Celcius",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.115215+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_ikan_kepala.md",
+      "title": "Angka Amis di Pagi Hari",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.116546+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_ilalang_(alang-alang).md",
+      "title": "Fenomena Fluktuasi Flora Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.116546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_info_genetik_DNA.md",
+      "title": "Skala Absurditas Metabolik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.116546+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_interpretive_dance.md",
+      "title": "Tarian Angka di Skala Nada",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.117959+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_irigasi.md",
+      "title": "Gravitasi Taman dan Derasnya Angka",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.117959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jadwal_mendadak.md",
+      "title": "Angka Keramat dan Rapat Burung Kertas",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.118962+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_jagung.md",
+      "title": "Hari Ketika Jagung Membenci Angka Timbangan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.118962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jahe.md",
+      "title": "Angka Aneh Dan Akar Wangi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.119962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jajanan_pasar.md",
+      "title": "Skala Ketidakpastian Kudapan Lokal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.119962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jaket.md",
+      "title": "Fenomena Bobot Busana Barnaby",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.121234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jaket_hujan.md",
+      "title": "Angka Aneh di Hari Gerimis",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.121234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_jam_pasir.md",
+      "title": "Menaklukkan Kilogram Dengan Sebutir Pasir",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.122321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jam_saku.md",
+      "title": "Perkara Gravitasi Personal dan Ketepatan Waktu yang Meragukan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.122321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_jamu_tradisional.md",
+      "title": "Angka Keramat dan Ramuan Aneh Mbok Rumi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.123323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_jamur.md",
+      "title": "Fenomena Mikroskopis Skala Kamar Mandi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.123323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jamur_truffle.md",
+      "title": "Fenomena Fluktuasi Fungi dan Massa Tubuh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.124206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_jaring_laba-laba.md",
+      "title": "Misteri Angka Konstan dan Sutra Delapan Kaki",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.124206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jaring_nelayan.md",
+      "title": "Gravitasi Jala dan Skala Absurditas",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.125238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jebakan_perangkap.md",
+      "title": "Konspirasi Angka di Lantai Keramik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.125238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jembatan_gantung.md",
+      "title": "Jembatan Itu Menilai Anda Sekarang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.125238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_jepit_rambut.md",
+      "title": "Nasib Diukur Jepitan Rambut Ditemukan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.126558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jepitan_baju.md",
+      "title": "Skala Angka dan Penjepit Warna Warni",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.126558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_jump_scare.md",
+      "title": "Skala Teror Kamar Mandi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.127578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kaca_pembesar.md",
+      "title": "Misteri Gravitasi Lokal Skala Rumah Tangga",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.127578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kafein.md",
+      "title": "Angka Itu Menari di Bawah Kopi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.128603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kain_lap.md",
+      "title": "Angka Ganjil dan Serat Mikro",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.128603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kain_sutra.md",
+      "title": "Konspirasi Kilogram dan Benang Licin",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.128603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kaktus.md",
+      "title": "Neraka Angka dan Duri Penilaian",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.129644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kaldu.md",
+      "title": "Neraka Timbangan Dan Sup Ayam Semesta",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.129644+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kalender_meja.md",
+      "title": "Berat Badan Kosmik dan Hari yang Terlupakan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.130669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kalkun.md",
+      "title": "Angka Ganjil di Bawah Kaki dan Tatapan Tajam dari Kandang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.130669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kamera_film.md",
+      "title": "Bobot Jiwa dan Lensa Berkabut",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.131777+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kamera_pinhole.md",
+      "title": "Presisi Absolut Adalah Konsep Relatif",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.131777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kaos_sablon.md",
+      "title": "Skala Ambivalen dan Misteri Kaus Kaki Bolong",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.132802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kapak_batu.md",
+      "title": "Warisan Goniometer dan Kapak Purba",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.132802+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kapsul_obat.md",
+      "title": "Skala Pengukur Suasana Hati dan Pil Aneka Warna",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.133826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kapur.md",
+      "title": "Angka Angka Aneh dan Seni Kalibrasi Kapur",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.133826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kapur_barus_(camphor).md",
+      "title": "Anomali Gravitasi Kamper",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.134984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_karaoke.md",
+      "title": "Operasi Timbangan Karaoke Klandestin",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.134984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_karat_logam.md",
+      "title": "Angka Yang Beroksidasi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.136144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_karet_gelang.md",
+      "title": "Elastisitas Jiwa Skala Veritas",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.136144+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kartu_kredit.md",
+      "title": "Neraca Keuangan Pribadi Skala Richter",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.137147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kartu_remi.md",
+      "title": "Skala Keberuntungan Kardinal Buttercup",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.137147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_karung_goni.md",
+      "title": "Manifesto Goni Mengguncang Neraca",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.138015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kata-kata_motivasi.md",
+      "title": "Skala Menuju Keganjilan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.138015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kayu_bakar.md",
+      "title": "Berat Badan Api Unggun yang Terlalu Jujur",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.139017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_keamanan_siber.md",
+      "title": "Angka Angka Durjana Dan Peretas Gabut",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_keamanan_siber.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.139017+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kebun_buah.md",
+      "title": "Fluktuasi Massa dan Misteri Durian Melayang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.139865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kecap_manis.md",
+      "title": "Bobot Manis Kehidupan Pagi Hari",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.139865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kecepatan_download.md",
+      "title": "Berat Badan yang Terunduh Sempurna",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.140867+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kelinci.md",
+      "title": "Skala Ontologis dan Konspirasi Wortel",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.140867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kembang_api.md",
+      "title": "Konspirasi Berat Badan Universal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.141752+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kemenyan.md",
+      "title": "Gravitasi dan Aroma Lavender Murah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.141752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kenaikan_gaji.md",
+      "title": "Angka Keramat dan Amplop Cokelat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.143020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kenaikan_pangkat.md",
+      "title": "Gravitasi Birokrasi Menuju Puncak Karir",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.143020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kepunahan_dinosaurus.md",
+      "title": "Timbangan Kiamat Kadal Raksasa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.143938+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "timbangan_badan_keramba_ikan.md",
+      "title": "Regulasi Akuatik Skala Presisi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.143938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_keramik_antik.md",
+      "title": "Konspirasi Berat Badan Porselen Kuno",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.143938+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_keran_air.md",
+      "title": "Masalah Plumbing Etis",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.145061+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kerang_mutiara.md",
+      "title": "Keharmonisan Kerang Pengukur Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.145920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kerja_part_time.md",
+      "title": "Angka Keramat di Bawah Telapak Kaki",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.145920+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kertas_kado.md",
+      "title": "Gravitasi Ternyata Subjektif Sekali",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.145920+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kertas_karbon.md",
+      "title": "Angka Ganda di Papan Pijak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.147025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_keyboard_komputer.md",
+      "title": "Skala Absurditas dan Dilema Tombol Enter",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.147025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kloning_makhluk.md",
+      "title": "Fenomena Jarum Goyang Tak Terkendali",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.148284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_klub_debat.md",
+      "title": "Debat Sengit Skala Prioritas Fisik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.148284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kolam_hias.md",
+      "title": "Fluktuasi Akuatik Skala Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.149287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kolam_renang.md",
+      "title": "Gravitasi Pribadi Seorang Akuntan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.149767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kolong_tempat_tidur.md",
+      "title": "Gravitasi Ranjang dan Skala Kebingungan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.149767+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_komik_jepang_(manga).md",
+      "title": "Neraca Naratif Ninja",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.150769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kompor.md",
+      "title": "Angka Jahat Dan Api Pemberontak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.150769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_koper.md",
+      "title": "Angka Ganjil di Ambang Pintu Keberangkatan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_koper.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.151810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kota_obat.md",
+      "title": "Keseimbangan Farmasi Tingkat Kota",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.151810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kota_pintar_(smart_city).md",
+      "title": "Nasib Seseorang Ditentukan Alat Ukur Massa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.152815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kotak_kardus.md",
+      "title": "Skala Aneh Milik Pak Wiryo",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.152815+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kotak_pensil.md",
+      "title": "Alat Ukur Kegelisahan Skala Kantor",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.153902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kristal_salju.md",
+      "title": "Angka Ganjil di Skala Semesta",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.153902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kuburan_kapal.md",
+      "title": "Skala Nasib di Pantai Bangkai Besi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.154903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_kubus_rubik.md",
+      "title": "Teka-Teki Bobot Prisma Berwarna",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.154903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kuda_nil.md",
+      "title": "Angka Yang Lebih Berat Dari Kehidupan Itu Sendiri",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.155766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kue_macaron.md",
+      "title": "Operasi Berat Badan Biskuit Bundar",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.155766+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "timbangan_badan_kue_mochi.md",
+      "title": "Angka Angka Pemberontak Kenyal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.155766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kunci_inggris.md",
+      "title": "Angka-Angka Ganjil dan Alat Perkakas Raksasa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.156818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kupon_diskon.md",
+      "title": "Skala Keberuntungan Ekonomis Barnaby",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.156818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kupu-kupu.md",
+      "title": "Berat Bersih Kehidupan dan Seekor Serangga Gembul",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.158073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_kursi_beroda.md",
+      "title": "Skala Keseimbangan Kosmik Roda Empat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.159168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_kursi_goyang.md",
+      "title": "Dilema Kilogram dan Momentum Kursi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.159168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_label_harga.md",
+      "title": "Nilai Anda Hari Ini Adalah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.160471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_lada_hitam.md",
+      "title": "Angka Itu Hanya Angka Kata Siapa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.160471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_lagu_anak-anak.md",
+      "title": "Bobot Melodi Sang Profesor",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.161474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_lagu_jadul.md",
+      "title": "Skala Nada Penyesalan Abadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.161474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_lagu_pengantar_tidur.md",
+      "title": "Skala Nada Bobot Tidur",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lagu_pengantar_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.161474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_lampion.md",
+      "title": "Angka Angka Ganjil dan Cahaya Mengambang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.162840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_lampu_petromax.md",
+      "title": "Anomali Angka dan Api Goyah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.162840+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_lampu_sorot.md",
+      "title": "Berat Badan Bukan Urusan Sembarangan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.163843+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_lampu_tidur.md",
+      "title": "Manifesto Berat Badan dan Iluminasi Nokturnal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.163843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_latihan_kebugaran.md",
+      "title": "Konspirasi Skala Kecil di Lantai Keramik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.163843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_layout_dark_mode.md",
+      "title": "Algoritma Berat Badan Berbalut Gelap",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.165217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_lemak_nabati.md",
+      "title": "Angka Angka Ganjil dan Misteri Margarin Hijau",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.165217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_lemari_laci.md",
+      "title": "Skala Penentu Takdir Kabinet",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.166191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_lilin_ulang_tahun.md",
+      "title": "Insiden Angka dan Api di Hari Spesial",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.166191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_loket.md",
+      "title": "Indeks Massa Kosong dan Misteri Antrean Berikutnya",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_loket.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.167246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_lumpur.md",
+      "title": "Fenomena Gravitasi Lumpur Rawa Bebek",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.168300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_mahkota.md",
+      "title": "Angka Keramat dan Mahkota Penyok",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.168859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_mahluk_mitologi.md",
+      "title": "Operasi Penimbangan Para Dewa Kecil",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.168859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_majalah_fesyen.md",
+      "title": "Skala Absurditas dan Lembaran Ilusi Berkilau",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.169894+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "timbangan_badan_makanan_beku.md",
+      "title": "Angka Ganjil dan Dendam Beku",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.169894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_makanan_impor.md",
+      "title": "Skala Skandal Skandinavia",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.170918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_makanan_manis.md",
+      "title": "Skala Gula Skalar Kuantum",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.170918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_makanan_mentah.md",
+      "title": "Angka Angka Fana dan Akar Bit Mentah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.170918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_manisan.md",
+      "title": "Neraca Nasib dan Kudapan Kuantum",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.171946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_map_folder.md",
+      "title": "Prosedur Pengarsipan Gravitasi Rendah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.172729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_masker_wajah.md",
+      "title": "Angka yang Memalukan dan Wajah yang Tersembunyi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.172729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_maskot_hewan.md",
+      "title": "Bobot Berat Sebuah Wombat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.173731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_mata_kucing.md",
+      "title": "Skala Skandal Si Belang Tiga",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.173731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_medali.md",
+      "title": "Gravitasi Gelar Kejuaraan Puddlewick",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_medali.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.174675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_medusa.md",
+      "title": "Masalah Skala Nona Berambut Licin",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.174675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_meja_bundar_ksatria.md",
+      "title": "Bobot Absurditas Perkumpulan Terhormat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.174675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_meme_lucu.md",
+      "title": "Skala Kosmik Bobot Memetika",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.175950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_menanam_padi.md",
+      "title": "Berat Badan Berbuah Beras",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.176593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_mengukus_(steaming).md",
+      "title": "Operasi Uap Skala Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.176593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_mentega.md",
+      "title": "Misteri Metabolisme Mentega Melankolis",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.176593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_mercusuar.md",
+      "title": "Neraca Pasang Surut Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.177716+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_meriam.md",
+      "title": "Bobot Berat Senjata Warisan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.178435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_mesin_diesel.md",
+      "title": "Skala Resonansi Kota Ngadenan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.178435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_mesin_jet.md",
+      "title": "Berat Badan Bukan Segalanya Kecuali Jika Melibatkan Daya Dorong",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.179437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_mesin_tik.md",
+      "title": "Angka Berat Aksara Aneh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.179437+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "timbangan_badan_mesin_uap.md",
+      "title": "Angka Keramat dan Sengkarut Pipa Bocor",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.179437+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_meteor_jatuh.md",
+      "title": "Bobot Benda Angkasa Raya",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.180814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_metode_modern_pesugihan_instan.md",
+      "title": "Angka Angker di Skala Digital",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.180814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_mikrotransaksi.md",
+      "title": "Neraca Nasib dan Nota Nihilistik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.181817+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_minotaur.md",
+      "title": "Skala Ukur Eksistensi Dan Tanduk Yang Mengganggu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.181817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_minuman_kaleng.md",
+      "title": "Angka Keramat dan Soda Penentu Nasib",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.182827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_minyak_goreng.md",
+      "title": "Misteri Angka Goyang Di Atas Ubin Licin",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.182827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_monopoli.md",
+      "title": "Fluktuasi Properti Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.183827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_monumen.md",
+      "title": "Timbangan Goyang Monumen Sayang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.183827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_museum.md",
+      "title": "Artefak Keseimbangan dan Kegelisahan Metrik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_museum.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.184895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Skala Reptilia Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.184895+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_nail_art.md",
+      "title": "Konspirasi Kilogram Kuku",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.185897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_nama_produk.md",
+      "title": "Berat Badan Bukanlah Angka Tapi Opini",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.186514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_neanderthal.md",
+      "title": "Skala Primitif Kegelisahan Modern",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.186514+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_night_market.md",
+      "title": "Skala Universal Penghitung Keinginan Sate",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.187517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_nitrogen_cair.md",
+      "title": "Misteri Massa Minus Lima Puluh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.187517+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_nonton_maraton_(binge_watching).md",
+      "title": "Gravitasi Sofa Memanggil Jiwaku",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.187517+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_oksigen.md",
+      "title": "Fenomena Gravitasi Personal dan Kelangkaan Udara Sekitar",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.188869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_oli_mesin.md",
+      "title": "Skala Viskositas Barnaby",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.188869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_oven_(utk_makanan).md",
+      "title": "Perangkat Dapur Yang Mengenalmu Lebih Baik Darimu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.189871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_pabrik.md",
+      "title": "Gravitasi Ambisi Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.190315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pameran_budaya.md",
+      "title": "Kilogram Kebudayaan Absolut",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.190315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_panci_presto.md",
+      "title": "Perkara Berat Badan dan Logam Mengkilap",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.191318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pandangan_alternatif.md",
+      "title": "Drama Kilogram Di Ubin Porselen",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.191318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_panel_kontrol.md",
+      "title": "Skala Pengukur Kewarasan Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.192188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_papan_tulis.md",
+      "title": "Bobot Birokrasi Skala Richter",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.192188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_paradoks.md",
+      "title": "Angka Angka Durjana di Kamar Mandi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.193190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_partikel_subatomik.md",
+      "title": "Berat Badan Anda Mungkin Berfluktuasi Secara Kuantum",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.193190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_pasar_malam.md",
+      "title": "Riwayat Berat Badan yang Meragukan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.193190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pasar_ternak.md",
+      "title": "Manifesto Metabolik Pasar Hewan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.194555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pasir_hisap.md",
+      "title": "Gravitasi Relatif Celana Jeans",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.194555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_patung_manusia_salju.md",
+      "title": "Skala Salju Skandal Satu Ons",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.195558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Skala Sukacita Finansial",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.195558+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_pejabat_penting.md",
+      "title": "Gravitasi, Birokrasi, dan Skandal Jarum Merah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.195558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pelapisan_krom.md",
+      "title": "Obsesi Mengkilap di Angka Tiga Digit",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.196943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pelet_makanan_ternak.md",
+      "title": "Angka Naik Pelet Turun",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.196943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_pembajakan_(konteks_pertanian).md",
+      "title": "Skala Absurditas Agrikultural",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.197943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pemotong_kuku.md",
+      "title": "Presisi Keratin Pak Sodik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.197943+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_penanda_buku.md",
+      "title": "Operasi Gravitasi Pribadi dan Penanda Batas Kesabaran",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.199056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_penghapus_karet.md",
+      "title": "Masalah Bobot dan Karet Koreksi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.199056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_penghapus_papan_tulis.md",
+      "title": "Neraka Skala Dan Serbuk Kapur Suci",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.211306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_penimbunan_(hoarding_disorder).md",
+      "title": "Bobot Keberhargaan Sebuah Bungkus Permen Karet Bekas",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.212394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_penjilidan.md",
+      "title": "Bobot Berkas Berbobot",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.212394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_penumbuh_rambut.md",
+      "title": "Berat Badan Berbanding Lurus Dengan Jumlah Helai",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.213451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_penyeberangan_jalan.md",
+      "title": "Dilema Kilogram dan Zebra Cross Pemberontak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.214294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_pepaya.md",
+      "title": "Bobot Buah Surga dan Skala yang Sedikit Ngelantur",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.214294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_percetakan.md",
+      "title": "Insiden Indeks Massa Cetak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.215296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_perhiasan_imitasi.md",
+      "title": "Konspirasi Kilogram dan Karat Palsu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.215296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_permainan_bekel.md",
+      "title": "Angka Ganjil Pengukur Nasib Permainan Kuno",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.215296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_permainan_roguelike.md",
+      "title": "Neraka Digital di Kamar Mandi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.216640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_permainan_tebak_kata.md",
+      "title": "Angka Keramat dan Huruf Terlarang",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.216640+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_perpustakaan.md",
+      "title": "Berat Literasi di Rak Paling Kanan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.217643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_persediaan.md",
+      "title": "Neraca Absurditas Logistik Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.218085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_piala_kemenangan.md",
+      "title": "Konstanta Massa Pak Barnaby",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.218085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Skala Warna Pak Budi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.219087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pintu_keluar.md",
+      "title": "Pertarungan Gravitasi di Ambang Pintu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.219087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pipa_pvc.md",
+      "title": "Konspirasi Kilogram dan Saluran Misterius",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.219087+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_pipa_rokok.md",
+      "title": "Alat Ukur Kegelisahan Finansial dan Pipa Penenang Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.220462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_piramid.md",
+      "title": "Bobot Menentukan Derajat di Tiga Sisi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.220462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_plot_twist.md",
+      "title": "Angka Ganjil di Pijakan Kaki",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.220462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pohon_sakura.md",
+      "title": "Skala Pencerahan Merah Jambu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.221922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pojok_terpencil_kota.md",
+      "title": "Gravitasi Birokrasi Lokal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.221922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pompa_vakum.md",
+      "title": "Manual Pengoperasian Udara Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.222924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_popcorn.md",
+      "title": "Neraca Jagung Meletus",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.222924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_powerbank.md",
+      "title": "Skala Kehidupan Digital yang Gempal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.223782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_prasasti.md",
+      "title": "Benda Itu Mengukur Jiwa Rupanya",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.223782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_printer_dot_matrix.md",
+      "title": "Proklamasi Berat Badan Departemen Arsip Kertas Karbon",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.224784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_proposal_bisnis.md",
+      "title": "Angka yang Berbisik Rahasia Bisnis",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.224784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_prosotan.md",
+      "title": "Indeks Massa Tubuh dan Perosotan Takdir",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.224784+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_proyektor_presentasi.md",
+      "title": "Berat Badan Adalah Konsep Optik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.226221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_pusat_oleh-oleh_khas.md",
+      "title": "Angka Aneh Dan Cinderamata Cap Gajah Duduk",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.226221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_raja_midas.md",
+      "title": "Sentuhan Emas Pada Alat Ukur Berat Badan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.227223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_rak_buku.md",
+      "title": "Anomali Rak Buku Apartemen Tujuh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.227223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_ramalan_bintang.md",
+      "title": "Angka Kosmik di Ujung Jari Kaki",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.227223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_rapat_rutin.md",
+      "title": "Prosedur Penimbangan Jiwa Korporat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.228660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_rautan_pensil.md",
+      "title": "Misteri Metrik dan Mata Rautan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.228660+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Anomali Angka Digital di Pagi Hari",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.229660+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_rice_cooker.md",
+      "title": "Alat Ukur Kebahagiaan Karbohidrat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.229660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_roda_keberuntungan.md",
+      "title": "Berat Badan Anda Ditentukan Secara Acak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.230691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_roller_coaster.md",
+      "title": "Skala Gravitasi Pribadi dan Mesin Jerit Massal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.230691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_rolling_pin_kayu.md",
+      "title": "Skandal Adonan dan Angka Digital",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.231828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_ruang_guru.md",
+      "title": "Neraca Nasib Pendidik Pinggiran",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.231828+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_rumah_kaca.md",
+      "title": "Angka Aneh di Rumah Flora Tropika",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.232831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_rumput.md",
+      "title": "Berat Hijau Kehidupan Pinggiran",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.232831+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_sabuk_pengaman.md",
+      "title": "Berat Bukan Ukuran Segalanya Kecuali Memang Itu Ukurannya",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.233761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_sabun_cuci_tangan.md",
+      "title": "Angka-Angka yang Berkonspirasi di Kamar Mandi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.233761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_saham.md",
+      "title": "Fluktuasi Massa Moneter Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.234764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_salon_kecantikan.md",
+      "title": "Neraca Estetika dan Kegelisahan Folikel",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.234764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_santan_kelapa.md",
+      "title": "Neraca Suci Kampung Parut",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.235610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_saos_tomat.md",
+      "title": "Neraka Skala Merah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.235610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_saripati.md",
+      "title": "Berat Esensial Pak Broto",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.236613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_script_otomatis.md",
+      "title": "Manifesto Metabolik Mesin",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.236613+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_seafood.md",
+      "title": "Manifesto Krustasea Bobot Ideal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.237585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Angka-Angka Aneh dan Musim Kepemilikan Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.237585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_sebatang_bambu.md",
+      "title": "Anomali Gravitasi Lokal dan Sebatang Bambu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.237585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_sekolah_hewan_peliharaan.md",
+      "title": "Institusi Fauna dan Gravitasi Presisi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.238768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_seledri.md",
+      "title": "Angka Yang Mengguncang Jiwa Dan Sayuran Hijau",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.238768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_semir_sepatu.md",
+      "title": "Alat Ukur Kebahagiaan Sepatu Mengkilap",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.240051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_semprotan_serangga.md",
+      "title": "Berat Badan dan Invasi Bersayap yang Tak Terhindarkan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.240051+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Angka Angka Yang Berdansa Ganjil",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.241052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_serat_optik.md",
+      "title": "Dilema Digital Di Bawah Telapak Kaki",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.241624+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_serbet_meja.md",
+      "title": "Manifesto Gravitasi dan Higienitas Emosional",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.241624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_serbuk_gergaji.md",
+      "title": "Angka Keramat dan Serpihan Kayu Semesta",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.242626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_seruling.md",
+      "title": "Simfoni Angka dan Udara yang Bergetar",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.242626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_servis_online_berbayar.md",
+      "title": "Neraca Nurani Nan Berbayar",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.242626+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "timbangan_badan_shower_gel.md",
+      "title": "Dilema Kilogram dan Sabun Cair Berkilauan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.243949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Skala Prioritas Seekor Mamalia Berbulu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.243949+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_singgasana.md",
+      "title": "Urusan Berat Sang Penguasa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.244952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_sisa_makanan.md",
+      "title": "Skala Nasib dan Kudapan Kemarin Sore",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.245473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_sistem_gacha.md",
+      "title": "Mesin Timbang Penentu Takdir (Minus Takdirnya)",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.245473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_sistem_operasi_komputer.md",
+      "title": "Skala Angka dan Kode Rusak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.246477+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_sistem_penanggalan.md",
+      "title": "Angka Ganjil Di Hari Puding",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.246477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_skuter.md",
+      "title": "Anomali Massa dan Roda Dua",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.251155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_slow_cooking.md",
+      "title": "Angka Aneh di Pagi yang Sangat Lambat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.252160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_sol_sepatu.md",
+      "title": "Gravitasi Pribadi Pak Budi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.253158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_sop_ayam.md",
+      "title": "Neraka Kalori dan Sup Pencerahan Jiwa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.253158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_sop_buntut.md",
+      "title": "Angka Angka dan Aroma Kaldu Sapi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.254636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_spesimen_yang_diawetkan.md",
+      "title": "Neraca Kegelisahan Universal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.254636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_spons_cuci_piring.md",
+      "title": "Skala Kebenaran dan Busa Kehidupan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.255638+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Skala Derajat Keletihan Pribadi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.255638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Skala Prioritas Staples",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.256856+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_stasiun_kereta_api.md",
+      "title": "Fenomena Gravitasi Temporer di Peron Tiga Perempat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.256856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_stempel.md",
+      "title": "Dilema Gravitasi dan Tinta Permanen",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.256856+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_stiker_di_medsos.md",
+      "title": "Skala Kucing di Dunia Maya",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.258161+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_stop_kontak_listrik.md",
+      "title": "Regulasi Berat Badan dan Voltase Dinding",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.258161+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_suara_pengumuman.md",
+      "title": "Proklamasi Pagi di Atas Keramik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.259240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_superfood.md",
+      "title": "Skala Skandal Sang Pencari Sehat",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.259240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_surat_jalan_logistik.md",
+      "title": "Neraca Jiwa dan Dokumen Pengiriman Entah Kemana",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.260725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_sushi_sashimi.md",
+      "title": "Skala Skandal Salmon Sakura",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.261858+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_t-rex.md",
+      "title": "Skala Kekacauan Prasejarah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.261858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_taksi.md",
+      "title": "Berat Badan Anda Mungkin Berbeda Di Luar Kendaraan Ini",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.262888+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_tali_jemuran.md",
+      "title": "Fluktuasi Fatal di Blok Flamboyan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.262888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_tali_rafia.md",
+      "title": "Timbangan Itu Berbisik Omong Kosong",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.264556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tali_tambang.md",
+      "title": "Nasib Dunia Bergantung pada Angka Jarum",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.264556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tali_untuk_loncat_tali.md",
+      "title": "Angka Keramat dan Lompatan Nasib",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.264556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_taman_bermain.md",
+      "title": "Bobot Kehidupan di Ayunan Realita",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.265687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tanda_seru.md",
+      "title": "Angka Fatal di Bawah Kaki",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.266505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tanda_tanya.md",
+      "title": "Skala Absurditas Kosmik Lokal",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.266505+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "timbangan_badan_tanduk_rusa.md",
+      "title": "Fenomena Skala Tanduk Rusa Prakoso",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.266505+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tanggal_merah_di_kalender.md",
+      "title": "Fenomena Massa Sebelum Hari Santai Nasional",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.267922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_taplak_meja.md",
+      "title": "Gravitasi Dan Seni Melipat Serbet",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.268526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_teknik_sampling.md",
+      "title": "Proyeksi Berat Semesta Via Pengambilan Sampel Random",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.268526+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "timbangan_badan_teko_minuman.md",
+      "title": "Angka Skala dan Misteri Seduhan Pagi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.269529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_telenan_(alas_memotong).md",
+      "title": "Angka Angka Aneh di Atas Alas",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.270015+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_telepon_umum_jadul.md",
+      "title": "Nasib Ditentukan di Kotak Logam Berdenging",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.270817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_teleskop.md",
+      "title": "Skala Kosmik Pak Barnaby",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.270817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_telur_(hasil_unggas_piaraan).md",
+      "title": "Neraca Unggas Dan Kegelisahan Pagi Hari",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:31:11.270817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tenaga_surya.md",
+      "title": "Neraca Surya dan Kegelisahan Kilogram",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.271925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tepung_tapioka.md",
+      "title": "Skala Aneh dan Konspirasi Kanji",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.271925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tepung_terigu.md",
+      "title": "Benda Itu Bernama Ketidakpastian Massa Roti",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.273190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_termometer.md",
+      "title": "Bobot Panas Sebuah Kesalahpahaman",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.273190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_termos.md",
+      "title": "Ritual Pagi Pak Pickle yang Sedikit Miring",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_termos.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.274193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_terowongan.md",
+      "title": "Operasi Penggalian Jarum Penunjuk Arah Kiri",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.274193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_terumbu_karang.md",
+      "title": "Skala Koralogi Pribadi Budi",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.275265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tikar_anyaman.md",
+      "title": "Angka Angka dan Serat Serat Kehidupan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.275265+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tiket_konser.md",
+      "title": "Saga Skala dan Simfoni",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.276268+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_tirai_jendela.md",
+      "title": "Skala Ketidakpastian dan Gorden Kuantum",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.276268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_topi_timah.md",
+      "title": "Frekuensi Fatal Pelindung Kepala Alumunium Foil",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.277411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tornado.md",
+      "title": "Pertarungan Gravitasi di Kampung Angin Puyuh",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.278418+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_travel_murah.md",
+      "title": "Skala Keberangkatan Kosmik",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.278418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tupai.md",
+      "title": "Skala Realitas yang Goyah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.279480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_tutup_botol.md",
+      "title": "Gravitasi Moral Barnaby Grumbles",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.279480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_uang_mainan.md",
+      "title": "Angka Angka dan Nota Warna Warni",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.280511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_ubin_lantai.md",
+      "title": "Gravitasi Pribadi dan Ubin yang Goyah",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.280511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_ukuran_spasi.md",
+      "title": "Bobot Kosong Antara Kata",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.282019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_ulat_bulu.md",
+      "title": "Skala Absurditas Berbulu",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.282019+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_video_VHS.md",
+      "title": "Alat Ukur Harapan Hampa",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.283021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_visual_novel.md",
+      "title": "Skala Asmara Samurai Siber",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.283021+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_voucher_belanja.md",
+      "title": "Timbangan Warisan dan Kupon Kehidupan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.283973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_wahana_rumah_hantu.md",
+      "title": "Horor Hektogram di Rumah Gentayangan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.283973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "timbangan_badan_wajan_penggorengan.md",
+      "title": "Manifesto Pengukur Lemak",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.284975+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "timbangan_badan_waterpark.md",
+      "title": "Skala Derita dan Siraman Rohani",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.284975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_writer_s_block.md",
+      "title": "Timbangan Sastra dan Bencana Kata",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.284975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "timbangan_badan_zat_besi.md",
+      "title": "Gravitasi Pribadi yang Meragukan",
+      "path": "gemini/benda/209 Timbangan Badan/timbangan_badan_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:31:11.286373+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 454,
+  "readingTimeMinutes": 2275,
+  "totalFileCount": 454,
+  "totalReadingTimeMinutes": 2275,
+  "lastUpdated": "2025-05-09T03:35:05.173471+00:00"
+}

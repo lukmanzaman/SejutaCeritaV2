@@ -1,0 +1,2777 @@
+{
+  "name": "170 Makanan Beku",
+  "path": "gemini/benda/170 Makanan Beku",
+  "files": [
+    {
+      "name": "makanan_beku_CSS_di_html.md",
+      "title": "Protokol Pendinginan Paling Benar",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.059322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_Highlighter_warna-warni.md",
+      "title": "Manifesto Beku Berstabilo",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.059322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_Mesin_Babbage.md",
+      "title": "Operasi Bongkar Muat Dingin Beroda Gigi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.060331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_abakus_sempoa.md",
+      "title": "Biji Beku Perhitungan Ganjil",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.060331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_abominable_snowman.md",
+      "title": "Es Krim Yeti dan Dilema Pembekuan Abadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.061359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_acara_17_agustusan.md",
+      "title": "Hari Ketika Es Batu Menguasai Podium",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.061359+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_acara_sains_populer_di_tv.md",
+      "title": "Misteri Ayam Dingin Berbisik",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.062369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_acara_tv_jadul.md",
+      "title": "Riwayat Es Batu dan Remote Control Uzur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.062369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_adonan_semen.md",
+      "title": "Revolusi Kuliner Keras Kepala",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.062369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_agenda_kerja.md",
+      "title": "Hari Ketika Makan Siang Membajak Hidupku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.063535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_air_kelapa.md",
+      "title": "HidrasiHidanganDinginHipotesis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.064542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_air_putih.md",
+      "title": "Saga Hidrasi Dingin di Kawasan Rukun Warga Sublimasi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.064542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_alat_dapur.md",
+      "title": "Insiden Pembekuan Prosedural Nomor Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.064542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_alat_olahraga.md",
+      "title": "Latihan Dingin di Pusat Kebugaran Absurd",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.065554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_alat_pembuka_kaleng.md",
+      "title": "Warisan Dingin dan Pembuka Aneh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.065554+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_alat_peraga.md",
+      "title": "Manifesto Sayuran Beku Nan Artifisial",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.066565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_alat_rumah_tangga.md",
+      "title": "Konspirasi Suhu Rendah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.067631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_alat_sekolah.md",
+      "title": "Operasi Krayon Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.067631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_aliran_minimalis.md",
+      "title": "Kehidupan Beku di Era Minimalis Maksimal",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_aliran_minimalis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.068641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_amuba.md",
+      "title": "Nugget Ayam yang Mengerti Perasaanmu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.068641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_anak_magang.md",
+      "title": "Misteri Termal Ayam Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.069651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_angin_sepoi-sepoi.md",
+      "title": "Insiden Pembekuan Es Lilin dan Hembusan Udara Bersalah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.069651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_angka_keberuntungan.md",
+      "title": "Algoritma Ayam Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.070661+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_animatronik.md",
+      "title": "Es Batu Berdansa Dengan Robot Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.070661+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_beku_antrian_panjang.md",
+      "title": "Fenomena Dingin Baris Berbaris",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_antrian_panjang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.071749+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_api_unggun.md",
+      "title": "Panduan Membeku Dekat Bara",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.071749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_apokalips_zombie.md",
+      "title": "Es Batu Terakhir Sebelum Kiamat Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.072760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_asap_tebal.md",
+      "title": "Insiden Krispi Sub-Zero di Koridor Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.072760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_asinan_acar.md",
+      "title": "Riwayat Dingin Sebuah Mentimun Asam",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.073769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_aspirin.md",
+      "title": "Saga Esensial Suhu dan Sakit Kepala",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.073769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_atap_genteng.md",
+      "title": "Anomali Termodinamika Atap Warisan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.074778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_babi_hutan.md",
+      "title": "Freezer Pak Broto dan Fiasco Fauna",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.074778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_baca_pidato.md",
+      "title": "Manifesto Cair dari Blok Es Merah Jambu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.075863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_bahasa_hewan.md",
+      "title": "Manual Operasional Marmut",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.075863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_bahasa_non-verbal.md",
+      "title": "Simfoni Dingin Tanpa Suara",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.076892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_baju_selam.md",
+      "title": "Insiden Lemari Es dan Karet Ketat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.076892+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_baking_soda.md",
+      "title": "Misteri Alkali Di Lorong Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.077902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_balon_udara_mainan.md",
+      "title": "Gravitasi Adalah Opini Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.078913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_bandara.md",
+      "title": "Saga Suhu Sub-Nol di Terminal Tiga Perempat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.078913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_bantal_leher.md",
+      "title": "Konferensi Kenyamanan Krisis Kalori",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.080015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_barang_dari_kayu.md",
+      "title": "Ketika Bebek Kayu Menginvasi Meja Makan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.080015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_barang_sekali_pakai.md",
+      "title": "Misteri Lenjer Beku dan Konspirasi Alat Makan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.081024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_baterai.md",
+      "title": "Energi Dingin Penghangat Perut",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.081024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_batu_karang.md",
+      "title": "Es Batu Karang Ayam Nugget",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.082033+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_batu_permata.md",
+      "title": "Santapan Beku Bercahaya Intan Permata",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.082033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_batu_sungai.md",
+      "title": "Esok Beku Kemarin Cair",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.083156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_belajar_sistem_flashcard.md",
+      "title": "Membekukan Otak Demi Pengetahuan Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.084250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_benih.md",
+      "title": "Kudapan Dingin Konspirasi Kacang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_benih.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.084250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_berburu.md",
+      "title": "Perburuan Besar Dingin Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.084250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_bilangan_tak_berhingga.md",
+      "title": "Gudang Es Abadi Pak Broto",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.085261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_bintang_laut.md",
+      "title": "Algoritma Dingin Sang Asteroidea",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.086273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_bis_kota.md",
+      "title": "Petualangan Dingin di Rute Tujuh Puluh Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.086273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_blender_dapur.md",
+      "title": "Misteri Dingin Mesin Penggiling Universal",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.086273+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_bola_kristal.md",
+      "title": "Prediksi Beku di Lorong Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.087285+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_bor_tanah.md",
+      "title": "Perburuan Kuliner Kutub Selatan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.087285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_botol_susu_bayi.md",
+      "title": "Misteri Ungu Di Penghujung Dot",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.088379+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_branding_produk.md",
+      "title": "Es Lilin Aroma Kesempatan Terlewatkan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.088379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_brownies_coklat.md",
+      "title": "Misteri Pencairan yang Tak Diinginkan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.089388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_buah_apukat.md",
+      "title": "Misteri Dingin Alpukat Terakhir",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.090400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_buket_bunga.md",
+      "title": "Operasi Krisan Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.090400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_buku_mewarnai.md",
+      "title": "Panduan Esensial Pewarnaan Kudapan Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.091432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_buku_pelajaran_bahasa_inggris.md",
+      "title": "Manual Instruksi Beku Berbahasa Rumit",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.091432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_buku_tahunan.md",
+      "title": "Misteri Nugget Beku di Halaman Kenangan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.091432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_buku_teka-teki_silang.md",
+      "title": "Entitas Dingin Dalam Kompartemen Sayur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.092533+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_buku_tulis.md",
+      "title": "Catatan Dingin Pak Pujiono",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.092533+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_bumper_cars.md",
+      "title": "Eskrim Nabrak Stik Ikan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.093544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_bunga_bangkai.md",
+      "title": "Aroma Beku yang Mengguncang Jiwa",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.094555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_bunga_matahari.md",
+      "title": "Operasi Krioflora Ultra Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.094555+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_bungkus_dari_daun_pisang.md",
+      "title": "Revolusi Santapan Dingin Berbungkus Hijau",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.095566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_burung_dodo.md",
+      "title": "Bekunya Burung Legendaris Pulau Tropis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.095566+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_cahaya_bulan.md",
+      "title": "NuggetPurnamaPembawaPrediksi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.096660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_capybara.md",
+      "title": "Rileksasi Beku Rasa Jeruk Nipis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_capybara.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.096660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_cara_baru_pengawetan_makanan.md",
+      "title": "Beku Bukan Sembarang Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.097672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_cat_air.md",
+      "title": "Es Batu Bertinta Pelangi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.097672+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_caviar.md",
+      "title": "Elegi Telur Ikan Arktik Pribadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.098899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_celengan.md",
+      "title": "Nugget Terakhir di Ambang Retak",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.098899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_challenge_yg_viral.md",
+      "title": "Es Batu Menggugat Peradaban",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.099909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_cheat_game.md",
+      "title": "Algoritma Ayam Kecap dan Kode Kehidupan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.099909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_cosplay.md",
+      "title": "Drama Dingin di Pesta Pahlawan Papan Atas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.101012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_cryptozoology.md",
+      "title": "Mahluk Dingin Penyuka Kentang Huruf",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.101012+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_cumi-cumi.md",
+      "title": "Saga Beku Cephalopoda",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.102020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_daerah_kutub.md",
+      "title": "Huru Hara Nugget Di Kutub Selatan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.102020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Entitas Beku Berkode Rahasia",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.103031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_dasar_palung_mariana.md",
+      "title": "Audit Beku di Kedalaman Absurd",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.103031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_daun_kering.md",
+      "title": "Daun Terakhir Nugget Pertama",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.104040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_debu.md",
+      "title": "Saga Dingin Partikel Misterius",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_debu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.104040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_deja_vu.md",
+      "title": "Sebuah Perulangan Rasa Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.105130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_dendeng.md",
+      "title": "Misteri Daging Kering Dalam Es Abadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.105130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_diet_keto.md",
+      "title": "Lemak Beku Mengguncang Dunia",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.106158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_diet_paleo.md",
+      "title": "Es Batu Pun Berkonspirasi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.106158+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_dispenser.md",
+      "title": "Hidrasi Hidrogen Halusinasi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.107167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_dodecahedron.md",
+      "title": "Geometri Beku Di Departemen Pemasaran",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.107167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_dungeon_gelap.md",
+      "title": "Perihal Bakso Beku dan Lorong Berjamur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.108184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_durian.md",
+      "title": "Aroma Dingin yang Berputar Aneh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_durian.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.108184+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_beku_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Drama Beku Pusat Grosir",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.109288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_efek_placebo.md",
+      "title": "Pikiran Sejuk Hati Gembira",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.109288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_ending_alternatif.md",
+      "title": "Riwayat Beku Sang Potongan Ayam",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.110299+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_beku_es_campur.md",
+      "title": "Suhu Dingin yang Meresahkan Jiwa",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_es_campur.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.110299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_flash_disk.md",
+      "title": "Balada Beku Perangkat Biru",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.111309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_font_pairing.md",
+      "title": "Huruf Dingin di Atas Nuget",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.111309+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_food_court.md",
+      "title": "Insiden Kentang Goreng Kuantum",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.112319+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_beku_foto_orang_penting_di_dinding.md",
+      "title": "Misteri Tepung Roti dan Potret Anonim",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.112319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_fotokopi.md",
+      "title": "Mesin Pengganda Rasa Lapar yang Aneh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.113409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_game_bajakan.md",
+      "title": "Nasib Dingin Perangkat Lunak Curian",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_game_bajakan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.114492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_ganggang.md",
+      "title": "Hidangan Dingin Dari Kedalaman Licin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.114492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_gantungan_baju.md",
+      "title": "Kudapan Dingin Melawan Kawat Lengkung",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.115501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_garansi.md",
+      "title": "Sengketa Dingin Nugget Abadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.115501+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_gayung_air.md",
+      "title": "Keajaiban Plastik Berwarna Pudar",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.116511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_genangan.md",
+      "title": "Misteri Cair di Lorong Sembilan Belas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.116511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_gergaji.md",
+      "title": "Sebuah Gergaji Untuk Makan Malam Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.117606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_gorong-gorong_kota.md",
+      "title": "Rahasia Beku Saluran Kota",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.117606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_grafika_komputer.md",
+      "title": "Algoritma Dingin Kacang Polong",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.118615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_gramafon.md",
+      "title": "Ritme Dingin Sebuah Mesin Waktu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.118615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_green_energy.md",
+      "title": "Misteri Es Batu Rasa Rendang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.119626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_gula_pasir.md",
+      "title": "Ritual Kacang Polong dan Birokrasi Karbohidrat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.119626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_gulai_kambing.md",
+      "title": "Anomali Termodinamika Gulai Warisan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.120636+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_gurita.md",
+      "title": "Insiden Kaki Delapan di Zona Nol Derajat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.120636+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_halloween.md",
+      "title": "Misteri Puding Beku Berhantu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.121757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_handuk_mandi.md",
+      "title": "Petualangan Dingin Kain Penyerap",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.121757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_hiasan_dinding.md",
+      "title": "Balada Brokoli Plester dan Nugget Prasejarah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.122768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_hidroponik.md",
+      "title": "Krisis Krioselada Abadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.122768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_higienitas.md",
+      "title": "Protokol Pembekuan Paling Benar Sedunia",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.123778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_hitungan_1+1=2.md",
+      "title": "Perhitungan Dingin di Kompartemen Bawah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.124788+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_hompimpa.md",
+      "title": "Nasib Dingin di Lorong Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.124788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_idle_game.md",
+      "title": "Riwayat Cair Seorang Juara Tak Diinginkan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.124788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_igloo.md",
+      "title": "Tragedi Termodinamika Sebuah Sosis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.125892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_ikan_kepala.md",
+      "title": "Misteri Pembekuan Kepala Ikan Lorong Tiga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.125892+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_ilalang_(alang-alang).md",
+      "title": "Operasi Rahasia Rumput Liar dan Ayam Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.126903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_interpretive_dance.md",
+      "title": "Pergulatan Batin Nuget Ayam Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.126903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Audit Esensial Departemen Pembekuan Logistik",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.127913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_irigasi.md",
+      "title": "Misteri Termodinamika Kebun Sebelah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.127913+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_jadwal_mendadak.md",
+      "title": "Operasi Dingin di Lorong Ketujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.128923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_jahe.md",
+      "title": "Keajaiban Akar Dingin Terpendam",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.130157+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_jajanan_pasar.md",
+      "title": "Perang Dingin di Etalase Beku dan Lapak Bambu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jajanan_pasar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.131165+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_jaket.md",
+      "title": "Insiden Pembekuan Massal Dalam Parka Hijau Lumut",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.132173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_jaket_hujan.md",
+      "title": "Logika Pembekuan Subtropis Tak Terduga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.132173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_jam_pasir.md",
+      "title": "Beku Dalam Butiran Waktu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.133182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_jam_saku.md",
+      "title": "Warisan Beku Sang Paman Eksentrik",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.133182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_jamu_tradisional.md",
+      "title": "Khasiat Dingin Ramuan Purba",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.134271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_jamur.md",
+      "title": "Konspirasi Jamur di Zona Nol Derajat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.134271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_jaring_laba-laba.md",
+      "title": "Misteri Kulkas Zaman Es Pribadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.134271+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_jaring_nelayan.md",
+      "title": "Lautan Es Batu Dadakan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.135282+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_jaringan_server.md",
+      "title": "Algoritma Ayam Beku di Ruang Kontrol",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.135282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_jebakan_perangkap.md",
+      "title": "Drama Unggas Dingin Di Lorong Tiga Belas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.136314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_jembatan_gantung.md",
+      "title": "Dinosaurus Beku Penyelamat Infrastruktur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.136314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_jepit_rambut.md",
+      "title": "Misteri Klip Penjepit Es Batu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.137328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_jepitan_baju.md",
+      "title": "Misteri Nugget Dingin dan Penjepit Warna Warni",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.137328+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_jimat_keberuntungan.md",
+      "title": "Beku Beku Untung Untung",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.138423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kaca_pembesar.md",
+      "title": "Operasi Pembesaran Dunia Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.138423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_kafein.md",
+      "title": "Beku Bukan Berarti Berhenti Berpikir",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.139435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kain_lap.md",
+      "title": "Misteri Krispi Terakhir Di Sudut Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.140445+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_kaktus.md",
+      "title": "Operasi Penyelamatan Duri Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.140445+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kalender_meja.md",
+      "title": "Dilema Dingin Pencatat Angka",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.141454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kalkun.md",
+      "title": "Drama Daging Dingin dan Konspirasi Unggas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.141454+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kamera_film.md",
+      "title": "Nugget Ayam Mengungkap Arsip Semesta",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.142548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kamera_pinhole.md",
+      "title": "Kasus Pai Apel Dingin Dan Lubang Pengintai",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.142548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kaos_sablon.md",
+      "title": "Esensi Dingin Desain Panas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.143558+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_beku_kapak_batu.md",
+      "title": "Peradaban Es Batu Dan Artefak Tumpul",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.143558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kapsul_obat.md",
+      "title": "Santap Siang dalam Sekejap Mata",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.144567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kapur.md",
+      "title": "Riwayat Beku Sebatang Kapur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.144567+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kapur_barus_(camphor).md",
+      "title": "Persekongkolan Dingin Beraroma Aneh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.145639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_karaoke.md",
+      "title": "Suara Emas Dari Lemari Es",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.145639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_karat_logam.md",
+      "title": "Ketika Besi Menangis Oranye dan Brokoli Menjadi Pahlawan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.146732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_karet_gelang.md",
+      "title": "Fenomena Elastisitas Dingin yang Meresahkan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.146732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kari_ayam.md",
+      "title": "Riwayat Beku Sang Unggas Khatulistiwa",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.147742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_karnaval.md",
+      "title": "Riwayat Dingin Wahana Goyang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.148752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kartu_kredit.md",
+      "title": "Pembekuan Aset Yang Tak Terduga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.148752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_kartu_remi.md",
+      "title": "Misteri Pai Dingin dan Raja Hati yang Berkeringat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.149760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_karung_goni.md",
+      "title": "Balada Goni Dingin dan Sosis yang Meragukan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.149760+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kastil_kuno.md",
+      "title": "Balada Termos Beku Bangsawan Gila",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.150849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kata-kata_motivasi.md",
+      "title": "Santapan Dingin Menuju Sukses Panas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.150849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_kayu_bakar.md",
+      "title": "Misteri Rendang Berasap Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.151879+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kebun_buah.md",
+      "title": "Inovasi Dingin di Tengah Rimbunnya Buah Tropis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.151879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kecap_manis.md",
+      "title": "Insiden Dingin Manis di Gang Sempit",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.152891+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kecepatan_download.md",
+      "title": "Esok Beku Kemarin Cepat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.152891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kedelai.md",
+      "title": "Anomali Beku Kedelai Omega Tiga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.153902+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kembang_api.md",
+      "title": "Ledakan Rasa Dingin Yang Meriah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.153902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_kemenyan.md",
+      "title": "Aroma Dingin Berasap Kemenyan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.155018+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kenaikan_gaji.md",
+      "title": "Drama Dingin Departemen Disorientasi Dana",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.155018+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kenaikan_pangkat.md",
+      "title": "Ambisi Dingin Dalam Kemasan Plastik",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.156029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kepadatan_penduduk.md",
+      "title": "Balada Nutrisi Beku di Kota Sesak Napas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.156029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kepunahan_dinosaurus.md",
+      "title": "Perjamuan Es Abadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.157038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_keramik_antik.md",
+      "title": "Vas Dingin Hati Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.157038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_keran_air.md",
+      "title": "Saga Pendinginan yang Mengganggu Pencernaan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.158048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_kerja_part_time.md",
+      "title": "Balada Termodinamika Upah Minimum",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.158048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kertas_kado.md",
+      "title": "Kisah Dingin Pembungkus Bingkisan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.159140+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kertas_karbon.md",
+      "title": "Catatan Karbon Di Dasar Freezer",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.159140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_keyboard_komputer.md",
+      "title": "Manual Operasional Pembekuan Jari Jemari",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.160150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kloning_makhluk.md",
+      "title": "Santapan Beku Pemberontak Dapur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.160150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_klub_debat.md",
+      "title": "Argumen Beku Menuju Pencerahan Nutrisi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.161218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kolam_hias.md",
+      "title": "Balada Nugget dan Bangau Linglung",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.161218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kolam_renang.md",
+      "title": "Fenomena Pembekuan Aneh Di Tirta Cerah Ceria",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.162229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kolong_tempat_tidur.md",
+      "title": "Kealpaan Dingin di Bawah Dipan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.162229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_komik_jepang_(manga).md",
+      "title": "Hidangan Dingin Bab Terakhir",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.163331+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_beku_kompor.md",
+      "title": "Operasi Pencairan Batu Bata Nutrisi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.164342+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_koper.md",
+      "title": "Perjalanan Dingin Pak Bambang Menuju Entah Berantah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_koper.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.164342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kota_obat.md",
+      "title": "Perihal Nutrisi Krio dan Pil Koplo Kota",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.165350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kota_pintar_(smart_city).md",
+      "title": "Misteri Batang Ikan Beku Kotapintar",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.165350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kotak_kardus.md",
+      "title": "Hidangan Beku Penyelamat Peradaban Kardus",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.166377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_kotak_pensil.md",
+      "title": "Misteri Nugget Ayam dan Geometri Alat Tulis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.166377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kristal_salju.md",
+      "title": "Operasi Pembekuan Kacang Polong Terhebat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.167465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kuburan_kapal.md",
+      "title": "Ekspedisi Es Batu Karatan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.167465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kubus_rubik.md",
+      "title": "Teka Teki Dingin Berwarna Warni",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.168475+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kuda_nil.md",
+      "title": "Problem Keju Beku dan Hewan Berbobot Ton",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.168475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kue_mochi.md",
+      "title": "Es Krim Kenyal Merubah Segalanya",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.169485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kunci_inggris.md",
+      "title": "Perkakas Dingin di Waktu Genting",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.169485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kupon_diskon.md",
+      "title": "Perburuan Nugget Legendaris Berhadiah Potongan Harga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.170496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_kupu-kupu.md",
+      "title": "Agenda Rahasia Sayap Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.170496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_kursi_goyang.md",
+      "title": "Goyangan Pai Beku Menjelang Malam",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.171598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_label_harga.md",
+      "title": "Riwayat Ganjil Stiker Penentu Nasib Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.171598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_labirin.md",
+      "title": "Eskapade Dingin di Lorong Tujuhbelas Setengah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.172608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_lada_hitam.md",
+      "title": "Operasi Merica Hitam Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.172608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_lagu_anak-anak.md",
+      "title": "Opera Dingin di Lorong Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.173616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_lagu_jadul.md",
+      "title": "Beku Bukan Berarti Bisu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.173616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_lampion.md",
+      "title": "Kepunahan Nugget Ayam Terakhir di Lorong Tiga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.174625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_lampu_petromax.md",
+      "title": "Insiden Cair di Malam Petromax",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.174625+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_lampu_sorot.md",
+      "title": "Kompetisi Cair Terpanas Tahun Ini",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.175719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_lampu_tidur.md",
+      "title": "Malam Ketika Dinosaurus Membeku dalam Kegelapan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.176795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_latihan_kebugaran.md",
+      "title": "Saga Es Batu dan Otot Instan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.176795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_layang-layang.md",
+      "title": "Kontes Angin Dingin Sedingin Hati Mantan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.177804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_layout_dark_mode.md",
+      "title": "Santapan Dingin Kala Layar Padam",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.177804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_lemak_nabati.md",
+      "title": "Beku Permanen Santapan Masa Depan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.178814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_lemari_laci.md",
+      "title": "Lemari Pendingin Opsi Terbatas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.178814+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_lilin_ulang_tahun.md",
+      "title": "Kronik Kulkas dan Konspirasi Lilin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.179913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_loket.md",
+      "title": "Petualangan Dingin di Antrean Nomor Tiga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_loket.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.179913+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_lumpur.md",
+      "title": "Rejeki Nomplok yang Sebenarnya Cukup Menjijikkan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.180924+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_mahluk_mitologi.md",
+      "title": "Kudapan Kuno Korporat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.180924+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_main_hujan.md",
+      "title": "Hujan Nugget Hari Rabu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.181955+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_majalah_fesyen.md",
+      "title": "Elegan Beku di Piring Saji",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.182966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_makanan_impor.md",
+      "title": "Perkara Krusial Kentang Goreng Krio",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.182966+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_makanan_mentah.md",
+      "title": "Es Batu Bukan Argumen yang Solid",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.184056+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_manisan.md",
+      "title": "Kronika Kudapan Krisis Krio",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.184056+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_map_folder.md",
+      "title": "Prosedur Pengiriman Dingin Departemen Arsip",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.185067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_masker_wajah.md",
+      "title": "Misteri Dingin Di Wajah Pagi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.185067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_medali.md",
+      "title": "Elegi Untuk Seekor Ikan Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_medali.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.186077+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_medusa.md",
+      "title": "Tatapan Dingin di Lorong Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.186077+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_meja_bundar_ksatria.md",
+      "title": "Pergumulan Beku Para Bangsawan Berzirah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.187087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_meme_lucu.md",
+      "title": "Nestapa Nugget Nirvana",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.187087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_menanam_padi.md",
+      "title": "Sawah Es Abadi Pak Bejo",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.188198+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_mengukus_(steaming).md",
+      "title": "Pangsit Pemberontak Rasa Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.188198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_mercusuar.md",
+      "title": "Beku Beku Puncak Menara",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.188198+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_meriam.md",
+      "title": "Proyektil Dingin Penuh Kejutan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.189210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_mesin_diesel.md",
+      "title": "Mesin Boros Bahan Bakar Nabati Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.190220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_mesin_jet.md",
+      "title": "Revolusi Panas Dingin Dapur Pak Sabeni",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.190220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_mesin_uap.md",
+      "title": "Kronologi Beku Mesin Uap Kampung Tengah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.191229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_metode_modern_pesugihan_instan.md",
+      "title": "Rezeki Beku Siap Saji",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.192326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_mikrotransaksi.md",
+      "title": "Perang Dingin Di Peti Pembeku Pribadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.192326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_minuman_kaleng.md",
+      "title": "Misteri Nugget Ayam Berbentuk Kuda Laut",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.193335+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_minyak_goreng.md",
+      "title": "Kudeta Dapur Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.194343+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_mixer_kue.md",
+      "title": "Revolusi Adonan Dingin Tak Terduga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.195350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_monopoli.md",
+      "title": "Pastel Dingin Nasib Kota",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.195350+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_monumen.md",
+      "title": "Tugu Kentang Mengguncang Akal Sehat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_monumen.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.196465+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_museum.md",
+      "title": "Es Batu Bergambar Sejarah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_museum.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.196465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_nail_art.md",
+      "title": "Estetika Jari Dingin Ibu Jari Kaki",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.197477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_nama_produk.md",
+      "title": "Revolusi Beku dari Lorong Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.197477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_neanderthal.md",
+      "title": "Hidangan Zaman Es yang Agak Terlalu Matang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.198487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_night_market.md",
+      "title": "Festival Frostbite Di Bulan Agustus",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.198487+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_nitrogen_cair.md",
+      "title": "Insiden Termodinamika di Lorong Tiga Belas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.199497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_nonton_maraton_(binge_watching).md",
+      "title": "Krisis Es Batu dan Episode Terakhir yang Tak Pernah Selesai",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.199497+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_oli_mesin.md",
+      "title": "Viskositas Unggas Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.200594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_oven_(utk_makanan).md",
+      "title": "Panggang Sampai Kebingungan Melanda",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.200594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_pabrik.md",
+      "title": "Ketika Ayam Lupa Cara Mencair",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.201608+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_panci_presto.md",
+      "title": "Perjamuan Es Abadi dan Kegaduhan Uap Bertekanan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.201608+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_pandangan_alternatif.md",
+      "title": "Esensi Beku Alam Semesta Kecil",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.202619+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_panel_kontrol.md",
+      "title": "Warisan Beku Pengatur Simpang Jalan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.202619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_papan_tulis.md",
+      "title": "Misteri Makan Siang Beku Korporat",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.203628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_paradoks.md",
+      "title": "Misteri Kacang Polong Yang Membingungkan Termodinamika",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.203628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pasar_malam.md",
+      "title": "Perihal Sosis Beku dan Anomali Pasar Senja",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.204722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_pasar_ternak.md",
+      "title": "Sapi pun Ogah Makan Es Krim Unggas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.204722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pasir_hisap.md",
+      "title": "Misteri Nugget Penyedot Perabot",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.205733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Lorong Dingin Kelas Berbayar",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pay_to_win_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.205733+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_payung.md",
+      "title": "Bencana Kacang Polong dan Pertahanan Ribbington",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_payung.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.206742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pejabat_penting.md",
+      "title": "Protokol Esensial Departemen Pembekuan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.206742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pelapisan_krom.md",
+      "title": "Kilau Dingin Hidangan Siap Saji",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.207929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pelet_makanan_ternak.md",
+      "title": "Ayam Beku Berbisik Rahasia Pelet",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.207929+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_pemotong_kuku.md",
+      "title": "Epifani Beku dan Presisi Alat Manikur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.209027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_penanda_buku.md",
+      "title": "Penanda Halaman Dingin Beku Dari Masa Lalu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.209027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_penghapus_papan_tulis.md",
+      "title": "Protokol Pembekuan Pikiran",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.210038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_penimbunan_(hoarding_disorder).md",
+      "title": "Gunung Es Pribadi Pak Suryo",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.211068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_penumbuh_rambut.md",
+      "title": "Balada Bulu Akibat Sajian Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.211068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_penyeberangan_jalan.md",
+      "title": "Zebra Cross Membeku di Aspal Tropis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.211068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pepaya.md",
+      "title": "Operasi Pembekuan Tropis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.212078+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_perhiasan_imitasi.md",
+      "title": "Kristal Es Batu dan Kilau Palsu Kebahagiaan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.212078+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_permainan_bekel.md",
+      "title": "Audit Beku di Lorong Kentang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.213170+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_beku_permainan_roguelike.md",
+      "title": "Petualangan Es Batu dan Piksel Mematikan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.213170+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_permainan_tebak_kata.md",
+      "title": "Konspirasi Dingin di Balik Kata Terakhir",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.214180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_perpustakaan.md",
+      "title": "Misteri Manuskrip Dingin dan Kacang Polong Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.214180+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_pintu_keluar.md",
+      "title": "Misteri Beku Di Ambang Batas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.215190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pipa_pvc.md",
+      "title": "Simfoni Beku Pipa Paralon",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.216199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_piramid.md",
+      "title": "Monumen Beku Menuju Takdir Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.216199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_plat_nomer_kendaraan.md",
+      "title": "Proyeksi Preferensi Permafrost Pribadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.217298+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_plot_twist.md",
+      "title": "Misteri Dingin di Lorong Tiga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.217298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_pohon_sakura.md",
+      "title": "Fenomena Pembekuan Kelopak Musim Semi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.217298+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_pojok_terpencil_kota.md",
+      "title": "Balada Es Lilin Zaman Kapur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.218309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_popcorn.md",
+      "title": "Perang Dingin di Rak Paling Bawah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.219318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_powerbank.md",
+      "title": "Energi Esensial Era Termodinamika Terbatas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.219318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_prasasti.md",
+      "title": "Rahasia Nugget Zaman Batu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.220328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_printer_dot_matrix.md",
+      "title": "Mesin Cetak Perut Lapar",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.220328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_proposal_bisnis.md",
+      "title": "Proyek Es Batu Berdaging",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.221418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_prosotan.md",
+      "title": "Gesekan Dingin Menuju Entah Kemana",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.221418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_proyektor_presentasi.md",
+      "title": "Proyeksi Perasaan Dingin Sekali",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.222427+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_pulau_terpencil.md",
+      "title": "サンゴ礁に座礁したラザニア狂想曲",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.222427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_pusat_oleh-oleh_khas.md",
+      "title": "Warisan Dingin Kota Kecil",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.223594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_raja_midas.md",
+      "title": "Sentuhan Dingin Sang Mantan Monarki",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.223594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_rak_buku.md",
+      "title": "Rak Pembeku Jiwa Raga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.224602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_ramalan_bintang.md",
+      "title": "Takdir Sebeku Es Batu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.225694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_rautan_pensil.md",
+      "title": "Operasi Brokoli Lembek dan Serutan Eksotis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.225694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Kudapan Kriptozoologi Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.226718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_rice_cooker.md",
+      "title": "Misteri Perangkat Penanak Nasi Pembeku Semesta",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.226718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_roda_keberuntungan.md",
+      "title": "Perputaran Nasib Dingin Pak Subroto",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.227791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_roller_coaster.md",
+      "title": "Petualangan Termal di Lintasan Gila",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.227791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_rolling_pin_kayu.md",
+      "title": "Benda Tumpul Versus Hidangan Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.228798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_ruang_guru.md",
+      "title": "Kudapan Dingin di Ruang Rapat Para Pendidik",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.228798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_ruang_istirahat.md",
+      "title": "Lemari Es Pembunuh Nafsu Makan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.229890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_rumah_kaca.md",
+      "title": "Esok Hari Beku Kemarin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.229890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_rumput.md",
+      "title": "Petak Umpet Sayuran Beku Di Pekarangan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.230897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_saham.md",
+      "title": "Dinginnya Investasi Perut",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_saham.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.230897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_saluran_got.md",
+      "title": "Es Batu Yang Terlalu Berambisi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.231905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_santan_kelapa.md",
+      "title": "Misteri Cairan Putih Pembeku Pikiran",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.231905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_saos_tomat.md",
+      "title": "Tragedi Beku di Lorong Ketiga Kiri",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.233008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_saripati.md",
+      "title": "Misteri Dingin Kacang Polong Rasa Pinus",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.234103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_scrabble.md",
+      "title": "Alfabet Dingin di Piring Sayuran Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.234103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_script_otomatis.md",
+      "title": "Dinginnya Perasaan Sebongkah Nugget",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.235111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_sebatang_bambu.md",
+      "title": "Santapan Dingin Kebijaksanaan Bambu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.235111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_sekolah_hewan_peliharaan.md",
+      "title": "Institut Fauna Inferior dan Misteri Nugget Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.236118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_seledri.md",
+      "title": "Anomali Termal di Lorong Lima",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.236118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_semprotan_serangga.md",
+      "title": "Misteri Nugget Berdengung Lembut",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.237123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_serbet_meja.md",
+      "title": "Operasi Serbet Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.237123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_serbuk_gergaji.md",
+      "title": "Misteri Nugget Kayu Pinus",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.238163+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_seruling.md",
+      "title": "Melodi Beku Dari Lorong Tiga Belas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.239233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_servis_online_berbayar.md",
+      "title": "Enigma Dingin dari Dasar Peti Es",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.239233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_shower_gel.md",
+      "title": "Aroma Krispi Beraroma Bunga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.240240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Petualangan Beku Mencari Makna Hidup",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.241266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_sinar_matahari.md",
+      "title": "Operasi Pencairan Subversif",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.241266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_singgasana.md",
+      "title": "Problematika Termal Tahta Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.242348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_sistem_gacha.md",
+      "title": "Algoritma Beku Pak Usman",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.242348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_sistem_operasi_komputer.md",
+      "title": "Algoritma Ayam Beku yang Agak Rewel",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sistem_operasi_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.243376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_sistem_penanggalan.md",
+      "title": "Kalender Kedaluwarsa Kota Ambiguitas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.244384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_skuter.md",
+      "title": "Logika Dingin Roda Dua",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.244384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_slow_cooking.md",
+      "title": "Saga Sendu Panci Elektrik",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.245392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_sol_sepatu.md",
+      "title": "Alas Kaki Beku Cita Rasa Revolusi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.245392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_sop_buntut.md",
+      "title": "Manual Sop Buntut Untuk Pemula Antusias",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.246478+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_spesimen_yang_diawetkan.md",
+      "title": "Misteri Lasagna Pra-Sejarah di Lorong Sembilan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.246478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_spons_cuci_piring.md",
+      "title": "Tragedi Spons Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.247486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Energi Dingin di Lorong Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.247486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Perang Dingin di Lorong Tiga Belas",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.248496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_stiker_di_medsos.md",
+      "title": "Misteri Kentang Bergambar di Piring Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.248496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_stop_kontak_listrik.md",
+      "title": "Perjuangan Termal Sebungkus Unggas Dingin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.249503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_suara_pengumuman.md",
+      "title": "Beku Itu Relatif Rupanya",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.249503+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_sumur_tua.md",
+      "title": "Misteri Nugget Dingin Abadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.250598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_superfood.md",
+      "title": "Es Batu Pencerahan Instan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.250598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_surat_jalan_logistik.md",
+      "title": "Periode Krusial Nugget Dinosaurus",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.251606+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_sushi_sashimi.md",
+      "title": "Revolusi Nigiri Beku dari Lorong Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.252613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_t-rex.md",
+      "title": "Santapan Beku Era Mesozoikum",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.252613+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_taksi.md",
+      "title": "Ekspedisi Es Batu di Kursi Belakang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.253621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_tali_jemuran.md",
+      "title": "Operasi Kristal Es di Halaman Belakang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.253621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tali_rafia.md",
+      "title": "Insiden Pencairan Tak Terduga di Lorong Tiga",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.254719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tali_untuk_loncat_tali.md",
+      "title": "Lompatan Dingin Menuju Pai Apel Abadi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.254719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_taman_bermain.md",
+      "title": "Insiden Beku di Perosotan Ambisius",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.255722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_taman_safari.md",
+      "title": "Petualangan Dingin di Rimba Raya Es",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.255722+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_tanda_seru.md",
+      "title": "Es Batu Berperasaan dan Kegelisahan Alfabetis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.256738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tanda_tanya.md",
+      "title": "Teka Teki Es Batu Bertanya",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.256738+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_tanduk_rusa.md",
+      "title": "Prosedur Standar Operasional Tanduk",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.257742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tanggal_merah_di_kalender.md",
+      "title": "Hari Beku Nasional yang Terlewatkan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.257742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_taplak_meja.md",
+      "title": "Insiden Polkadot Dingin Membeku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.258749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_teknik_sampling.md",
+      "title": "Misteri Mikroskopis Kacang Polong Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.258749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_teko_minuman.md",
+      "title": "Misteri Bongkahan Es dan Wadah Air Berfilosofi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.259751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_telenan_(alas_memotong).md",
+      "title": "Misteri Nugget Ayam Yang Gelisah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.260754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_telepon_umum_jadul.md",
+      "title": "Sambungan Salah Rasa Nugget",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.260754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_teleskop.md",
+      "title": "Sabda Dingin Dari Lensa Usang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.261756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_telur_(hasil_unggas_piaraan).md",
+      "title": "Misteri Kuning Telur Beku Bulat Sempurna",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:30:54.261756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tenaga_surya.md",
+      "title": "Tragedi Termodinamika Es Krim Vanila",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.262761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tepung_tapioka.md",
+      "title": "Misteri Nugget Ayam yang Mencair",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.262761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tepung_terigu.md",
+      "title": "Manual Bertahan Hidup dari Nugget Licin",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.263767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_termometer.md",
+      "title": "Suhu Jiwa Sebongkah Brokoli",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.263767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_termos.md",
+      "title": "Operasi Pembekuan Termal Purba",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_termos.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.264770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_terowongan.md",
+      "title": "Perjalanan Beku Menuju Entah Kemana",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.264770+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_terumbu_karang.md",
+      "title": "Terumbu Dingin Perut Buncit",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.265773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tiket_konser.md",
+      "title": "Perburuan Dingin Menuju Nada Sumbang",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.265773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_timbangan_badan.md",
+      "title": "Skala Angka Yang Mulai Meragukan Segalanya",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.266775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_tirai_jendela.md",
+      "title": "Misteri Pola Brokoli Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.267778+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_topi_fedora.md",
+      "title": "Konspirasi Kentang Beku dan Krisis Kepala Plontos",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.267778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_topi_timah.md",
+      "title": "Nugget Dinosaurus dan Frekuensi Garasi",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.268781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_tutup_botol.md",
+      "title": "Konspirasi Tutup Botol Beku",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_tutup_botol.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.269799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_uang_mainan.md",
+      "title": "Perkara Pendingin Raksasa dan Rupiah Plastik",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.269799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_ubin_lantai.md",
+      "title": "Teori Konspirasi Dingin Lantai Tujuh",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.270802+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "makanan_beku_ulat_bulu.md",
+      "title": "Makhluk Dingin Nan Berbulu Dalam Kemasan Ekonomis",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.270802+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_video_VHS.md",
+      "title": "Santapan Dingin Dari Masa Lalu Analog",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.271815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_visual_novel.md",
+      "title": "Nasib Beku Dalam Pilihan Ganda",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.271815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_voucher_belanja.md",
+      "title": "Kupon Pembekuan Waktu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.272818+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_wahana_rumah_hantu.md",
+      "title": "Teror Nugget Di Tengah Malam Buatan",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.272818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku_wajan_penggorengan.md",
+      "title": "Operasi Termodinamika Unggas Prasejarah",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.273821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_waterpark.md",
+      "title": "Perang Dingin di Wahana Seluncur",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.273821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku_writer_s_block.md",
+      "title": "Misteri Dingin Otak Buntu",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.274824+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku_zat_besi.md",
+      "title": "Magnetisme Beku Mengubah Segalanya",
+      "path": "gemini/benda/170 Makanan Beku/makanan_beku_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:30:54.274824+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 395,
+  "readingTimeMinutes": 2004,
+  "totalFileCount": 395,
+  "totalReadingTimeMinutes": 2004,
+  "lastUpdated": "2025-05-09T03:34:20.413275+00:00"
+}

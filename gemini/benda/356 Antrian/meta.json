@@ -1,0 +1,3442 @@
+{
+  "name": "356 Antrian",
+  "path": "gemini/benda/356 Antrian",
+  "files": [
+    {
+      "name": "antrian_panjang_CSS_di_html.md",
+      "title": "Properti Absolut Kesabaran Publik",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_CSS_di_html.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.948556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_DLC_(Downloadable_Content).md",
+      "title": "Sertifikat Kesabaran Edisi Terbatas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_DLC_(Downloadable_Content).md",
+      "lastModifiedDate": "2025-05-09T02:32:17.948556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_GPU_terbaru.md",
+      "title": "Komputasi Kosmik di Antrean Kelurahan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_GPU_terbaru.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.949605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_Highlighter_warna-warni.md",
+      "title": "Saga Tujuh Warna Menunggu Giliran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_Highlighter_warna-warni.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.949605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_Mesin_Babbage.md",
+      "title": "Antrean Maha Ribet Menuju Mesin Hitung Beruap",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_Mesin_Babbage.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.950828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_TV_hitam_putih.md",
+      "title": "Prosedur Tunggu Skala Abu Abu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_TV_hitam_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.950828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_abakus_sempoa.md",
+      "title": "Barisan Manik Manik Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_abakus_sempoa.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.951828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_abominable_snowman.md",
+      "title": "Menunggu Sesuatu yang Berbulu dan Mungkin Dingin",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_abominable_snowman.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.951828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_acara_17_agustusan.md",
+      "title": "Bendera Merah Putih dan Kesabaran Berlipat Ganda",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_acara_17_agustusan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.951828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_acara_sains_populer_di_tv.md",
+      "title": "Fenomena Garis Lurus Tak Terjelaskan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.953227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_acara_tv_jadul.md",
+      "title": "Deretan Manusia Demi Gema Masa Lalu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_acara_tv_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.953227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_adonan_semen.md",
+      "title": "Kembalian Receh dan Adonan Takdir di Kota Angin Ribut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_adonan_semen.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.954310+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_agenda_kerja.md",
+      "title": "Urgensi Menyelaraskan Jadwal Dengan Semesta",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_agenda_kerja.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.954310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_air_kelapa.md",
+      "title": "Panjangnya Jalan Menuju Dehidrasi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_air_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.955313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_air_putih.md",
+      "title": "Hidrasi Massal Menuju Entah Kemana",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_air_putih.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.955313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_alat_dapur.md",
+      "title": "Pergulatan Batin Sebuah Saringan Teh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.956461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_alat_kantor.md",
+      "title": "Saga Penjepit Kertas dan Garis Tunggu Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_kantor.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.956461+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_alat_medis.md",
+      "title": "Saga Menunggu Tensimeter Bernyanyi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_medis.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.957463+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_alat_olahraga.md",
+      "title": "Senam Pagi Bersama Kiamat Kecil",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_olahraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.957463+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_alat_pel.md",
+      "title": "Saga Menunggu Giliran Pel Penghapus Harapan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_pel.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.958244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_alat_pembuka_botol.md",
+      "title": "Operasi Pembuka Sumbat Nasional",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_pembuka_botol.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.958244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_alat_pembuka_kaleng.md",
+      "title": "Deretan Panjang Menuju Kaleng Terbuka",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_pembuka_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.959317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_alat_peraga.md",
+      "title": "Manuver Mengular Menuju Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_peraga.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.959317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_alat_rumah_tangga.md",
+      "title": "Barisan Panjang Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_rumah_tangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.959317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_alat_sekolah.md",
+      "title": "Lengkungan Kertas Tak Bertepi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_alat_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.960809+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "antrian_panjang_amuba.md",
+      "title": "Organisme Uniseluler Penyebab Tunggu Massal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_amuba.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.960809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_anak_magang.md",
+      "title": "Ode Untuk Mesin Penombol yang Lelah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_anak_magang.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.961812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_angin_sepoi-sepoi.md",
+      "title": "Deretan Panjang Menuju Entah Berangin",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_angin_sepoi-sepoi.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.962305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_angka_keberuntungan.md",
+      "title": "Barisan Menuju Ketiadaan Atau Setidaknya Makan Siang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_angka_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.962791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_angka_sial.md",
+      "title": "Menunggu Giliran Menuju Ketidakpastian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_angka_sial.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.962791+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_animatronik.md",
+      "title": "Menanti Robot Goyang Pinggul",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_animatronik.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.963793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_api_unggun.md",
+      "title": "Simfoni Bara dan Barisan Tanpa Ujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_api_unggun.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.963793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_apokalips_zombie.md",
+      "title": "Hari Normal di Ujung Dunia",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_apokalips_zombie.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.964890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_aromaterapi.md",
+      "title": "Menunggu Giliran Beraroma Ketenangan Palsu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_aromaterapi.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.964890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_asap_tebal.md",
+      "title": "Fenomena Filamen Kesabaran di Depan Gerbang Pengakuan Bau",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_asap_tebal.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.965873+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_asinan_acar.md",
+      "title": "Epopea Sepotong Bengkuang di Antrean Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_asinan_acar.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.965873+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_aspirin.md",
+      "title": "Orkes Pilu di Belantara Antrean",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_aspirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.966973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_atap_genteng.md",
+      "title": "Hari Terakhir Menunggu Atap",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_atap_genteng.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.966973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_babi_hutan.md",
+      "title": "Formulir Empat Kaki dan Kesabaran Tipis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_babi_hutan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.967976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_baca_pidato.md",
+      "title": "Fenomena Barisan Tak Berujung di Depan Kantor Urusan Cetek",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_baca_pidato.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.967976+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_bahasa_buatan.md",
+      "title": "Logika Glibberish Mempercepat Segalanya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bahasa_buatan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.967976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bahasa_hewan.md",
+      "title": "Fenomena Vokal Fauna di Loket Tujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bahasa_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.969406+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_bahasa_non-verbal.md",
+      "title": "Manual Bertahan Hidup di Antrean Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bahasa_non-verbal.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.969406+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_baju_selam.md",
+      "title": "Gelembung Udara di Tengah Lautan Beton",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_baju_selam.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.970747+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_baking_soda.md",
+      "title": "Barisan Menuju Keseimbangan Perut Kota",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_baking_soda.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.970747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_balai_kota.md",
+      "title": "Sebuah Ekspedisi Menuju Stempel Berikutnya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_balai_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.971750+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_balapan_karung.md",
+      "title": "Antrean Vertikal Menuju Kelincahan Horizontal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_balapan_karung.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.972812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_balon_udara_mainan.md",
+      "title": "Hari Raya Pelepasan Angan-angan Miniatur",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_balon_udara_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.972812+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_bambu.md",
+      "title": "Manifesto Bambu di Barisan Keempat Puluh Tujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.973884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bandara.md",
+      "title": "Simfoni Ketidakpastian di Lorong Keberangkatan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bandara.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.973884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bangku_sekolah.md",
+      "title": "Prosesi Kayu Menuju Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bangku_sekolah.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.974892+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_bantal_leher.md",
+      "title": "Fenomena Serpentinasi Kesabaran Komunal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bantal_leher.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.975366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_barang_KW_imitasi.md",
+      "title": "Fenomena Antrean Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_barang_KW_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.975366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_barang_dari_kayu.md",
+      "title": "Balok Legendaris Antrean Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_barang_dari_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.976368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_barang_sekali_pakai.md",
+      "title": "Prosesi Agung Penghilang Kesemrawutan Sementara",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_barang_sekali_pakai.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.976368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_baterai.md",
+      "title": "Saga Kesabaran Berdaya Rendah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_baterai.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.976368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_batu_karang.md",
+      "title": "Formulir Laut Yang Hilang Arah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_batu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.977655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_batu_permata.md",
+      "title": "Mengantre Demi Kerikil Gula",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_batu_permata.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.977655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_batu_sungai.md",
+      "title": "Kepadatan Granit di Pagi Hari",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_batu_sungai.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.978893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bayam.md",
+      "title": "Antrian Menuju Pencerahan Sayuran Daun",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.979330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_belajar_sistem_flashcard.md",
+      "title": "Kronik Kognitif Kilometer Antrian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_belajar_sistem_flashcard.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.979330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bengkel_servis_perbaikan.md",
+      "title": "Saga Mur yang Hilang Entah Kemana",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bengkel_servis_perbaikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.980332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_benih.md",
+      "title": "Garis Tunggu Menuju Pertumbuhan Tak Terduga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_benih.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.980332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_berburu.md",
+      "title": "Perburuan Paling Statis Sedunia",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_berburu.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.980332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_berlian.md",
+      "title": "Elegi Antrian di Persimpangan Lembap Itu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_berlian.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.981612+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_beton.md",
+      "title": "Penantian Tekstur Keras Kepala",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_beton.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.981612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bilangan_tak_berhingga.md",
+      "title": "Perihal Menunggu Giliran Yang Tak Kunjung Tiba",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bilangan_tak_berhingga.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.982614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bintang_laut.md",
+      "title": "Menunggu Giliran Menyentuh Takdir Berlendir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bintang_laut.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.982614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bis_kota.md",
+      "title": "Legenda Antrean Sejengkal Menuju Cakrawala",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bis_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.983628+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_blender_dapur.md",
+      "title": "Pengejaran Halus Penggiling Buah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_blender_dapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.983628+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bola_kristal.md",
+      "title": "Menanti Giliran Menatap Keburaman",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bola_kristal.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.984630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_bonsai.md",
+      "title": "Rimbun Sabar Pohon Kerdil",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bonsai.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.985194+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_bor_tanah.md",
+      "title": "Bor Itu Hanya Mau Keripik Rasa Balado",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bor_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.985194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_botol_susu_bayi.md",
+      "title": "Kronik Perburuan Dot Revolusioner",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_botol_susu_bayi.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.986618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_branding_produk.md",
+      "title": "PedeGE Ka Pedaaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_branding_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.986618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_brownies_coklat.md",
+      "title": "Barisan Manis Menuju Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_brownies_coklat.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.987765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_buah_apukat.md",
+      "title": "Hikayat Penantian Buah Hijau Lembek",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_buah_apukat.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.987765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bubur_(konteks__makanan).md",
+      "title": "Perihal Sabar dan Semangkuk Kehangatan Berlendir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bubur_(konteks__makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:17.988766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_buket_bunga.md",
+      "title": "Bunga Layu di Jalur Lambat",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_buket_bunga.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.988766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_buku_bergambar.md",
+      "title": "Fenomena Serpentin Perpustakaan Kota",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_buku_bergambar.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.989655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_buku_mewarnai.md",
+      "title": "Seni Menunggu Giliran dengan Krayon Tumpul",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_buku_mewarnai.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.989655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_buku_pelajaran_bahasa_inggris.md",
+      "title": "Menunggu Giliran Menguasai Dunia Dengan Tata Bahasa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_buku_pelajaran_bahasa_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.990657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_buku_tahunan.md",
+      "title": "Epope Kertas Mengkilap di Koridor Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_buku_tahunan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.990657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_buku_teka-teki_silang.md",
+      "title": "Konspirasi Barisan Menunggu Giliran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_buku_teka-teki_silang.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.990657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_buku_tulis.md",
+      "title": "Manifesto Menunggu Giliran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_buku_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.992041+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_bumper_cars.md",
+      "title": "Atraksi Senggolan Paling Ditunggu Abad Ini",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bumper_cars.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.992041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_bunga_bangkai.md",
+      "title": "Aroma Birokrasi Di Ujung Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bunga_bangkai.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.993044+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_bunga_matahari.md",
+      "title": "Menunggu Izin untuk Merengut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bunga_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.993489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_bungkus_dari_daun_pisang.md",
+      "title": "Perihal Kesabaran dan Fotosintesis Terapan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_bungkus_dari_daun_pisang.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.994050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_burung_dodo.md",
+      "title": "Kisah Burung Terakhir dan Kesabaran Tingkat Dewa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_burung_dodo.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.994768+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_cacing_tanah.md",
+      "title": "Balada Antrian dan Aerasi Tanah Tak Berkesudahan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cacing_tanah.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.994768+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_cahaya_bulan.md",
+      "title": "Malam Seribu Kaki Kiri Mengantri",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cahaya_bulan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.996045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_cara_baru_pengawetan_makanan.md",
+      "title": "Kiamat Kecil Karena Selai Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.996045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_cat_air.md",
+      "title": "Lukisan Maha Sabar Menanti Giliran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cat_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.997047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_caviar.md",
+      "title": "Elegi Telur Ikan di Aspal Panas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_caviar.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.997047+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_cawan_mangkok.md",
+      "title": "Balada Sendok Teh dan Antrean Tanpa Ujung Jelas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cawan_mangkok.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.997047+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_celengan.md",
+      "title": "Odisei Porselen dan Cap Jempol Ngengat Biru",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_celengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.998399+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_cengkeh.md",
+      "title": "Perihal Sabar dan Sepokok Wangi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cengkeh.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.998399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_centaur.md",
+      "title": "Empat Kaki Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_centaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.999880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_cerita_versi_revisionis.md",
+      "title": "Para Sejarawan Lima Meter Terakhir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cerita_versi_revisionis.md",
+      "lastModifiedDate": "2025-05-09T02:32:17.999880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_challenge_yg_viral.md",
+      "title": "Fenomena Tikungan Terakhir Menuju Kaus Kaki",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_challenge_yg_viral.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.000884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_cheat_game.md",
+      "title": "Komplikasi Koordinat Antrean Terakhir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cheat_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.000884+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_cosplay.md",
+      "title": "Parade Perangkat Keras Personal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cosplay.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.001885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_cryptozoology.md",
+      "title": "Makhluk Legendaris Butuh Kopi Juga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cryptozoology.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.001885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_cumi-cumi.md",
+      "title": "Birokrasi Bau Amis di Ujung Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_cumi-cumi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.003129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_dadu.md",
+      "title": "Perihal Keberuntungan di Hari Selasa yang Lembab",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_dadu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.003129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_daerah_kutub.md",
+      "title": "Pembekuan Nomor Urut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_daerah_kutub.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.004129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_daftar_gizi_di_bungkus_makanan.md",
+      "title": "Menunggu Giliran Menyantap Angka",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_daftar_gizi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.004835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_daftar_komposisi_di_bungkus_makanan.md",
+      "title": "Prosesi Menuju Penstabil Nabati",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_daftar_komposisi_di_bungkus_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.004835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_dasar_palung_mariana.md",
+      "title": "Menunggu Giliran di Titik Terendah Peradaban",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.004835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_daun_kering.md",
+      "title": "Deretan Sabar Menanti Guguran Terakhir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_daun_kering.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.005889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_debu.md",
+      "title": "Partikel Sabar Tak Terhingga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_debu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.006655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_deja_vu.md",
+      "title": "Reinkarnasi Kertas dan Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_deja_vu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.006655+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_dendeng.md",
+      "title": "Kudapan Terakhir Jalur Lambat",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_dendeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.007656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_di_atas_meja_makan.md",
+      "title": "Saga Garam dan Gula di Lanskap Taplak Meja",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_di_atas_meja_makan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.007656+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_diet_keto.md",
+      "title": "Menguji Batas Kesabaran dan Ketosis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_diet_keto.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.007656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_diet_paleo.md",
+      "title": "Sertifikasi Santapan Zaman Batu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_diet_paleo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.009074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_dispenser.md",
+      "title": "Saga Penantian Cairan Berharga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_dispenser.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.010079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_dodecahedron.md",
+      "title": "Antrean Dua Belas Sudut Pandang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_dodecahedron.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.010079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_dramatic_entrance.md",
+      "title": "Hari Ketiga Di Garis Tunggu Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_dramatic_entrance.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.011688+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_dramatic_exit.md",
+      "title": "Manuver Spektakuler Keluar Barisan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_dramatic_exit.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.011688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_dungeon_gelap.md",
+      "title": "Menanti Giliran Masuk Lubang Hitam Lokal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_dungeon_gelap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.012689+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_durian.md",
+      "title": "Menanti Aroma Surga Di Ambang Kewarasan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_durian.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.012689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Barisan Menuju Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_easter_egg_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.012689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_efek_placebo.md",
+      "title": "Barisan Menuju Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_efek_placebo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.014130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_ekspresi_wajah.md",
+      "title": "Parade Muka Menunggu Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ekspresi_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.014130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_emoji_dan_atau_emoticon.md",
+      "title": "Regulasi Senyum Digital",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_emoji_dan_atau_emoticon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.015218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_ending_alternatif.md",
+      "title": "Deretan Manusia Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ending_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.015939+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_flash_disk.md",
+      "title": "Epopea Stik Memori di Antrean Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_flash_disk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.015939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_font_pairing.md",
+      "title": "Deretan Tipografi Tanpa Akhir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_font_pairing.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.016973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_food_court.md",
+      "title": "Ekspedisi Perut Kosong Melintasi Antrian Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_food_court.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.016973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_foto_orang_penting_di_dinding.md",
+      "title": "Epopeya Barisan Tak Berujung di Bawah Tatapan Bingkai",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_foto_orang_penting_di_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.017848+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_fotokopi.md",
+      "title": "Mesin Pengganda Ketidakpastian Universal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_fotokopi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.017848+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_gado-gado.md",
+      "title": "Nasib Sayuran Di Persimpangan Takdir Kacang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gado-gado.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.018850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_game_RPG.md",
+      "title": "Legenda Termos Kopi dan Penantian Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_game_RPG.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.018850+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_game_open_world.md",
+      "title": "Realitas Tertunda di Jalur Tunggu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_game_open_world.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.020203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_ganggang.md",
+      "title": "Deret Tak Hingga Menuju Lumut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ganggang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.020203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_gantungan_baju.md",
+      "title": "Perjuangan Plastik Pembengkok Ruang Waktu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gantungan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.020203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_garansi.md",
+      "title": "Manual Bertahan Hidup di Pusat Kepastian Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_garansi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.021203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_gaya_dramatis.md",
+      "title": "Odisi Menuju Kegemparan Perak",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gaya_dramatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.021951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_gayung_air.md",
+      "title": "Operasi Gayung Skala Nasional",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gayung_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.021951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_genangan.md",
+      "title": "Seni Menunggu Dekat Genangan Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_genangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.022954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_gergaji.md",
+      "title": "Prosedur Pemangkasan Formulir Tujuh Zed Alfa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.022954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_gorong-gorong_kota.md",
+      "title": "Menanti Panggilan Dari Bawah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gorong-gorong_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.022954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_grafika_komputer.md",
+      "title": "Render Realitas Berikutnya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_grafika_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.024258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_gramafon.md",
+      "title": "Barisan Paling Berirama Sejagat Raya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gramafon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.024258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_green_energy.md",
+      "title": "Menunggu Pencerahan Bertenaga Sabar",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_green_energy.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.025261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_gula_pasir.md",
+      "title": "Deretan Manusia Demi Butiran Kebahagiaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gula_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.025619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_gulai_kambing.md",
+      "title": "Pergulatan Lambung Melawan Waktu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gulai_kambing.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.025619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_gurita.md",
+      "title": "Ketika Tentakel Bertemu Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_gurita.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.026575+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_hadiah_promo.md",
+      "title": "Drama Lima Kilometer Demi Benda Gratis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_hadiah_promo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.026575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_halloween.md",
+      "title": "Antrean Abadi Malam Oranye",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_halloween.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.027577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_handuk_mandi.md",
+      "title": "Simfoni Serat dan Kesunyian Ekspektasi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_handuk_mandi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.027577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_happily_ever_after.md",
+      "title": "Antri Sampai Tua Bahagia Selamanya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_happily_ever_after.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.028774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_hiasan_dinding.md",
+      "title": "Misteri Lukisan Sambil Menunggu Giliran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_hiasan_dinding.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.028774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_hidroponik.md",
+      "title": "Menunggu Giliran di Persimpangan Sayuran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_hidroponik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.028774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_higienitas.md",
+      "title": "Balada Sabun dan Kesabaran Ekstra",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_higienitas.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.030218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_hitungan_1+1=2.md",
+      "title": "Bilangan Dua yang Tertunda",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_hitungan_1+1=2.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.030218+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_hompimpa.md",
+      "title": "Nasib di Ujung Telunjuk Tengah dan Manis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_hompimpa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.031221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_idle_game.md",
+      "title": "Menunggu Itu Seni Menganggur",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_idle_game.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.031945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_igloo.md",
+      "title": "Menanti Giliran Di Kutub Kekacauan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_igloo.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.031945+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_ikan_bandeng.md",
+      "title": "Formulir Fauna dan Futilitas Fana",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ikan_bandeng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.032990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_ikan_kepala.md",
+      "title": "Misteri Antrean Kepala Ikan Yang Mengubah Takdir Diskon Mi Instan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ikan_kepala.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.032990+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_ikan_sidat.md",
+      "title": "Perihal Antrean dan Kegelisahan Akuatik",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ikan_sidat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.034025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_ilalang_(alang-alang).md",
+      "title": "Di Mana Kesabaran Berakar Rumput",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ilalang_(alang-alang).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.035034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_info_genetik_DNA.md",
+      "title": "Barisan Para Pencari Stempel Siput",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_info_genetik_DNA.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.035034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_interpretive_dance.md",
+      "title": "Ritual Melingkar di Loket Tiga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_interpretive_dance.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.036035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Saga Sendu Menanti di Depan Konter Pertukaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_inventori_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.036982+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "antrian_panjang_irigasi.md",
+      "title": "Genangan Harapan Mengular Panjang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_irigasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.036982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jadwal_mendadak.md",
+      "title": "Prosedur Pengurusan Kesabaran Universal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jadwal_mendadak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.038028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_jagung.md",
+      "title": "Manuver Sabar di Lorong Jagung Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jagung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.038028+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_jahe.md",
+      "title": "Fenomena Serpentin Penghangat Badan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jahe.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.038952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jaket.md",
+      "title": "Saga Barisan Oranye Menyala",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jaket.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.038952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_jaket_hujan.md",
+      "title": "Fenomena Termodinamika Barisan Manusia Berponco",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jaket_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.039954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jam_pasir.md",
+      "title": "Departemen Alokasi Waktu Fana",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jam_pasir.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.039954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jam_saku.md",
+      "title": "Kronometer Kekacauan Kosmik Lokal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jam_saku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.040754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jamu_tradisional.md",
+      "title": "Ramuan Pengubah Nasib Antrean",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jamu_tradisional.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.040754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jamur.md",
+      "title": "Prosedur Operasional Standar Sporadis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jamur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.040754+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_jamur_truffle.md",
+      "title": "Menanti Umbi yang Mengubah Segalanya Sedikit",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jamur_truffle.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.042031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_jaring_laba-laba.md",
+      "title": "Derita Menunggu Giliran di Tepian Benang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jaring_laba-laba.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.042031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jaring_nelayan.md",
+      "title": "Deretan Jiwa Menanti Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jaring_nelayan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.043526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jaringan_server.md",
+      "title": "Operasi Sabar Tingkat Lanjut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jaringan_server.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.043526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jebakan_perangkap.md",
+      "title": "Balada Termos di Jalur Rintangan Pasar Kaget",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jebakan_perangkap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.043526+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_jembatan_gantung.md",
+      "title": "Jembatan Menuju Kemarin Sore",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jembatan_gantung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.044963+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_jepit_rambut.md",
+      "title": "Ode Untuk Sebuah Ornamen Rambut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jepit_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.044963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_jepitan_baju.md",
+      "title": "Saga Jepitan di Ujung Penantian yang Melar",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jepitan_baju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.045997+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_jimat_keberuntungan.md",
+      "title": "Prosedur Standar Operasional Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jimat_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.045997+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_jump_scare.md",
+      "title": "Manuver Mengejutkan di Koridor Penantian Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_jump_scare.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.045997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kaca_pembesar.md",
+      "title": "Fenomena Pembesaran Masalah di Kilometer Tujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kaca_pembesar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.047441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kafein.md",
+      "title": "Kopi Pagi Hari Atau Akhir Peradaban",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kafein.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.047441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kain_lap.md",
+      "title": "Fenomena Lap Kekinian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kain_lap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.048443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kain_sutra.md",
+      "title": "Drama di Loket Kehormatan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kain_sutra.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.049063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kaktus.md",
+      "title": "Antrian Abadi Kaktus Partisipatif",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kaktus.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.049063+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kaldu.md",
+      "title": "Konspirasi Sendok di Kota Katroklia",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kaldu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.050031+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_kalender_meja.md",
+      "title": "Prosedur Standar Penyesuaian Kronologis Tahunan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kalender_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.050031+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kalkun.md",
+      "title": "Antrian Abadi Menuju Entah Kemana",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kalkun.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.051286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kamera_film.md",
+      "title": "Gulungan Pikiran Pak Budi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kamera_film.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.051286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kamera_pinhole.md",
+      "title": "Garis Tunggu Mengabadikan Ketiadaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kamera_pinhole.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.051286+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kamera_polaroid.md",
+      "title": "Manifestasi Trotoar Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kamera_polaroid.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.052446+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_kaos_sablon.md",
+      "title": "Fenomena Tekstil Linear Kota Ambiguitas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kaos_sablon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.053185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kapak_batu.md",
+      "title": "Birokrasi Batu Zaman Modern",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kapak_batu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.053185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kapsul_obat.md",
+      "title": "Deretan Sabar Menuju Kapsul Ajaib",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kapsul_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.054187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kapur.md",
+      "title": "Perjuangan Vertikal Menuju Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kapur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.054187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kapur_barus_(camphor).md",
+      "title": "Kekacauan Wangi di Jalur Sabar",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kapur_barus_(camphor).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.055104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_karaoke.md",
+      "title": "Suara Sumbang Menuju Nirvana Lokal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_karaoke.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.055104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_karat_logam.md",
+      "title": "Logam Lelah Menunggu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_karat_logam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.055104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_karet_gelang.md",
+      "title": "Epopea Elastisitas Departemen Administrasi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_karet_gelang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.056449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kari_ayam.md",
+      "title": "Legenda Sepiring Santan di Ujung Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kari_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.056449+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_karnaval.md",
+      "title": "Riwayat Sepotong Karcis dan Kesabaran yang Diuji Cuaca",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_karnaval.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.057689+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_kartu_koleksi.md",
+      "title": "Deretan Manusia Menuju Kepingan Kertas Keramat",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kartu_koleksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.057689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kartu_kredit.md",
+      "title": "Fenomena Termodinamika Antrean Spontan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kartu_kredit.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.058691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kartu_remi.md",
+      "title": "Misteri Antrean Tanpa Ujung di Hari Selasa Kliwon",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kartu_remi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.059431+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_karung_goni.md",
+      "title": "Ganjaran Karung di Ujung Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_karung_goni.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.059431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kastil_kuno.md",
+      "title": "Kastil Menunggu Giliran Anda",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kastil_kuno.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.060432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kata-kata_motivasi.md",
+      "title": "Barisan Panjang Menuju Pencerahan Pragmatis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kata-kata_motivasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.060432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kayu_bakar.md",
+      "title": "Komoditas Kesabaran Kering",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kayu_bakar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.060432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kebun_buah.md",
+      "title": "Antrian Aroma Manis Menuju Ketidakpastian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kebun_buah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.061827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kecap_manis.md",
+      "title": "Botol Legendaris di Ujung Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kecap_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.061827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kecepatan_download.md",
+      "title": "Elegi Digital di Jalur Lambat Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kecepatan_download.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.062830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kedelai.md",
+      "title": "Legum Kiamat Kecil",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kedelai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.064057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kelinci.md",
+      "title": "Komite Penyelaras Kuping Panjang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kelinci.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.064057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kembang_api.md",
+      "title": "Fenomena Garis Tunggu Spektakuler",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kembang_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.065068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kemenyan.md",
+      "title": "Simfoni Asap dan Kesabaran Kosmik",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kemenyan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.065068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kenaikan_gaji.md",
+      "title": "Prosedur Standar Peningkatan Derajat Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kenaikan_gaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.066081+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kenaikan_pangkat.md",
+      "title": "Prosesi Vertikal di Koridor Krem Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kenaikan_pangkat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.066081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kepadatan_penduduk.md",
+      "title": "Kota Seribu Satu Antrean",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.067105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kepunahan_dinosaurus.md",
+      "title": "Kemacetan Kolosal Era Kapur",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.067105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_keramba_ikan.md",
+      "title": "Kolam Penantian Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_keramba_ikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.068135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_keramik_antik.md",
+      "title": "Terjebak di Kelokan Porselen",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_keramik_antik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.068135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_keran_air.md",
+      "title": "Proyek Percontohan Kesabaran Perkotaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_keran_air.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.069160+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kerang_mutiara.md",
+      "title": "Barisan Keong Penentu Nasib",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kerang_mutiara.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.069160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kerja_part_time.md",
+      "title": "Menyusuri Sungai Kesabaran yang Meluap",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kerja_part_time.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.070176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kertas_kado.md",
+      "title": "Kegemparan Kertas Pembungkus di Antrian Ketujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kertas_kado.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.070176+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kertas_karbon.md",
+      "title": "Saga Biru Tua di Jalur Kesabaran Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kertas_karbon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.071200+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_keyboard_komputer.md",
+      "title": "Saga Deretan Manusia Penunggu Tombol",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_keyboard_komputer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.071200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kincir_angin.md",
+      "title": "Balada Sepotong Roti Tawar di Tengah Antrean Kincir Takdir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kincir_angin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.072132+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_kloning_makhluk.md",
+      "title": "Antrean Abadi Hamster Berduri",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kloning_makhluk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.072132+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_klub_debat.md",
+      "title": "Elegi Sepotong Kaus Kaki di Persimpangan Argumen",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_klub_debat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.073091+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_kolam_hias.md",
+      "title": "Kolam Harapan Atau Sekadar Bebatuan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kolam_hias.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.073091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kolam_renang.md",
+      "title": "Prosesi Menuju Kelembapan Tertunda",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kolam_renang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.074093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kolong_tempat_tidur.md",
+      "title": "Ekspedisi Sub-Kasur Mencari Angka Keramat",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.074093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_komik_jepang_(manga).md",
+      "title": "Fenomena Panel Penghabisan Tak Terduga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.075227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kompor.md",
+      "title": "Balada Antrean dan Prediksi Berbahan Bakar Minyak Tanah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kompor.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.075227+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_koper.md",
+      "title": "Odisey di Lorong Penantian Beroda",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_koper.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.075227+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_kota_obat.md",
+      "title": "Pil Kepastian Di Ujung Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kota_obat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.076693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kota_pintar_(smart_city).md",
+      "title": "Manifestasi Kesabaran Tingkat Kota Cerdas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kota_pintar_(smart_city).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.076693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kotak_kardus.md",
+      "title": "Fenomena Kardus Menunggu Pagi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kotak_kardus.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.076693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kotak_pensil.md",
+      "title": "Manifesto Baris Tunggal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kotak_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.077695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kristal_salju.md",
+      "title": "Hikayat Es Serut Terakhir Sebelum Kiamat Kecil",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kristal_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.077695+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_kuburan_kapal.md",
+      "title": "Perihal Kesabaran dan Bangkai Logam Berkarat",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kuburan_kapal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.079141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kubus_rubik.md",
+      "title": "Manifesto Enam Warna di Lautan Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kubus_rubik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.079141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kuda_nil.md",
+      "title": "Kemacetan Eksponensial Menuju Entah Apa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kuda_nil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.080140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kue_macaron.md",
+      "title": "Misteri Manis di Ujung Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kue_macaron.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.080140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kue_mochi.md",
+      "title": "Epopea Tepung Ketan dan Penantian Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kue_mochi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.081308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kunci_inggris.md",
+      "title": "Barisan Ini Berakhir di Mana Sebenarnya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kunci_inggris.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.081308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kupon_diskon.md",
+      "title": "Konspirasi Kupon di Kilometer Ketujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kupon_diskon.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.082535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_kupu-kupu.md",
+      "title": "Prosedur Sabar Bersayap",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kupu-kupu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.082535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kursi_beroda.md",
+      "title": "Menuju Destinasi Roda Empat Tak Terduga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kursi_beroda.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.083537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_kursi_goyang.md",
+      "title": "Saga Sendawa dan Kursi yang Terus Bergoyang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_kursi_goyang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.083537+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_label_harga.md",
+      "title": "Fenomena Moneter di Lorong Tiga Belas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_label_harga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.083537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_labirin.md",
+      "title": "Menunggu Giliran di Labirin Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_labirin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.084926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lada_hitam.md",
+      "title": "Fenomena Pedas Mengular di Distrik Tujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lada_hitam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.084926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lagu_anak-anak.md",
+      "title": "Antrian Nada Minor Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lagu_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.085929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lagu_jadul.md",
+      "title": "Ode untuk Kesabaran yang Hampir Punah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lagu_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.086394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lampion.md",
+      "title": "Operasi Lentera Penenang Jiwa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lampion.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.086394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lampu_petromax.md",
+      "title": "Kiamat Kecil di Loket Tujuh Belas Setengah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lampu_petromax.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.087396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lampu_sorot.md",
+      "title": "Fenomena Barisan Tak Berujung Atau Sekadar Kurang Kerjaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lampu_sorot.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.087396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lampu_tidur.md",
+      "title": "Hari Ketika Kesabaran Diuji Cahaya Redup",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lampu_tidur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.087396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_latihan_kebugaran.md",
+      "title": "Keringat Dingin di Jalur Lambat",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_latihan_kebugaran.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.088790+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_layang-layang.md",
+      "title": "Manuver Angin di Belokan Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_layang-layang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.088790+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_layout_dark_mode.md",
+      "title": "Antri Dalam Redup Yang Tak Perlu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_layout_dark_mode.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.089794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lebah.md",
+      "title": "Riwayat Minyak Rambut di Barisan Menunggu Keberuntungan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lebah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.090511+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_lemak_nabati.md",
+      "title": "Fenomena Licin Bunga Matahari Kota",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lemak_nabati.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.090511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lemari_laci.md",
+      "title": "Prosedur Standar Operasional Kesabaran Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lemari_laci.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.091512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_lilin_ulang_tahun.md",
+      "title": "Konspirasi Lilin di Antrean Keabadian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lilin_ulang_tahun.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.091512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_loket.md",
+      "title": "Balada Sabar Tanpa Batas Waktu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_loket.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.091512+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "antrian_panjang_lumpur.md",
+      "title": "Fenomena Kubangan Kesabaran Nasional",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_lumpur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.092923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_mahkota.md",
+      "title": "Fenomena Antrean Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mahkota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.092923+00:00",
+      "readingTimeMinutes": 13
+    },
+    {
+      "name": "antrian_panjang_mahluk_mitologi.md",
+      "title": "Urusan Tanduk dan Derit Sepatu di Depok",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mahluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.094100+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_main_hujan.md",
+      "title": "Birokrasi Basah Kuyup Menuju Kebahagiaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_main_hujan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.094550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_majalah_fesyen.md",
+      "title": "Menanti Giliran Menuju Kelimun Katun",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_majalah_fesyen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.094550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_makanan_beku.md",
+      "title": "Saga Pembekuan Masal di Lorong Tujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_makanan_beku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.095754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_makanan_impor.md",
+      "title": "Fenomena Garis Lurus Menuju Partikel Kentang Asing",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_makanan_impor.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.095754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_makanan_manis.md",
+      "title": "Antrean Manis Menuju Entah Kemana",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_makanan_manis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.112355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_makanan_mentah.md",
+      "title": "Menunggu Santapan Purba",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_makanan_mentah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.113355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_manisan.md",
+      "title": "Barisan Demi Gula Gula Kenyal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_manisan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.114356+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_map_folder.md",
+      "title": "Antrean Magenta Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_map_folder.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.115356+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_marmer.md",
+      "title": "Simfoni Kesabaran Batu Mengkilap",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_marmer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.118356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_masker_wajah.md",
+      "title": "Barisan Kesia-siaan Beraroma Mentimun",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_masker_wajah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.119473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_maskot_hewan.md",
+      "title": "Peristiwa Hidung Besar Hari Selasa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_maskot_hewan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.119473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_mata_kucing.md",
+      "title": "Prosedur Operasional Standar Reflektor Berkedip",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mata_kucing.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.120584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_medali.md",
+      "title": "Penghargaan Untuk Kesabaran Tak Terhingga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_medali.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.123834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_medusa.md",
+      "title": "Antrean Menuju Ketidakpastian Beku",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_medusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.124861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_meja_bundar_ksatria.md",
+      "title": "Agenda Rapat Kursi Ketiga dari Kiri",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_meja_bundar_ksatria.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.124861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_meme_lucu.md",
+      "title": "Antrean Menuju Entah Mana Tapi Viral",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_meme_lucu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.125891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_menanam_padi.md",
+      "title": "Ketika Barisan Menjadi Ladang Penghidupan yang Berkelok",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_menanam_padi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.138649+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_mengukus_(steaming).md",
+      "title": "Antrean Menuju Nirvana Uap",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mengukus_(steaming).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.140960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_mentega.md",
+      "title": "Saga Mentega Terakhir Nusantara",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mentega.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.141984+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_mercusuar.md",
+      "title": "Sinar Birokrasi Di Ujung Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mercusuar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.141984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_meriam.md",
+      "title": "Proyek Perampingan Antrean Paling Ambisius",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_meriam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.144993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_mesin_diesel.md",
+      "title": "Simfoni Solar dan Kesabaran Sia Sia",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mesin_diesel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.144993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_mesin_jet.md",
+      "title": "Antara Sabar Dan Deru Turbin",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mesin_jet.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.146013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_mesin_tik.md",
+      "title": "Prosedur Operasional Standar Ketidakpastian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mesin_tik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.147038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_mesin_uap.md",
+      "title": "Riwayat Asap dan Kesabaran Setipis Kertas Roti",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mesin_uap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.149114+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_meteor_jatuh.md",
+      "title": "Fenomena Antrian Kosmik Skala Kelurahan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_meteor_jatuh.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.149114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_metode_modern_pesugihan_instan.md",
+      "title": "Antrean Menuju Kekayaan Atau Hanya Sakit Pinggang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_metode_modern_pesugihan_instan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.150116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_mikrotransaksi.md",
+      "title": "Strategi Subatomik Menggapai Konter Tujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mikrotransaksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.151157+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_minotaur.md",
+      "title": "Episode Tanduk dalam Barisan Siput Birokrasi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_minotaur.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.164218+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_minuman_kaleng.md",
+      "title": "Ekspedisi Menuju Karbonasi Terakhir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_minuman_kaleng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.165332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_minyak_goreng.md",
+      "title": "Simfoni Minyak dan Sabar Tak Terbatas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_minyak_goreng.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.166358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_mixer_kue.md",
+      "title": "Prosedur Standar Pengadukan Nasional",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_mixer_kue.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.170615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_monopoli.md",
+      "title": "Ular Beton Aspirasi Warga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_monopoli.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.172672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_museum.md",
+      "title": "Barisan Paling Statis di Jagat Raya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_museum.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.173745+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_naga_(yg_mungkin_saja_sungguhan).md",
+      "title": "Fenomena Serpentin di Jalur Tiga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_naga_(yg_mungkin_saja_sungguhan).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.174760+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_nail_art.md",
+      "title": "Seni Kuku Menuntut Kesabaran Tingkat Dewa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_nail_art.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.175781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_nama_produk.md",
+      "title": "Perihal Garis dan Makna Kata",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_nama_produk.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.183107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_neanderthal.md",
+      "title": "Menunggu Giliran Bersama Leluhur Jauh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_neanderthal.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.183107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_night_market.md",
+      "title": "Antrian Martabak Manis Paling Ambisius Sedunia",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_night_market.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.184124+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_nitrogen_cair.md",
+      "title": "Antrean Abadi Dingin Beku",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_nitrogen_cair.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.184124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_nonton_maraton_(binge_watching).md",
+      "title": "Pergulatan Eksponensial Menuju Sofa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_nonton_maraton_(binge_watching).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.197987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_oksigen.md",
+      "title": "Prosedur Standar Operasional Pernapasan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_oksigen.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.198991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_oli_mesin.md",
+      "title": "Gesekan Birokrasi dan Solusi Licinnya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_oli_mesin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.199991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_oven_(utk_makanan).md",
+      "title": "Komplikasi Antropologis Pemanggang Roti",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_oven_(utk_makanan).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.201462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pabrik.md",
+      "title": "Hari Ini Pasti Lebih Baik Dari Kemarin Sedikit",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pabrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.202342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pajangan.md",
+      "title": "Epopeya Kesabaran di Kilometer Tujuh Belas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pajangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.202342+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_pameran_budaya.md",
+      "title": "Perihal Sabar dan Sendok Garpu Perunggu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pameran_budaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.203487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_panci_presto.md",
+      "title": "Pergulatan Tekanan Rendah di Antrean Keabadian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_panci_presto.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.203487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pandangan_alternatif.md",
+      "title": "Fenomena Mengular di Depan Warung Bu Jumi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pandangan_alternatif.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.204740+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_panel_kontrol.md",
+      "title": "Regulasi Kesemrawutan Tingkat Lanjut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_panel_kontrol.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.204740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_papan_tulis.md",
+      "title": "Ritual Menunggu Kepastian Absolut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.205742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_paradoks.md",
+      "title": "Menunggu Giliran yang Mungkin Hanya Mitos",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_paradoks.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.205742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_partikel_subatomik.md",
+      "title": "Barisan Statis Berhias Ketidakpastian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_partikel_subatomik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.206693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pasar_malam.md",
+      "title": "Antrian Abadi Menuju Aroma Kaki Surgawi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pasar_malam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.206693+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_pasar_ternak.md",
+      "title": "Barisan Panjang Menuju Kandang Kebingungan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pasar_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.207696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pasir_hisap.md",
+      "title": "Menanti Takdir di Garis Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pasir_hisap.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.207696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_patung_manusia_salju.md",
+      "title": "Fenomena Pembekuan Waktu Massal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_patung_manusia_salju.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.208721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_payung.md",
+      "title": "Fenomena Garis Panjang Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_payung.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.208721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pejabat_penting.md",
+      "title": "Protokol Antre Demi Selembar Kertas Salah Warna",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pejabat_penting.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.209747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pelapisan_krom.md",
+      "title": "Kilau Abadi Atau Sekedar Menunggu Giliran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pelapisan_krom.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.209747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pelet_makanan_ternak.md",
+      "title": "Menunggu Giliran Demi Butiran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pelet_makanan_ternak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.210773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pembajakan_(konteks_pertanian).md",
+      "title": "Sertifikat Lobak Ungu dan Invasi Traktor Aneh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pembajakan_(konteks_pertanian).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.210773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pemotong_kuku.md",
+      "title": "Perkara Urusan Jari Kaki di Gedung Birokrasi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pemotong_kuku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.211814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_penanda_buku.md",
+      "title": "Menunggu Giliran Mengganti Peniti Kertas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_penanda_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.211814+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_penghapus_karet.md",
+      "title": "Barisan Koreksi Minor",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_penghapus_karet.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.213067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_penghapus_papan_tulis.md",
+      "title": "Antrean Menuju Kebersihan Definitif",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_penghapus_papan_tulis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.213067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_penimbunan_(hoarding_disorder).md",
+      "title": "Barisan Abadi Penyimpan Segala",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_penimbunan_(hoarding_disorder).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.214069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_penjilidan.md",
+      "title": "Epopea Spiral Plastik Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_penjilidan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.214069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_penumbuh_rambut.md",
+      "title": "Antisipasi Pertumbuhan Massal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_penumbuh_rambut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.215039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_penyeberangan_jalan.md",
+      "title": "Seni Menunggu Zebra Melamun",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_penyeberangan_jalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.216042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_pepaya.md",
+      "title": "Ode Untuk Buah Oranye dan Penantian Tanpa Ujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pepaya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.216042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_percetakan.md",
+      "title": "Menunggu Cetakan Takdir di Ujung Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_percetakan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.217041+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_pergerakan_saham.md",
+      "title": "Lika-Liku Barisan Penentu Nasib Pasar Modal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pergerakan_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.217601+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_perhiasan_imitasi.md",
+      "title": "Parade Kesabaran Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_perhiasan_imitasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.217601+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_permainan_bekel.md",
+      "title": "Epik Lompatan Biji Karet di Antrean Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_permainan_bekel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.218604+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "antrian_panjang_permainan_roguelike.md",
+      "title": "Antrean Abadi Edisi Definitif",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_permainan_roguelike.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.218604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_permainan_tebak_kata.md",
+      "title": "Antrean Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_permainan_tebak_kata.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.219579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_perpustakaan.md",
+      "title": "Kisah Penantian Sebongkah Kerikil Hangat di Depan Pintu Ilmu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_perpustakaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.221044+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_persediaan.md",
+      "title": "Fenomena Ulularia Kebutuhan Pokok",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_persediaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.221044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_piala_kemenangan.md",
+      "title": "Menunggu Giliran Mengilap Prestasi Absurd",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_piala_kemenangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.221044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Drama Dongkol di Departemen Kroma",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pigmen_warna_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.222460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pintu_keluar.md",
+      "title": "Destinasi Final Barisan Terakhir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pintu_keluar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.222460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pipa_pvc.md",
+      "title": "Formulir Pipa Problematika Perkotaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pipa_pvc.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.223462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pipa_rokok.md",
+      "title": "Saga Antrean dan Asap Kebijaksanaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pipa_rokok.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.223462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_piramid.md",
+      "title": "Geometri Kesabaran Menuju Ketiadaan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_piramid.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.224526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_plat_nomer_kendaraan.md",
+      "title": "Kendaraan Berbaris Menuju Entah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_plat_nomer_kendaraan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.224526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_plot_twist.md",
+      "title": "Garis Lurus Menuju Ketidakjelasan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_plot_twist.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.225529+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_pohon_sakura.md",
+      "title": "Fenomena Kelopak Merah Jambu di Antrean Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pohon_sakura.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.225529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pojok_terpencil_kota.md",
+      "title": "Saga Ular Beton di Sudut Terlupakan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pojok_terpencil_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.225529+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_pompa_vakum.md",
+      "title": "Mesin Penguras Semangat dan Deretan Manusia Sabar",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pompa_vakum.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.226986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_popcorn.md",
+      "title": "Popcorn Penantian Purba",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_popcorn.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.227667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_powerbank.md",
+      "title": "Menunggu Sesuatu Yang Mungkin Tidak Ada",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_powerbank.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.227667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_prasasti.md",
+      "title": "Batu Bertuah Penahan Pintu Birokrasi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_prasasti.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.228683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_printer_dot_matrix.md",
+      "title": "Simfoni Kertas Karbon dan Kesabaran Kosmik",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_printer_dot_matrix.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.228683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_proposal_bisnis.md",
+      "title": "Opera Sabun di Jalur Lambat Keberuntungan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_proposal_bisnis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.229686+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_prosotan.md",
+      "title": "Menunggu Giliran Meluncur",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_prosotan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.229686+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_proyektor_presentasi.md",
+      "title": "Barisan Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_proyektor_presentasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.230687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_pulau_terpencil.md",
+      "title": "Misteri Barisan Pantai Pasir Putih",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pulau_terpencil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.231791+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_pusat_oleh-oleh_khas.md",
+      "title": "Epope Antrean Getar Tak Berkesudahan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_pusat_oleh-oleh_khas.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.231791+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_raja_midas.md",
+      "title": "Kegelisahan Minyak Goreng di Antrean Nomor Tujuh Ratus Ribu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_raja_midas.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.232854+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_rak_buku.md",
+      "title": "Epik Gerimis di Antrean Menuju Alfabet",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_rak_buku.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.233683+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_ramalan_bintang.md",
+      "title": "Barisan Kosmik Menuju Loket Entah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ramalan_bintang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.233683+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_rapat_rutin.md",
+      "title": "Balada Flamingo Kempis dan Notulen Rapat Rasa Kopi Susu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_rapat_rutin.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.234685+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "antrian_panjang_rautan_pensil.md",
+      "title": "Elegi Ujung Grafit di Penghujung Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_rautan_pensil.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.234685+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "antrian_panjang_rekayasa_DNA_makhluk_mitologi.md",
+      "title": "Makhluk Hibrida Butuh Kesabaran Ekstra",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_rekayasa_DNA_makhluk_mitologi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.235685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_rice_cooker.md",
+      "title": "Nasib Nasi Di Ujung Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_rice_cooker.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.235685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_roda_keberuntungan.md",
+      "title": "Menunggu Nasib Diputar Acak",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_roda_keberuntungan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.236851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_roller_coaster.md",
+      "title": "Melingkar Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_roller_coaster.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.236851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_rolling_pin_kayu.md",
+      "title": "Ritus Kayu Penggiling Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_rolling_pin_kayu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.237764+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_ruang_guru.md",
+      "title": "Prosesi Validasi Pernapasan Koridor Tiga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ruang_guru.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.237764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_ruang_istirahat.md",
+      "title": "Fenomena Antrean Menuju Pintu Ketenangan Fana",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ruang_istirahat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.238766+00:00",
+      "readingTimeMinutes": 10
+    },
+    {
+      "name": "antrian_panjang_rumah_kaca.md",
+      "title": "Serpentina Menuju Kebosanan Hortikultura",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_rumah_kaca.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.238766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_rumput.md",
+      "title": "Fenomena Biru di Trotoar Kota",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_rumput.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.239678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sabuk_pengaman.md",
+      "title": "Departemen Urusan Form Antrian Ketiga Dari Kiri",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sabuk_pengaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.239678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sabun_cuci_tangan.md",
+      "title": "Busa Penantian Tanpa Akhir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.239678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_saham.md",
+      "title": "Investasi Berdiri Berjam Jam",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_saham.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.240855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_salon_kecantikan.md",
+      "title": "Saga Serabut Rambut Sabar",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_salon_kecantikan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.241694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_saluran_got.md",
+      "title": "Menunggu Giliran Di Tepi Keabadian Got",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_saluran_got.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.241694+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_santan_kelapa.md",
+      "title": "Santan Sakti Penentu Nasib",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_santan_kelapa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.242696+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_saos_tomat.md",
+      "title": "Hari Paling Merah Sepanjang Masa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_saos_tomat.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.242696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_saripati.md",
+      "title": "Menuju Titik Hilang Kesabaran Kolektif",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_saripati.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.243645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_scrabble.md",
+      "title": "Urusan Huruf Hari Selasa",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_scrabble.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.243645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_script_otomatis.md",
+      "title": "Saga Kopi Gratis di Ujung Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_script_otomatis.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.243645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_seafood.md",
+      "title": "Hari Rabu Rasa Amis yang Tak Kunjung Usai",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_seafood.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.244859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Menunggu Giliran Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_season_pass_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.244859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sebatang_bambu.md",
+      "title": "Prosedur Standar Penantian Nomor Tujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sebatang_bambu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.245995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sekolah_hewan_peliharaan.md",
+      "title": "Antrean Menuju Pencerahan Empat Kaki",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sekolah_hewan_peliharaan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.245995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_seledri.md",
+      "title": "Menunggu Giliran Sayuran Hijau Panjang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_seledri.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.246997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_semir_sepatu.md",
+      "title": "Kilau Penentu Takdir Alas Kaki",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_semir_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.246997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_semprotan_serangga.md",
+      "title": "Barisan Menuju Entah dan Pestisida Ajaib",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_semprotan_serangga.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.246997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "title": "Fenomena Barisan Tak Berkesudahan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_senyawa_logam_(pilih_salah_satu_dan_sesuaikan_konteks_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.248357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_serat_optik.md",
+      "title": "Menunggu Sambungan Sambil Menyambung Hidup",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_serat_optik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.248357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_serbet_meja.md",
+      "title": "Antrean Menuju Lipatan Sempurna",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_serbet_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.249405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_serbuk_gergaji.md",
+      "title": "Partikel Kesabaran dan Debu Kayu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_serbuk_gergaji.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.249405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_seruling.md",
+      "title": "Riwayat Bunyi Bambu di Lembah Penantian",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_seruling.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.250407+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_servis_online_berbayar.md",
+      "title": "Menunggu Giliran Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_servis_online_berbayar.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.250407+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_shower_gel.md",
+      "title": "Antrian Menuju Kesegaran Aneh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_shower_gel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.251372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Manual Menunggu yang Hampir Benar",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_side_quest_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.251372+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_sinar_matahari.md",
+      "title": "Hari Ketika Aspal Memutuskan Berlibur",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sinar_matahari.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.252374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_singgasana.md",
+      "title": "Riwayat Tunggu Takhta Tunggal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_singgasana.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.252374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sisa_makanan.md",
+      "title": "Birokrasi Pencernaan Tingkat Lanjut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sisa_makanan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.253323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sistem_gacha.md",
+      "title": "Mesin Lotere Kesempatan Terakhir Sebelum Sarapan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sistem_gacha.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.253323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_sistem_penanggalan.md",
+      "title": "Hari Ketika Waktu Mogok Kerja",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sistem_penanggalan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.254411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_skuter.md",
+      "title": "Epik Penantian Roda Dua di Persimpangan Kelima",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_skuter.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.254411+00:00",
+      "readingTimeMinutes": 9
+    },
+    {
+      "name": "antrian_panjang_slow_cooking.md",
+      "title": "Menanti Hidangan Abadi di Barisan Kesabaran Ekstra",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_slow_cooking.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.254411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_sol_sepatu.md",
+      "title": "Epik Penungguan Sepatu Kanan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sol_sepatu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.255901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sop_ayam.md",
+      "title": "Antrean Abadi Menuju Kuah Pencerahan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sop_ayam.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.255901+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_sop_buntut.md",
+      "title": "Antrean Menuju Keabadian Kuah Kaldu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sop_buntut.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.256904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_spesimen_yang_diawetkan.md",
+      "title": "Menunggu Sesuatu yang Diawetkan Mungkin",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_spesimen_yang_diawetkan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.257415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_spons_cuci_piring.md",
+      "title": "Kegemparan Busa Beraroma Jeruk Nipis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_spons_cuci_piring.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.257415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "title": "Antrian Abadi dan Energi Batin yang Kritis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_stamina_bar_(asal_konteks__game_namun_bisa_disesuaikan_dg_cerita).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.258417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_stapler_dan_atau_isi_ulangnya.md",
+      "title": "Saga Penjepit Kertas Terakhir",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_stapler_dan_atau_isi_ulangnya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.258417+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_stasiun_kereta_api.md",
+      "title": "Antrian Ini Mungkin Bergerak Tahun Depan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.258417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_stempel.md",
+      "title": "Cap Resmi Untuk Entitas Yang Belum Tentu Ada",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_stempel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.259880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_stiker_anak-anak.md",
+      "title": "Saga Perebutan Validasi Hologram di Antrian Keempat Belas",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_stiker_anak-anak.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.259880+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_stiker_di_medsos.md",
+      "title": "Deretan Manusia Menuju Validasi Virtual",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_stiker_di_medsos.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.260882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_stop_kontak_listrik.md",
+      "title": "Drama Satu Lubang Colokan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_stop_kontak_listrik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.261323+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_suara_pengumuman.md",
+      "title": "Orkestra Kesabaran Universal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_suara_pengumuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.261323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sumur_tua.md",
+      "title": "Seni Menunggu Di Dekat Lubang Bersejarah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sumur_tua.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.262325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_superfood.md",
+      "title": "Menanti Nutrisi Nirwana Nan Niscaya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_superfood.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.262325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_surat_jalan_logistik.md",
+      "title": "Kronik Pergeseran Gravitasi Personal di Departemen Stempel Absolut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_surat_jalan_logistik.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.262325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_sushi_sashimi.md",
+      "title": "Antrean Abadi Gerbang Samudra Sunyi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_sushi_sashimi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.263657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_t-rex.md",
+      "title": "Formulir Fosil Atau Fiksi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_t-rex.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.263657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_taksi.md",
+      "title": "Seni Menunggu Taksi di Garis Waktu Paralel",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_taksi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.264661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tali_jemuran.md",
+      "title": "Saga Kaus Kaki Hilang di Antrian Abadi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tali_jemuran.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.264661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tali_rafia.md",
+      "title": "Departemen Urusan Tali-temali dan Kesabaran Nasional",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tali_rafia.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.264661+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_tali_tambang.md",
+      "title": "Menunggu Tarikan Berikutnya",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tali_tambang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.266091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tali_untuk_loncat_tali.md",
+      "title": "Garis Sabar Berlompatan Riang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tali_untuk_loncat_tali.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.266091+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_taman_bermain.md",
+      "title": "Menunggu Godot di Wahana Gulali",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_taman_bermain.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.267104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_taman_kota.md",
+      "title": "Rumput Itu Tampak Lebih Hijau Dari Sini",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_taman_kota.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.267104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_taman_safari.md",
+      "title": "Menuju Fauna Konseptual Paling Sabar",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_taman_safari.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.268106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_tanda_seru.md",
+      "title": "Garis Lurus Menuju Kepastian Aneh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tanda_seru.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.268106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tanda_tanya.md",
+      "title": "Antrean Paling Tak Perlu Sedunia",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tanda_tanya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.269001+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_tanduk_rusa.md",
+      "title": "Barisan Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tanduk_rusa.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.269001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tanggal_merah_di_kalender.md",
+      "title": "Epik Horizontalitas Hari Libur Spontan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tanggal_merah_di_kalender.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.269001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_taplak_meja.md",
+      "title": "Menunggu Giliran Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_taplak_meja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.270094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_teknik_sampling.md",
+      "title": "Fenomena Statistika Garis Lurus",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_teknik_sampling.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.270094+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_teko_minuman.md",
+      "title": "Perkara Teko dan Deret Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_teko_minuman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.271411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_telenan_(alas_memotong).md",
+      "title": "Prosedur Standar Pemotongan Waktu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_telenan_(alas_memotong).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.271411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_telepon_umum_jadul.md",
+      "title": "Garis Kesabaran dan Logam Dingin Berdering",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_telepon_umum_jadul.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.272413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_teleskop.md",
+      "title": "Konsekuensi Optik dari Kesalahpahaman Massal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_teleskop.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.272867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_telur_(hasil_unggas_piaraan).md",
+      "title": "Fenomena Ovoid Mengguncang Peradaban Trotoar",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_telur_(hasil_unggas_piaraan).md",
+      "lastModifiedDate": "2025-05-09T02:32:18.272867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_tenaga_surya.md",
+      "title": "Menanti Kilauan Pagi Di Ujung Selang",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tenaga_surya.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.273869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tepung_tapioka.md",
+      "title": "Fenomena Kenyal Tak Terduga",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tepung_tapioka.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.273869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_tepung_terigu.md",
+      "title": "Kiamat Roti Tawar Semesta",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tepung_terigu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.273869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_termometer.md",
+      "title": "Fenomena Termal di Garis Tunggu Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_termometer.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.275216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_termos.md",
+      "title": "Operasi Termos di Antrean Kekacauan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_termos.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.275216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_terowongan.md",
+      "title": "Fenomena Serpentin Tak Berkesudahan",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_terowongan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.276219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_terumbu_karang.md",
+      "title": "Fenomena Antrean Subakuatik Departemen Kelautan Minor",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_terumbu_karang.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.276219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tikar_anyaman.md",
+      "title": "Menunggu Giliran Mengurai Benang Kusut Dunia",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tikar_anyaman.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.276219+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_tiket_konser.md",
+      "title": "Barisan Manusia Menanti Distorsi Audio",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tiket_konser.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.277659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_timbangan_badan.md",
+      "title": "Fenomena Gravitasi Parsial Gedung Pusat",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_timbangan_badan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.277659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_tirai_jendela.md",
+      "title": "Tirai Penantian Abadi Birokrasi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tirai_jendela.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.278660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tisu_toilet.md",
+      "title": "Pergulatan Serat di Barisan Tak Berujung",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tisu_toilet.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.278660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_topi_fedora.md",
+      "title": "Prosedur Standar Operasional Kesabaran Tingkat Lanjut",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_topi_fedora.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.279712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_topi_timah.md",
+      "title": "Prosesi Logam di Kepala",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_topi_timah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.279712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_tornado.md",
+      "title": "Pusaran Kesabaran Birokratis",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tornado.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.279712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_travel_murah.md",
+      "title": "Seni Menunggu Tiket ke Hampir Mana Saja",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_travel_murah.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.281152+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_tupai.md",
+      "title": "Antrean Demi Sendok Garpu Kidal",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_tupai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.281152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang_uang_mainan.md",
+      "title": "Riwayat Transaksi di Tepian Kesabaran",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_uang_mainan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.282154+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_ubin_lantai.md",
+      "title": "Elegi Geometris di Kantor Pelayanan Terpadu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ubin_lantai.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.282590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_ukuran_spasi.md",
+      "title": "Orkestra Jarak Tetap",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ukuran_spasi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.282590+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_ulat_bulu.md",
+      "title": "Berliku Jalan Menuju Stempel Basah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_ulat_bulu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.283592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang_video_VHS.md",
+      "title": "Manuver Terakhir Pita Magnetik",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_video_VHS.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.283592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_visual_novel.md",
+      "title": "Antrean Pilihan Ganda Menuju Entah Berantah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_visual_novel.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.283592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_voucher_belanja.md",
+      "title": "Epos Seribu Langkah Menuju Potongan Harga Tiga Ribu Rupiah",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_voucher_belanja.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.284948+00:00",
+      "readingTimeMinutes": 8
+    },
+    {
+      "name": "antrian_panjang_wahana_rumah_hantu.md",
+      "title": "Menunggu Giliran Diteror Secara Teratur",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_wahana_rumah_hantu.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.284948+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_wajan_penggorengan.md",
+      "title": "Pergulatan Sengit Demi Logam Ceper Berkilau",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_wajan_penggorengan.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.285950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_waterpark.md",
+      "title": "Antri Sampai Ujung Hidrologi",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_waterpark.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.286445+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "antrian_panjang_writer_s_block.md",
+      "title": "Musibah Kreatif di Loket Ketujuh",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_writer_s_block.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.286445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang_zat_besi.md",
+      "title": "Kiamat Kecil di Loket Tujuh Ribu",
+      "path": "gemini/benda/356 Antrian/antrian_panjang_zat_besi.md",
+      "lastModifiedDate": "2025-05-09T02:32:18.287447+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 490,
+  "readingTimeMinutes": 2628,
+  "totalFileCount": 490,
+  "totalReadingTimeMinutes": 2628,
+  "lastUpdated": "2025-05-09T03:37:49.159382+00:00"
+}
